@@ -25,3 +25,12 @@ const double diffPoidsLongueur = 0.25;
 /// Poids de la densité de noms propres dans la difficulté
 /// (`DIFF_POIDS_NOMS`, ANN-A5, LUM-026).
 const double diffPoidsNoms = 0.15;
+
+/// Nombre minimal de versets éligibles par niveau : un livre a
+/// `clamp(floor(N_éligibles / versetsMinParNiveau), 1, 10)` niveaux
+/// (`VERSETS_MIN_PAR_NIVEAU`, ANN-ALLOC-1, LUM-027).
+const int versetsMinParNiveau = 30;
+
+/// Ligne de la grille utilisée par un livre à un seul niveau
+/// (`GRILLE_LIVRE_UNIQUE`, ANN-ALLOC-4, LUM-027).
+const int grilleLivreUnique = 3;

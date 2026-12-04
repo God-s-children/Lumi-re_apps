@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:corpus_tools/annotation/annotations.dart';
+import 'package:corpus_tools/annotation/allocation.dart';
 import 'package:corpus_tools/annotation/difficulte.dart';
 import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
@@ -40,6 +41,8 @@ void main(List<String> arguments) {
       _notoriete();
     case 'difficulte':
       _difficulte();
+    case 'allocation':
+      _allocation();
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -457,5 +460,27 @@ void _difficulte() {
     );
   stdout
     ..writeln('${difficulte.length} versets éligibles notés.')
+    ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
+}
+
+/// `allocation` : niveaux de chaque livre, lignes de grille et tailles des
+/// tranches dans `build/rapport_allocation.md` (LUM-027).
+void _allocation() {
+  final racine = trouverRacine(Directory.current);
+  final data = p.join(racine.path, 'data');
+  final statuts = _statutsEligibilite(data);
+  final (:scores, brute: _) = _calculNotoriete(data, statuts);
+  final allocation = allouerTout(difficultes(scores, statuts));
+  final rapport = File(p.join(racine.path, 'build', 'rapport_allocation.md'))
+    ..createSync(recursive: true)
+    ..writeAsStringSync(
+      rapportAllocation(allocation, [for (final l in codesLivres) l.osis]),
+    );
+  final niveaux = allocation.values.fold<int>(0, (s, n) => s + n.length);
+  stdout
+    ..writeln(
+      '${niveauParVerset(allocation).length} versets alloués, '
+      '$niveaux niveaux dans ${allocation.length} livres.',
+    )
     ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
 }
