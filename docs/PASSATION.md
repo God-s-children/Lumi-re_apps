@@ -10,6 +10,20 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-020
+
+**Fait (branche `lum-020-mots-vides`, partie de `lum-013-normalisation` : fusionner #132, #133 et #135 d'abord)**
+- **LUM-020 (#19)** : `data/lexiques/mots_vides.txt` (liste française standard, plus les mots fréquents et peu porteurs de sens de la Segond : « car », « voici », « alors », « ainsi »…) et `data/lexiques/negations.txt` (les 10 négations du ticket). Un mot par ligne, normalisé, trié.
+- Volontairement **absents** des mots vides : les négations (dont « point »), « plus » (« ne… plus ») et « or » (le métal, fréquent dans la Segond).
+- `packages/corpus_tools/lib/lexiques/lexique.dart` : `lireLexique()` refuse un mot non normalisé ou en double.
+- Test `packages/corpus_tools/test/lexiques_test.dart`. Le test d'intersection avec les noms propres et les titres divins est écrit ; il est **ignoré** tant que LUM-022 n'a pas créé `noms_propres.yaml` et `titres_divins.txt`, puis s'exécute tout seul.
+
+**Rappel de l'ordre de Dev A** (section 1) : 020 → 021 → 022 (relecture) → 030 → 031 → 023… LUM-014 est à Djo145.
+
+**Suite pour Elie224** : LUM-021 (extraction des noms propres).
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-013
 
 **Fait (branche `lum-013-normalisation`, partie de `lum-012-osis` : fusionner #131, #132 et #133 d'abord)**
@@ -17,7 +31,7 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 - `corpus_tools` dépend maintenant de `domain`. `packages/corpus_tools/lib/text/verset_corpus.dart` : `VersetCorpus` (identifiant, ordre, texte NFC, texte normalisé).
 - Tests : `packages/domain/test/text/normaliser_test.dart` (29 cas nommés, plus formes décomposées et idempotence), lancés sur la VM **et dans Chrome** (étape ajoutée à la CI) ; `packages/corpus_tools/test/verset_corpus_test.dart` (toute la Segond : déjà en NFC, forme normalisée uniquement en `a-z`).
 
-**Suite pour Elie224** : LUM-014 (métadonnées des 66 livres, `data/livres.yaml`).
+**Suite pour Elie224** : LUM-020 (mots vides). LUM-014 (métadonnées des livres) est à **Djo145**, à livrer avant que Dev A arrive à LUM-016.
 
 ---
 
