@@ -13,7 +13,7 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-012
 
 **Fait (branche `lum-012-osis`, partie de `lum-011-parseur` : fusionner #131 puis #132 d'abord)**
-- **LUM-012 (#13)** : table des 66 livres (rang, code USFM, code OSIS) dans `packages/corpus_tools/lib/books/osis_codes.dart`, reprise de la section 3.2 f.
+- **LUM-012 (#13)** : table des 66 livres (rang, code USFM, code OSIS) dans `packages/corpus_tools/lib/books/osis_codes.dart`, reprise de la section 3.4 f.
 - Identifiants `Livre.chapitre.verset` (`Mark.4.39`) et ordre numérique (`41004039`) dans `packages/corpus_tools/lib/ids/verse_ids.dart`.
 - Registre `data/source/ids_retires.txt` (vide pour l'instant) : un identifiant qui y figure ne peut plus être attribué.
 - Test `packages/corpus_tools/test/ids_test.dart` : unicité, format, stabilité entre deux exécutions, 66 codes couverts sur toute la Segond.

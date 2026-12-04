@@ -1,4 +1,4 @@
-/// Codes des 66 livres (LUM-012, section 3.2 f du document des tickets) :
+/// Codes des 66 livres (LUM-012, section 3.4 f du document des tickets) :
 /// rang canonique, code USFM d'eBible.org et code OSIS.
 ///
 /// Le code OSIS est la clé de tout le projet (identifiants de versets,
