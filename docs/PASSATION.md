@@ -10,6 +10,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-013
+
+**Fait (branche `lum-013-normalisation`, partie de `lum-012-osis` : fusionner #131, #132 et #133 d'abord)**
+- **LUM-013 (#14)** : `normaliser()` et `formeAffichee()` dans `packages/domain/lib/text/normaliser.dart` (dépendance `unorm_dart`), exportées par `package:domain/domain.dart`. Le validateur utilisera **la même** fonction.
+- `corpus_tools` dépend maintenant de `domain`. `packages/corpus_tools/lib/text/verset_corpus.dart` : `VersetCorpus` (identifiant, ordre, texte NFC, texte normalisé).
+- Tests : `packages/domain/test/text/normaliser_test.dart` (29 cas nommés, plus formes décomposées et idempotence), lancés sur la VM **et dans Chrome** (étape ajoutée à la CI) ; `packages/corpus_tools/test/verset_corpus_test.dart` (toute la Segond : déjà en NFC, forme normalisée uniquement en `a-z`).
+
+**Suite pour Elie224** : LUM-014 (métadonnées des 66 livres, `data/livres.yaml`).
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-012
 
 **Fait (branche `lum-012-osis`, partie de `lum-011-parseur` : fusionner #131 puis #132 d'abord)**
