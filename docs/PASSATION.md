@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-015
+
+**Fait (branche `lum-015-integrite`, partie de `lum-020-mots-vides`)**
+- **LUM-015 (#16)**, avancé de J2 à maintenant (il ne dépend que de LUM-012).
+- `data/source/versification_reference.txt` : nombre de versets de chaque chapitre des 66 livres, construit à partir du texte. Les nombres de chapitres sont aussi dans `CodeLivre.chapitres` (`osis_codes.dart`), repris de la section 3.4 f (1 189 au total).
+- Commande `corpus_tools check` (`cd packages/corpus_tools` puis `fvm dart run corpus_tools check`) : livres manquants, nombres anormaux de chapitres ou de versets, lacunes, versets vides, doublons, caractères hors liste. Écrit `build/rapport_integrite.md` et échoue sur toute anomalie non justifiée.
+- `data/source/versification.md` : écarts connus avec d'autres versifications (Joël 3 chapitres, Malachie 4, 3 Jean 15 versets, titres de psaumes, Actes 28:29, 1 Samuel 6:19) et section « Anomalies acceptées » (vide : le texte n'a aucune anomalie).
+- Test `packages/corpus_tools/test/integrity_test.dart`.
+
+**Reste pour fermer LUM-015** : vérifier par échantillonnage, dans le fac-similé de Wikisource, les 10 chapitres listés dans `versification.md` (cocher avec nom et date). C'est une vérification humaine.
+
+**Suite pour Elie224** : LUM-021 (extraction des noms propres).
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-020
 
 **Fait (branche `lum-020-mots-vides`, partie de `lum-013-normalisation` : fusionner #132, #133 et #135 d'abord)**
