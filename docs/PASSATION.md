@@ -10,6 +10,24 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-023
+
+**Fait (branche `lum-023-eligibilite`, partie de `lum-031-preannotation`)**
+- **LUM-023 (#22)** : `packages/corpus_tools/lib/annotation/eligibilite.dart` et commande `corpus_tools eligibilite`.
+  - Un verset n'est pas éligible s'il a moins de 4 mots porteurs de sens (`trop_court`), si plus de la moitié de ses mots porteurs sont des noms propres (`noms_propres`), ou s'il correspond à un motif de généalogie, de liste ou de dénombrement (`genealogie`, `liste`, `denombrement`) : « engendra », âges (« vécut … ans »), « fils de … fils de », « Voici les fils de », « X mourut ; et Y régna à sa place », « … mille … cents », etc.
+  - Chaque verset a un statut et, s'il est exclu, un motif.
+  - `data/regles/derogations_eligibilite.yaml` : dérogations avec commentaire obligatoire. Jean 11:35 (« Jésus pleura. ») est forcé éligible ; 10 versets de généalogies et de listes de 1 Chroniques que les motifs ne voient pas sont forcés non éligibles.
+  - `build/rapport_eligibilite.md` : statistiques livre par livre (en attendant le rapport de build de LUM-016).
+- **Paramètres** : `packages/domain/lib/config/parametres.dart` (`eligMinMots = 4`, `eligMaxNomsPropres = 0,5`) et `docs/parametres.md`, créés ici. **LUM-040 les complète** avec les autres paramètres.
+- **Résultats** : environ 92 % des versets sont éligibles. Les généalogies sont exclues à plus de 90 % : Genèse 5, 10, 11:10-32 (Genèse 11:1-9 est le récit de Babel, qui reste éligible), 36, et 1 Chroniques 1 à 9 (avec les 10 dérogations : 371 versets exclus sur 407 ; les récits de ces chapitres, comme la prière de Jaebets, restent éligibles).
+- Test `packages/corpus_tools/test/eligibilite_test.dart`.
+
+**À faire plus tard** : LUM-029 (relecture des exclusions par échantillon).
+
+**Suite pour Elie224** : LUM-024 (mots masquables).
+
+---
+
 ## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-031a et 031b
 
 **Fait (branche `lum-031-preannotation`, partie de `lum-022-noms-propres-66-livres`)**

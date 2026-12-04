@@ -1,0 +1,42 @@
+# Dérogations aux règles d'éligibilité (LUM-023, ANN-A1).
+#
+# Une entrée force un verset éligible (eligible: true) ou non éligible
+# (eligible: false). Le commentaire est obligatoire : il dit pourquoi la
+# règle se trompe sur ce verset.
+
+# ---------- Forcés éligibles ----------
+- verset: John.11.35
+  eligible: true
+  commentaire: "« Jésus pleura. » Verset très connu ; trop court pour la règle des 4 mots porteurs."
+
+# ---------- Forcés non éligibles : généalogies et listes que les motifs ne voient pas ----------
+- verset: 1Chr.1.43
+  eligible: false
+  commentaire: "Début de la liste des rois d'Édom (suite en 1:44-50)."
+- verset: 1Chr.2.26
+  eligible: false
+  commentaire: "Généalogie de Jerachmeel (une femme, un fils)."
+- verset: 1Chr.2.34
+  eligible: false
+  commentaire: "Généalogie de Schéschan (ses filles, son esclave Jarcha)."
+- verset: 1Chr.2.55
+  eligible: false
+  commentaire: "Liste de familles de scribes (Thireathiens, Schimeathiens, Sucathiens)."
+- verset: 1Chr.3.4
+  eligible: false
+  commentaire: "Fin de la liste des fils de David nés à Hébron, avec la durée du règne."
+- verset: 1Chr.3.9
+  eligible: false
+  commentaire: "Récapitulation de la liste des fils de David."
+- verset: 1Chr.4.27
+  eligible: false
+  commentaire: "Généalogie de Schimeï (nombre de fils et de filles)."
+- verset: 1Chr.7.15
+  eligible: false
+  commentaire: "Généalogie de Makir (femme, sœur, fils)."
+- verset: 1Chr.7.24
+  eligible: false
+  commentaire: "Généalogie d'Éphraïm (une fille et les villes qu'elle bâtit)."
+- verset: 1Chr.8.8
+  eligible: false
+  commentaire: "Généalogie de Schacharaïm (ses femmes et ses enfants)."
