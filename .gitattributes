@@ -16,3 +16,8 @@
 *.zip binary
 *.sqlite binary
 *.wasm binary
+
+# Texte source figé (LUM-010) : octets conservés tels quels,
+# sinon les sommes SHA-256 ne correspondraient plus après un clone.
+data/source/*/usfm/** -text
+data/source/*/SHA256SUMS -text

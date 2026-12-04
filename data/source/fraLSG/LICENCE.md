@@ -15,7 +15,8 @@ Fiche établie pour le ticket **LUM-001**. Elle prouve que le texte utilisé par
 | Archive utilisée | https://eBible.org/Scriptures/fraLSG_usfm.zip (format USFM) |
 | Date des fichiers indiquée par eBible.org | 30 octobre 2026 (« Last updated 2026-10-30 ») |
 | Date de consultation | 4 décembre 2026 |
-| Somme de contrôle SHA-256 de l'archive | À renseigner par **LUM-010** au moment du téléchargement (fichier `SHA256SUMS`) |
+| Somme de contrôle SHA-256 de l'archive | `64c4fe2a84d92f958deb0d1add4247d126a21c8a51e5b3058338f661a42d4900` (`fraLSG_usfm.zip`, 3 474 538 octets, téléchargée le 4 décembre 2026 par LUM-010) |
+| Copie figée dans le dépôt | `data/source/fraLSG/usfm/` : 70 fichiers (66 livres `.usfm` et 4 annexes d'eBible.org : `copr.htm`, `keys.asc`, `signature.txt.asc`, `latin.css`). Sommes SHA-256 de chaque fichier dans `data/source/fraLSG/SHA256SUMS` |
 
 ## Ce qu'il faut afficher dans l'application (pour LUM-102)
 
@@ -31,3 +32,9 @@ Aucune mention n'est exigée. Par transparence, l'écran « À propos » affiche
 ## Preuves
 
 Le relevé des deux pages, daté, est dans `docs/preuves/fraLSG.md`, avec leurs captures d'écran du 4 décembre 2026 : `docs/preuves/fraLSG-details.png` et `docs/preuves/fraLSG-copyright.png`.
+
+## Vérifier ou remplacer la copie figée (LUM-010)
+
+- **Vérifier** : `dart test packages/corpus_tools` (test `source_integrity_test.dart`), ou, depuis `data/source/fraLSG/` : `sha256sum -c SHA256SUMS`.
+- **Remplacer** (uniquement par un ticket dédié) : télécharger l'archive ci-dessus dans `data/source/fraLSG/fraLSG_usfm.zip` (ignorée par Git), la décompresser dans `usfm/` à la place de l'ancien contenu, régénérer `SHA256SUMS` avec `find usfm -type f | LC_ALL=C sort | xargs sha256sum > SHA256SUMS`, puis mettre à jour ce tableau (date d'eBible.org, empreinte de l'archive).
+- Les fichiers de `usfm/` sont gardés octet pour octet (`-text` dans `.gitattributes`) : ne pas les ouvrir et les réenregistrer avec un éditeur.
