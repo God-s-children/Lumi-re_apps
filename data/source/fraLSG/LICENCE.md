@@ -30,4 +30,4 @@ Aucune mention n'est exigée. Par transparence, l'écran « À propos » affiche
 
 ## Preuves
 
-Le relevé des deux pages, daté, est dans `docs/preuves/fraLSG.md`. Les captures d'écran des deux pages sont à y ajouter (`docs/preuves/fraLSG-details.png` et `docs/preuves/fraLSG-copyright.png`).
+Le relevé des deux pages, daté, est dans `docs/preuves/fraLSG.md`, avec leurs captures d'écran du 4 décembre 2026 : `docs/preuves/fraLSG-details.png` et `docs/preuves/fraLSG-copyright.png`.

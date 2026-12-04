@@ -18,7 +18,9 @@ Relevé fait le **4 décembre 2026** pour LUM-001.
 - Fichiers générés le 30 octobre 2026 à partir de sources du même jour.
 - Aucune condition d'attribution, de marque ou de modification.
 
-## Captures d'écran à ajouter
+## Captures d'écran
 
-- [ ] `fraLSG-details.png` : la page de présentation, adresse visible.
-- [ ] `fraLSG-copyright.png` : la page de copyright, adresse visible.
+Prises le 4 décembre 2026 par Elie224.
+
+- [x] [`fraLSG-details.png`](fraLSG-details.png) : la page de présentation, adresse visible. On y voit le titre, l'identifiant `fraLSG`, la mention « public domain » et le lien USFM `fraLSG_usfm.zip`.
+- [x] [`fraLSG-copyright.png`](fraLSG-copyright.png) : la page de copyright, adresse visible. On y voit « Cette Bible est dans le domaine public. Il n'est pas protégé par copyright », la date 2026-10-30 et la génération des fichiers le 30 octobre 2026.
