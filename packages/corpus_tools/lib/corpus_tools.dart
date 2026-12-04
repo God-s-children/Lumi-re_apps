@@ -40,7 +40,8 @@ Commandes :
            propose une entité pour chaque mention de nom propre du livre
            (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/
            mentions.yaml et build/a_verifier_<Livre>.csv (LUM-031)
-
-Commandes prévues :
-  build    construit build/corpus.sqlite et build/manifest.json (LUM-016)
+  build [--check]
+           construit build/corpus.sqlite et build/manifest.json avec les
+           livres de data/livres.yaml ; --check construit deux fois et
+           vérifie que le résultat est identique et sous 25 Mo (LUM-016)
 ''';

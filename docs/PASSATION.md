@@ -10,6 +10,28 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-016 (sans data/livres.yaml)
+
+**Fait (branche `lum-016-corpus`, partie de `lum-028-echantillon`)**
+- **LUM-016** : `fvm dart run corpus_tools build [--check]` écrit `build/corpus.sqlite` et `build/manifest.json`.
+  - `lib/corpus/schema.dart` : le schéma de la section 3.4 d, recopié tel quel.
+  - `lib/corpus/livres.dart` : lecture de `data/livres.yaml` au format du ticket LUM-014 (id, nom_court, nom_long, forme_nominale, forme_genitive, testament, categorie, rang). Le corpus ne contient que les livres de ce fichier : Marc seul suffit en J1.
+  - `lib/corpus/construction.dart` : insertions dans l'ordre canonique, aucune date, `VACUUM` ; contrôle des clés étrangères ; manifeste (version, SHA-256, taille, livres, versets, éligibles, version de l'allocation).
+  - `lib/annotation/palier_a.dart` : la chaîne LUM-023 à LUM-027 en un seul endroit, utilisée par `build` et par les commandes `eligibilite`, `notoriete`, `difficulte` et `allocation`.
+  - `data/VERSION` : `0.1.0`.
+  - `maskable_json` au format compact `[{d, f, c, s}]` (début, fin incluse, catégorie, score au centième) : la forme se déduit du texte. Sans cela, le fichier aurait dépassé 25 Mo. Section 3.4 d mise à jour.
+  - CI : étape `build --check` et publication de `corpus.sqlite` en artefact, dès que `data/livres.yaml` existe.
+- Tests `build_reproducible_test.dart` et `build_content_test.dart`, avec des métadonnées provisoires des 66 livres (`test/support/livres_provisoires.dart`, pour les tests seulement).
+- Nouvelle dépendance : `sqlite3` (SQLite fourni par le paquet) ; `crypto` passe en dépendance normale.
+
+**Reste** :
+- `data/livres.yaml` (LUM-014, Djo145) : dès qu'il existe, `build` produit le vrai corpus.
+- Palier B : les tables existent mais restent vides tant qu'aucun livre n'est `termine` (Marc est `en_cours`, LUM-033). L'import des entités, mentions, locuteurs, événements et péricopes viendra avec ces relectures.
+
+**Suite pour Elie224** : LUM-040 avec Djo145 (contrat du domaine), qui débloque LUM-041 et LUM-042.
+
+---
+
 ## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-028
 
 **Fait (branche `lum-028-echantillon`, partie de `lum-027-allocation`)**

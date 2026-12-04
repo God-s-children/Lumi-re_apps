@@ -20,7 +20,7 @@ Toutes se lancent depuis ce dossier ; elles trouvent seules la racine du dépôt
 | `fvm dart run corpus_tools allocation` | LUM-027 | Répartit les versets éligibles de chaque livre en 1 à 10 niveaux (tri par difficulté, tranches égales à un près) et donne la ligne de grille de chaque niveau ; résumé dans `build/rapport_allocation.md`. L'écriture dans `corpus.sqlite` se fera avec LUM-016. |
 | `fvm dart run corpus_tools sample --livre Mark --n 50 --graine 1` | LUM-028 | Tire un échantillon reproductible (même graine, même échantillon) et écrit `docs/relectures/Mark.csv` (UTF-8 avec BOM, séparateur `;`) : id, texte, éligible, motif, mots masquables, puis « ok ? » et « commentaire » à remplir. Refuse d'écraser un fichier existant sans `--forcer`. |
 | `fvm dart run corpus_tools preannoter Mark` | LUM-031 | Propose une entité pour chaque mention de nom propre ; écrit `data/annotations/Mark/mentions.yaml` et `build/a_verifier_Mark.csv`. Règles : `data/regles/regles_preannotation.yaml`. |
-| `fvm dart run corpus_tools build` | LUM-016 | Prévu : construit `build/corpus.sqlite` et `build/manifest.json`. |
+| `fvm dart run corpus_tools build [--check]` | LUM-016 | Construit `build/corpus.sqlite` (schéma de la section 3.4 d) et `build/manifest.json`, avec les livres de `data/livres.yaml` (LUM-014) et la version de `data/VERSION`. Build reproductible. `--check` construit une seconde fois et échoue si le SHA-256 change, si le fichier dépasse 25 Mo ou si une clé étrangère est violée. |
 
 ## Bibliothèque
 
@@ -32,6 +32,7 @@ Toutes se lancent depuis ce dossier ; elles trouvent seules la racine du dépôt
 | `lib/text/` | LUM-013 | `VersetCorpus` : texte NFC et texte normalisé |
 | `lib/lexiques/` | LUM-020, LUM-022 | Lecture des lexiques |
 | `lib/integrity/` | LUM-015 | Contrôle d'intégrité |
+| `lib/corpus/` | LUM-016 | Schéma de `corpus.sqlite`, lecture de `data/livres.yaml`, construction du corpus et du manifeste |
 | `lib/annotation/` | LUM-021, LUM-023, LUM-024, LUM-025, LUM-026, LUM-027, LUM-028, LUM-030, LUM-031 | Noms propres candidats, éligibilité, mots masquables, notoriété, difficulté, allocation par niveau, échantillons de relecture, contrôle des annotations, pré-annotation |
 
 Voir `docs/Lumiere-Tickets.md`, section 3, et les tickets LUM-010 à LUM-039.
