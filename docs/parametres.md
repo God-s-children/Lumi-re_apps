@@ -6,3 +6,6 @@ Toutes les valeurs réglables de Lumière sont regroupées dans `packages/domain
 | --- | --- | --- | --- | --- | --- |
 | `ELIG_MIN_MOTS` | `eligMinMots` | 4 | ANN-A1 | LUM-023 | Un verset qui a moins de mots porteurs de sens (ni mots vides, ni négations) n'est pas éligible. |
 | `ELIG_MAX_NOMS_PROPRES` | `eligMaxNomsPropres` | 0,5 | ANN-A1 | LUM-023 | Un verset dont plus de la moitié des mots porteurs sont des noms propres n'est pas éligible (listes, généalogies). |
+| `DIFF_POIDS_NOTORIETE` | `diffPoidsNotoriete` | 0,6 | ANN-A5 | LUM-026 | Poids de (1 − notoriété) dans la difficulté : un verset connu est plus facile. |
+| `DIFF_POIDS_LONGUEUR` | `diffPoidsLongueur` | 0,25 | ANN-A5 | LUM-026 | Poids de la longueur (centile du nombre de mots porteurs dans le livre). |
+| `DIFF_POIDS_NOMS` | `diffPoidsNoms` | 0,15 | ANN-A5 | LUM-026 | Poids de la densité de noms propres. Les trois poids doivent faire 1 : la difficulté reste entre 0 et 1 (vérifié à l'exécution et par `difficulte_test.dart`). |

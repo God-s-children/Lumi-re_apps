@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:corpus_tools/annotation/annotations.dart';
+import 'package:corpus_tools/annotation/difficulte.dart';
 import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
@@ -37,6 +38,8 @@ void main(List<String> arguments) {
       _eligibilite();
     case 'notoriete':
       _notoriete();
+    case 'difficulte':
+      _difficulte();
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -384,14 +387,15 @@ Map<String, StatutEligibilite> _statutsEligibilite(String data) {
   );
 }
 
-/// `notoriete` : notoriété de chaque verset éligible (références croisées
-/// d'OpenBible.info, centile par livre, surcharges) ; les cinq versets les
-/// plus cités de chaque livre dans `build/rapport_notoriete.md` (LUM-025).
-void _notoriete() {
-  final racine = trouverRacine(Directory.current);
-  final data = p.join(racine.path, 'data');
+/// Notoriété de chaque verset éligible (LUM-025) : références croisées
+/// d'OpenBible.info, centile par livre, surcharges. Signale sur la sortie
+/// d'erreur, et par le code de sortie, une cible sans verset Segond ou une
+/// surcharge sur un verset non éligible.
+({Map<String, double> scores, NotorieteBrute brute}) _calculNotoriete(
+  String data,
+  Map<String, StatutEligibilite> statuts,
+) {
   final openbible = p.join(data, 'source', 'openbible');
-  final statuts = _statutsEligibilite(data);
   final brute = notorieteBrute(
     lireReferencesCroisees(
       File(p.join(openbible, 'cross_references.txt')).readAsLinesSync(),
@@ -409,6 +413,22 @@ void _notoriete() {
     scores,
     lireSurcharges(File(p.join(data, 'regles', 'notoriete_surcharges.yaml'))),
   );
+  if (brute.ignorees.isNotEmpty || inconnus.isNotEmpty) {
+    stderr.writeln(
+      'Cibles sans verset Segond : ${brute.ignorees.length} ; '
+      'surcharges sur des versets non éligibles : ${inconnus.join(', ')}',
+    );
+    exitCode = 1;
+  }
+  return (scores: scores, brute: brute);
+}
+
+/// `notoriete` : notoriété de chaque verset éligible ; les cinq versets les
+/// plus cités de chaque livre dans `build/rapport_notoriete.md` (LUM-025).
+void _notoriete() {
+  final racine = trouverRacine(Directory.current);
+  final data = p.join(racine.path, 'data');
+  final (:scores, :brute) = _calculNotoriete(data, _statutsEligibilite(data));
   final rapport = File(p.join(racine.path, 'build', 'rapport_notoriete.md'))
     ..createSync(recursive: true)
     ..writeAsStringSync(
@@ -419,11 +439,23 @@ void _notoriete() {
   stdout
     ..writeln('${scores.length} versets éligibles notés.')
     ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
-  if (brute.ignorees.isNotEmpty || inconnus.isNotEmpty) {
-    stderr.writeln(
-      'Cibles sans verset Segond : ${brute.ignorees.length} ; '
-      'surcharges sur des versets non éligibles : ${inconnus.join(', ')}',
+}
+
+/// `difficulte` : difficulté de chaque verset éligible ; minimum, médiane,
+/// maximum et versets les plus faciles de chaque livre dans
+/// `build/rapport_difficulte.md` (LUM-026).
+void _difficulte() {
+  final racine = trouverRacine(Directory.current);
+  final data = p.join(racine.path, 'data');
+  final statuts = _statutsEligibilite(data);
+  final (:scores, brute: _) = _calculNotoriete(data, statuts);
+  final difficulte = difficultes(scores, statuts);
+  final rapport = File(p.join(racine.path, 'build', 'rapport_difficulte.md'))
+    ..createSync(recursive: true)
+    ..writeAsStringSync(
+      rapportDifficulte(difficulte, [for (final l in codesLivres) l.osis]),
     );
-    exitCode = 1;
-  }
+  stdout
+    ..writeln('${difficulte.length} versets éligibles notés.')
+    ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
 }
