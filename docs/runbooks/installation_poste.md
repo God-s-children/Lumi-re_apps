@@ -1,0 +1,77 @@
+# Installer un poste de développement
+
+Procédure du ticket **LUM-007**. Elle doit donner **exactement la même version de Flutter** sur les deux postes et dans l'intégration continue. Cette version est figée dans le fichier `.fvmrc` à la racine du dépôt (créé par LUM-004).
+
+Temps estimé : 1 à 2 heures, surtout pour Android Studio.
+
+## 1. Outils de base
+
+| Outil | Windows | macOS / Linux |
+| --- | --- | --- |
+| Git | `winget install Git.Git` | déjà présent, ou `brew install git` / `apt install git` |
+| Google Chrome | `winget install Google.Chrome` | site de Google |
+| VS Code | `winget install Microsoft.VisualStudioCode` | site de Microsoft |
+| SQLite en ligne de commande | `winget install SQLite.SQLite` | `brew install sqlite` / `apt install sqlite3` |
+| DB Browser for SQLite (facultatif) | `winget install DBBrowserForSQLite.DBBrowserForSQLite` | site du projet |
+
+Dans VS Code, installer les extensions **Dart** et **Flutter** (éditeur Dart-Code).
+
+## 2. Android Studio et le SDK Android
+
+1. Installer Android Studio (`winget install Google.AndroidStudio` sur Windows).
+2. Au premier lancement, laisser l'assistant installer le **SDK Android**, les **Platform Tools** et un **émulateur**.
+3. Dans *SDK Manager → SDK Tools*, cocher **Android SDK Command-line Tools**.
+4. Dans *Device Manager*, créer un émulateur récent (par exemple un Pixel avec la dernière version stable d'Android).
+5. Le JDK fourni avec Android Studio suffit : ne pas en installer un autre, sauf si `flutter doctor` le demande.
+
+## 3. Flutter, via FVM
+
+FVM (*Flutter Version Management*) installe la version de Flutter fixée par le projet.
+
+```bash
+# Windows (PowerShell) : installer Dart, puis FVM
+winget install Dart.Dart-SDK
+dart pub global activate fvm
+# macOS / Linux
+brew tap leoafarias/fvm && brew install fvm
+```
+
+Ajouter ensuite le dossier des exécutables globaux de Dart au `PATH` si FVM le demande (sous Windows : `%LOCALAPPDATA%\Pub\Cache\bin`).
+
+Puis, à la racine du dépôt cloné :
+
+```bash
+fvm install            # installe la version écrite dans .fvmrc
+fvm flutter --version  # doit afficher la même version sur les deux postes
+fvm flutter config --enable-web
+fvm flutter doctor --android-licenses   # accepter les licences Android
+fvm flutter doctor -v
+```
+
+Dans VS Code, le dossier `.fvm/` est détecté automatiquement. Sinon, régler `dart.flutterSdkPath` sur `.fvm/flutter_sdk`.
+
+**Règle** : on utilise toujours `fvm flutter …` et `fvm dart …`, jamais un Flutter installé ailleurs sur le poste.
+
+## 4. Récupérer le projet
+
+```bash
+git clone https://github.com/God-s-children/Lumi-re_apps.git
+cd Lumi-re_apps
+fvm install
+fvm flutter pub get
+```
+
+Tant que LUM-004 n'a pas créé `.fvmrc` et les paquets, seules les étapes 1 à 3 et `git clone` sont possibles.
+
+## 5. Vérifier
+
+- [ ] `fvm flutter doctor -v` ne signale aucune erreur (une alerte sur Visual Studio, Xcode ou Linux toolchain peut être ignorée : ces cibles ne sont pas utilisées).
+- [ ] `fvm flutter --version` affiche la même version sur les deux postes.
+- [ ] `fvm flutter run -d chrome` lance l'application dans Chrome (une fois LUM-090 terminé).
+- [ ] `fvm flutter run` lance l'application sur l'émulateur Android (une fois LUM-090 terminé).
+
+Joindre la sortie de `fvm flutter doctor -v` de chaque poste au ticket LUM-007 (#9).
+
+## 6. Pour le jalon J5 seulement
+
+Installer **Docker Desktop** (Windows, macOS) ou **Docker Engine** (Linux) pour lancer PostgreSQL et l'API en local (LUM-142). Rien d'autre n'est nécessaire avant J5.

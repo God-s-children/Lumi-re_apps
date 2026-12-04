@@ -14,13 +14,15 @@
 
 1. Lire le ticket **[LUM-000](../../issues/1)** : le but, l'organisation et la façon de réaliser un ticket.
 2. Lire les sections 0 à 7 de **[docs/Lumiere-Tickets.md](docs/Lumiere-Tickets.md)** : architecture, données, règles du jeu, déploiement, tests.
-3. Ouvrir sa vue du projet filtrée sur « Assignee = moi », puis prendre le premier ticket « Ready ».
+3. Lire la dernière entrée de **[docs/PASSATION.md](docs/PASSATION.md)** : ce qui vient d'être fait et ce qui t'attend.
+4. Ouvrir sa vue du projet filtrée sur « Assignee = moi », puis prendre le premier ticket « Ready ».
 
 | Document | Contenu |
 | --- | --- |
 | [docs/Lumiere-Tickets.md](docs/Lumiere-Tickets.md) | L'architecture technique, la structure de la Bible, les règles par niveau, le déploiement et les 110 tickets détaillés. **Il fait foi.** |
 | [docs/Feuille-de-route-v2.md](docs/Feuille-de-route-v2.md) | Les exigences (`CORP-…`, `GEN-…`, `VAL-…`, `PROG-…`…), les décisions D1 à D22 et les paramètres. |
-| `docs/decisions/` | Une fiche par décision prise (créées par LUM-002). |
+| [docs/PASSATION.md](docs/PASSATION.md) | **Où en est le projet et qui reprend quoi.** À lire en premier à chaque reprise, à mettre à jour à la fin de chaque session. |
+| [docs/decisions/](docs/decisions/) | Une fiche par décision prise (LUM-002) et par question tranchée (LUM-003). |
 | `docs/runbooks/` | Les procédures : installation d'un poste, publication, maintenance, serveur. |
 
 ---
@@ -67,7 +69,7 @@ Le cœur du jeu repose sur **cinq algorithmes écrits par l'équipe**, sans IA n
 
 ## Installer son poste
 
-Le détail sera dans `docs/runbooks/installation_poste.md` (ticket LUM-007). En résumé :
+Le détail est dans [docs/runbooks/installation_poste.md](docs/runbooks/installation_poste.md) (ticket LUM-007). En résumé :
 
 - Git, [FVM](https://fvm.app/) (la version de Flutter est figée dans `.fvmrc`), Android Studio avec un émulateur, Google Chrome ;
 - puis, à la racine du dépôt :
