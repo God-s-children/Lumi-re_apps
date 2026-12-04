@@ -14,3 +14,5 @@ build/
 *.jks
 *.keystore
 key.properties
+# Archive téléchargée (LUM-010) : seul son contenu décompressé est versionné
+data/source/*/*.zip
