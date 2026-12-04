@@ -71,6 +71,32 @@ void main() {
       expect(b.votes, {'John.1.2': 4, 'John.1.3': 5, 'John.2.1': 4});
     });
 
+    test('une plage qui change de livre', () {
+      final b = notorieteBrute(
+        lireReferencesCroisees([
+          'Gen.1.1\tLev.27.33-Num.1.2\t3',
+          'Gen.1.2\tLev.27.34\t1',
+        ]),
+        versetsSegond: {'Lev.27.33', 'Lev.27.34', 'Num.1.1', 'Num.1.2'},
+      );
+      expect(b.votes, {
+        'Lev.27.33': 3,
+        'Lev.27.34': 4,
+        'Num.1.1': 3,
+        'Num.1.2': 3,
+      });
+    });
+
+    test('refuse une plage à l’envers', () {
+      expect(
+        () => notorieteBrute(
+          lireReferencesCroisees(['Gen.1.1\tNum.1.1-Lev.27.34\t3']),
+          versetsSegond: const {},
+        ).votes,
+        throwsFormatException,
+      );
+    });
+
     test('ignore les votes nuls ou négatifs', () {
       final b = notorieteBrute(
         lireReferencesCroisees([

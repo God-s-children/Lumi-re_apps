@@ -2,7 +2,8 @@
 ///
 /// La notoriété brute d'un verset est la somme des votes positifs des
 /// références croisées d'OpenBible.info qui pointent vers lui. Une référence
-/// vers une plage (« Matt.6.9-Matt.6.13 ») compte pour chacun de ses versets.
+/// vers une plage (« Matt.6.9-Matt.6.13 ») compte pour chacun de ses versets,
+/// même quand elle change de chapitre ou de livre.
 /// Les identifiants d'OpenBible.info suivent la versification de la KJV :
 /// `data/source/openbible/correspondance_kjv.tsv` les ramène à la Segond.
 ///
@@ -15,6 +16,7 @@ library;
 import 'dart:io';
 import 'dart:math' as math;
 
+import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:yaml/yaml.dart';
 
 /// Texte d'attribution exigé par la licence CC-BY d'OpenBible.info, à
@@ -136,21 +138,38 @@ Iterable<String> _developper(String cible, Map<String, int> tailleKjv) sync* {
     yield cible;
     return;
   }
-  final (livre, c1, v1) = _decouper(bornes[0]);
+  final (livre1, c1, v1) = _decouper(bornes[0]);
   final (livre2, c2, v2) = _decouper(bornes[1]);
-  if (livre != livre2 || c2 < c1 || (c2 == c1 && v2 < v1)) {
+  final rang1 = livreDepuisOsis(livre1).rang;
+  final rang2 = livreDepuisOsis(livre2).rang;
+  if (rang2 < rang1 || (rang2 == rang1 && (c2 < c1 || (c2 == c1 && v2 < v1)))) {
     throw FormatException('Plage invalide : $cible');
   }
-  var (c, v) = (c1, v1);
-  while (c < c2 || (c == c2 && v <= v2)) {
-    yield '$livre.$c.$v';
-    v++;
-    if (c < c2 && v > (tailleKjv['$livre.$c'] ?? 0)) {
-      c++;
-      v = 1;
+  // Une plage peut changer de livre (« Lev.27.34-Num.1.1 ») : on parcourt
+  // les livres dans l'ordre du canon.
+  for (final livre in codesLivres.where(
+    (l) => l.rang >= rang1 && l.rang <= rang2,
+  )) {
+    final premier = livre.rang == rang1;
+    final dernier = livre.rang == rang2;
+    final cFin = dernier ? c2 : livre.chapitres;
+    var c = premier ? c1 : 1;
+    var v = premier ? v1 : 1;
+    while (c < cFin ||
+        (c == cFin && v <= (dernier ? v2 : _fin(tailleKjv, livre.osis, c)))) {
+      yield '${livre.osis}.$c.$v';
+      v++;
+      if (c < cFin && v > _fin(tailleKjv, livre.osis, c)) {
+        c++;
+        v = 1;
+      }
     }
   }
 }
+
+/// Dernier verset KJV du chapitre, d'après les références elles-mêmes.
+int _fin(Map<String, int> tailleKjv, String livre, int chapitre) =>
+    tailleKjv['$livre.$chapitre'] ?? 0;
 
 /// Rang centile de chaque verset de [eligibles] au sein de son livre, entre
 /// 0 (le moins cité) et 1 (le plus cité). Les ex aequo reçoivent le rang
