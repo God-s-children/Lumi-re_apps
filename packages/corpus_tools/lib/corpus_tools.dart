@@ -49,7 +49,8 @@ Commandes :
            propose un découpage en péricopes (chapitres, titres de section,
            transitions, paragraphes) : écrit data/annotations/<Livre>/
            pericopes.yaml (LUM-032)
-
-Commandes prévues :
-  build    construit build/corpus.sqlite et build/manifest.json (LUM-016)
+  build [--check]
+           construit build/corpus.sqlite et build/manifest.json avec les
+           livres de data/livres.yaml ; --check construit deux fois et
+           vérifie que le résultat est identique et sous 25 Mo (LUM-016)
 ''';

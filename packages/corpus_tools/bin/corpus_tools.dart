@@ -8,11 +8,14 @@ import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/masquables.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/annotation/preannotation.dart';
 import 'package:corpus_tools/annotation/preannotation_locuteurs.dart';
 import 'package:corpus_tools/annotation/preannotation_pericopes.dart';
 import 'package:corpus_tools/annotation/structure_usfm.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
+import 'package:corpus_tools/corpus/construction.dart';
+import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus_tools.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
@@ -47,6 +50,8 @@ void main(List<String> arguments) {
       _allocation();
     case 'sample':
       _sample(arguments.sublist(1));
+    case 'build':
+      _build(arguments.sublist(1));
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -359,7 +364,20 @@ void _preannoterPericopes(String livre) {
 /// dans `build/rapport_eligibilite.md` (LUM-023).
 void _eligibilite() {
   final racine = trouverRacine(Directory.current);
-  final statuts = _statutsEligibilite(p.join(racine.path, 'data'));
+  final data = p.join(racine.path, 'data');
+  final versets = lireVersetsCorpus(data);
+  final lexiques = LexiquesPalierA.lire(data);
+  final statuts =
+      ReglesEligibilite(
+        motsVides: lexiques.motsVides,
+        negations: lexiques.negations,
+        nomsPropres: lexiques.formesNomsPropres,
+      ).evaluerTout(
+        [for (final v in versets) (v.id, v.texte)],
+        derogations: lireDerogations(
+          File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
+        ),
+      );
   final rapport = File(p.join(racine.path, 'build', 'rapport_eligibilite.md'))
     ..createSync(recursive: true)
     ..writeAsStringSync(
@@ -371,81 +389,44 @@ void _eligibilite() {
     ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
 }
 
-/// Statut d'éligibilité de chaque verset de la Segond (LUM-023).
-Map<String, StatutEligibilite> _statutsEligibilite(String data) {
-  final regles = ReglesEligibilite(
-    motsVides: lireLexique(File(p.join(data, 'lexiques', 'mots_vides.txt'))),
-    negations: lireLexique(File(p.join(data, 'lexiques', 'negations.txt'))),
-    nomsPropres: LexiqueNomsPropres.lire(
-      File(p.join(data, 'lexiques', 'noms_propres.yaml')),
-    ).formes.toSet(),
-  );
-  final versets = <(String, String)>[
-    for (final f in Directory(
-      p.join(data, 'source', 'fraLSG', 'usfm'),
-    ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
-      for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
-  ];
-  return regles.evaluerTout(
-    versets,
-    derogations: lireDerogations(
-      File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-    ),
-  );
-}
-
-/// Notoriété de chaque verset éligible (LUM-025) : références croisées
-/// d'OpenBible.info, centile par livre, surcharges. Signale sur la sortie
-/// d'erreur, et par le code de sortie, une cible sans verset Segond ou une
-/// surcharge sur un verset non éligible.
-({Map<String, double> scores, NotorieteBrute brute}) _calculNotoriete(
-  String data,
-  Map<String, StatutEligibilite> statuts,
-) {
-  final openbible = p.join(data, 'source', 'openbible');
-  final brute = notorieteBrute(
-    lireReferencesCroisees(
-      File(p.join(openbible, 'cross_references.txt')).readAsLinesSync(),
-    ),
-    versetsSegond: statuts.keys.toSet(),
-    correspondance: lireCorrespondance(
-      File(p.join(openbible, 'correspondance_kjv.tsv')),
-    ),
-  );
-  final scores = notorieteParLivre(brute.votes, [
-    for (final MapEntry(:key, :value) in statuts.entries)
-      if (value.eligible) key,
-  ]);
-  final inconnus = appliquerSurcharges(
-    scores,
-    lireSurcharges(File(p.join(data, 'regles', 'notoriete_surcharges.yaml'))),
-  );
-  if (brute.ignorees.isNotEmpty || inconnus.isNotEmpty) {
+/// Calcule le palier A et signale sur la sortie d'erreur, et par le code de
+/// sortie, une cible OpenBible.info sans verset Segond ou une surcharge de
+/// notoriété sur un verset non éligible.
+PalierA _palierA(String data) {
+  final palier = PalierA.calculer(data);
+  if (palier.brute.ignorees.isNotEmpty ||
+      palier.surchargesInconnues.isNotEmpty) {
     stderr.writeln(
-      'Cibles sans verset Segond : ${brute.ignorees.length} ; '
-      'surcharges sur des versets non éligibles : ${inconnus.join(', ')}',
+      'Cibles sans verset Segond : ${palier.brute.ignorees.length} ; '
+      'surcharges sur des versets non éligibles : '
+      '${palier.surchargesInconnues.join(', ')}',
     );
     exitCode = 1;
   }
-  return (scores: scores, brute: brute);
+  return palier;
+}
+
+/// Écrit [contenu] dans `build/<nom>` et affiche son chemin.
+void _rapport(Directory racine, String nom, String contenu) {
+  final fichier = File(p.join(racine.path, 'build', nom))
+    ..createSync(recursive: true)
+    ..writeAsStringSync(contenu);
+  stdout.writeln('Rapport : ${p.relative(fichier.path, from: racine.path)}');
 }
 
 /// `notoriete` : notoriété de chaque verset éligible ; les cinq versets les
 /// plus cités de chaque livre dans `build/rapport_notoriete.md` (LUM-025).
 void _notoriete() {
   final racine = trouverRacine(Directory.current);
-  final data = p.join(racine.path, 'data');
-  final (:scores, :brute) = _calculNotoriete(data, _statutsEligibilite(data));
-  final rapport = File(p.join(racine.path, 'build', 'rapport_notoriete.md'))
-    ..createSync(recursive: true)
-    ..writeAsStringSync(
-      rapportNotoriete(scores, brute.votes, [
-        for (final l in codesLivres) l.osis,
-      ], ignorees: brute.ignorees),
-    );
-  stdout
-    ..writeln('${scores.length} versets éligibles notés.')
-    ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
+  final palier = _palierA(p.join(racine.path, 'data'));
+  stdout.writeln('${palier.notoriete.length} versets éligibles notés.');
+  _rapport(
+    racine,
+    'rapport_notoriete.md',
+    rapportNotoriete(palier.notoriete, palier.brute.votes, [
+      for (final l in codesLivres) l.osis,
+    ], ignorees: palier.brute.ignorees),
+  );
 }
 
 /// `difficulte` : difficulté de chaque verset éligible ; minimum, médiane,
@@ -453,40 +434,93 @@ void _notoriete() {
 /// `build/rapport_difficulte.md` (LUM-026).
 void _difficulte() {
   final racine = trouverRacine(Directory.current);
-  final data = p.join(racine.path, 'data');
-  final statuts = _statutsEligibilite(data);
-  final (:scores, brute: _) = _calculNotoriete(data, statuts);
-  final difficulte = difficultes(scores, statuts);
-  final rapport = File(p.join(racine.path, 'build', 'rapport_difficulte.md'))
-    ..createSync(recursive: true)
-    ..writeAsStringSync(
-      rapportDifficulte(difficulte, [for (final l in codesLivres) l.osis]),
-    );
-  stdout
-    ..writeln('${difficulte.length} versets éligibles notés.')
-    ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
+  final palier = _palierA(p.join(racine.path, 'data'));
+  stdout.writeln('${palier.difficulte.length} versets éligibles notés.');
+  _rapport(
+    racine,
+    'rapport_difficulte.md',
+    rapportDifficulte(palier.difficulte, [for (final l in codesLivres) l.osis]),
+  );
 }
 
 /// `allocation` : niveaux de chaque livre, lignes de grille et tailles des
 /// tranches dans `build/rapport_allocation.md` (LUM-027).
 void _allocation() {
   final racine = trouverRacine(Directory.current);
+  final palier = _palierA(p.join(racine.path, 'data'));
+  final niveaux = palier.allocation.values.fold<int>(0, (s, n) => s + n.length);
+  stdout.writeln(
+    '${niveauParVerset(palier.allocation).length} versets alloués, '
+    '$niveaux niveaux dans ${palier.allocation.length} livres.',
+  );
+  _rapport(
+    racine,
+    'rapport_allocation.md',
+    rapportAllocation(palier.allocation, [for (final l in codesLivres) l.osis]),
+  );
+}
+
+/// `build [--check]` : construit `build/corpus.sqlite` et
+/// `build/manifest.json` (LUM-016). Avec `--check`, construit une seconde
+/// fois et échoue si les deux fichiers diffèrent, si la taille dépasse
+/// 25 Mo ou si une clé étrangère est violée.
+void _build(List<String> options) {
+  final verifier = options.contains('--check');
+  if (options.any((o) => o != '--check')) {
+    stderr.writeln('Usage : build [--check]');
+    exitCode = 64;
+    return;
+  }
+  final racine = trouverRacine(Directory.current);
   final data = p.join(racine.path, 'data');
-  final statuts = _statutsEligibilite(data);
-  final (:scores, brute: _) = _calculNotoriete(data, statuts);
-  final allocation = allouerTout(difficultes(scores, statuts));
-  final rapport = File(p.join(racine.path, 'build', 'rapport_allocation.md'))
-    ..createSync(recursive: true)
-    ..writeAsStringSync(
-      rapportAllocation(allocation, [for (final l in codesLivres) l.osis]),
+  final fichierLivres = File(p.join(data, 'livres.yaml'));
+  if (!fichierLivres.existsSync()) {
+    stderr.writeln(
+      'data/livres.yaml est absent : il est produit par LUM-014 '
+      '(métadonnées des livres). Le corpus ne peut pas être construit sans.',
     );
-  final niveaux = allocation.values.fold<int>(0, (s, n) => s + n.length);
+    exitCode = 1;
+    return;
+  }
+  final livres = lireLivres(fichierLivres);
+  final palier = _palierA(data);
+  final version = lireVersionCorpus(data);
+  final empreinte = empreinteSources(data);
+  Manifeste construire(String nom) => construireCorpus(
+    palier: palier,
+    livres: livres,
+    versionCorpus: version,
+    empreinte: empreinte,
+    sortie: File(p.join(racine.path, 'build', nom)),
+  );
+
+  final manifeste = construire('corpus.sqlite');
+  File(p.join(racine.path, 'build', 'manifest.json'))
+      .writeAsStringSync(manifeste.enJson());
   stdout
     ..writeln(
-      '${niveauParVerset(allocation).length} versets alloués, '
-      '$niveaux niveaux dans ${allocation.length} livres.',
+      'Corpus ${manifeste.versionCorpus} : ${manifeste.livres} livres, '
+      '${manifeste.versets} versets, ${manifeste.eligibles} éligibles, '
+      '${(manifeste.taille / 1024 / 1024).toStringAsFixed(1)} Mo.',
     )
-    ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
+    ..writeln('SHA-256 : ${manifeste.sha256}')
+    ..writeln('build/corpus.sqlite et build/manifest.json écrits.');
+  if (manifeste.taille > tailleMaxCorpus) {
+    stderr.writeln('Le corpus dépasse 25 Mo.');
+    exitCode = 1;
+  }
+  if (verifier) {
+    final second = construire('corpus.check.sqlite');
+    File(p.join(racine.path, 'build', 'corpus.check.sqlite')).deleteSync();
+    if (second.sha256 != manifeste.sha256) {
+      stderr.writeln(
+        'Build non reproductible : ${manifeste.sha256} puis ${second.sha256}.',
+      );
+      exitCode = 1;
+    } else {
+      stdout.writeln('Second build identique : build reproductible.');
+    }
+  }
 }
 
 /// `sample --livre X [--n 50] [--graine 1] [--forcer]` : tire un
