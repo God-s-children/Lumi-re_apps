@@ -17,7 +17,7 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 - **Bug du contrôle des annotations (LUM-030)** : « Jean » était compté dans « Jean-Baptiste », car le trait d'union n'était pas traité comme une partie du mot. Une mention fausse pouvait donc passer le contrôle. Test ajouté.
 - **LUM-013** : 30e cas de normalisation ajouté (« tout en majuscules »), comme le demande le ticket.
 - **CI** : `actions/checkout@v5` à la place de `v4` (Node 20 est obsolète).
-- **Documentation** : `packages/corpus_tools/README.md` liste les commandes et les dossiers (exigé par la définition de « Done ») ; les descriptions de `pubspec.yaml` sont en français.
+- **Documentation** : `packages/corpus_tools/README.md` liste les commandes et les dossiers (exigé par la définition de « Done ») ; les descriptions de `pubspec.yaml` sont en français. `docs/runbooks/installation_poste.md` : phrase devenue fausse retirée (LUM-004 est fait), rappel de `fvm flutter pub get` après chaque `git pull`, vérification des tests et de l'analyse.
 
 **Corrigé dans GitHub**
 - #11 (LUM-010) et #5 (LUM-002) : critères d'acceptation cochés.
@@ -26,6 +26,8 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 **Reste à faire (personne d'autre ne le fera)**
 - **Djo145** : relire après coup #126, #127, #128 et #131 (fusionnées sans relecture) ; relire la chaîne #130 → #140 dans l'ordre ; valider Q6 et Q7 (#3) ; installer son poste (#9) ; LUM-014.
 - **Elie224** : vérifier les 10 chapitres dans Wikisource (LUM-015, #137) ; relire LUM-022 (#139) avec un relecteur ; LUM-006 (#8, projet GitHub) ; déplacer dans le projet les tickets en cours de relecture vers « In review » (#6, #12, #13, #14, #16, #19, #20, #21, #30).
+- **Point de rencontre à planifier : LUM-040 (#41), à faire ensemble.** Presque tous les tickets de Djo145 en dépendent (LUM-008, 070, 081…), et LUM-041 à 044 de Dev A aussi. Sans lui, Djo145 sera bloqué juste après LUM-090.
+- **LUM-014 (Djo145)** dépend de LUM-012, qui n'est pas encore dans `main` : attendre la fusion de #133, ou partir de la branche `lum-012-osis`.
 - **Question pour le binôme** : « aucune » (féminin de « aucun ») et « nulle » ne sont pas dans les négations, car le ticket LUM-020 fixe une liste de 10 mots. Faut-il les ajouter ? Si oui, il faut modifier le ticket et le test.
 
 ---

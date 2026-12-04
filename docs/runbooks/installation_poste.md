@@ -61,12 +61,14 @@ fvm install
 fvm flutter pub get
 ```
 
-Tant que LUM-004 n'a pas créé `.fvmrc` et les paquets, seules les étapes 1 à 3 et `git clone` sont possibles.
+**Après chaque `git pull` ou changement de branche**, relancer `fvm flutter pub get` à la racine : les tickets ajoutent des dépendances (`unorm_dart`, `yaml`, `crypto`…), et sans cette commande les tests échouent à la compilation.
 
 ## 5. Vérifier
 
 - [ ] `fvm flutter doctor -v` ne signale aucune erreur (une alerte sur Visual Studio, Xcode ou Linux toolchain peut être ignorée : ces cibles ne sont pas utilisées).
 - [ ] `fvm flutter --version` affiche la même version sur les deux postes.
+- [ ] Les tests passent : `fvm dart test` dans `packages/domain` et dans `packages/corpus_tools`, puis `fvm dart test -p chrome test/text/` dans `packages/domain` (il faut Chrome).
+- [ ] `fvm flutter analyze` à la racine affiche « No issues found! ». Une simple remarque (`info`) fait échouer l'intégration continue.
 - [ ] `fvm flutter run -d chrome` lance l'application dans Chrome (une fois LUM-090 terminé).
 - [ ] `fvm flutter run` lance l'application sur l'émulateur Android (une fois LUM-090 terminé).
 
