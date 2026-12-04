@@ -72,6 +72,21 @@ Tant que LUM-004 n'a pas créé `.fvmrc` et les paquets, seules les étapes 1 à
 
 Joindre la sortie de `fvm flutter doctor -v` de chaque poste au ticket LUM-007 (#9).
 
-## 6. Pour le jalon J5 seulement
+## 6. Problèmes connus sous Windows
+
+Rencontrés lors de l'installation du poste d'Elie224 (4 décembre 2026) :
+
+| Symptôme | Cause | Solution |
+| --- | --- | --- |
+| `flutter` ou `dart` affiche « Unable to update Dart SDK » et « engine.stamp introuvable » | Un ancien Flutter, installé dans un dossier synchronisé par OneDrive, est cassé et reste dans le PATH | Retirer son dossier `…\flutter\bin` du PATH utilisateur **et** du PATH système (PowerShell administrateur). Utiliser `fvm flutter`. |
+| `fvm global stable` : « Requires administrator privileges » | FVM crée un lien symbolique | Activer le **mode développeur** de Windows (`start ms-settings:developers`), puis relancer. |
+| FVM : « your configured "flutter" path is incorrect » | La commande `flutter` du PATH n'est pas celle de FVM | Ajouter `%USERPROFILE%\fvm\default\bin` au PATH utilisateur et retirer l'ancien Flutter du PATH système. |
+| « JAVA_HOME is not set » ; `sdkmanager` échoue | Java n'est pas trouvé | Utiliser le JDK installé avec Android Studio (par exemple `C:\Program Files\Android\openjdk\jdk-21.x` ou `…\Android Studio\jbr`) : définir `JAVA_HOME`, puis `fvm flutter config --jdk-dir="<chemin>"`. |
+| Doctor : « Flutter requires Android SDK 36 and the Android BuildTools 28.0.3 » | Paquets Android manquants | `& "$env:LOCALAPPDATA\Android\sdk\cmdline-tools\latest\bin\sdkmanager.bat" "platforms;android-36" "build-tools;28.0.3" "platform-tools"`, puis `fvm flutter doctor --android-licenses`. |
+| `fvm` introuvable juste après l'installation | La fenêtre PowerShell garde l'ancien PATH | Ouvrir un nouveau PowerShell, ou recharger : `$env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")`. |
+
+Sans Chocolatey, FVM s'installe depuis l'archive `windows-x64` des [versions publiées](https://github.com/btwld/fvm/releases), décompressée dans `%USERPROFILE%\fvm`, dossier à ajouter au PATH.
+
+## 7. Pour le jalon J5 seulement
 
 Installer **Docker Desktop** (Windows, macOS) ou **Docker Engine** (Linux) pour lancer PostgreSQL et l'API en local (LUM-142). Rien d'autre n'est nécessaire avant J5.

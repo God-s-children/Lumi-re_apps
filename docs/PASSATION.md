@@ -10,6 +10,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (fin de matinée) — Elie224 (Dev A)
+
+**Fait (branche `lum-001-captures`, pull request à relire par Djo145)**
+- **LUM-001 (#4)** : captures d'écran des deux pages d'eBible.org ajoutées dans `docs/preuves/`. Le ticket se ferme à la fusion.
+- **LUM-007 (#9)** : poste d'Elie224 installé, `fvm flutter doctor -v` sans aucun problème (Flutter 3.50.1, Dart 3.14.0), sortie jointe au ticket. Section « Problèmes connus sous Windows » ajoutée à `docs/runbooks/installation_poste.md` : **à lire avant d'installer ton poste**.
+
+**Inchangé pour Djo145** : l'ordre de l'entrée précédente (Q6 et Q7, ton poste, puis LUM-004).
+
+**Suite pour Elie224** : LUM-006 (#8), puis LUM-010 dès que LUM-004 est fusionné.
+
+---
+
 ## 4 décembre 2026 — Elie224 (Dev A) → Djo145 (Dev B)
 
 **Fait et fusionné sur `main` (PR #126)**
@@ -27,9 +39,9 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 5. Prévenir Elie224 dès que LUM-004 est fusionné : on fait **LUM-040 (#41) ensemble**.
 
 **À faire par Elie224 en parallèle**
-- Ajouter les deux captures d'écran de LUM-001 (`docs/preuves/fraLSG-details.png` et `fraLSG-copyright.png`), puis fermer #4.
+- ~~Ajouter les deux captures d'écran de LUM-001~~ (fait).
 - **LUM-006 (#8)** : configurer le projet GitHub (Auto-add, champs, « Blocked by »), à la main dans l'interface de GitHub.
-- **LUM-007** : installer son poste, joindre sa sortie de `flutter doctor` à #9.
+- ~~**LUM-007** : installer son poste~~ (fait).
 - Relire la PR de Djo145 pour Q6 et Q7.
 - Dès LUM-004 fusionné : **LUM-010** (télécharger la Segond), puis la chaîne du corpus (section 1 du document des tickets).
 
