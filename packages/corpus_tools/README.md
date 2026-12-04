@@ -2,7 +2,30 @@
 
 Outils en ligne de commande qui construisent `corpus.sqlite` à partir des données du dossier `data/` : texte Segond 1910 (USFM), lexiques, annotations, allocation des niveaux.
 
-- Lancer : `fvm dart run corpus_tools` (depuis ce dossier).
-- Tests : `fvm dart test`.
+- Tests : `fvm dart test` (depuis ce dossier).
+- Aide : `fvm dart run corpus_tools`.
+
+## Commandes
+
+Toutes se lancent depuis ce dossier ; elles trouvent seules la racine du dépôt.
+
+| Commande | Ticket | Rôle |
+| --- | --- | --- |
+| `fvm dart run corpus_tools check` | LUM-015 | Contrôle l'intégrité du texte et de la versification ; écrit `build/rapport_integrite.md` ; échoue sur toute anomalie non justifiée dans `data/source/versification.md`. |
+| `fvm dart run corpus_tools noms-propres` | LUM-021 | Extrait les noms propres candidats dans `build/noms_propres_candidats.csv`, à relire dans LUM-022. |
+| `fvm dart run corpus_tools annotations check [dossier]` | LUM-030 | Contrôle les fichiers d'annotation de `data/annotations/` (ou du dossier donné). Format : `docs/annotation/format.md`. |
+| `fvm dart run corpus_tools build` | LUM-016 | Prévu : construit `build/corpus.sqlite` et `build/manifest.json`. |
+
+## Bibliothèque
+
+| Dossier | Ticket | Contenu |
+| --- | --- | --- |
+| `lib/usfm/` | LUM-011 | Parseur USFM vers `RawVerse` |
+| `lib/books/` | LUM-012, LUM-015 | Codes des 66 livres (rang, USFM, OSIS, chapitres) |
+| `lib/ids/` | LUM-012 | Identifiants `Mark.4.39`, ordre numérique, identifiants retirés |
+| `lib/text/` | LUM-013 | `VersetCorpus` : texte NFC et texte normalisé |
+| `lib/lexiques/` | LUM-020, LUM-022 | Lecture des lexiques |
+| `lib/integrity/` | LUM-015 | Contrôle d'intégrité |
+| `lib/annotation/` | LUM-021, LUM-030 | Noms propres candidats, contrôle des annotations |
 
 Voir `docs/Lumiere-Tickets.md`, section 3, et les tickets LUM-010 à LUM-039.

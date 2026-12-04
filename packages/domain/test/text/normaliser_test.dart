@@ -15,6 +15,7 @@ void main() {
     ),
     'majuscules accentuées': ('À ÂME ÊTRE', 'a ame etre'),
     'circonflexes': ('ÉLOHÎM', 'elohim'),
+    'tout en majuscules': ('L’ÉTERNEL DIT', 'l eternel dit'),
     'tréma': ('Noël naïf Saül', 'noel naif saul'),
     'u grave et circonflexe': ('où sûr', 'ou sur'),
     'cédille': ('Français', 'francais'),

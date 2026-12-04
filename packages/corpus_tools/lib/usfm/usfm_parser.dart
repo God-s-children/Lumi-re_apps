@@ -210,6 +210,10 @@ class _Lecteur {
       if (_paragraphes.contains(marqueur)) {
         _ajouter(' ');
         ligne = suite;
+      } else if (_caracteres.contains(marqueur) || _notes.contains(marqueur)) {
+        // Ligne qui commence par un marqueur de caractère ou une note : elle
+        // continue le verset en cours, comme une ligne de texte.
+        _ajouter(' ');
       } else if (marqueur != 'v') {
         _erreur('marqueur inconnu \\$marqueur');
       }

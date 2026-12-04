@@ -491,8 +491,10 @@ class _Controle {
   }
 }
 
-/// Nombre d'occurrences de [forme] comme mot entier dans [texte].
+/// Nombre d'occurrences de [forme] comme mot entier dans [texte]. Un trait
+/// d'union fait partie du mot : « Jean » ne compte pas dans
+/// « Jean-Baptiste ».
 int _occurrences(String texte, String forme) => RegExp(
-  '(?<!\\p{L})${RegExp.escape(forme)}(?!\\p{L})',
+  '(?<![\\p{L}-])${RegExp.escape(forme)}(?![\\p{L}-])',
   unicode: true,
 ).allMatches(texte).length;
