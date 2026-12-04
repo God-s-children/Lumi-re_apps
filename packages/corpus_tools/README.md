@@ -28,6 +28,6 @@ Toutes se lancent depuis ce dossier ; elles trouvent seules la racine du dépôt
 | `lib/text/` | LUM-013 | `VersetCorpus` : texte NFC et texte normalisé |
 | `lib/lexiques/` | LUM-020, LUM-022 | Lecture des lexiques |
 | `lib/integrity/` | LUM-015 | Contrôle d'intégrité |
-| `lib/annotation/` | LUM-021, LUM-030 | Noms propres candidats, contrôle des annotations |
+| `lib/annotation/` | LUM-021, LUM-023, LUM-024, LUM-030, LUM-031 | Noms propres candidats, éligibilité, mots masquables, contrôle des annotations, pré-annotation |
 
 Voir `docs/Lumiere-Tickets.md`, section 3, et les tickets LUM-010 à LUM-039.
