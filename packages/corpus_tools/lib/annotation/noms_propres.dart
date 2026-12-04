@@ -145,8 +145,9 @@ void _signalerVariantes(List<CandidatNomPropre> candidats) {
       for (final autre
           in parLongueur[longueur] ?? const <CandidatNomPropre>[]) {
         if (identical(autre, c) || orthographe.contains(autre.forme)) continue;
-        if (distanceEdition(cle, cles[autre]!, 1) <= 1)
+        if (distanceEdition(cle, cles[autre]!, 1) <= 1) {
           proches.add(autre.forme);
+        }
       }
     }
     c.variantes.addAll(proches.toList()..sort());
