@@ -28,6 +28,10 @@ Commandes :
            difficulté de chaque verset éligible (notoriété, longueur, noms
            propres) ; résumé par livre dans build/rapport_difficulte.md
            (LUM-026)
+  allocation
+           répartit les versets éligibles de chaque livre en niveaux, du
+           plus facile au plus difficile ; résumé dans
+           build/rapport_allocation.md (LUM-027)
   preannoter <Livre>
            propose une entité pour chaque mention de nom propre du livre
            (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/

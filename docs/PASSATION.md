@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-027
+
+**Fait (branche `lum-027-allocation`, partie de `lum-026-difficulte`)**
+- **LUM-027** : `packages/corpus_tools/lib/annotation/allocation.dart` (ANN-ALLOC-1 à 4).
+  - `nbNiveaux = clamp(floor(N_éligibles / 30), 1, 10)` ; paramètres `versetsMinParNiveau` et `grilleLivreUnique` dans `parametres.dart` et `docs/parametres.md`.
+  - Tri par (difficulté croissante, ordre du verset dans le livre), puis tranches contiguës de tailles égales à un près ; quand la division ne tombe pas juste, les premiers niveaux ont un verset de plus.
+  - Ligne de grille `round(1 + (i − 1) × 9 / (n − 1))`, ligne 3 pour un livre à un seul niveau.
+  - `versionAllocation = 1`, `niveauParVerset()` : prêts pour LUM-016, qui écrira `verse_annotations.level`, `level_allocation` et la version dans le manifeste (le point 4 du ticket se fait donc à la construction de la base).
+- Commande `fvm dart run corpus_tools allocation` : rapport `build/rapport_allocation.md` (niveaux, lignes de grille, tailles par livre).
+- Tests : `test/allocation_test.dart` (exemples du ticket sur les données réelles, somme des tranches, déterminisme, écart de taille au plus 1, lignes de grille) et `test/proprietes/allocation_prop_test.dart` (N de 1 à 2 000 : aucun verset perdu ni dupliqué).
+
+**Suite pour Elie224** : LUM-016 (construction de `corpus.sqlite`), qui rassemble LUM-023 à LUM-027.
+
+---
+
 ## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-026
 
 **Fait (branche `lum-026-difficulte`, partie de `lum-025-notoriete`)**
