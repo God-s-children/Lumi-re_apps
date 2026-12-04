@@ -161,13 +161,6 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Allez"
-    type: personne
-    variantes: []
-    livre: Gen
-    occurrences: 67
-    a_verifier: true
-    note: "aucun indice de contexte ; existe aussi en minuscule (60 fois)"
   - canonique: "Almodad"
     type: personne
     variantes: []
@@ -586,13 +579,6 @@ noms:
     livre: Gen
     occurrences: 20
     note: "indices : personne 8"
-  - canonique: "Certainement"
-    type: personne
-    variantes: []
-    livre: Gen
-    occurrences: 28
-    a_verifier: true
-    note: "indices : personne 1 ; existe aussi en minuscule (8 fois)"
   - canonique: "Chaldée"
     type: lieu
     variantes: []
@@ -780,13 +766,6 @@ noms:
     occurrences: 21
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Faites"
-    type: peuple
-    variantes: []
-    livre: Gen
-    occurrences: 46
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (137 fois)"
   - canonique: "Gad"
     type: personne
     variantes: []
@@ -1065,13 +1044,6 @@ noms:
     livre: Gen
     occurrences: 21
     note: "indices : personne 8, lieu 2.25"
-  - canonique: "Hébreu"
-    type: peuple
-    variantes: []
-    livre: Gen
-    occurrences: 9
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (10 fois)"
   - canonique: "Hébreux"
     type: peuple
     variantes: []
@@ -2000,13 +1972,6 @@ noms:
     livre: Gen
     occurrences: 7
     note: "indices : personne 2"
-  - canonique: "Oui"
-    type: personne
-    variantes: []
-    livre: Gen
-    occurrences: 82
-    a_verifier: true
-    note: "aucun indice de contexte ; existe aussi en minuscule (15 fois)"
   - canonique: "Paddan"
     type: personne
     variantes: []
@@ -2198,13 +2163,6 @@ noms:
     livre: Gen
     occurrences: 18
     note: "indices : lieu 4"
-  - canonique: "Rien"
-    type: peuple
-    variantes: []
-    livre: Gen
-    occurrences: 13
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (424 fois)"
   - canonique: "Riphat"
     type: personne
     variantes: []
@@ -2720,20 +2678,6 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "aucun indice de contexte ; seulement en début de phrase"
-  - canonique: "Venez"
-    type: personne
-    variantes: []
-    livre: Gen
-    occurrences: 43
-    a_verifier: true
-    note: "aucun indice de contexte ; existe aussi en minuscule (23 fois)"
-  - canonique: "Viens"
-    type: peuple
-    variantes: []
-    livre: Gen
-    occurrences: 54
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (65 fois)"
   - canonique: "Zaavan"
     type: personne
     variantes: []
@@ -2787,13 +2731,6 @@ noms:
     livre: Gen
     occurrences: 8
     note: "indices : lieu 10"
-  - canonique: "Écoutez"
-    type: personne
-    variantes: []
-    livre: Gen
-    occurrences: 66
-    a_verifier: true
-    note: "indices : personne 4 ; existe aussi en minuscule (65 fois)"
   - canonique: "Éden"
     type: personne
     variantes: []
@@ -3031,13 +2968,6 @@ noms:
     occurrences: 10
     a_verifier: true
     note: "indices : personne 1 ; existe aussi en minuscule (7 fois)"
-  - canonique: "Demain"
-    type: peuple
-    variantes: []
-    livre: Exod
-    occurrences: 14
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (44 fois)"
   - canonique: "Elkana"
     type: personne
     variantes: []
@@ -3071,11 +3001,10 @@ noms:
     note: "indices : personne 17"
   - canonique: "Israélites"
     type: peuple
-    variantes: ["Israélite"]
+    variantes: []
     livre: Exod
     occurrences: 11
-    a_verifier: true
-    note: "indices : peuple 3 ; regroupé avec Israélite : vérifier que c’est le même nom"
+    note: "indices : peuple 3"
   - canonique: "Ithamar"
     type: personne
     variantes: []
@@ -3270,13 +3199,6 @@ noms:
     livre: Exod
     occurrences: 5
     note: "indices : lieu 6.5"
-  - canonique: "Reviens"
-    type: peuple
-    variantes: []
-    livre: Exod
-    occurrences: 13
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (22 fois)"
   - canonique: "Rouge"
     type: personne
     variantes: []
@@ -4843,13 +4765,6 @@ noms:
     livre: Num
     occurrences: 1
     note: "indices : personne 2"
-  - canonique: "Soudain"
-    type: peuple
-    variantes: []
-    livre: Num
-    occurrences: 8
-    a_verifier: true
-    note: "indices : personne 1, peuple 3 ; existe aussi en minuscule (14 fois)"
   - canonique: "Supha"
     type: personne
     variantes: []
@@ -5331,13 +5246,6 @@ noms:
     livre: Deut
     occurrences: 27
     note: "indices : lieu 3.25"
-  - canonique: "Rendez"
-    type: personne
-    variantes: []
-    livre: Deut
-    occurrences: 19
-    a_verifier: true
-    note: "aucun indice de contexte ; existe aussi en minuscule (12 fois)"
   - canonique: "Salca"
     type: lieu
     variantes: []
@@ -5384,20 +5292,6 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Toutefois"
-    type: personne
-    variantes: []
-    livre: Deut
-    occurrences: 25
-    a_verifier: true
-    note: "indices : personne 1 ; existe aussi en minuscule (12 fois)"
-  - canonique: "Vienne"
-    type: peuple
-    variantes: []
-    livre: Deut
-    occurrences: 3
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (52 fois)"
   - canonique: "Voltige"
     type: personne
     variantes: []
@@ -7629,13 +7523,6 @@ noms:
     livre: Judg
     occurrences: 7
     note: "indices : personne 4"
-  - canonique: "Dites"
-    type: peuple
-    variantes: []
-    livre: Judg
-    occurrences: 23
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (100 fois)"
   - canonique: "Dodo"
     type: personne
     variantes: []
@@ -8974,13 +8861,6 @@ noms:
     livre: 2Sam
     occurrences: 8
     note: "indices : personne 16"
-  - canonique: "Bien"
-    type: peuple
-    variantes: []
-    livre: 2Sam
-    occurrences: 10
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (470 fois)"
   - canonique: "Bithron"
     type: personne
     variantes: []
@@ -9002,13 +8882,6 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Combien"
-    type: peuple
-    variantes: []
-    livre: 2Sam
-    occurrences: 30
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (40 fois)"
   - canonique: "Cuschi"
     type: personne
     variantes: []
@@ -17024,13 +16897,6 @@ noms:
     occurrences: 2
     a_verifier: true
     note: "aucun indice de contexte ; existe aussi en minuscule (1 fois)"
-  - canonique: "Crains"
-    type: peuple
-    variantes: []
-    livre: Prov
-    occurrences: 2
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (91 fois)"
   - canonique: "Détourne-t"
     type: personne
     variantes: []
@@ -17071,13 +16937,6 @@ noms:
     occurrences: 3
     a_verifier: true
     note: "aucun indice de contexte ; existe aussi en minuscule (1 fois)"
-  - canonique: "Retiens"
-    type: peuple
-    variantes: []
-    livre: Prov
-    occurrences: 5
-    a_verifier: true
-    note: "indices : personne 1, peuple 3 ; existe aussi en minuscule (10 fois)"
   - canonique: "Ucal"
     type: personne
     variantes: []
@@ -17367,13 +17226,6 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Répondez"
-    type: personne
-    variantes: []
-    livre: Isa
-    occurrences: 2
-    a_verifier: true
-    note: "aucun indice de contexte ; existe aussi en minuscule (1 fois)"
   - canonique: "Sargon"
     type: personne
     variantes: []
@@ -17600,13 +17452,6 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Limite"
-    type: peuple
-    variantes: []
-    livre: Jer
-    occurrences: 1
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (64 fois)"
   - canonique: "Maacatite"
     type: peuple
     variantes: []
@@ -17762,13 +17607,6 @@ noms:
     occurrences: 2
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Voisins"
-    type: peuple
-    variantes: []
-    livre: Jer
-    occurrences: 1
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (18 fois)"
   - canonique: "Ébed-Mélec"
     type: personne
     variantes: []
@@ -17782,13 +17620,6 @@ noms:
     occurrences: 1
     note: "indices : personne 2"
   # --- Lam
-  - canonique: "Détruite"
-    type: peuple
-    variantes: []
-    livre: Lam
-    occurrences: 1
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (34 fois)"
   - canonique: "Estimés"
     type: personne
     variantes: []
@@ -18179,13 +18010,6 @@ noms:
     occurrences: 5
     a_verifier: true
     note: "indices : personne 1 ; seulement en début de phrase"
-  - canonique: "Petite"
-    type: peuple
-    variantes: []
-    livre: Mic
-    occurrences: 1
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (26 fois)"
   - canonique: "Schaphir"
     type: personne
     variantes: []
@@ -18469,13 +18293,6 @@ noms:
     variantes: []
     livre: Matt
     occurrences: 3
-  - canonique: "Hosanna"
-    type: personne
-    variantes: []
-    livre: Matt
-    occurrences: 6
-    a_verifier: true
-    note: "aucun indice de contexte ; seulement en début de phrase"
   - canonique: "Hypocrite"
     type: peuple
     variantes: []
@@ -18617,13 +18434,6 @@ noms:
     occurrences: 4
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "Rabbi"
-    type: personne
-    variantes: []
-    livre: Matt
-    occurrences: 16
-    a_verifier: true
-    note: "aucun indice de contexte"
   - canonique: "Raca"
     type: personne
     variantes: []
@@ -18681,13 +18491,6 @@ noms:
     a_verifier: true
     note: "indices : personne 1"
   # --- Mark
-  - canonique: "Abba"
-    type: personne
-    variantes: []
-    livre: Mark
-    occurrences: 3
-    a_verifier: true
-    note: "aucun indice de contexte ; seulement en début de phrase"
   - canonique: "Alexandre"
     type: personne
     variantes: []
@@ -18709,13 +18512,6 @@ noms:
     variantes: []
     livre: Mark
     occurrences: 1
-  - canonique: "Devine"
-    type: personne
-    variantes: []
-    livre: Mark
-    occurrences: 2
-    a_verifier: true
-    note: "aucun indice de contexte ; seulement en début de phrase"
   - canonique: "Idumée"
     type: lieu
     variantes: []
@@ -18737,13 +18533,6 @@ noms:
     livre: Mark
     occurrences: 2
     note: "nom du démon (Marc 5:9) ; absent de la liste candidate, car en début de phrase"
-  - canonique: "Rabbouni"
-    type: personne
-    variantes: []
-    livre: Mark
-    occurrences: 2
-    a_verifier: true
-    note: "aucun indice de contexte ; seulement en début de phrase"
   - canonique: "Rufus"
     type: personne
     variantes: []
@@ -18754,25 +18543,11 @@ noms:
     variantes: []
     livre: Mark
     occurrences: 2
-  - canonique: "Talitha"
-    type: personne
-    variantes: []
-    livre: Mark
-    occurrences: 1
-    a_verifier: true
-    note: "aucun indice de contexte ; seulement en début de phrase"
   - canonique: "Timée"
     type: personne
     variantes: []
     livre: Mark
     occurrences: 1
-  - canonique: "Éphphatha"
-    type: personne
-    variantes: []
-    livre: Mark
-    occurrences: 1
-    a_verifier: true
-    note: "aucun indice de contexte ; seulement en début de phrase"
   # --- Luke
   - canonique: "Abilène"
     type: personne
@@ -20662,13 +20437,6 @@ noms:
     a_verifier: true
     note: "aucun indice de contexte"
   # --- 2Cor
-  - canonique: "Ancien"
-    type: peuple
-    variantes: []
-    livre: 2Cor
-    occurrences: 1
-    a_verifier: true
-    note: "indices : peuple 3 ; existe aussi en minuscule (22 fois)"
   - canonique: "Arétas"
     type: personne
     variantes: []
@@ -21111,6 +20879,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Abandonnés"
     raison: "nom commun en tête de vers (9 fois en minuscule)"
+  - forme: "Abba"
+    raison: "mot araméen (« père »), pas un nom"
   - forme: "Absinthe"
     raison: "nom commun en tête de vers (9 fois en minuscule)"
   - forme: "Accorde-moi"
@@ -21141,6 +20911,8 @@ rejetes:
     raison: "nom commun en tête de vers (2 fois en minuscule)"
   - forme: "Aller"
     raison: "nom commun en tête de vers (233 fois en minuscule)"
+  - forme: "Allez"
+    raison: "verbe (impératif) en début de phrase"
   - forme: "Alliance"
     raison: "nom commun en tête de vers (322 fois en minuscule)"
   - forme: "Alors"
@@ -21149,6 +20921,8 @@ rejetes:
     raison: "verbe (impératif ou question)"
   - forme: "Ami"
     raison: "nom commun en tête de vers (58 fois en minuscule)"
+  - forme: "Ancien"
+    raison: "nom commun en tête de vers (22 fois en minuscule)"
   - forme: "Annoncez"
     raison: "nom commun en tête de vers (4 fois en minuscule)"
   - forme: "Anéantira"
@@ -21243,6 +21017,8 @@ rejetes:
     raison: "nom commun en tête de vers (46 fois en minuscule)"
   - forme: "Biche"
     raison: "nom commun en tête de vers (3 fois en minuscule)"
+  - forme: "Bien"
+    raison: "mot commun en début de phrase"
   - forme: "Bois"
     raison: "nom commun en tête de vers (227 fois en minuscule)"
   - forme: "Brise"
@@ -21289,6 +21065,8 @@ rejetes:
     raison: "nom commun en tête de vers (37 fois en minuscule)"
   - forme: "Celui-là"
     raison: "nom commun en tête de vers (28 fois en minuscule)"
+  - forme: "Certainement"
+    raison: "mot commun en début de phrase"
   - forme: "Ces"
     raison: "mot vide"
   - forme: "Cesseront"
@@ -21331,6 +21109,8 @@ rejetes:
     raison: "nom commun en tête de vers (18 fois en minuscule)"
   - forme: "Combats"
     raison: "nom commun en tête de vers (7 fois en minuscule)"
+  - forme: "Combien"
+    raison: "mot interrogatif en début de phrase"
   - forme: "Comme"
     raison: "mot vide"
   - forme: "Comment"
@@ -21365,6 +21145,8 @@ rejetes:
     raison: "nom commun en tête de vers (32 fois en minuscule)"
   - forme: "Couvre-nous"
     raison: "verbe (impératif ou question)"
+  - forme: "Crains"
+    raison: "nom commun en tête de vers (91 fois en minuscule)"
   - forme: "Criera"
     raison: "nom commun en tête de vers (3 fois en minuscule)"
   - forme: "Croissent"
@@ -21383,6 +21165,8 @@ rejetes:
     raison: "mot vide"
   - forme: "De"
     raison: "mot vide"
+  - forme: "Demain"
+    raison: "nom commun en tête de vers (44 fois en minuscule)"
   - forme: "Demande"
     raison: "nom commun en tête de vers (65 fois en minuscule)"
   - forme: "Demeurons"
@@ -21405,6 +21189,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Devenues"
     raison: "nom commun en tête de vers (8 fois en minuscule)"
+  - forme: "Devine"
+    raison: "verbe (impératif) en début de phrase"
   - forme: "Digne"
     raison: "nom commun en tête de vers (47 fois en minuscule)"
   - forme: "Dirige"
@@ -21427,6 +21213,8 @@ rejetes:
     raison: "nom commun en tête de vers (1 fois en minuscule)"
   - forme: "Dit"
     raison: "nom commun en tête de vers (3675 fois en minuscule)"
+  - forme: "Dites"
+    raison: "nom commun en tête de vers (100 fois en minuscule)"
   - forme: "Dites-nous"
     raison: "verbe (impératif ou question)"
   - forme: "Donne"
@@ -21477,6 +21265,8 @@ rejetes:
     raison: "nom commun en tête de vers (3 fois en minuscule)"
   - forme: "Détourne"
     raison: "nom commun en tête de vers (40 fois en minuscule)"
+  - forme: "Détruite"
+    raison: "nom commun en tête de vers (34 fois en minuscule)"
   - forme: "Dévastées"
     raison: "nom commun en tête de vers (5 fois en minuscule)"
   - forme: "Efface"
@@ -21557,6 +21347,8 @@ rejetes:
     raison: "nom commun en tête de vers (16 fois en minuscule)"
   - forme: "Fait"
     raison: "nom commun en tête de vers (1471 fois en minuscule)"
+  - forme: "Faites"
+    raison: "nom commun en tête de vers (137 fois en minuscule)"
   - forme: "Faites-le"
     raison: "verbe (impératif ou question)"
   - forme: "Faites-les"
@@ -21647,6 +21439,10 @@ rejetes:
     raison: "nom commun en tête de vers (1218 fois en minuscule)"
   - forme: "Hors"
     raison: "nom commun en tête de vers (102 fois en minuscule)"
+  - forme: "Hosanna"
+    raison: "acclamation hébraïque, pas un nom"
+  - forme: "Hébreu"
+    raison: "nom commun en tête de vers (10 fois en minuscule)"
   - forme: "Héritage"
     raison: "nom commun en tête de vers (225 fois en minuscule)"
   - forme: "Ici"
@@ -21669,6 +21465,8 @@ rejetes:
     raison: "nom commun en tête de vers (34 fois en minuscule)"
   - forme: "Iront"
     raison: "nom commun en tête de vers (25 fois en minuscule)"
+  - forme: "Israélite"
+    raison: "nom commun en tête de vers (3 fois en minuscule)"
   - forme: "Ivre"
     raison: "nom commun en tête de vers (9 fois en minuscule)"
   - forme: "J"
@@ -21729,6 +21527,8 @@ rejetes:
     raison: "verbe (impératif ou question)"
   - forme: "Lie-les"
     raison: "verbe (impératif ou question)"
+  - forme: "Limite"
+    raison: "nom commun en tête de vers (64 fois en minuscule)"
   - forme: "Livrons-nous"
     raison: "verbe (impératif ou question)"
   - forme: "Loin"
@@ -21871,6 +21671,8 @@ rejetes:
     raison: "nom commun en tête de vers (2 fois en minuscule)"
   - forme: "Oublie"
     raison: "nom commun en tête de vers (34 fois en minuscule)"
+  - forme: "Oui"
+    raison: "mot commun en début de phrase"
   - forme: "Ourse"
     raison: "nom commun en tête de vers (4 fois en minuscule)"
   - forme: "Ouvrage"
@@ -21915,6 +21717,8 @@ rejetes:
     raison: "nom commun en tête de vers (4 fois en minuscule)"
   - forme: "Personne"
     raison: "nom commun en tête de vers (357 fois en minuscule)"
+  - forme: "Petite"
+    raison: "nom commun en tête de vers (26 fois en minuscule)"
   - forme: "Peuple"
     raison: "nom commun en tête de vers (1780 fois en minuscule)"
   - forme: "Peuples"
@@ -22057,6 +21861,10 @@ rejetes:
     raison: "nom commun en tête de vers (14 fois en minuscule)"
   - forme: "Quoique"
     raison: "nom commun en tête de vers (27 fois en minuscule)"
+  - forme: "Rabbi"
+    raison: "mot araméen (« maître »), pas un nom"
+  - forme: "Rabbouni"
+    raison: "mot araméen (« maître »), pas un nom"
   - forme: "Race"
     raison: "nom commun en tête de vers (64 fois en minuscule)"
   - forme: "Rachetez-moi"
@@ -22083,6 +21891,8 @@ rejetes:
     raison: "verbe (impératif ou question)"
   - forme: "Remplira"
     raison: "nom commun en tête de vers (6 fois en minuscule)"
+  - forme: "Rendez"
+    raison: "verbe (impératif) en début de phrase"
   - forme: "Rendez-lui"
     raison: "verbe (impératif ou question)"
   - forme: "Rends-leur"
@@ -22107,12 +21917,16 @@ rejetes:
     raison: "nom commun en tête de vers (1 fois en minuscule)"
   - forme: "Retentissent"
     raison: "nom commun en tête de vers (9 fois en minuscule)"
+  - forme: "Retiens"
+    raison: "nom commun en tête de vers (10 fois en minuscule)"
   - forme: "Retirés"
     raison: "nom commun en tête de vers (5 fois en minuscule)"
   - forme: "Retombe"
     raison: "nom commun en tête de vers (11 fois en minuscule)"
   - forme: "Reviendra"
     raison: "nom commun en tête de vers (19 fois en minuscule)"
+  - forme: "Reviens"
+    raison: "nom commun en tête de vers (22 fois en minuscule)"
   - forme: "Revient"
     raison: "nom commun en tête de vers (20 fois en minuscule)"
   - forme: "Revêtez"
@@ -22121,6 +21935,8 @@ rejetes:
     raison: "verbe (impératif ou question)"
   - forme: "Riches"
     raison: "nom commun en tête de vers (26 fois en minuscule)"
+  - forme: "Rien"
+    raison: "nom commun en tête de vers (424 fois en minuscule)"
   - forme: "Rompu"
     raison: "nom commun en tête de vers (19 fois en minuscule)"
   - forme: "Ruines"
@@ -22135,6 +21951,8 @@ rejetes:
     raison: "nom commun en tête de vers (4 fois en minuscule)"
   - forme: "Répandre"
     raison: "nom commun en tête de vers (22 fois en minuscule)"
+  - forme: "Répondez"
+    raison: "verbe (impératif) en début de phrase"
   - forme: "Réveille-toi"
     raison: "verbe (impératif ou question)"
   - forme: "S"
@@ -22199,6 +22017,8 @@ rejetes:
     raison: "nom commun en tête de vers (14 fois en minuscule)"
   - forme: "Sortiront"
     raison: "nom commun en tête de vers (25 fois en minuscule)"
+  - forme: "Soudain"
+    raison: "nom commun en tête de vers (14 fois en minuscule)"
   - forme: "Souillés"
     raison: "nom commun en tête de vers (8 fois en minuscule)"
   - forme: "Sous"
@@ -22229,6 +22049,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Tabernacles"
     raison: "nom commun en tête de vers (10 fois en minuscule)"
+  - forme: "Talitha"
+    raison: "mot araméen (« jeune fille »), pas un nom"
   - forme: "Tandis"
     raison: "nom commun en tête de vers (63 fois en minuscule)"
   - forme: "Tant"
@@ -22283,6 +22105,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Toute"
     raison: "mot vide"
+  - forme: "Toutefois"
+    raison: "mot commun en début de phrase"
   - forme: "Toutes"
     raison: "mot vide"
   - forme: "Tracer"
@@ -22323,6 +22147,8 @@ rejetes:
     raison: "nom commun en tête de vers (1 fois en minuscule)"
   - forme: "Veille"
     raison: "nom commun en tête de vers (27 fois en minuscule)"
+  - forme: "Venez"
+    raison: "verbe (impératif) en début de phrase"
   - forme: "Venge-moi"
     raison: "verbe (impératif ou question)"
   - forme: "Vents"
@@ -22337,6 +22163,10 @@ rejetes:
     raison: "nom commun en tête de vers (4 fois en minuscule)"
   - forme: "Vieillards"
     raison: "nom commun en tête de vers (45 fois en minuscule)"
+  - forme: "Vienne"
+    raison: "nom commun en tête de vers (52 fois en minuscule)"
+  - forme: "Viens"
+    raison: "verbe (impératif) en début de phrase"
   - forme: "Vient"
     raison: "nom commun en tête de vers (220 fois en minuscule)"
   - forme: "Vierge"
@@ -22353,6 +22183,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Vois-tu"
     raison: "verbe (impératif ou question)"
+  - forme: "Voisins"
+    raison: "nom commun en tête de vers (18 fois en minuscule)"
   - forme: "Voit"
     raison: "nom commun en tête de vers (73 fois en minuscule)"
   - forme: "Vont"
@@ -22385,6 +22217,8 @@ rejetes:
     raison: "nom commun en tête de vers (2 fois en minuscule)"
   - forme: "Écoute"
     raison: "nom commun en tête de vers (95 fois en minuscule)"
+  - forme: "Écoutez"
+    raison: "verbe (impératif) en début de phrase"
   - forme: "Écrase"
     raison: "nom commun en tête de vers (6 fois en minuscule)"
   - forme: "Écris-les"
@@ -22417,6 +22251,8 @@ rejetes:
     raison: "nom commun en tête de vers (40 fois en minuscule)"
   - forme: "Éphod"
     raison: "nom commun en tête de vers (51 fois en minuscule)"
+  - forme: "Éphphatha"
+    raison: "mot araméen (« ouvre-toi »), pas un nom"
   - forme: "Épouvantés"
     raison: "nom commun en tête de vers (2 fois en minuscule)"
   - forme: "Étaient"

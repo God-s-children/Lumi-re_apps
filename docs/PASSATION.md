@@ -10,6 +10,25 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-031a et 031b
+
+**Fait (branche `lum-031-preannotation`, partie de `lum-022-noms-propres-66-livres`)**
+- **LUM-031 (#31)** : `packages/corpus_tools/lib/annotation/preannotation.dart` (moteur, 031a) et commande `corpus_tools preannoter Mark`.
+  - Pour chaque forme du lexique trouvée dans un verset, les candidates sont les entités qui ont cette forme dans leur nouveau champ `formes` (ajouté au format de LUM-030, et contrôlé par `annotations check`).
+  - Une seule candidate : confiance 1. Plusieurs : les règles de `data/regles/regles_preannotation.yaml` départagent (déclencheurs `mots` ou `entites` dans une fenêtre de ±N versets, `suivi_de`, `precede_de`, `toujours`). Confiance = (1 + score) / somme des (1 + score).
+  - Héritage : une mention qu'aucune règle ne départage reprend, dans le même chapitre, l'entité de la dernière mention de la même forme résolue avec au moins 0,9.
+  - Sortie : `data/annotations/Mark/mentions.yaml` (statut `propose` ; les décisions déjà prises par un relecteur sont gardées) et `build/a_verifier_Mark.csv`.
+- **Règles de Marc (031b)** : Jean (Baptiste ou apôtre), Jacques (4 personnes), Simon (5), Marie (3), Joses (2), Philippe (3), Seigneur (Dieu ou Jésus). `data/annotations/Mark/entites.yaml` : 83 entités avec leurs formes.
+- **Résultat sur Marc** : 577 mentions, dont 570 avec une confiance d'au moins 0,9. Les 7 cas à vérifier sont de vraies ambiguïtés : « le Seigneur » en 1:3, 5:19, 11:3, 11:9, 12:11 et 13:20, et « Simon » en 1:36.
+- **Lexique** : 18 faux noms qui apparaissaient dans Marc (« Allez », « Oui », « Rabbi », « Hosanna »…) sont passés dans `rejetes`. L'heuristique qui les avait laissés passer est corrigée. Le test des livres validés vérifie maintenant toutes les formes présentes dans le texte.
+- Test `packages/corpus_tools/test/preannotation_test.dart` : moteur sur des cas écrits à la main, puis Marc 1:4, 1:19, 6:14, 15:40, un cas douteux listé à part, durée, stabilité, sortie conforme au contrôle de LUM-030.
+
+**Reste** : LUM-031c (mesure) après la relecture des mentions de Marc par LUM-033.
+
+**Suite pour Elie224** : LUM-023 (règles d'éligibilité des versets).
+
+---
+
 ## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-022, Marc validé
 
 - **Marc validé à 100 %** (critère J1 de LUM-022, #21) : relecteur **Djo145**, le 4 décembre 2026. C'est inscrit dans `relecture.valides` de `noms_propres.yaml`.

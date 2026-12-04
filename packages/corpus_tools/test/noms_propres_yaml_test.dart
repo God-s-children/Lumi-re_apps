@@ -93,12 +93,20 @@ void main() {
       final candidats = extraireCandidats(
         versets.where((v) => v.$1.split('.').first == livre),
       );
+      // Les candidats, mais aussi toute forme du lexique présente dans le
+      // texte du livre, même en début de phrase (« Allez », « Rabbi »…).
+      final formesDuLivre = {
+        for (final c in candidats) c.forme,
+        for (final (id, texte) in versets)
+          if (id.split('.').first == livre)
+            for (final m in mots.allMatches(texte)) m.group(0)!,
+      };
+      for (final forme in formesDuLivre) {
+        expect(aVerifier, isNot(contains(forme)), reason: '$livre : $forme');
+      }
+      // Les cas à trancher : seulement les vrais candidats (« On » en début
+      // de phrase est le pronom, pas la ville d'On).
       for (final c in candidats) {
-        expect(
-          aVerifier,
-          isNot(contains(c.forme)),
-          reason: '$livre : ${c.forme}',
-        );
         expect(
           aTrancher,
           isNot(contains(c.forme)),

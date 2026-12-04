@@ -2,55 +2,66 @@
 - id: PERS:jesus
   type: personne
   nom_affiche: Jésus
+  formes: [Jésus, Jésus-Christ]
   homonymes: []
   description: Jésus de Nazareth, le Christ.
 - id: PERS:dieu
   type: personne
   nom_affiche: Dieu
+  formes: [Dieu, Seigneur]
   homonymes: []
   description: Dieu le Père.
 - id: PERS:saint-esprit
   type: personne
   nom_affiche: le Saint-Esprit
+  formes: [Saint-Esprit, Esprit]
   homonymes: []
   description: L’Esprit de Dieu.
 - id: PERS:esaie
   type: personne
   nom_affiche: Ésaïe
+  formes: [Ésaïe]
   homonymes: []
   description: Le prophète Ésaïe, cité en Marc 1:2.
 - id: PERS:jean-baptiste
   type: personne
   nom_affiche: Jean-Baptiste
+  formes: [Jean, Jean-Baptiste]
   homonymes: [PERS:jean-apotre]
   description: Jean, qui baptisait dans le Jourdain.
 - id: PERS:jean-apotre
   type: personne
   nom_affiche: Jean, fils de Zébédée
+  formes: [Jean]
   homonymes: [PERS:jean-baptiste]
   description: L’apôtre Jean, frère de Jacques.
 - id: LIEU:judee
   type: lieu
   nom_affiche: la Judée
+  formes: [Judée]
   homonymes: []
   description: Région du sud, autour de Jérusalem.
 - id: LIEU:jerusalem
   type: lieu
   nom_affiche: Jérusalem
+  formes: [Jérusalem]
   homonymes: []
   description: Ville sainte, en Judée.
 - id: LIEU:jourdain
   type: lieu
   nom_affiche: le Jourdain
+  formes: [Jourdain]
   homonymes: []
   description: Fleuve où Jean baptisait.
 - id: LIEU:nazareth
   type: lieu
   nom_affiche: Nazareth
+  formes: [Nazareth]
   homonymes: []
   description: Ville de Galilée où Jésus a grandi.
 - id: LIEU:galilee
   type: lieu
   nom_affiche: la Galilée
+  formes: [Galilée]
   homonymes: []
   description: Région du nord.

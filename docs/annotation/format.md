@@ -34,6 +34,7 @@ Chaque fichier, sauf `livre.yaml`, est une **liste** d'entrées YAML. Un fichier
 | `id` | oui | `PERS:`, `LIEU:`, `PEUPLE:` ou `AUTRE:` suivi de minuscules sans accent, chiffres et tirets : `PERS:jean-baptiste`. Unique. **Ne change jamais.** |
 | `type` | oui | `personne`, `lieu`, `peuple` ou `autre`, cohérent avec le préfixe |
 | `nom_affiche` | oui | nom montré au joueur (« Jean-Baptiste ») |
+| `formes` | non | formes du lexique qui peuvent désigner l'entité (`[Jean, Jean-Baptiste]`). Le pré-annotateur (LUM-031) s'en sert pour trouver les candidates ; si elles sont données, chaque mention de l'entité doit utiliser l'une d'elles |
 | `homonymes` | non | autres entités qui portent le même nom (`[PERS:jean-apotre]`), définies dans le même fichier |
 | `description` | oui | une phrase pour lever l'ambiguïté |
 
@@ -87,6 +88,15 @@ Les péricopes ne se chevauchent jamais. Dans un livre `termine`, elles se suive
 | --- | --- | --- |
 | `verset` | oui | identifiant du verset, une seule fois |
 | `raison` | oui | pourquoi le verset trompe hors contexte (parole d'adversaire, discours des amis de Job…). Ces versets sont exclus du patron vrai/faux (ANN-B5). |
+
+## Pré-annotation (LUM-031)
+
+```
+cd packages/corpus_tools
+fvm dart run corpus_tools preannoter Mark
+```
+
+Pour chaque forme du lexique trouvée dans le texte, le pré-annotateur propose une entité parmi celles qui ont cette forme dans leurs `formes`. Quand il y en a plusieurs, les règles de `data/regles/regles_preannotation.yaml` départagent (leur format est décrit en tête du fichier). Il écrit `mentions.yaml` (statut `propose`, avec la `confiance`) et `build/a_verifier_<livre>.csv` pour les mentions sous 0,9. Les mentions déjà passées à `valide` ou `corrige` par un relecteur sont gardées telles quelles. Une forme du lexique sans entité fait échouer la commande : il faut compléter `entites.yaml`.
 
 ## Contrôle
 

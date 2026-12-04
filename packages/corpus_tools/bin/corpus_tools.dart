@@ -2,13 +2,16 @@ import 'dart:io';
 
 import 'package:corpus_tools/annotation/annotations.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
+import 'package:corpus_tools/annotation/preannotation.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/corpus_tools.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
+import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
 import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:path/path.dart' as p;
+import 'package:yaml/yaml.dart';
 
 void main(List<String> arguments) {
   final commande = arguments.isEmpty ? '' : arguments.first;
@@ -19,6 +22,8 @@ void main(List<String> arguments) {
       _nomsPropres();
     case 'annotations' when arguments.length > 1 && arguments[1] == 'check':
       _annotationsCheck(arguments.length > 2 ? arguments[2] : null);
+    case 'preannoter' when arguments.length > 1:
+      _preannoter(arguments[1]);
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -115,4 +120,88 @@ void _annotationsCheck(String? dossierDonne) {
   }
   stdout.writeln('${erreurs.length} erreur(s).');
   if (erreurs.isNotEmpty) exitCode = 1;
+}
+
+/// `preannoter <Livre>` : propose une entité pour chaque mention de nom
+/// propre du livre (LUM-031).
+void _preannoter(String livre) {
+  final chrono = Stopwatch()..start();
+  final racine = trouverRacine(Directory.current);
+  final dossierLivre = Directory(
+    p.join(racine.path, 'data', 'annotations', livre),
+  );
+  final fichierEntites = File(p.join(dossierLivre.path, 'entites.yaml'));
+  if (!fichierEntites.existsSync()) {
+    stderr.writeln(
+      'Pas de ${p.relative(fichierEntites.path, from: racine.path)}.',
+    );
+    exitCode = 1;
+    return;
+  }
+  final versets = <(String, String)>[];
+  final fichiers = Directory(
+    p.join(racine.path, 'data', 'source', 'fraLSG', 'usfm'),
+  ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm'));
+  for (final f in fichiers) {
+    for (final v in lireFichierUsfm(f)) {
+      if (livreDepuisUsfm(v.livreUsfm).osis == livre) {
+        versets.add((idDepuisRawVerse(v), v.texte));
+      }
+    }
+  }
+  final lexiques = p.join(racine.path, 'data', 'lexiques');
+  final formesLexique = {
+    ...LexiqueNomsPropres.lire(File(p.join(lexiques, 'noms_propres.yaml')))
+        .formes,
+    ...File(p.join(lexiques, 'titres_divins.txt'))
+        .readAsLinesSync()
+        .map((l) => l.trim())
+        .where((l) => l.isNotEmpty),
+  };
+  final resultat = preannoter(
+    versets: versets,
+    entites: lireFormesEntites(fichierEntites),
+    formesLexique: formesLexique,
+    regles: lireRegles(
+      File(p.join(racine.path, 'data', 'regles', 'regles_preannotation.yaml')),
+      livre: livre,
+    ),
+  );
+  final fichierMentions = File(p.join(dossierLivre.path, 'mentions.yaml'));
+  final existantes = <YamlMap>[
+    if (fichierMentions.existsSync())
+      for (final e
+          in (loadYaml(fichierMentions.readAsStringSync()) as YamlList?) ??
+              YamlList())
+        if (e is YamlMap) e,
+  ];
+  fichierMentions.writeAsStringSync(
+    mentionsEnYaml(resultat.propositions, existantes: existantes),
+  );
+  final csv = File(p.join(racine.path, 'build', 'a_verifier_$livre.csv'))
+    ..createSync(recursive: true)
+    ..writeAsStringSync(
+      aVerifierEnCsv(resultat.propositions, {
+        for (final (id, texte) in versets) id: texte,
+      }),
+    );
+  final doutes = resultat.aVerifier.length;
+  stdout
+    ..writeln(
+      '${versets.length} versets, '
+      '${resultat.propositions.length} mentions proposées.',
+    )
+    ..writeln(
+      '${resultat.propositions.length - doutes} avec une confiance '
+      '≥ $seuilConfiance (relecture rapide), $doutes à vérifier : '
+      '${p.relative(csv.path, from: racine.path)}.',
+    )
+    ..writeln('Durée : ${chrono.elapsedMilliseconds} ms.');
+  if (resultat.sansEntite.isNotEmpty) {
+    stderr.writeln('Formes du lexique sans entité dans entites.yaml :');
+    for (final (verset, forme) in resultat.sansEntite) {
+      stderr.writeln('  $verset : $forme');
+    }
+    exitCode = 1;
+  }
 }

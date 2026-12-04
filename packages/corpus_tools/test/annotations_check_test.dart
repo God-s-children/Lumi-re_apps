@@ -138,6 +138,18 @@ void main() {
     expect(erreurs, [contains('la forme « Jean » est absente')]);
   });
 
+  test('la forme d’une mention doit être une des « formes » de l’entité', () {
+    expect(
+      controler({
+        'entites.yaml': '''
+- {id: PERS:jean-baptiste, type: personne, nom_affiche: Jean-Baptiste, formes: [Jean-Baptiste], description: x}
+''',
+        'mentions.yaml': '- {verset: Mark.1.1, forme: Jean, occurrence: 1, entite: PERS:jean-baptiste, statut: valide}\n',
+      }),
+      [contains('« Jean » n’est pas une des formes de PERS:jean-baptiste')],
+    );
+  });
+
   test('rangs en double ou non continus dans une séquence', () {
     final erreurs = controler({
       'evenements.yaml': '''

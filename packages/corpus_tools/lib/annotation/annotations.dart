@@ -109,6 +109,7 @@ class _Controle {
   final List<String> ordre;
   final List<ErreurAnnotation> erreurs = [];
   final Set<String> entites = {};
+  final Map<String, Set<String>> formesEntites = {};
   bool termine = false;
 
   List<ErreurAnnotation> verifier() {
@@ -276,6 +277,16 @@ class _Controle {
         _erreur(f, n, 'type « $type » incohérent avec le préfixe de $id');
       }
       if (!entites.add(id)) _erreur(f, n, 'identifiant en double : $id');
+      final formes = e['formes'];
+      if (formes != null) {
+        if (formes is! YamlList ||
+            formes.isEmpty ||
+            formes.any((x) => x is! String || x.isEmpty)) {
+          _erreur(f, n, '« formes » doit être une liste de textes non vides');
+        } else {
+          formesEntites[id] = {for (final x in formes) x as String};
+        }
+      }
       final h = e['homonymes'];
       if (h == null) continue;
       if (h is! YamlList) {
@@ -298,8 +309,14 @@ class _Controle {
       final verset = _verset(f, n, e, 'verset');
       final forme = _texte(f, n, e, 'forme');
       final occurrence = _entier(f, n, e, 'occurrence', min: 1);
-      _entite(f, n, e);
+      final entite = _entite(f, n, e);
       _statut(f, n, e);
+      final formesAdmises = formesEntites[entite];
+      if (forme != null &&
+          formesAdmises != null &&
+          !formesAdmises.contains(forme)) {
+        _erreur(f, n, '« $forme » n’est pas une des formes de $entite');
+      }
       final confiance = e['confiance'];
       if (confiance != null &&
           (confiance is! num || confiance < 0 || confiance > 1)) {

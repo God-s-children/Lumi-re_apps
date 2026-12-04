@@ -17,6 +17,10 @@ Commandes :
            contrôle les fichiers d'annotation de data/annotations/ (ou du
            dossier donné) : versets, entités, formes, rangs, péricopes,
            statuts (LUM-030)
+  preannoter <Livre>
+           propose une entité pour chaque mention de nom propre du livre
+           (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/
+           mentions.yaml et build/a_verifier_<Livre>.csv (LUM-031)
 
 Commandes prévues :
   build    construit build/corpus.sqlite et build/manifest.json (LUM-016)
