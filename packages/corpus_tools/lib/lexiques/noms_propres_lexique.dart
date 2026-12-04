@@ -38,6 +38,7 @@ class NomPropre {
 class LexiqueNomsPropres {
   LexiqueNomsPropres._(
     this.livres,
+    this.valides,
     this.relecteur,
     this.date,
     this.noms,
@@ -87,8 +88,25 @@ class LexiqueNomsPropres {
         ], aVerifier: aVerifier),
       );
     }
+    final valides = <String, (String, String)>{};
+    final listeValides = relecture['valides'];
+    if (listeValides != null) {
+      if (listeValides is! YamlList) {
+        throw const FormatException('relecture.valides : liste attendue');
+      }
+      for (final v in listeValides) {
+        if (v is! YamlMap) {
+          throw const FormatException('relecture.valides : entrée invalide');
+        }
+        valides[_texte(v, 'livre')] = (
+          _texte(v, 'relecteur'),
+          _texte(v, 'date'),
+        );
+      }
+    }
     return LexiqueNomsPropres._(
       [for (final l in livres) '$l'],
+      valides,
       '${relecture['relecteur'] ?? ''}',
       '${relecture['date'] ?? ''}',
       noms,
@@ -99,6 +117,9 @@ class LexiqueNomsPropres {
 
   /// Livres relus (codes OSIS).
   final List<String> livres;
+
+  /// Livres déjà validés à 100 % : code OSIS → (relecteur, date).
+  final Map<String, (String, String)> valides;
 
   /// Nom du relecteur, vide tant que la relecture n'est pas faite.
   final String relecteur;

@@ -28,6 +28,12 @@
 relecture:
   livres: [Gen, Exod, Lev, Num, Deut, Josh, Judg, Ruth, 1Sam, 2Sam, 1Kgs, 2Kgs, 1Chr, 2Chr, Ezra, Neh, Esth, Job, Ps, Prov, Eccl, Song, Isa, Jer, Lam, Ezek, Dan, Hos, Joel, Amos, Obad, Jonah, Mic, Nah, Hab, Zeph, Hag, Zech, Mal, Matt, Mark, Luke, John, Acts, Rom, 1Cor, 2Cor, Gal, Eph, Phil, Col, 1Thess, 2Thess, 1Tim, 2Tim, Titus, Phlm, Heb, Jas, 1Pet, 2Pet, 1John, 2John, 3John, Jude, Rev]
   prepare_par: Elie224
+  # Livres déjà validés à 100 % (J1 : Marc).
+  valides:
+    - livre: Mark
+      relecteur: Djo145
+      date: "2026-12-04"
+  # Relecteur et date de la validation des 66 livres (J2).
   relecteur: ""
   date: ""
 
@@ -22433,10 +22439,6 @@ a_trancher:
     question: "« l’Agneau » (Apocalypse) : titre divin ?"
   - forme: "Aï"
     question: "ville d’Aï, mais « aï » normalisé donne « ai », qui est un mot vide (j’ai) : garder le nom et retirer « ai » des mots vides ?"
-  - forme: "Esprit"
-    question: "« l’Esprit » : titre divin ?"
-  - forme: "Fils"
-    question: "« Fils de Dieu », « Fils de l’homme » : titre divin ?"
   - forme: "Fort"
     question: "« le Fort » : titre divin ?"
   - forme: "Juste"
@@ -22451,11 +22453,7 @@ a_trancher:
     question: "« la Parole » (Jean 1) : titre divin ?"
   - forme: "Puissant"
     question: "« le Puissant de Jacob » : titre divin ?"
-  - forme: "Père"
-    question: "majuscule de respect pour Dieu : titre divin ?"
   - forme: "Rocher"
     question: "« mon Rocher » : titre divin ?"
   - forme: "Roi"
     question: "« le Roi » : titre divin ?"
-  - forme: "Saint"
-    question: "« le Saint d’Israël », « le Saint de Dieu » : titre divin ?"

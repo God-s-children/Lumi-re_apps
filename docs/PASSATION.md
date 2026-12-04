@@ -10,6 +10,16 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-022, Marc validé
+
+- **Marc validé à 100 %** (critère J1 de LUM-022, #21) : relecteur **Djo145**, le 4 décembre 2026. C'est inscrit dans `relecture.valides` de `noms_propres.yaml`.
+- Décisions : **Père, Fils, Esprit et Saint sont des titres divins** (ajoutés à `titres_divins.txt`, retirés de `a_trancher`).
+- Restent à trancher pour les 66 livres : Agneau, Oint, Rocher, Juste, Roi, Maître, Parole, Puissant, Fort, **Aï** et **On** (conflit avec les mots vides « ai » et « on »).
+- Tests : « Marc validé, avec relecteur et date » et « livres validés : plus rien à trancher ni à vérifier ».
+- **LUM-031 est débloqué** (pré-annotateur des entités, sur Marc).
+
+---
+
 ## 4 décembre 2026 (fin d'après-midi) — Elie224 (Dev A) : LUM-022, premier jet des 66 livres
 
 **Fait (branche `lum-022-noms-propres-66-livres`, partie de `revue-j1-1`)**

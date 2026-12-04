@@ -80,6 +80,34 @@ void main() {
     expect(oublies, isEmpty, reason: 'candidats non classés : $oublies');
   });
 
+  test('Marc est validé à 100 %, avec relecteur et date (J1)', () {
+    final (relecteur, date) = lexique.valides['Mark']!;
+    expect(relecteur, isNotEmpty);
+    expect(date, matches(RegExp(r'^\d{4}-\d{2}-\d{2}$')));
+  });
+
+  test('livres validés : plus rien à trancher ni à vérifier', () {
+    final aVerifier = {for (final n in lexique.aVerifier) ...n.formes};
+    final aTrancher = lexique.aTrancher.toSet();
+    for (final livre in lexique.valides.keys) {
+      final candidats = extraireCandidats(
+        versets.where((v) => v.$1.split('.').first == livre),
+      );
+      for (final c in candidats) {
+        expect(
+          aVerifier,
+          isNot(contains(c.forme)),
+          reason: '$livre : ${c.forme}',
+        );
+        expect(
+          aTrancher,
+          isNot(contains(c.forme)),
+          reason: '$livre : ${c.forme}',
+        );
+      }
+    }
+  });
+
   test('le premier jet couvre les 66 livres', () {
     expect(lexique.livres, hasLength(66));
   });
