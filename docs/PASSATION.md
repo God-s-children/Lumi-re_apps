@@ -10,6 +10,20 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (début d'après-midi) — Elie224 (Dev A) : LUM-010
+
+**Fait (branche `lum-010-segond`)**
+- **LUM-010 (#11)** : archive USFM de fraLSG téléchargée le 4 décembre 2026 (fichiers datés du 30 octobre 2026), décompressée dans `data/source/fraLSG/usfm/` : 66 livres, chacun trouvé une fois par sa balise `\id`, plus 4 annexes d'eBible.org.
+- `data/source/fraLSG/SHA256SUMS` (70 fichiers) et empreinte de l'archive dans `LICENCE.md`.
+- Test `packages/corpus_tools/test/source_integrity_test.dart` : sommes identiques, aucun fichier non listé, 66 livres du canon.
+- `.gitattributes` : `usfm/` gardé octet pour octet ; `.gitignore` : l'archive `.zip` n'est pas versionnée.
+
+**En attente** : #130 (décision D23, qui ferme LUM-004) attend l'approbation de Djo145.
+
+**Suite pour Elie224** : LUM-011 (#12, parseur USFM), sur une branche partie de `lum-010-segond` tant que cette PR n'est pas fusionnée.
+
+---
+
 ## 4 décembre 2026 (après la reprise de LUM-004) — Elie224 (Dev A) : protection de `main`
 
 **Constat** : la règle « Protection main » est créée dans GitHub, mais **GitHub ne l'applique pas** : le dépôt est privé et l'organisation est au plan gratuit. Test fait avec la PR #129 (faute de formatage volontaire) : l'intégration continue échoue bien, mais la fusion reste possible.
