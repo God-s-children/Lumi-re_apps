@@ -1,0 +1,9 @@
+/// Cœur métier de Lumière, en Dart pur : modèles, générateur de questions,
+/// validateur, progression et encouragements.
+///
+/// Ce paquet n'importe jamais Flutter ni Drift (principe PR-4) : il se teste
+/// sans interface, sur la VM Dart comme dans le navigateur.
+library;
+
+/// Version du paquet `domain`.
+const String domainVersion = '0.0.1';

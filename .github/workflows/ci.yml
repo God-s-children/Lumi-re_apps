@@ -1,0 +1,43 @@
+# Intégration continue (LUM-004) : formatage, analyse et tests de tous les paquets.
+# Une pull request ne peut être fusionnée que si ce contrôle est vert.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  verifier:
+    name: Formatage, analyse et tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installer Flutter (version de .fvmrc)
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version-file: .fvmrc
+          cache: true
+
+      - name: Dépendances (espace de travail)
+        run: flutter pub get
+
+      - name: Formatage
+        run: dart format --output=none --set-exit-if-changed .
+
+      - name: Analyse
+        run: flutter analyze
+
+      - name: Tests du paquet domain
+        working-directory: packages/domain
+        run: dart test
+
+      - name: Tests des outils du corpus
+        working-directory: packages/corpus_tools
+        run: dart test
+
+      - name: Tests de l'application
+        working-directory: apps/mobile
+        run: flutter test

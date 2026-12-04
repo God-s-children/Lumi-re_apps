@@ -100,7 +100,7 @@ Pour que chacun avance **sans attendre l'autre** :
 
 | Semaine 1, à deux | Dev A (Elie224) | Dev B (Djo145) |
 | --- | --- | --- |
-| 007, 004 (B), 002, 003, 006, 001 (A), puis **040** ensemble | 010 → 011 → 012 → 013 → 020 → 021 (puis 022, relecture) → 030 → 031 (pour lancer 033 à 036 par les relecteurs) → 023 → 024 → 025 → 026 → 027 → **016** → 041 → 042 → 043 → 044 → 045 → 047 → 048 → 046 → 049 → **050** → 051 → 052 | 090 → **008** → 070 → 081 → 071 → **073** → 072 → 083 → 014 (à livrer avant que A arrive à 016) → 060 → 061 → 062 → 063 → 032 → 091 et 092 → 097 → 103 → 098 → 096 → 099 → 074 → 093 (après 050) |
+| 007, 004 (A, repris de B), 002, 003, 006, 001 (A), puis **040** ensemble | 010 → 011 → 012 → 013 → 020 → 021 (puis 022, relecture) → 030 → 031 (pour lancer 033 à 036 par les relecteurs) → 023 → 024 → 025 → 026 → 027 → **016** → 041 → 042 → 043 → 044 → 045 → 047 → 048 → 046 → 049 → **050** → 051 → 052 | 090 → **008** → 070 → 081 → 071 → **073** → 072 → 083 → 014 (à livrer avant que A arrive à 016) → 060 → 061 → 062 → 063 → 032 → 091 et 092 → 097 → 103 → 098 → 096 → 099 → 074 → 093 (après 050) |
 
 Fin de J1, à deux : 065, 037, puis **094**, où le vrai corpus et le vrai générateur remplacent les doublures.
 
@@ -999,7 +999,7 @@ Si un ticket se révèle plus gros que prévu (plus de 3 jours), on le **découp
 **Références** : section 21 de la feuille de route
 
 #### LUM-004 · Dépôt, monorepo et intégration continue
-**Dev B · M · Priorité P0 · J1** · `infra`
+**Dev A (repris par Elie224 le 4 décembre 2026, Djo145 étant indisponible) · M · Priorité P0 · J1** · `infra`
 **Dépend de** : LUM-007 · **Bloque** : tous les tickets qui touchent au code (LUM-008, puis LUM-010 et suivants, notamment LUM-040, LUM-090 et LUM-142)
 **Pourquoi P0** : sans dépôt ni intégration continue, impossible de travailler à deux sans se marcher dessus, ni de prouver qu'un ticket est terminé (« Done » exige une intégration continue verte).
 **Travail à faire** :
@@ -3296,7 +3296,7 @@ Après le lancement, chaque mise à jour ajoute l'annotation manuelle (palier B)
 | 001 | Licence Segond | A | S | P0 | J1 | — |
 | 002 | Registre des décisions | A+B | S | P1 | J1 | — |
 | 003 | Questions ouvertes | A+B | S | P0 | J1 | — |
-| 004 | Monorepo et CI | B | M | P0 | J1 | 007 |
+| 004 | Monorepo et CI | A | M | P0 | J1 | 007 |
 | 005 | Compte Google Play | Resp. | S | P1 | J2 | 003 |
 | 006 | Projet GitHub | Resp. | S | P0 | J1 | — |
 | 007 | Environnement de dev | A+B | S | P0 | J1 | — |

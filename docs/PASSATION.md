@@ -10,6 +10,29 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (midi) — Elie224 (Dev A) a repris LUM-004
+
+Djo145 étant indisponible, **Elie224 a repris LUM-004 (#6)** pour ne pas bloquer la suite. Djo145 relit la pull request.
+
+**Fait (branche `lum-004-monorepo`, partie de `lum-001-captures` : fusionner #127 d'abord)**
+- Espace de travail Dart à la racine (`pubspec.yaml` avec `workspace:`) : `packages/domain`, `packages/corpus_tools`, `apps/mobile` (Android et Web, `org.godschildren`, paquet `lumiere`).
+- Flutter figé en **3.50.1** dans `.fvmrc`. Chacun fait `fvm install` à la racine du dépôt.
+- Analyse stricte (`strict-casts`, `strict-raw-types`, `strict-inference`), `.gitattributes` (fins de ligne LF), `.gitignore`.
+- Intégration continue `.github/workflows/ci.yml` : formatage, analyse, tests des trois paquets.
+- Modèles de pull request et de ticket dans `.github/`.
+- Tests de fumée : `packages/domain/test/smoke_test.dart`, `packages/corpus_tools/test/smoke_test.dart`, `apps/mobile/test/smoke_test.dart`.
+
+**Reste pour fermer LUM-004 (à faire dans GitHub, par un administrateur)**
+- Protéger `main` : Settings → Rules → Rulesets → nouvelle règle sur `main` : pull request obligatoire, **1 approbation**, contrôle « Formatage, analyse et tests » obligatoire.
+- Vérifier qu'une pull request mal formatée est bloquée (critère d'acceptation).
+
+**Ce qui est débloqué**
+- Pour Djo145 : LUM-008 et LUM-090 (après LUM-040), et l'installation de ton poste avec `fvm install` à la racine.
+- Pour les deux : **LUM-040 (#41)**, à faire ensemble.
+- Pour Elie224 : **LUM-010** (télécharger la Segond), dès la fusion.
+
+---
+
 ## 4 décembre 2026 (fin de matinée) — Elie224 (Dev A)
 
 **Fait (branche `lum-001-captures`, pull request à relire par Djo145)**
