@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:corpus_tools/annotation/annotations.dart';
+import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
 import 'package:corpus_tools/annotation/preannotation.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
@@ -24,6 +25,8 @@ void main(List<String> arguments) {
       _annotationsCheck(arguments.length > 2 ? arguments[2] : null);
     case 'preannoter' when arguments.length > 1:
       _preannoter(arguments[1]);
+    case 'eligibilite':
+      _eligibilite();
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -204,4 +207,39 @@ void _preannoter(String livre) {
     }
     exitCode = 1;
   }
+}
+
+/// `eligibilite` : statut de chaque verset et statistiques livre par livre
+/// dans `build/rapport_eligibilite.md` (LUM-023).
+void _eligibilite() {
+  final racine = trouverRacine(Directory.current);
+  final data = p.join(racine.path, 'data');
+  final regles = ReglesEligibilite(
+    motsVides: lireLexique(File(p.join(data, 'lexiques', 'mots_vides.txt'))),
+    negations: lireLexique(File(p.join(data, 'lexiques', 'negations.txt'))),
+    nomsPropres: LexiqueNomsPropres.lire(
+      File(p.join(data, 'lexiques', 'noms_propres.yaml')),
+    ).formes.toSet(),
+  );
+  final versets = <(String, String)>[
+    for (final f in Directory(
+      p.join(data, 'source', 'fraLSG', 'usfm'),
+    ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
+      for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
+  ];
+  final statuts = regles.evaluerTout(
+    versets,
+    derogations: lireDerogations(
+      File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
+    ),
+  );
+  final rapport = File(p.join(racine.path, 'build', 'rapport_eligibilite.md'))
+    ..createSync(recursive: true)
+    ..writeAsStringSync(
+      rapportEligibilite(statuts, [for (final l in codesLivres) l.osis]),
+    );
+  final eligibles = statuts.values.where((s) => s.eligible).length;
+  stdout
+    ..writeln('${statuts.length} versets, $eligibles éligibles.')
+    ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
 }
