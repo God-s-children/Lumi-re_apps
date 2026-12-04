@@ -10,6 +10,26 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (fin d'après-midi) — Elie224 (Dev A) : revue de tout le travail du jour
+
+**Corrigé (branche `revue-j1-1`, partie de `lum-030-format-annotations`)**
+- **Bug du parseur (LUM-011)** : une ligne qui commençait par un marqueur de caractère (`\wj …`) ou par une note (`\x …`) était refusée comme « marqueur inconnu ». Elle continue maintenant le verset en cours. La Segond actuelle n'a pas ce cas, mais une mise à jour d'eBible.org aurait pu casser la lecture. Test ajouté.
+- **Bug du contrôle des annotations (LUM-030)** : « Jean » était compté dans « Jean-Baptiste », car le trait d'union n'était pas traité comme une partie du mot. Une mention fausse pouvait donc passer le contrôle. Test ajouté.
+- **LUM-013** : 30e cas de normalisation ajouté (« tout en majuscules »), comme le demande le ticket.
+- **CI** : `actions/checkout@v5` à la place de `v4` (Node 20 est obsolète).
+- **Documentation** : `packages/corpus_tools/README.md` liste les commandes et les dossiers (exigé par la définition de « Done ») ; les descriptions de `pubspec.yaml` sont en français.
+
+**Corrigé dans GitHub**
+- #11 (LUM-010) et #5 (LUM-002) : critères d'acceptation cochés.
+- #4 (LUM-001) : mention « À propos » notée sur LUM-102 (#88), comme demandé par le ticket ; critères cochés, sauf la validation par Djo145.
+
+**Reste à faire (personne d'autre ne le fera)**
+- **Djo145** : relire après coup #126, #127, #128 et #131 (fusionnées sans relecture) ; relire la chaîne #130 → #140 dans l'ordre ; valider Q6 et Q7 (#3) ; installer son poste (#9) ; LUM-014.
+- **Elie224** : vérifier les 10 chapitres dans Wikisource (LUM-015, #137) ; relire LUM-022 (#139) avec un relecteur ; LUM-006 (#8, projet GitHub) ; déplacer dans le projet les tickets en cours de relecture vers « In review » (#6, #12, #13, #14, #16, #19, #20, #21, #30).
+- **Question pour le binôme** : « aucune » (féminin de « aucun ») et « nulle » ne sont pas dans les négations, car le ticket LUM-020 fixe une liste de 10 mots. Faut-il les ajouter ? Si oui, il faut modifier le ticket et le test.
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-030
 
 **Fait (branche `lum-030-format-annotations`, partie de `lum-022-noms-propres-marc`)**

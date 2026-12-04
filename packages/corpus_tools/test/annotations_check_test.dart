@@ -122,6 +122,22 @@ void main() {
     );
   });
 
+  test('« Jean » ne compte pas dans « Jean-Baptiste »', () {
+    final dossier = Directory(p.join(racine.path, 'Mark'))
+      ..createSync(recursive: true);
+    File(p.join(dossier.path, 'livre.yaml'))
+        .writeAsStringSync('livre: Mark\nstatut: en_cours\n');
+    File(p.join(dossier.path, 'entites.yaml')).writeAsStringSync(entites);
+    File(p.join(dossier.path, 'mentions.yaml')).writeAsStringSync(
+      '- {verset: Mark.1.1, forme: Jean, occurrence: 1, '
+      'entite: PERS:jean-baptiste, statut: valide}\n',
+    );
+    final erreurs = verifierAnnotationsLivre(dossier, const [
+      ('Mark.1.1', 'Jean-Baptiste prêchait.'),
+    ]).map((e) => '$e');
+    expect(erreurs, [contains('la forme « Jean » est absente')]);
+  });
+
   test('rangs en double ou non continus dans une séquence', () {
     final erreurs = controler({
       'evenements.yaml': '''
