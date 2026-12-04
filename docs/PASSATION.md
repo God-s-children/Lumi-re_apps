@@ -10,6 +10,22 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-025
+
+**Fait (branche `lum-025-notoriete`, partie de `lum-024-masquables`)**
+- **LUM-025** : notoriété des versets à partir des références croisées d'OpenBible.info (licence CC-BY).
+  - Source figée dans `data/source/openbible/` : `cross_references.txt` (344 799 références, données du 30 novembre 2026), `SHA256SUMS`, `LICENCE.md` (licence, attribution, empreinte de l'archive). L'archive `cross-references.zip` reste ignorée par Git.
+  - `correspondance_kjv.tsv` : 1 383 identifiants KJV ramenés à la Segond (titres des psaumes, limites de chapitre différentes). Les chapitres à division de verset différente sont listés dans `LICENCE.md`, pour LUM-015 en J2.
+  - `packages/corpus_tools/lib/annotation/notoriete.dart` : notoriété brute = somme des votes positifs vers le verset (une plage compte pour chacun de ses versets) ; notoriété finale = rang centile parmi les versets éligibles du livre, entre 0 et 1, ex aequo au rang moyen.
+  - Surcharges : `data/regles/notoriete_surcharges.yaml` (le Notre Père, Matthieu 6:9-13, à 0,99).
+  - Commande `fvm dart run corpus_tools notoriete` : rapport `build/rapport_notoriete.md` (les 5 versets les plus cités de chaque livre).
+  - Test `packages/corpus_tools/test/notoriete_test.dart` : parsing, plages, votes négatifs, correspondance, bornes 0 et 1, surcharges, somme SHA-256 ; Jean 3:16 et Genèse 1:1 dans les 5 % supérieurs de leur livre.
+- Attribution pour LUM-102 (écran « À propos ») : « Références croisées : OpenBible.info, licence CC-BY. » (constante `attributionOpenBible`).
+
+**Suite pour Elie224** : LUM-026 (difficulté), puis LUM-027 (allocation des niveaux).
+
+---
+
 ## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-024
 
 **Fait (branche `lum-024-masquables`, partie de `lum-023-eligibilite`)**

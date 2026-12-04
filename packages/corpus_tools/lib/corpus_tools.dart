@@ -20,6 +20,10 @@ Commandes :
   eligibilite
            statut d'éligibilité de chaque verset ; statistiques livre par
            livre dans build/rapport_eligibilite.md (LUM-023)
+  notoriete
+           notoriété de chaque verset éligible (références croisées
+           d'OpenBible.info, centile par livre) ; les plus cités de chaque
+           livre dans build/rapport_notoriete.md (LUM-025)
   preannoter <Livre>
            propose une entité pour chaque mention de nom propre du livre
            (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/

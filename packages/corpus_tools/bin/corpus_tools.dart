@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:corpus_tools/annotation/annotations.dart';
 import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
+import 'package:corpus_tools/annotation/notoriete.dart';
 import 'package:corpus_tools/annotation/preannotation.dart';
 import 'package:corpus_tools/annotation/preannotation_locuteurs.dart';
 import 'package:corpus_tools/annotation/preannotation_pericopes.dart';
@@ -34,6 +35,8 @@ void main(List<String> arguments) {
       _preannoterPericopes(arguments[1]);
     case 'eligibilite':
       _eligibilite();
+    case 'notoriete':
+      _notoriete();
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -346,7 +349,20 @@ void _preannoterPericopes(String livre) {
 /// dans `build/rapport_eligibilite.md` (LUM-023).
 void _eligibilite() {
   final racine = trouverRacine(Directory.current);
-  final data = p.join(racine.path, 'data');
+  final statuts = _statutsEligibilite(p.join(racine.path, 'data'));
+  final rapport = File(p.join(racine.path, 'build', 'rapport_eligibilite.md'))
+    ..createSync(recursive: true)
+    ..writeAsStringSync(
+      rapportEligibilite(statuts, [for (final l in codesLivres) l.osis]),
+    );
+  final eligibles = statuts.values.where((s) => s.eligible).length;
+  stdout
+    ..writeln('${statuts.length} versets, $eligibles éligibles.')
+    ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
+}
+
+/// Statut d'éligibilité de chaque verset de la Segond (LUM-023).
+Map<String, StatutEligibilite> _statutsEligibilite(String data) {
   final regles = ReglesEligibilite(
     motsVides: lireLexique(File(p.join(data, 'lexiques', 'mots_vides.txt'))),
     negations: lireLexique(File(p.join(data, 'lexiques', 'negations.txt'))),
@@ -360,19 +376,54 @@ void _eligibilite() {
     ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
       for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
   ];
-  final statuts = regles.evaluerTout(
+  return regles.evaluerTout(
     versets,
     derogations: lireDerogations(
       File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
     ),
   );
-  final rapport = File(p.join(racine.path, 'build', 'rapport_eligibilite.md'))
+}
+
+/// `notoriete` : notoriété de chaque verset éligible (références croisées
+/// d'OpenBible.info, centile par livre, surcharges) ; les cinq versets les
+/// plus cités de chaque livre dans `build/rapport_notoriete.md` (LUM-025).
+void _notoriete() {
+  final racine = trouverRacine(Directory.current);
+  final data = p.join(racine.path, 'data');
+  final openbible = p.join(data, 'source', 'openbible');
+  final statuts = _statutsEligibilite(data);
+  final brute = notorieteBrute(
+    lireReferencesCroisees(
+      File(p.join(openbible, 'cross_references.txt')).readAsLinesSync(),
+    ),
+    versetsSegond: statuts.keys.toSet(),
+    correspondance: lireCorrespondance(
+      File(p.join(openbible, 'correspondance_kjv.tsv')),
+    ),
+  );
+  final scores = notorieteParLivre(brute.votes, [
+    for (final MapEntry(:key, :value) in statuts.entries)
+      if (value.eligible) key,
+  ]);
+  final inconnus = appliquerSurcharges(
+    scores,
+    lireSurcharges(File(p.join(data, 'regles', 'notoriete_surcharges.yaml'))),
+  );
+  final rapport = File(p.join(racine.path, 'build', 'rapport_notoriete.md'))
     ..createSync(recursive: true)
     ..writeAsStringSync(
-      rapportEligibilite(statuts, [for (final l in codesLivres) l.osis]),
+      rapportNotoriete(scores, brute.votes, [
+        for (final l in codesLivres) l.osis,
+      ], ignorees: brute.ignorees),
     );
-  final eligibles = statuts.values.where((s) => s.eligible).length;
   stdout
-    ..writeln('${statuts.length} versets, $eligibles éligibles.')
+    ..writeln('${scores.length} versets éligibles notés.')
     ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
+  if (brute.ignorees.isNotEmpty || inconnus.isNotEmpty) {
+    stderr.writeln(
+      'Cibles sans verset Segond : ${brute.ignorees.length} ; '
+      'surcharges sur des versets non éligibles : ${inconnus.join(', ')}',
+    );
+    exitCode = 1;
+  }
 }
