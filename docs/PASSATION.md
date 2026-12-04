@@ -14,8 +14,8 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 **Fait (branche `lum-021-noms-propres`, partie de `lum-015-integrite`)**
 - **LUM-021 (#20)** : `packages/corpus_tools/lib/annotation/noms_propres.dart`. Un candidat est un mot à majuscule **hors début de phrase** (début de verset, ou après `.`, `!`, `?`, `:`, `…`, guillemet ou parenthèse ouvrants). Les noms composés restent entiers (`Jésus-Christ`) ; l'apostrophe sépare (`d’Israël` donne `Israël`).
-- Commande `corpus_tools noms-propres` (dans `packages/corpus_tools`) : écrit `build/noms_propres_candidats.csv` avec les colonnes `forme, occurrences, en_minuscule, suggestion, variantes_proches, exemple, extrait`.
-- Aides pour la relecture (LUM-022) : `en_minuscule` (« Pierre » et « pierre ») et `suggestion` (« mot vide : rejeter » pour « Et », « Car »… qui commencent un vers poétique). Variantes proches : distance d'édition 1 (formes de 4 lettres ou moins) ou 2 (au-delà), par exemple Saül et Saul.
+- Commande `corpus_tools noms-propres` (dans `packages/corpus_tools`) : écrit `build/noms_propres_candidats.csv` avec les colonnes `forme, occurrences, en_minuscule, suggestion, variantes_orthographe, variantes_proches, exemple, extrait`.
+- Aides pour la relecture (LUM-022) : `en_minuscule` (« Pierre » et « pierre ») et `suggestion` (« mot vide : rejeter » pour « Et », « Car »… qui commencent un vers poétique). Variantes en deux colonnes : `variantes_orthographe` (signal fort : mêmes lettres sans accents, comme Saül et Saul, Égypte et Egypte, ou simple pluriel, comme Lévite et Lévites) et `variantes_proches` (signal faible : une lettre de différence, pour les noms de 6 lettres ou plus, comme Barsabas et Barsabbas). La distance 2 demandée par le ticket a été écartée : elle signalait les deux tiers de la liste, car les noms bibliques se ressemblent (Aaron, Ardon, Arnon, Saron…).
 - Test `packages/corpus_tools/test/noms_propres_extraction_test.dart`.
 
 **Suite pour Elie224** : LUM-022 (relecture des candidats, avec un relecteur), puis LUM-030.

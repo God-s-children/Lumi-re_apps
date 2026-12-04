@@ -41,8 +41,14 @@ class CandidatNomPropre {
   /// Vrai si la forme normalisée est un mot vide (LUM-020).
   bool motVide = false;
 
-  /// Autres candidats proches (distance d'édition 1 ou 2), par exemple
-  /// `Saul` pour `Saül`.
+  /// Même nom écrit autrement : mêmes lettres une fois les accents et la
+  /// casse retirés (`Saul` pour `Saül`, `Egypte` pour `Égypte`), ou simple
+  /// pluriel (`Lévites` pour `Lévite`). Signal fort pour LUM-022.
+  final List<String> variantesOrthographe = [];
+
+  /// Autres candidats à une lettre près (sans tenir compte des accents),
+  /// pour les formes de 6 lettres ou plus (`Barsabbas` pour `Barsabas`).
+  /// Signal faible : les noms bibliques se ressemblent souvent.
   final List<String> variantes = [];
 
   /// Indication pour le relecteur de LUM-022.
@@ -103,32 +109,47 @@ bool _debutDePhrase(String texte, int position) {
   return i < 0 || _finsDePhrase.contains(texte[i]);
 }
 
-/// Distance maximale admise entre deux variantes : 1 pour les formes
-/// courtes (4 lettres ou moins), 2 au-delà.
-int _distanceMax(String a, String b) => a.length <= 4 || b.length <= 4 ? 1 : 2;
+/// Longueur minimale (sans accents) pour chercher des variantes proches.
+const int _longueurVariantesProches = 6;
 
 void _signalerVariantes(List<CandidatNomPropre> candidats) {
+  final cles = {for (final c in candidats) c: normaliser(c.forme)};
+  final parCle = <String, List<CandidatNomPropre>>{};
   final parLongueur = <int, List<CandidatNomPropre>>{};
   for (final c in candidats) {
-    if (c.forme.length >= 3) {
-      parLongueur.putIfAbsent(c.forme.length, () => []).add(c);
+    final cle = cles[c]!;
+    parCle.putIfAbsent(cle, () => []).add(c);
+    if (cle.length >= _longueurVariantesProches) {
+      parLongueur.putIfAbsent(cle.length, () => []).add(c);
     }
   }
   for (final c in candidats) {
-    final n = c.forme.length;
-    if (n < 3) continue;
-    for (var longueur = n - 2; longueur <= n + 2; longueur++) {
+    final cle = cles[c]!;
+    final orthographe = <String>{
+      for (final autre in [
+        ...?parCle[cle],
+        ...?parCle['${cle}s'],
+        if (cle.endsWith('s')) ...?parCle[cle.substring(0, cle.length - 1)],
+      ])
+        if (!identical(autre, c)) autre.forme,
+    };
+    c.variantesOrthographe.addAll(orthographe.toList()..sort());
+
+    if (cle.length < _longueurVariantesProches) continue;
+    final proches = <String>{};
+    for (
+      var longueur = cle.length - 1;
+      longueur <= cle.length + 1;
+      longueur++
+    ) {
       for (final autre
           in parLongueur[longueur] ?? const <CandidatNomPropre>[]) {
-        if (identical(autre, c)) continue;
-        final max = _distanceMax(c.forme, autre.forme);
-        if ((longueur - n).abs() > max) continue;
-        if (distanceEdition(c.forme, autre.forme, max) <= max) {
-          c.variantes.add(autre.forme);
-        }
+        if (identical(autre, c) || orthographe.contains(autre.forme)) continue;
+        if (distanceEdition(cle, cles[autre]!, 1) <= 1)
+          proches.add(autre.forme);
       }
     }
-    c.variantes.sort();
+    c.variantes.addAll(proches.toList()..sort());
   }
 }
 
@@ -168,8 +189,8 @@ String _champCsv(Object valeur) {
 String candidatsEnCsv(List<CandidatNomPropre> candidats) {
   final b = StringBuffer()
     ..writeln(
-      'forme,occurrences,en_minuscule,suggestion,variantes_proches,'
-      'exemple,extrait',
+      'forme,occurrences,en_minuscule,suggestion,variantes_orthographe,'
+      'variantes_proches,exemple,extrait',
     );
   for (final c in candidats) {
     b.writeln(
@@ -178,6 +199,7 @@ String candidatsEnCsv(List<CandidatNomPropre> candidats) {
         c.occurrences,
         c.enMinuscule,
         c.suggestion,
+        c.variantesOrthographe.join(' ; '),
         c.variantes.join(' ; '),
         c.exempleId,
         c.extrait,

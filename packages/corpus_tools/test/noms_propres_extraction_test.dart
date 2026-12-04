@@ -57,11 +57,23 @@ void main() {
       expect(c['Car']!.suggestion, startsWith('mot vide'));
     });
 
-    test('variantes proches signalées (Saül et Saul)', () {
-      final c = extraire(['le roi Saül, puis Saul de Tarse, et Nathan']);
-      expect(c['Saül']!.variantes, ['Saul']);
-      expect(c['Saul']!.variantes, ['Saül']);
-      expect(c['Nathan']!.variantes, isEmpty);
+    test('variantes d’orthographe : accents et pluriel', () {
+      final c = extraire([
+        'le roi Saül, puis Saul de Tarse, les Lévites, un Lévite, et Nathan',
+      ]);
+      expect(c['Saül']!.variantesOrthographe, ['Saul']);
+      expect(c['Saul']!.variantesOrthographe, ['Saül']);
+      expect(c['Lévite']!.variantesOrthographe, ['Lévites']);
+      expect(c['Lévites']!.variantesOrthographe, ['Lévite']);
+      expect(c['Nathan']!.variantesOrthographe, isEmpty);
+    });
+
+    test('variantes proches : une lettre, 6 lettres ou plus', () {
+      final c = extraire(['avec Barsabas, Barsabbas, Aaron, Arnon, Nathanaël']);
+      expect(c['Barsabas']!.variantes, ['Barsabbas']);
+      expect(c['Barsabbas']!.variantes, ['Barsabas']);
+      expect(c['Aaron']!.variantes, isEmpty, reason: 'moins de 6 lettres');
+      expect(c['Nathanaël']!.variantes, isEmpty);
     });
 
     test('distance d’édition', () {
@@ -76,7 +88,7 @@ void main() {
       );
       final lignes = csv.trim().split('\n');
       expect(lignes.first, startsWith('forme,occurrences,en_minuscule'));
-      expect(lignes[1], startsWith('Éden,1,0,nom propre probable,,Gen.2.8,'));
+      expect(lignes[1], startsWith('Éden,1,0,nom propre probable,,,Gen.2.8,'));
       expect(lignes[1], endsWith('"un jardin en Éden, du côté"'));
     });
   });
@@ -104,7 +116,7 @@ void main() {
     expect(versets, hasLength(31170));
     expect(candidats.keys, containsAll(['Israël', 'Jérusalem', 'Moïse']));
     expect(candidats['Israël']!.suggestion, 'nom propre probable');
-    expect(candidats['Saül']!.variantes, contains('Saul'));
+    expect(candidats['Saül']!.variantesOrthographe, contains('Saul'));
     expect(candidats['Et']!.motVide, isTrue);
     expect(livres.length, greaterThan(60));
   });

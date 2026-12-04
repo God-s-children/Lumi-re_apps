@@ -68,12 +68,15 @@ void _nomsPropres() {
       File(p.join(racine.path, 'build', 'noms_propres_candidats.csv'))
         ..createSync(recursive: true)
         ..writeAsStringSync(candidatsEnCsv(candidats));
-  final avecVariantes = candidats.where((c) => c.variantes.isNotEmpty).length;
+  final orthographe = candidats
+      .where((c) => c.variantesOrthographe.isNotEmpty)
+      .length;
+  final proches = candidats.where((c) => c.variantes.isNotEmpty).length;
   stdout
     ..writeln('${versets.length} versets lus, ${fichiers.length} livres.')
     ..writeln(
-      '${candidats.length} candidats, dont $avecVariantes avec des '
-      'variantes proches.',
+      '${candidats.length} candidats : $orthographe avec une variante '
+      "d'orthographe, $proches avec une variante proche.",
     )
     ..writeln('Liste : ${p.relative(sortie.path, from: racine.path)}');
 }
