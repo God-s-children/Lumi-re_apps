@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-024
+
+**Fait (branche `lum-024-masquables`, partie de `lum-023-eligibilite`)**
+- **LUM-024 (#23)** : `packages/corpus_tools/lib/annotation/masquables.dart`. Pour chaque verset éligible, les mots porteurs de sens (ni mots vides, ni négations), chacun avec :
+  - sa forme affichée, sa forme normalisée, sa catégorie (`nom_propre`, `titre_divin`, `autre`) ;
+  - sa position (index du premier et du dernier caractère) et son rang (`occurrence`), qui distingue deux mots identiques ;
+  - son score : nom propre +3, titre divin +2, rareté dans le livre façon IDF de +0 à +2, au moins 5 lettres +1.
+- Tri par score décroissant, puis par position. `masquer()` et `remplir()` pour les trous ; `masquablesEnJson()` donne le futur `maskable_json` de LUM-016.
+- Exemple, Marc 4:39 : réveillé, calme, Tais-toi, cessa, menaça, Silence, grand, vent, vent, mer, dit.
+- Test `packages/corpus_tools/test/masquables_test.dart` : l'ordre attendu sur Marc 4:39, les deux « vent », ni mots vides ni négations, catégories et bonus. Sur toute la Segond, chaque verset éligible a au moins un mot, et masquer puis remplir redonne le texte exact.
+
+**Suite pour Elie224** : LUM-025 (notoriété, OpenBible.info) : il faudra télécharger l'archive des références croisées, comme pour la Segond.
+
+---
+
 ## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-023
 
 **Fait (branche `lum-023-eligibilite`, partie de `lum-031-preannotation`)**
