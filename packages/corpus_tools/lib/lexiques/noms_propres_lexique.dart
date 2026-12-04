@@ -11,7 +11,12 @@ const Set<String> typesNomsPropres = {'personne', 'lieu', 'peuple', 'autre'};
 /// Un nom propre validé : forme canonique, variantes et type.
 class NomPropre {
   /// Crée un nom propre.
-  const NomPropre(this.canonique, this.type, this.variantes);
+  const NomPropre(
+    this.canonique,
+    this.type,
+    this.variantes, {
+    this.aVerifier = false,
+  });
 
   /// Forme canonique (`Saül`).
   final String canonique;
@@ -21,6 +26,9 @@ class NomPropre {
 
   /// Autres formes du même nom (`Saul`).
   final List<String> variantes;
+
+  /// Vrai si le premier jet marque ce nom comme douteux (`a_verifier`).
+  final bool aVerifier;
 
   /// Toutes les formes : la canonique puis les variantes.
   List<String> get formes => [canonique, ...variantes];
@@ -63,6 +71,12 @@ class LexiqueNomsPropres {
       if (variantes is! YamlList) {
         throw FormatException('$canonique : variantes doit être une liste');
       }
+      final aVerifier = entree['a_verifier'] ?? false;
+      if (aVerifier is! bool) {
+        throw FormatException(
+          '$canonique : a_verifier doit valoir true ou false',
+        );
+      }
       noms.add(
         NomPropre(canonique, type, [
           for (final v in variantes)
@@ -70,7 +84,7 @@ class LexiqueNomsPropres {
               v
             else
               throw FormatException('$canonique : variante invalide « $v »'),
-        ]),
+        ], aVerifier: aVerifier),
       );
     }
     return LexiqueNomsPropres._(
@@ -101,9 +115,19 @@ class LexiqueNomsPropres {
   /// Candidats encore à trancher par le relecteur.
   final List<String> aTrancher;
 
-  /// Vrai quand le relecteur a signé et qu'il ne reste rien à trancher.
+  /// Noms encore marqués `a_verifier`.
+  List<NomPropre> get aVerifier => [
+    for (final n in noms)
+      if (n.aVerifier) n,
+  ];
+
+  /// Vrai quand le relecteur a signé et qu'il ne reste rien à trancher ni à
+  /// vérifier.
   bool get valide =>
-      relecteur.isNotEmpty && date.isNotEmpty && aTrancher.isEmpty;
+      relecteur.isNotEmpty &&
+      date.isNotEmpty &&
+      aTrancher.isEmpty &&
+      aVerifier.isEmpty;
 
   /// Toutes les formes des noms validés.
   List<String> get formes => [for (final n in noms) ...n.formes];

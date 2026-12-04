@@ -80,13 +80,19 @@ void main() {
     expect(oublies, isEmpty, reason: 'candidats non classés : $oublies');
   });
 
+  test('le premier jet couvre les 66 livres', () {
+    expect(lexique.livres, hasLength(66));
+  });
+
   test(
-    'relecture signée : nom, date et plus rien à trancher',
+    'relecture signée : nom, date, plus rien à trancher ni à vérifier',
     () {
+      expect(lexique.aTrancher, isEmpty);
+      expect(lexique.aVerifier.map((n) => n.canonique), isEmpty);
       expect(lexique.valide, isTrue);
     },
     skip: lexique.relecteur.isEmpty
-        ? 'premier jet : relecture de Marc pas encore signée'
+        ? 'premier jet : relecture pas encore signée'
         : false,
   );
 }

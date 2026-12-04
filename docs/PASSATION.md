@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (fin d'après-midi) — Elie224 (Dev A) : LUM-022, premier jet des 66 livres
+
+**Fait (branche `lum-022-noms-propres-66-livres`, partie de `revue-j1-1`)**
+- **LUM-022 (#21)** : `data/lexiques/noms_propres.yaml` couvre maintenant **toute la Bible**, et plus seulement Marc. Il contient 3 206 noms (2 542 personnes, 439 lieux, 213 peuples, 12 « autres »), 663 candidats rejetés (mots vides, verbes, noms communs en tête de vers) et 15 cas **à trancher**.
+- **Classement automatique** d'après le contexte dans tout le texte : « fils de X », « le roi X », « X engendra » donnent une personne ; « ville de X », « pays de X », « désert de X » donnent un lieu ; les terminaisons -ites, -iens, -éens, -ins donnent un peuple. Le champ `note` donne les indices. Les choix faits à la main pour Marc sont gardés. Sans indice, le type par défaut est « personne » : les villes des listes de Josué (« Kabtseel, Éder, Jagur… ») sont donc souvent classées « personne » et marquées `a_verifier`. Sur un échantillon de 58 noms connus, 26 lieux sur 29 et 25 personnes sur 29 sont bien classés.
+- **1 837 noms marqués `a_verifier`** : peu d'indices, indices contradictoires, mot qui existe aussi en minuscule, nom vu seulement en début de phrase, formes regroupées (Égypte et Egypte, Lévite et Lévites…). Saül et Saul restent séparés.
+- **Titres divins** (`titres_divins.txt`) : Éternel, Dieu, Seigneur, Christ, Jésus-Christ, Très-Haut, Tout-Puissant, Saint-Esprit, Esprit-Saint, Messie, Emmanuel, Sauveur, Créateur.
+- **Anges et puissances**, de type « autre » : Michel, Gabriel, Satan, Béelzébul, Bélial, Abaddon, Apollyon.
+- **À trancher** : 13 titres possibles (Père, Fils, Esprit, Saint, Agneau, Oint, Rocher, Juste, Roi, Maître, Parole, Puissant, Fort) et 2 conflits avec les mots vides : **Aï** (la ville ; normalisé, il donne « ai », un mot vide) et **On** (la ville d'Égypte ; « on » est un mot vide).
+- Le test « relecture signée » exige désormais aussi qu'il ne reste aucun `a_verifier`.
+
+**Pour relire** : commencer par Marc (J1), puis livre par livre (les entrées sont rangées par livre de première apparition). Pour chaque entrée douteuse, corriger le type si besoin, puis retirer `a_verifier`.
+
+---
+
 ## 4 décembre 2026 (fin d'après-midi) — Elie224 (Dev A) : revue de tout le travail du jour
 
 **Corrigé (branche `revue-j1-1`, partie de `lum-030-format-annotations`)**
