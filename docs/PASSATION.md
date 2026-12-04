@@ -10,6 +10,20 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-028
+
+**Fait (branche `lum-028-echantillon`, partie de `lum-027-allocation`)**
+- **LUM-028** : `packages/corpus_tools/lib/annotation/echantillon.dart` et la commande `fvm dart run corpus_tools sample --livre X --n 50 --graine Y [--forcer]`.
+  - Écrit `docs/relectures/<livre>.csv` (UTF-8 avec BOM, séparateur `;`) : id, texte, éligible, motif, mots masquables, puis « ok ? » et « commentaire » à remplir.
+  - Tirage reproductible avec un générateur xorshift32 écrit dans le projet (l'algorithme de `Random` de Dart n'est pas garanti d'une version à l'autre) ; n versets, ou tous si le livre en a moins (LUM-029).
+  - Refuse d'écraser un fichier existant sans `--forcer`.
+  - Mode d'emploi pour les relecteurs : `docs/relectures/README.md`.
+- Test `packages/corpus_tools/test/sample_test.dart` : même graine donne le même échantillon (avec des valeurs figées), nombre de lignes égal à n, CSV (BOM, en-tête, champs protégés), 50 versets de Marc.
+
+**Suite pour Elie224** : LUM-016 dès que LUM-014 (Djo145) est livré ; relance faite sur #15.
+
+---
+
 ## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-027
 
 **Fait (branche `lum-027-allocation`, partie de `lum-026-difficulte`)**

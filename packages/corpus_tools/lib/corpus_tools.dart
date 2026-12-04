@@ -32,6 +32,10 @@ Commandes :
            répartit les versets éligibles de chaque livre en niveaux, du
            plus facile au plus difficile ; résumé dans
            build/rapport_allocation.md (LUM-027)
+  sample --livre <Livre> [--n 50] [--graine 1] [--forcer]
+           tire n versets du livre (tous s'il en a moins), de façon
+           reproductible, et écrit docs/relectures/<Livre>.csv à remplir
+           par les relecteurs (LUM-028)
   preannoter <Livre>
            propose une entité pour chaque mention de nom propre du livre
            (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/

@@ -1,9 +1,11 @@
 import 'dart:io';
 
-import 'package:corpus_tools/annotation/annotations.dart';
 import 'package:corpus_tools/annotation/allocation.dart';
+import 'package:corpus_tools/annotation/annotations.dart';
 import 'package:corpus_tools/annotation/difficulte.dart';
+import 'package:corpus_tools/annotation/echantillon.dart';
 import 'package:corpus_tools/annotation/eligibilite.dart';
+import 'package:corpus_tools/annotation/masquables.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
 import 'package:corpus_tools/annotation/preannotation.dart';
@@ -36,6 +38,8 @@ void main(List<String> arguments) {
       _difficulte();
     case 'allocation':
       _allocation();
+    case 'sample':
+      _sample(arguments.sublist(1));
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -350,4 +354,104 @@ void _allocation() {
       '$niveaux niveaux dans ${allocation.length} livres.',
     )
     ..writeln('Rapport : ${p.relative(rapport.path, from: racine.path)}');
+}
+
+/// `sample --livre X [--n 50] [--graine 1] [--forcer]` : tire un
+/// échantillon reproductible du livre X et écrit
+/// `docs/relectures/<X>.csv` pour la relecture du palier A (LUM-028).
+/// Refuse d'écraser un fichier existant (déjà relu, peut-être) sans
+/// `--forcer`.
+void _sample(List<String> options) {
+  String? livre;
+  var n = 50;
+  var graine = 1;
+  var forcer = false;
+  for (var i = 0; i < options.length; i++) {
+    final valeur = i + 1 < options.length ? options[i + 1] : null;
+    switch (options[i]) {
+      case '--livre' when valeur != null:
+        livre = valeur;
+        i++;
+      case '--n' when valeur != null && int.tryParse(valeur) != null:
+        n = int.parse(valeur);
+        i++;
+      case '--graine' when valeur != null && int.tryParse(valeur) != null:
+        graine = int.parse(valeur);
+        i++;
+      case '--forcer':
+        forcer = true;
+      default:
+        livre = null;
+        i = options.length;
+    }
+  }
+  if (livre == null || n < 1 || !codesLivres.any((l) => l.osis == livre)) {
+    stderr.writeln(
+      'Usage : sample --livre <code OSIS> [--n 50] [--graine 1] [--forcer]',
+    );
+    exitCode = 64;
+    return;
+  }
+  final racine = trouverRacine(Directory.current);
+  final data = p.join(racine.path, 'data');
+  final sortie = File(p.join(racine.path, 'docs', 'relectures', '$livre.csv'));
+  if (sortie.existsSync() && !forcer) {
+    stderr.writeln(
+      '${p.relative(sortie.path, from: racine.path)} existe déjà '
+      '(peut-être déjà relu) : ajoutez --forcer pour le remplacer.',
+    );
+    exitCode = 1;
+    return;
+  }
+  final versets = <(String, String)>[
+    for (final f in Directory(
+      p.join(data, 'source', 'fraLSG', 'usfm'),
+    ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
+      for (final v in lireFichierUsfm(f))
+        if (livreDepuisUsfm(v.livreUsfm).osis == livre)
+          (idDepuisRawVerse(v), v.texte),
+  ];
+  final motsVides = lireLexique(
+    File(p.join(data, 'lexiques', 'mots_vides.txt')),
+  );
+  final negations = lireLexique(
+    File(p.join(data, 'lexiques', 'negations.txt')),
+  );
+  final nomsPropres = LexiqueNomsPropres.lire(
+    File(p.join(data, 'lexiques', 'noms_propres.yaml')),
+  ).formes.toSet();
+  final statuts =
+      ReglesEligibilite(
+        motsVides: motsVides,
+        negations: negations,
+        nomsPropres: nomsPropres,
+      ).evaluerTout(
+        versets,
+        derogations: lireDerogations(
+          File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
+        ),
+      );
+  final calcul = CalculMasquables(
+    motsVides: motsVides,
+    negations: negations,
+    nomsPropres: nomsPropres,
+    titresDivins: File(p.join(data, 'lexiques', 'titres_divins.txt'))
+        .readAsLinesSync()
+        .map((l) => l.trim())
+        .where((l) => l.isNotEmpty)
+        .toSet(),
+    versetsDuLivre: versets,
+  );
+  final lignes = lignesRelecture(
+    tirerEchantillon(versets, n, graine),
+    statuts,
+    calcul,
+  );
+  sortie
+    ..createSync(recursive: true)
+    ..writeAsStringSync(echantillonEnCsv(lignes));
+  stdout.writeln(
+    '${lignes.length} versets sur ${versets.length} '
+    '(graine $graine) : ${p.relative(sortie.path, from: racine.path)}',
+  );
 }
