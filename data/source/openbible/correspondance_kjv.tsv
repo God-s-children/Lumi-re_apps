@@ -1,0 +1,1397 @@
+# Correspondance entre la versification d’OpenBible.info (KJV) et celle de la Segond 1910 (LUM-025).
+#
+# Une ligne par verset dont l’identifiant diffère : identifiant KJV, identifiant Segond, raison.
+# Tout verset absent de cette table a le même identifiant dans les deux versifications.
+# Construite le 4 décembre 2026 en comparant le nombre de versets de chaque chapitre (table
+# data/source/versification_reference.txt) au plus grand verset cité par OpenBible.info :
+# - Psaumes : la Segond compte le titre comme verset 1 (parfois 1 et 2) ; le verset KJV n
+#   devient le verset n+1 (ou n+2).
+# - Ailleurs : quand une limite de chapitre diffère (Exode 7-8, Lévitique 5-6…), les versets
+#   des chapitres concernés sont mis en correspondance dans l’ordre.
+# - Division de verset différente à l’intérieur d’un chapitre (1 Samuel 20, Marc 9…) : les
+#   identifiants restent les mêmes ; un verset KJV en trop en fin de chapitre est rattaché
+#   au dernier verset Segond. Liste dans LICENCE.md. LUM-015 complétera cette table en J2.
+
+Exod.8.1	Exod.7.26	limite de chapitre différente (Exod 7-8)
+Exod.8.2	Exod.7.27	limite de chapitre différente (Exod 7-8)
+Exod.8.3	Exod.7.28	limite de chapitre différente (Exod 7-8)
+Exod.8.4	Exod.7.29	limite de chapitre différente (Exod 7-8)
+Exod.8.5	Exod.8.1	limite de chapitre différente (Exod 7-8)
+Exod.8.6	Exod.8.2	limite de chapitre différente (Exod 7-8)
+Exod.8.7	Exod.8.3	limite de chapitre différente (Exod 7-8)
+Exod.8.8	Exod.8.4	limite de chapitre différente (Exod 7-8)
+Exod.8.9	Exod.8.5	limite de chapitre différente (Exod 7-8)
+Exod.8.10	Exod.8.6	limite de chapitre différente (Exod 7-8)
+Exod.8.11	Exod.8.7	limite de chapitre différente (Exod 7-8)
+Exod.8.12	Exod.8.8	limite de chapitre différente (Exod 7-8)
+Exod.8.13	Exod.8.9	limite de chapitre différente (Exod 7-8)
+Exod.8.14	Exod.8.10	limite de chapitre différente (Exod 7-8)
+Exod.8.15	Exod.8.11	limite de chapitre différente (Exod 7-8)
+Exod.8.16	Exod.8.12	limite de chapitre différente (Exod 7-8)
+Exod.8.17	Exod.8.13	limite de chapitre différente (Exod 7-8)
+Exod.8.18	Exod.8.14	limite de chapitre différente (Exod 7-8)
+Exod.8.19	Exod.8.15	limite de chapitre différente (Exod 7-8)
+Exod.8.20	Exod.8.16	limite de chapitre différente (Exod 7-8)
+Exod.8.21	Exod.8.17	limite de chapitre différente (Exod 7-8)
+Exod.8.22	Exod.8.18	limite de chapitre différente (Exod 7-8)
+Exod.8.23	Exod.8.19	limite de chapitre différente (Exod 7-8)
+Exod.8.24	Exod.8.20	limite de chapitre différente (Exod 7-8)
+Exod.8.25	Exod.8.21	limite de chapitre différente (Exod 7-8)
+Exod.8.26	Exod.8.22	limite de chapitre différente (Exod 7-8)
+Exod.8.27	Exod.8.23	limite de chapitre différente (Exod 7-8)
+Exod.8.28	Exod.8.24	limite de chapitre différente (Exod 7-8)
+Exod.8.29	Exod.8.25	limite de chapitre différente (Exod 7-8)
+Exod.8.30	Exod.8.26	limite de chapitre différente (Exod 7-8)
+Exod.8.31	Exod.8.27	limite de chapitre différente (Exod 7-8)
+Exod.8.32	Exod.8.28	limite de chapitre différente (Exod 7-8)
+Lev.6.1	Lev.5.20	limite de chapitre différente (Lev 5-6)
+Lev.6.2	Lev.5.21	limite de chapitre différente (Lev 5-6)
+Lev.6.3	Lev.5.22	limite de chapitre différente (Lev 5-6)
+Lev.6.4	Lev.5.23	limite de chapitre différente (Lev 5-6)
+Lev.6.5	Lev.5.24	limite de chapitre différente (Lev 5-6)
+Lev.6.6	Lev.5.25	limite de chapitre différente (Lev 5-6)
+Lev.6.7	Lev.5.26	limite de chapitre différente (Lev 5-6)
+Lev.6.8	Lev.6.1	limite de chapitre différente (Lev 5-6)
+Lev.6.9	Lev.6.2	limite de chapitre différente (Lev 5-6)
+Lev.6.10	Lev.6.3	limite de chapitre différente (Lev 5-6)
+Lev.6.11	Lev.6.4	limite de chapitre différente (Lev 5-6)
+Lev.6.12	Lev.6.5	limite de chapitre différente (Lev 5-6)
+Lev.6.13	Lev.6.6	limite de chapitre différente (Lev 5-6)
+Lev.6.14	Lev.6.7	limite de chapitre différente (Lev 5-6)
+Lev.6.15	Lev.6.8	limite de chapitre différente (Lev 5-6)
+Lev.6.16	Lev.6.9	limite de chapitre différente (Lev 5-6)
+Lev.6.17	Lev.6.10	limite de chapitre différente (Lev 5-6)
+Lev.6.18	Lev.6.11	limite de chapitre différente (Lev 5-6)
+Lev.6.19	Lev.6.12	limite de chapitre différente (Lev 5-6)
+Lev.6.20	Lev.6.13	limite de chapitre différente (Lev 5-6)
+Lev.6.21	Lev.6.14	limite de chapitre différente (Lev 5-6)
+Lev.6.22	Lev.6.15	limite de chapitre différente (Lev 5-6)
+Lev.6.23	Lev.6.16	limite de chapitre différente (Lev 5-6)
+Lev.6.24	Lev.6.17	limite de chapitre différente (Lev 5-6)
+Lev.6.25	Lev.6.18	limite de chapitre différente (Lev 5-6)
+Lev.6.26	Lev.6.19	limite de chapitre différente (Lev 5-6)
+Lev.6.27	Lev.6.20	limite de chapitre différente (Lev 5-6)
+Lev.6.28	Lev.6.21	limite de chapitre différente (Lev 5-6)
+Lev.6.29	Lev.6.22	limite de chapitre différente (Lev 5-6)
+Lev.6.30	Lev.6.23	limite de chapitre différente (Lev 5-6)
+Num.29.40	Num.30.1	limite de chapitre différente (Num 29-30)
+Num.30.1	Num.30.2	limite de chapitre différente (Num 29-30)
+Num.30.2	Num.30.3	limite de chapitre différente (Num 29-30)
+Num.30.3	Num.30.4	limite de chapitre différente (Num 29-30)
+Num.30.4	Num.30.5	limite de chapitre différente (Num 29-30)
+Num.30.5	Num.30.6	limite de chapitre différente (Num 29-30)
+Num.30.6	Num.30.7	limite de chapitre différente (Num 29-30)
+Num.30.7	Num.30.8	limite de chapitre différente (Num 29-30)
+Num.30.8	Num.30.9	limite de chapitre différente (Num 29-30)
+Num.30.9	Num.30.10	limite de chapitre différente (Num 29-30)
+Num.30.10	Num.30.11	limite de chapitre différente (Num 29-30)
+Num.30.11	Num.30.12	limite de chapitre différente (Num 29-30)
+Num.30.12	Num.30.13	limite de chapitre différente (Num 29-30)
+Num.30.13	Num.30.14	limite de chapitre différente (Num 29-30)
+Num.30.14	Num.30.15	limite de chapitre différente (Num 29-30)
+Num.30.15	Num.30.16	limite de chapitre différente (Num 29-30)
+Num.30.16	Num.30.17	limite de chapitre différente (Num 29-30)
+1Sam.23.29	1Sam.24.1	limite de chapitre différente (1Sam 23-24)
+1Sam.24.1	1Sam.24.2	limite de chapitre différente (1Sam 23-24)
+1Sam.24.2	1Sam.24.3	limite de chapitre différente (1Sam 23-24)
+1Sam.24.3	1Sam.24.4	limite de chapitre différente (1Sam 23-24)
+1Sam.24.4	1Sam.24.5	limite de chapitre différente (1Sam 23-24)
+1Sam.24.5	1Sam.24.6	limite de chapitre différente (1Sam 23-24)
+1Sam.24.6	1Sam.24.7	limite de chapitre différente (1Sam 23-24)
+1Sam.24.7	1Sam.24.8	limite de chapitre différente (1Sam 23-24)
+1Sam.24.8	1Sam.24.9	limite de chapitre différente (1Sam 23-24)
+1Sam.24.9	1Sam.24.10	limite de chapitre différente (1Sam 23-24)
+1Sam.24.10	1Sam.24.11	limite de chapitre différente (1Sam 23-24)
+1Sam.24.11	1Sam.24.12	limite de chapitre différente (1Sam 23-24)
+1Sam.24.12	1Sam.24.13	limite de chapitre différente (1Sam 23-24)
+1Sam.24.13	1Sam.24.14	limite de chapitre différente (1Sam 23-24)
+1Sam.24.14	1Sam.24.15	limite de chapitre différente (1Sam 23-24)
+1Sam.24.15	1Sam.24.16	limite de chapitre différente (1Sam 23-24)
+1Sam.24.16	1Sam.24.17	limite de chapitre différente (1Sam 23-24)
+1Sam.24.17	1Sam.24.18	limite de chapitre différente (1Sam 23-24)
+1Sam.24.18	1Sam.24.19	limite de chapitre différente (1Sam 23-24)
+1Sam.24.19	1Sam.24.20	limite de chapitre différente (1Sam 23-24)
+1Sam.24.20	1Sam.24.21	limite de chapitre différente (1Sam 23-24)
+1Sam.24.21	1Sam.24.22	limite de chapitre différente (1Sam 23-24)
+1Sam.24.22	1Sam.24.23	limite de chapitre différente (1Sam 23-24)
+2Chr.14.1	2Chr.13.23	limite de chapitre différente (2Chr 13-14)
+2Chr.14.2	2Chr.14.1	limite de chapitre différente (2Chr 13-14)
+2Chr.14.3	2Chr.14.2	limite de chapitre différente (2Chr 13-14)
+2Chr.14.4	2Chr.14.3	limite de chapitre différente (2Chr 13-14)
+2Chr.14.5	2Chr.14.4	limite de chapitre différente (2Chr 13-14)
+2Chr.14.6	2Chr.14.5	limite de chapitre différente (2Chr 13-14)
+2Chr.14.7	2Chr.14.6	limite de chapitre différente (2Chr 13-14)
+2Chr.14.8	2Chr.14.7	limite de chapitre différente (2Chr 13-14)
+2Chr.14.9	2Chr.14.8	limite de chapitre différente (2Chr 13-14)
+2Chr.14.10	2Chr.14.9	limite de chapitre différente (2Chr 13-14)
+2Chr.14.11	2Chr.14.10	limite de chapitre différente (2Chr 13-14)
+2Chr.14.12	2Chr.14.11	limite de chapitre différente (2Chr 13-14)
+2Chr.14.13	2Chr.14.12	limite de chapitre différente (2Chr 13-14)
+2Chr.14.14	2Chr.14.13	limite de chapitre différente (2Chr 13-14)
+2Chr.14.15	2Chr.14.14	limite de chapitre différente (2Chr 13-14)
+Job.34.37	Job.34.36	division de verset différente : rattaché au dernier verset du chapitre
+Job.38.39	Job.39.1	limite de chapitre différente (Job 38-41)
+Job.38.40	Job.39.2	limite de chapitre différente (Job 38-41)
+Job.38.41	Job.39.3	limite de chapitre différente (Job 38-41)
+Job.39.1	Job.39.4	limite de chapitre différente (Job 38-41)
+Job.39.2	Job.39.5	limite de chapitre différente (Job 38-41)
+Job.39.3	Job.39.6	limite de chapitre différente (Job 38-41)
+Job.39.4	Job.39.7	limite de chapitre différente (Job 38-41)
+Job.39.5	Job.39.8	limite de chapitre différente (Job 38-41)
+Job.39.6	Job.39.9	limite de chapitre différente (Job 38-41)
+Job.39.7	Job.39.10	limite de chapitre différente (Job 38-41)
+Job.39.8	Job.39.11	limite de chapitre différente (Job 38-41)
+Job.39.9	Job.39.12	limite de chapitre différente (Job 38-41)
+Job.39.10	Job.39.13	limite de chapitre différente (Job 38-41)
+Job.39.11	Job.39.14	limite de chapitre différente (Job 38-41)
+Job.39.12	Job.39.15	limite de chapitre différente (Job 38-41)
+Job.39.13	Job.39.16	limite de chapitre différente (Job 38-41)
+Job.39.14	Job.39.17	limite de chapitre différente (Job 38-41)
+Job.39.15	Job.39.18	limite de chapitre différente (Job 38-41)
+Job.39.16	Job.39.19	limite de chapitre différente (Job 38-41)
+Job.39.17	Job.39.20	limite de chapitre différente (Job 38-41)
+Job.39.18	Job.39.21	limite de chapitre différente (Job 38-41)
+Job.39.19	Job.39.22	limite de chapitre différente (Job 38-41)
+Job.39.20	Job.39.23	limite de chapitre différente (Job 38-41)
+Job.39.21	Job.39.24	limite de chapitre différente (Job 38-41)
+Job.39.22	Job.39.25	limite de chapitre différente (Job 38-41)
+Job.39.23	Job.39.26	limite de chapitre différente (Job 38-41)
+Job.39.24	Job.39.27	limite de chapitre différente (Job 38-41)
+Job.39.25	Job.39.28	limite de chapitre différente (Job 38-41)
+Job.39.26	Job.39.29	limite de chapitre différente (Job 38-41)
+Job.39.27	Job.39.30	limite de chapitre différente (Job 38-41)
+Job.39.28	Job.39.31	limite de chapitre différente (Job 38-41)
+Job.39.29	Job.39.32	limite de chapitre différente (Job 38-41)
+Job.39.30	Job.39.33	limite de chapitre différente (Job 38-41)
+Job.40.1	Job.39.34	limite de chapitre différente (Job 38-41)
+Job.40.2	Job.39.35	limite de chapitre différente (Job 38-41)
+Job.40.3	Job.39.36	limite de chapitre différente (Job 38-41)
+Job.40.4	Job.39.37	limite de chapitre différente (Job 38-41)
+Job.40.5	Job.39.38	limite de chapitre différente (Job 38-41)
+Job.40.6	Job.40.1	limite de chapitre différente (Job 38-41)
+Job.40.7	Job.40.2	limite de chapitre différente (Job 38-41)
+Job.40.8	Job.40.3	limite de chapitre différente (Job 38-41)
+Job.40.9	Job.40.4	limite de chapitre différente (Job 38-41)
+Job.40.10	Job.40.5	limite de chapitre différente (Job 38-41)
+Job.40.11	Job.40.6	limite de chapitre différente (Job 38-41)
+Job.40.12	Job.40.7	limite de chapitre différente (Job 38-41)
+Job.40.13	Job.40.8	limite de chapitre différente (Job 38-41)
+Job.40.14	Job.40.9	limite de chapitre différente (Job 38-41)
+Job.40.15	Job.40.10	limite de chapitre différente (Job 38-41)
+Job.40.16	Job.40.11	limite de chapitre différente (Job 38-41)
+Job.40.17	Job.40.12	limite de chapitre différente (Job 38-41)
+Job.40.18	Job.40.13	limite de chapitre différente (Job 38-41)
+Job.40.19	Job.40.14	limite de chapitre différente (Job 38-41)
+Job.40.20	Job.40.15	limite de chapitre différente (Job 38-41)
+Job.40.21	Job.40.16	limite de chapitre différente (Job 38-41)
+Job.40.22	Job.40.17	limite de chapitre différente (Job 38-41)
+Job.40.23	Job.40.18	limite de chapitre différente (Job 38-41)
+Job.40.24	Job.40.19	limite de chapitre différente (Job 38-41)
+Job.41.1	Job.40.20	limite de chapitre différente (Job 38-41)
+Job.41.2	Job.40.21	limite de chapitre différente (Job 38-41)
+Job.41.3	Job.40.22	limite de chapitre différente (Job 38-41)
+Job.41.4	Job.40.23	limite de chapitre différente (Job 38-41)
+Job.41.5	Job.40.24	limite de chapitre différente (Job 38-41)
+Job.41.6	Job.40.25	limite de chapitre différente (Job 38-41)
+Job.41.7	Job.40.26	limite de chapitre différente (Job 38-41)
+Job.41.8	Job.40.27	limite de chapitre différente (Job 38-41)
+Job.41.9	Job.40.28	limite de chapitre différente (Job 38-41)
+Job.41.10	Job.41.1	limite de chapitre différente (Job 38-41)
+Job.41.11	Job.41.2	limite de chapitre différente (Job 38-41)
+Job.41.12	Job.41.3	limite de chapitre différente (Job 38-41)
+Job.41.13	Job.41.4	limite de chapitre différente (Job 38-41)
+Job.41.14	Job.41.5	limite de chapitre différente (Job 38-41)
+Job.41.15	Job.41.6	limite de chapitre différente (Job 38-41)
+Job.41.16	Job.41.7	limite de chapitre différente (Job 38-41)
+Job.41.17	Job.41.8	limite de chapitre différente (Job 38-41)
+Job.41.18	Job.41.9	limite de chapitre différente (Job 38-41)
+Job.41.19	Job.41.10	limite de chapitre différente (Job 38-41)
+Job.41.20	Job.41.11	limite de chapitre différente (Job 38-41)
+Job.41.21	Job.41.12	limite de chapitre différente (Job 38-41)
+Job.41.22	Job.41.13	limite de chapitre différente (Job 38-41)
+Job.41.23	Job.41.14	limite de chapitre différente (Job 38-41)
+Job.41.24	Job.41.15	limite de chapitre différente (Job 38-41)
+Job.41.25	Job.41.16	limite de chapitre différente (Job 38-41)
+Job.41.26	Job.41.17	limite de chapitre différente (Job 38-41)
+Job.41.27	Job.41.18	limite de chapitre différente (Job 38-41)
+Job.41.28	Job.41.19	limite de chapitre différente (Job 38-41)
+Job.41.29	Job.41.20	limite de chapitre différente (Job 38-41)
+Job.41.30	Job.41.21	limite de chapitre différente (Job 38-41)
+Job.41.31	Job.41.22	limite de chapitre différente (Job 38-41)
+Job.41.32	Job.41.23	limite de chapitre différente (Job 38-41)
+Job.41.33	Job.41.24	limite de chapitre différente (Job 38-41)
+Job.41.34	Job.41.25	limite de chapitre différente (Job 38-41)
+Ps.3.1	Ps.3.2	titre du psaume compté comme verset 1
+Ps.3.2	Ps.3.3	titre du psaume compté comme verset 1
+Ps.3.3	Ps.3.4	titre du psaume compté comme verset 1
+Ps.3.4	Ps.3.5	titre du psaume compté comme verset 1
+Ps.3.5	Ps.3.6	titre du psaume compté comme verset 1
+Ps.3.6	Ps.3.7	titre du psaume compté comme verset 1
+Ps.3.7	Ps.3.8	titre du psaume compté comme verset 1
+Ps.3.8	Ps.3.9	titre du psaume compté comme verset 1
+Ps.4.1	Ps.4.2	titre du psaume compté comme verset 1
+Ps.4.2	Ps.4.3	titre du psaume compté comme verset 1
+Ps.4.3	Ps.4.4	titre du psaume compté comme verset 1
+Ps.4.4	Ps.4.5	titre du psaume compté comme verset 1
+Ps.4.5	Ps.4.6	titre du psaume compté comme verset 1
+Ps.4.6	Ps.4.7	titre du psaume compté comme verset 1
+Ps.4.7	Ps.4.8	titre du psaume compté comme verset 1
+Ps.4.8	Ps.4.9	titre du psaume compté comme verset 1
+Ps.5.1	Ps.5.2	titre du psaume compté comme verset 1
+Ps.5.2	Ps.5.3	titre du psaume compté comme verset 1
+Ps.5.3	Ps.5.4	titre du psaume compté comme verset 1
+Ps.5.4	Ps.5.5	titre du psaume compté comme verset 1
+Ps.5.5	Ps.5.6	titre du psaume compté comme verset 1
+Ps.5.6	Ps.5.7	titre du psaume compté comme verset 1
+Ps.5.7	Ps.5.8	titre du psaume compté comme verset 1
+Ps.5.8	Ps.5.9	titre du psaume compté comme verset 1
+Ps.5.9	Ps.5.10	titre du psaume compté comme verset 1
+Ps.5.10	Ps.5.11	titre du psaume compté comme verset 1
+Ps.5.11	Ps.5.12	titre du psaume compté comme verset 1
+Ps.5.12	Ps.5.13	titre du psaume compté comme verset 1
+Ps.6.1	Ps.6.2	titre du psaume compté comme verset 1
+Ps.6.2	Ps.6.3	titre du psaume compté comme verset 1
+Ps.6.3	Ps.6.4	titre du psaume compté comme verset 1
+Ps.6.4	Ps.6.5	titre du psaume compté comme verset 1
+Ps.6.5	Ps.6.6	titre du psaume compté comme verset 1
+Ps.6.6	Ps.6.7	titre du psaume compté comme verset 1
+Ps.6.7	Ps.6.8	titre du psaume compté comme verset 1
+Ps.6.8	Ps.6.9	titre du psaume compté comme verset 1
+Ps.6.9	Ps.6.10	titre du psaume compté comme verset 1
+Ps.6.10	Ps.6.11	titre du psaume compté comme verset 1
+Ps.7.1	Ps.7.2	titre du psaume compté comme verset 1
+Ps.7.2	Ps.7.3	titre du psaume compté comme verset 1
+Ps.7.3	Ps.7.4	titre du psaume compté comme verset 1
+Ps.7.4	Ps.7.5	titre du psaume compté comme verset 1
+Ps.7.5	Ps.7.6	titre du psaume compté comme verset 1
+Ps.7.6	Ps.7.7	titre du psaume compté comme verset 1
+Ps.7.7	Ps.7.8	titre du psaume compté comme verset 1
+Ps.7.8	Ps.7.9	titre du psaume compté comme verset 1
+Ps.7.9	Ps.7.10	titre du psaume compté comme verset 1
+Ps.7.10	Ps.7.11	titre du psaume compté comme verset 1
+Ps.7.11	Ps.7.12	titre du psaume compté comme verset 1
+Ps.7.12	Ps.7.13	titre du psaume compté comme verset 1
+Ps.7.13	Ps.7.14	titre du psaume compté comme verset 1
+Ps.7.14	Ps.7.15	titre du psaume compté comme verset 1
+Ps.7.15	Ps.7.16	titre du psaume compté comme verset 1
+Ps.7.16	Ps.7.17	titre du psaume compté comme verset 1
+Ps.7.17	Ps.7.18	titre du psaume compté comme verset 1
+Ps.8.1	Ps.8.2	titre du psaume compté comme verset 1
+Ps.8.2	Ps.8.3	titre du psaume compté comme verset 1
+Ps.8.3	Ps.8.4	titre du psaume compté comme verset 1
+Ps.8.4	Ps.8.5	titre du psaume compté comme verset 1
+Ps.8.5	Ps.8.6	titre du psaume compté comme verset 1
+Ps.8.6	Ps.8.7	titre du psaume compté comme verset 1
+Ps.8.7	Ps.8.8	titre du psaume compté comme verset 1
+Ps.8.8	Ps.8.9	titre du psaume compté comme verset 1
+Ps.8.9	Ps.8.10	titre du psaume compté comme verset 1
+Ps.9.1	Ps.9.2	titre du psaume compté comme verset 1
+Ps.9.2	Ps.9.3	titre du psaume compté comme verset 1
+Ps.9.3	Ps.9.4	titre du psaume compté comme verset 1
+Ps.9.4	Ps.9.5	titre du psaume compté comme verset 1
+Ps.9.5	Ps.9.6	titre du psaume compté comme verset 1
+Ps.9.6	Ps.9.7	titre du psaume compté comme verset 1
+Ps.9.7	Ps.9.8	titre du psaume compté comme verset 1
+Ps.9.8	Ps.9.9	titre du psaume compté comme verset 1
+Ps.9.9	Ps.9.10	titre du psaume compté comme verset 1
+Ps.9.10	Ps.9.11	titre du psaume compté comme verset 1
+Ps.9.11	Ps.9.12	titre du psaume compté comme verset 1
+Ps.9.12	Ps.9.13	titre du psaume compté comme verset 1
+Ps.9.13	Ps.9.14	titre du psaume compté comme verset 1
+Ps.9.14	Ps.9.15	titre du psaume compté comme verset 1
+Ps.9.15	Ps.9.16	titre du psaume compté comme verset 1
+Ps.9.16	Ps.9.17	titre du psaume compté comme verset 1
+Ps.9.17	Ps.9.18	titre du psaume compté comme verset 1
+Ps.9.18	Ps.9.19	titre du psaume compté comme verset 1
+Ps.9.19	Ps.9.20	titre du psaume compté comme verset 1
+Ps.9.20	Ps.9.21	titre du psaume compté comme verset 1
+Ps.12.1	Ps.12.2	titre du psaume compté comme verset 1
+Ps.12.2	Ps.12.3	titre du psaume compté comme verset 1
+Ps.12.3	Ps.12.4	titre du psaume compté comme verset 1
+Ps.12.4	Ps.12.5	titre du psaume compté comme verset 1
+Ps.12.5	Ps.12.6	titre du psaume compté comme verset 1
+Ps.12.6	Ps.12.7	titre du psaume compté comme verset 1
+Ps.12.7	Ps.12.8	titre du psaume compté comme verset 1
+Ps.12.8	Ps.12.9	titre du psaume compté comme verset 1
+Ps.18.1	Ps.18.2	titre du psaume compté comme verset 1
+Ps.18.2	Ps.18.3	titre du psaume compté comme verset 1
+Ps.18.3	Ps.18.4	titre du psaume compté comme verset 1
+Ps.18.4	Ps.18.5	titre du psaume compté comme verset 1
+Ps.18.5	Ps.18.6	titre du psaume compté comme verset 1
+Ps.18.6	Ps.18.7	titre du psaume compté comme verset 1
+Ps.18.7	Ps.18.8	titre du psaume compté comme verset 1
+Ps.18.8	Ps.18.9	titre du psaume compté comme verset 1
+Ps.18.9	Ps.18.10	titre du psaume compté comme verset 1
+Ps.18.10	Ps.18.11	titre du psaume compté comme verset 1
+Ps.18.11	Ps.18.12	titre du psaume compté comme verset 1
+Ps.18.12	Ps.18.13	titre du psaume compté comme verset 1
+Ps.18.13	Ps.18.14	titre du psaume compté comme verset 1
+Ps.18.14	Ps.18.15	titre du psaume compté comme verset 1
+Ps.18.15	Ps.18.16	titre du psaume compté comme verset 1
+Ps.18.16	Ps.18.17	titre du psaume compté comme verset 1
+Ps.18.17	Ps.18.18	titre du psaume compté comme verset 1
+Ps.18.18	Ps.18.19	titre du psaume compté comme verset 1
+Ps.18.19	Ps.18.20	titre du psaume compté comme verset 1
+Ps.18.20	Ps.18.21	titre du psaume compté comme verset 1
+Ps.18.21	Ps.18.22	titre du psaume compté comme verset 1
+Ps.18.22	Ps.18.23	titre du psaume compté comme verset 1
+Ps.18.23	Ps.18.24	titre du psaume compté comme verset 1
+Ps.18.24	Ps.18.25	titre du psaume compté comme verset 1
+Ps.18.25	Ps.18.26	titre du psaume compté comme verset 1
+Ps.18.26	Ps.18.27	titre du psaume compté comme verset 1
+Ps.18.27	Ps.18.28	titre du psaume compté comme verset 1
+Ps.18.28	Ps.18.29	titre du psaume compté comme verset 1
+Ps.18.29	Ps.18.30	titre du psaume compté comme verset 1
+Ps.18.30	Ps.18.31	titre du psaume compté comme verset 1
+Ps.18.31	Ps.18.32	titre du psaume compté comme verset 1
+Ps.18.32	Ps.18.33	titre du psaume compté comme verset 1
+Ps.18.33	Ps.18.34	titre du psaume compté comme verset 1
+Ps.18.34	Ps.18.35	titre du psaume compté comme verset 1
+Ps.18.35	Ps.18.36	titre du psaume compté comme verset 1
+Ps.18.36	Ps.18.37	titre du psaume compté comme verset 1
+Ps.18.37	Ps.18.38	titre du psaume compté comme verset 1
+Ps.18.38	Ps.18.39	titre du psaume compté comme verset 1
+Ps.18.39	Ps.18.40	titre du psaume compté comme verset 1
+Ps.18.40	Ps.18.41	titre du psaume compté comme verset 1
+Ps.18.41	Ps.18.42	titre du psaume compté comme verset 1
+Ps.18.42	Ps.18.43	titre du psaume compté comme verset 1
+Ps.18.43	Ps.18.44	titre du psaume compté comme verset 1
+Ps.18.44	Ps.18.45	titre du psaume compté comme verset 1
+Ps.18.45	Ps.18.46	titre du psaume compté comme verset 1
+Ps.18.46	Ps.18.47	titre du psaume compté comme verset 1
+Ps.18.47	Ps.18.48	titre du psaume compté comme verset 1
+Ps.18.48	Ps.18.49	titre du psaume compté comme verset 1
+Ps.18.49	Ps.18.50	titre du psaume compté comme verset 1
+Ps.18.50	Ps.18.51	titre du psaume compté comme verset 1
+Ps.19.1	Ps.19.2	titre du psaume compté comme verset 1
+Ps.19.2	Ps.19.3	titre du psaume compté comme verset 1
+Ps.19.3	Ps.19.4	titre du psaume compté comme verset 1
+Ps.19.4	Ps.19.5	titre du psaume compté comme verset 1
+Ps.19.5	Ps.19.6	titre du psaume compté comme verset 1
+Ps.19.6	Ps.19.7	titre du psaume compté comme verset 1
+Ps.19.7	Ps.19.8	titre du psaume compté comme verset 1
+Ps.19.8	Ps.19.9	titre du psaume compté comme verset 1
+Ps.19.9	Ps.19.10	titre du psaume compté comme verset 1
+Ps.19.10	Ps.19.11	titre du psaume compté comme verset 1
+Ps.19.11	Ps.19.12	titre du psaume compté comme verset 1
+Ps.19.12	Ps.19.13	titre du psaume compté comme verset 1
+Ps.19.13	Ps.19.14	titre du psaume compté comme verset 1
+Ps.19.14	Ps.19.15	titre du psaume compté comme verset 1
+Ps.20.1	Ps.20.2	titre du psaume compté comme verset 1
+Ps.20.2	Ps.20.3	titre du psaume compté comme verset 1
+Ps.20.3	Ps.20.4	titre du psaume compté comme verset 1
+Ps.20.4	Ps.20.5	titre du psaume compté comme verset 1
+Ps.20.5	Ps.20.6	titre du psaume compté comme verset 1
+Ps.20.6	Ps.20.7	titre du psaume compté comme verset 1
+Ps.20.7	Ps.20.8	titre du psaume compté comme verset 1
+Ps.20.8	Ps.20.9	titre du psaume compté comme verset 1
+Ps.20.9	Ps.20.10	titre du psaume compté comme verset 1
+Ps.21.1	Ps.21.2	titre du psaume compté comme verset 1
+Ps.21.2	Ps.21.3	titre du psaume compté comme verset 1
+Ps.21.3	Ps.21.4	titre du psaume compté comme verset 1
+Ps.21.4	Ps.21.5	titre du psaume compté comme verset 1
+Ps.21.5	Ps.21.6	titre du psaume compté comme verset 1
+Ps.21.6	Ps.21.7	titre du psaume compté comme verset 1
+Ps.21.7	Ps.21.8	titre du psaume compté comme verset 1
+Ps.21.8	Ps.21.9	titre du psaume compté comme verset 1
+Ps.21.9	Ps.21.10	titre du psaume compté comme verset 1
+Ps.21.10	Ps.21.11	titre du psaume compté comme verset 1
+Ps.21.11	Ps.21.12	titre du psaume compté comme verset 1
+Ps.21.12	Ps.21.13	titre du psaume compté comme verset 1
+Ps.21.13	Ps.21.14	titre du psaume compté comme verset 1
+Ps.22.1	Ps.22.2	titre du psaume compté comme verset 1
+Ps.22.2	Ps.22.3	titre du psaume compté comme verset 1
+Ps.22.3	Ps.22.4	titre du psaume compté comme verset 1
+Ps.22.4	Ps.22.5	titre du psaume compté comme verset 1
+Ps.22.5	Ps.22.6	titre du psaume compté comme verset 1
+Ps.22.6	Ps.22.7	titre du psaume compté comme verset 1
+Ps.22.7	Ps.22.8	titre du psaume compté comme verset 1
+Ps.22.8	Ps.22.9	titre du psaume compté comme verset 1
+Ps.22.9	Ps.22.10	titre du psaume compté comme verset 1
+Ps.22.10	Ps.22.11	titre du psaume compté comme verset 1
+Ps.22.11	Ps.22.12	titre du psaume compté comme verset 1
+Ps.22.12	Ps.22.13	titre du psaume compté comme verset 1
+Ps.22.13	Ps.22.14	titre du psaume compté comme verset 1
+Ps.22.14	Ps.22.15	titre du psaume compté comme verset 1
+Ps.22.15	Ps.22.16	titre du psaume compté comme verset 1
+Ps.22.16	Ps.22.17	titre du psaume compté comme verset 1
+Ps.22.17	Ps.22.18	titre du psaume compté comme verset 1
+Ps.22.18	Ps.22.19	titre du psaume compté comme verset 1
+Ps.22.19	Ps.22.20	titre du psaume compté comme verset 1
+Ps.22.20	Ps.22.21	titre du psaume compté comme verset 1
+Ps.22.21	Ps.22.22	titre du psaume compté comme verset 1
+Ps.22.22	Ps.22.23	titre du psaume compté comme verset 1
+Ps.22.23	Ps.22.24	titre du psaume compté comme verset 1
+Ps.22.24	Ps.22.25	titre du psaume compté comme verset 1
+Ps.22.25	Ps.22.26	titre du psaume compté comme verset 1
+Ps.22.26	Ps.22.27	titre du psaume compté comme verset 1
+Ps.22.27	Ps.22.28	titre du psaume compté comme verset 1
+Ps.22.28	Ps.22.29	titre du psaume compté comme verset 1
+Ps.22.29	Ps.22.30	titre du psaume compté comme verset 1
+Ps.22.30	Ps.22.31	titre du psaume compté comme verset 1
+Ps.22.31	Ps.22.32	titre du psaume compté comme verset 1
+Ps.30.1	Ps.30.2	titre du psaume compté comme verset 1
+Ps.30.2	Ps.30.3	titre du psaume compté comme verset 1
+Ps.30.3	Ps.30.4	titre du psaume compté comme verset 1
+Ps.30.4	Ps.30.5	titre du psaume compté comme verset 1
+Ps.30.5	Ps.30.6	titre du psaume compté comme verset 1
+Ps.30.6	Ps.30.7	titre du psaume compté comme verset 1
+Ps.30.7	Ps.30.8	titre du psaume compté comme verset 1
+Ps.30.8	Ps.30.9	titre du psaume compté comme verset 1
+Ps.30.9	Ps.30.10	titre du psaume compté comme verset 1
+Ps.30.10	Ps.30.11	titre du psaume compté comme verset 1
+Ps.30.11	Ps.30.12	titre du psaume compté comme verset 1
+Ps.30.12	Ps.30.13	titre du psaume compté comme verset 1
+Ps.31.1	Ps.31.2	titre du psaume compté comme verset 1
+Ps.31.2	Ps.31.3	titre du psaume compté comme verset 1
+Ps.31.3	Ps.31.4	titre du psaume compté comme verset 1
+Ps.31.4	Ps.31.5	titre du psaume compté comme verset 1
+Ps.31.5	Ps.31.6	titre du psaume compté comme verset 1
+Ps.31.6	Ps.31.7	titre du psaume compté comme verset 1
+Ps.31.7	Ps.31.8	titre du psaume compté comme verset 1
+Ps.31.8	Ps.31.9	titre du psaume compté comme verset 1
+Ps.31.9	Ps.31.10	titre du psaume compté comme verset 1
+Ps.31.10	Ps.31.11	titre du psaume compté comme verset 1
+Ps.31.11	Ps.31.12	titre du psaume compté comme verset 1
+Ps.31.12	Ps.31.13	titre du psaume compté comme verset 1
+Ps.31.13	Ps.31.14	titre du psaume compté comme verset 1
+Ps.31.14	Ps.31.15	titre du psaume compté comme verset 1
+Ps.31.15	Ps.31.16	titre du psaume compté comme verset 1
+Ps.31.16	Ps.31.17	titre du psaume compté comme verset 1
+Ps.31.17	Ps.31.18	titre du psaume compté comme verset 1
+Ps.31.18	Ps.31.19	titre du psaume compté comme verset 1
+Ps.31.19	Ps.31.20	titre du psaume compté comme verset 1
+Ps.31.20	Ps.31.21	titre du psaume compté comme verset 1
+Ps.31.21	Ps.31.22	titre du psaume compté comme verset 1
+Ps.31.22	Ps.31.23	titre du psaume compté comme verset 1
+Ps.31.23	Ps.31.24	titre du psaume compté comme verset 1
+Ps.31.24	Ps.31.25	titre du psaume compté comme verset 1
+Ps.34.1	Ps.34.2	titre du psaume compté comme verset 1
+Ps.34.2	Ps.34.3	titre du psaume compté comme verset 1
+Ps.34.3	Ps.34.4	titre du psaume compté comme verset 1
+Ps.34.4	Ps.34.5	titre du psaume compté comme verset 1
+Ps.34.5	Ps.34.6	titre du psaume compté comme verset 1
+Ps.34.6	Ps.34.7	titre du psaume compté comme verset 1
+Ps.34.7	Ps.34.8	titre du psaume compté comme verset 1
+Ps.34.8	Ps.34.9	titre du psaume compté comme verset 1
+Ps.34.9	Ps.34.10	titre du psaume compté comme verset 1
+Ps.34.10	Ps.34.11	titre du psaume compté comme verset 1
+Ps.34.11	Ps.34.12	titre du psaume compté comme verset 1
+Ps.34.12	Ps.34.13	titre du psaume compté comme verset 1
+Ps.34.13	Ps.34.14	titre du psaume compté comme verset 1
+Ps.34.14	Ps.34.15	titre du psaume compté comme verset 1
+Ps.34.15	Ps.34.16	titre du psaume compté comme verset 1
+Ps.34.16	Ps.34.17	titre du psaume compté comme verset 1
+Ps.34.17	Ps.34.18	titre du psaume compté comme verset 1
+Ps.34.18	Ps.34.19	titre du psaume compté comme verset 1
+Ps.34.19	Ps.34.20	titre du psaume compté comme verset 1
+Ps.34.20	Ps.34.21	titre du psaume compté comme verset 1
+Ps.34.21	Ps.34.22	titre du psaume compté comme verset 1
+Ps.34.22	Ps.34.23	titre du psaume compté comme verset 1
+Ps.36.1	Ps.36.2	titre du psaume compté comme verset 1
+Ps.36.2	Ps.36.3	titre du psaume compté comme verset 1
+Ps.36.3	Ps.36.4	titre du psaume compté comme verset 1
+Ps.36.4	Ps.36.5	titre du psaume compté comme verset 1
+Ps.36.5	Ps.36.6	titre du psaume compté comme verset 1
+Ps.36.6	Ps.36.7	titre du psaume compté comme verset 1
+Ps.36.7	Ps.36.8	titre du psaume compté comme verset 1
+Ps.36.8	Ps.36.9	titre du psaume compté comme verset 1
+Ps.36.9	Ps.36.10	titre du psaume compté comme verset 1
+Ps.36.10	Ps.36.11	titre du psaume compté comme verset 1
+Ps.36.11	Ps.36.12	titre du psaume compté comme verset 1
+Ps.36.12	Ps.36.13	titre du psaume compté comme verset 1
+Ps.38.1	Ps.38.2	titre du psaume compté comme verset 1
+Ps.38.2	Ps.38.3	titre du psaume compté comme verset 1
+Ps.38.3	Ps.38.4	titre du psaume compté comme verset 1
+Ps.38.4	Ps.38.5	titre du psaume compté comme verset 1
+Ps.38.5	Ps.38.6	titre du psaume compté comme verset 1
+Ps.38.6	Ps.38.7	titre du psaume compté comme verset 1
+Ps.38.7	Ps.38.8	titre du psaume compté comme verset 1
+Ps.38.8	Ps.38.9	titre du psaume compté comme verset 1
+Ps.38.9	Ps.38.10	titre du psaume compté comme verset 1
+Ps.38.10	Ps.38.11	titre du psaume compté comme verset 1
+Ps.38.11	Ps.38.12	titre du psaume compté comme verset 1
+Ps.38.12	Ps.38.13	titre du psaume compté comme verset 1
+Ps.38.13	Ps.38.14	titre du psaume compté comme verset 1
+Ps.38.14	Ps.38.15	titre du psaume compté comme verset 1
+Ps.38.15	Ps.38.16	titre du psaume compté comme verset 1
+Ps.38.16	Ps.38.17	titre du psaume compté comme verset 1
+Ps.38.17	Ps.38.18	titre du psaume compté comme verset 1
+Ps.38.18	Ps.38.19	titre du psaume compté comme verset 1
+Ps.38.19	Ps.38.20	titre du psaume compté comme verset 1
+Ps.38.20	Ps.38.21	titre du psaume compté comme verset 1
+Ps.38.21	Ps.38.22	titre du psaume compté comme verset 1
+Ps.38.22	Ps.38.23	titre du psaume compté comme verset 1
+Ps.39.1	Ps.39.2	titre du psaume compté comme verset 1
+Ps.39.2	Ps.39.3	titre du psaume compté comme verset 1
+Ps.39.3	Ps.39.4	titre du psaume compté comme verset 1
+Ps.39.4	Ps.39.5	titre du psaume compté comme verset 1
+Ps.39.5	Ps.39.6	titre du psaume compté comme verset 1
+Ps.39.6	Ps.39.7	titre du psaume compté comme verset 1
+Ps.39.7	Ps.39.8	titre du psaume compté comme verset 1
+Ps.39.8	Ps.39.9	titre du psaume compté comme verset 1
+Ps.39.9	Ps.39.10	titre du psaume compté comme verset 1
+Ps.39.10	Ps.39.11	titre du psaume compté comme verset 1
+Ps.39.11	Ps.39.12	titre du psaume compté comme verset 1
+Ps.39.12	Ps.39.13	titre du psaume compté comme verset 1
+Ps.39.13	Ps.39.14	titre du psaume compté comme verset 1
+Ps.40.1	Ps.40.2	titre du psaume compté comme verset 1
+Ps.40.2	Ps.40.3	titre du psaume compté comme verset 1
+Ps.40.3	Ps.40.4	titre du psaume compté comme verset 1
+Ps.40.4	Ps.40.5	titre du psaume compté comme verset 1
+Ps.40.5	Ps.40.6	titre du psaume compté comme verset 1
+Ps.40.6	Ps.40.7	titre du psaume compté comme verset 1
+Ps.40.7	Ps.40.8	titre du psaume compté comme verset 1
+Ps.40.8	Ps.40.9	titre du psaume compté comme verset 1
+Ps.40.9	Ps.40.10	titre du psaume compté comme verset 1
+Ps.40.10	Ps.40.11	titre du psaume compté comme verset 1
+Ps.40.11	Ps.40.12	titre du psaume compté comme verset 1
+Ps.40.12	Ps.40.13	titre du psaume compté comme verset 1
+Ps.40.13	Ps.40.14	titre du psaume compté comme verset 1
+Ps.40.14	Ps.40.15	titre du psaume compté comme verset 1
+Ps.40.15	Ps.40.16	titre du psaume compté comme verset 1
+Ps.40.16	Ps.40.17	titre du psaume compté comme verset 1
+Ps.40.17	Ps.40.18	titre du psaume compté comme verset 1
+Ps.41.1	Ps.41.2	titre du psaume compté comme verset 1
+Ps.41.2	Ps.41.3	titre du psaume compté comme verset 1
+Ps.41.3	Ps.41.4	titre du psaume compté comme verset 1
+Ps.41.4	Ps.41.5	titre du psaume compté comme verset 1
+Ps.41.5	Ps.41.6	titre du psaume compté comme verset 1
+Ps.41.6	Ps.41.7	titre du psaume compté comme verset 1
+Ps.41.7	Ps.41.8	titre du psaume compté comme verset 1
+Ps.41.8	Ps.41.9	titre du psaume compté comme verset 1
+Ps.41.9	Ps.41.10	titre du psaume compté comme verset 1
+Ps.41.10	Ps.41.11	titre du psaume compté comme verset 1
+Ps.41.11	Ps.41.12	titre du psaume compté comme verset 1
+Ps.41.12	Ps.41.13	titre du psaume compté comme verset 1
+Ps.41.13	Ps.41.14	titre du psaume compté comme verset 1
+Ps.42.1	Ps.42.2	titre du psaume compté comme verset 1
+Ps.42.2	Ps.42.3	titre du psaume compté comme verset 1
+Ps.42.3	Ps.42.4	titre du psaume compté comme verset 1
+Ps.42.4	Ps.42.5	titre du psaume compté comme verset 1
+Ps.42.5	Ps.42.6	titre du psaume compté comme verset 1
+Ps.42.6	Ps.42.7	titre du psaume compté comme verset 1
+Ps.42.7	Ps.42.8	titre du psaume compté comme verset 1
+Ps.42.8	Ps.42.9	titre du psaume compté comme verset 1
+Ps.42.9	Ps.42.10	titre du psaume compté comme verset 1
+Ps.42.10	Ps.42.11	titre du psaume compté comme verset 1
+Ps.42.11	Ps.42.12	titre du psaume compté comme verset 1
+Ps.44.1	Ps.44.2	titre du psaume compté comme verset 1
+Ps.44.2	Ps.44.3	titre du psaume compté comme verset 1
+Ps.44.3	Ps.44.4	titre du psaume compté comme verset 1
+Ps.44.4	Ps.44.5	titre du psaume compté comme verset 1
+Ps.44.5	Ps.44.6	titre du psaume compté comme verset 1
+Ps.44.6	Ps.44.7	titre du psaume compté comme verset 1
+Ps.44.7	Ps.44.8	titre du psaume compté comme verset 1
+Ps.44.8	Ps.44.9	titre du psaume compté comme verset 1
+Ps.44.9	Ps.44.10	titre du psaume compté comme verset 1
+Ps.44.10	Ps.44.11	titre du psaume compté comme verset 1
+Ps.44.11	Ps.44.12	titre du psaume compté comme verset 1
+Ps.44.12	Ps.44.13	titre du psaume compté comme verset 1
+Ps.44.13	Ps.44.14	titre du psaume compté comme verset 1
+Ps.44.14	Ps.44.15	titre du psaume compté comme verset 1
+Ps.44.15	Ps.44.16	titre du psaume compté comme verset 1
+Ps.44.16	Ps.44.17	titre du psaume compté comme verset 1
+Ps.44.17	Ps.44.18	titre du psaume compté comme verset 1
+Ps.44.18	Ps.44.19	titre du psaume compté comme verset 1
+Ps.44.19	Ps.44.20	titre du psaume compté comme verset 1
+Ps.44.20	Ps.44.21	titre du psaume compté comme verset 1
+Ps.44.21	Ps.44.22	titre du psaume compté comme verset 1
+Ps.44.22	Ps.44.23	titre du psaume compté comme verset 1
+Ps.44.23	Ps.44.24	titre du psaume compté comme verset 1
+Ps.44.24	Ps.44.25	titre du psaume compté comme verset 1
+Ps.44.25	Ps.44.26	titre du psaume compté comme verset 1
+Ps.44.26	Ps.44.27	titre du psaume compté comme verset 1
+Ps.45.1	Ps.45.2	titre du psaume compté comme verset 1
+Ps.45.2	Ps.45.3	titre du psaume compté comme verset 1
+Ps.45.3	Ps.45.4	titre du psaume compté comme verset 1
+Ps.45.4	Ps.45.5	titre du psaume compté comme verset 1
+Ps.45.5	Ps.45.6	titre du psaume compté comme verset 1
+Ps.45.6	Ps.45.7	titre du psaume compté comme verset 1
+Ps.45.7	Ps.45.8	titre du psaume compté comme verset 1
+Ps.45.8	Ps.45.9	titre du psaume compté comme verset 1
+Ps.45.9	Ps.45.10	titre du psaume compté comme verset 1
+Ps.45.10	Ps.45.11	titre du psaume compté comme verset 1
+Ps.45.11	Ps.45.12	titre du psaume compté comme verset 1
+Ps.45.12	Ps.45.13	titre du psaume compté comme verset 1
+Ps.45.13	Ps.45.14	titre du psaume compté comme verset 1
+Ps.45.14	Ps.45.15	titre du psaume compté comme verset 1
+Ps.45.15	Ps.45.16	titre du psaume compté comme verset 1
+Ps.45.16	Ps.45.17	titre du psaume compté comme verset 1
+Ps.45.17	Ps.45.18	titre du psaume compté comme verset 1
+Ps.46.1	Ps.46.2	titre du psaume compté comme verset 1
+Ps.46.2	Ps.46.3	titre du psaume compté comme verset 1
+Ps.46.3	Ps.46.4	titre du psaume compté comme verset 1
+Ps.46.4	Ps.46.5	titre du psaume compté comme verset 1
+Ps.46.5	Ps.46.6	titre du psaume compté comme verset 1
+Ps.46.6	Ps.46.7	titre du psaume compté comme verset 1
+Ps.46.7	Ps.46.8	titre du psaume compté comme verset 1
+Ps.46.8	Ps.46.9	titre du psaume compté comme verset 1
+Ps.46.9	Ps.46.10	titre du psaume compté comme verset 1
+Ps.46.10	Ps.46.11	titre du psaume compté comme verset 1
+Ps.46.11	Ps.46.12	titre du psaume compté comme verset 1
+Ps.47.1	Ps.47.2	titre du psaume compté comme verset 1
+Ps.47.2	Ps.47.3	titre du psaume compté comme verset 1
+Ps.47.3	Ps.47.4	titre du psaume compté comme verset 1
+Ps.47.4	Ps.47.5	titre du psaume compté comme verset 1
+Ps.47.5	Ps.47.6	titre du psaume compté comme verset 1
+Ps.47.6	Ps.47.7	titre du psaume compté comme verset 1
+Ps.47.7	Ps.47.8	titre du psaume compté comme verset 1
+Ps.47.8	Ps.47.9	titre du psaume compté comme verset 1
+Ps.47.9	Ps.47.10	titre du psaume compté comme verset 1
+Ps.48.1	Ps.48.2	titre du psaume compté comme verset 1
+Ps.48.2	Ps.48.3	titre du psaume compté comme verset 1
+Ps.48.3	Ps.48.4	titre du psaume compté comme verset 1
+Ps.48.4	Ps.48.5	titre du psaume compté comme verset 1
+Ps.48.5	Ps.48.6	titre du psaume compté comme verset 1
+Ps.48.6	Ps.48.7	titre du psaume compté comme verset 1
+Ps.48.7	Ps.48.8	titre du psaume compté comme verset 1
+Ps.48.8	Ps.48.9	titre du psaume compté comme verset 1
+Ps.48.9	Ps.48.10	titre du psaume compté comme verset 1
+Ps.48.10	Ps.48.11	titre du psaume compté comme verset 1
+Ps.48.11	Ps.48.12	titre du psaume compté comme verset 1
+Ps.48.12	Ps.48.13	titre du psaume compté comme verset 1
+Ps.48.13	Ps.48.14	titre du psaume compté comme verset 1
+Ps.48.14	Ps.48.15	titre du psaume compté comme verset 1
+Ps.49.1	Ps.49.2	titre du psaume compté comme verset 1
+Ps.49.2	Ps.49.3	titre du psaume compté comme verset 1
+Ps.49.3	Ps.49.4	titre du psaume compté comme verset 1
+Ps.49.4	Ps.49.5	titre du psaume compté comme verset 1
+Ps.49.5	Ps.49.6	titre du psaume compté comme verset 1
+Ps.49.6	Ps.49.7	titre du psaume compté comme verset 1
+Ps.49.7	Ps.49.8	titre du psaume compté comme verset 1
+Ps.49.8	Ps.49.9	titre du psaume compté comme verset 1
+Ps.49.9	Ps.49.10	titre du psaume compté comme verset 1
+Ps.49.10	Ps.49.11	titre du psaume compté comme verset 1
+Ps.49.11	Ps.49.12	titre du psaume compté comme verset 1
+Ps.49.12	Ps.49.13	titre du psaume compté comme verset 1
+Ps.49.13	Ps.49.14	titre du psaume compté comme verset 1
+Ps.49.14	Ps.49.15	titre du psaume compté comme verset 1
+Ps.49.15	Ps.49.16	titre du psaume compté comme verset 1
+Ps.49.16	Ps.49.17	titre du psaume compté comme verset 1
+Ps.49.17	Ps.49.18	titre du psaume compté comme verset 1
+Ps.49.18	Ps.49.19	titre du psaume compté comme verset 1
+Ps.49.19	Ps.49.20	titre du psaume compté comme verset 1
+Ps.49.20	Ps.49.21	titre du psaume compté comme verset 1
+Ps.51.1	Ps.51.3	titre du psaume compté comme versets 1-2
+Ps.51.2	Ps.51.4	titre du psaume compté comme versets 1-2
+Ps.51.3	Ps.51.5	titre du psaume compté comme versets 1-2
+Ps.51.4	Ps.51.6	titre du psaume compté comme versets 1-2
+Ps.51.5	Ps.51.7	titre du psaume compté comme versets 1-2
+Ps.51.6	Ps.51.8	titre du psaume compté comme versets 1-2
+Ps.51.7	Ps.51.9	titre du psaume compté comme versets 1-2
+Ps.51.8	Ps.51.10	titre du psaume compté comme versets 1-2
+Ps.51.9	Ps.51.11	titre du psaume compté comme versets 1-2
+Ps.51.10	Ps.51.12	titre du psaume compté comme versets 1-2
+Ps.51.11	Ps.51.13	titre du psaume compté comme versets 1-2
+Ps.51.12	Ps.51.14	titre du psaume compté comme versets 1-2
+Ps.51.13	Ps.51.15	titre du psaume compté comme versets 1-2
+Ps.51.14	Ps.51.16	titre du psaume compté comme versets 1-2
+Ps.51.15	Ps.51.17	titre du psaume compté comme versets 1-2
+Ps.51.16	Ps.51.18	titre du psaume compté comme versets 1-2
+Ps.51.17	Ps.51.19	titre du psaume compté comme versets 1-2
+Ps.51.18	Ps.51.20	titre du psaume compté comme versets 1-2
+Ps.51.19	Ps.51.21	titre du psaume compté comme versets 1-2
+Ps.52.1	Ps.52.3	titre du psaume compté comme versets 1-2
+Ps.52.2	Ps.52.4	titre du psaume compté comme versets 1-2
+Ps.52.3	Ps.52.5	titre du psaume compté comme versets 1-2
+Ps.52.4	Ps.52.6	titre du psaume compté comme versets 1-2
+Ps.52.5	Ps.52.7	titre du psaume compté comme versets 1-2
+Ps.52.6	Ps.52.8	titre du psaume compté comme versets 1-2
+Ps.52.7	Ps.52.9	titre du psaume compté comme versets 1-2
+Ps.52.8	Ps.52.10	titre du psaume compté comme versets 1-2
+Ps.52.9	Ps.52.11	titre du psaume compté comme versets 1-2
+Ps.53.1	Ps.53.2	titre du psaume compté comme verset 1
+Ps.53.2	Ps.53.3	titre du psaume compté comme verset 1
+Ps.53.3	Ps.53.4	titre du psaume compté comme verset 1
+Ps.53.4	Ps.53.5	titre du psaume compté comme verset 1
+Ps.53.5	Ps.53.6	titre du psaume compté comme verset 1
+Ps.53.6	Ps.53.7	titre du psaume compté comme verset 1
+Ps.54.1	Ps.54.3	titre du psaume compté comme versets 1-2
+Ps.54.2	Ps.54.4	titre du psaume compté comme versets 1-2
+Ps.54.3	Ps.54.5	titre du psaume compté comme versets 1-2
+Ps.54.4	Ps.54.6	titre du psaume compté comme versets 1-2
+Ps.54.5	Ps.54.7	titre du psaume compté comme versets 1-2
+Ps.54.6	Ps.54.8	titre du psaume compté comme versets 1-2
+Ps.54.7	Ps.54.9	titre du psaume compté comme versets 1-2
+Ps.55.1	Ps.55.2	titre du psaume compté comme verset 1
+Ps.55.2	Ps.55.3	titre du psaume compté comme verset 1
+Ps.55.3	Ps.55.4	titre du psaume compté comme verset 1
+Ps.55.4	Ps.55.5	titre du psaume compté comme verset 1
+Ps.55.5	Ps.55.6	titre du psaume compté comme verset 1
+Ps.55.6	Ps.55.7	titre du psaume compté comme verset 1
+Ps.55.7	Ps.55.8	titre du psaume compté comme verset 1
+Ps.55.8	Ps.55.9	titre du psaume compté comme verset 1
+Ps.55.9	Ps.55.10	titre du psaume compté comme verset 1
+Ps.55.10	Ps.55.11	titre du psaume compté comme verset 1
+Ps.55.11	Ps.55.12	titre du psaume compté comme verset 1
+Ps.55.12	Ps.55.13	titre du psaume compté comme verset 1
+Ps.55.13	Ps.55.14	titre du psaume compté comme verset 1
+Ps.55.14	Ps.55.15	titre du psaume compté comme verset 1
+Ps.55.15	Ps.55.16	titre du psaume compté comme verset 1
+Ps.55.16	Ps.55.17	titre du psaume compté comme verset 1
+Ps.55.17	Ps.55.18	titre du psaume compté comme verset 1
+Ps.55.18	Ps.55.19	titre du psaume compté comme verset 1
+Ps.55.19	Ps.55.20	titre du psaume compté comme verset 1
+Ps.55.20	Ps.55.21	titre du psaume compté comme verset 1
+Ps.55.21	Ps.55.22	titre du psaume compté comme verset 1
+Ps.55.22	Ps.55.23	titre du psaume compté comme verset 1
+Ps.55.23	Ps.55.24	titre du psaume compté comme verset 1
+Ps.56.1	Ps.56.2	titre du psaume compté comme verset 1
+Ps.56.2	Ps.56.3	titre du psaume compté comme verset 1
+Ps.56.3	Ps.56.4	titre du psaume compté comme verset 1
+Ps.56.4	Ps.56.5	titre du psaume compté comme verset 1
+Ps.56.5	Ps.56.6	titre du psaume compté comme verset 1
+Ps.56.6	Ps.56.7	titre du psaume compté comme verset 1
+Ps.56.7	Ps.56.8	titre du psaume compté comme verset 1
+Ps.56.8	Ps.56.9	titre du psaume compté comme verset 1
+Ps.56.9	Ps.56.10	titre du psaume compté comme verset 1
+Ps.56.10	Ps.56.11	titre du psaume compté comme verset 1
+Ps.56.11	Ps.56.12	titre du psaume compté comme verset 1
+Ps.56.12	Ps.56.13	titre du psaume compté comme verset 1
+Ps.56.13	Ps.56.14	titre du psaume compté comme verset 1
+Ps.57.1	Ps.57.2	titre du psaume compté comme verset 1
+Ps.57.2	Ps.57.3	titre du psaume compté comme verset 1
+Ps.57.3	Ps.57.4	titre du psaume compté comme verset 1
+Ps.57.4	Ps.57.5	titre du psaume compté comme verset 1
+Ps.57.5	Ps.57.6	titre du psaume compté comme verset 1
+Ps.57.6	Ps.57.7	titre du psaume compté comme verset 1
+Ps.57.7	Ps.57.8	titre du psaume compté comme verset 1
+Ps.57.8	Ps.57.9	titre du psaume compté comme verset 1
+Ps.57.9	Ps.57.10	titre du psaume compté comme verset 1
+Ps.57.10	Ps.57.11	titre du psaume compté comme verset 1
+Ps.57.11	Ps.57.12	titre du psaume compté comme verset 1
+Ps.58.1	Ps.58.2	titre du psaume compté comme verset 1
+Ps.58.2	Ps.58.3	titre du psaume compté comme verset 1
+Ps.58.3	Ps.58.4	titre du psaume compté comme verset 1
+Ps.58.4	Ps.58.5	titre du psaume compté comme verset 1
+Ps.58.5	Ps.58.6	titre du psaume compté comme verset 1
+Ps.58.6	Ps.58.7	titre du psaume compté comme verset 1
+Ps.58.7	Ps.58.8	titre du psaume compté comme verset 1
+Ps.58.8	Ps.58.9	titre du psaume compté comme verset 1
+Ps.58.9	Ps.58.10	titre du psaume compté comme verset 1
+Ps.58.10	Ps.58.11	titre du psaume compté comme verset 1
+Ps.58.11	Ps.58.12	titre du psaume compté comme verset 1
+Ps.59.1	Ps.59.2	titre du psaume compté comme verset 1
+Ps.59.2	Ps.59.3	titre du psaume compté comme verset 1
+Ps.59.3	Ps.59.4	titre du psaume compté comme verset 1
+Ps.59.4	Ps.59.5	titre du psaume compté comme verset 1
+Ps.59.5	Ps.59.6	titre du psaume compté comme verset 1
+Ps.59.6	Ps.59.7	titre du psaume compté comme verset 1
+Ps.59.7	Ps.59.8	titre du psaume compté comme verset 1
+Ps.59.8	Ps.59.9	titre du psaume compté comme verset 1
+Ps.59.9	Ps.59.10	titre du psaume compté comme verset 1
+Ps.59.10	Ps.59.11	titre du psaume compté comme verset 1
+Ps.59.11	Ps.59.12	titre du psaume compté comme verset 1
+Ps.59.12	Ps.59.13	titre du psaume compté comme verset 1
+Ps.59.13	Ps.59.14	titre du psaume compté comme verset 1
+Ps.59.14	Ps.59.15	titre du psaume compté comme verset 1
+Ps.59.15	Ps.59.16	titre du psaume compté comme verset 1
+Ps.59.16	Ps.59.17	titre du psaume compté comme verset 1
+Ps.59.17	Ps.59.18	titre du psaume compté comme verset 1
+Ps.60.1	Ps.60.3	titre du psaume compté comme versets 1-2
+Ps.60.2	Ps.60.4	titre du psaume compté comme versets 1-2
+Ps.60.3	Ps.60.5	titre du psaume compté comme versets 1-2
+Ps.60.4	Ps.60.6	titre du psaume compté comme versets 1-2
+Ps.60.5	Ps.60.7	titre du psaume compté comme versets 1-2
+Ps.60.6	Ps.60.8	titre du psaume compté comme versets 1-2
+Ps.60.7	Ps.60.9	titre du psaume compté comme versets 1-2
+Ps.60.8	Ps.60.10	titre du psaume compté comme versets 1-2
+Ps.60.9	Ps.60.11	titre du psaume compté comme versets 1-2
+Ps.60.10	Ps.60.12	titre du psaume compté comme versets 1-2
+Ps.60.11	Ps.60.13	titre du psaume compté comme versets 1-2
+Ps.60.12	Ps.60.14	titre du psaume compté comme versets 1-2
+Ps.61.1	Ps.61.2	titre du psaume compté comme verset 1
+Ps.61.2	Ps.61.3	titre du psaume compté comme verset 1
+Ps.61.3	Ps.61.4	titre du psaume compté comme verset 1
+Ps.61.4	Ps.61.5	titre du psaume compté comme verset 1
+Ps.61.5	Ps.61.6	titre du psaume compté comme verset 1
+Ps.61.6	Ps.61.7	titre du psaume compté comme verset 1
+Ps.61.7	Ps.61.8	titre du psaume compté comme verset 1
+Ps.61.8	Ps.61.9	titre du psaume compté comme verset 1
+Ps.62.1	Ps.62.2	titre du psaume compté comme verset 1
+Ps.62.2	Ps.62.3	titre du psaume compté comme verset 1
+Ps.62.3	Ps.62.4	titre du psaume compté comme verset 1
+Ps.62.4	Ps.62.5	titre du psaume compté comme verset 1
+Ps.62.5	Ps.62.6	titre du psaume compté comme verset 1
+Ps.62.6	Ps.62.7	titre du psaume compté comme verset 1
+Ps.62.7	Ps.62.8	titre du psaume compté comme verset 1
+Ps.62.8	Ps.62.9	titre du psaume compté comme verset 1
+Ps.62.9	Ps.62.10	titre du psaume compté comme verset 1
+Ps.62.10	Ps.62.11	titre du psaume compté comme verset 1
+Ps.62.11	Ps.62.12	titre du psaume compté comme verset 1
+Ps.62.12	Ps.62.13	titre du psaume compté comme verset 1
+Ps.63.1	Ps.63.2	titre du psaume compté comme verset 1
+Ps.63.2	Ps.63.3	titre du psaume compté comme verset 1
+Ps.63.3	Ps.63.4	titre du psaume compté comme verset 1
+Ps.63.4	Ps.63.5	titre du psaume compté comme verset 1
+Ps.63.5	Ps.63.6	titre du psaume compté comme verset 1
+Ps.63.6	Ps.63.7	titre du psaume compté comme verset 1
+Ps.63.7	Ps.63.8	titre du psaume compté comme verset 1
+Ps.63.8	Ps.63.9	titre du psaume compté comme verset 1
+Ps.63.9	Ps.63.10	titre du psaume compté comme verset 1
+Ps.63.10	Ps.63.11	titre du psaume compté comme verset 1
+Ps.63.11	Ps.63.12	titre du psaume compté comme verset 1
+Ps.64.1	Ps.64.2	titre du psaume compté comme verset 1
+Ps.64.2	Ps.64.3	titre du psaume compté comme verset 1
+Ps.64.3	Ps.64.4	titre du psaume compté comme verset 1
+Ps.64.4	Ps.64.5	titre du psaume compté comme verset 1
+Ps.64.5	Ps.64.6	titre du psaume compté comme verset 1
+Ps.64.6	Ps.64.7	titre du psaume compté comme verset 1
+Ps.64.7	Ps.64.8	titre du psaume compté comme verset 1
+Ps.64.8	Ps.64.9	titre du psaume compté comme verset 1
+Ps.64.9	Ps.64.10	titre du psaume compté comme verset 1
+Ps.64.10	Ps.64.11	titre du psaume compté comme verset 1
+Ps.65.1	Ps.65.2	titre du psaume compté comme verset 1
+Ps.65.2	Ps.65.3	titre du psaume compté comme verset 1
+Ps.65.3	Ps.65.4	titre du psaume compté comme verset 1
+Ps.65.4	Ps.65.5	titre du psaume compté comme verset 1
+Ps.65.5	Ps.65.6	titre du psaume compté comme verset 1
+Ps.65.6	Ps.65.7	titre du psaume compté comme verset 1
+Ps.65.7	Ps.65.8	titre du psaume compté comme verset 1
+Ps.65.8	Ps.65.9	titre du psaume compté comme verset 1
+Ps.65.9	Ps.65.10	titre du psaume compté comme verset 1
+Ps.65.10	Ps.65.11	titre du psaume compté comme verset 1
+Ps.65.11	Ps.65.12	titre du psaume compté comme verset 1
+Ps.65.12	Ps.65.13	titre du psaume compté comme verset 1
+Ps.65.13	Ps.65.14	titre du psaume compté comme verset 1
+Ps.67.1	Ps.67.2	titre du psaume compté comme verset 1
+Ps.67.2	Ps.67.3	titre du psaume compté comme verset 1
+Ps.67.3	Ps.67.4	titre du psaume compté comme verset 1
+Ps.67.4	Ps.67.5	titre du psaume compté comme verset 1
+Ps.67.5	Ps.67.6	titre du psaume compté comme verset 1
+Ps.67.6	Ps.67.7	titre du psaume compté comme verset 1
+Ps.67.7	Ps.67.8	titre du psaume compté comme verset 1
+Ps.68.1	Ps.68.2	titre du psaume compté comme verset 1
+Ps.68.2	Ps.68.3	titre du psaume compté comme verset 1
+Ps.68.3	Ps.68.4	titre du psaume compté comme verset 1
+Ps.68.4	Ps.68.5	titre du psaume compté comme verset 1
+Ps.68.5	Ps.68.6	titre du psaume compté comme verset 1
+Ps.68.6	Ps.68.7	titre du psaume compté comme verset 1
+Ps.68.7	Ps.68.8	titre du psaume compté comme verset 1
+Ps.68.8	Ps.68.9	titre du psaume compté comme verset 1
+Ps.68.9	Ps.68.10	titre du psaume compté comme verset 1
+Ps.68.10	Ps.68.11	titre du psaume compté comme verset 1
+Ps.68.11	Ps.68.12	titre du psaume compté comme verset 1
+Ps.68.12	Ps.68.13	titre du psaume compté comme verset 1
+Ps.68.13	Ps.68.14	titre du psaume compté comme verset 1
+Ps.68.14	Ps.68.15	titre du psaume compté comme verset 1
+Ps.68.15	Ps.68.16	titre du psaume compté comme verset 1
+Ps.68.16	Ps.68.17	titre du psaume compté comme verset 1
+Ps.68.17	Ps.68.18	titre du psaume compté comme verset 1
+Ps.68.18	Ps.68.19	titre du psaume compté comme verset 1
+Ps.68.19	Ps.68.20	titre du psaume compté comme verset 1
+Ps.68.20	Ps.68.21	titre du psaume compté comme verset 1
+Ps.68.21	Ps.68.22	titre du psaume compté comme verset 1
+Ps.68.22	Ps.68.23	titre du psaume compté comme verset 1
+Ps.68.23	Ps.68.24	titre du psaume compté comme verset 1
+Ps.68.24	Ps.68.25	titre du psaume compté comme verset 1
+Ps.68.25	Ps.68.26	titre du psaume compté comme verset 1
+Ps.68.26	Ps.68.27	titre du psaume compté comme verset 1
+Ps.68.27	Ps.68.28	titre du psaume compté comme verset 1
+Ps.68.28	Ps.68.29	titre du psaume compté comme verset 1
+Ps.68.29	Ps.68.30	titre du psaume compté comme verset 1
+Ps.68.30	Ps.68.31	titre du psaume compté comme verset 1
+Ps.68.31	Ps.68.32	titre du psaume compté comme verset 1
+Ps.68.32	Ps.68.33	titre du psaume compté comme verset 1
+Ps.68.33	Ps.68.34	titre du psaume compté comme verset 1
+Ps.68.34	Ps.68.35	titre du psaume compté comme verset 1
+Ps.68.35	Ps.68.36	titre du psaume compté comme verset 1
+Ps.69.1	Ps.69.2	titre du psaume compté comme verset 1
+Ps.69.2	Ps.69.3	titre du psaume compté comme verset 1
+Ps.69.3	Ps.69.4	titre du psaume compté comme verset 1
+Ps.69.4	Ps.69.5	titre du psaume compté comme verset 1
+Ps.69.5	Ps.69.6	titre du psaume compté comme verset 1
+Ps.69.6	Ps.69.7	titre du psaume compté comme verset 1
+Ps.69.7	Ps.69.8	titre du psaume compté comme verset 1
+Ps.69.8	Ps.69.9	titre du psaume compté comme verset 1
+Ps.69.9	Ps.69.10	titre du psaume compté comme verset 1
+Ps.69.10	Ps.69.11	titre du psaume compté comme verset 1
+Ps.69.11	Ps.69.12	titre du psaume compté comme verset 1
+Ps.69.12	Ps.69.13	titre du psaume compté comme verset 1
+Ps.69.13	Ps.69.14	titre du psaume compté comme verset 1
+Ps.69.14	Ps.69.15	titre du psaume compté comme verset 1
+Ps.69.15	Ps.69.16	titre du psaume compté comme verset 1
+Ps.69.16	Ps.69.17	titre du psaume compté comme verset 1
+Ps.69.17	Ps.69.18	titre du psaume compté comme verset 1
+Ps.69.18	Ps.69.19	titre du psaume compté comme verset 1
+Ps.69.19	Ps.69.20	titre du psaume compté comme verset 1
+Ps.69.20	Ps.69.21	titre du psaume compté comme verset 1
+Ps.69.21	Ps.69.22	titre du psaume compté comme verset 1
+Ps.69.22	Ps.69.23	titre du psaume compté comme verset 1
+Ps.69.23	Ps.69.24	titre du psaume compté comme verset 1
+Ps.69.24	Ps.69.25	titre du psaume compté comme verset 1
+Ps.69.25	Ps.69.26	titre du psaume compté comme verset 1
+Ps.69.26	Ps.69.27	titre du psaume compté comme verset 1
+Ps.69.27	Ps.69.28	titre du psaume compté comme verset 1
+Ps.69.28	Ps.69.29	titre du psaume compté comme verset 1
+Ps.69.29	Ps.69.30	titre du psaume compté comme verset 1
+Ps.69.30	Ps.69.31	titre du psaume compté comme verset 1
+Ps.69.31	Ps.69.32	titre du psaume compté comme verset 1
+Ps.69.32	Ps.69.33	titre du psaume compté comme verset 1
+Ps.69.33	Ps.69.34	titre du psaume compté comme verset 1
+Ps.69.34	Ps.69.35	titre du psaume compté comme verset 1
+Ps.69.35	Ps.69.36	titre du psaume compté comme verset 1
+Ps.69.36	Ps.69.37	titre du psaume compté comme verset 1
+Ps.70.1	Ps.70.2	titre du psaume compté comme verset 1
+Ps.70.2	Ps.70.3	titre du psaume compté comme verset 1
+Ps.70.3	Ps.70.4	titre du psaume compté comme verset 1
+Ps.70.4	Ps.70.5	titre du psaume compté comme verset 1
+Ps.70.5	Ps.70.6	titre du psaume compté comme verset 1
+Ps.75.1	Ps.75.2	titre du psaume compté comme verset 1
+Ps.75.2	Ps.75.3	titre du psaume compté comme verset 1
+Ps.75.3	Ps.75.4	titre du psaume compté comme verset 1
+Ps.75.4	Ps.75.5	titre du psaume compté comme verset 1
+Ps.75.5	Ps.75.6	titre du psaume compté comme verset 1
+Ps.75.6	Ps.75.7	titre du psaume compté comme verset 1
+Ps.75.7	Ps.75.8	titre du psaume compté comme verset 1
+Ps.75.8	Ps.75.9	titre du psaume compté comme verset 1
+Ps.75.9	Ps.75.10	titre du psaume compté comme verset 1
+Ps.75.10	Ps.75.11	titre du psaume compté comme verset 1
+Ps.76.1	Ps.76.2	titre du psaume compté comme verset 1
+Ps.76.2	Ps.76.3	titre du psaume compté comme verset 1
+Ps.76.3	Ps.76.4	titre du psaume compté comme verset 1
+Ps.76.4	Ps.76.5	titre du psaume compté comme verset 1
+Ps.76.5	Ps.76.6	titre du psaume compté comme verset 1
+Ps.76.6	Ps.76.7	titre du psaume compté comme verset 1
+Ps.76.7	Ps.76.8	titre du psaume compté comme verset 1
+Ps.76.8	Ps.76.9	titre du psaume compté comme verset 1
+Ps.76.9	Ps.76.10	titre du psaume compté comme verset 1
+Ps.76.10	Ps.76.11	titre du psaume compté comme verset 1
+Ps.76.11	Ps.76.12	titre du psaume compté comme verset 1
+Ps.76.12	Ps.76.13	titre du psaume compté comme verset 1
+Ps.77.1	Ps.77.2	titre du psaume compté comme verset 1
+Ps.77.2	Ps.77.3	titre du psaume compté comme verset 1
+Ps.77.3	Ps.77.4	titre du psaume compté comme verset 1
+Ps.77.4	Ps.77.5	titre du psaume compté comme verset 1
+Ps.77.5	Ps.77.6	titre du psaume compté comme verset 1
+Ps.77.6	Ps.77.7	titre du psaume compté comme verset 1
+Ps.77.7	Ps.77.8	titre du psaume compté comme verset 1
+Ps.77.8	Ps.77.9	titre du psaume compté comme verset 1
+Ps.77.9	Ps.77.10	titre du psaume compté comme verset 1
+Ps.77.10	Ps.77.11	titre du psaume compté comme verset 1
+Ps.77.11	Ps.77.12	titre du psaume compté comme verset 1
+Ps.77.12	Ps.77.13	titre du psaume compté comme verset 1
+Ps.77.13	Ps.77.14	titre du psaume compté comme verset 1
+Ps.77.14	Ps.77.15	titre du psaume compté comme verset 1
+Ps.77.15	Ps.77.16	titre du psaume compté comme verset 1
+Ps.77.16	Ps.77.17	titre du psaume compté comme verset 1
+Ps.77.17	Ps.77.18	titre du psaume compté comme verset 1
+Ps.77.18	Ps.77.19	titre du psaume compté comme verset 1
+Ps.77.19	Ps.77.20	titre du psaume compté comme verset 1
+Ps.77.20	Ps.77.21	titre du psaume compté comme verset 1
+Ps.80.1	Ps.80.2	titre du psaume compté comme verset 1
+Ps.80.2	Ps.80.3	titre du psaume compté comme verset 1
+Ps.80.3	Ps.80.4	titre du psaume compté comme verset 1
+Ps.80.4	Ps.80.5	titre du psaume compté comme verset 1
+Ps.80.5	Ps.80.6	titre du psaume compté comme verset 1
+Ps.80.6	Ps.80.7	titre du psaume compté comme verset 1
+Ps.80.7	Ps.80.8	titre du psaume compté comme verset 1
+Ps.80.8	Ps.80.9	titre du psaume compté comme verset 1
+Ps.80.9	Ps.80.10	titre du psaume compté comme verset 1
+Ps.80.10	Ps.80.11	titre du psaume compté comme verset 1
+Ps.80.11	Ps.80.12	titre du psaume compté comme verset 1
+Ps.80.12	Ps.80.13	titre du psaume compté comme verset 1
+Ps.80.13	Ps.80.14	titre du psaume compté comme verset 1
+Ps.80.14	Ps.80.15	titre du psaume compté comme verset 1
+Ps.80.15	Ps.80.16	titre du psaume compté comme verset 1
+Ps.80.16	Ps.80.17	titre du psaume compté comme verset 1
+Ps.80.17	Ps.80.18	titre du psaume compté comme verset 1
+Ps.80.18	Ps.80.19	titre du psaume compté comme verset 1
+Ps.80.19	Ps.80.20	titre du psaume compté comme verset 1
+Ps.81.1	Ps.81.2	titre du psaume compté comme verset 1
+Ps.81.2	Ps.81.3	titre du psaume compté comme verset 1
+Ps.81.3	Ps.81.4	titre du psaume compté comme verset 1
+Ps.81.4	Ps.81.5	titre du psaume compté comme verset 1
+Ps.81.5	Ps.81.6	titre du psaume compté comme verset 1
+Ps.81.6	Ps.81.7	titre du psaume compté comme verset 1
+Ps.81.7	Ps.81.8	titre du psaume compté comme verset 1
+Ps.81.8	Ps.81.9	titre du psaume compté comme verset 1
+Ps.81.9	Ps.81.10	titre du psaume compté comme verset 1
+Ps.81.10	Ps.81.11	titre du psaume compté comme verset 1
+Ps.81.11	Ps.81.12	titre du psaume compté comme verset 1
+Ps.81.12	Ps.81.13	titre du psaume compté comme verset 1
+Ps.81.13	Ps.81.14	titre du psaume compté comme verset 1
+Ps.81.14	Ps.81.15	titre du psaume compté comme verset 1
+Ps.81.15	Ps.81.16	titre du psaume compté comme verset 1
+Ps.81.16	Ps.81.17	titre du psaume compté comme verset 1
+Ps.83.1	Ps.83.2	titre du psaume compté comme verset 1
+Ps.83.2	Ps.83.3	titre du psaume compté comme verset 1
+Ps.83.3	Ps.83.4	titre du psaume compté comme verset 1
+Ps.83.4	Ps.83.5	titre du psaume compté comme verset 1
+Ps.83.5	Ps.83.6	titre du psaume compté comme verset 1
+Ps.83.6	Ps.83.7	titre du psaume compté comme verset 1
+Ps.83.7	Ps.83.8	titre du psaume compté comme verset 1
+Ps.83.8	Ps.83.9	titre du psaume compté comme verset 1
+Ps.83.9	Ps.83.10	titre du psaume compté comme verset 1
+Ps.83.10	Ps.83.11	titre du psaume compté comme verset 1
+Ps.83.11	Ps.83.12	titre du psaume compté comme verset 1
+Ps.83.12	Ps.83.13	titre du psaume compté comme verset 1
+Ps.83.13	Ps.83.14	titre du psaume compté comme verset 1
+Ps.83.14	Ps.83.15	titre du psaume compté comme verset 1
+Ps.83.15	Ps.83.16	titre du psaume compté comme verset 1
+Ps.83.16	Ps.83.17	titre du psaume compté comme verset 1
+Ps.83.17	Ps.83.18	titre du psaume compté comme verset 1
+Ps.83.18	Ps.83.19	titre du psaume compté comme verset 1
+Ps.84.1	Ps.84.2	titre du psaume compté comme verset 1
+Ps.84.2	Ps.84.3	titre du psaume compté comme verset 1
+Ps.84.3	Ps.84.4	titre du psaume compté comme verset 1
+Ps.84.4	Ps.84.5	titre du psaume compté comme verset 1
+Ps.84.5	Ps.84.6	titre du psaume compté comme verset 1
+Ps.84.6	Ps.84.7	titre du psaume compté comme verset 1
+Ps.84.7	Ps.84.8	titre du psaume compté comme verset 1
+Ps.84.8	Ps.84.9	titre du psaume compté comme verset 1
+Ps.84.9	Ps.84.10	titre du psaume compté comme verset 1
+Ps.84.10	Ps.84.11	titre du psaume compté comme verset 1
+Ps.84.11	Ps.84.12	titre du psaume compté comme verset 1
+Ps.84.12	Ps.84.13	titre du psaume compté comme verset 1
+Ps.85.1	Ps.85.2	titre du psaume compté comme verset 1
+Ps.85.2	Ps.85.3	titre du psaume compté comme verset 1
+Ps.85.3	Ps.85.4	titre du psaume compté comme verset 1
+Ps.85.4	Ps.85.5	titre du psaume compté comme verset 1
+Ps.85.5	Ps.85.6	titre du psaume compté comme verset 1
+Ps.85.6	Ps.85.7	titre du psaume compté comme verset 1
+Ps.85.7	Ps.85.8	titre du psaume compté comme verset 1
+Ps.85.8	Ps.85.9	titre du psaume compté comme verset 1
+Ps.85.9	Ps.85.10	titre du psaume compté comme verset 1
+Ps.85.10	Ps.85.11	titre du psaume compté comme verset 1
+Ps.85.11	Ps.85.12	titre du psaume compté comme verset 1
+Ps.85.12	Ps.85.13	titre du psaume compté comme verset 1
+Ps.85.13	Ps.85.14	titre du psaume compté comme verset 1
+Ps.88.1	Ps.88.2	titre du psaume compté comme verset 1
+Ps.88.2	Ps.88.3	titre du psaume compté comme verset 1
+Ps.88.3	Ps.88.4	titre du psaume compté comme verset 1
+Ps.88.4	Ps.88.5	titre du psaume compté comme verset 1
+Ps.88.5	Ps.88.6	titre du psaume compté comme verset 1
+Ps.88.6	Ps.88.7	titre du psaume compté comme verset 1
+Ps.88.7	Ps.88.8	titre du psaume compté comme verset 1
+Ps.88.8	Ps.88.9	titre du psaume compté comme verset 1
+Ps.88.9	Ps.88.10	titre du psaume compté comme verset 1
+Ps.88.10	Ps.88.11	titre du psaume compté comme verset 1
+Ps.88.11	Ps.88.12	titre du psaume compté comme verset 1
+Ps.88.12	Ps.88.13	titre du psaume compté comme verset 1
+Ps.88.13	Ps.88.14	titre du psaume compté comme verset 1
+Ps.88.14	Ps.88.15	titre du psaume compté comme verset 1
+Ps.88.15	Ps.88.16	titre du psaume compté comme verset 1
+Ps.88.16	Ps.88.17	titre du psaume compté comme verset 1
+Ps.88.17	Ps.88.18	titre du psaume compté comme verset 1
+Ps.88.18	Ps.88.19	titre du psaume compté comme verset 1
+Ps.89.1	Ps.89.2	titre du psaume compté comme verset 1
+Ps.89.2	Ps.89.3	titre du psaume compté comme verset 1
+Ps.89.3	Ps.89.4	titre du psaume compté comme verset 1
+Ps.89.4	Ps.89.5	titre du psaume compté comme verset 1
+Ps.89.5	Ps.89.6	titre du psaume compté comme verset 1
+Ps.89.6	Ps.89.7	titre du psaume compté comme verset 1
+Ps.89.7	Ps.89.8	titre du psaume compté comme verset 1
+Ps.89.8	Ps.89.9	titre du psaume compté comme verset 1
+Ps.89.9	Ps.89.10	titre du psaume compté comme verset 1
+Ps.89.10	Ps.89.11	titre du psaume compté comme verset 1
+Ps.89.11	Ps.89.12	titre du psaume compté comme verset 1
+Ps.89.12	Ps.89.13	titre du psaume compté comme verset 1
+Ps.89.13	Ps.89.14	titre du psaume compté comme verset 1
+Ps.89.14	Ps.89.15	titre du psaume compté comme verset 1
+Ps.89.15	Ps.89.16	titre du psaume compté comme verset 1
+Ps.89.16	Ps.89.17	titre du psaume compté comme verset 1
+Ps.89.17	Ps.89.18	titre du psaume compté comme verset 1
+Ps.89.18	Ps.89.19	titre du psaume compté comme verset 1
+Ps.89.19	Ps.89.20	titre du psaume compté comme verset 1
+Ps.89.20	Ps.89.21	titre du psaume compté comme verset 1
+Ps.89.21	Ps.89.22	titre du psaume compté comme verset 1
+Ps.89.22	Ps.89.23	titre du psaume compté comme verset 1
+Ps.89.23	Ps.89.24	titre du psaume compté comme verset 1
+Ps.89.24	Ps.89.25	titre du psaume compté comme verset 1
+Ps.89.25	Ps.89.26	titre du psaume compté comme verset 1
+Ps.89.26	Ps.89.27	titre du psaume compté comme verset 1
+Ps.89.27	Ps.89.28	titre du psaume compté comme verset 1
+Ps.89.28	Ps.89.29	titre du psaume compté comme verset 1
+Ps.89.29	Ps.89.30	titre du psaume compté comme verset 1
+Ps.89.30	Ps.89.31	titre du psaume compté comme verset 1
+Ps.89.31	Ps.89.32	titre du psaume compté comme verset 1
+Ps.89.32	Ps.89.33	titre du psaume compté comme verset 1
+Ps.89.33	Ps.89.34	titre du psaume compté comme verset 1
+Ps.89.34	Ps.89.35	titre du psaume compté comme verset 1
+Ps.89.35	Ps.89.36	titre du psaume compté comme verset 1
+Ps.89.36	Ps.89.37	titre du psaume compté comme verset 1
+Ps.89.37	Ps.89.38	titre du psaume compté comme verset 1
+Ps.89.38	Ps.89.39	titre du psaume compté comme verset 1
+Ps.89.39	Ps.89.40	titre du psaume compté comme verset 1
+Ps.89.40	Ps.89.41	titre du psaume compté comme verset 1
+Ps.89.41	Ps.89.42	titre du psaume compté comme verset 1
+Ps.89.42	Ps.89.43	titre du psaume compté comme verset 1
+Ps.89.43	Ps.89.44	titre du psaume compté comme verset 1
+Ps.89.44	Ps.89.45	titre du psaume compté comme verset 1
+Ps.89.45	Ps.89.46	titre du psaume compté comme verset 1
+Ps.89.46	Ps.89.47	titre du psaume compté comme verset 1
+Ps.89.47	Ps.89.48	titre du psaume compté comme verset 1
+Ps.89.48	Ps.89.49	titre du psaume compté comme verset 1
+Ps.89.49	Ps.89.50	titre du psaume compté comme verset 1
+Ps.89.50	Ps.89.51	titre du psaume compté comme verset 1
+Ps.89.51	Ps.89.52	titre du psaume compté comme verset 1
+Ps.89.52	Ps.89.53	titre du psaume compté comme verset 1
+Ps.92.1	Ps.92.2	titre du psaume compté comme verset 1
+Ps.92.2	Ps.92.3	titre du psaume compté comme verset 1
+Ps.92.3	Ps.92.4	titre du psaume compté comme verset 1
+Ps.92.4	Ps.92.5	titre du psaume compté comme verset 1
+Ps.92.5	Ps.92.6	titre du psaume compté comme verset 1
+Ps.92.6	Ps.92.7	titre du psaume compté comme verset 1
+Ps.92.7	Ps.92.8	titre du psaume compté comme verset 1
+Ps.92.8	Ps.92.9	titre du psaume compté comme verset 1
+Ps.92.9	Ps.92.10	titre du psaume compté comme verset 1
+Ps.92.10	Ps.92.11	titre du psaume compté comme verset 1
+Ps.92.11	Ps.92.12	titre du psaume compté comme verset 1
+Ps.92.12	Ps.92.13	titre du psaume compté comme verset 1
+Ps.92.13	Ps.92.14	titre du psaume compté comme verset 1
+Ps.92.14	Ps.92.15	titre du psaume compté comme verset 1
+Ps.92.15	Ps.92.16	titre du psaume compté comme verset 1
+Ps.102.1	Ps.102.2	titre du psaume compté comme verset 1
+Ps.102.2	Ps.102.3	titre du psaume compté comme verset 1
+Ps.102.3	Ps.102.4	titre du psaume compté comme verset 1
+Ps.102.4	Ps.102.5	titre du psaume compté comme verset 1
+Ps.102.5	Ps.102.6	titre du psaume compté comme verset 1
+Ps.102.6	Ps.102.7	titre du psaume compté comme verset 1
+Ps.102.7	Ps.102.8	titre du psaume compté comme verset 1
+Ps.102.8	Ps.102.9	titre du psaume compté comme verset 1
+Ps.102.9	Ps.102.10	titre du psaume compté comme verset 1
+Ps.102.10	Ps.102.11	titre du psaume compté comme verset 1
+Ps.102.11	Ps.102.12	titre du psaume compté comme verset 1
+Ps.102.12	Ps.102.13	titre du psaume compté comme verset 1
+Ps.102.13	Ps.102.14	titre du psaume compté comme verset 1
+Ps.102.14	Ps.102.15	titre du psaume compté comme verset 1
+Ps.102.15	Ps.102.16	titre du psaume compté comme verset 1
+Ps.102.16	Ps.102.17	titre du psaume compté comme verset 1
+Ps.102.17	Ps.102.18	titre du psaume compté comme verset 1
+Ps.102.18	Ps.102.19	titre du psaume compté comme verset 1
+Ps.102.19	Ps.102.20	titre du psaume compté comme verset 1
+Ps.102.20	Ps.102.21	titre du psaume compté comme verset 1
+Ps.102.21	Ps.102.22	titre du psaume compté comme verset 1
+Ps.102.22	Ps.102.23	titre du psaume compté comme verset 1
+Ps.102.23	Ps.102.24	titre du psaume compté comme verset 1
+Ps.102.24	Ps.102.25	titre du psaume compté comme verset 1
+Ps.102.25	Ps.102.26	titre du psaume compté comme verset 1
+Ps.102.26	Ps.102.27	titre du psaume compté comme verset 1
+Ps.102.27	Ps.102.28	titre du psaume compté comme verset 1
+Ps.102.28	Ps.102.29	titre du psaume compté comme verset 1
+Ps.108.1	Ps.108.2	titre du psaume compté comme verset 1
+Ps.108.2	Ps.108.3	titre du psaume compté comme verset 1
+Ps.108.3	Ps.108.4	titre du psaume compté comme verset 1
+Ps.108.4	Ps.108.5	titre du psaume compté comme verset 1
+Ps.108.5	Ps.108.6	titre du psaume compté comme verset 1
+Ps.108.6	Ps.108.7	titre du psaume compté comme verset 1
+Ps.108.7	Ps.108.8	titre du psaume compté comme verset 1
+Ps.108.8	Ps.108.9	titre du psaume compté comme verset 1
+Ps.108.9	Ps.108.10	titre du psaume compté comme verset 1
+Ps.108.10	Ps.108.11	titre du psaume compté comme verset 1
+Ps.108.11	Ps.108.12	titre du psaume compté comme verset 1
+Ps.108.12	Ps.108.13	titre du psaume compté comme verset 1
+Ps.108.13	Ps.108.14	titre du psaume compté comme verset 1
+Ps.140.1	Ps.140.2	titre du psaume compté comme verset 1
+Ps.140.2	Ps.140.3	titre du psaume compté comme verset 1
+Ps.140.3	Ps.140.4	titre du psaume compté comme verset 1
+Ps.140.4	Ps.140.5	titre du psaume compté comme verset 1
+Ps.140.5	Ps.140.6	titre du psaume compté comme verset 1
+Ps.140.6	Ps.140.7	titre du psaume compté comme verset 1
+Ps.140.7	Ps.140.8	titre du psaume compté comme verset 1
+Ps.140.8	Ps.140.9	titre du psaume compté comme verset 1
+Ps.140.9	Ps.140.10	titre du psaume compté comme verset 1
+Ps.140.10	Ps.140.11	titre du psaume compté comme verset 1
+Ps.140.11	Ps.140.12	titre du psaume compté comme verset 1
+Ps.140.12	Ps.140.13	titre du psaume compté comme verset 1
+Ps.140.13	Ps.140.14	titre du psaume compté comme verset 1
+Ps.142.1	Ps.142.2	titre du psaume compté comme verset 1
+Ps.142.2	Ps.142.3	titre du psaume compté comme verset 1
+Ps.142.3	Ps.142.4	titre du psaume compté comme verset 1
+Ps.142.4	Ps.142.5	titre du psaume compté comme verset 1
+Ps.142.5	Ps.142.6	titre du psaume compté comme verset 1
+Ps.142.6	Ps.142.7	titre du psaume compté comme verset 1
+Ps.142.7	Ps.142.8	titre du psaume compté comme verset 1
+Eccl.5.1	Eccl.4.17	limite de chapitre différente (Eccl 4-5)
+Eccl.5.2	Eccl.5.1	limite de chapitre différente (Eccl 4-5)
+Eccl.5.3	Eccl.5.2	limite de chapitre différente (Eccl 4-5)
+Eccl.5.4	Eccl.5.3	limite de chapitre différente (Eccl 4-5)
+Eccl.5.5	Eccl.5.4	limite de chapitre différente (Eccl 4-5)
+Eccl.5.6	Eccl.5.5	limite de chapitre différente (Eccl 4-5)
+Eccl.5.7	Eccl.5.6	limite de chapitre différente (Eccl 4-5)
+Eccl.5.8	Eccl.5.7	limite de chapitre différente (Eccl 4-5)
+Eccl.5.9	Eccl.5.8	limite de chapitre différente (Eccl 4-5)
+Eccl.5.10	Eccl.5.9	limite de chapitre différente (Eccl 4-5)
+Eccl.5.11	Eccl.5.10	limite de chapitre différente (Eccl 4-5)
+Eccl.5.12	Eccl.5.11	limite de chapitre différente (Eccl 4-5)
+Eccl.5.13	Eccl.5.12	limite de chapitre différente (Eccl 4-5)
+Eccl.5.14	Eccl.5.13	limite de chapitre différente (Eccl 4-5)
+Eccl.5.15	Eccl.5.14	limite de chapitre différente (Eccl 4-5)
+Eccl.5.16	Eccl.5.15	limite de chapitre différente (Eccl 4-5)
+Eccl.5.17	Eccl.5.16	limite de chapitre différente (Eccl 4-5)
+Eccl.5.18	Eccl.5.17	limite de chapitre différente (Eccl 4-5)
+Eccl.5.19	Eccl.5.18	limite de chapitre différente (Eccl 4-5)
+Eccl.5.20	Eccl.5.19	limite de chapitre différente (Eccl 4-5)
+Eccl.11.9	Eccl.12.1	limite de chapitre différente (Eccl 11-12)
+Eccl.11.10	Eccl.12.2	limite de chapitre différente (Eccl 11-12)
+Eccl.12.1	Eccl.12.3	limite de chapitre différente (Eccl 11-12)
+Eccl.12.2	Eccl.12.4	limite de chapitre différente (Eccl 11-12)
+Eccl.12.3	Eccl.12.5	limite de chapitre différente (Eccl 11-12)
+Eccl.12.4	Eccl.12.6	limite de chapitre différente (Eccl 11-12)
+Eccl.12.5	Eccl.12.7	limite de chapitre différente (Eccl 11-12)
+Eccl.12.6	Eccl.12.8	limite de chapitre différente (Eccl 11-12)
+Eccl.12.7	Eccl.12.9	limite de chapitre différente (Eccl 11-12)
+Eccl.12.8	Eccl.12.10	limite de chapitre différente (Eccl 11-12)
+Eccl.12.9	Eccl.12.11	limite de chapitre différente (Eccl 11-12)
+Eccl.12.10	Eccl.12.12	limite de chapitre différente (Eccl 11-12)
+Eccl.12.11	Eccl.12.13	limite de chapitre différente (Eccl 11-12)
+Eccl.12.12	Eccl.12.14	limite de chapitre différente (Eccl 11-12)
+Eccl.12.13	Eccl.12.15	limite de chapitre différente (Eccl 11-12)
+Eccl.12.14	Eccl.12.16	limite de chapitre différente (Eccl 11-12)
+Song.6.13	Song.7.1	limite de chapitre différente (Song 6-7)
+Song.7.1	Song.7.2	limite de chapitre différente (Song 6-7)
+Song.7.2	Song.7.3	limite de chapitre différente (Song 6-7)
+Song.7.3	Song.7.4	limite de chapitre différente (Song 6-7)
+Song.7.4	Song.7.5	limite de chapitre différente (Song 6-7)
+Song.7.5	Song.7.6	limite de chapitre différente (Song 6-7)
+Song.7.6	Song.7.7	limite de chapitre différente (Song 6-7)
+Song.7.7	Song.7.8	limite de chapitre différente (Song 6-7)
+Song.7.8	Song.7.9	limite de chapitre différente (Song 6-7)
+Song.7.9	Song.7.10	limite de chapitre différente (Song 6-7)
+Song.7.10	Song.7.11	limite de chapitre différente (Song 6-7)
+Song.7.11	Song.7.12	limite de chapitre différente (Song 6-7)
+Song.7.12	Song.7.13	limite de chapitre différente (Song 6-7)
+Song.7.13	Song.7.14	limite de chapitre différente (Song 6-7)
+Isa.9.1	Isa.8.23	limite de chapitre différente (Isa 8-9)
+Isa.9.2	Isa.9.1	limite de chapitre différente (Isa 8-9)
+Isa.9.3	Isa.9.2	limite de chapitre différente (Isa 8-9)
+Isa.9.4	Isa.9.3	limite de chapitre différente (Isa 8-9)
+Isa.9.5	Isa.9.4	limite de chapitre différente (Isa 8-9)
+Isa.9.6	Isa.9.5	limite de chapitre différente (Isa 8-9)
+Isa.9.7	Isa.9.6	limite de chapitre différente (Isa 8-9)
+Isa.9.8	Isa.9.7	limite de chapitre différente (Isa 8-9)
+Isa.9.9	Isa.9.8	limite de chapitre différente (Isa 8-9)
+Isa.9.10	Isa.9.9	limite de chapitre différente (Isa 8-9)
+Isa.9.11	Isa.9.10	limite de chapitre différente (Isa 8-9)
+Isa.9.12	Isa.9.11	limite de chapitre différente (Isa 8-9)
+Isa.9.13	Isa.9.12	limite de chapitre différente (Isa 8-9)
+Isa.9.14	Isa.9.13	limite de chapitre différente (Isa 8-9)
+Isa.9.15	Isa.9.14	limite de chapitre différente (Isa 8-9)
+Isa.9.16	Isa.9.15	limite de chapitre différente (Isa 8-9)
+Isa.9.17	Isa.9.16	limite de chapitre différente (Isa 8-9)
+Isa.9.18	Isa.9.17	limite de chapitre différente (Isa 8-9)
+Isa.9.19	Isa.9.18	limite de chapitre différente (Isa 8-9)
+Isa.9.20	Isa.9.19	limite de chapitre différente (Isa 8-9)
+Isa.9.21	Isa.9.20	limite de chapitre différente (Isa 8-9)
+Isa.64.12	Isa.64.11	division de verset différente : rattaché au dernier verset du chapitre
+Ezek.20.45	Ezek.21.1	limite de chapitre différente (Ezek 20-21)
+Ezek.20.46	Ezek.21.2	limite de chapitre différente (Ezek 20-21)
+Ezek.20.47	Ezek.21.3	limite de chapitre différente (Ezek 20-21)
+Ezek.20.48	Ezek.21.4	limite de chapitre différente (Ezek 20-21)
+Ezek.20.49	Ezek.21.5	limite de chapitre différente (Ezek 20-21)
+Ezek.21.1	Ezek.21.6	limite de chapitre différente (Ezek 20-21)
+Ezek.21.2	Ezek.21.7	limite de chapitre différente (Ezek 20-21)
+Ezek.21.3	Ezek.21.8	limite de chapitre différente (Ezek 20-21)
+Ezek.21.4	Ezek.21.9	limite de chapitre différente (Ezek 20-21)
+Ezek.21.5	Ezek.21.10	limite de chapitre différente (Ezek 20-21)
+Ezek.21.6	Ezek.21.11	limite de chapitre différente (Ezek 20-21)
+Ezek.21.7	Ezek.21.12	limite de chapitre différente (Ezek 20-21)
+Ezek.21.8	Ezek.21.13	limite de chapitre différente (Ezek 20-21)
+Ezek.21.9	Ezek.21.14	limite de chapitre différente (Ezek 20-21)
+Ezek.21.10	Ezek.21.15	limite de chapitre différente (Ezek 20-21)
+Ezek.21.11	Ezek.21.16	limite de chapitre différente (Ezek 20-21)
+Ezek.21.12	Ezek.21.17	limite de chapitre différente (Ezek 20-21)
+Ezek.21.13	Ezek.21.18	limite de chapitre différente (Ezek 20-21)
+Ezek.21.14	Ezek.21.19	limite de chapitre différente (Ezek 20-21)
+Ezek.21.15	Ezek.21.20	limite de chapitre différente (Ezek 20-21)
+Ezek.21.16	Ezek.21.21	limite de chapitre différente (Ezek 20-21)
+Ezek.21.17	Ezek.21.22	limite de chapitre différente (Ezek 20-21)
+Ezek.21.18	Ezek.21.23	limite de chapitre différente (Ezek 20-21)
+Ezek.21.19	Ezek.21.24	limite de chapitre différente (Ezek 20-21)
+Ezek.21.20	Ezek.21.25	limite de chapitre différente (Ezek 20-21)
+Ezek.21.21	Ezek.21.26	limite de chapitre différente (Ezek 20-21)
+Ezek.21.22	Ezek.21.27	limite de chapitre différente (Ezek 20-21)
+Ezek.21.23	Ezek.21.28	limite de chapitre différente (Ezek 20-21)
+Ezek.21.24	Ezek.21.29	limite de chapitre différente (Ezek 20-21)
+Ezek.21.25	Ezek.21.30	limite de chapitre différente (Ezek 20-21)
+Ezek.21.26	Ezek.21.31	limite de chapitre différente (Ezek 20-21)
+Ezek.21.27	Ezek.21.32	limite de chapitre différente (Ezek 20-21)
+Ezek.21.28	Ezek.21.33	limite de chapitre différente (Ezek 20-21)
+Ezek.21.29	Ezek.21.34	limite de chapitre différente (Ezek 20-21)
+Ezek.21.30	Ezek.21.35	limite de chapitre différente (Ezek 20-21)
+Ezek.21.31	Ezek.21.36	limite de chapitre différente (Ezek 20-21)
+Ezek.21.32	Ezek.21.37	limite de chapitre différente (Ezek 20-21)
+Hos.1.10	Hos.2.1	limite de chapitre différente (Hos 1-2)
+Hos.1.11	Hos.2.2	limite de chapitre différente (Hos 1-2)
+Hos.2.1	Hos.2.3	limite de chapitre différente (Hos 1-2)
+Hos.2.2	Hos.2.4	limite de chapitre différente (Hos 1-2)
+Hos.2.3	Hos.2.5	limite de chapitre différente (Hos 1-2)
+Hos.2.4	Hos.2.6	limite de chapitre différente (Hos 1-2)
+Hos.2.5	Hos.2.7	limite de chapitre différente (Hos 1-2)
+Hos.2.6	Hos.2.8	limite de chapitre différente (Hos 1-2)
+Hos.2.7	Hos.2.9	limite de chapitre différente (Hos 1-2)
+Hos.2.8	Hos.2.10	limite de chapitre différente (Hos 1-2)
+Hos.2.9	Hos.2.11	limite de chapitre différente (Hos 1-2)
+Hos.2.10	Hos.2.12	limite de chapitre différente (Hos 1-2)
+Hos.2.11	Hos.2.13	limite de chapitre différente (Hos 1-2)
+Hos.2.12	Hos.2.14	limite de chapitre différente (Hos 1-2)
+Hos.2.13	Hos.2.15	limite de chapitre différente (Hos 1-2)
+Hos.2.14	Hos.2.16	limite de chapitre différente (Hos 1-2)
+Hos.2.15	Hos.2.17	limite de chapitre différente (Hos 1-2)
+Hos.2.16	Hos.2.18	limite de chapitre différente (Hos 1-2)
+Hos.2.17	Hos.2.19	limite de chapitre différente (Hos 1-2)
+Hos.2.18	Hos.2.20	limite de chapitre différente (Hos 1-2)
+Hos.2.19	Hos.2.21	limite de chapitre différente (Hos 1-2)
+Hos.2.20	Hos.2.22	limite de chapitre différente (Hos 1-2)
+Hos.2.21	Hos.2.23	limite de chapitre différente (Hos 1-2)
+Hos.2.22	Hos.2.24	limite de chapitre différente (Hos 1-2)
+Hos.2.23	Hos.2.25	limite de chapitre différente (Hos 1-2)
+Hos.11.12	Hos.12.1	limite de chapitre différente (Hos 11-12)
+Hos.12.1	Hos.12.2	limite de chapitre différente (Hos 11-12)
+Hos.12.2	Hos.12.3	limite de chapitre différente (Hos 11-12)
+Hos.12.3	Hos.12.4	limite de chapitre différente (Hos 11-12)
+Hos.12.4	Hos.12.5	limite de chapitre différente (Hos 11-12)
+Hos.12.5	Hos.12.6	limite de chapitre différente (Hos 11-12)
+Hos.12.6	Hos.12.7	limite de chapitre différente (Hos 11-12)
+Hos.12.7	Hos.12.8	limite de chapitre différente (Hos 11-12)
+Hos.12.8	Hos.12.9	limite de chapitre différente (Hos 11-12)
+Hos.12.9	Hos.12.10	limite de chapitre différente (Hos 11-12)
+Hos.12.10	Hos.12.11	limite de chapitre différente (Hos 11-12)
+Hos.12.11	Hos.12.12	limite de chapitre différente (Hos 11-12)
+Hos.12.12	Hos.12.13	limite de chapitre différente (Hos 11-12)
+Hos.12.13	Hos.12.14	limite de chapitre différente (Hos 11-12)
+Hos.12.14	Hos.12.15	limite de chapitre différente (Hos 11-12)
+Jonah.1.17	Jonah.2.1	limite de chapitre différente (Jonah 1-2)
+Jonah.2.1	Jonah.2.2	limite de chapitre différente (Jonah 1-2)
+Jonah.2.2	Jonah.2.3	limite de chapitre différente (Jonah 1-2)
+Jonah.2.3	Jonah.2.4	limite de chapitre différente (Jonah 1-2)
+Jonah.2.4	Jonah.2.5	limite de chapitre différente (Jonah 1-2)
+Jonah.2.5	Jonah.2.6	limite de chapitre différente (Jonah 1-2)
+Jonah.2.6	Jonah.2.7	limite de chapitre différente (Jonah 1-2)
+Jonah.2.7	Jonah.2.8	limite de chapitre différente (Jonah 1-2)
+Jonah.2.8	Jonah.2.9	limite de chapitre différente (Jonah 1-2)
+Jonah.2.9	Jonah.2.10	limite de chapitre différente (Jonah 1-2)
+Jonah.2.10	Jonah.2.11	limite de chapitre différente (Jonah 1-2)
+Mic.5.1	Mic.4.14	limite de chapitre différente (Mic 4-5)
+Mic.5.2	Mic.5.1	limite de chapitre différente (Mic 4-5)
+Mic.5.3	Mic.5.2	limite de chapitre différente (Mic 4-5)
+Mic.5.4	Mic.5.3	limite de chapitre différente (Mic 4-5)
+Mic.5.5	Mic.5.4	limite de chapitre différente (Mic 4-5)
+Mic.5.6	Mic.5.5	limite de chapitre différente (Mic 4-5)
+Mic.5.7	Mic.5.6	limite de chapitre différente (Mic 4-5)
+Mic.5.8	Mic.5.7	limite de chapitre différente (Mic 4-5)
+Mic.5.9	Mic.5.8	limite de chapitre différente (Mic 4-5)
+Mic.5.10	Mic.5.9	limite de chapitre différente (Mic 4-5)
+Mic.5.11	Mic.5.10	limite de chapitre différente (Mic 4-5)
+Mic.5.12	Mic.5.11	limite de chapitre différente (Mic 4-5)
+Mic.5.13	Mic.5.12	limite de chapitre différente (Mic 4-5)
+Mic.5.14	Mic.5.13	limite de chapitre différente (Mic 4-5)
+Mic.5.15	Mic.5.14	limite de chapitre différente (Mic 4-5)
+Nah.1.15	Nah.2.1	limite de chapitre différente (Nah 1-2)
+Nah.2.1	Nah.2.2	limite de chapitre différente (Nah 1-2)
+Nah.2.2	Nah.2.3	limite de chapitre différente (Nah 1-2)
+Nah.2.3	Nah.2.4	limite de chapitre différente (Nah 1-2)
+Nah.2.4	Nah.2.5	limite de chapitre différente (Nah 1-2)
+Nah.2.5	Nah.2.6	limite de chapitre différente (Nah 1-2)
+Nah.2.6	Nah.2.7	limite de chapitre différente (Nah 1-2)
+Nah.2.7	Nah.2.8	limite de chapitre différente (Nah 1-2)
+Nah.2.8	Nah.2.9	limite de chapitre différente (Nah 1-2)
+Nah.2.9	Nah.2.10	limite de chapitre différente (Nah 1-2)
+Nah.2.10	Nah.2.11	limite de chapitre différente (Nah 1-2)
+Nah.2.11	Nah.2.12	limite de chapitre différente (Nah 1-2)
+Nah.2.12	Nah.2.13	limite de chapitre différente (Nah 1-2)
+Nah.2.13	Nah.2.14	limite de chapitre différente (Nah 1-2)
+Acts.19.41	Acts.19.40	division de verset différente : rattaché au dernier verset du chapitre
+2Cor.13.14	2Cor.13.13	division de verset différente : rattaché au dernier verset du chapitre

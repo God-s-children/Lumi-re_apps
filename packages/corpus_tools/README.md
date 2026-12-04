@@ -15,6 +15,7 @@ Toutes se lancent depuis ce dossier ; elles trouvent seules la racine du dépôt
 | `fvm dart run corpus_tools noms-propres` | LUM-021 | Extrait les noms propres candidats dans `build/noms_propres_candidats.csv`, à relire dans LUM-022. |
 | `fvm dart run corpus_tools annotations check [dossier]` | LUM-030 | Contrôle les fichiers d'annotation de `data/annotations/` (ou du dossier donné). Format : `docs/annotation/format.md`. |
 | `fvm dart run corpus_tools eligibilite` | LUM-023 | Statut d'éligibilité de chaque verset (règles, plus dérogations de `data/regles/derogations_eligibilite.yaml`) ; statistiques par livre dans `build/rapport_eligibilite.md`. |
+| `fvm dart run corpus_tools notoriete` | LUM-025 | Notoriété de chaque verset éligible : votes des références croisées d'OpenBible.info (`data/source/openbible/`), ramenés en centile par livre, puis surcharges de `data/regles/notoriete_surcharges.yaml` ; les plus cités de chaque livre dans `build/rapport_notoriete.md`. |
 | `fvm dart run corpus_tools preannoter Mark` | LUM-031 | Propose une entité pour chaque mention de nom propre ; écrit `data/annotations/Mark/mentions.yaml` et `build/a_verifier_Mark.csv`. Règles : `data/regles/regles_preannotation.yaml`. |
 | `fvm dart run corpus_tools build` | LUM-016 | Prévu : construit `build/corpus.sqlite` et `build/manifest.json`. |
 
@@ -28,6 +29,6 @@ Toutes se lancent depuis ce dossier ; elles trouvent seules la racine du dépôt
 | `lib/text/` | LUM-013 | `VersetCorpus` : texte NFC et texte normalisé |
 | `lib/lexiques/` | LUM-020, LUM-022 | Lecture des lexiques |
 | `lib/integrity/` | LUM-015 | Contrôle d'intégrité |
-| `lib/annotation/` | LUM-021, LUM-023, LUM-024, LUM-030, LUM-031 | Noms propres candidats, éligibilité, mots masquables, contrôle des annotations, pré-annotation |
+| `lib/annotation/` | LUM-021, LUM-023, LUM-024, LUM-025, LUM-030, LUM-031 | Noms propres candidats, éligibilité, mots masquables, notoriété, contrôle des annotations, pré-annotation |
 
 Voir `docs/Lumiere-Tickets.md`, section 3, et les tickets LUM-010 à LUM-039.
