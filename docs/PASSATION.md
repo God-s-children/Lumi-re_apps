@@ -10,6 +10,22 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après la reprise de LUM-004) — Elie224 (Dev A) : protection de `main`
+
+**Constat** : la règle « Protection main » est créée dans GitHub, mais **GitHub ne l'applique pas** : le dépôt est privé et l'organisation est au plan gratuit. Test fait avec la PR #129 (faute de formatage volontaire) : l'intégration continue échoue bien, mais la fusion reste possible.
+
+**Décision D23** (`docs/decisions/D23-protection-main-par-convention.md`) : on reste privé et gratuit, et la protection devient une **règle d'équipe** :
+1. jamais de push direct sur `main`, tout passe par une pull request ;
+2. on ne fusionne qu'avec l'intégration continue **verte** ;
+3. on ne fusionne qu'après **l'approbation de l'autre développeur** ;
+4. jamais de push forcé ni de suppression de `main`.
+
+**À faire par Djo145** : lire D23 et l'approuver dans la pull request qui l'ajoute. C'est le dernier critère de LUM-004 (#6).
+
+**LUM-004** : tout le reste est fait. Le ticket se ferme quand cette PR est approuvée et fusionnée.
+
+---
+
 ## 4 décembre 2026 (midi) — Elie224 (Dev A) a repris LUM-004
 
 Djo145 étant indisponible, **Elie224 a repris LUM-004 (#6)** pour ne pas bloquer la suite. Djo145 relit la pull request.
