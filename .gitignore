@@ -1,0 +1,16 @@
+
+# --- Lumière (LUM-004) ---
+# SDK Flutter géré par FVM (seul .fvmrc est versionné)
+.fvm/
+# Fichiers générés
+build/
+.dart_tool/
+# Éditeurs
+.idea/
+*.iml
+.vscode/settings.json
+# Secrets : jamais dans le dépôt
+.env
+*.jks
+*.keystore
+key.properties

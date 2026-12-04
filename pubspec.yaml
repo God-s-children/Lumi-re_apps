@@ -1,0 +1,12 @@
+# Espace de travail Dart (pub workspace) : un seul `pub get` à la racine
+# résout les dépendances de tous les paquets du dépôt (LUM-004).
+name: lumiere_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - packages/domain
+  - packages/corpus_tools
+  - apps/mobile
