@@ -6,4 +6,4 @@
 library;
 
 /// Version du paquet `domain`.
-const String domainVersion = '0.0.1';
+const String   domainVersion='0.0.1';
