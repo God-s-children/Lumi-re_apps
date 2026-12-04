@@ -10,6 +10,9 @@ Commandes :
   check    contrôle l'intégrité du texte et de la versification, écrit
            build/rapport_integrite.md et échoue sur toute anomalie non
            justifiée dans data/source/versification.md (LUM-015)
+  noms-propres
+           extrait les noms propres candidats dans
+           build/noms_propres_candidats.csv, à relire dans LUM-022 (LUM-021)
 
 Commandes prévues :
   build    construit build/corpus.sqlite et build/manifest.json (LUM-016)

@@ -10,6 +10,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-021
+
+**Fait (branche `lum-021-noms-propres`, partie de `lum-015-integrite`)**
+- **LUM-021 (#20)** : `packages/corpus_tools/lib/annotation/noms_propres.dart`. Un candidat est un mot à majuscule **hors début de phrase** (début de verset, ou après `.`, `!`, `?`, `:`, `…`, guillemet ou parenthèse ouvrants). Les noms composés restent entiers (`Jésus-Christ`) ; l'apostrophe sépare (`d’Israël` donne `Israël`).
+- Commande `corpus_tools noms-propres` (dans `packages/corpus_tools`) : écrit `build/noms_propres_candidats.csv` avec les colonnes `forme, occurrences, en_minuscule, suggestion, variantes_proches, exemple, extrait`.
+- Aides pour la relecture (LUM-022) : `en_minuscule` (« Pierre » et « pierre ») et `suggestion` (« mot vide : rejeter » pour « Et », « Car »… qui commencent un vers poétique). Variantes proches : distance d'édition 1 (formes de 4 lettres ou moins) ou 2 (au-delà), par exemple Saül et Saul.
+- Test `packages/corpus_tools/test/noms_propres_extraction_test.dart`.
+
+**Suite pour Elie224** : LUM-022 (relecture des candidats, avec un relecteur), puis LUM-030.
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-015
 
 **Fait (branche `lum-015-integrite`, partie de `lum-020-mots-vides`)**
