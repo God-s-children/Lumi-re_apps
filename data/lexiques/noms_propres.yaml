@@ -1,0 +1,290 @@
+# Lexique des noms propres (LUM-022, ANN-A2).
+#
+# Construit à partir de build/noms_propres_candidats.csv (LUM-021,
+# commande `corpus_tools noms-propres`). Pour J1, seul Marc est relu ; les
+# 65 autres livres seront ajoutés pour J2.
+#
+# - noms : une entrée par nom, avec sa forme canonique, ses variantes et son
+#   type (personne, lieu, peuple ou autre).
+# - rejetes : candidats de la liste qui ne sont pas des noms propres.
+# - a_trancher : candidats sur lesquels le relecteur doit décider. La liste
+#   doit être vide pour valider la relecture.
+# - Les titres divins sont dans titres_divins.txt.
+#
+# PREMIER JET : préparé le 4 décembre 2026 pour Elie224, à valider ligne par
+# ligne. Le relecteur inscrit son nom et la date ci-dessous.
+
+relecture:
+  livres: [Mark]
+  prepare_par: Elie224
+  relecteur: ""
+  date: ""
+
+noms:
+  # Personnes
+  - canonique: Jésus
+    type: personne
+    variantes: []
+  - canonique: Jean
+    type: personne
+    variantes: []
+  - canonique: Jean-Baptiste
+    type: personne
+    variantes: []
+  - canonique: Jacques
+    type: personne
+    variantes: []
+  - canonique: Pierre
+    type: personne
+    variantes: []
+  - canonique: Simon
+    type: personne
+    variantes: []
+  - canonique: André
+    type: personne
+    variantes: []
+  - canonique: Philippe
+    type: personne
+    variantes: []
+  - canonique: Barthélemy
+    type: personne
+    variantes: []
+  - canonique: Matthieu
+    type: personne
+    variantes: []
+  - canonique: Thomas
+    type: personne
+    variantes: []
+  - canonique: Thaddée
+    type: personne
+    variantes: []
+  - canonique: Judas
+    type: personne
+    variantes: []
+  - canonique: Lévi
+    type: personne
+    variantes: []
+  - canonique: Alphée
+    type: personne
+    variantes: []
+  - canonique: Zébédée
+    type: personne
+    variantes: []
+  - canonique: Marie
+    type: personne
+    variantes: []
+  - canonique: Salomé
+    type: personne
+    variantes: []
+  - canonique: Joses
+    type: personne
+    variantes: []
+  - canonique: Jude
+    type: personne
+    variantes: []
+  - canonique: Joseph
+    type: personne
+    variantes: []
+  - canonique: Hérode
+    type: personne
+    variantes: []
+  - canonique: Hérodias
+    type: personne
+    variantes: []
+  - canonique: Pilate
+    type: personne
+    variantes: []
+  - canonique: César
+    type: personne
+    variantes: []
+  - canonique: Barabbas
+    type: personne
+    variantes: []
+  - canonique: Jaïrus
+    type: personne
+    variantes: []
+  - canonique: Bartimée
+    type: personne
+    variantes: []
+  - canonique: Timée
+    type: personne
+    variantes: []
+  - canonique: Alexandre
+    type: personne
+    variantes: []
+  - canonique: Rufus
+    type: personne
+    variantes: []
+  - canonique: Moïse
+    type: personne
+    variantes: []
+  - canonique: Élie
+    type: personne
+    variantes: []
+  - canonique: David
+    type: personne
+    variantes: []
+  - canonique: Abraham
+    type: personne
+    variantes: []
+  - canonique: Isaac
+    type: personne
+    variantes: []
+  - canonique: Jacob
+    type: personne
+    variantes: []
+  - canonique: Ésaïe
+    type: personne
+    variantes: []
+  - canonique: Abiathar
+    type: personne
+    variantes: []
+  # Lieux
+  - canonique: Galilée
+    type: lieu
+    variantes: []
+  - canonique: Jérusalem
+    type: lieu
+    variantes: []
+  - canonique: Judée
+    type: lieu
+    variantes: []
+  - canonique: Nazareth
+    type: lieu
+    variantes: []
+  - canonique: Capernaüm
+    type: lieu
+    variantes: []
+  - canonique: Béthanie
+    type: lieu
+    variantes: []
+  - canonique: Bethphagé
+    type: lieu
+    variantes: []
+  - canonique: Bethsaïda
+    type: lieu
+    variantes: []
+  - canonique: Jéricho
+    type: lieu
+    variantes: []
+  - canonique: Jourdain
+    type: lieu
+    variantes: []
+  - canonique: Magdala
+    type: lieu
+    variantes: []
+  - canonique: Arimathée
+    type: lieu
+    variantes: []
+  - canonique: Cyrène
+    type: lieu
+    variantes: []
+  - canonique: Césarée
+    type: lieu
+    variantes: []
+  - canonique: Dalmanutha
+    type: lieu
+    variantes: []
+  - canonique: Décapole
+    type: lieu
+    variantes: []
+  - canonique: Génésareth
+    type: lieu
+    variantes: []
+  - canonique: Gethsémané
+    type: lieu
+    variantes: []
+  - canonique: Golgotha
+    type: lieu
+    variantes: []
+  - canonique: Idumée
+    type: lieu
+    variantes: []
+  - canonique: Sidon
+    type: lieu
+    variantes: []
+  - canonique: Tyr
+    type: lieu
+    variantes: []
+  # Peuples
+  - canonique: Israël
+    type: peuple
+    variantes: []
+  - canonique: Juifs
+    type: peuple
+    variantes: [Juif]
+  - canonique: Galiléens
+    type: peuple
+    variantes: [Galiléen]
+  - canonique: Gadaréniens
+    type: peuple
+    variantes: []
+  # Autres
+  - canonique: Satan
+    type: autre
+    variantes: []
+    note: "ange déchu"
+  - canonique: Béelzébul
+    type: autre
+    variantes: []
+    note: "prince des démons"
+  - canonique: Légion
+    type: autre
+    variantes: []
+    note: "nom du démon (Marc 5:9) ; absent de la liste candidate, car en début de phrase"
+  - canonique: Iscariot
+    type: autre
+    variantes: []
+    note: "surnom de Judas"
+  - canonique: Cananite
+    type: autre
+    variantes: []
+    note: "surnom de Simon"
+  - canonique: Boanergès
+    type: autre
+    variantes: []
+    note: "surnom de Jacques et Jean"
+  - canonique: Pâque
+    type: autre
+    variantes: []
+    note: "fête"
+
+rejetes:
+  - forme: Et
+    raison: "mot vide en tête de vers"
+  - forme: C
+    raison: "mot vide (c’)"
+  - forme: En
+    raison: "mot vide"
+  - forme: Est
+    raison: "mot vide"
+  - forme: Jusqu
+    raison: "mot vide"
+  - forme: Mais
+    raison: "mot vide"
+  - forme: Qui
+    raison: "mot vide"
+  - forme: Voici
+    raison: "mot vide"
+  - forme: Aplanissez
+    raison: "verbe en tête de vers (Marc 1:3)"
+  - forme: Éloï
+    raison: "mot araméen (« mon Dieu »), pas un nom"
+  - forme: Christs
+    raison: "faux christs (Marc 13:22), pas un titre"
+  - forme: Écriture
+    raison: "nom commun avec majuscule de respect"
+  - forme: Écritures
+    raison: "nom commun avec majuscule de respect"
+  - forme: Évangile
+    raison: "nom commun avec majuscule de respect"
+
+a_trancher:
+  - forme: Père
+    question: "majuscule de respect pour Dieu : titre divin ?"
+  - forme: Fils
+    question: "« Fils de Dieu », « Fils de l’homme » : titre divin ?"
+  - forme: Esprit
+    question: "« l’Esprit » : titre divin ?"
+  - forme: Saint
+    question: "« le Saint de Dieu » (Marc 1:24) : titre divin ?"

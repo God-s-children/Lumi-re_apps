@@ -2,10 +2,10 @@
 import 'dart:io';
 
 import 'package:corpus_tools/lexiques/lexique.dart';
+import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
 import 'package:domain/domain.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
-import 'package:yaml/yaml.dart';
 
 /// `dart test` s'exécute depuis packages/corpus_tools.
 final String dossierLexiques = p.normalize(
@@ -65,15 +65,12 @@ void main() {
   test(
     'mots vides et noms propres, titres divins : intersection vide',
     () {
-      final noms = <String>{};
-      final yaml = loadYaml(lexique('noms_propres.yaml').readAsStringSync());
-      for (final entree in yaml as YamlList) {
-        final e = entree as YamlMap;
-        noms.add(normaliser(e['canonique'] as String));
-        for (final v in (e['variantes'] as YamlList?) ?? YamlList()) {
-          noms.add(normaliser(v as String));
-        }
-      }
+      final noms = {
+        for (final forme in LexiqueNomsPropres.lire(
+          lexique('noms_propres.yaml'),
+        ).formes)
+          normaliser(forme),
+      };
       for (final ligne in lexique('titres_divins.txt').readAsLinesSync()) {
         if (ligne.trim().isNotEmpty) noms.add(normaliser(ligne));
       }

@@ -1,0 +1,92 @@
+// LUM-022 : lexique des noms propres et des titres divins.
+import 'dart:io';
+
+import 'package:corpus_tools/annotation/noms_propres.dart';
+import 'package:corpus_tools/ids/verse_ids.dart';
+import 'package:corpus_tools/integrity/integrite.dart';
+import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
+import 'package:corpus_tools/usfm/usfm_parser.dart';
+import 'package:path/path.dart' as p;
+import 'package:test/test.dart';
+
+void main() {
+  final racine = trouverRacine(Directory.current);
+  final dossier = p.join(racine.path, 'data', 'lexiques');
+  final lexique = LexiqueNomsPropres.lire(
+    File(p.join(dossier, 'noms_propres.yaml')),
+  );
+  final titres = File(p.join(dossier, 'titres_divins.txt'))
+      .readAsLinesSync()
+      .map((l) => l.trim())
+      .where((l) => l.isNotEmpty)
+      .toList();
+
+  final fichiers = Directory(
+    p.join(racine.path, 'data', 'source', 'fraLSG', 'usfm'),
+  ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm'));
+  final versets = [
+    for (final f in fichiers)
+      for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
+  ];
+  final mots = RegExp(r'\p{L}+(?:-\p{L}+)*', unicode: true);
+  final formesDuCorpus = {
+    for (final (_, texte) in versets)
+      for (final m in mots.allMatches(texte)) m.group(0)!,
+  };
+
+  test('schéma valide : types connus, livres relus indiqués', () {
+    expect(lexique.livres, contains('Mark'));
+    expect(lexique.noms, isNotEmpty);
+    for (final n in lexique.noms) {
+      expect(typesNomsPropres, contains(n.type), reason: n.canonique);
+    }
+  });
+
+  test('aucune forme en double', () {
+    final toutes = [
+      ...lexique.formes,
+      ...titres,
+      ...lexique.rejetes,
+      ...lexique.aTrancher,
+    ];
+    final doublons = [
+      for (final f in toutes.toSet())
+        if (toutes.where((x) => x == f).length > 1) f,
+    ];
+    expect(doublons, isEmpty);
+  });
+
+  test('chaque forme et chaque titre divin apparaît dans le corpus', () {
+    for (final forme in [...lexique.formes, ...titres]) {
+      expect(formesDuCorpus, contains(forme), reason: forme);
+    }
+  });
+
+  test('chaque candidat des livres relus est classé', () {
+    final livres = lexique.livres.toSet();
+    final candidats = extraireCandidats(
+      versets.where((v) => livres.contains(v.$1.split('.').first)),
+    );
+    final classes = {
+      ...lexique.formes,
+      ...titres,
+      ...lexique.rejetes,
+      ...lexique.aTrancher,
+    };
+    final oublies = [
+      for (final c in candidats)
+        if (!classes.contains(c.forme)) c.forme,
+    ];
+    expect(oublies, isEmpty, reason: 'candidats non classés : $oublies');
+  });
+
+  test(
+    'relecture signée : nom, date et plus rien à trancher',
+    () {
+      expect(lexique.valide, isTrue);
+    },
+    skip: lexique.relecteur.isEmpty
+        ? 'premier jet : relecture de Marc pas encore signée'
+        : false,
+  );
+}

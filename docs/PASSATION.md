@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-022, premier jet pour Marc
+
+**Fait (branche `lum-022-noms-propres-marc`, partie de `lum-021-noms-propres`)**
+- **LUM-022 (#21)**, premier jet **à relire** : `data/lexiques/noms_propres.yaml` classe les 96 candidats de Marc. On y trouve 39 personnes, 22 lieux, 4 peuples et 7 « autres » (Satan, Béelzébul, Légion, Iscariot, Cananite, Boanergès, Pâque). Il y a aussi 14 candidats rejetés, chacun avec sa raison, et 4 candidats **à trancher**.
+- `data/lexiques/titres_divins.txt` : Éternel, Dieu, Seigneur, Christ, Jésus-Christ, Très-Haut, Tout-Puissant, Saint-Esprit, Esprit-Saint.
+- **À trancher par le relecteur** : Père, Fils, Esprit, Saint (majuscule de respect : titres divins ou non ?).
+- `packages/corpus_tools/lib/lexiques/noms_propres_lexique.dart` : lecture et validation du YAML (`yaml` passe en dépendance normale de `corpus_tools`).
+- Test `packages/corpus_tools/test/noms_propres_yaml_test.dart` : schéma, aucune forme en double, chaque forme présente dans le corpus, chaque candidat de Marc classé. Le test « relecture signée » est ignoré tant que le relecteur n'a pas signé. Le test d'intersection de LUM-020 (mots vides et noms propres) s'exécute maintenant.
+
+**Reste pour fermer LUM-022 pour J1** : relire chaque ligne avec un relecteur, trancher les 4 cas, remplir `relecteur` et `date` dans le YAML. Pour J2 : les 65 autres livres.
+
+**Suite pour Elie224** : LUM-030.
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-021
 
 **Fait (branche `lum-021-noms-propres`, partie de `lum-015-integrite`)**
