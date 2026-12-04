@@ -1,0 +1,29 @@
+# Paroles rapportées dans Marc 1:1-11 (exemple du format, LUM-030).
+#
+# debut et fin : positions dans le texte du verset, en caractères, à partir
+# de 0 ; debut inclus, fin exclue. exclu_qui : vrai si le locuteur est
+# incertain ou collectif ; la parole ne sert alors pas au patron QUI.
+- verset: Mark.1.2
+  debut: 48
+  fin: 114
+  entite: PERS:dieu
+  statut: valide
+  exclu_qui: true    # citation d’Ésaïe : locuteur indirect
+- verset: Mark.1.7
+  debut: 21
+  fin: 156
+  entite: PERS:jean-baptiste
+  statut: valide
+  exclu_qui: false
+- verset: Mark.1.8
+  debut: 0
+  fin: 71
+  entite: PERS:jean-baptiste
+  statut: valide
+  exclu_qui: false
+- verset: Mark.1.11
+  debut: 48
+  fin: 110
+  entite: PERS:dieu
+  statut: valide
+  exclu_qui: false

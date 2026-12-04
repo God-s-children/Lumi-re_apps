@@ -10,6 +10,19 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-030
+
+**Fait (branche `lum-030-format-annotations`, partie de `lum-022-noms-propres-marc`)**
+- **LUM-030 (#30)** : format des annotations du palier B documenté dans `docs/annotation/format.md`, avec un exemple complet sur Marc 1:1-11 dans `docs/annotation/exemple/Mark/` (entités, mentions, locuteurs, événements, péricopes, versets sensibles).
+- Un dossier par livre dans `data/annotations/<OSIS>/`, avec un `livre.yaml` (`statut: en_cours` ou `termine`) en plus des six fichiers du ticket.
+- Commande `corpus_tools annotations check [dossier]` (`lib/annotation/annotations.dart`) : versets, entités, formes (mot entier, occurrence), rangs, péricopes, statuts. Ajoutée à la CI (étape « Contrôle des annotations »).
+- Choix : les péricopes d'un livre `en_cours` peuvent avoir des trous (annotation progressive) ; la couverture complète n'est exigée que pour un livre `termine`.
+- Test `packages/corpus_tools/test/annotations_check_test.dart` : un cas fautif par type d'erreur, plus l'exemple de la documentation et `data/annotations/`.
+
+**Suite pour Elie224** : LUM-031 (pré-annotateur des entités), qui dépend aussi de la relecture de LUM-022.
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-022, premier jet pour Marc
 
 **Fait (branche `lum-022-noms-propres-marc`, partie de `lum-021-noms-propres`)**

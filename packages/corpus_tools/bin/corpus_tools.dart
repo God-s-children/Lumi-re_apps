@@ -1,6 +1,8 @@
 import 'dart:io';
 
+import 'package:corpus_tools/annotation/annotations.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
+import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/corpus_tools.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
@@ -15,6 +17,8 @@ void main(List<String> arguments) {
       _check();
     case 'noms-propres':
       _nomsPropres();
+    case 'annotations' when arguments.length > 1 && arguments[1] == 'check':
+      _annotationsCheck(arguments.length > 2 ? arguments[2] : null);
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -79,4 +83,36 @@ void _nomsPropres() {
       "d'orthographe, $proches avec une variante proche.",
     )
     ..writeln('Liste : ${p.relative(sortie.path, from: racine.path)}');
+}
+
+/// `annotations check [dossier]` : contrôle `data/annotations/` (ou le
+/// dossier donné, relatif à la racine du dépôt).
+void _annotationsCheck(String? dossierDonne) {
+  final racine = trouverRacine(Directory.current);
+  final dossier = Directory(
+    p.join(racine.path, dossierDonne ?? p.join('data', 'annotations')),
+  );
+  final fichiers = Directory(
+    p.join(racine.path, 'data', 'source', 'fraLSG', 'usfm'),
+  ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm'));
+  final versetsParLivre = <String, List<(String, String)>>{};
+  for (final f in fichiers) {
+    for (final v in lireFichierUsfm(f)) {
+      versetsParLivre
+          .putIfAbsent(livreDepuisUsfm(v.livreUsfm).osis, () => [])
+          .add((idDepuisRawVerse(v), v.texte));
+    }
+  }
+  final livres = livresAnnotes(dossier);
+  final erreurs = verifierAnnotations(dossier, versetsParLivre);
+  stdout.writeln(
+    livres.isEmpty
+        ? 'Aucun livre annoté dans ${p.relative(dossier.path, from: racine.path)}.'
+        : 'Livres contrôlés : ${livres.join(', ')}.',
+  );
+  for (final e in erreurs) {
+    stderr.writeln('  $e');
+  }
+  stdout.writeln('${erreurs.length} erreur(s).');
+  if (erreurs.isNotEmpty) exitCode = 1;
 }

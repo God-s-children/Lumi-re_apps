@@ -42,6 +42,10 @@ jobs:
         working-directory: packages/corpus_tools
         run: dart test
 
+      - name: Contrôle des annotations (LUM-030)
+        working-directory: packages/corpus_tools
+        run: dart run corpus_tools annotations check
+
       - name: Tests de l'application
         working-directory: apps/mobile
         run: flutter test

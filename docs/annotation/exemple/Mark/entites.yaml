@@ -1,0 +1,56 @@
+# Entités citées dans Marc 1:1-11 (exemple du format, LUM-030).
+- id: PERS:jesus
+  type: personne
+  nom_affiche: Jésus
+  homonymes: []
+  description: Jésus de Nazareth, le Christ.
+- id: PERS:dieu
+  type: personne
+  nom_affiche: Dieu
+  homonymes: []
+  description: Dieu le Père.
+- id: PERS:saint-esprit
+  type: personne
+  nom_affiche: le Saint-Esprit
+  homonymes: []
+  description: L’Esprit de Dieu.
+- id: PERS:esaie
+  type: personne
+  nom_affiche: Ésaïe
+  homonymes: []
+  description: Le prophète Ésaïe, cité en Marc 1:2.
+- id: PERS:jean-baptiste
+  type: personne
+  nom_affiche: Jean-Baptiste
+  homonymes: [PERS:jean-apotre]
+  description: Jean, qui baptisait dans le Jourdain.
+- id: PERS:jean-apotre
+  type: personne
+  nom_affiche: Jean, fils de Zébédée
+  homonymes: [PERS:jean-baptiste]
+  description: L’apôtre Jean, frère de Jacques.
+- id: LIEU:judee
+  type: lieu
+  nom_affiche: la Judée
+  homonymes: []
+  description: Région du sud, autour de Jérusalem.
+- id: LIEU:jerusalem
+  type: lieu
+  nom_affiche: Jérusalem
+  homonymes: []
+  description: Ville sainte, en Judée.
+- id: LIEU:jourdain
+  type: lieu
+  nom_affiche: le Jourdain
+  homonymes: []
+  description: Fleuve où Jean baptisait.
+- id: LIEU:nazareth
+  type: lieu
+  nom_affiche: Nazareth
+  homonymes: []
+  description: Ville de Galilée où Jésus a grandi.
+- id: LIEU:galilee
+  type: lieu
+  nom_affiche: la Galilée
+  homonymes: []
+  description: Région du nord.
