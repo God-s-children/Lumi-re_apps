@@ -171,30 +171,39 @@ Iterable<String> _developper(String cible, Map<String, int> tailleKjv) sync* {
 int _fin(Map<String, int> tailleKjv, String livre, int chapitre) =>
     tailleKjv['$livre.$chapitre'] ?? 0;
 
-/// Rang centile de chaque verset de [eligibles] au sein de son livre, entre
-/// 0 (le moins cité) et 1 (le plus cité). Les ex aequo reçoivent le rang
-/// moyen ; un livre d'un seul verset éligible lui donne 1.
+/// Notoriété finale : rang centile de la notoriété brute de chaque verset de
+/// [eligibles] au sein de son livre (voir [centileParLivre]).
 Map<String, double> notorieteParLivre(
   Map<String, int> brute,
   Iterable<String> eligibles,
+) => centileParLivre(brute, eligibles);
+
+/// Rang centile de [valeurs] pour chaque identifiant de [ids], au sein de
+/// son livre : 0 pour la plus petite valeur, 1 pour la plus grande. Une
+/// valeur absente vaut 0. Les ex aequo reçoivent le rang moyen ; un livre
+/// d'un seul verset lui donne 1.
+Map<String, double> centileParLivre(
+  Map<String, num> valeurs,
+  Iterable<String> ids,
 ) {
   final parLivre = <String, List<String>>{};
-  for (final id in eligibles) {
+  for (final id in ids) {
     parLivre.putIfAbsent(id.split('.').first, () => []).add(id);
   }
   final scores = <String, double>{};
-  for (final ids in parLivre.values) {
-    final n = ids.length;
+  for (final livre in parLivre.values) {
+    final n = livre.length;
     if (n == 1) {
-      scores[ids.single] = 1;
+      scores[livre.single] = 1;
       continue;
     }
-    final tries = [...ids]..sort((a, b) => (brute[a] ?? 0) - (brute[b] ?? 0));
+    final tries = [...livre]
+      ..sort((a, b) => (valeurs[a] ?? 0).compareTo(valeurs[b] ?? 0));
     var i = 0;
     while (i < n) {
-      final valeur = brute[tries[i]] ?? 0;
+      final valeur = valeurs[tries[i]] ?? 0;
       var j = i;
-      while (j < n && (brute[tries[j]] ?? 0) == valeur) {
+      while (j < n && (valeurs[tries[j]] ?? 0) == valeur) {
         j++;
       }
       // Versets i..j-1 ex aequo : rang moyen (i + j - 1) / 2.

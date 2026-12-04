@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-026
+
+**Fait (branche `lum-026-difficulte`, partie de `lum-025-notoriete`)**
+- **LUM-026** : `packages/corpus_tools/lib/annotation/difficulte.dart`. Difficulté = 0,6 × (1 − notoriété) + 0,25 × longueur + 0,15 × densité de noms propres, entre 0 et 1.
+  - Longueur : rang centile du nombre de mots porteurs de sens du verset dans son livre (0 = le plus court, 1 = le plus long), comme la notoriété.
+  - Densité : part de noms propres parmi les mots porteurs (données de LUM-023).
+  - Poids `diffPoidsNotoriete`, `diffPoidsLongueur`, `diffPoidsNoms` dans `packages/domain/lib/config/parametres.dart` et `docs/parametres.md`. Ils doivent être positifs et faire 1 (vérifié à l'exécution).
+- `centileParLivre()` (dans `notoriete.dart`) sert maintenant à la notoriété et à la longueur.
+- Commande `fvm dart run corpus_tools difficulte` : rapport `build/rapport_difficulte.md` (min, médiane, max et les 3 versets les plus faciles de chaque livre).
+- Test `packages/corpus_tools/test/difficulte_test.dart` : bornes 0 et 1, monotonie (plus de notoriété donne moins de difficulté ; plus long ou plus de noms propres donne plus de difficulté), poids invalides refusés, calcul sur un petit exemple.
+
+**Suite pour Elie224** : LUM-027 (allocation des versets par niveau).
+
+---
+
 ## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-025
 
 **Fait (branche `lum-025-notoriete`, partie de `lum-024-masquables`)**
