@@ -13,7 +13,7 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 ## 5 décembre 2026 — Djo145 (Dev B) : relectures, LUM-014, 003, 090, 080 et 032
 
 **Fait**
-- **Relectures de la chaîne** (avec l'aide de Claude Code) :
+- **Relectures de la chaîne** :
   - approuvées : #130, #132, #133, #135, #136, #137, #138, #139, #140, #143, #146, #147, #148, #149, #150 ;
   - **changements demandés** :
     - **#142** : les entrées `a_verifier` sont consommées comme validées (« Heureux », « Pause »…), et « Fils » en début de phrase est classé titre divin ;
