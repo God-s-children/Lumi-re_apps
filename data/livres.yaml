@@ -1,0 +1,540 @@
+# Métadonnées des 66 livres (LUM-014), lues par la construction du corpus (LUM-016).
+#
+# - id : code OSIS (packages/corpus_tools/lib/books/osis_codes.dart) ; rang : rang canonique.
+# - nom_court : titre court de la Segond 1910 (balise \toc2 des fichiers USFM).
+# - nom_long : titre de la Segond 1910 (balise \toc1), « Second épître » corrigé en « Seconde épître », « Cantique des Cantiques » en « Cantique des cantiques ».
+# - forme_nominale / forme_genitive : utilisées par les encouragements (section 4.6) :
+#   « Vous avancez bien dans {livre.formeNominale} ! », « Vous avez étudié 25 % {livre.formeGenitive}. »
+#   Les épîtres de Paul y sont abrégées (« l'épître aux Romains », feuille de route CORP-04).
+relecture:
+  relecteur: Djo145
+  date: 2026-12-05
+livres:
+  - id: Gen
+    nom_court: "Genèse"
+    nom_long: "Genèse"
+    forme_nominale: "le livre de la Genèse"
+    forme_genitive: "du livre de la Genèse"
+    testament: AT
+    categorie: Pentateuque
+    rang: 1
+  - id: Exod
+    nom_court: "Exode"
+    nom_long: "Exode"
+    forme_nominale: "le livre de l'Exode"
+    forme_genitive: "du livre de l'Exode"
+    testament: AT
+    categorie: Pentateuque
+    rang: 2
+  - id: Lev
+    nom_court: "Lévitique"
+    nom_long: "Lévitique"
+    forme_nominale: "le livre du Lévitique"
+    forme_genitive: "du livre du Lévitique"
+    testament: AT
+    categorie: Pentateuque
+    rang: 3
+  - id: Num
+    nom_court: "Nombres"
+    nom_long: "Nombres"
+    forme_nominale: "le livre des Nombres"
+    forme_genitive: "du livre des Nombres"
+    testament: AT
+    categorie: Pentateuque
+    rang: 4
+  - id: Deut
+    nom_court: "Deutéronome"
+    nom_long: "Deutéronome"
+    forme_nominale: "le livre du Deutéronome"
+    forme_genitive: "du livre du Deutéronome"
+    testament: AT
+    categorie: Pentateuque
+    rang: 5
+  - id: Josh
+    nom_court: "Josué"
+    nom_long: "Josué"
+    forme_nominale: "le livre de Josué"
+    forme_genitive: "du livre de Josué"
+    testament: AT
+    categorie: Livres historiques
+    rang: 6
+  - id: Judg
+    nom_court: "Juges"
+    nom_long: "Juges"
+    forme_nominale: "le livre des Juges"
+    forme_genitive: "du livre des Juges"
+    testament: AT
+    categorie: Livres historiques
+    rang: 7
+  - id: Ruth
+    nom_court: "Ruth"
+    nom_long: "Ruth"
+    forme_nominale: "le livre de Ruth"
+    forme_genitive: "du livre de Ruth"
+    testament: AT
+    categorie: Livres historiques
+    rang: 8
+  - id: 1Sam
+    nom_court: "1 Samuel"
+    nom_long: "Premier livre de Samuel"
+    forme_nominale: "le premier livre de Samuel"
+    forme_genitive: "du premier livre de Samuel"
+    testament: AT
+    categorie: Livres historiques
+    rang: 9
+  - id: 2Sam
+    nom_court: "2 Samuel"
+    nom_long: "Deuxième livre de Samuel"
+    forme_nominale: "le deuxième livre de Samuel"
+    forme_genitive: "du deuxième livre de Samuel"
+    testament: AT
+    categorie: Livres historiques
+    rang: 10
+  - id: 1Kgs
+    nom_court: "1 Rois"
+    nom_long: "Premier livre des Rois"
+    forme_nominale: "le premier livre des Rois"
+    forme_genitive: "du premier livre des Rois"
+    testament: AT
+    categorie: Livres historiques
+    rang: 11
+  - id: 2Kgs
+    nom_court: "2 Rois"
+    nom_long: "Second livre des Rois"
+    forme_nominale: "le second livre des Rois"
+    forme_genitive: "du second livre des Rois"
+    testament: AT
+    categorie: Livres historiques
+    rang: 12
+  - id: 1Chr
+    nom_court: "1 Chroniques"
+    nom_long: "Premier livre des Chroniques"
+    forme_nominale: "le premier livre des Chroniques"
+    forme_genitive: "du premier livre des Chroniques"
+    testament: AT
+    categorie: Livres historiques
+    rang: 13
+  - id: 2Chr
+    nom_court: "2 Chroniques"
+    nom_long: "Second livre des Chroniques"
+    forme_nominale: "le second livre des Chroniques"
+    forme_genitive: "du second livre des Chroniques"
+    testament: AT
+    categorie: Livres historiques
+    rang: 14
+  - id: Ezra
+    nom_court: "Esdras"
+    nom_long: "Esdras"
+    forme_nominale: "le livre d'Esdras"
+    forme_genitive: "du livre d'Esdras"
+    testament: AT
+    categorie: Livres historiques
+    rang: 15
+  - id: Neh
+    nom_court: "Néhémie"
+    nom_long: "Néhémie"
+    forme_nominale: "le livre de Néhémie"
+    forme_genitive: "du livre de Néhémie"
+    testament: AT
+    categorie: Livres historiques
+    rang: 16
+  - id: Esth
+    nom_court: "Esther"
+    nom_long: "Esther"
+    forme_nominale: "le livre d'Esther"
+    forme_genitive: "du livre d'Esther"
+    testament: AT
+    categorie: Livres historiques
+    rang: 17
+  - id: Job
+    nom_court: "Job"
+    nom_long: "Job"
+    forme_nominale: "le livre de Job"
+    forme_genitive: "du livre de Job"
+    testament: AT
+    categorie: Livres poétiques
+    rang: 18
+  - id: Ps
+    nom_court: "Psaumes"
+    nom_long: "Psaumes"
+    forme_nominale: "le livre des Psaumes"
+    forme_genitive: "du livre des Psaumes"
+    testament: AT
+    categorie: Livres poétiques
+    rang: 19
+  - id: Prov
+    nom_court: "Proverbes"
+    nom_long: "Proverbes"
+    forme_nominale: "le livre des Proverbes"
+    forme_genitive: "du livre des Proverbes"
+    testament: AT
+    categorie: Livres poétiques
+    rang: 20
+  - id: Eccl
+    nom_court: "Ecclésiaste"
+    nom_long: "L'Ecclésiaste"
+    forme_nominale: "le livre de l'Ecclésiaste"
+    forme_genitive: "du livre de l'Ecclésiaste"
+    testament: AT
+    categorie: Livres poétiques
+    rang: 21
+  - id: Song
+    nom_court: "Cantique des cantiques"
+    nom_long: "Cantique des cantiques"
+    forme_nominale: "le Cantique des cantiques"
+    forme_genitive: "du Cantique des cantiques"
+    testament: AT
+    categorie: Livres poétiques
+    rang: 22
+  - id: Isa
+    nom_court: "Ésaïe"
+    nom_long: "Ésaïe"
+    forme_nominale: "le livre d'Ésaïe"
+    forme_genitive: "du livre d'Ésaïe"
+    testament: AT
+    categorie: Prophètes
+    rang: 23
+  - id: Jer
+    nom_court: "Jérémie"
+    nom_long: "Jérémie"
+    forme_nominale: "le livre de Jérémie"
+    forme_genitive: "du livre de Jérémie"
+    testament: AT
+    categorie: Prophètes
+    rang: 24
+  - id: Lam
+    nom_court: "Lamentations"
+    nom_long: "Lamentations"
+    forme_nominale: "le livre des Lamentations"
+    forme_genitive: "du livre des Lamentations"
+    testament: AT
+    categorie: Prophètes
+    rang: 25
+  - id: Ezek
+    nom_court: "Ézékiel"
+    nom_long: "Ézékiel"
+    forme_nominale: "le livre d'Ézékiel"
+    forme_genitive: "du livre d'Ézékiel"
+    testament: AT
+    categorie: Prophètes
+    rang: 26
+  - id: Dan
+    nom_court: "Daniel"
+    nom_long: "Daniel"
+    forme_nominale: "le livre de Daniel"
+    forme_genitive: "du livre de Daniel"
+    testament: AT
+    categorie: Prophètes
+    rang: 27
+  - id: Hos
+    nom_court: "Osée"
+    nom_long: "Osée"
+    forme_nominale: "le livre d'Osée"
+    forme_genitive: "du livre d'Osée"
+    testament: AT
+    categorie: Prophètes
+    rang: 28
+  - id: Joel
+    nom_court: "Joël"
+    nom_long: "Joël"
+    forme_nominale: "le livre de Joël"
+    forme_genitive: "du livre de Joël"
+    testament: AT
+    categorie: Prophètes
+    rang: 29
+  - id: Amos
+    nom_court: "Amos"
+    nom_long: "Amos"
+    forme_nominale: "le livre d'Amos"
+    forme_genitive: "du livre d'Amos"
+    testament: AT
+    categorie: Prophètes
+    rang: 30
+  - id: Obad
+    nom_court: "Abdias"
+    nom_long: "Abdias"
+    forme_nominale: "le livre d'Abdias"
+    forme_genitive: "du livre d'Abdias"
+    testament: AT
+    categorie: Prophètes
+    rang: 31
+  - id: Jonah
+    nom_court: "Jonas"
+    nom_long: "Jonas"
+    forme_nominale: "le livre de Jonas"
+    forme_genitive: "du livre de Jonas"
+    testament: AT
+    categorie: Prophètes
+    rang: 32
+  - id: Mic
+    nom_court: "Michée"
+    nom_long: "Michée"
+    forme_nominale: "le livre de Michée"
+    forme_genitive: "du livre de Michée"
+    testament: AT
+    categorie: Prophètes
+    rang: 33
+  - id: Nah
+    nom_court: "Nahum"
+    nom_long: "Nahum"
+    forme_nominale: "le livre de Nahum"
+    forme_genitive: "du livre de Nahum"
+    testament: AT
+    categorie: Prophètes
+    rang: 34
+  - id: Hab
+    nom_court: "Habacuc"
+    nom_long: "Habacuc"
+    forme_nominale: "le livre d'Habacuc"
+    forme_genitive: "du livre d'Habacuc"
+    testament: AT
+    categorie: Prophètes
+    rang: 35
+  - id: Zeph
+    nom_court: "Sophonie"
+    nom_long: "Sophonie"
+    forme_nominale: "le livre de Sophonie"
+    forme_genitive: "du livre de Sophonie"
+    testament: AT
+    categorie: Prophètes
+    rang: 36
+  - id: Hag
+    nom_court: "Aggée"
+    nom_long: "Aggée"
+    forme_nominale: "le livre d'Aggée"
+    forme_genitive: "du livre d'Aggée"
+    testament: AT
+    categorie: Prophètes
+    rang: 37
+  - id: Zech
+    nom_court: "Zacharie"
+    nom_long: "Zacharie"
+    forme_nominale: "le livre de Zacharie"
+    forme_genitive: "du livre de Zacharie"
+    testament: AT
+    categorie: Prophètes
+    rang: 38
+  - id: Mal
+    nom_court: "Malachie"
+    nom_long: "Malachie"
+    forme_nominale: "le livre de Malachie"
+    forme_genitive: "du livre de Malachie"
+    testament: AT
+    categorie: Prophètes
+    rang: 39
+  - id: Matt
+    nom_court: "Matthieu"
+    nom_long: "Évangile selon Matthieu"
+    forme_nominale: "l'Évangile selon Matthieu"
+    forme_genitive: "de l'Évangile selon Matthieu"
+    testament: NT
+    categorie: Évangiles
+    rang: 40
+  - id: Mark
+    nom_court: "Marc"
+    nom_long: "Évangile selon Marc"
+    forme_nominale: "l'Évangile selon Marc"
+    forme_genitive: "de l'Évangile selon Marc"
+    testament: NT
+    categorie: Évangiles
+    rang: 41
+  - id: Luke
+    nom_court: "Luc"
+    nom_long: "Évangile selon Luc"
+    forme_nominale: "l'Évangile selon Luc"
+    forme_genitive: "de l'Évangile selon Luc"
+    testament: NT
+    categorie: Évangiles
+    rang: 42
+  - id: John
+    nom_court: "Jean"
+    nom_long: "Évangile selon Jean"
+    forme_nominale: "l'Évangile selon Jean"
+    forme_genitive: "de l'Évangile selon Jean"
+    testament: NT
+    categorie: Évangiles
+    rang: 43
+  - id: Acts
+    nom_court: "Actes"
+    nom_long: "Actes des apôtres"
+    forme_nominale: "les Actes des apôtres"
+    forme_genitive: "des Actes des apôtres"
+    testament: NT
+    categorie: Actes
+    rang: 44
+  - id: Rom
+    nom_court: "Romains"
+    nom_long: "Épître de Paul aux Romains"
+    forme_nominale: "l'épître aux Romains"
+    forme_genitive: "de l'épître aux Romains"
+    testament: NT
+    categorie: Épîtres
+    rang: 45
+  - id: 1Cor
+    nom_court: "1 Corinthiens"
+    nom_long: "Première épître de Paul aux Corinthiens"
+    forme_nominale: "la première épître aux Corinthiens"
+    forme_genitive: "de la première épître aux Corinthiens"
+    testament: NT
+    categorie: Épîtres
+    rang: 46
+  - id: 2Cor
+    nom_court: "2 Corinthiens"
+    nom_long: "Seconde épître de Paul aux Corinthiens"
+    forme_nominale: "la seconde épître aux Corinthiens"
+    forme_genitive: "de la seconde épître aux Corinthiens"
+    testament: NT
+    categorie: Épîtres
+    rang: 47
+  - id: Gal
+    nom_court: "Galates"
+    nom_long: "Épître de Paul aux Galates"
+    forme_nominale: "l'épître aux Galates"
+    forme_genitive: "de l'épître aux Galates"
+    testament: NT
+    categorie: Épîtres
+    rang: 48
+  - id: Eph
+    nom_court: "Éphésiens"
+    nom_long: "Épître de Paul aux Éphésiens"
+    forme_nominale: "l'épître aux Éphésiens"
+    forme_genitive: "de l'épître aux Éphésiens"
+    testament: NT
+    categorie: Épîtres
+    rang: 49
+  - id: Phil
+    nom_court: "Philippiens"
+    nom_long: "Épître de Paul aux Philippiens"
+    forme_nominale: "l'épître aux Philippiens"
+    forme_genitive: "de l'épître aux Philippiens"
+    testament: NT
+    categorie: Épîtres
+    rang: 50
+  - id: Col
+    nom_court: "Colossiens"
+    nom_long: "Épître de Paul aux Colossiens"
+    forme_nominale: "l'épître aux Colossiens"
+    forme_genitive: "de l'épître aux Colossiens"
+    testament: NT
+    categorie: Épîtres
+    rang: 51
+  - id: 1Thess
+    nom_court: "1 Thessaloniciens"
+    nom_long: "Première épître de Paul aux Thessaloniciens"
+    forme_nominale: "la première épître aux Thessaloniciens"
+    forme_genitive: "de la première épître aux Thessaloniciens"
+    testament: NT
+    categorie: Épîtres
+    rang: 52
+  - id: 2Thess
+    nom_court: "2 Thessaloniciens"
+    nom_long: "Seconde épître de Paul aux Thessaloniciens"
+    forme_nominale: "la seconde épître aux Thessaloniciens"
+    forme_genitive: "de la seconde épître aux Thessaloniciens"
+    testament: NT
+    categorie: Épîtres
+    rang: 53
+  - id: 1Tim
+    nom_court: "1 Timothée"
+    nom_long: "Première épître de Paul à Timothée"
+    forme_nominale: "la première épître à Timothée"
+    forme_genitive: "de la première épître à Timothée"
+    testament: NT
+    categorie: Épîtres
+    rang: 54
+  - id: 2Tim
+    nom_court: "2 Timothée"
+    nom_long: "Seconde épître de Paul à Timothée"
+    forme_nominale: "la seconde épître à Timothée"
+    forme_genitive: "de la seconde épître à Timothée"
+    testament: NT
+    categorie: Épîtres
+    rang: 55
+  - id: Titus
+    nom_court: "Tite"
+    nom_long: "Épître de Paul à Tite"
+    forme_nominale: "l'épître à Tite"
+    forme_genitive: "de l'épître à Tite"
+    testament: NT
+    categorie: Épîtres
+    rang: 56
+  - id: Phlm
+    nom_court: "Philémon"
+    nom_long: "Épître de Paul à Philémon"
+    forme_nominale: "l'épître à Philémon"
+    forme_genitive: "de l'épître à Philémon"
+    testament: NT
+    categorie: Épîtres
+    rang: 57
+  - id: Heb
+    nom_court: "Hébreux"
+    nom_long: "Épître aux Hébreux"
+    forme_nominale: "l'épître aux Hébreux"
+    forme_genitive: "de l'épître aux Hébreux"
+    testament: NT
+    categorie: Épîtres
+    rang: 58
+  - id: Jas
+    nom_court: "Jacques"
+    nom_long: "Épître de Jacques"
+    forme_nominale: "l'épître de Jacques"
+    forme_genitive: "de l'épître de Jacques"
+    testament: NT
+    categorie: Épîtres
+    rang: 59
+  - id: 1Pet
+    nom_court: "1 Pierre"
+    nom_long: "Première épître de Pierre"
+    forme_nominale: "la première épître de Pierre"
+    forme_genitive: "de la première épître de Pierre"
+    testament: NT
+    categorie: Épîtres
+    rang: 60
+  - id: 2Pet
+    nom_court: "2 Pierre"
+    nom_long: "Seconde épître de Pierre"
+    forme_nominale: "la seconde épître de Pierre"
+    forme_genitive: "de la seconde épître de Pierre"
+    testament: NT
+    categorie: Épîtres
+    rang: 61
+  - id: 1John
+    nom_court: "1 Jean"
+    nom_long: "Première épître de Jean"
+    forme_nominale: "la première épître de Jean"
+    forme_genitive: "de la première épître de Jean"
+    testament: NT
+    categorie: Épîtres
+    rang: 62
+  - id: 2John
+    nom_court: "2 Jean"
+    nom_long: "Seconde épître de Jean"
+    forme_nominale: "la seconde épître de Jean"
+    forme_genitive: "de la seconde épître de Jean"
+    testament: NT
+    categorie: Épîtres
+    rang: 63
+  - id: 3John
+    nom_court: "3 Jean"
+    nom_long: "Troisième épître de Jean"
+    forme_nominale: "la troisième épître de Jean"
+    forme_genitive: "de la troisième épître de Jean"
+    testament: NT
+    categorie: Épîtres
+    rang: 64
+  - id: Jude
+    nom_court: "Jude"
+    nom_long: "Épître de Jude"
+    forme_nominale: "l'épître de Jude"
+    forme_genitive: "de l'épître de Jude"
+    testament: NT
+    categorie: Épîtres
+    rang: 65
+  - id: Rev
+    nom_court: "Apocalypse"
+    nom_long: "Apocalypse de Jean"
+    forme_nominale: "l'Apocalypse"
+    forme_genitive: "de l'Apocalypse"
+    testament: NT
+    categorie: Apocalypse
+    rang: 66
