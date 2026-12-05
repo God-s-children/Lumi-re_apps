@@ -83,6 +83,29 @@ void main() {
     }
   });
 
+  test(r'noms recopiés tels quels de la Segond (balises \toc2 et \toc1)', () {
+    final usfm = Directory(p.join(dossierData, 'source', 'fraLSG', 'usfm'));
+    String? balise(String texte, String nom) => RegExp(
+      r'^\\'
+      '$nom'
+      r' (.*)$',
+      multiLine: true,
+    ).firstMatch(texte)?.group(1)?.trim();
+    final titres = <String, (String?, String?)>{
+      for (final f in usfm.listSync().whereType<File>())
+        if (balise(f.readAsStringSync(), 'id') case final id?)
+          id.split(' ').first: (
+            balise(f.readAsStringSync(), 'toc2'),
+            balise(f.readAsStringSync(), 'toc1'),
+          ),
+    };
+    for (final l in livres) {
+      final code = codesLivres.firstWhere((c) => c.osis == l.id).usfm;
+      expect(l.nomCourt, titres[code]!.$1, reason: '${l.id} : nom_court');
+      expect(l.nomLong, titres[code]!.$2, reason: '${l.id} : nom_long');
+    }
+  });
+
   test('formes nominale et génitive bien construites', () {
     final nominale = RegExp(r"^(le |la |les |l')");
     final genitive = RegExp(r"^(du |de la |des |de l')");

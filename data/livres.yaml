@@ -1,8 +1,8 @@
 # Métadonnées des 66 livres (LUM-014), lues par la construction du corpus (LUM-016).
 #
 # - id : code OSIS (packages/corpus_tools/lib/books/osis_codes.dart) ; rang : rang canonique.
-# - nom_court : titre court de la Segond 1910 (balise \toc2 des fichiers USFM).
-# - nom_long : titre de la Segond 1910 (balise \toc1), « Second épître » corrigé en « Seconde épître », « Cantique des Cantiques » en « Cantique des cantiques ».
+# - nom_court : titre court de la Segond 1910 (balise \toc2), recopié tel quel.
+# - nom_long : titre de la Segond 1910 (balise \toc1), recopié tel quel, y compris « Second épître » (2 Thessaloniciens, 2 Timothée).
 # - forme_nominale / forme_genitive : utilisées par les encouragements (section 4.6) :
 #   « Vous avancez bien dans {livre.formeNominale} ! », « Vous avez étudié 25 % {livre.formeGenitive}. »
 #   Les épîtres de Paul y sont abrégées (« l'épître aux Romains », feuille de route CORP-04).
@@ -179,10 +179,10 @@ livres:
     categorie: Livres poétiques
     rang: 21
   - id: Song
-    nom_court: "Cantique des cantiques"
-    nom_long: "Cantique des cantiques"
-    forme_nominale: "le Cantique des cantiques"
-    forme_genitive: "du Cantique des cantiques"
+    nom_court: "Cantique"
+    nom_long: "Cantique des Cantiques"
+    forme_nominale: "le Cantique des Cantiques"
+    forme_genitive: "du Cantique des Cantiques"
     testament: AT
     categorie: Livres poétiques
     rang: 22
@@ -356,9 +356,9 @@ livres:
     rang: 43
   - id: Acts
     nom_court: "Actes"
-    nom_long: "Actes des apôtres"
-    forme_nominale: "les Actes des apôtres"
-    forme_genitive: "des Actes des apôtres"
+    nom_long: "Actes des Apôtres"
+    forme_nominale: "les Actes des Apôtres"
+    forme_genitive: "des Actes des Apôtres"
     testament: NT
     categorie: Actes
     rang: 44
@@ -428,7 +428,7 @@ livres:
     rang: 52
   - id: 2Thess
     nom_court: "2 Thessaloniciens"
-    nom_long: "Seconde épître de Paul aux Thessaloniciens"
+    nom_long: "Second épître de Paul aux Thessaloniciens"
     forme_nominale: "la seconde épître aux Thessaloniciens"
     forme_genitive: "de la seconde épître aux Thessaloniciens"
     testament: NT
@@ -444,7 +444,7 @@ livres:
     rang: 54
   - id: 2Tim
     nom_court: "2 Timothée"
-    nom_long: "Seconde épître de Paul à Timothée"
+    nom_long: "Second épître de Paul à Timothée"
     forme_nominale: "la seconde épître à Timothée"
     forme_genitive: "de la seconde épître à Timothée"
     testament: NT
