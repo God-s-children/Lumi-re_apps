@@ -45,16 +45,17 @@ Map<String, StatutEligibilite> statutsEligibilite(
   String data,
   List<(String, String)> versets,
   LexiquesPalierA lexiques,
-) => ReglesEligibilite(
-  motsVides: lexiques.motsVides,
-  negations: lexiques.negations,
-  nomsPropres: lexiques.formesNomsPropres,
-).evaluerTout(
-  versets,
-  derogations: lireDerogations(
-    File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-  ),
-);
+) =>
+    ReglesEligibilite(
+      motsVides: lexiques.motsVides,
+      negations: lexiques.negations,
+      nomsPropres: lexiques.formesNomsPropres,
+    ).evaluerTout(
+      versets,
+      derogations: lireDerogations(
+        File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
+      ),
+    );
 
 /// Lexiques utilisés par le palier A (LUM-020 à LUM-022).
 class LexiquesPalierA {
