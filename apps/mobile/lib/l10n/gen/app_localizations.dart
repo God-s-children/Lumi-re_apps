@@ -124,12 +124,6 @@ abstract class AppLocalizations {
   /// **'Livres'**
   String get livresTitre;
 
-  /// Titre provisoire de l'écran d'un livre, avant le catalogue (LUM-095, LUM-096).
-  ///
-  /// In fr, this message translates to:
-  /// **'Livre {id}'**
-  String livreTitre(String id);
-
   /// No description provided for @livreNiveau.
   ///
   /// In fr, this message translates to:
@@ -145,14 +139,14 @@ abstract class AppLocalizations {
   /// No description provided for @serieTitre.
   ///
   /// In fr, this message translates to:
-  /// **'Série : {id}, niveau {n}'**
-  String serieTitre(String id, int n);
+  /// **'Série : {nom}, niveau {n}'**
+  String serieTitre(String nom, int n);
 
   /// No description provided for @revisionTitre.
   ///
   /// In fr, this message translates to:
-  /// **'Révision : {id}'**
-  String revisionTitre(String id);
+  /// **'Révision : {nom}'**
+  String revisionTitre(String nom);
 
   /// No description provided for @parametresTitre.
   ///

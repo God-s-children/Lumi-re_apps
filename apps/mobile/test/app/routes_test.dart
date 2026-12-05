@@ -26,9 +26,9 @@ void main() {
   const routes = {
     '/': 'Bienvenue dans Lumière',
     '/livres': 'Livres',
-    '/livre/Mark': 'Livre Mark',
-    '/livre/Mark/niveau/1/serie': 'Série : Mark, niveau 1',
-    '/livre/Mark/revision': 'Révision : Mark',
+    '/livre/Mark': 'Marc',
+    '/livre/Mark/niveau/1/serie': 'Série : Marc, niveau 1',
+    '/livre/Mark/revision': 'Révision : Marc',
     '/parametres': 'Paramètres',
     '/a-propos': 'À propos',
     '/intro': 'Introduction',
@@ -47,6 +47,9 @@ void main() {
     '/inconnue',
     '/livre/Mark/niveau/x/serie',
     '/livre/Mark/niveau/0/serie',
+    '/livre/Xyz',
+    '/livre/Xyz/niveau/1/serie',
+    '/livre/Xyz/revision',
   ]) {
     testWidgets('$adresse affiche « Page introuvable »', (tester) async {
       await ouvrir(tester, adresse);
@@ -59,7 +62,7 @@ void main() {
     await tester.tap(find.text('Choisir un livre'));
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/livres');
-    await tester.tap(find.text('Livre Mark'));
+    await tester.tap(find.text('Marc'));
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/livre/Mark');
     await tester.tap(find.text('Niveau 1'));
@@ -74,7 +77,7 @@ void main() {
     await tester.tap(find.byType(BackButton));
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/livre/Mark');
-    expect(find.text('Livre Mark'), findsOneWidget);
+    expect(find.text('Marc'), findsOneWidget);
     // Bouton « retour » du système Android.
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();

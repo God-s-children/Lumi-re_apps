@@ -6,26 +6,21 @@
   "accueilBienvenue": "Bienvenue dans Lumière",
   "accueilCommencer": "Choisir un livre",
   "livresTitre": "Livres",
-  "livreTitre": "Livre {id}",
-  "@livreTitre": {
-    "description": "Titre provisoire de l'écran d'un livre, avant le catalogue (LUM-095, LUM-096).",
-    "placeholders": { "id": { "type": "String", "example": "Mark" } }
-  },
   "livreNiveau": "Niveau {n}",
   "@livreNiveau": {
     "placeholders": { "n": { "type": "int", "example": "1" } }
   },
   "livreRevision": "Révision",
-  "serieTitre": "Série : {id}, niveau {n}",
+  "serieTitre": "Série : {nom}, niveau {n}",
   "@serieTitre": {
     "placeholders": {
-      "id": { "type": "String", "example": "Mark" },
+      "nom": { "type": "String", "example": "Marc" },
       "n": { "type": "int", "example": "1" }
     }
   },
-  "revisionTitre": "Révision : {id}",
+  "revisionTitre": "Révision : {nom}",
   "@revisionTitre": {
-    "placeholders": { "id": { "type": "String", "example": "Mark" } }
+    "placeholders": { "nom": { "type": "String", "example": "Marc" } }
   },
   "parametresTitre": "Paramètres",
   "aProposTitre": "À propos",

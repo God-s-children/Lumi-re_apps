@@ -1,6 +1,8 @@
 import 'package:go_router/go_router.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+import '../data/livres_provisoires.dart';
+
 import '../ui/screens/ecran_a_propos.dart';
 import '../ui/screens/ecran_accueil.dart';
 import '../ui/screens/ecran_intro.dart';
@@ -33,26 +35,33 @@ GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
         ),
         GoRoute(
           path: 'livre/:id',
-          builder: (context, state) =>
-              EcranLivre(idLivre: state.pathParameters['id']!),
+          builder: (context, state) {
+            final id = state.pathParameters['id']!;
+            final nom = nomsCourtsProvisoires[id];
+            if (nom == null) return const EcranIntrouvable();
+            return EcranLivre(idLivre: id, nomLivre: nom);
+          },
           routes: [
             GoRoute(
               path: 'niveau/:n/serie',
               builder: (context, state) {
+                final id = state.pathParameters['id']!;
+                final nom = nomsCourtsProvisoires[id];
                 final niveau = int.tryParse(state.pathParameters['n']!);
-                if (niveau == null || niveau < 1) {
+                if (nom == null || niveau == null || niveau < 1) {
                   return const EcranIntrouvable();
                 }
-                return EcranSerie(
-                  idLivre: state.pathParameters['id']!,
-                  niveau: niveau,
-                );
+                return EcranSerie(idLivre: id, nomLivre: nom, niveau: niveau);
               },
             ),
             GoRoute(
               path: 'revision',
-              builder: (context, state) =>
-                  EcranRevision(idLivre: state.pathParameters['id']!),
+              builder: (context, state) {
+                final id = state.pathParameters['id']!;
+                final nom = nomsCourtsProvisoires[id];
+                if (nom == null) return const EcranIntrouvable();
+                return EcranRevision(idLivre: id, nomLivre: nom);
+              },
             ),
           ],
         ),

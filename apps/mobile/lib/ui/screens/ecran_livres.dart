@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/livres_provisoires.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../widgets/ecran_provisoire.dart';
 
@@ -16,7 +17,7 @@ class EcranLivres extends StatelessWidget {
       liens: [
         // Marc, livre pilote (D11), en attendant le catalogue.
         LienProvisoire(
-          l10n.livreTitre('Mark'),
+          nomsCourtsProvisoires['Mark']!,
           () => context.go('/livre/Mark'),
         ),
       ],

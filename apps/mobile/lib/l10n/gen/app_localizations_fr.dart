@@ -25,11 +25,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get livresTitre => 'Livres';
 
   @override
-  String livreTitre(String id) {
-    return 'Livre $id';
-  }
-
-  @override
   String livreNiveau(int n) {
     return 'Niveau $n';
   }
@@ -38,13 +33,13 @@ class AppLocalizationsFr extends AppLocalizations {
   String get livreRevision => 'Révision';
 
   @override
-  String serieTitre(String id, int n) {
-    return 'Série : $id, niveau $n';
+  String serieTitre(String nom, int n) {
+    return 'Série : $nom, niveau $n';
   }
 
   @override
-  String revisionTitre(String id) {
-    return 'Révision : $id';
+  String revisionTitre(String nom) {
+    return 'Révision : $nom';
   }
 
   @override
