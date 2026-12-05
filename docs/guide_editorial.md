@@ -53,8 +53,8 @@ Un message qui enfreint une de ces règles est refusé à la relecture, même s'
    - ✗ « Cela faisait longtemps ! Vous nous aviez oubliés ? »
 3. **Aucun humour sur le texte biblique**, ses personnages ou ses récits.
    - ✗ « Même Jonas aurait trouvé ça plus facile que la baleine ! »
-4. **Aucune citation biblique**, sauf un **verset exact du corpus** (Segond 1910), recopié mot pour mot depuis `corpus.sqlite`, **avec sa référence**. Pas de paraphrase, pas d'autre traduction, pas de verset cité de mémoire.
-   - ✓ « « Ta parole est une lampe à mes pieds » (Psaumes 119.105). » si c'est exactement le texte du corpus, ce qu'il faut vérifier.
+4. **Aucune citation biblique**, sauf un **verset exact du corpus** (Segond 1910), recopié mot pour mot depuis `corpus.sqlite` (colonne `text`), **avec sa référence** au format de l'interface, « Psaumes 119:105 ». Pas de paraphrase, pas d'autre traduction, pas de verset cité de mémoire, pas de verset coupé.
+   - ✓ « Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier. » (Psaumes 119:105) : c'est le texte exact du corpus, majuscule de « Et » comprise.
    - ✗ « Comme dit la Bible, la persévérance paie. »
 5. **Aucune mention d'une confession ou d'une Église particulière**, ni de pratiques propres à l'une d'elles.
    - ✗ « Un vrai catholique connaît ce passage. »
@@ -66,9 +66,10 @@ Un message qui enfreint une de ces règles est refusé à la relecture, même s'
 
 - **Pas d'accord en genre** pour parler de l'utilisateur : on ne sait pas qui lit. On tourne la phrase.
   - ✗ « Prêt pour la suite ? » ✗ « Vous êtes doué ! »
-  - ✓ « On passe à la suite ? » est trop familier ; préférer « La suite vous attend. » ou « Voulez-vous continuer ? »
+  - ✓ « La suite vous attend. » ✓ « Voulez-vous continuer ? »
+  - « Heureux de vous revoir » reste correct : c'est l'application qui est heureuse, pas l'utilisateur.
 - **Après une erreur**, on dit ce qui se passe ensuite (le verset reviendra en révision), pas ce qui a manqué.
-- **Typographie française** : majuscules accentuées (« À vous de jouer », « Évangile ») ; espace insécable avant « : ; ! ? » et à l'intérieur des guillemets « » ; apostrophe droite ('), comme dans `data/livres.yaml`.
+- **Typographie française** : majuscules accentuées (« À vous de jouer », « Évangile ») ; espace insécable avant « : ; ! ? » et à l'intérieur des guillemets « » ; dans les fichiers, apostrophe droite ('), comme dans `data/livres.yaml`. Le texte de la Segond utilise l'apostrophe typographique (’) : la conversion se fait au rendu (LUM-081), pour que messages et versets s'affichent de la même façon.
 - **Chiffres** : en chiffres pour les variables (« 7/10 », « 25 % »), avec une espace insécable avant « % ».
 - **Une idée par message.** Deux phrases au plus.
 
@@ -78,9 +79,9 @@ Un message qui enfreint une de ces règles est refusé à la relecture, même s'
 
 | Événement | Message | Pourquoi il convient |
 | --- | --- | --- |
-| Question réussie | « Juste ! Vous connaissez bien ce passage. » (41) | Bref, concret, un seul « ! » |
+| Question réussie | « Juste ! Vous connaissez bien ce passage. » (40) | Bref, concret, un seul « ! » |
 | Question partielle | « Presque : il manquait un mot. Relisez le verset ci-dessous. » (59) | Dit quoi faire, sans reproche |
-| Question ratée | « Ce verset reviendra dans vos révisions. » (40) | Tourné vers la suite |
+| Question ratée | « Ce verset reviendra dans vos révisions. » (39) | Tourné vers la suite |
 | Série validée | « Série validée avec {score}/{total}. Vous avancez bien dans {livre.formeNominale} ! » | Constat chiffré, puis encouragement lié au livre |
 | Série non validée | « {score}/{total} cette fois. Les versets manqués vous attendent en révision. » | Ni jugement ni dramatisation |
 | Palier de couverture | « Vous avez étudié {pourcentage} % {livre.formeGenitive}. » | Le chemin parcouru, avec le bon article |
@@ -94,9 +95,9 @@ Un message qui enfreint une de ces règles est refusé à la relecture, même s'
 | « Raté. Il fallait lire plus attentivement. » | Jugement | « Ce verset reviendra dans vos révisions. » |
 | « Vous avez étudié 25 % de {livre.formeGenitive}. » | Article en double (« de du livre… ») | « Vous avez étudié {pourcentage} % {livre.formeGenitive}. » |
 | « Le Seigneur est fier de vous. » | Promesse spirituelle | « Belle progression dans {livre.formeNominale}. » |
-| « Rien de nouveau sous le soleil… sauf votre score ! » | Humour sur le texte (Ecclésiaste 1.9) | « Nouveau record pour cette série. » (si la condition existe) |
+| « Rien de nouveau sous le soleil… sauf votre score ! » | Humour sur le texte (Ecclésiaste 1:9) | « Nouveau record pour cette série. » (si la condition existe) |
 | « Vous êtes revenu ! » | Accord au masculin | « Heureux de vous revoir ! » |
-| « Comme dit Jésus : « Cherchez et vous trouverez. » » | Citation inexacte et sans référence | Retirer la citation, ou recopier le verset exact du corpus avec sa référence |
+| « Comme dit Jésus : « Cherchez et vous trouverez. » » | Citation inexacte (Matthieu 7:7 dit « cherchez, et vous trouverez ») et sans référence | Retirer la citation, ou recopier le verset exact du corpus avec sa référence |
 
 ## 7. Relecture (LUM-085)
 
