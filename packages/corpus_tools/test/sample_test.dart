@@ -3,12 +3,8 @@ import 'dart:io';
 
 import 'package:corpus_tools/annotation/echantillon.dart';
 import 'package:corpus_tools/annotation/eligibilite.dart';
-import 'package:corpus_tools/annotation/masquables.dart';
-import 'package:corpus_tools/ids/verse_ids.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
-import 'package:corpus_tools/lexiques/lexique.dart';
-import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
-import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 
@@ -108,38 +104,10 @@ void main() {
   group('Marc', () {
     final racine = trouverRacine(Directory.current);
     final data = p.join(racine.path, 'data');
-    final motsVides = lireLexique(
-      File(p.join(data, 'lexiques', 'mots_vides.txt')),
-    );
-    final negations = lireLexique(
-      File(p.join(data, 'lexiques', 'negations.txt')),
-    );
-    final nomsPropres = LexiqueNomsPropres.lire(
-      File(p.join(data, 'lexiques', 'noms_propres.yaml')),
-    ).formes.toSet();
-    final titresDivins = File(p.join(data, 'lexiques', 'titres_divins.txt'))
-        .readAsLinesSync()
-        .map((l) => l.trim())
-        .where((l) => l.isNotEmpty)
-        .toSet();
-    final marc = [
-      for (final v in lireFichierUsfm(
-        File(p.join(data, 'source', 'fraLSG', 'usfm', '71-MRKfraLSG.usfm')),
-      ))
-        (idDepuisRawVerse(v), v.texte),
-    ];
-    final statuts = ReglesEligibilite(
-      motsVides: motsVides,
-      negations: negations,
-      nomsPropres: nomsPropres,
-    ).evaluerTout(marc);
-    final calcul = CalculMasquables(
-      motsVides: motsVides,
-      negations: negations,
-      nomsPropres: nomsPropres,
-      titresDivins: titresDivins,
-      versetsDuLivre: marc,
-    );
+    final lexiques = LexiquesPalierA.lire(data);
+    final marc = textesVersets(data, livre: 'Mark');
+    final statuts = statutsEligibilite(data, marc, lexiques);
+    final calcul = lexiques.masquables(marc);
 
     test('50 lignes, reproductibles', () {
       final a = lignesRelecture(

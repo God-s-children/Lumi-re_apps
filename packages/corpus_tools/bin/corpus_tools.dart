@@ -5,7 +5,6 @@ import 'package:corpus_tools/annotation/annotations.dart';
 import 'package:corpus_tools/annotation/difficulte.dart';
 import 'package:corpus_tools/annotation/echantillon.dart';
 import 'package:corpus_tools/annotation/eligibilite.dart';
-import 'package:corpus_tools/annotation/masquables.dart';
 import 'package:corpus_tools/annotation/noms_propres.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
 import 'package:corpus_tools/annotation/palier_a.dart';
@@ -14,10 +13,8 @@ import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/corpus/construction.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus_tools.dart';
-import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
-import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
 import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:path/path.dart' as p;
 import 'package:yaml/yaml.dart';
@@ -79,17 +76,7 @@ void _check() {
 
 void _nomsPropres() {
   final racine = trouverRacine(Directory.current);
-  final fichiers =
-      Directory(p.join(racine.path, 'data', 'source', 'fraLSG', 'usfm'))
-          .listSync()
-          .whereType<File>()
-          .where((f) => f.path.endsWith('.usfm'))
-          .toList()
-        ..sort((a, b) => a.path.compareTo(b.path));
-  final versets = [
-    for (final f in fichiers)
-      for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
-  ];
+  final versets = textesVersets(p.join(racine.path, 'data'));
   final motsVides = lireLexique(
     File(p.join(racine.path, 'data', 'lexiques', 'mots_vides.txt')),
   );
@@ -103,7 +90,7 @@ void _nomsPropres() {
       .length;
   final proches = candidats.where((c) => c.variantes.isNotEmpty).length;
   stdout
-    ..writeln('${versets.length} versets lus, ${fichiers.length} livres.')
+    ..writeln('${versets.length} versets lus.')
     ..writeln(
       '${candidats.length} candidats : $orthographe avec une variante '
       "d'orthographe, $proches avec une variante proche.",
@@ -118,22 +105,16 @@ void _annotationsCheck(String? dossierDonne) {
   final dossier = Directory(
     p.join(racine.path, dossierDonne ?? p.join('data', 'annotations')),
   );
-  final fichiers = Directory(
-    p.join(racine.path, 'data', 'source', 'fraLSG', 'usfm'),
-  ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm'));
   final versetsParLivre = <String, List<(String, String)>>{};
-  for (final f in fichiers) {
-    for (final v in lireFichierUsfm(f)) {
-      versetsParLivre
-          .putIfAbsent(livreDepuisUsfm(v.livreUsfm).osis, () => [])
-          .add((idDepuisRawVerse(v), v.texte));
-    }
+  for (final (id, texte) in textesVersets(p.join(racine.path, 'data'))) {
+    versetsParLivre.putIfAbsent(id.split('.').first, () => []).add((id, texte));
   }
   final livres = livresAnnotes(dossier);
   final erreurs = verifierAnnotations(dossier, versetsParLivre);
   stdout.writeln(
     livres.isEmpty
-        ? 'Aucun livre annoté dans ${p.relative(dossier.path, from: racine.path)}.'
+        ? 'Aucun livre annoté dans '
+              '${p.relative(dossier.path, from: racine.path)}.'
         : 'Livres contrôlés : ${livres.join(', ')}.',
   );
   for (final e in erreurs) {
@@ -159,25 +140,11 @@ void _preannoter(String livre) {
     exitCode = 1;
     return;
   }
-  final versets = <(String, String)>[];
-  final fichiers = Directory(
-    p.join(racine.path, 'data', 'source', 'fraLSG', 'usfm'),
-  ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm'));
-  for (final f in fichiers) {
-    for (final v in lireFichierUsfm(f)) {
-      if (livreDepuisUsfm(v.livreUsfm).osis == livre) {
-        versets.add((idDepuisRawVerse(v), v.texte));
-      }
-    }
-  }
-  final lexiques = p.join(racine.path, 'data', 'lexiques');
+  final versets = textesVersets(p.join(racine.path, 'data'), livre: livre);
+  final lexiques = LexiquesPalierA.lire(p.join(racine.path, 'data'));
   final formesLexique = {
-    ...LexiqueNomsPropres.lire(File(p.join(lexiques, 'noms_propres.yaml')))
-        .formes,
-    ...File(p.join(lexiques, 'titres_divins.txt'))
-        .readAsLinesSync()
-        .map((l) => l.trim())
-        .where((l) => l.isNotEmpty),
+    ...lexiques.formesNomsPropres,
+    ...lexiques.titresDivins,
   };
   final resultat = preannoter(
     versets: versets,
@@ -232,19 +199,11 @@ void _preannoter(String livre) {
 void _eligibilite() {
   final racine = trouverRacine(Directory.current);
   final data = p.join(racine.path, 'data');
-  final versets = lireVersetsCorpus(data);
-  final lexiques = LexiquesPalierA.lire(data);
-  final statuts =
-      ReglesEligibilite(
-        motsVides: lexiques.motsVides,
-        negations: lexiques.negations,
-        nomsPropres: lexiques.formesNomsPropres,
-      ).evaluerTout(
-        [for (final v in versets) (v.id, v.texte)],
-        derogations: lireDerogations(
-          File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-        ),
-      );
+  final statuts = statutsEligibilite(
+    data,
+    textesVersets(data),
+    LexiquesPalierA.lire(data),
+  );
   final rapport = File(p.join(racine.path, 'build', 'rapport_eligibilite.md'))
     ..createSync(recursive: true)
     ..writeAsStringSync(
@@ -437,45 +396,11 @@ void _sample(List<String> options) {
     exitCode = 1;
     return;
   }
-  final versets = <(String, String)>[
-    for (final f in Directory(
-      p.join(data, 'source', 'fraLSG', 'usfm'),
-    ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
-      for (final v in lireFichierUsfm(f))
-        if (livreDepuisUsfm(v.livreUsfm).osis == livre)
-          (idDepuisRawVerse(v), v.texte),
-  ];
-  final motsVides = lireLexique(
-    File(p.join(data, 'lexiques', 'mots_vides.txt')),
-  );
-  final negations = lireLexique(
-    File(p.join(data, 'lexiques', 'negations.txt')),
-  );
-  final nomsPropres = LexiqueNomsPropres.lire(
-    File(p.join(data, 'lexiques', 'noms_propres.yaml')),
-  ).formes.toSet();
-  final statuts =
-      ReglesEligibilite(
-        motsVides: motsVides,
-        negations: negations,
-        nomsPropres: nomsPropres,
-      ).evaluerTout(
-        versets,
-        derogations: lireDerogations(
-          File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-        ),
-      );
-  final calcul = CalculMasquables(
-    motsVides: motsVides,
-    negations: negations,
-    nomsPropres: nomsPropres,
-    titresDivins: File(p.join(data, 'lexiques', 'titres_divins.txt'))
-        .readAsLinesSync()
-        .map((l) => l.trim())
-        .where((l) => l.isNotEmpty)
-        .toSet(),
-    versetsDuLivre: versets,
-  );
+  // Même texte (NFC) et mêmes lexiques que le corpus (LUM-016).
+  final versets = textesVersets(data, livre: livre);
+  final lexiques = LexiquesPalierA.lire(data);
+  final statuts = statutsEligibilite(data, versets, lexiques);
+  final calcul = lexiques.masquables(versets);
   final lignes = lignesRelecture(
     tirerEchantillon(versets, n, graine),
     statuts,

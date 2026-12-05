@@ -2,12 +2,8 @@
 import 'dart:io';
 
 import 'package:corpus_tools/annotation/allocation.dart';
-import 'package:corpus_tools/annotation/eligibilite.dart';
-import 'package:corpus_tools/ids/verse_ids.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
-import 'package:corpus_tools/lexiques/lexique.dart';
-import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
-import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:domain/config/parametres.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
@@ -129,24 +125,10 @@ void main() {
   group('données réelles', () {
     final racine = trouverRacine(Directory.current);
     final data = p.join(racine.path, 'data');
-    final regles = ReglesEligibilite(
-      motsVides: lireLexique(File(p.join(data, 'lexiques', 'mots_vides.txt'))),
-      negations: lireLexique(File(p.join(data, 'lexiques', 'negations.txt'))),
-      nomsPropres: LexiqueNomsPropres.lire(
-        File(p.join(data, 'lexiques', 'noms_propres.yaml')),
-      ).formes.toSet(),
-    );
-    final versets = <(String, String)>[
-      for (final f in Directory(
-        p.join(data, 'source', 'fraLSG', 'usfm'),
-      ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
-        for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
-    ];
-    final statuts = regles.evaluerTout(
-      versets,
-      derogations: lireDerogations(
-        File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-      ),
+    final statuts = statutsEligibilite(
+      data,
+      textesVersets(data),
+      LexiquesPalierA.lire(data),
     );
     final eligibles = [
       for (final MapEntry(:key, :value) in statuts.entries)

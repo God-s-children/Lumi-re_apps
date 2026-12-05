@@ -2,53 +2,22 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/masquables.dart';
-import 'package:corpus_tools/ids/verse_ids.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
-import 'package:corpus_tools/lexiques/lexique.dart';
-import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
-import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 
 void main() {
   final racine = trouverRacine(Directory.current);
   final data = p.join(racine.path, 'data');
-  final motsVides = lireLexique(
-    File(p.join(data, 'lexiques', 'mots_vides.txt')),
-  );
-  final negations = lireLexique(
-    File(p.join(data, 'lexiques', 'negations.txt')),
-  );
-  final nomsPropres = LexiqueNomsPropres.lire(
-    File(p.join(data, 'lexiques', 'noms_propres.yaml')),
-  ).formes.toSet();
-  final titresDivins = File(p.join(data, 'lexiques', 'titres_divins.txt'))
-      .readAsLinesSync()
-      .map((l) => l.trim())
-      .where((l) => l.isNotEmpty)
-      .toSet();
-
+  final lexiques = LexiquesPalierA.lire(data);
   final parLivre = <String, List<(String, String)>>{};
-  for (final f in Directory(
-    p.join(data, 'source', 'fraLSG', 'usfm'),
-  ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm'))) {
-    for (final v in lireFichierUsfm(f)) {
-      final id = idDepuisRawVerse(v);
-      parLivre.putIfAbsent(id.substring(0, id.indexOf('.')), () => []).add((
-        id,
-        v.texte,
-      ));
-    }
+  for (final (id, texte) in textesVersets(data)) {
+    parLivre.putIfAbsent(id.split('.').first, () => []).add((id, texte));
   }
-  CalculMasquables calcul(String livre) => CalculMasquables(
-    motsVides: motsVides,
-    negations: negations,
-    nomsPropres: nomsPropres,
-    titresDivins: titresDivins,
-    versetsDuLivre: parLivre[livre]!,
-  );
+  CalculMasquables calcul(String livre) =>
+      lexiques.masquables(parLivre[livre]!);
   final marc = calcul('Mark');
   String texte(String id) => parLivre[id.substring(0, id.indexOf('.'))]!
       .firstWhere((v) => v.$1 == id)
@@ -111,18 +80,10 @@ void main() {
 
   test('toute la Segond : chaque verset éligible a au moins un mot masquable, '
       'et masquer puis remplir redonne le texte exact', () {
-    final regles = ReglesEligibilite(
-      motsVides: motsVides,
-      negations: negations,
-      nomsPropres: nomsPropres,
-    );
-    final derogations = lireDerogations(
-      File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-    );
     var eligibles = 0;
     parLivre.forEach((livre, versets) {
       final c = calcul(livre);
-      final statuts = regles.evaluerTout(versets, derogations: derogations);
+      final statuts = statutsEligibilite(data, versets, lexiques);
       for (final (id, t) in versets) {
         if (!statuts[id]!.eligible) continue;
         eligibles++;

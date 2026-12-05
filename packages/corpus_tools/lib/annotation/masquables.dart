@@ -169,6 +169,8 @@ String remplir(
   String trou = '____',
 }) => texteMasque.replaceRange(mot.debut, mot.debut + trou.length, reponse);
 
-/// Les mots masquables d'un verset en JSON (`maskable_json`, LUM-016).
+/// Les mots masquables d'un verset en JSON, avec tous leurs champs (pour les
+/// outils et les rapports). Le corpus stocke un format plus court :
+/// `masquablesCorpusJson()` (LUM-016).
 String masquablesEnJson(List<MotMasquable> mots) =>
     jsonEncode([for (final m in mots) m.toJson()]);
