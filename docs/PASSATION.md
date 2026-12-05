@@ -10,6 +10,27 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 5 décembre 2026 — Djo145 (Dev B) : relectures et LUM-014
+
+**Fait**
+- **Relectures de la chaîne** (avec l'aide de Claude Code) :
+  - approuvées : #130, #132, #133, #135, #136, #137, #138, #139, #140, #143, #146, #147, #148, #149, #150 ;
+  - **changements demandés** :
+    - **#142** : les entrées `a_verifier` sont consommées comme validées (« Heureux », « Pause »…), et « Fils » en début de phrase est classé titre divin ;
+    - **#144** : les motifs `liste` et `genealogie` excluent Mc 10:35, 14:41, 15:33, Gn 2:2, Gn 4:1… ;
+    - **#145** : les fragments « aujourd », « hui » et « quelqu », et les composés « est-ce », « lui-même », sont masquables.
+- **Décision proposée (#139)** : Père, Fils, Esprit et Saint sont des titres divins **seulement hors début de phrase**.
+- **LUM-014 (#15)** : `data/livres.yaml` (66 livres) et `test/livres_yaml_test.dart`, PR #151 sur `lum-016-corpus`. Le build `--check` passe avec les 66 livres : 31 170 versets, **24,8 Mo pour une limite de 25 Mo**.
+- **LUM-007 (#9)** : FVM 4.3.2 et Flutter 3.50.1 sont installés. Restent Android Studio et le mode développeur de Windows (le lien `.fvm` a échoué).
+
+**En attente**
+- Elie224 : corriger #142, #144 et #145, puis fusionner la chaîne dans l'ordre. #151 vient après #150.
+- LUM-040 (#41) ensemble : lundi 7 décembre au soir, heure à confirmer par Elie224.
+
+**Suite pour Djo145** : LUM-003 (Q6 : indiquer le modèle du téléphone Android de test ; Q7 : valider 60/70/75 %), finir LUM-007, puis LUM-040 → 090 → 008 → 070…
+
+---
+
 ## 5 décembre 2026 — Elie224 (Dev A) : revue de LUM-023 à LUM-016
 
 **Corrigé (branche `lum-016-corpus`)**
