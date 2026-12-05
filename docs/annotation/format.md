@@ -58,6 +58,7 @@ Chaque fichier, sauf `livre.yaml`, est une **liste** d'entrées YAML. Un fichier
 | `entite` | oui | qui parle |
 | `statut` | oui | comme pour les mentions |
 | `exclu_qui` | non | `true` pour un locuteur incertain ou collectif (« la foule », citation indirecte) : la parole ne servira pas au patron QUI. `false` par défaut |
+| `confiance` | non | de 0 à 1, rempli par le pré-annotateur (LUM-032) |
 
 Une parole qui s'étend sur plusieurs versets a une entrée par verset (Marc 1:7 et 1:8 dans l'exemple).
 
@@ -79,6 +80,8 @@ Une parole qui s'étend sur plusieurs versets a une entrée par verset (Marc 1:7
 | `id` | oui | `PER:` suivi de minuscules et tirets, unique |
 | `titre` | oui | titre de l'épisode |
 | `debut`, `fin` | oui | premier et dernier verset (inclus) |
+| `statut` | non | `propose` pour une péricope du pré-annotateur (LUM-032), puis `valide` ou `corrige` ; absent, la péricope est considérée comme décidée |
+| `confiance` | non | de 0 à 1, rempli par le pré-annotateur (LUM-032) |
 
 Les péricopes ne se chevauchent jamais. Dans un livre `termine`, elles se suivent **sans trou** et couvrent **tout le livre**, du premier au dernier verset.
 
@@ -113,7 +116,7 @@ La commande vérifie :
 3. que chaque `forme` est présente dans le texte du verset, au moins `occurrence` fois ;
 4. que les rangs d'événements sont uniques et continus dans chaque séquence ;
 5. que les péricopes ne se chevauchent pas et, pour un livre `termine`, couvrent tout le livre sans trou ;
-6. qu'il ne reste aucune mention ni aucun locuteur au statut `propose` dans un livre `termine`.
+6. qu'il ne reste aucune mention, aucun locuteur ni aucune péricope au statut `propose` dans un livre `termine`.
 
 Chaque erreur indique le fichier, le rang de l'entrée et la règle violée, par exemple :
 
