@@ -480,7 +480,8 @@ class _Controle {
             ErreurAnnotation(
               _nom(f),
               null,
-              'les péricopes ne couvrent pas le début du livre (${ordre.first})',
+              'les péricopes ne couvrent pas le début du livre '
+              '(${ordre.first})',
             ),
           );
         }

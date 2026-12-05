@@ -32,6 +32,30 @@ List<VersetCorpus> lireVersetsCorpus(String data) {
   return versets;
 }
 
+/// Identifiant et texte des versets, tous ou seulement ceux de [livre]
+/// (code OSIS), dans l'ordre canonique.
+List<(String, String)> textesVersets(String data, {String? livre}) => [
+  for (final v in lireVersetsCorpus(data))
+    if (livre == null || v.id.startsWith('$livre.')) (v.id, v.texte),
+];
+
+/// Statut d'éligibilité de chaque verset de [versets] (LUM-023), dérogations
+/// de `data/regles/derogations_eligibilite.yaml` comprises.
+Map<String, StatutEligibilite> statutsEligibilite(
+  String data,
+  List<(String, String)> versets,
+  LexiquesPalierA lexiques,
+) => ReglesEligibilite(
+  motsVides: lexiques.motsVides,
+  negations: lexiques.negations,
+  nomsPropres: lexiques.formesNomsPropres,
+).evaluerTout(
+  versets,
+  derogations: lireDerogations(
+    File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
+  ),
+);
+
 /// Lexiques utilisés par le palier A (LUM-020 à LUM-022).
 class LexiquesPalierA {
   /// Lit les lexiques de `data/lexiques/`.
@@ -72,6 +96,16 @@ class LexiquesPalierA {
 
   /// Formes exactes des noms propres.
   late final Set<String> formesNomsPropres = nomsPropres.formes.toSet();
+
+  /// Calcul des mots masquables pour les versets d'**un** livre (LUM-024).
+  CalculMasquables masquables(List<(String, String)> versetsDuLivre) =>
+      CalculMasquables(
+        motsVides: motsVides,
+        negations: negations,
+        nomsPropres: formesNomsPropres,
+        titresDivins: titresDivins,
+        versetsDuLivre: versetsDuLivre,
+      );
 }
 
 /// Résultat du palier A sur toute la Segond.
@@ -92,17 +126,9 @@ class PalierA {
   factory PalierA.calculer(String data) {
     final versets = lireVersetsCorpus(data);
     final lexiques = LexiquesPalierA.lire(data);
-    final statuts =
-        ReglesEligibilite(
-          motsVides: lexiques.motsVides,
-          negations: lexiques.negations,
-          nomsPropres: lexiques.formesNomsPropres,
-        ).evaluerTout(
-          [for (final v in versets) (v.id, v.texte)],
-          derogations: lireDerogations(
-            File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-          ),
-        );
+    final statuts = statutsEligibilite(data, [
+      for (final v in versets) (v.id, v.texte),
+    ], lexiques);
     final openbible = p.join(data, 'source', 'openbible');
     final brute = notorieteBrute(
       lireReferencesCroisees(
@@ -164,15 +190,9 @@ class PalierA {
   Map<String, List<MotMasquable>> masquables(String livre) {
     final duLivre = [
       for (final v in versets)
-        if (v.id.split('.').first == livre) (v.id, v.texte),
+        if (v.id.startsWith('$livre.')) (v.id, v.texte),
     ];
-    final calcul = CalculMasquables(
-      motsVides: lexiques.motsVides,
-      negations: lexiques.negations,
-      nomsPropres: lexiques.formesNomsPropres,
-      titresDivins: lexiques.titresDivins,
-      versetsDuLivre: duLivre,
-    );
+    final calcul = lexiques.masquables(duLivre);
     return {
       for (final (id, texte) in duLivre)
         if (statuts[id]!.eligible) id: calcul.pour(texte),

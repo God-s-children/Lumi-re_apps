@@ -2,12 +2,11 @@
 import 'dart:io';
 
 import 'package:corpus_tools/annotation/eligibilite.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
-import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
 import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
-import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 
@@ -24,12 +23,7 @@ void main() {
   final derogations = lireDerogations(
     File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
   );
-  final versets = <(String, String)>[
-    for (final f in Directory(
-      p.join(data, 'source', 'fraLSG', 'usfm'),
-    ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
-      for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
-  ];
+  final versets = textesVersets(data);
   final statuts = regles.evaluerTout(versets, derogations: derogations);
 
   group('règles', () {

@@ -10,6 +10,22 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 5 décembre 2026 — Elie224 (Dev A) : revue de LUM-023 à LUM-016
+
+**Corrigé (branche `lum-016-corpus`)**
+- `data/lexiques/mots_vides.txt` : « sont » manquait, alors que toutes les autres formes d'« être » et d'« avoir » y sont (« est », « ont », « furent »…). Il apparaissait donc parmi les mots masquables (Marc 2:9). Les nombres d'éligibles, de niveaux et de mots masquables bougent légèrement.
+- `docs/relectures/Mark.csv` regénéré (même graine, 2026) avec le lexique corrigé.
+- `corpus_tools sample` lit maintenant le texte et les lexiques comme le corpus (`lireVersetsCorpus`, `LexiquesPalierA`), au lieu d'une copie du code.
+- Le script qui a produit `data/source/openbible/correspondance_kjv.tsv` est versionné : `packages/corpus_tools/tool/correspondance_kjv.py` (il était resté hors du dépôt). Il redonne exactement la table actuelle.
+- Commentaire de `masquablesEnJson()` corrigé : le corpus utilise le format court de `masquablesCorpusJson()`.
+- Simplification, sans changement de comportement :
+  - `palier_a.dart` gagne `textesVersets()`, `statutsEligibilite()` et `LexiquesPalierA.masquables()` ;
+  - les commandes `noms-propres`, `annotations check`, `preannoter`, `eligibilite` et `sample` s'en servent, au lieu de relire chacune les fichiers USFM et les lexiques à sa façon ;
+  - les tests `eligibilite`, `masquables`, `notoriete`, `allocation` et `sample` aussi ;
+  - une ligne de plus de 80 caractères coupée dans `annotations.dart` et dans `bin/corpus_tools.dart`.
+
+---
+
 ## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-016 (sans data/livres.yaml)
 
 **Fait (branche `lum-016-corpus`, partie de `lum-028-echantillon`)**

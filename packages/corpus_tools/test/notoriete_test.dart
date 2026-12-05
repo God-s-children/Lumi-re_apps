@@ -2,13 +2,9 @@
 // d'OpenBible.info.
 import 'dart:io';
 
-import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
-import 'package:corpus_tools/ids/verse_ids.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
-import 'package:corpus_tools/lexiques/lexique.dart';
-import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
-import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:crypto/crypto.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
@@ -181,41 +177,13 @@ void main() {
       expect(sha256.convert(fichierRefs.readAsBytesSync()).toString(), somme);
     });
 
-    final regles = ReglesEligibilite(
-      motsVides: lireLexique(File(p.join(data, 'lexiques', 'mots_vides.txt'))),
-      negations: lireLexique(File(p.join(data, 'lexiques', 'negations.txt'))),
-      nomsPropres: LexiqueNomsPropres.lire(
-        File(p.join(data, 'lexiques', 'noms_propres.yaml')),
-      ).formes.toSet(),
-    );
-    final versets = <(String, String)>[
-      for (final f in Directory(
-        p.join(data, 'source', 'fraLSG', 'usfm'),
-      ).listSync().whereType<File>().where((f) => f.path.endsWith('.usfm')))
-        for (final v in lireFichierUsfm(f)) (idDepuisRawVerse(v), v.texte),
-    ];
-    final statuts = regles.evaluerTout(
-      versets,
-      derogations: lireDerogations(
-        File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),
-      ),
-    );
+    final palier = PalierA.calculer(data);
+    final brute = palier.brute;
+    final scores = palier.notoriete;
     final eligibles = [
-      for (final MapEntry(:key, :value) in statuts.entries)
+      for (final MapEntry(:key, :value) in palier.statuts.entries)
         if (value.eligible) key,
     ];
-    final brute = notorieteBrute(
-      lireReferencesCroisees(fichierRefs.readAsLinesSync()),
-      versetsSegond: statuts.keys.toSet(),
-      correspondance: lireCorrespondance(
-        File(p.join(openbible, 'correspondance_kjv.tsv')),
-      ),
-    );
-    final scores = notorieteParLivre(brute.votes, eligibles);
-    final inconnus = appliquerSurcharges(
-      scores,
-      lireSurcharges(File(p.join(data, 'regles', 'notoriete_surcharges.yaml'))),
-    );
 
     test('toute cible correspond à un verset de la Segond', () {
       expect(brute.ignorees, isEmpty);
@@ -232,7 +200,7 @@ void main() {
     });
 
     test('les surcharges portent sur des versets éligibles', () {
-      expect(inconnus, isEmpty);
+      expect(palier.surchargesInconnues, isEmpty);
       expect(scores['Matt.6.9'], 0.99);
     });
   });

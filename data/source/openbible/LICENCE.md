@@ -40,7 +40,7 @@ OpenBible.info suit la versification de la KJV. `correspondance_kjv.tsv` ramène
 - **Limites de chapitre différentes** (versets mis en correspondance dans l'ordre) : Exode 7-8, Lévitique 5-6, Nombres 29-30, 1 Samuel 23-24, 2 Chroniques 13-14, Job 38-41, Ecclésiaste 4-5 et 11-12, Cantique 6-7, Ésaïe 8-9, Ézéchiel 20-21, Osée 1-2 et 11-12, Jonas 1-2, Michée 4-5, Nahum 1-2.
 - **Division de verset différente à l'intérieur d'un chapitre**, sans correspondance verset par verset : 1 Samuel 20, 1 Rois 22, Job 34, Ésaïe 64, Marc 9 et 10, Actes 19, 2 Corinthiens 13, Apocalypse 12. Les identifiants restent les mêmes ; un verset KJV en trop en fin de chapitre (Job 34:37, Ésaïe 64:12, Actes 19:41, 2 Corinthiens 13:14) est rattaché au dernier verset Segond. L'écart sur la notoriété est d'au plus un verset. LUM-015 affinera ces chapitres en J2.
 
-La table a été construite le 4 décembre 2026 en comparant, chapitre par chapitre, le nombre de versets de la Segond (`data/source/versification_reference.txt`) au plus grand verset que cite OpenBible.info. Après correspondance, chaque cible désigne un verset existant de la Segond (vérifié par `packages/corpus_tools/test/notoriete_test.dart`).
+La table a été construite le 4 décembre 2026 par `packages/corpus_tools/tool/correspondance_kjv.py` (à relancer depuis la racine du dépôt après un changement de source), en comparant, chapitre par chapitre, le nombre de versets de la Segond (`data/source/versification_reference.txt`) au plus grand verset que cite OpenBible.info. Après correspondance, chaque cible désigne un verset existant de la Segond (vérifié par `packages/corpus_tools/test/notoriete_test.dart`).
 
 ## Vérifier ou remplacer la copie figée
 
