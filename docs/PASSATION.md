@@ -21,14 +21,14 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
     - **#145** : les fragments « aujourd », « hui » et « quelqu », et les composés « est-ce », « lui-même », sont masquables.
 - **Décision proposée (#139)** : Père, Fils, Esprit et Saint sont des titres divins **seulement hors début de phrase**.
 - **LUM-014 (#15)** : `data/livres.yaml` (66 livres) et `test/livres_yaml_test.dart`, PR #151 sur `lum-016-corpus`. Le build `--check` passe avec les 66 livres : 31 170 versets, **24,8 Mo pour une limite de 25 Mo**.
-- **LUM-007 (#9)** : FVM 4.3.2 et Flutter 3.50.1 sont installés, le mode développeur de Windows est activé et `fvm install` passe. Reste Android Studio (SDK Android, licences, `flutter doctor -v` à poster sur #9).
+- **LUM-007 (#9)** : poste de Djo145 prêt, `fvm flutter doctor -v` sans erreur (Flutter 3.50.1, SDK Android 36, émulateur `Pixel_API_36`). Sortie postée sur #9 : Elie224 peut fermer le ticket.
 - **LUM-003 (#3)** : PR #152. Q6 : le POCO X5 5G de Djo145, un milieu de gamme, donc seuils divisés par deux (25 ms, 150 ms, 1,5 s). Q7 : 60/70/75 % et 2 séries validés.
 
 **En attente**
 - Elie224 : corriger #142, #144 et #145, puis fusionner la chaîne dans l'ordre. #151 vient après #150.
 - LUM-040 (#41) ensemble : lundi 7 décembre au soir, heure à confirmer par Elie224.
 
-**Suite pour Djo145** : finir LUM-007 (Android Studio), puis LUM-040 → 090 → 008 → 070…
+**Suite pour Djo145** : LUM-040 → 090 → 008 → 070…
 
 ---
 
