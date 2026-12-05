@@ -15,7 +15,10 @@ class EcranLivres extends StatelessWidget {
       titre: l10n.livresTitre,
       liens: [
         // Marc, livre pilote (D11), en attendant le catalogue.
-        LienProvisoire(l10n.livreTitre('Mark'), () => context.go('/livre/Mark')),
+        LienProvisoire(
+          l10n.livreTitre('Mark'),
+          () => context.go('/livre/Mark'),
+        ),
       ],
     );
   }
