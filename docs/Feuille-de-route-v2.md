@@ -738,8 +738,8 @@ Cette section ne compte que les frais de plateformes, pas le temps de développe
 | Q3 | Source de notoriété (références croisées ouvertes) et sa licence | ✅ Décidé : OpenBible.info (CC-BY), licence à relire dans LUM-025 | P2-L4 |
 | Q4 | Nom de l'application et identité visuelle | ✅ Nom décidé : **Lumière** ; identité visuelle dans LUM-106 | P8-L8, P9-L5 |
 | Q5 | Compte développeur Google personnel ou organisation ? | ✅ Décidé : personnel, d'où le test fermé obligatoire (D17) | P10 |
-| Q6 | Appareils de référence pour les mesures de performance | À trancher en P0 (LUM-003). Recommandation : un Android d'entrée de gamme (2 à 3 Go de RAM) et Chrome sur un ordinateur portable ordinaire | GEN-10, P9 |
-| Q7 | Valeurs définitives de `SEUIL_VALIDATION` et `NIVEAU_SERIES_VALIDEES` | À revoir après J1 et après la bêta (valeurs de départ : 60 / 70 / 75 % et 2 séries) | — |
+| Q6 | Appareils de référence pour les mesures de performance | ✅ Décidé : le POCO X5 5G de Djo145 (milieu de gamme, donc seuils divisés par deux) et Chrome sur un ordinateur portable ordinaire | GEN-10, P9 |
+| Q7 | Valeurs définitives de `SEUIL_VALIDATION` et `NIVEAU_SERIES_VALIDEES` | ✅ Valeurs de départ décidées : 60 / 70 / 75 % et 2 séries ; à revoir après J1 et après la bêta | — |
 | Q8 | Méthodes de connexion (J5) | ✅ Décidé : Google uniquement (D21) | P12 |
 | Q9 | Nom de domaine | ✅ Décidé : le site sur votre propre domaine dès le lancement, l'API sur `api.<domaine>` à J5. Le nom exact est à choisir dans LUM-108 | P11, P12 |
 
