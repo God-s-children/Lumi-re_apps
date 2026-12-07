@@ -108,7 +108,7 @@ Pour chaque message, le relecteur vérifie, dans cet ordre :
 3. Le rendu avec un livre de chaque forme (section 3).
 4. Le ton et la typographie (sections 1 et 5).
 
-Un message accepté reçoit `relu_par` et `relu_le` dans la banque. Un message refusé reste `actif: false`, avec la raison en commentaire.
+Un message accepté reçoit `reviewed_by` et `reviewed_on` dans la banque, et passe à `active: true`. Un message refusé reste `active: false`, avec la raison en commentaire. Les clés de la banque sont en anglais (décision D24, LUM-081).
 
 ## Validation de ce guide
 
