@@ -10,6 +10,15 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-060, normalisation de la saisie
+
+**Fait (branche `lum-060-saisie`, partie de `lum-083-selection`)**
+- `packages/domain/lib/validator/typed_input.dart` : `TypedInput` découpe une réponse tapée sur les espaces et les apostrophes, normalise chaque morceau avec `normaliser()` (la même fonction que le corpus), garde la saisie d'origine et la forme affichée de chaque mot. `meaningfulForms` retire les mots vides mais garde toujours les négations.
+- `lexicons.dart` : copie de `data/lexiques/mots_vides.txt` et `negations.txt` (le validateur tourne dans l'application, sans accès à `data/`) ; `test/validateur/lexicons_test.dart` échoue si un fichier change sans la copie.
+- `test/validateur/typed_input_test.dart` : 40 cas.
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-083, sélection des encouragements
 
 **Fait (branche `lum-083-selection`, partie de `lum-073-leitner`)**
