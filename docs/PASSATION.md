@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-083, sélection des encouragements
+
+**Fait (branche `lum-083-selection`, partie de `lum-073-leitner`)**
+- `packages/domain/lib/encouragements/selection.dart` : `BankEncouragementEngine`, l'implémentation d'`EncouragementEngine` (LUM-040), selon les 7 étapes de la section 4.6 b :
+  - seuls les messages actifs **et relus** sont utilisés ; un message n'est admissible que si ses conditions sont vraies et que toutes ses variables ont une valeur ;
+  - les 5 derniers messages affichés pour ce déclencheur sont écartés ; s'il ne reste rien, un message générique (sans condition) sert de repli ;
+  - choix par `stableHash(eventId)` (FNV-1a, même résultat sur la VM et dans Chrome) ;
+  - `selectForEvents()` : 2 messages au plus, dans l'ordre palier, niveau ouvert, série, niveau terminé ;
+  - `shownEvent()` : l'événement à enregistrer après l'affichage.
+- `bankProblems()` exige maintenant un message actif générique pour chaque déclencheur qui a des messages actifs (repli, ENC-05).
+
+**Pour LUM-084** : chaque déclencheur a besoin d'au moins un message générique relu, sinon le build échoue.
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-073, révision Leitner
 
 **Fait (branche `lum-073-leitner`, partie de `lum-072-niveaux`)**
