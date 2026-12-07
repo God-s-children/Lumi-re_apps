@@ -5,4 +5,5 @@ library;
 
 export 'fake_series_generator.dart';
 export 'in_memory_corpus.dart';
+export 'in_memory_event_store.dart';
 export 'mark_sample_verses.dart';

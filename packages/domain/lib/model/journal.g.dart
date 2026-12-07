@@ -74,6 +74,8 @@ SeriesEvent _$SeriesEventFromJson(Map<String, dynamic> json) => SeriesEvent(
   occurredAt: const UtcDateTimeConverter().fromJson(
     json['occurred_at'] as String,
   ),
+  corpusVersion: json['corpus_version'] as String,
+  generatorVersion: json['generator_version'] as String,
   seriesId: json['series_id'] as String,
   seriesEventType: $enumDecode(
     _$SeriesEventTypeEnumMap,
@@ -93,6 +95,8 @@ Map<String, dynamic> _$SeriesEventToJson(SeriesEvent instance) =>
       'profile_id': instance.profileId,
       'device_id': instance.deviceId,
       'occurred_at': const UtcDateTimeConverter().toJson(instance.occurredAt),
+      'corpus_version': instance.corpusVersion,
+      'generator_version': instance.generatorVersion,
       'series_id': instance.seriesId,
       'series_event_type': _$SeriesEventTypeEnumMap[instance.seriesEventType]!,
       'book_id': instance.bookId,
@@ -117,6 +121,8 @@ MilestoneEvent _$MilestoneEventFromJson(Map<String, dynamic> json) =>
       occurredAt: const UtcDateTimeConverter().fromJson(
         json['occurred_at'] as String,
       ),
+      corpusVersion: json['corpus_version'] as String,
+      generatorVersion: json['generator_version'] as String,
       bookId: json['book_id'] as String,
       threshold: (json['threshold'] as num).toInt(),
       $type: json['type'] as String?,
@@ -128,6 +134,8 @@ Map<String, dynamic> _$MilestoneEventToJson(MilestoneEvent instance) =>
       'profile_id': instance.profileId,
       'device_id': instance.deviceId,
       'occurred_at': const UtcDateTimeConverter().toJson(instance.occurredAt),
+      'corpus_version': instance.corpusVersion,
+      'generator_version': instance.generatorVersion,
       'book_id': instance.bookId,
       'threshold': instance.threshold,
       'type': instance.$type,
@@ -142,6 +150,8 @@ EncouragementShownEvent _$EncouragementShownEventFromJson(
   occurredAt: const UtcDateTimeConverter().fromJson(
     json['occurred_at'] as String,
   ),
+  corpusVersion: json['corpus_version'] as String,
+  generatorVersion: json['generator_version'] as String,
   messageId: json['message_id'] as String,
   trigger: $enumDecode(_$EncouragementTriggerEnumMap, json['trigger']),
   $type: json['type'] as String?,
@@ -154,6 +164,8 @@ Map<String, dynamic> _$EncouragementShownEventToJson(
   'profile_id': instance.profileId,
   'device_id': instance.deviceId,
   'occurred_at': const UtcDateTimeConverter().toJson(instance.occurredAt),
+  'corpus_version': instance.corpusVersion,
+  'generator_version': instance.generatorVersion,
   'message_id': instance.messageId,
   'trigger': _$EncouragementTriggerEnumMap[instance.trigger]!,
   'type': instance.$type,
@@ -179,6 +191,8 @@ BookResetEvent _$BookResetEventFromJson(Map<String, dynamic> json) =>
       occurredAt: const UtcDateTimeConverter().fromJson(
         json['occurred_at'] as String,
       ),
+      corpusVersion: json['corpus_version'] as String,
+      generatorVersion: json['generator_version'] as String,
       bookId: json['book_id'] as String,
       $type: json['type'] as String?,
     );
@@ -189,6 +203,8 @@ Map<String, dynamic> _$BookResetEventToJson(BookResetEvent instance) =>
       'profile_id': instance.profileId,
       'device_id': instance.deviceId,
       'occurred_at': const UtcDateTimeConverter().toJson(instance.occurredAt),
+      'corpus_version': instance.corpusVersion,
+      'generator_version': instance.generatorVersion,
       'book_id': instance.bookId,
       'type': instance.$type,
     };

@@ -7,6 +7,8 @@ library;
 
 export 'corpus/sql_corpus_repository.dart';
 export 'corpus/sql_reader.dart';
+export 'journal/event_id.dart';
+export 'journal/event_store.dart';
 export 'model/model.dart';
 export 'ports/ports.dart';
 export 'text/normaliser.dart';

@@ -34,8 +34,9 @@ enum EncouragementTrigger {
   returnAfterAbsence,
 }
 
-/// Un événement du journal. Chaque variante a un identifiant (UUID), le
-/// profil, l'appareil et la date (UTC).
+/// Un événement du journal. Chaque variante a un identifiant (UUID v4), le
+/// profil, l'appareil, la date (UTC) et les versions du corpus et du
+/// générateur en usage à ce moment (LUM-070).
 @Freezed(unionKey: 'type', unionValueCase: FreezedUnionCase.snake)
 sealed class JournalEvent with _$JournalEvent {
   /// Une réponse à une question.
@@ -64,6 +65,8 @@ sealed class JournalEvent with _$JournalEvent {
     required String profileId,
     required String deviceId,
     @UtcDateTimeConverter() required DateTime occurredAt,
+    required String corpusVersion,
+    required String generatorVersion,
     required String seriesId,
     required SeriesEventType seriesEventType,
     required String bookId,
@@ -81,6 +84,8 @@ sealed class JournalEvent with _$JournalEvent {
     required String profileId,
     required String deviceId,
     @UtcDateTimeConverter() required DateTime occurredAt,
+    required String corpusVersion,
+    required String generatorVersion,
     required String bookId,
 
     /// Le seuil, en pourcentage : 10, 25, 50, 75 ou 100.
@@ -93,6 +98,8 @@ sealed class JournalEvent with _$JournalEvent {
     required String profileId,
     required String deviceId,
     @UtcDateTimeConverter() required DateTime occurredAt,
+    required String corpusVersion,
+    required String generatorVersion,
     required String messageId,
     required EncouragementTrigger trigger,
   }) = EncouragementShownEvent;
@@ -103,6 +110,8 @@ sealed class JournalEvent with _$JournalEvent {
     required String profileId,
     required String deviceId,
     @UtcDateTimeConverter() required DateTime occurredAt,
+    required String corpusVersion,
+    required String generatorVersion,
     required String bookId,
   }) = BookResetEvent;
 
