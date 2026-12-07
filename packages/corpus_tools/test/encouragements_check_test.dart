@@ -16,12 +16,19 @@ void main() {
   reviewed_by: Djo145
   reviewed_on: 2026-12-07
   active: true
+- id: coverage_milestone_01
+  trigger: coverage_milestone
+  text: "Belle progression dans {livre.formeNominale}."
+  reviewed_by: Djo145
+  reviewed_on: 2026-12-07
+  active: true
 ''';
 
   test('une banque correcte est lue sans problème', () {
     final banque = parseEncouragementBank(relu);
     expect(banque.problems, isEmpty);
-    final m = banque.messages.single;
+    expect(banque.messages, hasLength(2));
+    final m = banque.messages.first;
     expect(m.trigger, EncouragementTrigger.coverageMilestone);
     expect(m.conditions.milestone, 25);
     expect(m.reviewedOn, '2026-12-07');

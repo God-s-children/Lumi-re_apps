@@ -10,6 +10,7 @@ export 'corpus/sql_reader.dart';
 export 'encouragements/bank.dart';
 export 'encouragements/bank_checks.dart';
 export 'encouragements/render.dart';
+export 'encouragements/selection.dart';
 export 'journal/event_id.dart';
 export 'journal/event_store.dart';
 export 'model/model.dart';

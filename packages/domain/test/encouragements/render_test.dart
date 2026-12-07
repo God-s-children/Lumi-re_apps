@@ -92,19 +92,34 @@ void main() {
       active: true,
     );
 
+    // Le message générique (sans condition) de repli du même déclencheur.
+    final generique = relu.copyWith(
+      id: 'coverage_milestone_01',
+      conditions: const EncouragementConditions(),
+    );
+
     test('un message relu et actif est accepté', () {
       expect(relu.isReviewed, isTrue);
-      expect(bankProblems([relu]), isEmpty);
+      expect(bankProblems([relu, generique]), isEmpty);
     });
 
     test('message non relu rejeté', () {
       final nonRelu = relu.copyWith(reviewedBy: '', reviewedOn: '');
-      expect(bankProblems([nonRelu]), [contains('message actif non relu')]);
-      expect(bankProblems([relu.copyWith(reviewedOn: '7 décembre')]), [
-        contains('non relu'),
+      expect(bankProblems([nonRelu, generique]), [
+        contains('message actif non relu'),
       ]);
+      expect(
+        bankProblems([relu.copyWith(reviewedOn: '7 décembre'), generique]),
+        [contains('non relu')],
+      );
       // Un brouillon inactif n'a pas besoin d'être relu.
       expect(bankProblems([nonRelu.copyWith(active: false)]), isEmpty);
+    });
+
+    test('repli : un message générique actif par déclencheur (ENC-05)', () {
+      expect(bankProblems([relu]), [
+        contains('aucun message actif sans condition'),
+      ]);
     });
 
     test('variable inconnue rejetée, même dans un brouillon', () {
