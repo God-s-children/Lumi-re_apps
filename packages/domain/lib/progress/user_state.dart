@@ -5,6 +5,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 
 import '../model/journal.dart';
 import '../model/projections.dart';
+import '../model/series.dart';
 
 part 'user_state.freezed.dart';
 
@@ -28,6 +29,9 @@ abstract class BookState with _$BookState {
 
     /// Les paliers déjà affichés (`MilestoneEvent`).
     @Default(<int>{}) Set<int> shownMilestones,
+
+    /// Les séries du livre, par identifiant (LUM-072).
+    @Default(<String, SeriesRecord>{}) Map<String, SeriesRecord> series,
   }) = _BookState;
 
   /// Les versets éligibles vus, d'après [facts] (D4).
@@ -40,6 +44,32 @@ abstract class BookState with _$BookState {
     }
     return n;
   }
+}
+
+/// Une série telle que le journal la raconte (LUM-072).
+@freezed
+abstract class SeriesRecord with _$SeriesRecord {
+  const SeriesRecord._();
+
+  const factory SeriesRecord({
+    required String seriesId,
+    required SeriesKind kind,
+    required int level,
+    required int index,
+
+    /// `started` tant que la série n'est ni terminée ni abandonnée.
+    @Default(SeriesEventType.started) SeriesEventType outcome,
+
+    /// Juste ou faux, par empreinte de question : la première réponse à une
+    /// question compte, les suivantes sont ignorées.
+    @Default(<String, bool>{}) Map<String, bool> answers,
+  }) = _SeriesRecord;
+
+  /// Nombre de réponses justes.
+  int get correctCount => answers.values.where((c) => c).length;
+
+  /// Vrai tant que la série n'est ni terminée ni abandonnée.
+  bool get isInProgress => outcome == SeriesEventType.started;
 }
 
 /// L'état de l'utilisateur : un [BookState] par livre ouvert.
