@@ -10,6 +10,21 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-073, révision Leitner
+
+**Fait (branche `lum-073-leitner`, partie de `lum-072-niveaux`)**
+- `packages/domain/lib/progress/leitner.dart` : `applyLeitner()` (appelé par la projection), `revisionQueue()`, `dueItems(livre, maintenant)`, `isReviewAvailable()` (au moins 5 versets dus).
+  - Faux, en découverte ou en révision : boîte 1, à revoir le lendemain. Juste en révision : boîte suivante (1, 3, 7, 14, 30 jours) ; sortie après la boîte 5. Juste en découverte : pas de révision.
+  - Échéances calculées depuis `occurredAt` ; la révision ne change ni le pourcentage ni les niveaux ; une remise à zéro vide la file.
+- `journal_progress_tracker.dart` : `JournalProgressTracker`, l'implémentation de l'interface `ProgressTracker` de LUM-040 (versets vus, progression, état d'une série, révision, nouveaux paliers).
+- `test/progression/leitner_test.dart` : simulation sur 60 jours (échéances aux jours 1, 4, 11, 25 et 55, puis sortie), échec en boîte 4, heure de l'appareil, aucun effet sur la couverture.
+
+**Pour Elie224** : LUM-051 (séries de révision) peut lire `dueItems()` et `RevisionItem.lastPatternId` / `lastFingerprint` (GEN-09).
+
+**Suite pour Djo145** : LUM-083 (sélection des encouragements), puis le validateur (LUM-060 à 063) et la couche de données (LUM-091, 092).
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-072, niveaux et validation des séries
 
 **Fait (branche `lum-072-niveaux`, partie de `lum-071-projections`)**
