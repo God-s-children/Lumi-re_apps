@@ -9,6 +9,7 @@ import 'package:corpus_tools/corpus/construction.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:crypto/crypto.dart';
+import 'package:domain/domain.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqlite3/sqlite3.dart';
 import 'package:test/test.dart';
@@ -89,11 +90,38 @@ void main() {
       versionCorpus: lireVersionCorpus(data),
       empreinte: empreinteSources(data),
       sortie: fichier,
+      encouragements: const [
+        EncouragementMessage(
+          id: 'coverage_milestone_25_01',
+          trigger: EncouragementTrigger.coverageMilestone,
+          conditions: EncouragementConditions(milestone: 25),
+          text: 'Vous avez étudié {pourcentage} % {livre.formeGenitive}.',
+          reviewedBy: 'Djo145',
+          reviewedOn: '2026-12-07',
+          active: true,
+        ),
+        EncouragementMessage(
+          id: 'brouillon_01',
+          trigger: EncouragementTrigger.questionCorrect,
+          text: 'Brouillon non relu.',
+        ),
+      ],
     );
     final db = sqlite3.open(fichier.path, mode: OpenMode.readOnly);
     tearDownAll(() {
       db.close();
       tmp.deleteSync(recursive: true);
+    });
+
+    test("banque d'encouragements : seuls les messages actifs (LUM-081)", () {
+      expect(db.select('SELECT * FROM encouragements').map((r) => r.values), [
+        [
+          'coverage_milestone_25_01',
+          'coverage_milestone',
+          '{"milestone":25}',
+          'Vous avez étudié {pourcentage} % {livre.formeGenitive}.',
+        ],
+      ]);
     });
 
     int nombre(String sql) => db.select(sql).single.values.single! as int;

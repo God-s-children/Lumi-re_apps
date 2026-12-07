@@ -13,9 +13,11 @@ import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/corpus/construction.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus_tools.dart';
+import 'package:corpus_tools/encouragements/bank_file.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
 import 'package:corpus_tools/usfm/usfm_parser.dart';
+import 'package:domain/domain.dart';
 import 'package:path/path.dart' as p;
 import 'package:yaml/yaml.dart';
 
@@ -42,6 +44,8 @@ void main(List<String> arguments) {
       _sample(arguments.sublist(1));
     case 'build':
       _build(arguments.sublist(1));
+    case 'encouragements' when arguments.length > 1 && arguments[1] == 'check':
+      _encouragementsCheck();
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -309,6 +313,11 @@ void _build(List<String> options) {
     return;
   }
   final livres = lireLivres(fichierLivres);
+  final banque = _banqueEncouragements(data);
+  if (banque == null) {
+    exitCode = 1;
+    return;
+  }
   final palier = _palierA(data);
   final version = lireVersionCorpus(data);
   final empreinte = empreinteSources(data);
@@ -318,6 +327,7 @@ void _build(List<String> options) {
     versionCorpus: version,
     empreinte: empreinte,
     sortie: File(p.join(racine.path, 'build', nom)),
+    encouragements: banque,
   );
 
   final manifeste = construire('corpus.sqlite');
@@ -412,5 +422,44 @@ void _sample(List<String> options) {
   stdout.writeln(
     '${lignes.length} versets sur ${versets.length} '
     '(graine $graine) : ${p.relative(sortie.path, from: racine.path)}',
+  );
+}
+
+/// La banque d'encouragements (LUM-081), ou `null` si elle a des problèmes
+/// (ils sont écrits sur la sortie d'erreur). Sans fichier, la banque est
+/// vide.
+List<EncouragementMessage>? _banqueEncouragements(String data) {
+  final fichier = File(p.join(data, 'encouragements', 'banque.yaml'));
+  if (!fichier.existsSync()) return const [];
+  final banque = readEncouragementBank(fichier);
+  if (banque.problems.isNotEmpty) {
+    stderr
+      ..writeln(
+        'data/encouragements/banque.yaml : ${banque.problems.length} '
+        'problème(s).',
+      )
+      ..writeAll(banque.problems.map((e) => '  $e\n'));
+    return null;
+  }
+  return banque.messages;
+}
+
+void _encouragementsCheck() {
+  final racine = trouverRacine(Directory.current);
+  final data = p.join(racine.path, 'data');
+  if (!File(p.join(data, 'encouragements', 'banque.yaml')).existsSync()) {
+    stderr.writeln('data/encouragements/banque.yaml est absent.');
+    exitCode = 1;
+    return;
+  }
+  final messages = _banqueEncouragements(data);
+  if (messages == null) {
+    exitCode = 1;
+    return;
+  }
+  final actifs = messages.where((m) => m.active).length;
+  stdout.writeln(
+    "Banque d'encouragements : ${messages.length} message(s), $actifs "
+    'actif(s) et relu(s), ${messages.length - actifs} brouillon(s). OK.',
   );
 }
