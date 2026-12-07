@@ -10,6 +10,20 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-081, format de la banque d'encouragements
+
+**Fait (branche `lum-081-encouragements`, partie de `lum-070-journal`)**
+- `data/encouragements/banque.yaml` : format commenté en tête (clés en anglais, D24 : `id`, `trigger`, `conditions`, `text`, `reviewed_by`, `reviewed_on`, `active`). Contient les 10 exemples de la section 4.6, en **brouillons inactifs** : aucun n'est relu, donc aucun ne s'affiche. Un message par déclencheur au moins.
+- `packages/domain/lib/encouragements/` :
+  - `bank.dart` : `EncouragementMessage` et `EncouragementConditions` ;
+  - `render.dart` : `renderEncouragement()` remplace les variables de la liste fermée (ENC-03) et applique la typographie du guide éditorial (apostrophe ’, espaces insécables). Variable inconnue → erreur ; variable sans valeur → erreur (jamais d'accolade à l'écran) ;
+  - `bank_checks.dart` : `bankProblems()` (id en double, variable inconnue, message actif non relu, conditions incohérentes).
+- `corpus_tools encouragements check` (aussi dans la CI) et `corpus_tools build` : échec si la banque a un problème ; seuls les messages actifs entrent dans la table `encouragements` de `corpus.sqlite`.
+
+**Suite** : rédiger les messages (LUM-084), les faire relire par quelqu'un d'autre que l'auteur (LUM-085), puis la sélection (LUM-083). Le guide éditorial (PR #154) parle encore de `relu_par`, `relu_le` et `actif` : à mettre à jour dans sa branche.
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-070, journal en ajout seul
 
 **Fait (branche `lum-070-journal`, partie de `lum-008-mini-corpus`)**
