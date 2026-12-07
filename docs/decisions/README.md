@@ -30,6 +30,7 @@ Une fiche par décision (LUM-002) et par question tranchée (LUM-003). Chaque fi
 | D18 · Identifiant d'application Android | À écrire dans LUM-106 |
 | D19 · Méthode de connexion Google sur le Web | À écrire dans LUM-140 |
 | D22 · Nom de domaine | À écrire dans LUM-108 |
+| [D24 · Contrat du domaine : questions vraies et sans ambiguïté, réponse juste ou fausse, code en anglais](D24-contrat-du-domaine.md) | Proposée, à valider par Elie224 |
 
 ## Questions tranchées
 

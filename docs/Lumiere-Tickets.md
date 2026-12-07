@@ -614,7 +614,7 @@ Toutes les valeurs ci-dessous sont des **paramètres** stockés dans `packages/d
 | EPISODE | Péricopes d'autres chapitres | Chapitre ±2 | Même chapitre | Péricopes à ±2 | Péricopes adjacentes |
 | QUI | Toute entité du même type dans le livre | Entités du chapitre ±3 | Entités du même chapitre | Entités de la même péricope | Entités présentes dans les versets de contexte |
 | ORDRE | 3 événements espacés dans la séquence | 3 ou 4 événements | 4 événements | 4 événements rapprochés | 5 événements consécutifs |
-| VF (entité substituée) | Entité d'un autre chapitre | Chapitre ±3 | Même chapitre | Même péricope | Même péricope et même rôle (locuteur, lieu d'action) |
+| VF (entité de l'affirmation) | Entité d'un autre chapitre | Chapitre ±3 | Même chapitre | Même péricope | Même péricope et même rôle (locuteur, lieu d'action) |
 
 Si le livre est trop petit pour respecter la proximité demandée, on prend la catégorie la plus proche possible, et le cas est consigné dans les tests.
 
@@ -634,7 +634,7 @@ Le validateur ne sert qu'à TROU_LIBRE. Les autres patrons se corrigent par comp
 
 Une « faute » se mesure avec la distance de Damerau-Levenshtein (lettre en trop, en moins, remplacée, ou deux lettres inversées).
 
-**Statut d'une question à trous** : tous les trous justes = **accepté** ; au moins un juste mais pas tous = **partiel** ; aucun juste = **refusé**.
+**Statut d'une question à trous** : tous les trous justes = **juste** ; sinon **faux** (D24). Le retour montre quels trous étaient justes.
 
 ### 4.5 Validation des séries et ouverture des niveaux
 
@@ -644,11 +644,11 @@ Une « faute » se mesure avec la distance de Damerau-Levenshtein (lettre en tro
 | 4 à 6 | **70 %** | 2 | Les patrons plus exigeants (ordre, vrai/faux, saisie libre) apparaissent. |
 | 7 à 10 | **75 %** | 2 | Niveaux de maîtrise. |
 
-- **Score d'une série** : accepté = 1 point, partiel = 0,5, refusé = 0, divisé par le nombre de questions.
+- **Score d'une série** : juste = 1 point, faux = 0, divisé par le nombre de questions (D24).
 - **Série validée** : toutes les questions ont reçu une réponse et le score atteint le seuil.
 - **Ouverture** : le niveau 1 est ouvert dès qu'on choisit le livre. Le niveau N+1 s'ouvre après 2 séries validées au niveau N, **ou** quand le niveau N est épuisé, pour qu'un utilisateur ne reste jamais bloqué.
 - **Rejeu** : après une série, validée ou non, on peut en relancer une autre du même niveau. Elle porte sur de **nouveaux** versets.
-- **Révision** : chaque verset refusé ou partiel entre dans la file Leitner (boîtes 1 à 5, échéances à 1, 3, 7, 14 et 30 jours). Une série de révision est proposée dès que 5 versets sont dus dans un livre. Elle ne change ni le pourcentage ni l'ouverture des niveaux.
+- **Révision** : chaque verset raté entre dans la file Leitner (boîtes 1 à 5, échéances à 1, 3, 7, 14 et 30 jours). Une série de révision est proposée dès que 5 versets sont dus dans un livre. Elle ne change ni le pourcentage ni l'ouverture des niveaux.
 - **Pourcentage d'étude** : versets éligibles vus ÷ versets éligibles du livre, arrondi à l'inférieur. Un message spécial s'affiche une seule fois à 10, 25, 50, 75 et 100 %.
 
 **Pour et contre de ces seuils**
@@ -664,7 +664,6 @@ Une « faute » se mesure avec la distance de Damerau-Levenshtein (lettre en tro
 | Événement | Moment et endroit | Longueur | Exemple de message (à rédiger et relire en LUM-084) |
 | --- | --- | --- | --- |
 | Question réussie | Sous la correction, après chaque question | 60 caractères au plus | « Juste ! Vous connaissez bien ce passage. » |
-| Question partielle | Sous la correction | 60 au plus | « Presque : il manquait un mot. Relisez le verset ci-dessous. » |
 | Question ratée | Sous la correction | 60 au plus | « Ce n'est pas grave : ce verset reviendra dans vos révisions. » |
 | Série validée | Écran de bilan | 140 au plus | « Série validée avec {score}/{total}. Vous avancez bien dans {livre.formeNominale} ! » |
 | Série non validée | Écran de bilan | 140 au plus | « {score}/{total} cette fois. Les versets manqués vous attendent en révision. » |
@@ -1658,7 +1657,7 @@ Si un ticket se révèle plus gros que prévu (plus de 3 jours), on le **découp
 **Travail à faire** :
 1. Dans `packages/domain/lib/model/`, créer les classes immuables de la section 8 de la feuille de route : corpus, jeu, journal et projections. La `Question` y fixe dès maintenant la structure de la réponse attendue (liste de trous, formes acceptées pour chacun, sévérité), dont dépend le validateur (LUM-063).
 2. Écrire `toJson` et `fromJson` à la main, ou avec `json_serializable` (voir le choix ci-dessous).
-3. Les énumérations : `PatternId` (7 valeurs), `AnswerStatus` (accepté, partiel, refusé), `SeriesKind` (découverte, révision), `SeriesState`, `Severity` (souple, normal, strict).
+3. Les énumérations : `PatternId` (7 valeurs), `AnswerStatus` (juste, faux : D24), `SeriesKind` (découverte, révision), `SeriesState`, `Severity` (souple, normal, strict).
 4. Créer `lib/config/parametres.dart`, qui regroupe tous les paramètres de la section 15 de la feuille de route.
 5. Vérifier que le paquet **n'importe ni Flutter ni Drift**.
 6. **Interfaces communes** (signatures seulement, dans `lib/ports/`) : `CorpusRepository`, `GenerateurSeries`, `Validateur`, `Progression`, `Encouragements`. Chacun code contre ces interfaces, jamais contre l'implémentation de l'autre.
@@ -1827,18 +1826,18 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Dépend de** : LUM-047, LUM-036 · **Bloque** : LUM-052, LUM-065, LUM-094
 **Pourquoi P1** : c'est le patron le plus risqué sur le fond, mais il n'est pas indispensable à une série jouable.
 **Travail à faire** :
-1. Tirer vrai ou faux à parts égales, selon la graine.
-2. **Si vrai** : afficher le verset exact.
-3. **Si faux** : remplacer **une seule mention** d'entité par une autre entité de même type, citée dans le livre, absente du verset, **non homonyme**, choisie selon la proximité de la grille. Accorder l'élision (« de » ou « d' », « le » ou « l' ») si nécessaire, en s'appuyant sur une table des formes élidées.
-4. **Interdictions** : modifier un verbe, une négation ou un nombre ; utiliser un verset `sensible` ; substituer un titre divin.
-5. Justification : le verset original et sa référence.
+1. **Toujours afficher le verset exact** (D24) : la question porte sur une **affirmation** à son sujet (« Dans ce verset, c'est Pierre qui parle. »), construite à partir des annotations (locuteur, mention, épisode).
+2. Tirer vrai ou faux à parts égales, selon la graine.
+3. **Si faux** : l'affirmation nomme une autre entité de même type, citée dans le livre, **non homonyme**, choisie selon la proximité de la grille.
+4. **Interdictions** : modifier le texte du verset ; utiliser un verset `sensible` ; une affirmation que le verset et son contexte ne suffisent pas à trancher.
+5. Justification : le verset et sa référence.
 
 **Critères d'acceptation**
-- [ ] Sur 1 000 questions générées, le texte modifié diffère de l'original **uniquement** à l'endroit de la mention remplacée.
+- [ ] Sur 1 000 questions générées, le passage affiché est **identique** au verset (`questionProblems` ne renvoie rien).
 - [ ] 50 questions relues sans contresens.
 
 **Tests de validation**
-- `test/patterns/vf_test.dart` : un diff caractère par caractère limité à la zone de la mention ; aucun verset sensible ; élision correcte (« d'André » et non « de André ») ; proportion de vrai comprise entre 45 et 55 % sur 1 000 tirages.
+- `test/patterns/vf_test.dart` : le passage est le texte exact du verset ; aucun verset sensible ; l'entité d'une affirmation fausse n'est pas homonyme de la bonne ; proportion de vrai comprise entre 45 et 55 % sur 1 000 tirages.
 
 **Références** : table des patrons
 
@@ -1976,7 +1975,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Dépend de** : LUM-061, LUM-040 (structure de la réponse attendue d'une `Question`) · **Bloque** : LUM-064, LUM-065, LUM-094, LUM-098
 **Pourquoi P0** : l'écran de retour en dépend directement.
 **Travail à faire** :
-1. Évaluer chaque trou séparément. Statut : tous justes = accepté, au moins un juste mais pas tous = partiel, aucun juste = refusé.
+1. Évaluer chaque trou séparément. Statut : tous justes = juste, sinon faux (D24) ; le résultat garde le détail par trou.
 2. Dans un trou de plusieurs mots, l'ordre est ignoré en sévérité souple et exigé en sévérité normale ou stricte.
 3. **Garde-fous** : une négation ajoutée ou absente donne un refus ; un nom propre en trop, différent de celui attendu, donne aussi un refus.
 4. `ValidationResult` contient le statut, la réponse attendue (forme affichée), les mots manquants, les mots superflus qui changent le sens, et la référence du verset.
@@ -1986,7 +1985,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 - [ ] Les garde-fous refusent toujours, quelle que soit la sévérité.
 
 **Tests de validation**
-- `test/validateur/validation_test.dart` : 2 trous dont 1 juste donnent « partiel » ; « il ne mourut point » contre « il mourut » donne un refus ; un ordre inversé est accepté en souple et refusé en strict.
+- `test/validateur/validation_test.dart` : 2 trous dont 1 juste donnent « faux », avec le trou juste signalé ; « il ne mourut point » contre « il mourut » donne un refus ; un ordre inversé est accepté en souple et refusé en strict.
 
 **Références** : VAL-05 à 07
 
@@ -2015,7 +2014,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 2. Pour chaque question :
    - **TROU_LIBRE** : le validateur **accepte** la réponse attendue, ainsi que chaque variante du lexique ;
    - **TROU_CHOIX, CHAPITRE, EPISODE, QUI, VF, ORDRE** : la bonne réponse est acceptée, et **chaque distracteur est refusé**.
-3. Pour chaque statut obtenu (accepté, partiel, refusé), envoyer l'événement à la progression, puis vérifier que le moteur d'encouragement renvoie un message non vide, dont toutes les variables sont remplies (aucune accolade `{…}` ne reste).
+3. Pour chaque statut obtenu (juste, faux), envoyer l'événement à la progression, puis vérifier que le moteur d'encouragement renvoie un message non vide, dont toutes les variables sont remplies (aucune accolade `{…}` ne reste).
 4. Vérifier que toutes les questions d'une série portent la même version du corpus que le manifeste.
 5. Vérifier la règle des 2 questions à compléter par série.
 6. Ajouter un cas écrit à la main pour **Jean 3:16** : un trou sur « Fils » ; « fils », « Fils » et « fls » (une faute) sont acceptés selon la sévérité ; « Esprit » est refusé.
@@ -2079,7 +2078,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Dépend de** : LUM-071, LUM-008 (niveaux et lignes de grille lus dans le corpus) · **Bloque** : LUM-074, LUM-094, LUM-096
 **Pourquoi P0** : sans ces règles, il n'y a ni déverrouillage ni sentiment de progression.
 **Travail à faire** : appliquer les règles de la section 4.5.
-1. **Score d'une série** : 1 par réponse acceptée, 0,5 par réponse partielle, 0 par réponse refusée, divisé par le nombre de questions.
+1. **Score d'une série** : 1 par réponse juste, 0 par réponse fausse, divisé par le nombre de questions (D24).
 2. **Seuil de validation** selon la ligne de grille : 60 %, 70 % ou 75 %.
 3. **Ouverture** : le niveau 1 est ouvert d'office. Le niveau N+1 s'ouvre après 2 séries validées au niveau N, ou quand le niveau N est épuisé.
 4. **Niveau épuisé** : le générateur renvoie `NiveauEpuise`, ou bien le nombre de versets non vus du budget est inférieur au minimum.
@@ -2102,9 +2101,9 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **À faire tôt** : avec LUM-014, c'est l'un des deux tickets de Dev B dont Dev A a besoin en J1 (pour LUM-051).
 **Pourquoi P0** : c'est la réponse au principal défaut du premier projet (on ne revoyait jamais ses erreurs).
 **Travail à faire** :
-1. Une réponse **refusée ou partielle en découverte** fait entrer le verset en boîte 1, avec une échéance à `occurredAt` + 1 jour.
+1. Une réponse **fausse en découverte** fait entrer le verset en boîte 1, avec une échéance à `occurredAt` + 1 jour.
 2. En révision, une réponse acceptée fait passer à la boîte suivante, avec les intervalles 1, 3, 7, 14 et 30 jours. Le verset sort de la file après une réponse acceptée en boîte 5.
-3. En révision, une réponse refusée ou partielle renvoie en boîte 1.
+3. En révision, une réponse fausse renvoie en boîte 1.
 4. `dus(livre, maintenant)` liste les versets arrivés à échéance. Une série de révision est proposée quand il y en a au moins 5.
 5. La révision ne modifie ni le pourcentage ni l'ouverture des niveaux.
 6. Les échéances sont calculées à partir de `occurredAt`, jamais de l'heure actuelle au moment du calcul : si l'utilisateur change l'heure de son appareil, rien n'est bloqué.
@@ -2216,7 +2215,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Relecteurs · L, découpé par familles d'événements · Priorité P1 · J2** · `contenu`
 **Dépend de** : LUM-080, LUM-081, LUM-014 (formes des livres) · **Bloque** : LUM-085
 **Pourquoi P1** : contenu indispensable au lancement, mais une petite banque provisoire suffit pour J1.
-**Travail à faire** : rédiger au moins 15 messages pour chacun des événements fréquents (question réussie, partielle, ratée, série validée, série non validée) ; au moins 5 par palier de couverture ; au moins 5 pour le niveau ouvert, le niveau terminé, la révision terminée et le retour après une absence.
+**Travail à faire** : rédiger au moins 15 messages pour chacun des événements fréquents (question réussie, ratée, série validée, série non validée) ; au moins 5 par palier de couverture ; au moins 5 pour le niveau ouvert, le niveau terminé, la révision terminée et le retour après une absence.
 
 **Critères d'acceptation**
 - [ ] Les volumes sont atteints.

@@ -10,6 +10,28 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-040, contrat du domaine
+
+Elie224 a confié LUM-040 à Djo145. Les choix sont dans la fiche **D24**, à valider par Elie224 dans la PR.
+
+**Fait (branche `lum-040-domaine`, partie de `lum-016-corpus`)**
+- `packages/domain/lib/model/` : tous les modèles de la section 8, immuables, avec `==`, `copyWith` et JSON (`freezed` et `json_serializable`, clés en `snake_case`, dates en UTC). Code généré committé ; pour le régénérer : `fvm dart run build_runner build` dans `packages/domain` (sous Windows, ajouter `< /dev/null` dans Git Bash, sinon la commande attend).
+- `question_checks.dart` : `questionProblems()`, le garde-fou de vérité. Le passage reconstitué avec la bonne réponse doit redonner **exactement** le verset ; une seule bonne réponse ; mode cohérent avec le patron.
+- `questionFingerprint()` : empreinte GEN-03, indépendante des mauvais choix.
+- `lib/ports/` : `CorpusRepository`, `SeriesGenerator`, `AnswerValidator`, `ProgressTracker`, `EncouragementEngine` (noms anglais, D24).
+- `lib/testing/` : `InMemoryCorpus.markSample()` (Marc 1.1–3 et 4.35–41, texte copié par le lecteur USFM) et `FakeSeriesGenerator` (une question par patron, chacune sur un verset différent). À importer avec `package:domain/testing/testing.dart`.
+- `lib/config/parametres.dart` et `docs/parametres.md` : tous les paramètres de la section 15.
+- `.github/CODEOWNERS` : les deux développeurs sur `lib/model/` et `lib/ports/`.
+- Documents mis à jour pour D24 (réponse juste ou fausse, VF sur une affirmation à propos du verset exact) : feuille de route (VAL-05, PROG-06, PROG-09, ENC-01, patron VF) et tickets (sections 4.4 à 4.6, LUM-040, 049, 063, 065, 072, 073, 084).
+
+**Pour Elie224**
+- Valider D24, en particulier le **nouveau VF** (LUM-049) : le verset n'est plus jamais modifié.
+- `CorpusRepository` reste à compléter si LUM-041 a besoin d'autres requêtes.
+
+**Suite pour Djo145** : LUM-008 (mini-corpus), puis LUM-070 et LUM-081.
+
+---
+
 ## 5 décembre 2026 — Elie224 (Dev A) : revue de LUM-023 à LUM-016
 
 **Corrigé (branche `lum-016-corpus`)**
