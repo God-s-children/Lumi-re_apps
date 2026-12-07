@@ -1187,7 +1187,9 @@ mixin _$MaskableWord {
 /// Position du premier caractère du mot dans `Verse.text`.
  int get start;/// Position du dernier caractère, incluse : le mot est
 /// `text.substring(start, end + 1)`.
- int get end; MaskableCategory get category;/// Intérêt du mot pour une question, de 0 à 1.
+ int get end; MaskableCategory get category;/// Intérêt du mot pour une question : plus il est élevé, plus le mot
+/// est intéressant à masquer (LUM-024, arrondi au centième, de 0 à 3
+/// environ).
  double get score;
 /// Create a copy of MaskableWord
 /// with the given fields replaced by the non-null parameter values.
@@ -1399,7 +1401,9 @@ class _MaskableWord implements MaskableWord {
 /// `text.substring(start, end + 1)`.
 @override final  int end;
 @override final  MaskableCategory category;
-/// Intérêt du mot pour une question, de 0 à 1.
+/// Intérêt du mot pour une question : plus il est élevé, plus le mot
+/// est intéressant à masquer (LUM-024, arrondi au centième, de 0 à 3
+/// environ).
 @override final  double score;
 
 /// Create a copy of MaskableWord
