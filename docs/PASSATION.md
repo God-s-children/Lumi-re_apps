@@ -10,6 +10,15 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-061, distance et seuils
+
+**Fait (branche `lum-061-distance`, partie de `lum-060-saisie`)**
+- `packages/domain/lib/validator/distance.dart` : `typoDistance()` (Damerau-Levenshtein, variante « alignement de chaînes optimal », sur les caractères Unicode), `typoTolerance(sévérité, mot attendu)` et `isWithinTolerance()`.
+- `parametres.dart` et `docs/parametres.md` : `typoToleranceBySeverity` (souple 0/1/2, normal 0/1/1, strict 0/0/1 pour ≤ 4, 5 à 8, ≥ 9 lettres), `shortWordMaxLength`, `mediumWordMaxLength`, `properNameMaxTypos` (1, pour LUM-062).
+- Tests : `distance_test.dart` (moise/mosie = 1, abraham/abram = 2, symétrie et bornes sur 1 000 paires), `seuils_test.dart` (chaque cellule, à chaque bord).
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-060, normalisation de la saisie
 
 **Fait (branche `lum-060-saisie`, partie de `lum-083-selection`)**
