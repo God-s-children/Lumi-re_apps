@@ -1,0 +1,10 @@
+# Génération du code JSON et des classes immuables (LUM-040).
+# Clés JSON en snake_case, comme les fichiers de data/ et corpus.sqlite.
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          field_rename: snake
+          explicit_to_json: true
+          checked: false
