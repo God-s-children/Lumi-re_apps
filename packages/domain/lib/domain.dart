@@ -13,6 +13,8 @@ export 'encouragements/render.dart';
 export 'journal/event_id.dart';
 export 'journal/event_store.dart';
 export 'model/model.dart';
+export 'progress/projection.dart';
+export 'progress/user_state.dart';
 export 'ports/ports.dart';
 export 'text/normaliser.dart';
 
