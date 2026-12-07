@@ -51,7 +51,7 @@ JournalEvent _$JournalEventFromJson(
 /// @nodoc
 mixin _$JournalEvent {
 
- String get eventId; String get profileId; String get deviceId; DateTime get occurredAt;
+ String get eventId; String get profileId; String get deviceId;@UtcDateTimeConverter() DateTime get occurredAt;
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -89,7 +89,7 @@ abstract mixin class $JournalEventCopyWith<$Res>  {
   factory $JournalEventCopyWith(JournalEvent value, $Res Function(JournalEvent) _then) = _$JournalEventCopyWithImpl;
 @useResult
 $Res call({
- String eventId, String profileId, String deviceId, DateTime occurredAt
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt
 });
 
 
@@ -206,7 +206,7 @@ return bookReset(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String bookId,  int threshold)?  milestone,TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String bookId)?  bookReset,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId,  int threshold)?  milestone,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId)?  bookReset,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case AnswerEvent() when answer != null:
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent() when series != null:
@@ -231,7 +231,7 @@ return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)  answer,required TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)  series,required TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String bookId,  int threshold)  milestone,required TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)  encouragementShown,required TResult Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String bookId)  bookReset,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)  answer,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)  series,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId,  int threshold)  milestone,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)  encouragementShown,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId)  bookReset,}) {final _that = this;
 switch (_that) {
 case AnswerEvent():
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent():
@@ -252,7 +252,7 @@ return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult? Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult? Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String bookId,  int threshold)?  milestone,TResult? Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult? Function( String eventId,  String profileId,  String deviceId,  DateTime occurredAt,  String bookId)?  bookReset,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId,  int threshold)?  milestone,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId)?  bookReset,}) {final _that = this;
 switch (_that) {
 case AnswerEvent() when answer != null:
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent() when series != null:
@@ -271,13 +271,13 @@ return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_
 @JsonSerializable()
 
 class AnswerEvent implements JournalEvent {
-  const AnswerEvent({required this.eventId, required this.profileId, required this.deviceId, required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.seriesId, required this.seriesKind, required this.bookId, required this.level, required this.fingerprint, required this.patternId, required  List<String> supportVerseIds, required this.status,  String? $type}): assert(occurredAt.isUtc, 'occurredAt doit être en UTC'),_supportVerseIds = supportVerseIds,$type = $type ?? 'answer';
+  const AnswerEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.seriesId, required this.seriesKind, required this.bookId, required this.level, required this.fingerprint, required this.patternId, required  List<String> supportVerseIds, required this.status,  String? $type}): _supportVerseIds = supportVerseIds,$type = $type ?? 'answer';
   factory AnswerEvent.fromJson(Map<String, dynamic> json) => _$AnswerEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
-@override final  DateTime occurredAt;
+@override@UtcDateTimeConverter() final  DateTime occurredAt;
  final  String corpusVersion;
  final  String generatorVersion;
  final  String seriesId;
@@ -334,7 +334,7 @@ abstract mixin class $AnswerEventCopyWith<$Res> implements $JournalEventCopyWith
   factory $AnswerEventCopyWith(AnswerEvent value, $Res Function(AnswerEvent) _then) = _$AnswerEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId, DateTime occurredAt, String corpusVersion, String generatorVersion, String seriesId, SeriesKind seriesKind, String bookId, int level, String fingerprint, PatternId patternId, List<String> supportVerseIds, AnswerStatus status
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion, String seriesId, SeriesKind seriesKind, String bookId, int level, String fingerprint, PatternId patternId, List<String> supportVerseIds, AnswerStatus status
 });
 
 
@@ -378,13 +378,13 @@ as AnswerStatus,
 @JsonSerializable()
 
 class SeriesEvent implements JournalEvent {
-  const SeriesEvent({required this.eventId, required this.profileId, required this.deviceId, required this.occurredAt, required this.seriesId, required this.seriesEventType, required this.bookId, required this.level, required this.seriesKind, required this.seriesIndex, this.seed,  String? $type}): assert(occurredAt.isUtc, 'occurredAt doit être en UTC'),$type = $type ?? 'series';
+  const SeriesEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.seriesId, required this.seriesEventType, required this.bookId, required this.level, required this.seriesKind, required this.seriesIndex, this.seed,  String? $type}): $type = $type ?? 'series';
   factory SeriesEvent.fromJson(Map<String, dynamic> json) => _$SeriesEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
-@override final  DateTime occurredAt;
+@override@UtcDateTimeConverter() final  DateTime occurredAt;
  final  String seriesId;
  final  SeriesEventType seriesEventType;
  final  String bookId;
@@ -433,7 +433,7 @@ abstract mixin class $SeriesEventCopyWith<$Res> implements $JournalEventCopyWith
   factory $SeriesEventCopyWith(SeriesEvent value, $Res Function(SeriesEvent) _then) = _$SeriesEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId, DateTime occurredAt, String seriesId, SeriesEventType seriesEventType, String bookId, int level, SeriesKind seriesKind, int seriesIndex, int? seed
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String seriesId, SeriesEventType seriesEventType, String bookId, int level, SeriesKind seriesKind, int seriesIndex, int? seed
 });
 
 
@@ -474,13 +474,13 @@ as int?,
 @JsonSerializable()
 
 class MilestoneEvent implements JournalEvent {
-  const MilestoneEvent({required this.eventId, required this.profileId, required this.deviceId, required this.occurredAt, required this.bookId, required this.threshold,  String? $type}): assert(occurredAt.isUtc, 'occurredAt doit être en UTC'),$type = $type ?? 'milestone';
+  const MilestoneEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.bookId, required this.threshold,  String? $type}): $type = $type ?? 'milestone';
   factory MilestoneEvent.fromJson(Map<String, dynamic> json) => _$MilestoneEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
-@override final  DateTime occurredAt;
+@override@UtcDateTimeConverter() final  DateTime occurredAt;
  final  String bookId;
 /// Le seuil, en pourcentage : 10, 25, 50, 75 ou 100.
  final  int threshold;
@@ -524,7 +524,7 @@ abstract mixin class $MilestoneEventCopyWith<$Res> implements $JournalEventCopyW
   factory $MilestoneEventCopyWith(MilestoneEvent value, $Res Function(MilestoneEvent) _then) = _$MilestoneEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId, DateTime occurredAt, String bookId, int threshold
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String bookId, int threshold
 });
 
 
@@ -560,13 +560,13 @@ as int,
 @JsonSerializable()
 
 class EncouragementShownEvent implements JournalEvent {
-  const EncouragementShownEvent({required this.eventId, required this.profileId, required this.deviceId, required this.occurredAt, required this.messageId, required this.trigger,  String? $type}): assert(occurredAt.isUtc, 'occurredAt doit être en UTC'),$type = $type ?? 'encouragement_shown';
+  const EncouragementShownEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.messageId, required this.trigger,  String? $type}): $type = $type ?? 'encouragement_shown';
   factory EncouragementShownEvent.fromJson(Map<String, dynamic> json) => _$EncouragementShownEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
-@override final  DateTime occurredAt;
+@override@UtcDateTimeConverter() final  DateTime occurredAt;
  final  String messageId;
  final  EncouragementTrigger trigger;
 
@@ -609,7 +609,7 @@ abstract mixin class $EncouragementShownEventCopyWith<$Res> implements $JournalE
   factory $EncouragementShownEventCopyWith(EncouragementShownEvent value, $Res Function(EncouragementShownEvent) _then) = _$EncouragementShownEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId, DateTime occurredAt, String messageId, EncouragementTrigger trigger
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String messageId, EncouragementTrigger trigger
 });
 
 
@@ -645,13 +645,13 @@ as EncouragementTrigger,
 @JsonSerializable()
 
 class BookResetEvent implements JournalEvent {
-  const BookResetEvent({required this.eventId, required this.profileId, required this.deviceId, required this.occurredAt, required this.bookId,  String? $type}): assert(occurredAt.isUtc, 'occurredAt doit être en UTC'),$type = $type ?? 'book_reset';
+  const BookResetEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.bookId,  String? $type}): $type = $type ?? 'book_reset';
   factory BookResetEvent.fromJson(Map<String, dynamic> json) => _$BookResetEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
-@override final  DateTime occurredAt;
+@override@UtcDateTimeConverter() final  DateTime occurredAt;
  final  String bookId;
 
 @JsonKey(name: 'type')
@@ -693,7 +693,7 @@ abstract mixin class $BookResetEventCopyWith<$Res> implements $JournalEventCopyW
   factory $BookResetEventCopyWith(BookResetEvent value, $Res Function(BookResetEvent) _then) = _$BookResetEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId, DateTime occurredAt, String bookId
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String bookId
 });
 
 

@@ -10,18 +10,21 @@ _SeenVerse _$SeenVerseFromJson(Map<String, dynamic> json) => _SeenVerse(
   profileId: json['profile_id'] as String,
   bookId: json['book_id'] as String,
   verseId: json['verse_id'] as String,
-  firstSeenAt: DateTime.parse(json['first_seen_at'] as String),
+  firstSeenAt: const UtcDateTimeConverter().fromJson(
+    json['first_seen_at'] as String,
+  ),
   firstSeenLevel: (json['first_seen_level'] as num).toInt(),
 );
 
-Map<String, dynamic> _$SeenVerseToJson(_SeenVerse instance) =>
-    <String, dynamic>{
-      'profile_id': instance.profileId,
-      'book_id': instance.bookId,
-      'verse_id': instance.verseId,
-      'first_seen_at': instance.firstSeenAt.toIso8601String(),
-      'first_seen_level': instance.firstSeenLevel,
-    };
+Map<String, dynamic> _$SeenVerseToJson(
+  _SeenVerse instance,
+) => <String, dynamic>{
+  'profile_id': instance.profileId,
+  'book_id': instance.bookId,
+  'verse_id': instance.verseId,
+  'first_seen_at': const UtcDateTimeConverter().toJson(instance.firstSeenAt),
+  'first_seen_level': instance.firstSeenLevel,
+};
 
 _BookFacts _$BookFactsFromJson(Map<String, dynamic> json) => _BookFacts(
   bookId: json['book_id'] as String,
@@ -99,7 +102,7 @@ _RevisionItem _$RevisionItemFromJson(Map<String, dynamic> json) =>
       verseId: json['verse_id'] as String,
       bookId: json['book_id'] as String,
       box: (json['box'] as num).toInt(),
-      dueAt: DateTime.parse(json['due_at'] as String),
+      dueAt: const UtcDateTimeConverter().fromJson(json['due_at'] as String),
       lastPatternId: $enumDecode(_$PatternIdEnumMap, json['last_pattern_id']),
       lastFingerprint: json['last_fingerprint'] as String,
     );
@@ -109,7 +112,7 @@ Map<String, dynamic> _$RevisionItemToJson(_RevisionItem instance) =>
       'verse_id': instance.verseId,
       'book_id': instance.bookId,
       'box': instance.box,
-      'due_at': instance.dueAt.toIso8601String(),
+      'due_at': const UtcDateTimeConverter().toJson(instance.dueAt),
       'last_pattern_id': _$PatternIdEnumMap[instance.lastPatternId]!,
       'last_fingerprint': instance.lastFingerprint,
     };

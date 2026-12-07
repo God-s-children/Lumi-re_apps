@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SeenVerse {
 
- String get profileId; String get bookId; String get verseId; DateTime get firstSeenAt;/// Niveau de la première question, à titre d'information.
+ String get profileId; String get bookId; String get verseId;@UtcDateTimeConverter() DateTime get firstSeenAt;/// Niveau de la première question, à titre d'information.
  int get firstSeenLevel;
 /// Create a copy of SeenVerse
 /// with the given fields replaced by the non-null parameter values.
@@ -55,7 +55,7 @@ abstract mixin class $SeenVerseCopyWith<$Res>  {
   factory $SeenVerseCopyWith(SeenVerse value, $Res Function(SeenVerse) _then) = _$SeenVerseCopyWithImpl;
 @useResult
 $Res call({
- String profileId, String bookId, String verseId, DateTime firstSeenAt, int firstSeenLevel
+ String profileId, String bookId, String verseId,@UtcDateTimeConverter() DateTime firstSeenAt, int firstSeenLevel
 });
 
 
@@ -164,7 +164,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String profileId,  String bookId,  String verseId,  DateTime firstSeenAt,  int firstSeenLevel)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String profileId,  String bookId,  String verseId, @UtcDateTimeConverter()  DateTime firstSeenAt,  int firstSeenLevel)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SeenVerse() when $default != null:
 return $default(_that.profileId,_that.bookId,_that.verseId,_that.firstSeenAt,_that.firstSeenLevel);case _:
@@ -185,7 +185,7 @@ return $default(_that.profileId,_that.bookId,_that.verseId,_that.firstSeenAt,_th
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String profileId,  String bookId,  String verseId,  DateTime firstSeenAt,  int firstSeenLevel)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String profileId,  String bookId,  String verseId, @UtcDateTimeConverter()  DateTime firstSeenAt,  int firstSeenLevel)  $default,) {final _that = this;
 switch (_that) {
 case _SeenVerse():
 return $default(_that.profileId,_that.bookId,_that.verseId,_that.firstSeenAt,_that.firstSeenLevel);case _:
@@ -205,7 +205,7 @@ return $default(_that.profileId,_that.bookId,_that.verseId,_that.firstSeenAt,_th
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String profileId,  String bookId,  String verseId,  DateTime firstSeenAt,  int firstSeenLevel)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String profileId,  String bookId,  String verseId, @UtcDateTimeConverter()  DateTime firstSeenAt,  int firstSeenLevel)?  $default,) {final _that = this;
 switch (_that) {
 case _SeenVerse() when $default != null:
 return $default(_that.profileId,_that.bookId,_that.verseId,_that.firstSeenAt,_that.firstSeenLevel);case _:
@@ -220,13 +220,13 @@ return $default(_that.profileId,_that.bookId,_that.verseId,_that.firstSeenAt,_th
 @JsonSerializable()
 
 class _SeenVerse implements SeenVerse {
-  const _SeenVerse({required this.profileId, required this.bookId, required this.verseId, required this.firstSeenAt, required this.firstSeenLevel});
+  const _SeenVerse({required this.profileId, required this.bookId, required this.verseId, @UtcDateTimeConverter() required this.firstSeenAt, required this.firstSeenLevel});
   factory _SeenVerse.fromJson(Map<String, dynamic> json) => _$SeenVerseFromJson(json);
 
 @override final  String profileId;
 @override final  String bookId;
 @override final  String verseId;
-@override final  DateTime firstSeenAt;
+@override@UtcDateTimeConverter() final  DateTime firstSeenAt;
 /// Niveau de la première question, à titre d'information.
 @override final  int firstSeenLevel;
 
@@ -265,7 +265,7 @@ abstract mixin class _$SeenVerseCopyWith<$Res> implements $SeenVerseCopyWith<$Re
   factory _$SeenVerseCopyWith(_SeenVerse value, $Res Function(_SeenVerse) _then) = __$SeenVerseCopyWithImpl;
 @override @useResult
 $Res call({
- String profileId, String bookId, String verseId, DateTime firstSeenAt, int firstSeenLevel
+ String profileId, String bookId, String verseId,@UtcDateTimeConverter() DateTime firstSeenAt, int firstSeenLevel
 });
 
 
@@ -915,7 +915,7 @@ mixin _$RevisionItem {
 
  String get verseId; String get bookId;/// Boîte de Leitner, de 1 à 5.
  int get box;/// Date à partir de laquelle le verset revient (UTC).
- DateTime get dueAt;/// Dernier patron utilisé sur ce verset : la révision en prend un autre
+@UtcDateTimeConverter() DateTime get dueAt;/// Dernier patron utilisé sur ce verset : la révision en prend un autre
 /// si possible (GEN-09).
  PatternId get lastPatternId; String get lastFingerprint;
 /// Create a copy of RevisionItem
@@ -955,7 +955,7 @@ abstract mixin class $RevisionItemCopyWith<$Res>  {
   factory $RevisionItemCopyWith(RevisionItem value, $Res Function(RevisionItem) _then) = _$RevisionItemCopyWithImpl;
 @useResult
 $Res call({
- String verseId, String bookId, int box, DateTime dueAt, PatternId lastPatternId, String lastFingerprint
+ String verseId, String bookId, int box,@UtcDateTimeConverter() DateTime dueAt, PatternId lastPatternId, String lastFingerprint
 });
 
 
@@ -1065,7 +1065,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String verseId,  String bookId,  int box,  DateTime dueAt,  PatternId lastPatternId,  String lastFingerprint)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String verseId,  String bookId,  int box, @UtcDateTimeConverter()  DateTime dueAt,  PatternId lastPatternId,  String lastFingerprint)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _RevisionItem() when $default != null:
 return $default(_that.verseId,_that.bookId,_that.box,_that.dueAt,_that.lastPatternId,_that.lastFingerprint);case _:
@@ -1086,7 +1086,7 @@ return $default(_that.verseId,_that.bookId,_that.box,_that.dueAt,_that.lastPatte
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String verseId,  String bookId,  int box,  DateTime dueAt,  PatternId lastPatternId,  String lastFingerprint)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String verseId,  String bookId,  int box, @UtcDateTimeConverter()  DateTime dueAt,  PatternId lastPatternId,  String lastFingerprint)  $default,) {final _that = this;
 switch (_that) {
 case _RevisionItem():
 return $default(_that.verseId,_that.bookId,_that.box,_that.dueAt,_that.lastPatternId,_that.lastFingerprint);case _:
@@ -1106,7 +1106,7 @@ return $default(_that.verseId,_that.bookId,_that.box,_that.dueAt,_that.lastPatte
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String verseId,  String bookId,  int box,  DateTime dueAt,  PatternId lastPatternId,  String lastFingerprint)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String verseId,  String bookId,  int box, @UtcDateTimeConverter()  DateTime dueAt,  PatternId lastPatternId,  String lastFingerprint)?  $default,) {final _that = this;
 switch (_that) {
 case _RevisionItem() when $default != null:
 return $default(_that.verseId,_that.bookId,_that.box,_that.dueAt,_that.lastPatternId,_that.lastFingerprint);case _:
@@ -1121,7 +1121,7 @@ return $default(_that.verseId,_that.bookId,_that.box,_that.dueAt,_that.lastPatte
 @JsonSerializable()
 
 class _RevisionItem implements RevisionItem {
-  const _RevisionItem({required this.verseId, required this.bookId, required this.box, required this.dueAt, required this.lastPatternId, required this.lastFingerprint});
+  const _RevisionItem({required this.verseId, required this.bookId, required this.box, @UtcDateTimeConverter() required this.dueAt, required this.lastPatternId, required this.lastFingerprint});
   factory _RevisionItem.fromJson(Map<String, dynamic> json) => _$RevisionItemFromJson(json);
 
 @override final  String verseId;
@@ -1129,7 +1129,7 @@ class _RevisionItem implements RevisionItem {
 /// Boîte de Leitner, de 1 à 5.
 @override final  int box;
 /// Date à partir de laquelle le verset revient (UTC).
-@override final  DateTime dueAt;
+@override@UtcDateTimeConverter() final  DateTime dueAt;
 /// Dernier patron utilisé sur ce verset : la révision en prend un autre
 /// si possible (GEN-09).
 @override final  PatternId lastPatternId;
@@ -1170,7 +1170,7 @@ abstract mixin class _$RevisionItemCopyWith<$Res> implements $RevisionItemCopyWi
   factory _$RevisionItemCopyWith(_RevisionItem value, $Res Function(_RevisionItem) _then) = __$RevisionItemCopyWithImpl;
 @override @useResult
 $Res call({
- String verseId, String bookId, int box, DateTime dueAt, PatternId lastPatternId, String lastFingerprint
+ String verseId, String bookId, int box,@UtcDateTimeConverter() DateTime dueAt, PatternId lastPatternId, String lastFingerprint
 });
 
 

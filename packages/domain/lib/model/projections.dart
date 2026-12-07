@@ -5,6 +5,7 @@ library;
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 import 'question.dart';
+import 'utc_date_time.dart';
 
 part 'projections.freezed.dart';
 part 'projections.g.dart';
@@ -20,7 +21,7 @@ abstract class SeenVerse with _$SeenVerse {
     required String profileId,
     required String bookId,
     required String verseId,
-    required DateTime firstSeenAt,
+    @UtcDateTimeConverter() required DateTime firstSeenAt,
 
     /// Niveau de la première question, à titre d'information.
     required int firstSeenLevel,
@@ -91,7 +92,7 @@ abstract class RevisionItem with _$RevisionItem {
     required int box,
 
     /// Date à partir de laquelle le verset revient (UTC).
-    required DateTime dueAt,
+    @UtcDateTimeConverter() required DateTime dueAt,
 
     /// Dernier patron utilisé sur ce verset : la révision en prend un autre
     /// si possible (GEN-09).

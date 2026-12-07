@@ -2,7 +2,7 @@
 /// « Journal », décision D2). On n'y fait qu'ajouter des événements ; tout
 /// le reste se recalcule à partir de lui.
 ///
-/// Les dates sont toujours en UTC.
+/// Les dates sont toujours enregistrées en UTC ([UtcDateTimeConverter]).
 library;
 
 import 'package:freezed_annotation/freezed_annotation.dart';
@@ -10,6 +10,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 import 'answer.dart';
 import 'question.dart';
 import 'series.dart';
+import 'utc_date_time.dart';
 
 part 'journal.freezed.dart';
 part 'journal.g.dart';
@@ -38,12 +39,11 @@ enum EncouragementTrigger {
 @Freezed(unionKey: 'type', unionValueCase: FreezedUnionCase.snake)
 sealed class JournalEvent with _$JournalEvent {
   /// Une réponse à une question.
-  @Assert('occurredAt.isUtc', 'occurredAt doit être en UTC')
   const factory JournalEvent.answer({
     required String eventId,
     required String profileId,
     required String deviceId,
-    required DateTime occurredAt,
+    @UtcDateTimeConverter() required DateTime occurredAt,
     required String corpusVersion,
     required String generatorVersion,
     required String seriesId,
@@ -59,12 +59,11 @@ sealed class JournalEvent with _$JournalEvent {
   /// Début, fin ou abandon d'une série. Le livre, le niveau, le type et le
   /// rang sont répétés dans chaque événement, pour que les projections
   /// n'aient pas à les chercher.
-  @Assert('occurredAt.isUtc', 'occurredAt doit être en UTC')
   const factory JournalEvent.series({
     required String eventId,
     required String profileId,
     required String deviceId,
-    required DateTime occurredAt,
+    @UtcDateTimeConverter() required DateTime occurredAt,
     required String seriesId,
     required SeriesEventType seriesEventType,
     required String bookId,
@@ -77,12 +76,11 @@ sealed class JournalEvent with _$JournalEvent {
   }) = SeriesEvent;
 
   /// Un palier de couverture franchi (PROG-04).
-  @Assert('occurredAt.isUtc', 'occurredAt doit être en UTC')
   const factory JournalEvent.milestone({
     required String eventId,
     required String profileId,
     required String deviceId,
-    required DateTime occurredAt,
+    @UtcDateTimeConverter() required DateTime occurredAt,
     required String bookId,
 
     /// Le seuil, en pourcentage : 10, 25, 50, 75 ou 100.
@@ -90,23 +88,21 @@ sealed class JournalEvent with _$JournalEvent {
   }) = MilestoneEvent;
 
   /// Un encouragement affiché (ENC-05, pour ne pas le répéter).
-  @Assert('occurredAt.isUtc', 'occurredAt doit être en UTC')
   const factory JournalEvent.encouragementShown({
     required String eventId,
     required String profileId,
     required String deviceId,
-    required DateTime occurredAt,
+    @UtcDateTimeConverter() required DateTime occurredAt,
     required String messageId,
     required EncouragementTrigger trigger,
   }) = EncouragementShownEvent;
 
   /// Un livre remis à zéro (PROG-12).
-  @Assert('occurredAt.isUtc', 'occurredAt doit être en UTC')
   const factory JournalEvent.bookReset({
     required String eventId,
     required String profileId,
     required String deviceId,
-    required DateTime occurredAt,
+    @UtcDateTimeConverter() required DateTime occurredAt,
     required String bookId,
   }) = BookResetEvent;
 
