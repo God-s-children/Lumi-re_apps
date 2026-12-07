@@ -18,7 +18,8 @@ mixin _$BookState {
  String get bookId; List<JournalEvent> get events;/// Les versets vus, avec la date et le niveau de la première réponse.
  Map<String, SeenVerse> get seen;/// Les paliers déjà affichés (`MilestoneEvent`).
  Set<int> get shownMilestones;/// Les séries du livre, par identifiant (LUM-072).
- Map<String, SeriesRecord> get series;
+ Map<String, SeriesRecord> get series;/// La file de révision Leitner, par verset (LUM-073).
+ Map<String, RevisionItem> get revision;
 /// Create a copy of BookState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -30,20 +31,20 @@ $BookStateCopyWith<BookState> get copyWith => _$BookStateCopyWithImpl<BookState>
 @override
 bool operator ==(Object other) {
   final _this = this as BookState;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BookState&&(identical(other.bookId, _this.bookId) || other.bookId == _this.bookId)&&const DeepCollectionEquality().equals(other.events, _this.events)&&const DeepCollectionEquality().equals(other.seen, _this.seen)&&const DeepCollectionEquality().equals(other.shownMilestones, _this.shownMilestones)&&const DeepCollectionEquality().equals(other.series, _this.series));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BookState&&(identical(other.bookId, _this.bookId) || other.bookId == _this.bookId)&&const DeepCollectionEquality().equals(other.events, _this.events)&&const DeepCollectionEquality().equals(other.seen, _this.seen)&&const DeepCollectionEquality().equals(other.shownMilestones, _this.shownMilestones)&&const DeepCollectionEquality().equals(other.series, _this.series)&&const DeepCollectionEquality().equals(other.revision, _this.revision));
 }
 
 
 @override
 int get hashCode {
   final _this = this as BookState;
-  return Object.hash(runtimeType,_this.bookId,const DeepCollectionEquality().hash(_this.events),const DeepCollectionEquality().hash(_this.seen),const DeepCollectionEquality().hash(_this.shownMilestones),const DeepCollectionEquality().hash(_this.series));
+  return Object.hash(runtimeType,_this.bookId,const DeepCollectionEquality().hash(_this.events),const DeepCollectionEquality().hash(_this.seen),const DeepCollectionEquality().hash(_this.shownMilestones),const DeepCollectionEquality().hash(_this.series),const DeepCollectionEquality().hash(_this.revision));
 }
 
 @override
 String toString() {
   final _this = this as BookState;
-  return 'BookState(bookId: ${_this.bookId}, events: ${_this.events}, seen: ${_this.seen}, shownMilestones: ${_this.shownMilestones}, series: ${_this.series})';
+  return 'BookState(bookId: ${_this.bookId}, events: ${_this.events}, seen: ${_this.seen}, shownMilestones: ${_this.shownMilestones}, series: ${_this.series}, revision: ${_this.revision})';
 }
 
 
@@ -54,7 +55,7 @@ abstract mixin class $BookStateCopyWith<$Res>  {
   factory $BookStateCopyWith(BookState value, $Res Function(BookState) _then) = _$BookStateCopyWithImpl;
 @useResult
 $Res call({
- String bookId, List<JournalEvent> events, Map<String, SeenVerse> seen, Set<int> shownMilestones, Map<String, SeriesRecord> series
+ String bookId, List<JournalEvent> events, Map<String, SeenVerse> seen, Set<int> shownMilestones, Map<String, SeriesRecord> series, Map<String, RevisionItem> revision
 });
 
 
@@ -71,14 +72,15 @@ class _$BookStateCopyWithImpl<$Res>
 
 /// Create a copy of BookState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? bookId = null,Object? events = null,Object? seen = null,Object? shownMilestones = null,Object? series = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? bookId = null,Object? events = null,Object? seen = null,Object? shownMilestones = null,Object? series = null,Object? revision = null,}) {
   return _then(BookState(
 bookId: null == bookId ? _self.bookId : bookId // ignore: cast_nullable_to_non_nullable
 as String,events: null == events ? _self.events : events // ignore: cast_nullable_to_non_nullable
 as List<JournalEvent>,seen: null == seen ? _self.seen : seen // ignore: cast_nullable_to_non_nullable
 as Map<String, SeenVerse>,shownMilestones: null == shownMilestones ? _self.shownMilestones : shownMilestones // ignore: cast_nullable_to_non_nullable
 as Set<int>,series: null == series ? _self.series : series // ignore: cast_nullable_to_non_nullable
-as Map<String, SeriesRecord>,
+as Map<String, SeriesRecord>,revision: null == revision ? _self.revision : revision // ignore: cast_nullable_to_non_nullable
+as Map<String, RevisionItem>,
   ));
 }
 
@@ -163,10 +165,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String bookId,  List<JournalEvent> events,  Map<String, SeenVerse> seen,  Set<int> shownMilestones,  Map<String, SeriesRecord> series)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String bookId,  List<JournalEvent> events,  Map<String, SeenVerse> seen,  Set<int> shownMilestones,  Map<String, SeriesRecord> series,  Map<String, RevisionItem> revision)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _BookState() when $default != null:
-return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that.series);case _:
+return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that.series,_that.revision);case _:
   return orElse();
 
 }
@@ -184,10 +186,10 @@ return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String bookId,  List<JournalEvent> events,  Map<String, SeenVerse> seen,  Set<int> shownMilestones,  Map<String, SeriesRecord> series)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String bookId,  List<JournalEvent> events,  Map<String, SeenVerse> seen,  Set<int> shownMilestones,  Map<String, SeriesRecord> series,  Map<String, RevisionItem> revision)  $default,) {final _that = this;
 switch (_that) {
 case _BookState():
-return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that.series);case _:
+return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that.series,_that.revision);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -204,10 +206,10 @@ return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String bookId,  List<JournalEvent> events,  Map<String, SeenVerse> seen,  Set<int> shownMilestones,  Map<String, SeriesRecord> series)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String bookId,  List<JournalEvent> events,  Map<String, SeenVerse> seen,  Set<int> shownMilestones,  Map<String, SeriesRecord> series,  Map<String, RevisionItem> revision)?  $default,) {final _that = this;
 switch (_that) {
 case _BookState() when $default != null:
-return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that.series);case _:
+return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that.series,_that.revision);case _:
   return null;
 
 }
@@ -219,7 +221,7 @@ return $default(_that.bookId,_that.events,_that.seen,_that.shownMilestones,_that
 
 
 class _BookState extends BookState {
-  const _BookState({required this.bookId,  List<JournalEvent> events = const <JournalEvent>[],  Map<String, SeenVerse> seen = const <String, SeenVerse>{},  Set<int> shownMilestones = const <int>{},  Map<String, SeriesRecord> series = const <String, SeriesRecord>{}}): _events = events,_seen = seen,_shownMilestones = shownMilestones,_series = series,super._();
+  const _BookState({required this.bookId,  List<JournalEvent> events = const <JournalEvent>[],  Map<String, SeenVerse> seen = const <String, SeenVerse>{},  Set<int> shownMilestones = const <int>{},  Map<String, SeriesRecord> series = const <String, SeriesRecord>{},  Map<String, RevisionItem> revision = const <String, RevisionItem>{}}): _events = events,_seen = seen,_shownMilestones = shownMilestones,_series = series,_revision = revision,super._();
   
 
 @override final  String bookId;
@@ -257,6 +259,15 @@ class _BookState extends BookState {
   return EqualUnmodifiableMapView(_series);
 }
 
+/// La file de révision Leitner, par verset (LUM-073).
+ final  Map<String, RevisionItem> _revision;
+/// La file de révision Leitner, par verset (LUM-073).
+@override@JsonKey() Map<String, RevisionItem> get revision {
+  if (_revision is EqualUnmodifiableMapView) return _revision;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableMapView(_revision);
+}
+
 
 /// Create a copy of BookState
 /// with the given fields replaced by the non-null parameter values.
@@ -268,18 +279,18 @@ _$BookStateCopyWith<_BookState> get copyWith => __$BookStateCopyWithImpl<_BookSt
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BookState&&(identical(other.bookId, bookId) || other.bookId == bookId)&&const DeepCollectionEquality().equals(other.events, _events)&&const DeepCollectionEquality().equals(other.seen, _seen)&&const DeepCollectionEquality().equals(other.shownMilestones, _shownMilestones)&&const DeepCollectionEquality().equals(other.series, _series));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BookState&&(identical(other.bookId, bookId) || other.bookId == bookId)&&const DeepCollectionEquality().equals(other.events, _events)&&const DeepCollectionEquality().equals(other.seen, _seen)&&const DeepCollectionEquality().equals(other.shownMilestones, _shownMilestones)&&const DeepCollectionEquality().equals(other.series, _series)&&const DeepCollectionEquality().equals(other.revision, _revision));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,bookId,const DeepCollectionEquality().hash(_events),const DeepCollectionEquality().hash(_seen),const DeepCollectionEquality().hash(_shownMilestones),const DeepCollectionEquality().hash(_series));
+    return Object.hash(runtimeType,bookId,const DeepCollectionEquality().hash(_events),const DeepCollectionEquality().hash(_seen),const DeepCollectionEquality().hash(_shownMilestones),const DeepCollectionEquality().hash(_series),const DeepCollectionEquality().hash(_revision));
 }
 
 @override
 String toString() {
-    return 'BookState(bookId: $bookId, events: $events, seen: $seen, shownMilestones: $shownMilestones, series: $series)';
+    return 'BookState(bookId: $bookId, events: $events, seen: $seen, shownMilestones: $shownMilestones, series: $series, revision: $revision)';
 }
 
 
@@ -290,7 +301,7 @@ abstract mixin class _$BookStateCopyWith<$Res> implements $BookStateCopyWith<$Re
   factory _$BookStateCopyWith(_BookState value, $Res Function(_BookState) _then) = __$BookStateCopyWithImpl;
 @override @useResult
 $Res call({
- String bookId, List<JournalEvent> events, Map<String, SeenVerse> seen, Set<int> shownMilestones, Map<String, SeriesRecord> series
+ String bookId, List<JournalEvent> events, Map<String, SeenVerse> seen, Set<int> shownMilestones, Map<String, SeriesRecord> series, Map<String, RevisionItem> revision
 });
 
 
@@ -307,14 +318,15 @@ class __$BookStateCopyWithImpl<$Res>
 
 /// Create a copy of BookState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? bookId = null,Object? events = null,Object? seen = null,Object? shownMilestones = null,Object? series = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? bookId = null,Object? events = null,Object? seen = null,Object? shownMilestones = null,Object? series = null,Object? revision = null,}) {
   return _then(_BookState(
 bookId: null == bookId ? _self.bookId : bookId // ignore: cast_nullable_to_non_nullable
 as String,events: null == events ? _self._events : events // ignore: cast_nullable_to_non_nullable
 as List<JournalEvent>,seen: null == seen ? _self._seen : seen // ignore: cast_nullable_to_non_nullable
 as Map<String, SeenVerse>,shownMilestones: null == shownMilestones ? _self._shownMilestones : shownMilestones // ignore: cast_nullable_to_non_nullable
 as Set<int>,series: null == series ? _self._series : series // ignore: cast_nullable_to_non_nullable
-as Map<String, SeriesRecord>,
+as Map<String, SeriesRecord>,revision: null == revision ? _self._revision : revision // ignore: cast_nullable_to_non_nullable
+as Map<String, RevisionItem>,
   ));
 }
 
