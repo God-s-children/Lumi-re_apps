@@ -21,6 +21,8 @@ export 'progress/projection.dart';
 export 'progress/user_state.dart';
 export 'ports/ports.dart';
 export 'text/normaliser.dart';
+export 'validator/lexicons.dart';
+export 'validator/typed_input.dart';
 
 /// Version du paquet `domain`.
 const String domainVersion = '0.0.1';
