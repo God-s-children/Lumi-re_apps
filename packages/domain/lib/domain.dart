@@ -6,6 +6,7 @@
 library;
 
 export 'model/model.dart';
+export 'ports/ports.dart';
 export 'text/normaliser.dart';
 
 /// Version du paquet `domain`.

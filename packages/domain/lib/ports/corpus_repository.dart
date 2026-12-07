@@ -1,0 +1,57 @@
+import '../model/corpus.dart';
+import '../model/tier_b.dart';
+
+/// Lecture du corpus (`corpus.sqlite`, LUM-016), en lecture seule.
+///
+/// Implémentations : `InMemoryCorpus` (tests, LUM-040), puis SQLite sur
+/// Android et sur le Web (LUM-091, LUM-092). LUM-041 peut compléter cette
+/// interface ; toute modification est relue par les deux développeurs
+/// (CODEOWNERS).
+///
+/// Les listes sont renvoyées dans l'ordre canonique (livres, chapitres,
+/// versets). Un identifiant inconnu donne `null` ou une liste vide, jamais
+/// une exception.
+abstract interface class CorpusRepository {
+  /// Version du corpus et de l'allocation des niveaux.
+  Future<CorpusManifest> manifest();
+
+  Future<List<Category>> categories();
+
+  Future<List<Book>> books();
+
+  Future<Book?> book(String bookId);
+
+  Future<List<Chapter>> chapters(String bookId);
+
+  Future<Verse?> verse(String verseId);
+
+  /// Les versets demandés, dans l'ordre canonique ; les identifiants
+  /// inconnus sont ignorés.
+  Future<List<Verse>> verses(List<String> verseIds);
+
+  /// Les versets d'un chapitre.
+  Future<List<Verse>> chapterVerses(String bookId, int chapter);
+
+  Future<VerseAnnotation?> annotation(String verseId);
+
+  /// Les annotations des versets éligibles d'un niveau : son budget (D5).
+  Future<List<VerseAnnotation>> levelAnnotations(String bookId, int level);
+
+  /// Ligne de grille et taille de chaque niveau du livre.
+  Future<List<LevelAllocation>> levelAllocations(String bookId);
+
+  /// Le lexique des noms propres, pour le validateur (VAL-04).
+  Future<List<ProperName>> properNames();
+
+  // Palier B : listes vides pour un livre non annoté à la main.
+
+  Future<List<Entity>> entities(String bookId);
+
+  Future<List<Mention>> mentions(String bookId);
+
+  Future<List<SpeakerAnnotation>> speakers(String bookId);
+
+  Future<List<StoryEvent>> storyEvents(String bookId);
+
+  Future<List<Pericope>> pericopes(String bookId);
+}
