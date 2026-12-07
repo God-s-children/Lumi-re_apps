@@ -48,6 +48,8 @@ Les noms du code et des clés JSON sont en anglais ; la documentation et les tex
 | `FauxGenerateur`, `faux_generateur_test.dart` | `FakeSeriesGenerator`, `fake_series_generator_test.dart` |
 | `Event` (palier B) | `StoryEvent`, pour ne pas le confondre avec les événements du journal |
 
+Les clés des **fichiers de données nouveaux** sont aussi en anglais : la banque d'encouragements (`trigger`, `text`, `reviewed_by`, `reviewed_on`, `active`, conditions `score_min`, `milestone`…, LUM-081). Les variables des messages restent celles d'ENC-03 (`{livre.formeGenitive}`…), parce qu'elles font partie du texte rédigé et relu. Les fichiers existants (`data/livres.yaml`, `data/annotations/`) et les colonnes de `corpus.sqlite` ne changent pas.
+
 Le code déjà écrit en français (`corpus_tools`, `normaliser()`, les sept premiers paramètres de `parametres.dart`) **n'est pas renommé maintenant**, pour ne pas casser la chaîne de PR en cours. Un ticket de renommage pourra suivre sa fusion.
 
 ### 7. Interfaces

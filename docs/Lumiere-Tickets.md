@@ -678,7 +678,7 @@ Une « faute » se mesure avec la distance de Damerau-Levenshtein (lettre en tro
 #### b) Comment le message est choisi (algorithme)
 
 1. **Contexte.** L'événement arrive avec son contexte : type, score en pourcentage, niveau, catégorie du livre, palier franchi, nombre de jours d'absence, nombre de révisions dues.
-2. **Filtrage.** On garde les messages **actifs** de la banque dont l'événement correspond et dont toutes les conditions sont vraies. Par exemple, `score_min: 0.9` réserve un message aux séries presque parfaites, et `categorie: Évangiles` un autre aux Évangiles.
+2. **Filtrage.** On garde les messages **actifs** de la banque dont l'événement correspond et dont toutes les conditions sont vraies. Par exemple, `score_min: 0.9` réserve un message aux séries presque parfaites, et `category: Évangiles` un autre aux Évangiles (clés en anglais, D24).
 3. **Non-répétition.** On retire les **5 derniers** messages affichés pour ce type d'événement, lus dans le journal (`EncouragementShownEvent`).
 4. **Repli.** S'il ne reste rien, on prend le **message générique** de cet événement. Il en existe toujours un.
 5. **Choix.** On calcule `index = hash(eventId) mod nombre_de_messages`. Le choix est déterministe : il est donc testable, et la même situation donne le même message.
@@ -690,13 +690,13 @@ Une « faute » se mesure avec la distance de Damerau-Levenshtein (lettre en tro
 Pour éviter les répétitions sans rédiger des centaines de phrases, un message peut être assemblé à partir de **fragments**. Exemple (`data/encouragements/grammaires.yaml`) :
 
 ```yaml
-- id: serie_validee_g1
-  evenement: serie_validee
+- id: series_passed_g1
+  trigger: series_passed
   conditions: { score_min: 0.7 }
-  emplacements:
-    ouverture:  ["Bravo !", "Très bien !", "Belle série !"]
-    constat:    ["Vous avez obtenu {score}/{total}.", "{score} bonnes réponses sur {total}."]
-    invitation: ["Prêt pour la suite ?", "Continuez sur cette lancée."]
+  slots:
+    opening:     ["Bravo !", "Très bien !", "Belle série !"]
+    observation: ["Vous avez obtenu {score}/{total}.", "{score} bonnes réponses sur {total}."]
+    invitation:  ["Prêt pour la suite ?", "Continuez sur cette lancée."]
 ```
 
 Cette grammaire produit 3 × 2 × 2 = **12 phrases possibles**, par exemple « Belle série ! {score} bonnes réponses sur {total}. Prêt pour la suite ? ». Au build, **les 12 sont générées et comparées à la liste relue** (`expansions_relues.txt`). S'il en manque une, la construction échoue (LUM-082). On a donc à la fois la variété et la garantie qu'aucune phrase non relue ne peut s'afficher. Une grammaire est limitée à 200 combinaisons, pour que la relecture reste faisable.
@@ -704,16 +704,16 @@ Cette grammaire produit 3 × 2 × 2 = **12 phrases possibles**, par exemple « B
 #### d) Exemple de message simple dans la banque
 
 ```yaml
-- id: palier_50_01
-  evenement: palier
-  conditions: { palier: 50 }
-  texte: "La moitié {livre.formeGenitive} est derrière vous : vous avez étudié {pourcentage} % du livre."
-  relu_par: "Prénom Nom"
-  relu_le: "2027-01-15"
-  actif: true
+- id: coverage_milestone_50_01
+  trigger: coverage_milestone
+  conditions: { milestone: 50 }
+  text: "La moitié {livre.formeGenitive} est derrière vous : vous avez étudié {pourcentage} % du livre."
+  reviewed_by: "Prénom Nom"
+  reviewed_on: "2027-01-15"
+  active: true
 ```
 
-Pour la Genèse, ce message devient : « La moitié du livre de la Genèse est derrière vous : vous avez étudié 50 % du livre. »
+Pour la Genèse, ce message devient : « La moitié du livre de la Genèse est derrière vous : vous avez étudié 50 % du livre. » Le rendu met l'apostrophe typographique et les espaces insécables (guide éditorial).
 
 #### e) Règles de ton (guide éditorial, LUM-080)
 - Vouvoiement. Ton chaleureux et sobre. 140 caractères au plus, 60 sous une question.
@@ -2160,7 +2160,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Dépend de** : LUM-040 · **Bloque** : LUM-082, LUM-083, LUM-084
 **Pourquoi P0** : la tranche verticale J1 doit afficher au moins un encouragement.
 **Travail à faire** :
-1. Définir le schéma de `data/encouragements/banque.yaml` : `id`, `evenement`, `conditions` (score_min, score_max, categorie, niveau_min, niveau_max, palier), `texte`, `relu_par`, `relu_le`, `actif`.
+1. Définir le schéma de `data/encouragements/banque.yaml` : `id`, `trigger`, `conditions` (score_min, score_max, category, level_min, level_max, milestone, revisions_min), `text`, `reviewed_by`, `reviewed_on`, `active` (clés en anglais, D24).
 2. Variables autorisées, en **liste fermée** : `{livre.formeNominale}`, `{livre.formeGenitive}`, `{livre.nomCourt}`, `{score}`, `{total}`, `{niveau}`, `{serie}`, `{pourcentage}`, `{categorie}`, `{revisionsDues}`. Le fonctionnement complet est décrit en section 4.6.
 3. Le rendu remplace les variables. Une variable inconnue ou un message non relu **fait échouer le build** (via `corpus_tools encouragements check`).
 4. La banque est intégrée dans `corpus.sqlite` (table `encouragements`).
@@ -2178,7 +2178,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Dépend de** : LUM-081 · **Bloque** : LUM-085
 **Pourquoi P1** : apporte de la variété. Une banque de phrases entières suffit pour J1.
 **Travail à faire** :
-1. Dans `grammaires.yaml`, un message est une suite d'emplacements (ouverture, constat, invitation), et chaque emplacement a une liste de fragments.
+1. Dans `grammaires.yaml`, un message est une suite d'emplacements (`slots` : opening, observation, invitation), et chaque emplacement a une liste de fragments.
 2. Le build **énumère toutes les combinaisons**, calcule leur empreinte et vérifie leur présence dans `expansions_relues.txt`. S'il en manque une, il échoue et produit `build/expansions_a_relire.txt`.
 3. Limiter le nombre de combinaisons par grammaire à 200, pour que la relecture reste faisable.
 
@@ -2228,10 +2228,10 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Relecteurs · M · Priorité P1 · J2** · `contenu`
 **Dépend de** : LUM-084, LUM-082 · **Bloque** : J2
 **Pourquoi P1** : il faut 100 % de messages relus avant la bêta (PR-3).
-**Travail à faire** : relire chaque message de la banque et chaque combinaison produite par les grammaires (`expansions_relues.txt`) avec le guide éditorial (LUM-080) : ton, vouvoiement, accords avec les formes des livres, longueur. Corriger ou désactiver ce qui ne convient pas, puis renseigner `relu_par` et `relu_le`. Le relecteur n'est pas l'auteur du message.
+**Travail à faire** : relire chaque message de la banque et chaque combinaison produite par les grammaires (`expansions_relues.txt`) avec le guide éditorial (LUM-080) : ton, vouvoiement, accords avec les formes des livres, longueur. Corriger ou désactiver ce qui ne convient pas, puis renseigner `reviewed_by` et `reviewed_on`. Le relecteur n'est pas l'auteur du message.
 
 **Critères d'acceptation**
-- [ ] Chaque message et chaque combinaison porte `relu_par` et `relu_le`.
+- [ ] Chaque message et chaque combinaison porte `reviewed_by` et `reviewed_on`.
 - [ ] Le contrôle est vert.
 
 **Tests de validation** : `corpus_tools encouragements check`.
