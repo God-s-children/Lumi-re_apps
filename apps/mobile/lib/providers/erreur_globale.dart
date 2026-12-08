@@ -33,6 +33,10 @@ void installerGestionErreurs(ProviderContainer conteneur) {
   final precedent = FlutterError.onError;
   FlutterError.onError = (details) {
     precedent?.call(details);
+    // Une erreur que Flutter marque « silencieuse » (une image qui ne se
+    // charge pas, par exemple) n'est pas fatale : elle reste dans le journal
+    // de débogage, mais ne remplace pas la page.
+    if (details.silent) return;
     signaler(details.exception);
   };
   PlatformDispatcher.instance.onError = (erreur, pile) {

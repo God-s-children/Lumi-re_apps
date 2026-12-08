@@ -46,6 +46,24 @@ void main() {
     expect(conteneur.read(erreurGlobaleProvider), same(erreur));
   });
 
+  test(
+    "une erreur silencieuse de Flutter n'affiche pas l'écran d'erreur",
+    () async {
+      final avant = FlutterError.onError;
+      addTearDown(() => FlutterError.onError = avant);
+      FlutterError.onError = (_) {};
+      final conteneur = ProviderContainer();
+      addTearDown(conteneur.dispose);
+
+      installerGestionErreurs(conteneur);
+      FlutterError.onError!(
+        FlutterErrorDetails(exception: StateError('image'), silent: true),
+      );
+      await Future<void>.delayed(Duration.zero);
+      expect(conteneur.read(erreurGlobaleProvider), isNull);
+    },
+  );
+
   test('le lien « Signaler » code les espaces en %20, pas en +', () {
     final lien = lienSignalement(sujet: 'un problème', corps: 'a b\nc');
     expect(lien.scheme, 'mailto');
