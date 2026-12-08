@@ -86,6 +86,7 @@ SeriesEvent _$SeriesEventFromJson(Map<String, dynamic> json) => SeriesEvent(
   seriesKind: $enumDecode(_$SeriesKindEnumMap, json['series_kind']),
   seriesIndex: (json['series_index'] as num).toInt(),
   seed: (json['seed'] as num?)?.toInt(),
+  questionCount: (json['question_count'] as num?)?.toInt(),
   $type: json['type'] as String?,
 );
 
@@ -104,6 +105,7 @@ Map<String, dynamic> _$SeriesEventToJson(SeriesEvent instance) =>
       'series_kind': _$SeriesKindEnumMap[instance.seriesKind]!,
       'series_index': instance.seriesIndex,
       'seed': instance.seed,
+      'question_count': instance.questionCount,
       'type': instance.$type,
     };
 
