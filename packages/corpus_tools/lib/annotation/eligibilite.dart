@@ -160,13 +160,19 @@ final List<(String, RegExp, int, int, RegExp?)> _motifsCompiles = [
 /// Les règles d'éligibilité, avec les lexiques dont elles ont besoin.
 class ReglesEligibilite {
   /// Crée les règles.
-  const ReglesEligibilite({
+  ///
+  /// [nomsPropres] : formes validées (hors `a_verifier`) pour le ratio 50 %.
+  /// [nomsPropresCandidats] : y compris `a_verifier`, pour les seuils des
+  /// motifs de généalogie / liste (le premier jet marque encore de vrais
+  /// noms) ; par défaut égal à [nomsPropres].
+  ReglesEligibilite({
     required this.motsVides,
     required this.negations,
     required this.nomsPropres,
+    Set<String>? nomsPropresCandidats,
     this.minMots = eligMinMots,
     this.maxNomsPropres = eligMaxNomsPropres,
-  });
+  }) : nomsPropresCandidats = nomsPropresCandidats ?? nomsPropres;
 
   /// Mots vides normalisés (LUM-020).
   final Set<String> motsVides;
@@ -174,8 +180,11 @@ class ReglesEligibilite {
   /// Négations normalisées (LUM-020).
   final Set<String> negations;
 
-  /// Formes exactes des noms propres (LUM-022), sans les titres divins.
+  /// Formes validées des noms propres (LUM-022), hors `a_verifier`.
   final Set<String> nomsPropres;
+
+  /// Formes candidates (y compris `a_verifier`) pour les seuils de motifs.
+  final Set<String> nomsPropresCandidats;
 
   /// Nombre minimal de mots porteurs de sens.
   final int minMots;
@@ -192,6 +201,7 @@ class ReglesEligibilite {
           m.group(0)!,
     ];
     final noms = porteurs.where(nomsPropres.contains).length;
+    final nomsCandidats = porteurs.where(nomsPropresCandidats.contains).length;
     StatutEligibilite exclu(String motif) => StatutEligibilite(
       eligible: false,
       motif: motif,
@@ -203,7 +213,7 @@ class ReglesEligibilite {
     for (final (motif, expression, occurrences, minNoms, aussi)
         in _motifsCompiles) {
       if (expression.allMatches(n).length >= occurrences &&
-          noms >= minNoms &&
+          nomsCandidats >= minNoms &&
           (aussi == null || aussi.hasMatch(n))) {
         return exclu(motif);
       }

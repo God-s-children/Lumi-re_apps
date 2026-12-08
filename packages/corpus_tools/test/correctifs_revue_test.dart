@@ -63,6 +63,13 @@ void main() {
         );
       }
     });
+
+    test('a_verifier n\'entrent pas dans le ratio d\'éligibilité', () {
+      expect(lexiques.formesNomsPropres, isNot(contains('Pause')));
+      expect(lexiques.formesNomsPropres, isNot(contains('Heureux')));
+      expect(statuts['Ps.3.3']?.eligible, isTrue);
+      expect(statuts['Matt.5.3']?.eligible, isTrue);
+    });
   });
 
   group('Correctif #142 : Fils en début de phrase', () {

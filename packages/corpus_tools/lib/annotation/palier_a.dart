@@ -49,7 +49,8 @@ Map<String, StatutEligibilite> statutsEligibilite(
     ReglesEligibilite(
       motsVides: lexiques.motsVides,
       negations: lexiques.negations,
-      nomsPropres: lexiques.formesNomsPropresCandidats,
+      nomsPropres: lexiques.formesNomsPropres,
+      nomsPropresCandidats: lexiques.formesNomsPropresCandidats,
     ).evaluerTout(
       versets,
       derogations: lireDerogations(
@@ -95,10 +96,12 @@ class LexiquesPalierA {
   /// Titres divins (formes exactes).
   final Set<String> titresDivins;
 
-  /// Formes validées des noms propres (hors `a_verifier`) : masquables.
+  /// Formes validées des noms propres (hors `a_verifier`) : ratio
+  /// d'éligibilité, masquables et pré-annotation.
   late final Set<String> formesNomsPropres = nomsPropres.formes.toSet();
 
-  /// Formes candidates (y compris `a_verifier`) : éligibilité.
+  /// Formes candidates (y compris `a_verifier`) : seuils de motifs
+  /// d'éligibilité et contrôles du lexique.
   late final Set<String> formesNomsPropresCandidats = nomsPropres
       .formesCandidats
       .toSet();
