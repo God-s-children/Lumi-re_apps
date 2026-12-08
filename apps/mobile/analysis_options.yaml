@@ -9,6 +9,8 @@ analyzer:
     # Code généré par `flutter gen-l10n`, qui utilise encore l'ancienne API
     # de flutter_localizations (voir lib/app/app.dart).
     - lib/l10n/gen/**
+    # Code généré par build_runner (Drift, Riverpod).
+    - "**/*.g.dart"
   language:
     strict-casts: true
     strict-raw-types: true
