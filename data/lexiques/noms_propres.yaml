@@ -148,6 +148,12 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "indices : personne 1"
+  - canonique: "Aï"
+    type: lieu
+    variantes: []
+    livre: Gen
+    occurrences: 38
+    note: "ville ; « ai » reste mot vide — forme exacte testée avant le filtre (LUM-024)"
   - canonique: "Ajja"
     type: personne
     variantes: []
@@ -1948,6 +1954,12 @@ noms:
     occurrences: 3
     a_verifier: true
     note: "aucun indice de contexte"
+  - canonique: "On"
+    type: lieu
+    variantes: []
+    livre: Gen
+    occurrences: 1
+    note: "ville d’Égypte (d’On) ; « on » reste mot vide — forme exacte avant filtre, hors début de phrase (LUM-024)"
   - canonique: "Onam"
     type: personne
     variantes: []
@@ -22273,8 +22285,6 @@ rejetes:
 a_trancher:
   - forme: "Agneau"
     question: "« l’Agneau » (Apocalypse) : titre divin ?"
-  - forme: "Aï"
-    question: "ville d’Aï, mais « aï » normalisé donne « ai », qui est un mot vide (j’ai) : garder le nom et retirer « ai » des mots vides ?"
   - forme: "Fort"
     question: "« le Fort » : titre divin ?"
   - forme: "Juste"
@@ -22283,8 +22293,6 @@ a_trancher:
     question: "« Maître » (Jésus) : titre divin ?"
   - forme: "Oint"
     question: "« son Oint » : titre divin ?"
-  - forme: "On"
-    question: "ville d’On (Égypte), mais « on » est un mot vide : garder le nom et retirer « on » des mots vides ?"
   - forme: "Parole"
     question: "« la Parole » (Jean 1) : titre divin ?"
   - forme: "Puissant"

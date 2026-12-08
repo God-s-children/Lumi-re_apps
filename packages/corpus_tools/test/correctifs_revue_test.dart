@@ -128,6 +128,37 @@ void main() {
     });
   });
 
+  group('Correctif #142 : Aï et On avant les mots vides', () {
+    test('Aï est un nom propre malgré ai mot vide', () {
+      final gen = calcul('Gen');
+      final mots = gen.pour(texte('Gen.12.8'));
+      final ai = mots.where((m) => m.forme == 'Aï');
+      expect(ai, isNotEmpty);
+      expect(ai.first.categorie, CategorieMot.nomPropre);
+    });
+
+    test('d\'On (ville) est un nom propre malgré on mot vide', () {
+      final gen = calcul('Gen');
+      final mots = gen.pour(texte('Gen.46.20'));
+      final on = mots.where((m) => m.forme == 'On');
+      expect(on, isNotEmpty);
+      expect(on.first.categorie, CategorieMot.nomPropre);
+    });
+
+    test('On en début de phrase (pronom) n\'est pas un nom propre', () {
+      final marc = calcul('Mark');
+      final mots = marc.pour(texte('Mark.2.1'));
+      expect(mots.map((m) => m.forme), isNot(contains('On')));
+    });
+
+    test('ai et on minuscules restent des mots vides', () {
+      final marc = calcul('Mark');
+      final mots = marc.pour('Je l\'ai dit et on l\'écoute à Capernaüm.');
+      expect(mots.map((m) => m.forme), isNot(contains('ai')));
+      expect(mots.map((m) => m.forme), isNot(contains('on')));
+    });
+  });
+
   group('Correctif #145 : mots coupés et composés de mots vides', () {
     test('aujourd\'hui n\'est pas masquable', () {
       final marc = calcul('Mark');

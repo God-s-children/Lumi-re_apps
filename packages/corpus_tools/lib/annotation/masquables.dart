@@ -186,19 +186,29 @@ class CalculMasquables {
 
   /// Mots masquables du [texte], du meilleur score au moins bon (à score
   /// égal, dans l'ordre du texte).
+  ///
+  /// La forme exacte d'un nom propre (majuscule, accents) est testée **avant**
+  /// le filtre des mots vides : ainsi « Aï » et « On » (ville) restent
+  /// masquables alors que « ai » et « on » restent des mots vides. En tête
+  /// de phrase, un homographe de mot vide (« On » pronom) est laissé de côté.
   List<MotMasquable> pour(String texte) {
     final occurrences = <String, int>{};
     final mots = <MotMasquable>[];
     for (final m in _mot.allMatches(texte)) {
       final forme = m.group(0)!;
       final n = normaliser(forme);
-      if (motsVides.contains(n) ||
+      final estNomPropre = nomsPropres.contains(forme);
+      if (estNomPropre) {
+        if (motsVides.contains(n) && _debutDePhrase(texte, m.start)) {
+          continue;
+        }
+      } else if (motsVides.contains(n) ||
           negations.contains(n) ||
           _estFragmentMotEntierVide(texte, m.start, m.end) ||
           _estComposeDeMotsVides(forme, motsVides)) {
         continue;
       }
-      final categorie = nomsPropres.contains(forme)
+      final categorie = estNomPropre
           ? CategorieMot.nomPropre
           : (titresDivins.contains(forme) && !_debutDePhrase(texte, m.start))
           ? CategorieMot.titreDivin
