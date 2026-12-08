@@ -19,12 +19,14 @@ void main() {
     int from = 1,
     int day = 0,
     bool complete = true,
+    int? questions,
   }) => [
     j.series(
       SeriesEventType.started,
       when: at(day),
       seriesId: id,
       level: level,
+      questionCount: questions ?? total,
     ),
     for (var q = 0; q < total; q++)
       j.answer(
@@ -86,11 +88,38 @@ void main() {
         seriesStateOf(abandon.series['b']!, gridRow: 1, questionCount: 10),
         SeriesState.abandoned,
       );
-      final incomplete = etat(serie('c', correct: 5, total: 5));
+      // 5 réponses justes sur une série de 10 questions.
+      final incomplete = etat(serie('c', correct: 5, total: 5, questions: 10));
       expect(
         seriesStateOf(incomplete.series['c']!, gridRow: 1, questionCount: 10),
         SeriesState.failed,
       );
+    });
+
+    test("relecture d'Elie : une série incomplète ne valide rien", () {
+      // Deux séries « terminées » de 10 questions, avec seulement 2
+      // réponses, justes, chacune.
+      final livre = facts(levels: 2, perLevel: 100);
+      final e = etat([
+        ...serie('a', correct: 2, total: 2, questions: 10),
+        ...serie('b', correct: 2, total: 2, questions: 10, from: 11, day: 1),
+      ]);
+      expect(passedDiscoverySeries(e, livre, 1), 0);
+      expect(bookProgress(e, livre).unlockedLevels, [1]);
+      expect(seriesScore(e.series['a']!), 0.2); // 2 sur 10 questions
+    });
+
+    test('score divisé par le nombre de questions, pas de réponses', () {
+      final s = etat(serie('a', correct: 7, total: 8, questions: 10));
+      expect(seriesScore(s.series['a']!), 0.7);
+      expect(reachesThreshold(s.series['a']!, 4), isFalse); // incomplète
+      final sansNombre = etat([
+        j.series(SeriesEventType.started, when: at(0), seriesId: 'x'),
+        j.answer(['Mark.1.1'], when: at(0, 1), seriesId: 'x'),
+        j.series(SeriesEventType.completed, when: at(0, 2), seriesId: 'x'),
+      ]).series['x']!;
+      expect(seriesScore(sansNombre), 0);
+      expect(reachesThreshold(sansNombre, 1), isFalse);
     });
 
     test('seule la première réponse à une question compte', () {

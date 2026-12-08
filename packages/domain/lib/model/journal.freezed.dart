@@ -208,11 +208,11 @@ return bookReset(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)?  milestone,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)?  bookReset,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed,  int? questionCount)?  series,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)?  milestone,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)?  bookReset,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case AnswerEvent() when answer != null:
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent() when series != null:
-return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent() when milestone != null:
+return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed,_that.questionCount);case MilestoneEvent() when milestone != null:
 return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId,_that.threshold);case EncouragementShownEvent() when encouragementShown != null:
 return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.messageId,_that.trigger);case BookResetEvent() when bookReset != null:
 return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId);case _:
@@ -233,11 +233,11 @@ return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)  answer,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)  series,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)  milestone,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)  encouragementShown,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)  bookReset,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)  answer,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed,  int? questionCount)  series,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)  milestone,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)  encouragementShown,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)  bookReset,}) {final _that = this;
 switch (_that) {
 case AnswerEvent():
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent():
-return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent():
+return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed,_that.questionCount);case MilestoneEvent():
 return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId,_that.threshold);case EncouragementShownEvent():
 return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.messageId,_that.trigger);case BookResetEvent():
 return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId);}
@@ -254,11 +254,11 @@ return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)?  milestone,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)?  bookReset,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed,  int? questionCount)?  series,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)?  milestone,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)?  bookReset,}) {final _that = this;
 switch (_that) {
 case AnswerEvent() when answer != null:
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent() when series != null:
-return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent() when milestone != null:
+return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed,_that.questionCount);case MilestoneEvent() when milestone != null:
 return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId,_that.threshold);case EncouragementShownEvent() when encouragementShown != null:
 return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.messageId,_that.trigger);case BookResetEvent() when bookReset != null:
 return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId);case _:
@@ -380,7 +380,7 @@ as AnswerStatus,
 @JsonSerializable()
 
 class SeriesEvent implements JournalEvent {
-  const SeriesEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.seriesId, required this.seriesEventType, required this.bookId, required this.level, required this.seriesKind, required this.seriesIndex, this.seed,  String? $type}): $type = $type ?? 'series';
+  const SeriesEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.seriesId, required this.seriesEventType, required this.bookId, required this.level, required this.seriesKind, required this.seriesIndex, this.seed, this.questionCount,  String? $type}): $type = $type ?? 'series';
   factory SeriesEvent.fromJson(Map<String, dynamic> json) => _$SeriesEventFromJson(json);
 
 @override final  String eventId;
@@ -397,6 +397,10 @@ class SeriesEvent implements JournalEvent {
  final  int seriesIndex;
 /// La graine, pour `started` seulement.
  final  int? seed;
+/// Le nombre de questions de la série, pour `started` seulement : une
+/// série n'est validée que si toutes ont reçu une réponse, et son score
+/// est divisé par ce nombre (PROG-06, LUM-072).
+ final  int? questionCount;
 
 @JsonKey(name: 'type')
 final String $type;
@@ -415,18 +419,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is SeriesEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.seriesId, seriesId) || other.seriesId == seriesId)&&(identical(other.seriesEventType, seriesEventType) || other.seriesEventType == seriesEventType)&&(identical(other.bookId, bookId) || other.bookId == bookId)&&(identical(other.level, level) || other.level == level)&&(identical(other.seriesKind, seriesKind) || other.seriesKind == seriesKind)&&(identical(other.seriesIndex, seriesIndex) || other.seriesIndex == seriesIndex)&&(identical(other.seed, seed) || other.seed == seed));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is SeriesEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.seriesId, seriesId) || other.seriesId == seriesId)&&(identical(other.seriesEventType, seriesEventType) || other.seriesEventType == seriesEventType)&&(identical(other.bookId, bookId) || other.bookId == bookId)&&(identical(other.level, level) || other.level == level)&&(identical(other.seriesKind, seriesKind) || other.seriesKind == seriesKind)&&(identical(other.seriesIndex, seriesIndex) || other.seriesIndex == seriesIndex)&&(identical(other.seed, seed) || other.seed == seed)&&(identical(other.questionCount, questionCount) || other.questionCount == questionCount));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,corpusVersion,generatorVersion,seriesId,seriesEventType,bookId,level,seriesKind,seriesIndex,seed);
+    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,corpusVersion,generatorVersion,seriesId,seriesEventType,bookId,level,seriesKind,seriesIndex,seed,questionCount);
 }
 
 @override
 String toString() {
-    return 'JournalEvent.series(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, corpusVersion: $corpusVersion, generatorVersion: $generatorVersion, seriesId: $seriesId, seriesEventType: $seriesEventType, bookId: $bookId, level: $level, seriesKind: $seriesKind, seriesIndex: $seriesIndex, seed: $seed)';
+    return 'JournalEvent.series(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, corpusVersion: $corpusVersion, generatorVersion: $generatorVersion, seriesId: $seriesId, seriesEventType: $seriesEventType, bookId: $bookId, level: $level, seriesKind: $seriesKind, seriesIndex: $seriesIndex, seed: $seed, questionCount: $questionCount)';
 }
 
 
@@ -437,7 +441,7 @@ abstract mixin class $SeriesEventCopyWith<$Res> implements $JournalEventCopyWith
   factory $SeriesEventCopyWith(SeriesEvent value, $Res Function(SeriesEvent) _then) = _$SeriesEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion, String seriesId, SeriesEventType seriesEventType, String bookId, int level, SeriesKind seriesKind, int seriesIndex, int? seed
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion, String seriesId, SeriesEventType seriesEventType, String bookId, int level, SeriesKind seriesKind, int seriesIndex, int? seed, int? questionCount
 });
 
 
@@ -454,7 +458,7 @@ class _$SeriesEventCopyWithImpl<$Res>
 
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? corpusVersion = null,Object? generatorVersion = null,Object? seriesId = null,Object? seriesEventType = null,Object? bookId = null,Object? level = null,Object? seriesKind = null,Object? seriesIndex = null,Object? seed = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? corpusVersion = null,Object? generatorVersion = null,Object? seriesId = null,Object? seriesEventType = null,Object? bookId = null,Object? level = null,Object? seriesKind = null,Object? seriesIndex = null,Object? seed = freezed,Object? questionCount = freezed,}) {
   return _then(SeriesEvent(
 eventId: null == eventId ? _self.eventId : eventId // ignore: cast_nullable_to_non_nullable
 as String,profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
@@ -469,6 +473,7 @@ as String,level: null == level ? _self.level : level // ignore: cast_nullable_to
 as int,seriesKind: null == seriesKind ? _self.seriesKind : seriesKind // ignore: cast_nullable_to_non_nullable
 as SeriesKind,seriesIndex: null == seriesIndex ? _self.seriesIndex : seriesIndex // ignore: cast_nullable_to_non_nullable
 as int,seed: freezed == seed ? _self.seed : seed // ignore: cast_nullable_to_non_nullable
+as int?,questionCount: freezed == questionCount ? _self.questionCount : questionCount // ignore: cast_nullable_to_non_nullable
 as int?,
   ));
 }
