@@ -113,7 +113,10 @@ BookState _recordSeries(BookState state, SeriesEvent e) {
   return state.copyWith(
     series: {
       ...state.series,
-      e.seriesId: record.copyWith(outcome: outcome),
+      e.seriesId: record.copyWith(
+        outcome: outcome,
+        questionCount: record.questionCount ?? e.questionCount,
+      ),
     },
   );
 }

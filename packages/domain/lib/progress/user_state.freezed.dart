@@ -324,7 +324,10 @@ as Map<String, SeriesRecord>,
 /// @nodoc
 mixin _$SeriesRecord {
 
- String get seriesId; SeriesKind get kind; int get level; int get index;/// `started` tant que la série n'est ni terminée ni abandonnée.
+ String get seriesId; SeriesKind get kind; int get level; int get index;/// Le nombre de questions, donné par l'événement `started` ; `null` si
+/// le journal ne le contient pas (la série ne peut alors pas être
+/// validée).
+ int? get questionCount;/// `started` tant que la série n'est ni terminée ni abandonnée.
  SeriesEventType get outcome;/// Juste ou faux, par empreinte de question : la première réponse à une
 /// question compte, les suivantes sont ignorées.
  Map<String, bool> get answers;
@@ -339,20 +342,20 @@ $SeriesRecordCopyWith<SeriesRecord> get copyWith => _$SeriesRecordCopyWithImpl<S
 @override
 bool operator ==(Object other) {
   final _this = this as SeriesRecord;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SeriesRecord&&(identical(other.seriesId, _this.seriesId) || other.seriesId == _this.seriesId)&&(identical(other.kind, _this.kind) || other.kind == _this.kind)&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.index, _this.index) || other.index == _this.index)&&(identical(other.outcome, _this.outcome) || other.outcome == _this.outcome)&&const DeepCollectionEquality().equals(other.answers, _this.answers));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SeriesRecord&&(identical(other.seriesId, _this.seriesId) || other.seriesId == _this.seriesId)&&(identical(other.kind, _this.kind) || other.kind == _this.kind)&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.index, _this.index) || other.index == _this.index)&&(identical(other.questionCount, _this.questionCount) || other.questionCount == _this.questionCount)&&(identical(other.outcome, _this.outcome) || other.outcome == _this.outcome)&&const DeepCollectionEquality().equals(other.answers, _this.answers));
 }
 
 
 @override
 int get hashCode {
   final _this = this as SeriesRecord;
-  return Object.hash(runtimeType,_this.seriesId,_this.kind,_this.level,_this.index,_this.outcome,const DeepCollectionEquality().hash(_this.answers));
+  return Object.hash(runtimeType,_this.seriesId,_this.kind,_this.level,_this.index,_this.questionCount,_this.outcome,const DeepCollectionEquality().hash(_this.answers));
 }
 
 @override
 String toString() {
   final _this = this as SeriesRecord;
-  return 'SeriesRecord(seriesId: ${_this.seriesId}, kind: ${_this.kind}, level: ${_this.level}, index: ${_this.index}, outcome: ${_this.outcome}, answers: ${_this.answers})';
+  return 'SeriesRecord(seriesId: ${_this.seriesId}, kind: ${_this.kind}, level: ${_this.level}, index: ${_this.index}, questionCount: ${_this.questionCount}, outcome: ${_this.outcome}, answers: ${_this.answers})';
 }
 
 
@@ -363,7 +366,7 @@ abstract mixin class $SeriesRecordCopyWith<$Res>  {
   factory $SeriesRecordCopyWith(SeriesRecord value, $Res Function(SeriesRecord) _then) = _$SeriesRecordCopyWithImpl;
 @useResult
 $Res call({
- String seriesId, SeriesKind kind, int level, int index, SeriesEventType outcome, Map<String, bool> answers
+ String seriesId, SeriesKind kind, int level, int index, int? questionCount, SeriesEventType outcome, Map<String, bool> answers
 });
 
 
@@ -380,13 +383,14 @@ class _$SeriesRecordCopyWithImpl<$Res>
 
 /// Create a copy of SeriesRecord
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? seriesId = null,Object? kind = null,Object? level = null,Object? index = null,Object? outcome = null,Object? answers = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? seriesId = null,Object? kind = null,Object? level = null,Object? index = null,Object? questionCount = freezed,Object? outcome = null,Object? answers = null,}) {
   return _then(SeriesRecord(
 seriesId: null == seriesId ? _self.seriesId : seriesId // ignore: cast_nullable_to_non_nullable
 as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
 as SeriesKind,level: null == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
 as int,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
-as int,outcome: null == outcome ? _self.outcome : outcome // ignore: cast_nullable_to_non_nullable
+as int,questionCount: freezed == questionCount ? _self.questionCount : questionCount // ignore: cast_nullable_to_non_nullable
+as int?,outcome: null == outcome ? _self.outcome : outcome // ignore: cast_nullable_to_non_nullable
 as SeriesEventType,answers: null == answers ? _self.answers : answers // ignore: cast_nullable_to_non_nullable
 as Map<String, bool>,
   ));
@@ -473,10 +477,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String seriesId,  SeriesKind kind,  int level,  int index,  SeriesEventType outcome,  Map<String, bool> answers)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String seriesId,  SeriesKind kind,  int level,  int index,  int? questionCount,  SeriesEventType outcome,  Map<String, bool> answers)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SeriesRecord() when $default != null:
-return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.outcome,_that.answers);case _:
+return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.questionCount,_that.outcome,_that.answers);case _:
   return orElse();
 
 }
@@ -494,10 +498,10 @@ return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.outcome,
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String seriesId,  SeriesKind kind,  int level,  int index,  SeriesEventType outcome,  Map<String, bool> answers)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String seriesId,  SeriesKind kind,  int level,  int index,  int? questionCount,  SeriesEventType outcome,  Map<String, bool> answers)  $default,) {final _that = this;
 switch (_that) {
 case _SeriesRecord():
-return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.outcome,_that.answers);case _:
+return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.questionCount,_that.outcome,_that.answers);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -514,10 +518,10 @@ return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.outcome,
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String seriesId,  SeriesKind kind,  int level,  int index,  SeriesEventType outcome,  Map<String, bool> answers)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String seriesId,  SeriesKind kind,  int level,  int index,  int? questionCount,  SeriesEventType outcome,  Map<String, bool> answers)?  $default,) {final _that = this;
 switch (_that) {
 case _SeriesRecord() when $default != null:
-return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.outcome,_that.answers);case _:
+return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.questionCount,_that.outcome,_that.answers);case _:
   return null;
 
 }
@@ -529,13 +533,17 @@ return $default(_that.seriesId,_that.kind,_that.level,_that.index,_that.outcome,
 
 
 class _SeriesRecord extends SeriesRecord {
-  const _SeriesRecord({required this.seriesId, required this.kind, required this.level, required this.index, this.outcome = SeriesEventType.started,  Map<String, bool> answers = const <String, bool>{}}): _answers = answers,super._();
+  const _SeriesRecord({required this.seriesId, required this.kind, required this.level, required this.index, this.questionCount, this.outcome = SeriesEventType.started,  Map<String, bool> answers = const <String, bool>{}}): _answers = answers,super._();
   
 
 @override final  String seriesId;
 @override final  SeriesKind kind;
 @override final  int level;
 @override final  int index;
+/// Le nombre de questions, donné par l'événement `started` ; `null` si
+/// le journal ne le contient pas (la série ne peut alors pas être
+/// validée).
+@override final  int? questionCount;
 /// `started` tant que la série n'est ni terminée ni abandonnée.
 @override@JsonKey() final  SeriesEventType outcome;
 /// Juste ou faux, par empreinte de question : la première réponse à une
@@ -560,18 +568,18 @@ _$SeriesRecordCopyWith<_SeriesRecord> get copyWith => __$SeriesRecordCopyWithImp
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SeriesRecord&&(identical(other.seriesId, seriesId) || other.seriesId == seriesId)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.level, level) || other.level == level)&&(identical(other.index, index) || other.index == index)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&const DeepCollectionEquality().equals(other.answers, _answers));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SeriesRecord&&(identical(other.seriesId, seriesId) || other.seriesId == seriesId)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.level, level) || other.level == level)&&(identical(other.index, index) || other.index == index)&&(identical(other.questionCount, questionCount) || other.questionCount == questionCount)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&const DeepCollectionEquality().equals(other.answers, _answers));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,seriesId,kind,level,index,outcome,const DeepCollectionEquality().hash(_answers));
+    return Object.hash(runtimeType,seriesId,kind,level,index,questionCount,outcome,const DeepCollectionEquality().hash(_answers));
 }
 
 @override
 String toString() {
-    return 'SeriesRecord(seriesId: $seriesId, kind: $kind, level: $level, index: $index, outcome: $outcome, answers: $answers)';
+    return 'SeriesRecord(seriesId: $seriesId, kind: $kind, level: $level, index: $index, questionCount: $questionCount, outcome: $outcome, answers: $answers)';
 }
 
 
@@ -582,7 +590,7 @@ abstract mixin class _$SeriesRecordCopyWith<$Res> implements $SeriesRecordCopyWi
   factory _$SeriesRecordCopyWith(_SeriesRecord value, $Res Function(_SeriesRecord) _then) = __$SeriesRecordCopyWithImpl;
 @override @useResult
 $Res call({
- String seriesId, SeriesKind kind, int level, int index, SeriesEventType outcome, Map<String, bool> answers
+ String seriesId, SeriesKind kind, int level, int index, int? questionCount, SeriesEventType outcome, Map<String, bool> answers
 });
 
 
@@ -599,13 +607,14 @@ class __$SeriesRecordCopyWithImpl<$Res>
 
 /// Create a copy of SeriesRecord
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? seriesId = null,Object? kind = null,Object? level = null,Object? index = null,Object? outcome = null,Object? answers = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? seriesId = null,Object? kind = null,Object? level = null,Object? index = null,Object? questionCount = freezed,Object? outcome = null,Object? answers = null,}) {
   return _then(_SeriesRecord(
 seriesId: null == seriesId ? _self.seriesId : seriesId // ignore: cast_nullable_to_non_nullable
 as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
 as SeriesKind,level: null == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
 as int,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
-as int,outcome: null == outcome ? _self.outcome : outcome // ignore: cast_nullable_to_non_nullable
+as int,questionCount: freezed == questionCount ? _self.questionCount : questionCount // ignore: cast_nullable_to_non_nullable
+as int?,outcome: null == outcome ? _self.outcome : outcome // ignore: cast_nullable_to_non_nullable
 as SeriesEventType,answers: null == answers ? _self._answers : answers // ignore: cast_nullable_to_non_nullable
 as Map<String, bool>,
   ));

@@ -48,6 +48,7 @@ class JournalBuilder {
     SeriesKind kind = SeriesKind.discovery,
     int level = 1,
     int index = 0,
+    int? questionCount,
   }) => JournalEvent.series(
     eventId: _id(),
     profileId: 'profil-1',
@@ -62,6 +63,7 @@ class JournalBuilder {
     seriesKind: kind,
     seriesIndex: index,
     seed: type == SeriesEventType.started ? 1 : null,
+    questionCount: questionCount,
   );
 
   JournalEvent milestone(int threshold, {required DateTime when}) =>

@@ -57,6 +57,11 @@ abstract class SeriesRecord with _$SeriesRecord {
     required int level,
     required int index,
 
+    /// Le nombre de questions, donné par l'événement `started` ; `null` si
+    /// le journal ne le contient pas (la série ne peut alors pas être
+    /// validée).
+    int? questionCount,
+
     /// `started` tant que la série n'est ni terminée ni abandonnée.
     @Default(SeriesEventType.started) SeriesEventType outcome,
 
@@ -70,6 +75,10 @@ abstract class SeriesRecord with _$SeriesRecord {
 
   /// Vrai tant que la série n'est ni terminée ni abandonnée.
   bool get isInProgress => outcome == SeriesEventType.started;
+
+  /// Vrai si chaque question de la série a reçu une réponse.
+  bool get isComplete =>
+      questionCount != null && answers.length >= questionCount!;
 }
 
 /// L'état de l'utilisateur : un [BookState] par livre ouvert.
