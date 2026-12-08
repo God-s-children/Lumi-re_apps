@@ -10,6 +10,19 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Djo145 (Dev B) : LUM-063, validateur des réponses
+
+**Fait (branche `lum-063-validation`, partie de `lum-062-noms-propres`)**
+- `packages/domain/lib/validator/lexical_answer_validator.dart` : `LexicalAnswerValidator`, l'implémentation d'`AnswerValidator` (LUM-040), construite avec le `ProperNameLexicon` du corpus.
+  - Choix, remise en ordre, vrai ou faux : simple comparaison.
+  - Saisie : chaque trou est évalué séparément ; juste seulement si tous les trous le sont (D24), avec `correctBlanks` trou par trou. Ordre des mots ignoré en sévérité souple, exigé en normale et stricte.
+  - Garde-fous, à toutes les sévérités : négation ajoutée ou absente, nom propre en trop.
+  - Retour : réponse attendue, mots manquants, mots en trop, versets de référence.
+- `test/validateur/validation_test.dart` : les cas du ticket, plus la bonne réponse de chaque question du faux générateur.
+- Le validateur est complet (LUM-060 à 063). Reste LUM-064 : le corpus de 300 cas annotés.
+
+---
+
 ## 9 décembre 2026 — Djo145 (Dev B) : LUM-062, noms propres et noms voisins
 
 **Fait (branche `lum-062-noms-propres`, partie de `lum-061-distance`)**
