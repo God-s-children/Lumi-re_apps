@@ -1981,7 +1981,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 4. `ValidationResult` contient le statut, la réponse attendue (forme affichée), les mots manquants, les mots superflus qui changent le sens, et la référence du verset.
 
 **Critères d'acceptation**
-- [ ] Les trois statuts sont correctement attribués.
+- [ ] Les deux statuts (juste, faux : D24) sont correctement attribués, avec le détail par trou.
 - [ ] Les garde-fous refusent toujours, quelle que soit la sévérité.
 
 **Tests de validation**

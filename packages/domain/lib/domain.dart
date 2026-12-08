@@ -22,6 +22,7 @@ export 'progress/user_state.dart';
 export 'ports/ports.dart';
 export 'text/normaliser.dart';
 export 'validator/distance.dart';
+export 'validator/lexical_answer_validator.dart';
 export 'validator/lexicons.dart';
 export 'validator/proper_names.dart';
 export 'validator/typed_input.dart';
