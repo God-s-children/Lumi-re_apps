@@ -16,7 +16,7 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 **Fait**
 - **LUM-033 (#33)** : les 577 mentions de Marc ne sont plus en `propose` — 572 `valide`, 5 `corrige`. Première relecture **Elie224** (2026-12-08). Cas tranchés sous 0,9 : `Seigneur` en 1:3, 5:19, 11:9, 12:11, 13:20 → `PERS:dieu` ; 11:3 → `PERS:jesus` ; `Simon` 1:36 → `PERS:simon-pierre`.
-- **LUM-035 (#35)** : `evenements.yaml` — **76** événements (≥ 60), 5 séquences (`ministere-en-galilee`, `revelation-et-chemin`, `montee-a-jerusalem`, `semaine-a-jerusalem`, `passion-et-resurrection`). Première rédaction Elie224.
+- **LUM-035 (#35)** : `evenements.yaml` — **77** événements (≥ 60), 5 séquences (`ministere-en-galilee`, `revelation-et-chemin`, `montee-a-jerusalem`, `semaine-a-jerusalem`, `passion-et-resurrection`). Première rédaction Elie224.
 - **LUM-015 (#16)** : les 10 chapitres d'échantillon sont cochés dans `data/source/versification.md` (comptage des ancres Wikisource Segond 1910 = table). `corpus_tools check` : 0 anomalie.
 - Contrôle : `corpus_tools annotations check` vert (livre encore `en_cours` : locuteurs / péricopes / sensibles pas validés).
 
