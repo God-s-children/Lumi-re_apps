@@ -111,15 +111,9 @@ const List<_Motif> _motifs = [
   _Motif(_l, r'\bmourut\b.*\bregna\b'),
   // Listes généalogiques (« Les fils de Japhet furent… », « Les fils de
   // Gomer: A… »). Évite les récits (« Les fils de Zébédée… s'approchèrent »).
-  _Motif(
-    _l,
-    r'^(et )?(les )?(fils|filles) d(?!e l homme).*\b(furent|sont)\b',
-  ),
+  _Motif(_l, r'^(et )?(les )?(fils|filles) d(?!e l homme).*\b(furent|sont)\b'),
   // Listes courtes « Les fils de X: A, B, C » (pas un récit long).
-  _Motif(
-    _l,
-    r'^(et )?(les )?(fils|filles) d(?!e l homme)\w* \w+( \w+){1,14}$',
-  ),
+  _Motif(_l, r'^(et )?(les )?(fils|filles) d(?!e l homme)\w* \w+( \w+){1,14}$'),
   // « Fils de X… » en tête (1 Chroniques), hors « Fils de l'homme ».
   _Motif(_l, r'^fils d(?!e l homme)', nomsPropres: 2),
   _Motif(_g, r'\bson fils\b', occurrences: 2),

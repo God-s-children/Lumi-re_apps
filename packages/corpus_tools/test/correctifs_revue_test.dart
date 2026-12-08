@@ -37,8 +37,11 @@ void main() {
 
       for (final nom in aVerifier) {
         for (final forme in nom.formes) {
-          expect(formes, isNot(contains(forme)),
-              reason: '$forme (a_verifier) ne doit pas être dans formes');
+          expect(
+            formes,
+            isNot(contains(forme)),
+            reason: '$forme (a_verifier) ne doit pas être dans formes',
+          );
         }
       }
     });
@@ -72,8 +75,11 @@ void main() {
       final fils = mots.where((m) => m.forme == 'Fils');
 
       if (fils.isNotEmpty) {
-        expect(fils.first.categorie, isNot(equals(CategorieMot.titreDivin)),
-            reason: 'Fils en début de phrase ne doit pas être titre_divin');
+        expect(
+          fils.first.categorie,
+          isNot(equals(CategorieMot.titreDivin)),
+          reason: 'Fils en début de phrase ne doit pas être titre_divin',
+        );
       }
     });
 
@@ -83,8 +89,12 @@ void main() {
       final esprit = mots.where((m) => m.forme == 'Esprit');
 
       if (esprit.isNotEmpty) {
-        expect(esprit.first.categorie, isNot(equals(CategorieMot.titreDivin)),
-            reason: 'Esprit (démon) en début de phrase ne doit pas être titre_divin');
+        expect(
+          esprit.first.categorie,
+          isNot(equals(CategorieMot.titreDivin)),
+          reason:
+              'Esprit (démon) en début de phrase ne doit pas être titre_divin',
+        );
       }
     });
 
@@ -94,8 +104,11 @@ void main() {
       final fils = mots.where((m) => m.forme == 'Fils');
 
       if (fils.isNotEmpty) {
-        expect(fils.first.categorie, equals(CategorieMot.titreDivin),
-            reason: 'Fils hors début de phrase doit être titre_divin');
+        expect(
+          fils.first.categorie,
+          equals(CategorieMot.titreDivin),
+          reason: 'Fils hors début de phrase doit être titre_divin',
+        );
       }
     });
   });
@@ -113,8 +126,7 @@ void main() {
 
     versetsEligibles.forEach((id, description) {
       test('$id ($description) est éligible', () {
-        expect(statuts[id]?.eligible, isTrue,
-            reason: '$id doit être éligible');
+        expect(statuts[id]?.eligible, isTrue, reason: '$id doit être éligible');
       });
     });
   });
