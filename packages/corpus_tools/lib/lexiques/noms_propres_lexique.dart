@@ -150,8 +150,20 @@ class LexiqueNomsPropres {
       aTrancher.isEmpty &&
       aVerifier.isEmpty;
 
-  /// Toutes les formes des noms validés.
-  List<String> get formes => [for (final n in noms) ...n.formes];
+  /// Formes des noms validés (exclut les entrées `a_verifier`).
+  ///
+  /// Sert aux mots masquables : une entrée douteuse ne doit pas recevoir le
+  /// bonus `nom_propre` (revue #142).
+  List<String> get formes => [
+    for (final n in noms)
+      if (!n.aVerifier) ...n.formes,
+  ];
+
+  /// Toutes les formes candidates, y compris `a_verifier`.
+  ///
+  /// Sert aux heuristiques d'éligibilité (ratio de noms, motifs à seuil) :
+  /// le premier jet marque encore beaucoup de vrais noms `a_verifier`.
+  List<String> get formesCandidats => [for (final n in noms) ...n.formes];
 }
 
 List<YamlMap> _liste(YamlMap racine, String cle) {

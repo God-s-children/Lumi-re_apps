@@ -23,8 +23,75 @@ abstract final class CategorieMot {
   static const autre = 'autre';
 }
 
+/// Mot : lettres, éventuellement liées par un tiret (`Tais-toi`, `est-ce`).
+/// L'apostrophe n'est pas un lien : `l'homme` reste deux jetons, et les
+/// mots entiers du type `aujourd'hui` sont filtrés à part.
 final RegExp _mot = RegExp(r'\p{L}+(?:-\p{L}+)*', unicode: true);
 final RegExp _lettre = RegExp(r'\p{L}', unicode: true);
+
+/// Caractères ignorés avant un mot pour savoir s'il commence une phrase.
+const String _ouvrants = ' \t«‹"“([—–-';
+
+/// Ponctuation qui termine une phrase.
+const String _finsDePhrase = '.!?:…';
+
+/// Mots entiers coupés par l'apostrophe (formes affichées, minuscules).
+const List<String> _motsEntiersVides = [
+  "aujourd'hui",
+  'aujourd’hui',
+  "quelqu'un",
+  'quelqu’un',
+];
+
+/// Clitiques admis dans un composé (`a-t-il`, `est-ce`).
+const Set<String> _clitiques = {
+  't',
+  'ce',
+  'il',
+  'elle',
+  'on',
+  'je',
+  'tu',
+  'nous',
+  'vous',
+};
+
+/// Teste si le mot à [position] commence une phrase.
+bool _debutDePhrase(String texte, int position) {
+  var i = position - 1;
+  while (i >= 0 && _ouvrants.contains(texte[i])) {
+    i--;
+  }
+  return i < 0 || _finsDePhrase.contains(texte[i]);
+}
+
+/// Teste si [start, end) est un fragment d'un mot entier vide (apostrophe).
+bool _estFragmentMotEntierVide(String texte, int start, int end) {
+  final lower = texte.toLowerCase();
+  for (final mot in _motsEntiersVides) {
+    var from = 0;
+    while (true) {
+      final i = lower.indexOf(mot, from);
+      if (i < 0) break;
+      if (start >= i && end <= i + mot.length) return true;
+      from = i + 1;
+    }
+  }
+  return false;
+}
+
+/// Teste si un mot composé est formé uniquement de mots vides ou clitiques.
+bool _estComposeDeMotsVides(String forme, Set<String> motsVides) {
+  if (!forme.contains('-')) return false;
+  final parties = forme.split('-');
+  for (final partie in parties) {
+    final n = normaliser(partie);
+    if (!motsVides.contains(n) && !_clitiques.contains(n)) {
+      return false;
+    }
+  }
+  return true;
+}
 
 /// Un mot masquable d'un verset.
 class MotMasquable {
@@ -125,10 +192,15 @@ class CalculMasquables {
     for (final m in _mot.allMatches(texte)) {
       final forme = m.group(0)!;
       final n = normaliser(forme);
-      if (motsVides.contains(n) || negations.contains(n)) continue;
+      if (motsVides.contains(n) ||
+          negations.contains(n) ||
+          _estFragmentMotEntierVide(texte, m.start, m.end) ||
+          _estComposeDeMotsVides(forme, motsVides)) {
+        continue;
+      }
       final categorie = nomsPropres.contains(forme)
           ? CategorieMot.nomPropre
-          : titresDivins.contains(forme)
+          : (titresDivins.contains(forme) && !_debutDePhrase(texte, m.start))
           ? CategorieMot.titreDivin
           : CategorieMot.autre;
       final bonus = switch (categorie) {

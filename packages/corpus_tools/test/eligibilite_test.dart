@@ -18,7 +18,7 @@ void main() {
     negations: lireLexique(File(p.join(data, 'lexiques', 'negations.txt'))),
     nomsPropres: LexiqueNomsPropres.lire(
       File(p.join(data, 'lexiques', 'noms_propres.yaml')),
-    ).formes.toSet(),
+    ).formesCandidats.toSet(),
   );
   final derogations = lireDerogations(
     File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),

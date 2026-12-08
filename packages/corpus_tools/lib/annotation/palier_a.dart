@@ -49,7 +49,7 @@ Map<String, StatutEligibilite> statutsEligibilite(
     ReglesEligibilite(
       motsVides: lexiques.motsVides,
       negations: lexiques.negations,
-      nomsPropres: lexiques.formesNomsPropres,
+      nomsPropres: lexiques.formesNomsPropresCandidats,
     ).evaluerTout(
       versets,
       derogations: lireDerogations(
@@ -95,8 +95,13 @@ class LexiquesPalierA {
   /// Titres divins (formes exactes).
   final Set<String> titresDivins;
 
-  /// Formes exactes des noms propres.
+  /// Formes validées des noms propres (hors `a_verifier`) : masquables.
   late final Set<String> formesNomsPropres = nomsPropres.formes.toSet();
+
+  /// Formes candidates (y compris `a_verifier`) : éligibilité.
+  late final Set<String> formesNomsPropresCandidats = nomsPropres
+      .formesCandidats
+      .toSet();
 
   /// Calcul des mots masquables pour les versets d'**un** livre (LUM-024).
   CalculMasquables masquables(List<(String, String)> versetsDuLivre) =>
