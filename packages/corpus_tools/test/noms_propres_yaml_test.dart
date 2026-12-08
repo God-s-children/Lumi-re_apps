@@ -67,8 +67,9 @@ void main() {
     final candidats = extraireCandidats(
       versets.where((v) => livres.contains(v.$1.split('.').first)),
     );
+    // formesCandidats : inclut a_verifier (premier jet pas encore relu).
     final classes = {
-      ...lexique.formes,
+      ...lexique.formesCandidats,
       ...titres,
       ...lexique.rejetes,
       ...lexique.aTrancher,
