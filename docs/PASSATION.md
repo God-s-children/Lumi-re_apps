@@ -190,6 +190,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 **Suite** : fusionner #143 → #150 dans l’ordre ; puis LUM-050.
 ---
 
+## 9 décembre 2026 — Djo145 (Dev B) : LUM-074, cas limites de la progression
+
+**Fait (branche `lum-074-cas-limites`, partie de `lum-063-validation`)**
+- `packages/domain/lib/progress/series_lifecycle.dart` :
+  - `SeriesStore` (interface) et `InMemorySeriesStore` (tests) : la série est enregistrée **entière**, questions comprises, dès son démarrage ; Drift viendra avec LUM-091 et LUM-092 ;
+  - `seriesStarted()` (avec la graine et le nombre de questions), `seriesCompleted()`, `seriesAbandoned()`, `bookReset()` : les événements, construits au même endroit ;
+  - `resumeIndex()` et `unansweredQuestions()` : reprise sur la première question sans réponse (PROG-10) ;
+  - `ResetConfirmation` : la double confirmation de la remise à zéro (PROG-12), pour l'écran des paramètres.
+- `test/progression/cas_limites_test.dart` : les 8 cas limites de la section 11 de la feuille de route, plus la double confirmation.
+
+---
+
 ## 9 décembre 2026 — Djo145 (Dev B) : LUM-063, validateur des réponses
 
 **Fait (branche `lum-063-validation`, partie de `lum-062-noms-propres`)**
