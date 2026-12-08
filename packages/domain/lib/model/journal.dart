@@ -76,6 +76,11 @@ sealed class JournalEvent with _$JournalEvent {
 
     /// La graine, pour `started` seulement.
     int? seed,
+
+    /// Le nombre de questions de la série, pour `started` seulement : une
+    /// série n'est validée que si toutes ont reçu une réponse, et son score
+    /// est divisé par ce nombre (PROG-06, LUM-072).
+    int? questionCount,
   }) = SeriesEvent;
 
   /// Un palier de couverture franchi (PROG-04).
