@@ -23,6 +23,7 @@ export 'ports/ports.dart';
 export 'text/normaliser.dart';
 export 'validator/distance.dart';
 export 'validator/lexicons.dart';
+export 'validator/proper_names.dart';
 export 'validator/typed_input.dart';
 
 /// Version du paquet `domain`.
