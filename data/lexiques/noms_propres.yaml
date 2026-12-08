@@ -1337,7 +1337,7 @@ noms:
     variantes: []
     livre: Gen
     occurrences: 840
-    note: "indices : personne 141, lieu 300"
+    note: "lieu / tribu / personne selon le contexte ; type principal lieu (revue #142)"
   - canonique: "Judith"
     type: personne
     variantes: []
@@ -1954,6 +1954,12 @@ noms:
     occurrences: 3
     a_verifier: true
     note: "aucun indice de contexte"
+  - canonique: "On"
+    type: lieu
+    variantes: []
+    livre: Gen
+    occurrences: 1
+    note: "ville d’Égypte (d’On) ; « on » reste mot vide — forme exacte avant filtre ; pronom en tête de phrase ignoré (LUM-024/031, revue #142)"
   - canonique: "Onam"
     type: personne
     variantes: []
@@ -1972,12 +1978,6 @@ noms:
     livre: Gen
     occurrences: 13
     note: "indices : lieu 2.75"
-  - canonique: "Otez"
-    type: personne
-    variantes: []
-    livre: Gen
-    occurrences: 7
-    note: "indices : personne 2"
   - canonique: "Paddan"
     type: personne
     variantes: []
@@ -2039,11 +2039,11 @@ noms:
     occurrences: 291
     note: "indices : personne 100, lieu 39.75"
   - canonique: "Philistins"
-    type: personne
+    type: peuple
     variantes: []
     livre: Gen
     occurrences: 262
-    note: "indices : personne 16, lieu 1.75, peuple 3"
+    note: "peuple ; indices : personne 16, lieu 1.75, peuple 3 (revue #142)"
   - canonique: "Phérésiens"
     type: peuple
     variantes: []
@@ -3063,11 +3063,11 @@ noms:
     occurrences: 30
     note: "indices : personne 1, peuple 3"
   - canonique: "Lévites"
-    type: personne
+    type: peuple
     variantes: []
     livre: Exod
     occurrences: 266
-    note: "indices : personne 13, peuple 3"
+    note: "peuple ; indices : personne 13, peuple 3 (revue #142)"
   - canonique: "Machli"
     type: personne
     variantes: []
@@ -3447,11 +3447,11 @@ noms:
     occurrences: 5
     note: "indices : personne 10, lieu 1.25"
   - canonique: "Ammon"
-    type: personne
+    type: lieu
     variantes: []
     livre: Num
     occurrences: 97
-    note: "indices : personne 143, lieu 24"
+    note: "pays / peuple ammonite ; indices : personne 143, lieu 24 (revue #142)"
   - canonique: "Amramites"
     type: peuple
     variantes: []
@@ -5200,11 +5200,11 @@ noms:
     occurrences: 4
     note: "indices : lieu 2"
   - canonique: "Liban"
-    type: personne
+    type: lieu
     variantes: []
     livre: Deut
     occurrences: 71
-    note: "indices : personne 7"
+    note: "mont / région ; indices : personne 7 (revue #142)"
   - canonique: "Maacathiens"
     type: peuple
     variantes: ["Maacathien"]
@@ -5271,12 +5271,11 @@ noms:
     occurrences: 16
     note: "indices : peuple 3"
   - canonique: "Sion"
-    type: personne
+    type: lieu
     variantes: []
     livre: Deut
     occurrences: 167
-    a_verifier: true
-    note: "indices : personne 64, lieu 60.25"
+    note: "lieu ; indices : personne 64, lieu 60.25 (revue #142)"
   - canonique: "Sirion"
     type: personne
     variantes: []
@@ -7422,11 +7421,11 @@ noms:
     occurrences: 1
     note: "indices : peuple 3"
   - canonique: "Baal"
-    type: lieu
+    type: autre
     variantes: []
     livre: Judg
     occurrences: 65
-    note: "indices : personne 2, lieu 12.25"
+    note: "divinité ; indices : personne 2, lieu 12.25 (revue #142)"
   - canonique: "Baal-Berith"
     type: lieu
     variantes: []
@@ -9606,11 +9605,11 @@ noms:
     occurrences: 61
     note: "indices : personne 46, lieu 7.75"
   - canonique: "Astarté"
-    type: lieu
+    type: autre
     variantes: []
     livre: 1Kgs
     occurrences: 19
-    note: "indices : personne 1, lieu 3.25"
+    note: "divinité ; indices : personne 1, lieu 3.25 (revue #142)"
   - canonique: "Azaria"
     type: personne
     variantes: []
@@ -14685,11 +14684,11 @@ noms:
     a_verifier: true
     note: "indices : personne 1"
   - canonique: "Arabes"
-    type: personne
+    type: peuple
     variantes: []
     livre: 2Chr
     occurrences: 7
-    note: "indices : personne 2"
+    note: "peuple ; indices : personne 2 (revue #142)"
   - canonique: "Ben-Haïl"
     type: personne
     variantes: []
@@ -17095,13 +17094,6 @@ noms:
     occurrences: 1
     a_verifier: true
     note: "indices : personne 1"
-  - canonique: "Epouvantés"
-    type: personne
-    variantes: []
-    livre: Isa
-    occurrences: 1
-    a_verifier: true
-    note: "aucun indice de contexte"
   - canonique: "Gentils"
     type: personne
     variantes: []
@@ -21665,6 +21657,8 @@ rejetes:
     raison: "nom commun en tête de vers (38 fois en minuscule)"
   - forme: "Observent"
     raison: "nom commun en tête de vers (21 fois en minuscule)"
+  - forme: "Otez"
+    raison: "verbe (impératif), pas un nom (revue #142)"
   - forme: "Ont"
     raison: "mot vide"
   - forme: "Opérant"
@@ -22259,6 +22253,8 @@ rejetes:
     raison: "nom commun en tête de vers (51 fois en minuscule)"
   - forme: "Éphphatha"
     raison: "mot araméen (« ouvre-toi »), pas un nom"
+  - forme: "Epouvantés"
+    raison: "variante sans accent de « Épouvantés » ; nom commun, pas un nom (revue #142)"
   - forme: "Épouvantés"
     raison: "nom commun en tête de vers (2 fois en minuscule)"
   - forme: "Étaient"
@@ -22287,8 +22283,6 @@ a_trancher:
     question: "« Maître » (Jésus) : titre divin ?"
   - forme: "Oint"
     question: "« son Oint » : titre divin ?"
-  - forme: "On"
-    question: "ville d’On (d’On) : garder le nom avec forme exacte avant mots vides, mais le pronom « On » en tête de phrase est trop fréquent (Marc) pour l’inscrire sans règle de contexte"
   - forme: "Parole"
     question: "« la Parole » (Jean 1) : titre divin ?"
   - forme: "Puissant"

@@ -6,6 +6,7 @@ import 'package:corpus_tools/annotation/preannotation.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
+import 'package:corpus_tools/lexiques/lexique.dart';
 import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
 import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:path/path.dart' as p;
@@ -198,6 +199,7 @@ void main() {
           .readAsLinesSync()
           .where((l) => l.trim().isNotEmpty),
     };
+    final motsVides = lireLexique(File(p.join(lexiques, 'mots_vides.txt')));
     final dossier = Directory(
       p.join(racine.path, 'data', 'annotations', 'Mark'),
     );
@@ -209,6 +211,7 @@ void main() {
       entites: lireFormesEntites(File(p.join(dossier.path, 'entites.yaml'))),
       formesLexique: formesLexique,
       regles: lireRegles(fichierRegles, livre: 'Mark'),
+      motsVides: motsVides,
     );
 
     final chrono = Stopwatch()..start();

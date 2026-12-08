@@ -74,9 +74,9 @@ void main() {
       for (final ligne in lexique('titres_divins.txt').readAsLinesSync()) {
         if (ligne.trim().isNotEmpty) noms.add(normaliser(ligne));
       }
-      // « Aï » normalise en « ai » (mot vide) : collision volontaire, résolue
-      // en LUM-024 par la forme exacte avant le filtre des mots vides.
-      const collisionsVolontaires = {'ai'};
+      // « Aï » / « On » normalisent en mots vides : collisions volontaires,
+      // résolues en LUM-024/031 (forme exacte ; pronom en tête de phrase ignoré).
+      const collisionsVolontaires = {'ai', 'on'};
       expect(
         motsVides.intersection(noms).difference(collisionsVolontaires),
         isEmpty,
