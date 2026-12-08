@@ -146,6 +146,32 @@ Elie224 a confié LUM-040 à Djo145. Les choix sont dans la fiche **D24**, à va
 
 ---
 
+## 5 décembre 2026 — Djo145 (Dev B) : relectures, LUM-014, 003, 090, 080 et 032
+
+**Fait**
+- **Relectures de la chaîne** :
+  - approuvées : #130, #132, #133, #135, #136, #137, #138, #139, #140, #143, #146, #147, #148, #149, #150 ;
+  - **changements demandés** :
+    - **#142** : les entrées `a_verifier` sont consommées comme validées (« Heureux », « Pause »…), et « Fils » en début de phrase est classé titre divin ;
+    - **#144** : les motifs `liste` et `genealogie` excluent Mc 10:35, 14:41, 15:33, Gn 2:2, Gn 4:1… ;
+    - **#145** : les fragments « aujourd », « hui » et « quelqu », et les composés « est-ce », « lui-même », sont masquables.
+- **Décision proposée (#139)** : Père, Fils, Esprit et Saint sont des titres divins **seulement hors début de phrase**.
+- **LUM-014 (#15)** : `data/livres.yaml` (66 livres) et `test/livres_yaml_test.dart`, PR #151 sur `lum-016-corpus`. Le build `--check` passe avec les 66 livres : 31 170 versets, **24,8 Mo pour une limite de 25 Mo**.
+- **LUM-007 (#9)** : poste de Djo145 prêt, `fvm flutter doctor -v` sans erreur (Flutter 3.50.1, SDK Android 36, émulateur `Pixel_API_36`). Sortie postée sur #9 : Elie224 peut fermer le ticket.
+- **LUM-003 (#3)** : PR #152. Q6 : le POCO X5 5G de Djo145, un milieu de gamme, donc seuils divisés par deux (25 ms, 150 ms, 1,5 s). Q7 : 60/70/75 % et 2 séries validés.
+- **LUM-090 (#76)** : PR #153, sur `main`. Squelette de l'application : Riverpod (avec générateur), go_router et les 8 routes, localisation en français, thèmes clair et sombre (couleur provisoire jusqu'à LUM-106), écran d'erreur global avec « Signaler ». 17 tests. L'application a été lancée sur l'émulateur Android et dans Chrome. Avec Flutter 3.50, les délégués de traduction doivent venir de `material_ui` (voir la PR).
+- **LUM-080 (#69)** : PR #154, sur `main`. `docs/guide_editorial.md`. Il reste à le faire valider par Elie224 et par un relecteur extérieur.
+- **LUM-032 (#32)** : PR #155, sur `lum-031-preannotation`. Pré-annotateurs des locuteurs (paroles `\wj`, puis verbes de parole) et des péricopes. Les propositions de Marc sont au statut `propose`. Le format reçoit un champ `statut`, facultatif, pour les péricopes.
+
+**En attente**
+- Elie224 : corriger #142, #144 et #145, puis fusionner la chaîne dans l'ordre. #151 vient après #150.
+- LUM-040 (#41) ensemble : lundi 7 décembre au soir, heure à confirmer par Elie224.
+- Elie224 : relire #152, #153, #154 et #155, et lancer `fvm flutter test --platform chrome` dans `apps/mobile` (bloqué sur le poste de Djo145, même pour un test vide).
+
+**Suite pour Djo145** : LUM-040 lundi, puis 008 → 070 → 081 → 060… Presque tous les tickets de Dev B en J1 attendent LUM-040. Ceux qui ne l'attendaient pas sont faits (003, 007, 014, 080, 090, 032), sauf LUM-035 (événements de Marc, un travail de contenu à faire avec le relecteur).
+
+---
+
 ## 5 décembre 2026 — Elie224 (Dev A) : revue de LUM-023 à LUM-016
 
 **Corrigé (branche `lum-016-corpus`)**
