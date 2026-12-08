@@ -23,12 +23,12 @@ Lumière parle comme **un accompagnateur bienveillant** : quelqu'un qui étudie 
 
 - Les espaces et la ponctuation comptent.
 - **On compte après le remplacement des variables, avec leur valeur la plus longue.** Les plus longues aujourd'hui (`data/livres.yaml`) :
-  - `{livre.formeGenitive}` : 44 caractères, « de la première épître aux Thessaloniciens » ;
-  - `{livre.formeNominale}` : 41 caractères, « la première épître aux Thessaloniciens » ;
-  - `{livre.nomCourt}` : 22 caractères, « Cantique des cantiques » ;
+  - `{livre.formeGenitive}` : 41 caractères, « de la première épître aux Thessaloniciens » ;
+  - `{livre.formeNominale}` : 38 caractères, « la première épître aux Thessaloniciens » ;
+  - `{livre.nomCourt}` : 17 caractères, « 1 Thessaloniciens » ;
   - nombres : prévoir 3 chiffres pour `{score}`, `{total}`, `{pourcentage}` et `{revisionsDues}`.
 
-  Un message de bilan qui contient `{livre.formeGenitive}` dispose donc d'environ 95 caractères pour le reste.
+  Un message de bilan qui contient `{livre.formeGenitive}` dispose donc d'environ 99 caractères pour le reste.
 - Pour une grammaire (fragments), c'est la **combinaison la plus longue** qui compte.
 
 ## 3. Les variables
