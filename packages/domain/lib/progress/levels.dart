@@ -25,34 +25,47 @@ enum LevelState {
 }
 
 /// Le score d'une série : 1 par réponse juste, 0 par réponse fausse,
-/// divisé par le nombre de réponses (D24). 0 sans réponse.
-double seriesScore(SeriesRecord series) =>
-    series.answers.isEmpty ? 0 : series.correctCount / series.answers.length;
+/// divisé par le nombre de **questions** (section 4.5, D24). 0 si le
+/// nombre de questions est inconnu.
+double seriesScore(SeriesRecord series) {
+  final n = series.questionCount;
+  return n == null || n == 0 ? 0 : series.correctCount / n;
+}
 
-/// Vrai si la série terminée atteint le seuil de sa ligne de grille
-/// (PROG-06). Le calcul se fait en entiers : 7 sur 10 valide bien un seuil
-/// de 70 %.
+/// Vrai si la série est **complète** (toutes ses questions ont une
+/// réponse) et atteint le seuil de sa ligne de grille (PROG-06, section
+/// 4.5). Le calcul se fait en entiers : 7 sur 10 valide bien un seuil de
+/// 70 %.
 bool reachesThreshold(SeriesRecord series, int gridRow) {
   final threshold = (seriesPassThreshold(gridRow) * 100).round();
-  return series.answers.isNotEmpty &&
-      series.correctCount * 100 >= threshold * series.answers.length;
+  final n = series.questionCount;
+  return n != null &&
+      n > 0 &&
+      series.isComplete &&
+      series.correctCount * 100 >= threshold * n;
 }
 
 /// L'état d'une série d'après le journal : en cours, abandonnée, validée ou
-/// non validée. [questionCount] est le nombre de questions de la série :
-/// une série n'est validée que si toutes ont reçu une réponse.
+/// non validée. [questionCount] est le nombre de questions de la série
+/// (celui de la `Series`) ; il sert si l'événement `started` ne le donne
+/// pas. Une série n'est validée que si toutes ont reçu une réponse.
 SeriesState seriesStateOf(
   SeriesRecord series, {
   required int gridRow,
   required int questionCount,
-}) => switch (series.outcome) {
-  SeriesEventType.started => SeriesState.inProgress,
-  SeriesEventType.abandoned => SeriesState.abandoned,
-  SeriesEventType.completed =>
-    series.answers.length >= questionCount && reachesThreshold(series, gridRow)
-        ? SeriesState.passed
-        : SeriesState.failed,
-};
+}) {
+  final known = series.questionCount == null
+      ? series.copyWith(questionCount: questionCount)
+      : series;
+  return switch (series.outcome) {
+    SeriesEventType.started => SeriesState.inProgress,
+    SeriesEventType.abandoned => SeriesState.abandoned,
+    SeriesEventType.completed =>
+      reachesThreshold(known, gridRow)
+          ? SeriesState.passed
+          : SeriesState.failed,
+  };
+}
 
 /// Nombre minimal de versets nouveaux pour une série de découverte
 /// (GEN-04) : 10, ou 5 pour un livre à un seul niveau.
@@ -70,10 +83,9 @@ List<String> unseenVerses(BookState state, BookFacts facts, int level) => [
 bool isExhausted(BookState state, BookFacts facts, int level) =>
     unseenVerses(state, facts, level).length < minimumSeriesLength(facts);
 
-/// Nombre de séries de découverte validées à [level]. Une série terminée
-/// sans réponse à toutes ses questions ne peut pas être reconnue ici : le
-/// journal n'enregistre la fin (`completed`) qu'une fois toutes les
-/// questions répondues (PROG-06, PROG-10).
+/// Nombre de séries de découverte validées à [level] : terminées,
+/// complètes (toutes les questions ont une réponse) et au-dessus du seuil
+/// (PROG-06, section 4.5).
 int passedDiscoverySeries(BookState state, BookFacts facts, int level) => state
     .series
     .values
