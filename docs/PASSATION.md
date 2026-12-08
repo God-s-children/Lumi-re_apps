@@ -10,6 +10,23 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Djo145 (Dev B) : LUM-091, couche de données Android
+
+**Fait (branche `lum-091-donnees-android`, partie de `lum-074-cas-limites`, avec `lum-090-squelette` fusionnée)**
+- `apps/mobile/assets/corpus/` : le mini-corpus (LUM-008) et son manifeste, au format de `build/manifest.json`. `corpus_tools/tool/build_mini_corpus.dart` les écrit ; un test vérifie qu'ils sont identiques à la fixture de `domain`.
+- `apps/mobile/lib/data/` :
+  - `corpus_installer.dart` : copie le corpus des assets en `corpus-<version>.sqlite` seulement si sa version change (fichier temporaire renommé à la fin), puis supprime les anciennes versions ; `user.sqlite` n'est jamais touché ;
+  - `corpus_database.dart` : le corpus ouvert **en lecture seule** dès la connexion (`PRAGMA query_only`), lu par `SqlCorpusRepository` (domain) via `DriftSqlReader` ;
+  - `user_database.dart` : `user.sqlite` sur Drift (tables `events` et `series`), en arrière-plan (`NativeDatabase.createInBackground`), schéma versionné dans `drift_schemas/` ;
+  - `drift_stores.dart` : `DriftEventStore` (journal en ajout seul) et `DriftSeriesStore` (séries entières, LUM-074) ;
+  - `open_data_layer.dart` : `openDataLayer()`, avec un export conditionnel (Android ici, Web dans LUM-092) ; fournisseur Riverpod `coucheDonneesProvider`.
+- Tests : `test/data/` (copie du corpus, magasins Drift, mise à jour du corpus, lecture seule, migration) et `integration_test/mise_a_jour_corpus_test.dart`, **réussi sur l'émulateur Android** (Pixel, API 36).
+- Pour un nouveau schéma de `user.sqlite` : augmenter `schemaVersion`, écrire la migration, puis `dart run drift_dev make-migrations` dans `apps/mobile`.
+
+**Suite** : LUM-092 (couche de données Web).
+
+---
+
 ## 9 décembre 2026 — Djo145 (Dev B) : LUM-074, cas limites de la progression
 
 **Fait (branche `lum-074-cas-limites`, partie de `lum-063-validation`)**
