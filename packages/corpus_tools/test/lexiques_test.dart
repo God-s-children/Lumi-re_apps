@@ -74,7 +74,13 @@ void main() {
       for (final ligne in lexique('titres_divins.txt').readAsLinesSync()) {
         if (ligne.trim().isNotEmpty) noms.add(normaliser(ligne));
       }
-      expect(motsVides.intersection(noms), isEmpty);
+      // « Aï » normalise en « ai » (mot vide) : collision volontaire, résolue
+      // en LUM-024 par la forme exacte avant le filtre des mots vides.
+      const collisionsVolontaires = {'ai'};
+      expect(
+        motsVides.intersection(noms).difference(collisionsVolontaires),
+        isEmpty,
+      );
     },
     skip:
         lexique('noms_propres.yaml').existsSync() &&

@@ -135,7 +135,7 @@ void main() {
     });
   });
 
-  group('Correctif #142 : Aï et On avant les mots vides', () {
+  group('Correctif #142 : Aï / On avant les mots vides', () {
     test('Aï est un nom propre malgré ai mot vide', () {
       final gen = calcul('Gen');
       final mots = gen.pour(texte('Gen.12.8'));
@@ -144,18 +144,25 @@ void main() {
       expect(ai.first.categorie, CategorieMot.nomPropre);
     });
 
-    test('d\'On (ville) est un nom propre malgré on mot vide', () {
-      final gen = calcul('Gen');
-      final mots = gen.pour(texte('Gen.46.20'));
-      final on = mots.where((m) => m.forme == 'On');
-      expect(on, isNotEmpty);
-      expect(on.first.categorie, CategorieMot.nomPropre);
-    });
-
-    test('On en début de phrase (pronom) n\'est pas un nom propre', () {
+    test('On en tête de phrase (pronom) n\'est jamais masquable', () {
       final marc = calcul('Mark');
       final mots = marc.pour(texte('Mark.2.1'));
       expect(mots.map((m) => m.forme), isNot(contains('On')));
+    });
+
+    test('forme exacte On hors début de phrase : nom propre si au lexique', () {
+      // « On » (ville) reste dans a_trancher : le pronom capitalisé est trop
+      // fréquent. On vérifie le mécanisme sur un lexique local.
+      final local = CalculMasquables(
+        motsVides: lexiques.motsVides,
+        negations: lexiques.negations,
+        nomsPropres: {'On'},
+        titresDivins: const {},
+        versetsDuLivre: const [('x.1.1', 'prêtre d\'On.')],
+      );
+      final on = local.pour('prêtre d\'On.').where((m) => m.forme == 'On');
+      expect(on, isNotEmpty);
+      expect(on.first.categorie, CategorieMot.nomPropre);
     });
 
     test('ai et on minuscules restent des mots vides', () {

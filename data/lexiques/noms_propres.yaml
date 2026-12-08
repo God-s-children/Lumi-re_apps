@@ -1954,12 +1954,6 @@ noms:
     occurrences: 3
     a_verifier: true
     note: "aucun indice de contexte"
-  - canonique: "On"
-    type: lieu
-    variantes: []
-    livre: Gen
-    occurrences: 1
-    note: "ville d’Égypte (d’On) ; « on » reste mot vide — forme exacte avant filtre, hors début de phrase (LUM-024)"
   - canonique: "Onam"
     type: personne
     variantes: []
@@ -22293,6 +22287,8 @@ a_trancher:
     question: "« Maître » (Jésus) : titre divin ?"
   - forme: "Oint"
     question: "« son Oint » : titre divin ?"
+  - forme: "On"
+    question: "ville d’On (d’On) : garder le nom avec forme exacte avant mots vides, mais le pronom « On » en tête de phrase est trop fréquent (Marc) pour l’inscrire sans règle de contexte"
   - forme: "Parole"
     question: "« la Parole » (Jean 1) : titre divin ?"
   - forme: "Puissant"

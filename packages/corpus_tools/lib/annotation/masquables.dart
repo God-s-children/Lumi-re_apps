@@ -188,9 +188,9 @@ class CalculMasquables {
   /// égal, dans l'ordre du texte).
   ///
   /// La forme exacte d'un nom propre (majuscule, accents) est testée **avant**
-  /// le filtre des mots vides : ainsi « Aï » et « On » (ville) restent
-  /// masquables alors que « ai » et « on » restent des mots vides. En tête
-  /// de phrase, un homographe de mot vide (« On » pronom) est laissé de côté.
+  /// le filtre des mots vides : ainsi « Aï » reste masquable alors que « ai »
+  /// reste un mot vide. En tête de phrase, un homographe de mot vide
+  /// (« On » pronom) est laissé de côté même s'il est au lexique.
   List<MotMasquable> pour(String texte) {
     final occurrences = <String, int>{};
     final mots = <MotMasquable>[];
