@@ -96,29 +96,38 @@ const _d = MotifExclusion.denombrement;
 /// accents, ponctuation remplacée par des espaces.
 const List<_Motif> _motifs = [
   _Motif(_g, r'\bengendra\b'),
-  _Motif(_g, r'\bfils d', occurrences: 2, nomsPropres: 3),
+  _Motif(_g, r'\bfils d(?!e l homme)', occurrences: 2, nomsPropres: 3),
   _Motif(_d, r'\bmille\b', aussi: r'\bcents?\b'),
   _Motif(_g, r'\bvecut\b.*\bans\b|\bjours d.*\bfurent de\b.*\bans\b'),
   _Motif(
     _l,
     r'\b(voici|ce sont la|tels sont|telles sont|c etaient|ce furent) '
     r'(les|la|le) (fils|filles|chefs|familles|posterite|generations|noms|'
-    r'descendants)\b',
+    r'descendants|rois)(?! de l homme)\b',
   ),
   _Motif(_l, r'\bchef\b', occurrences: 3),
   _Motif(_g, r'\bnaquit\b', nomsPropres: 2),
   _Motif(_l, r'\bselon leurs (familles|generations)\b'),
   _Motif(_l, r'\bmourut\b.*\bregna\b'),
-  _Motif(_l, r'^(et )?(les )?(fils|filles) d'),
+  // Listes généalogiques (« Les fils de Japhet furent… », « Les fils de
+  // Gomer: A… »). Évite les récits (« Les fils de Zébédée… s'approchèrent »).
+  _Motif(_l, r'^(et )?(les )?(fils|filles) d(?!e l homme).*\b(furent|sont)\b'),
+  // Listes courtes « Les fils de X: A, B, C » (pas un récit long).
+  _Motif(_l, r'^(et )?(les )?(fils|filles) d(?!e l homme)\w* \w+( \w+){1,14}$'),
+  // « Fils de X… » en tête (1 Chroniques), hors « Fils de l'homme ».
+  _Motif(_l, r'^fils d(?!e l homme)', nomsPropres: 2),
   _Motif(_g, r'\bson fils\b', occurrences: 2),
   _Motif(
     _l,
-    r'\b(premier ne|second|troisieme|quatrieme|cinquieme|sixieme|septieme|'
-    r'huitieme|neuvieme|dixieme)\b',
+    r'(?<!\b(a|au|de) la )\b(premier ne|second|troisieme|quatrieme|cinquieme|'
+    r'sixieme|septieme|huitieme|neuvieme|dixieme)\b(?! (heure|jour|mois|fois))',
     occurrences: 2,
   ),
-  _Motif(_g, r'\b(naquirent|enfanta|engendrerent)\b', nomsPropres: 3),
-  _Motif(_l, r'\bposterite d'),
+  // Seuil 4 : évite Gn 4:1 (récit Adam/Ève/Caïn), garde les listes longues.
+  _Motif(_g, r'\b(naquirent|enfanta|engendrerent)\b', nomsPropres: 4),
+  // Seuil 3 : évite Rm 11:1 (Abraham, Benjamin), garde les listes de postérité.
+  _Motif(_l, r'\bposterite d', nomsPropres: 3),
+  _Motif(_g, r'\blivre de la posterite\b'),
   _Motif(_d, r'\btotal des\b'),
   _Motif(
     _l,
@@ -127,6 +136,7 @@ const List<_Motif> _motifs = [
   ),
   _Motif(_l, r'\bchefs? de (famille|maison)'),
   _Motif(_g, r'\ble nom de sa femme\b'),
+  // « des fils de … » en tête : listes (1 Chr), pas les récits « Les fils de ».
   _Motif(_l, r'^des (fils|\w+ites)\b'),
   _Motif(
     _l,
@@ -150,13 +160,19 @@ final List<(String, RegExp, int, int, RegExp?)> _motifsCompiles = [
 /// Les règles d'éligibilité, avec les lexiques dont elles ont besoin.
 class ReglesEligibilite {
   /// Crée les règles.
-  const ReglesEligibilite({
+  ///
+  /// [nomsPropres] : formes validées (hors `a_verifier`) pour le ratio 50 %.
+  /// [nomsPropresCandidats] : y compris `a_verifier`, pour les seuils des
+  /// motifs de généalogie / liste (le premier jet marque encore de vrais
+  /// noms) ; par défaut égal à [nomsPropres].
+  ReglesEligibilite({
     required this.motsVides,
     required this.negations,
     required this.nomsPropres,
+    Set<String>? nomsPropresCandidats,
     this.minMots = eligMinMots,
     this.maxNomsPropres = eligMaxNomsPropres,
-  });
+  }) : nomsPropresCandidats = nomsPropresCandidats ?? nomsPropres;
 
   /// Mots vides normalisés (LUM-020).
   final Set<String> motsVides;
@@ -164,8 +180,11 @@ class ReglesEligibilite {
   /// Négations normalisées (LUM-020).
   final Set<String> negations;
 
-  /// Formes exactes des noms propres (LUM-022), sans les titres divins.
+  /// Formes validées des noms propres (LUM-022), hors `a_verifier`.
   final Set<String> nomsPropres;
+
+  /// Formes candidates (y compris `a_verifier`) pour les seuils de motifs.
+  final Set<String> nomsPropresCandidats;
 
   /// Nombre minimal de mots porteurs de sens.
   final int minMots;
@@ -182,6 +201,7 @@ class ReglesEligibilite {
           m.group(0)!,
     ];
     final noms = porteurs.where(nomsPropres.contains).length;
+    final nomsCandidats = porteurs.where(nomsPropresCandidats.contains).length;
     StatutEligibilite exclu(String motif) => StatutEligibilite(
       eligible: false,
       motif: motif,
@@ -193,7 +213,7 @@ class ReglesEligibilite {
     for (final (motif, expression, occurrences, minNoms, aussi)
         in _motifsCompiles) {
       if (expression.allMatches(n).length >= occurrences &&
-          noms >= minNoms &&
+          nomsCandidats >= minNoms &&
           (aussi == null || aussi.hasMatch(n))) {
         return exclu(motif);
       }
