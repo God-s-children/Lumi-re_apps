@@ -22,6 +22,21 @@ const double seuilConfiance = 0.9;
 /// Un mot : lettres, éventuellement reliées par des traits d'union.
 final RegExp _mot = RegExp(r'\p{L}+(?:-\p{L}+)*', unicode: true);
 
+/// Caractères ignorés avant un mot pour savoir s'il commence une phrase.
+const String _ouvrants = ' \t«‹"“([—–-';
+
+/// Ponctuation qui termine une phrase.
+const String _finsDePhrase = '.!?:…';
+
+/// Teste si le mot à [position] commence une phrase.
+bool _debutDePhrase(String texte, int position) {
+  var i = position - 1;
+  while (i >= 0 && _ouvrants.contains(texte[i])) {
+    i--;
+  }
+  return i < 0 || _finsDePhrase.contains(texte[i]);
+}
+
 /// Une entité et les formes qui peuvent la désigner.
 typedef EntiteFormes = (String id, List<String> formes);
 
@@ -211,11 +226,16 @@ class ResultatPreannotation {
 }
 
 /// Pré-annote les [versets] d'un livre (identifiant et texte, dans l'ordre).
+///
+/// [motsVides] : si fourni, une forme du lexique dont la normalisation est
+/// un mot vide et qui commence une phrase (ex. pronom « On ») n'est pas
+/// traitée comme mention.
 ResultatPreannotation preannoter({
   required List<(String, String)> versets,
   required List<EntiteFormes> entites,
   required Set<String> formesLexique,
   required List<Regle> regles,
+  Set<String> motsVides = const {},
 }) {
   final parForme = <String, List<String>>{};
   final formesParEntite = <String, List<String>>{};
@@ -272,7 +292,13 @@ ResultatPreannotation preannoter({
       final forme = m.group(0)!;
       final candidates = parForme[forme];
       if (candidates == null) {
-        if (formesLexique.contains(forme)) sansEntite.add((id, forme));
+        if (formesLexique.contains(forme)) {
+          final n = normaliser(forme);
+          if (motsVides.contains(n) && _debutDePhrase(texte, m.start)) {
+            continue;
+          }
+          sansEntite.add((id, forme));
+        }
         continue;
       }
       final occurrence = occurrences[forme] = (occurrences[forme] ?? 0) + 1;
