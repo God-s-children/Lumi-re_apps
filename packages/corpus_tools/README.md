@@ -15,6 +15,8 @@ Toutes se lancent depuis ce dossier ; elles trouvent seules la racine du dépôt
 | `fvm dart run corpus_tools noms-propres` | LUM-021 | Extrait les noms propres candidats dans `build/noms_propres_candidats.csv`, à relire dans LUM-022. |
 | `fvm dart run corpus_tools annotations check [dossier]` | LUM-030 | Contrôle les fichiers d'annotation de `data/annotations/` (ou du dossier donné). Format : `docs/annotation/format.md`. |
 | `fvm dart run corpus_tools preannoter Mark` | LUM-031 | Propose une entité pour chaque mention de nom propre ; écrit `data/annotations/Mark/mentions.yaml` et `build/a_verifier_Mark.csv`. Règles : `data/regles/regles_preannotation.yaml`. |
+| `fvm dart run corpus_tools preannoter-locuteurs Mark` | LUM-032 | Propose le locuteur de chaque parole : paroles de Jésus balisées `\wj` dans l'USFM, puis verbes de parole suivis de « : » et sujet nommé le plus proche (d'après `mentions.yaml`). Écrit `data/annotations/Mark/locuteurs.yaml` et `build/a_verifier_locuteurs_Mark.csv`. |
+| `fvm dart run corpus_tools preannoter-pericopes Mark` | LUM-032 | Propose un découpage en péricopes (chapitres, titres de section `\s1`, transitions, paragraphes `\p`) ; écrit `data/annotations/Mark/pericopes.yaml`. |
 | `fvm dart run corpus_tools build` | LUM-016 | Prévu : construit `build/corpus.sqlite` et `build/manifest.json`. |
 
 ## Bibliothèque
