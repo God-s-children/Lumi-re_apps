@@ -1,12 +1,9 @@
 // Tests pour les correctifs de la revue Djo145 (#142, #144, #145).
 import 'dart:io';
 
-import 'package:corpus_tools/annotation/eligibilite.dart';
 import 'package:corpus_tools/annotation/masquables.dart';
 import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
-import 'package:corpus_tools/lexiques/lexique.dart';
-import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 
