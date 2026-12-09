@@ -261,6 +261,20 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-096, écran livre
+
+**Fait (branche `lum-096-ecran-livre`, partie de `lum-098-retour-bilan`)**
+- `apps/mobile/lib/livre/etat_livre.dart` : l'état d'un livre pour son écran, calculé avec les règles du domaine (LUM-072, LUM-073), rien n'est recalculé dans l'interface : état de chaque niveau, série à continuer, dernière série (score, validée, non validée ou abandonnée), séries validées, versets à revoir.
+- `lib/ui/livre/vue_livre.dart` : progression (« 10 versets vus sur 138 (7 %) »), une carte par niveau avec une icône et un mot (lisibles sans les couleurs), « Continuer » ou « Nouvelle série », et pour un niveau verrouillé « Validez 2 séries du niveau précédent pour l'ouvrir. ». Le bouton de révision n'apparaît qu'à partir de 5 versets dus (PROG-09) ; il mène à l'écran de révision, encore provisoire (LUM-099).
+- `etatDuLivreProvider` : l'écran livre relit son état dès qu'une série change le journal (début, réponse, fin, abandon).
+- Tests : `test/ui/livre_test.dart` (un test par état de niveau), `test/livre/etat_livre_test.dart`, et `test/app/routes_test.dart` qui tourne maintenant sur des données en mémoire.
+- **Vu dans Chrome** (vrai corpus de Marc) : livre → série → bilan → retour au livre, qui affiche « En cours », « Dernière série : 0/7, non validée. » et « 7 % ».
+- À savoir : avec l'extrait de test (`InMemoryCorpus.markSample`), le niveau 1 a moins de 10 versets ; il est donc « terminé » d'emblée (PROG-07). C'est la règle, pas un défaut.
+
+**Suite** : LUM-099 (révision), puis LUM-094 avec Elie224 (vrai générateur, maintenant dans `main`).
+
+---
+
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-098, retour, bilan et encouragements
 
 **Fait (branche `lum-098-retour-bilan`, partie de `lum-097-ecran-question`)**
