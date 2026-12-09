@@ -118,4 +118,46 @@ void main() {
     expect(noms.map((n) => n.normalizedForm), contains('jesus'));
     expect(noms.map((n) => n.canonicalForm), contains('Lévi'));
   });
+
+  group('banque d\'encouragements publiée (LUM-098)', () {
+    test('vide tant qu\'aucun message n\'est relu', () async {
+      expect(await corpus.encouragements(), isEmpty);
+    });
+
+    test('relit les colonnes écrites par corpus_tools build', () async {
+      final mem = sqlite3.openInMemory()
+        ..execute(
+          'CREATE TABLE encouragements (id TEXT PRIMARY KEY, '
+          'evenement TEXT NOT NULL, conditions_json TEXT NOT NULL, '
+          'texte TEXT NOT NULL)',
+        )
+        ..execute('INSERT INTO encouragements VALUES (?, ?, ?, ?)', [
+          'coverage_milestone_02',
+          'coverage_milestone',
+          '{"milestone":50}',
+          'La moitié de {livre.formeNominale} !',
+        ])
+        ..execute('INSERT INTO encouragements VALUES (?, ?, ?, ?)', [
+          'series_passed_01',
+          'series_passed',
+          '{"score_min":0.8,"level_max":3}',
+          'Série validée.',
+        ]);
+      addTearDown(mem.close);
+      final banque = await SqlCorpusRepository(Sqlite3Reader(mem))
+          .encouragements();
+      expect(banque.map((m) => m.id), [
+        'coverage_milestone_02',
+        'series_passed_01',
+      ]);
+      expect(banque[0].trigger, EncouragementTrigger.coverageMilestone);
+      expect(banque[0].conditions.milestone, 50);
+      expect(banque[0].text, 'La moitié de {livre.formeNominale} !');
+      expect(banque[1].conditions.scoreMin, 0.8);
+      expect(banque[1].conditions.levelMax, 3);
+      expect(banque.every((m) => m.active), isTrue);
+      final engine = BankEncouragementEngine.published(banque);
+      expect(engine.hasMessagesFor(EncouragementTrigger.seriesPassed), isTrue);
+    });
+  });
 }
