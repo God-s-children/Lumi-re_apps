@@ -1,4 +1,6 @@
 // LUM-042 : propriétés de melanger / entier (glados).
+// Glados s'appuie sur dart:math Random, qui refuse max=0 sous JS.
+@TestOn('vm')
 library;
 
 import 'package:domain/domain.dart';
