@@ -9,5 +9,6 @@ export 'edit_distance.dart';
 export 'generator_version.dart';
 export 'grid.dart';
 export 'patterns/patterns.dart';
+export 'perf.dart';
 export 'prng.dart';
 export 'seed.dart';
