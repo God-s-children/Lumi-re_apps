@@ -1904,7 +1904,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Travail à faire** : mesurer le temps de génération sur l'appareil Android de référence et dans Chrome. Optimiser si nécessaire : index SQLite, cache des entités par livre.
 
 **Critères d'acceptation**
-- [ ] Moins de 50 ms par question et moins de 300 ms par série, sur l'appareil Android et le navigateur de référence.
+- [ ] Dans Chrome (navigateur de référence) : moins de 50 ms par question et moins de 300 ms par série. Sur le POCO X5 5G (appareil Android de référence, milieu de gamme) : seuils divisés par deux, soit moins de 25 ms et moins de 150 ms (Q6).
 
 **Tests de validation**
 - `apps/mobile/integration_test/perf_generateur_test.dart`, qui produit un rapport de temps.
@@ -2715,7 +2715,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 
 **Critères d'acceptation**
 - [ ] L'application Android pèse moins de 50 Mo une fois installée.
-- [ ] Elle démarre en moins de 3 secondes sur l'appareil d'entrée de gamme.
+- [ ] Elle démarre en moins de 3 secondes sur un appareil d'entrée de gamme, soit moins de 1,5 seconde sur le POCO X5 5G de référence (Q6).
 - [ ] Le premier chargement Web (corpus compris) est mesuré sur une connexion 4G simulée, et un objectif est consigné.
 
 **Tests de validation**

@@ -296,7 +296,7 @@ Tous ces modèles sont en Dart pur, immuables, sérialisables en JSON et partag�
 - **GEN-07 Contexte.** On affiche ±k versets voisins selon la grille. Les versets `sensibleHorsContexte` sont toujours accompagnés d'au moins `CONTEXTE_MIN_SENSIBLE` versets de contexte. Le contexte n'est jamais marqué comme vu.
 - **GEN-08 Redistribution.** Si un patron n'est pas disponible (palier B absent pour ce livre, ou candidats insuffisants), son poids est réparti proportionnellement entre les autres patrons de la ligne.
 - **GEN-09 Série de révision.** Les candidats sont les `RevisionItem` arrivés à échéance pour le livre. Le patron doit si possible différer du dernier patron servi pour ce verset, et l'empreinte ne doit jamais être celle d'une question déjà servie. La longueur vaut `min(REVISION_LONGUEUR, nombre d'items dus)`, avec au minimum `REVISION_MIN`.
-- **GEN-10 Performance.** Générer une question prend moins de 50 ms, et construire une série moins de 300 ms, sur l'appareil Android de référence d'entrée de gamme et sur le navigateur de référence (Q6). Au-delà de 16 ms, le calcul sort du fil d'interface (CLI-04).
+- **GEN-10 Performance.** Générer une question prend moins de 50 ms, et construire une série moins de 300 ms, sur un appareil Android d'entrée de gamme et sur le navigateur de référence. L'appareil Android de référence retenu est le POCO X5 5G, de milieu de gamme : les seuils y sont divisés par deux, soit 25 ms et 150 ms (Q6). Au-delà de 16 ms, le calcul sort du fil d'interface (CLI-04).
 - **GEN-11 Tests de référence.** Pour chaque patron et chaque livre pilote, `GEN_GOLDEN_N` questions générées avec des graines fixes sont enregistrées comme résultats de référence. Toute différence fait échouer l'intégration continue, sauf si la version du générateur a été changée volontairement.
 
 ### Patrons
@@ -530,7 +530,7 @@ Les valeurs ci-dessous sont des valeurs de départ, à calibrer en phases 4 à 6
 | P4-L4 | Patrons `TROU_CHOIX`, `TROU_LIBRE` et `CHAPITRE` | GEN-06, GEN-07, table des patrons | Tests de référence sur Marc. 50 questions par patron relues sans erreur bloquante. |
 | P4-L5 | Patrons `EPISODE`, `QUI`, `ORDRE` et `VF` | idem | Idem. Pour `VF` : aucune modification de verbe, de négation ou de nombre (test dédié). |
 | P4-L6 | Construction des séries de découverte et de révision, grille et redistribution | GEN-04, GEN-05, GEN-08, GEN-09 | Tests sur un livre à un seul niveau, sur un livre sans palier B et sur un pool épuisé. |
-| P4-L7 | Mesures de performance | GEN-10 | Seuils respectés sur l'appareil de référence. |
+| P4-L7 | Mesures de performance | GEN-10 | Seuils respectés sur les appareils de référence (Q6 : seuils divisés par deux sur le POCO X5 5G). |
 
 ### P5 — Validateur
 
@@ -579,7 +579,7 @@ Les valeurs ci-dessous sont des valeurs de départ, à calibrer en phases 4 à 6
 | Lot | Contenu | Critères d'acceptation |
 | --- | --- | --- |
 | P9-L1 | Relecture théologique et linguistique d'un échantillon de questions générées : 30 par patron pour chaque livre annoté en B, 10 par livre pour le palier A | Taux d'erreur bloquante inférieur à 2 %. Les causes sont corrigées dans les règles ou les annotations, jamais question par question. |
-| P9-L2 | Matrice d'appareils et de navigateurs (Android d'entrée de gamme et récent, tablette Android, Chrome, Firefox, Edge, Safari sur macOS et sur iPhone) | Parcours complet sur chaque cible. |
+| P9-L2 | Matrice d'appareils et de navigateurs (Android d'entrée de gamme et récent, dont le POCO X5 5G de référence (Q6), tablette Android, Chrome, Firefox, Edge, Safari sur macOS et sur iPhone) | Parcours complet sur chaque cible. |
 | P9-L3 | Poids, mémoire, temps de démarrage | Sous les seuils fixés. |
 | P9-L4 | Robustesse : arrêt brutal, mode avion, changement d'heure, import de sauvegarde | Aucun bloqueur. |
 | P9-L5 | Fiche Google Play, politique de confidentialité et formulaire « Sécurité des données » | Rédigés et cohérents avec CLI-08 et Q1. |
@@ -738,8 +738,8 @@ Cette section ne compte que les frais de plateformes, pas le temps de développe
 | Q3 | Source de notoriété (références croisées ouvertes) et sa licence | ✅ Décidé : OpenBible.info (CC-BY), licence à relire dans LUM-025 | P2-L4 |
 | Q4 | Nom de l'application et identité visuelle | ✅ Nom décidé : **Lumière** ; identité visuelle dans LUM-106 | P8-L8, P9-L5 |
 | Q5 | Compte développeur Google personnel ou organisation ? | ✅ Décidé : personnel, d'où le test fermé obligatoire (D17) | P10 |
-| Q6 | Appareils de référence pour les mesures de performance | À trancher en P0 (LUM-003). Recommandation : un Android d'entrée de gamme (2 à 3 Go de RAM) et Chrome sur un ordinateur portable ordinaire | GEN-10, P9 |
-| Q7 | Valeurs définitives de `SEUIL_VALIDATION` et `NIVEAU_SERIES_VALIDEES` | À revoir après J1 et après la bêta (valeurs de départ : 60 / 70 / 75 % et 2 séries) | — |
+| Q6 | Appareils de référence pour les mesures de performance | ✅ Décidé : le POCO X5 5G de Djo145 (milieu de gamme, donc seuils divisés par deux) et Chrome sur un ordinateur portable ordinaire | GEN-10, P9 |
+| Q7 | Valeurs définitives de `SEUIL_VALIDATION` et `NIVEAU_SERIES_VALIDEES` | ✅ Valeurs de départ décidées : 60 / 70 / 75 % et 2 séries ; à revoir après J1 et après la bêta | — |
 | Q8 | Méthodes de connexion (J5) | ✅ Décidé : Google uniquement (D21) | P12 |
 | Q9 | Nom de domaine | ✅ Décidé : le site sur votre propre domaine dès le lancement, l'API sur `api.<domaine>` à J5. Le nom exact est à choisir dans LUM-108 | P11, P12 |
 
