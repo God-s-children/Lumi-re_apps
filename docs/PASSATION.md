@@ -10,6 +10,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-043, patron TROU_CHOIX
+
+**Fait (branche `cursor/lum-043-trou-choix-4106`, sur LUM-042)**
+- `generateFillBlankChoice` : trous pondérés, distracteurs par proximité (grille 4.3), mélange déterministe.
+- Grille `gridRowSettings`, vivier `buildDistractorPool`, distance d'édition.
+- Tests `test/patterns/trou_choix_test.dart` (déterminisme, choix, catégories, proximité 1/6/9, 1 000 graines).
+- Grille de relecture `docs/relectures/trou_choix_Mark.csv` (50 questions Marc 1–4, `questionProblems` vide).
+
+**Suite pour Elie224** : LUM-044 (TROU_LIBRE) ou LUM-045 (CHAPITRE).
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-042, graine / PRNG / empreinte
 
 **Fait (branche `cursor/lum-042-prng-4106`, sur LUM-041)**
