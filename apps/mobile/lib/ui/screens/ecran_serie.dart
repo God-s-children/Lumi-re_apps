@@ -48,7 +48,8 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
       idLivre: widget.idLivre,
       niveau: widget.niveau,
     );
-    _session = session;
+    // La barre du haut (bouton « Abandonner ») dépend aussi de la session.
+    if (mounted) setState(() => _session = session);
     return session;
   }
 
