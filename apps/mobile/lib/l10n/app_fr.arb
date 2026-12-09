@@ -10,7 +10,58 @@
   "@livreNiveau": {
     "placeholders": { "n": { "type": "int", "example": "1" } }
   },
-  "livreRevision": "Révision",
+  "livreChargement": "Lecture de votre progression…",
+  "livreProgression": "{vus} versets vus sur {total} ({pourcentage} %)",
+  "@livreProgression": {
+    "placeholders": {
+      "vus": { "type": "int" },
+      "total": { "type": "int" },
+      "pourcentage": { "type": "int" }
+    }
+  },
+  "livreEtatVerrouille": "Verrouillé",
+  "livreEtatOuvert": "Ouvert",
+  "livreEtatEnCours": "En cours",
+  "livreEtatTermine": "Terminé",
+  "livreCommentOuvrir": "Validez {n} séries du niveau précédent pour l'ouvrir.",
+  "@livreCommentOuvrir": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "livreSeriesValidees": "Séries validées : {validees} sur {requises} pour ouvrir le niveau suivant.",
+  "@livreSeriesValidees": {
+    "placeholders": {
+      "validees": { "type": "int" },
+      "requises": { "type": "int" }
+    }
+  },
+  "livreNiveauTermine": "Tous les versets de ce niveau sont vus.",
+  "livreSerieEnCours": "Série en cours : question {suivante} sur {total}.",
+  "@livreSerieEnCours": {
+    "placeholders": {
+      "suivante": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "livreSerieEnCoursSansTotal": "Une série est en cours.",
+  "livreDerniereValidee": "Dernière série : {score}/{total}, validée.",
+  "@livreDerniereValidee": {
+    "placeholders": { "score": { "type": "int" }, "total": { "type": "int" } }
+  },
+  "livreDerniereNonValidee": "Dernière série : {score}/{total}, non validée.",
+  "@livreDerniereNonValidee": {
+    "placeholders": { "score": { "type": "int" }, "total": { "type": "int" } }
+  },
+  "livreDerniereAbandonnee": "Dernière série : abandonnée.",
+  "livreContinuer": "Continuer",
+  "livreNouvelleSerie": "Nouvelle série",
+  "livreActionNiveau": "Niveau {n} : {action}",
+  "@livreActionNiveau": {
+    "placeholders": { "n": { "type": "int" }, "action": { "type": "String" } }
+  },
+  "livreRevisionDue": "{n, plural, =1{Révision : 1 verset à revoir} other{Révision : {n} versets à revoir}}",
+  "@livreRevisionDue": {
+    "placeholders": { "n": { "type": "int" } }
+  },
   "serieTitre": "Série : {nom}, niveau {n}",
   "@serieTitre": {
     "placeholders": {

@@ -1,9 +1,15 @@
 // LUM-090 : chaque route s'affiche, et le retour remonte d'un niveau.
+import 'package:domain/domain.dart';
+import 'package:domain/testing/testing.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:lumiere/app/app.dart';
+import 'package:lumiere/data/data_layer.dart';
+import 'package:lumiere/livre/etat_livre.dart';
+import 'package:lumiere/providers/couche_donnees.dart';
+import 'package:lumiere/providers/livre.dart';
 import 'package:lumiere/providers/routeur.dart';
 
 Future<GoRouter> ouvrir(WidgetTester tester, String adresse) async {
@@ -11,7 +17,41 @@ Future<GoRouter> ouvrir(WidgetTester tester, String adresse) async {
   addTearDown(routeur.dispose);
   await tester.pumpWidget(
     ProviderScope(
-      overrides: [routeurProvider.overrideWithValue(routeur)],
+      overrides: [
+        routeurProvider.overrideWithValue(routeur),
+        // Les données en mémoire (extrait de Marc) : l'écran livre et la
+        // série se chargent comme dans l'application.
+        coucheDonneesProvider.overrideWith(
+          (ref) async => DataLayer(
+            corpus: InMemoryCorpus.markSample(),
+            events: InMemoryEventStore(),
+            series: InMemorySeriesStore(),
+            storage: 'mémoire',
+            close: () async {},
+          ),
+        ),
+        // L'extrait n'a pas assez de versets pour une série au sens de
+        // PROG-07 : l'état du livre est fixé, niveau 1 ouvert.
+        etatDuLivreProvider.overrideWith(
+          (ref, idLivre) async => EtatLivre(
+            idLivre: idLivre,
+            versetsVus: 0,
+            versetsEligibles: 138,
+            pourcentage: 0,
+            versetsDus: 0,
+            revisionProposee: false,
+            niveaux: const [
+              EtatNiveau(
+                niveau: 1,
+                etat: LevelState.open,
+                seriesValidees: 0,
+                peutCommencer: true,
+              ),
+              EtatNiveau(niveau: 2, etat: LevelState.locked, seriesValidees: 0),
+            ],
+          ),
+        ),
+      ],
       child: const LumiereApp(),
     ),
   );
@@ -65,7 +105,8 @@ void main() {
     await tester.tap(find.text('Marc'));
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/livre/Mark');
-    await tester.tap(find.text('Niveau 1'));
+    // Écran livre (LUM-096) : le niveau 1 est ouvert.
+    await tester.tap(find.text('Nouvelle série'));
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/livre/Mark/niveau/1/serie');
   });
