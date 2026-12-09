@@ -190,6 +190,19 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 **Suite** : fusionner #143 → #150 dans l’ordre ; puis LUM-050.
 ---
 
+## 9 décembre 2026 — Djo145 (Dev B) : LUM-062, noms propres et noms voisins
+
+**Fait (branche `lum-062-noms-propres`, partie de `lum-061-distance`)**
+- `packages/domain/lib/validator/proper_names.dart` : `ProperNameLexicon`, construit à partir de `CorpusRepository.properNames()`. `accepts()` / `check()` : une faute au plus sur un nom propre ; accents, majuscules et ponctuation ignorés ; variantes acceptées sans faute ; **anti-confusion** (refus si la saisie est aussi proche d'un autre nom) ; deux noms qui ne diffèrent que par l'accent (Saul, Saül) : taper exactement l'autre est refusé.
+- `test/validateur/noms_propres_test.dart`, sur le vrai `data/lexiques/noms_propres.yaml` sans les entrées `a_verifier` : les critères du ticket et 20 paires de noms voisins extraites automatiquement.
+
+**Pour Elie224 (corpus, avant la tranche verticale)** :
+- la table `proper_names` de `corpus.sqlite` contient encore les entrées `a_verifier` (« Heureux », « Pause », « O », « Amen » en `personne`) : à exclure, comme pour l'éligibilité ;
+- sa clé `forme_norm` fusionne Saul et Saül (le roi disparaît) : proposition, clé `(forme_norm, canonique)` ;
+- « Marthe » est encore `a_verifier` dans le lexique : à valider (relecture J2).
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-061, distance et seuils
 
 **Fait (branche `lum-061-distance`, partie de `lum-060-saisie`)**
