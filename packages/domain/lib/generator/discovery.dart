@@ -5,6 +5,7 @@ import '../config/parametres.dart';
 import '../model/corpus.dart';
 import '../model/projections.dart';
 import '../model/question.dart';
+import '../model/question_checks.dart';
 import '../model/series.dart';
 import '../model/tier_b.dart';
 import '../ports/corpus_repository.dart';
@@ -481,12 +482,13 @@ bool _patternPossible(
       if (!book.hasTierB) return false;
       final need = _orderNeed(ctx.gridRow);
       final rem = remaining.toSet();
-      final bySeq = <String, int>{};
+      final bySeq = <String, Set<String>>{};
       for (final e in ctx.events) {
         if (!rem.contains(e.keyVerseId)) continue;
-        bySeq[e.sequence] = (bySeq[e.sequence] ?? 0) + 1;
+        // Compter les libellés distincts (D24), pas les événements bruts.
+        (bySeq[e.sequence] ??= {}).add(e.label);
       }
-      return bySeq.values.any((n) => n >= need);
+      return bySeq.values.any((labels) => labels.length >= need);
   }
 }
 
@@ -554,14 +556,23 @@ Question? _tryGenerate({
 }) {
   final rng = Prng(qSeed ^ 0xA5A5A5A5);
 
+  Question? accept(Question? q) {
+    if (q == null) return null;
+    // Contrat SeriesGenerator / D24 : jamais de question avec problème.
+    if (questionProblems(q, verses: ctx.verseById).isNotEmpty) return null;
+    return q;
+  }
+
   if (pattern == PatternId.order) {
-    return generateOrder(
-      bookEvents: ctx.events,
-      hasTierB: ctx.book.hasTierB,
-      gridRow: ctx.gridRow,
-      seed: qSeed,
-      corpusVersion: ctx.corpusVersion,
-      allowedKeyVerseIds: remaining,
+    return accept(
+      generateOrder(
+        bookEvents: ctx.events,
+        hasTierB: ctx.book.hasTierB,
+        gridRow: ctx.gridRow,
+        seed: qSeed,
+        corpusVersion: ctx.corpusVersion,
+        allowedKeyVerseIds: remaining,
+      ),
     );
   }
 
@@ -584,13 +595,15 @@ Question? _tryGenerate({
       gridRow: ctx.gridRow,
       sensitive: ann.sensitiveOutOfContext,
     );
-    final q = _generateOne(
-      pattern: pattern,
-      verse: verse,
-      annotation: ann,
-      seed: qSeed,
-      contextVerseIds: context,
-      ctx: ctx,
+    final q = accept(
+      _generateOne(
+        pattern: pattern,
+        verse: verse,
+        annotation: ann,
+        seed: qSeed,
+        contextVerseIds: context,
+        ctx: ctx,
+      ),
     );
     if (q != null) return q;
   }

@@ -18,6 +18,40 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : correctif ORDRE (revue Djo #178)
+
+**Fait (branche `cursor/lum-053-perf-ci-4106`, tip #186)**
+- `generateOrder` : un libellé unique par suite (D24) ; `null` si ambigu.
+- `DiscoverySeriesGenerator` : filet `questionProblems` avant d’accepter une question.
+- `generatorVersion` → `2` ; goldens régénérés (dont `order.json`).
+
+**Suite pour Elie224** : attendre restack `#156` sur `main` ; LUM-065 ensuite.
+
+**Pour Djo145** : revalider #178 / tip #186 après ce correctif.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : revue locale + CI tip 053
+
+**Fait**
+- Revue croisée Elie/Djo + batterie de tests tip `#184` (domain 172/143, golden, perf, mobile).
+- Props Glados marquées `@TestOn('vm')` (Random JS refuse max=0).
+
+**Suite pour Elie224** : relecture PRs Djo `#152`–`#168` ; LUM-065 dès que 063/071/083 branchables.
+
+**Pour Djo145** : fusionner `#130`→`#150`, résoudre `#156`, relire `#166` et échantillon `#171`→`#184`.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-053, perf générateur
+
+**Fait (branche `cursor/lum-053-perf-4106`, sur LUM-052)**
+- Seuils GEN-10 dans `parametres` ; `measureSeriesGeneration` ; `dart test -t perf`.
+- `apps/mobile/integration_test/perf_generateur_test.dart` + `docs/qualite/performances.md` (VM ≈ 22 ms/série).
+
+**Suite pour Elie224** : bloqué sur Djo pour LUM-065 (063/071/083) et LUM-094 ; LUM-037 après 033–036.
+
+**Pour Djo145** : relecture chaîne générateur ; prioriser 071→073 et validateur/encouragements pour débloquer 065.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-052, tests golden du générateur
 
 **Fait (branche `cursor/lum-052-golden-4106`, sur LUM-051)**
