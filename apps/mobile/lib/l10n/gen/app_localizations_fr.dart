@@ -132,4 +132,86 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get inconnu => 'inconnu';
+
+  @override
+  String questionProgression(int n, int total) {
+    return '$n/$total';
+  }
+
+  @override
+  String get questionValider => 'Valider';
+
+  @override
+  String get questionSuivante => 'Question suivante';
+
+  @override
+  String get questionVoirBilan => 'Voir le bilan';
+
+  @override
+  String get questionAbandonner => 'Abandonner';
+
+  @override
+  String get questionAbandonnerTitre => 'Abandonner la série ?';
+
+  @override
+  String get questionAbandonnerTexte =>
+      'La série ne sera pas validée. Les questions déjà répondues restent comptées.';
+
+  @override
+  String get questionAbandonnerConfirmer => 'Abandonner';
+
+  @override
+  String get questionContinuer => 'Continuer la série';
+
+  @override
+  String get questionVrai => 'Vrai';
+
+  @override
+  String get questionFaux => 'Faux';
+
+  @override
+  String questionTrou(int n) {
+    return 'Mot manquant $n';
+  }
+
+  @override
+  String get questionTrouUnique => 'Mot manquant';
+
+  @override
+  String get questionMonter => 'Monter';
+
+  @override
+  String get questionDescendre => 'Descendre';
+
+  @override
+  String get questionJuste => 'Juste !';
+
+  @override
+  String get questionFausse => 'Ce n\'est pas la bonne réponse.';
+
+  @override
+  String questionReponseAttendue(String reponse) {
+    return 'Réponse attendue : $reponse';
+  }
+
+  @override
+  String questionMotsManquants(String mots) {
+    return 'Il manquait : $mots';
+  }
+
+  @override
+  String questionReference(String livre, int chapitre, int verset) {
+    return '$livre $chapitre:$verset';
+  }
+
+  @override
+  String get serieChargement => 'Préparation de la série…';
+
+  @override
+  String get serieEpuisee => 'Vous avez vu tous les versets de ce niveau.';
+
+  @override
+  String serieTerminee(int score, int total) {
+    return 'Série terminée : $score/$total.';
+  }
 }
