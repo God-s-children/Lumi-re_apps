@@ -38,6 +38,10 @@ jobs:
         working-directory: packages/domain
         run: dart test -p chrome test/text/
 
+      - name: Déterminisme PRNG VM et Chrome (LUM-042)
+        working-directory: packages/domain
+        run: dart test -p vm,chrome -t determinisme
+
       - name: Tests des outils du corpus
         working-directory: packages/corpus_tools
         run: dart test
