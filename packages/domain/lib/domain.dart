@@ -27,6 +27,8 @@ export 'validator/lexical_answer_validator.dart';
 export 'validator/lexicons.dart';
 export 'validator/proper_names.dart';
 export 'validator/typed_input.dart';
+export 'generator/generator.dart';
 
 /// Version du paquet `domain`.
+
 const String domainVersion = '0.0.1';

@@ -3,14 +3,17 @@ import '../model/tier_b.dart';
 
 /// Lecture du corpus (`corpus.sqlite`, LUM-016), en lecture seule.
 ///
-/// Implémentations : `InMemoryCorpus` (tests, LUM-040), puis SQLite sur
-/// Android et sur le Web (LUM-091, LUM-092). LUM-041 peut compléter cette
-/// interface ; toute modification est relue par les deux développeurs
-/// (CODEOWNERS).
+/// Implémentations : `InMemoryCorpus` (tests, LUM-040 / LUM-041),
+/// `SqlCorpusRepository` (tests via `package:sqlite3`, LUM-008 / LUM-041),
+/// puis Drift sur Android et sur le Web (LUM-091, LUM-092). Toute
+/// modification est relue par les deux développeurs (CODEOWNERS).
 ///
 /// Les listes sont renvoyées dans l'ordre canonique (livres, chapitres,
 /// versets). Un identifiant inconnu donne `null` ou une liste vide, jamais
 /// une exception.
+///
+/// Les deux implémentations de test passent la même batterie
+/// `test/corpus/corpus_contract_test.dart` (LUM-041).
 abstract interface class CorpusRepository {
   /// Version du corpus et de l'allocation des niveaux.
   Future<CorpusManifest> manifest();
