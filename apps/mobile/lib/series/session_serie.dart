@@ -1,3 +1,4 @@
+import 'package:domain/config/parametres.dart';
 import 'package:domain/domain.dart';
 
 import '../data/data_layer.dart';
@@ -39,13 +40,95 @@ class SessionSerie {
     String Function()? nouvelId,
     DateTime Function()? maintenant,
   }) async {
-    final id = nouvelId ?? newEventId;
+    final etat = projectJournal(await donnees.events.byBook(idLivre))
+        .book(idLivre);
+    return _ouvrir(
+      donnees: donnees,
+      generateur: generateur,
+      validateur: validateur,
+      encouragements: encouragements,
+      nouvelId: nouvelId ?? newEventId,
+      maintenant: maintenant ?? () => DateTime.now().toUtc(),
+      etat: etat,
+      enCours: discoverySeriesInProgress(etat, niveau),
+      demande: (id) => SeriesRequest(
+        seriesId: id,
+        profileId: profilLocal,
+        bookId: idLivre,
+        level: niveau,
+        kind: SeriesKind.discovery,
+        index: etat.series.values
+            .where((s) => s.kind == SeriesKind.discovery && s.level == niveau)
+            .length,
+        seenVerseIds: etat.seen.keys.toList(),
+      ),
+    );
+  }
+
+  /// Ouvre la série de révision de [idLivre] (LUM-099, PROG-09) : reprend
+  /// celle qui est en cours, ou en génère une sur les versets arrivés à
+  /// échéance. Renvoie `null` s'il y en a moins de 5, ou si le générateur
+  /// n'a plus de question nouvelle à poser sur eux (GEN-09).
+  static Future<SessionSerie?> ouvrirRevision({
+    required DataLayer donnees,
+    required SeriesGenerator generateur,
+    required AnswerValidator validateur,
+    required String idLivre,
+    BankEncouragementEngine? encouragements,
+    String Function()? nouvelId,
+    DateTime Function()? maintenant,
+  }) async {
     final horloge = maintenant ?? () => DateTime.now().toUtc();
     final etat = projectJournal(await donnees.events.byBook(idLivre))
         .book(idLivre);
+    final enCours = etat.series.values
+        .where((s) => s.kind == SeriesKind.review && s.isInProgress)
+        .firstOrNull;
+    final dus = dueItems(etat, horloge());
+    if (enCours == null && dus.length < reviewMinDueItems) return null;
+    return _ouvrir(
+      donnees: donnees,
+      generateur: generateur,
+      validateur: validateur,
+      encouragements: encouragements,
+      nouvelId: nouvelId ?? newEventId,
+      maintenant: horloge,
+      etat: etat,
+      enCours: enCours,
+      demande: (id) => SeriesRequest(
+        seriesId: id,
+        profileId: profilLocal,
+        bookId: idLivre,
+        // Le niveau d'une question de révision est celui de son verset ;
+        // celui-ci ne sert que si l'annotation n'en donne pas.
+        level: 1,
+        kind: SeriesKind.review,
+        index: etat.series.values
+            .where((s) => s.kind == SeriesKind.review)
+            .length,
+        dueItems: dus,
+        // Aucune question déjà posée n'est reposée telle quelle (GEN-09).
+        servedFingerprints: {
+          for (final e in etat.events.whereType<AnswerEvent>()) e.fingerprint,
+        }.toList(),
+      ),
+    );
+  }
 
+  /// Reprend [enCours] si la série est encore dans le magasin, sinon en
+  /// génère une avec [demande] et inscrit son début au journal.
+  static Future<SessionSerie?> _ouvrir({
+    required DataLayer donnees,
+    required SeriesGenerator generateur,
+    required AnswerValidator validateur,
+    required BankEncouragementEngine? encouragements,
+    required String Function() nouvelId,
+    required DateTime Function() maintenant,
+    required BookState etat,
+    required SeriesRecord? enCours,
+    required SeriesRequest Function(String id) demande,
+  }) async {
     // Une série commencée et non terminée reprend à la question suivante.
-    final enCours = discoverySeriesInProgress(etat, niveau);
     if (enCours != null) {
       final serie = await donnees.series.load(enCours.seriesId);
       if (serie != null) {
@@ -55,8 +138,8 @@ class SessionSerie {
           encouragements: encouragements,
           serie: serie,
           index: resumeIndex(serie, etat) ?? serie.questions.length,
-          nouvelId: id,
-          maintenant: horloge,
+          nouvelId: nouvelId,
+          maintenant: maintenant,
         )..justes = enCours.correctCount;
         await session._chargerLivre();
         // Toutes les réponses étaient données, mais l'application s'est
@@ -70,20 +153,7 @@ class SessionSerie {
       }
     }
 
-    final dejaJouees = etat.series.values
-        .where((s) => s.kind == SeriesKind.discovery && s.level == niveau)
-        .length;
-    final serie = await generateur.buildSeries(
-      SeriesRequest(
-        seriesId: id(),
-        profileId: profilLocal,
-        bookId: idLivre,
-        level: niveau,
-        kind: SeriesKind.discovery,
-        index: dejaJouees,
-        seenVerseIds: etat.seen.keys.toList(),
-      ),
-    );
+    final serie = await generateur.buildSeries(demande(nouvelId()));
     if (serie == null) return null;
     // La série est gardée entière avant tout (LUM-074), puis son début est
     // inscrit au journal, avec son nombre de questions (LUM-072).
@@ -91,10 +161,10 @@ class SessionSerie {
     final manifeste = await donnees.corpus.manifest();
     await donnees.events.append(
       seriesStarted(serie, (
-        eventId: id(),
+        eventId: nouvelId(),
         profileId: profilLocal,
         deviceId: appareilLocal,
-        occurredAt: horloge(),
+        occurredAt: maintenant(),
         corpusVersion: manifeste.corpusVersion,
         generatorVersion: generateur.version,
       )),
@@ -105,8 +175,8 @@ class SessionSerie {
       encouragements: encouragements,
       serie: serie,
       index: 0,
-      nouvelId: id,
-      maintenant: horloge,
+      nouvelId: nouvelId,
+      maintenant: maintenant,
     );
     await session._chargerLivre();
     await session._chargerVersets();
