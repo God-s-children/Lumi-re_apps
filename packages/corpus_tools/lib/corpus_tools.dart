@@ -6,7 +6,51 @@ library;
 const String usage = '''
 corpus_tools : outils du corpus de Lumière.
 
-Commandes prévues :
-  build    construit build/corpus.sqlite et build/manifest.json (LUM-016)
-  check    contrôle l'intégrité du texte (LUM-015)
+Commandes :
+  check    contrôle l'intégrité du texte et de la versification, écrit
+           build/rapport_integrite.md et échoue sur toute anomalie non
+           justifiée dans data/source/versification.md (LUM-015)
+  noms-propres
+           extrait les noms propres candidats dans
+           build/noms_propres_candidats.csv, à relire dans LUM-022 (LUM-021)
+  annotations check [dossier]
+           contrôle les fichiers d'annotation de data/annotations/ (ou du
+           dossier donné) : versets, entités, formes, rangs, péricopes,
+           statuts (LUM-030)
+  eligibilite
+           statut d'éligibilité de chaque verset ; statistiques livre par
+           livre dans build/rapport_eligibilite.md (LUM-023)
+  notoriete
+           notoriété de chaque verset éligible (références croisées
+           d'OpenBible.info, centile par livre) ; les plus cités de chaque
+           livre dans build/rapport_notoriete.md (LUM-025)
+  difficulte
+           difficulté de chaque verset éligible (notoriété, longueur, noms
+           propres) ; résumé par livre dans build/rapport_difficulte.md
+           (LUM-026)
+  allocation
+           répartit les versets éligibles de chaque livre en niveaux, du
+           plus facile au plus difficile ; résumé dans
+           build/rapport_allocation.md (LUM-027)
+  sample --livre <Livre> [--n 50] [--graine 1] [--forcer]
+           tire n versets du livre (tous s'il en a moins), de façon
+           reproductible, et écrit docs/relectures/<Livre>.csv à remplir
+           par les relecteurs (LUM-028)
+  preannoter <Livre>
+           propose une entité pour chaque mention de nom propre du livre
+           (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/
+           mentions.yaml et build/a_verifier_<Livre>.csv (LUM-031)
+  preannoter-locuteurs <Livre>
+           propose le locuteur de chaque parole (paroles de Jésus balisées
+           \\wj, verbes « dit », « répondit »… suivis de « : »), à partir de
+           mentions.yaml : écrit data/annotations/<Livre>/locuteurs.yaml et
+           build/a_verifier_locuteurs_<Livre>.csv (LUM-032)
+  preannoter-pericopes <Livre>
+           propose un découpage en péricopes (chapitres, titres de section,
+           transitions, paragraphes) : écrit data/annotations/<Livre>/
+           pericopes.yaml (LUM-032)
+  build [--check]
+           construit build/corpus.sqlite et build/manifest.json avec les
+           livres de data/livres.yaml ; --check construit deux fois et
+           vérifie que le résultat est identique et sous 25 Mo (LUM-016)
 ''';

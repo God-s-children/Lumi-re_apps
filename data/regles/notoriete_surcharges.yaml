@@ -1,0 +1,19 @@
+# Surcharges manuelles de la notoriété (LUM-025).
+#
+# La notoriété calculée à partir des références croisées d'OpenBible.info
+# sous-estime parfois un passage que tout le monde connaît. Chaque entrée
+# impose une notoriété (entre 0 et 1) à un verset ou à une plage du même
+# chapitre, avec un commentaire obligatoire qui dit pourquoi.
+#
+# Format :
+#   - versets: Livre.chapitre.verset ou Livre.chapitre.debut-Livre.chapitre.fin
+#     notoriete: nombre entre 0 et 1
+#     commentaire: raison de la correction
+#
+# Vérification : packages/corpus_tools/test/notoriete_test.dart.
+
+- versets: Matt.6.9-Matt.6.13
+  notoriete: 0.99
+  commentaire: >-
+    Le Notre Père. Calculé entre 0,74 et 0,96 selon le verset, alors que la
+    prière entière est parmi les passages les plus connus de Matthieu.

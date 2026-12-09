@@ -21,3 +21,6 @@
 # sinon les sommes SHA-256 ne correspondraient plus après un clone.
 data/source/*/usfm/** -text
 data/source/*/SHA256SUMS -text
+
+# Références croisées OpenBible.info (LUM-025) : octets conservés tels quels.
+data/source/openbible/cross_references.txt -text

@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Installer Flutter (version de .fvmrc)
         uses: subosito/flutter-action@v2
@@ -34,9 +34,40 @@ jobs:
         working-directory: packages/domain
         run: dart test
 
+      - name: Tests du texte dans le navigateur (LUM-013)
+        working-directory: packages/domain
+        run: dart test -p chrome test/text/
+
       - name: Tests des outils du corpus
         working-directory: packages/corpus_tools
         run: dart test
+
+      - name: Contrôle des annotations (LUM-030)
+        working-directory: packages/corpus_tools
+        run: dart run corpus_tools annotations check
+
+      # LUM-016 : le corpus se construit dès que data/livres.yaml (LUM-014)
+      # existe. --check construit deux fois : échec si le SHA-256 change, si
+      # le fichier dépasse 25 Mo ou si une clé étrangère est violée.
+      - name: Construction du corpus (LUM-016)
+        id: corpus
+        working-directory: packages/corpus_tools
+        run: |
+          if [ -f ../../data/livres.yaml ]; then
+            dart run corpus_tools build --check
+            echo "construit=oui" >> "$GITHUB_OUTPUT"
+          else
+            echo "data/livres.yaml absent (LUM-014) : corpus non construit."
+          fi
+
+      - name: Publier corpus.sqlite et manifest.json
+        if: steps.corpus.outputs.construit == 'oui'
+        uses: actions/upload-artifact@v4
+        with:
+          name: corpus
+          path: |
+            build/corpus.sqlite
+            build/manifest.json
 
       - name: Tests de l'application
         working-directory: apps/mobile

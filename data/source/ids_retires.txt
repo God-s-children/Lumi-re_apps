@@ -1,0 +1,9 @@
+# Identifiants de versets retirés (LUM-012, CORP-02).
+#
+# Un identifiant inscrit ici ne doit plus jamais être attribué à un verset :
+# le build échoue s'il réapparaît (test ids_test.dart).
+#
+# Format : un identifiant par ligne, suivi d'un commentaire facultatif.
+# Exemple : Mark.16.21  retiré le JJ/MM/AAAA, ticket LUM-xxx, raison
+#
+# Aucun identifiant retiré à ce jour.
