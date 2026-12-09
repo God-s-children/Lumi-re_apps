@@ -10,7 +10,6 @@ import '../ui/screens/ecran_introuvable.dart';
 import '../ui/screens/ecran_livre.dart';
 import '../ui/screens/ecran_livres.dart';
 import '../ui/screens/ecran_parametres.dart';
-import '../ui/screens/ecran_revision.dart';
 import '../ui/screens/ecran_serie.dart';
 
 part 'routeur.g.dart';
@@ -60,7 +59,7 @@ GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
                 final id = state.pathParameters['id']!;
                 final nom = nomsCourtsProvisoires[id];
                 if (nom == null) return const EcranIntrouvable();
-                return EcranRevision(idLivre: id, nomLivre: nom);
+                return EcranSerie.revision(idLivre: id, nomLivre: nom);
               },
             ),
           ],

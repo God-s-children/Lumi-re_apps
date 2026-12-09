@@ -184,6 +184,30 @@
     }
   },
   "bilanRevisionTerminee": "Révision terminée",
+  "bilanRevisionAvancent": "{n, plural, =0{Aucun verset n'avance de boîte cette fois.} =1{1 verset avance d'une boîte : vous le reverrez plus tard.} other{{n} versets avancent d'une boîte : vous les reverrez plus tard.}}",
+  "@bilanRevisionAvancent": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "bilanRevisionAcquis": "{n, plural, =1{1 verset est acquis : il sort des révisions.} other{{n} versets sont acquis : ils sortent des révisions.}}",
+  "@bilanRevisionAcquis": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "bilanRevisionRetour": "{n, plural, =1{1 verset repart en boîte 1 : vous le reverrez demain.} other{{n} versets repartent en boîte 1 : vous les reverrez demain.}}",
+  "@bilanRevisionRetour": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "bilanARevoir": "{n, plural, =1{1 verset manqué : vous le reverrez en révision dès demain.} other{{n} versets manqués : vous les reverrez en révision dès demain.}}",
+  "@bilanARevoir": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "revisionIndisponible": "Pas de révision à proposer pour l'instant : il faut au moins {n} versets à revoir.",
+  "@revisionIndisponible": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "accueilRevision": "{livre} : {n} versets à revoir",
+  "@accueilRevision": {
+    "placeholders": { "livre": { "type": "String" }, "n": { "type": "int" } }
+  },
   "bilanLivre": "{livre} : {avant} % avant cette série, {apres} % maintenant.",
   "@bilanLivre": {
     "placeholders": {

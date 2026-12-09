@@ -8,6 +8,10 @@ import '../../l10n/gen/app_localizations.dart';
 /// avant et après, les paliers et niveaux franchis, puis 2 encouragements
 /// au plus.
 ///
+/// Le bilan d'une **révision** est différent (LUM-099) : pas de validation
+/// ni de seuil, mais le nombre de versets qui avancent d'une boîte, qui
+/// sont acquis ou qui repartent en boîte 1.
+///
 /// Comme pour le retour d'une question, le résultat se lit sans les
 /// couleurs : une icône de forme différente et un mot.
 class VueBilan extends StatelessWidget {
@@ -87,14 +91,26 @@ class VueBilan extends StatelessWidget {
           ),
         ],
         const SizedBox(height: 24),
-        Text(l10n.bilanLivre(bookName, r.percentBefore, r.percentAfter)),
-        const SizedBox(height: 8),
-        LinearProgressIndicator(
-          value: r.percentAfter / 100,
-          semanticsLabel: bookName,
-          semanticsValue: '${r.percentAfter} %',
-        ),
-        const SizedBox(height: 16),
+        if (revision) ...[
+          // Le bilan d'une révision parle des boîtes, pas de validation ni
+          // de couverture du livre, qu'elle ne change pas (LUM-099).
+          Text(l10n.bilanRevisionAvancent(r.advancedVerses)),
+          if (r.masteredVerses > 0)
+            Text(l10n.bilanRevisionAcquis(r.masteredVerses)),
+          if (r.backToFirstBoxVerses > 0)
+            Text(l10n.bilanRevisionRetour(r.backToFirstBoxVerses)),
+        ] else ...[
+          Text(l10n.bilanLivre(bookName, r.percentBefore, r.percentAfter)),
+          const SizedBox(height: 8),
+          LinearProgressIndicator(
+            value: r.percentAfter / 100,
+            semanticsLabel: bookName,
+            semanticsValue: '${r.percentAfter} %',
+          ),
+          const SizedBox(height: 16),
+          if (r.backToFirstBoxVerses > 0)
+            Text(l10n.bilanARevoir(r.backToFirstBoxVerses)),
+        ],
         if (r.newMilestones.isNotEmpty)
           Text(l10n.bilanPalier(r.newMilestones.last)),
         for (final n in r.unlockedLevels) Text(l10n.bilanNiveauOuvert(n)),
