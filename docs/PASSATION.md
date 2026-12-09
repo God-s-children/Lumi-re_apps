@@ -1,5 +1,14 @@
 # Passation entre développeurs
 
+
+## 2026-12-09 — LUM-048 ORDRE (correctif revue Djo #178)
+
+- `generateOrder` déduplique les libellés d’une suite (D24) ; filet `items` uniques.
+- `generatorVersion` → `2`.
+- Test `libellés en double` dans `ordre_test.dart`.
+- Filet `DiscoverySeriesGenerator` + goldens : sur tip #186 (LUM-050+).
+
+
 Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jour à la fin de chaque session de travail, dans la même pull request que le travail fait. Le plus récent est en haut.
 
 **Règles de passation**

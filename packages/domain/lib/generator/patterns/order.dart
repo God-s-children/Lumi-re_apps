@@ -41,7 +41,14 @@ Question? generateOrder({
   final usableSequences = <List<StoryEvent>>[];
   for (final list in bySequence.values) {
     list.sort((a, b) => a.rank.compareTo(b.rank));
-    if (list.length >= need) usableSequences.add(list);
+    // Un libellé = une réponse unique (D24) : on garde le premier rang
+    // pour chaque libellé exact, sinon la question serait ambiguë.
+    final unique = <StoryEvent>[];
+    final seenLabels = <String>{};
+    for (final e in list) {
+      if (seenLabels.add(e.label)) unique.add(e);
+    }
+    if (unique.length >= need) usableSequences.add(unique);
   }
   if (usableSequences.isEmpty) return null;
 
@@ -58,6 +65,8 @@ Question? generateOrder({
   final n = picked.length;
   final displayPerm = _shuffleNotIdentity(rng, n);
   final items = [for (final i in displayPerm) picked[i].label];
+  // Filet : ne jamais produire deux éléments identiques.
+  if (items.toSet().length != items.length) return null;
   final supportVerseIds = [for (final i in displayPerm) picked[i].keyVerseId];
   final correctOrder = [for (var k = 0; k < n; k++) displayPerm.indexOf(k)];
 

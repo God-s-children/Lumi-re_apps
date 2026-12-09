@@ -129,6 +129,45 @@ void main() {
     expect(q, isNull);
   });
 
+  test('libellés en double : dédupliqués ou indisponible (D24)', () {
+    final withDupes = [
+      evt(1, 'Mark.4.35', 'Voici le maison et'),
+      evt(2, 'Mark.4.36', 'Voici le nuage et'),
+      evt(3, 'Mark.4.37', 'Voici le maison et'),
+      evt(4, 'Mark.4.38', 'Voici le vent et'),
+      evt(5, 'Mark.4.39', 'Voici le maison et'),
+    ];
+    // 3 libellés distincts seulement → assez pour la ligne 4 (need=3).
+    final q = generateOrder(
+      bookEvents: withDupes,
+      hasTierB: true,
+      gridRow: 4,
+      seed: 1,
+      corpusVersion: 't',
+    );
+    expect(q, isNotNull);
+    final key = q!.answerKey as OrderingAnswerKey;
+    expect(key.items.toSet(), hasLength(key.items.length));
+    expect(questionProblems(q), isEmpty);
+
+    // 2 libellés distincts seulement → null.
+    expect(
+      generateOrder(
+        bookEvents: [
+          evt(1, 'Mark.4.35', 'Même libellé'),
+          evt(2, 'Mark.4.36', 'Autre'),
+          evt(3, 'Mark.4.37', 'Même libellé'),
+          evt(4, 'Mark.4.38', 'Même libellé'),
+        ],
+        hasTierB: true,
+        gridRow: 4,
+        seed: 1,
+        corpusVersion: 't',
+      ),
+      isNull,
+    );
+  });
+
   test('InMemoryCorpus.markSample : séquence tempête', () async {
     final mem = InMemoryCorpus.markSample();
     final events = await mem.storyEvents('Mark');
