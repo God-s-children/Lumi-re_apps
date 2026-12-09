@@ -18,6 +18,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-050, séries de découverte
+
+**Fait (branche `cursor/lum-050-decouverte-4106`, sur LUM-049)**
+- `DiscoverySeriesGenerator` : candidats du niveau − vus, longueur de grille, redistribution GEN-08, contexte GEN-07, ≥2 trous/série.
+- Grille : `patternWeightsForRow`, `seriesLengthForRow`, `fillPatternForRow`.
+- Tests `test/series/decouverte_test.dart` + `test/proprietes/serie_prop_test.dart`.
+
+**Suite pour Elie224** : LUM-051 (révision, après LUM-073) ; relecture VF quand 036 est prêt.
+
+**Pour Djo145** : fusionner la chaîne d’annotations #143→#150 (restackée) puis la chaîne générateur #171→#180 ; relecture croisée de LUM-050.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-049, patron VF
 
 **Fait (branche `cursor/lum-049-vf-4106`, sur LUM-046)**
