@@ -18,6 +18,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : revue locale + CI tip 053
+
+**Fait**
+- Revue croisée Elie/Djo + batterie de tests tip `#184` (domain 172/143, golden, perf, mobile).
+- Props Glados marquées `@TestOn('vm')` (Random JS refuse max=0).
+
+**Suite pour Elie224** : relecture PRs Djo `#152`–`#168` ; LUM-065 dès que 063/071/083 branchables.
+
+**Pour Djo145** : fusionner `#130`→`#150`, résoudre `#156`, relire `#166` et échantillon `#171`→`#184`.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-053, perf générateur
 
 **Fait (branche `cursor/lum-053-perf-4106`, sur LUM-052)**
