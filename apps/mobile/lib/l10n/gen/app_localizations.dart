@@ -297,6 +297,144 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'inconnu'**
   String get inconnu;
+
+  /// Position dans la série, par exemple 3/12.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n}/{total}'**
+  String questionProgression(int n, int total);
+
+  /// No description provided for @questionValider.
+  ///
+  /// In fr, this message translates to:
+  /// **'Valider'**
+  String get questionValider;
+
+  /// No description provided for @questionSuivante.
+  ///
+  /// In fr, this message translates to:
+  /// **'Question suivante'**
+  String get questionSuivante;
+
+  /// No description provided for @questionVoirBilan.
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir le bilan'**
+  String get questionVoirBilan;
+
+  /// No description provided for @questionAbandonner.
+  ///
+  /// In fr, this message translates to:
+  /// **'Abandonner'**
+  String get questionAbandonner;
+
+  /// No description provided for @questionAbandonnerTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Abandonner la série ?'**
+  String get questionAbandonnerTitre;
+
+  /// No description provided for @questionAbandonnerTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'La série ne sera pas validée. Les questions déjà répondues restent comptées.'**
+  String get questionAbandonnerTexte;
+
+  /// No description provided for @questionAbandonnerConfirmer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Abandonner'**
+  String get questionAbandonnerConfirmer;
+
+  /// No description provided for @questionContinuer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer la série'**
+  String get questionContinuer;
+
+  /// No description provided for @questionVrai.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vrai'**
+  String get questionVrai;
+
+  /// No description provided for @questionFaux.
+  ///
+  /// In fr, this message translates to:
+  /// **'Faux'**
+  String get questionFaux;
+
+  /// No description provided for @questionTrou.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot manquant {n}'**
+  String questionTrou(int n);
+
+  /// No description provided for @questionTrouUnique.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot manquant'**
+  String get questionTrouUnique;
+
+  /// No description provided for @questionMonter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Monter'**
+  String get questionMonter;
+
+  /// No description provided for @questionDescendre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Descendre'**
+  String get questionDescendre;
+
+  /// No description provided for @questionJuste.
+  ///
+  /// In fr, this message translates to:
+  /// **'Juste !'**
+  String get questionJuste;
+
+  /// No description provided for @questionFausse.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce n\'est pas la bonne réponse.'**
+  String get questionFausse;
+
+  /// No description provided for @questionReponseAttendue.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réponse attendue : {reponse}'**
+  String questionReponseAttendue(String reponse);
+
+  /// No description provided for @questionMotsManquants.
+  ///
+  /// In fr, this message translates to:
+  /// **'Il manquait : {mots}'**
+  String questionMotsManquants(String mots);
+
+  /// No description provided for @questionReference.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre} {chapitre}:{verset}'**
+  String questionReference(String livre, int chapitre, int verset);
+
+  /// No description provided for @serieChargement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Préparation de la série…'**
+  String get serieChargement;
+
+  /// No description provided for @serieEpuisee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez vu tous les versets de ce niveau.'**
+  String get serieEpuisee;
+
+  /// No description provided for @serieTerminee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Série terminée : {score}/{total}.'**
+  String serieTerminee(int score, int total);
 }
 
 class _AppLocalizationsDelegate

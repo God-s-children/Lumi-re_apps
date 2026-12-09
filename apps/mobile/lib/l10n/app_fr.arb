@@ -65,5 +65,51 @@
   },
   "oui": "oui",
   "non": "non",
-  "inconnu": "inconnu"
+  "inconnu": "inconnu",
+  "questionProgression": "{n}/{total}",
+  "@questionProgression": {
+    "description": "Position dans la série, par exemple 3/12.",
+    "placeholders": { "n": { "type": "int" }, "total": { "type": "int" } }
+  },
+  "questionValider": "Valider",
+  "questionSuivante": "Question suivante",
+  "questionVoirBilan": "Voir le bilan",
+  "questionAbandonner": "Abandonner",
+  "questionAbandonnerTitre": "Abandonner la série ?",
+  "questionAbandonnerTexte": "La série ne sera pas validée. Les questions déjà répondues restent comptées.",
+  "questionAbandonnerConfirmer": "Abandonner",
+  "questionContinuer": "Continuer la série",
+  "questionVrai": "Vrai",
+  "questionFaux": "Faux",
+  "questionTrou": "Mot manquant {n}",
+  "@questionTrou": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "questionTrouUnique": "Mot manquant",
+  "questionMonter": "Monter",
+  "questionDescendre": "Descendre",
+  "questionJuste": "Juste !",
+  "questionFausse": "Ce n'est pas la bonne réponse.",
+  "questionReponseAttendue": "Réponse attendue : {reponse}",
+  "@questionReponseAttendue": {
+    "placeholders": { "reponse": { "type": "String" } }
+  },
+  "questionMotsManquants": "Il manquait : {mots}",
+  "@questionMotsManquants": {
+    "placeholders": { "mots": { "type": "String" } }
+  },
+  "questionReference": "{livre} {chapitre}:{verset}",
+  "@questionReference": {
+    "placeholders": {
+      "livre": { "type": "String" },
+      "chapitre": { "type": "int" },
+      "verset": { "type": "int" }
+    }
+  },
+  "serieChargement": "Préparation de la série…",
+  "serieEpuisee": "Vous avez vu tous les versets de ce niveau.",
+  "serieTerminee": "Série terminée : {score}/{total}.",
+  "@serieTerminee": {
+    "placeholders": { "score": { "type": "int" }, "total": { "type": "int" } }
+  }
 }
