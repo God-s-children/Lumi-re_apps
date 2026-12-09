@@ -30,6 +30,7 @@ Une fiche par décision (LUM-002) et par question tranchée (LUM-003). Chaque fi
 | D18 · Identifiant d'application Android | À écrire dans LUM-106 |
 | D19 · Méthode de connexion Google sur le Web | À écrire dans LUM-140 |
 | D22 · Nom de domaine | À écrire dans LUM-108 |
+| [D23 · Protection de `main` par convention, sans blocage automatique](D23-protection-main-par-convention.md) | Acceptée |
 
 ## Questions tranchées
 
