@@ -435,6 +435,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Série terminée : {score}/{total}.'**
   String serieTerminee(int score, int total);
+
+  /// No description provided for @serieRetourLivre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Revenir au livre'**
+  String get serieRetourLivre;
 }
 
 class _AppLocalizationsDelegate

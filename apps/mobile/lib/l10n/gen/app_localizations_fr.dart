@@ -214,4 +214,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String serieTerminee(int score, int total) {
     return 'Série terminée : $score/$total.';
   }
+
+  @override
+  String get serieRetourLivre => 'Revenir au livre';
 }
