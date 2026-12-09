@@ -12,6 +12,7 @@ library;
 
 import '../config/parametres.dart';
 import '../journal/event_store.dart';
+import '../model/answer.dart';
 import '../model/journal.dart';
 import '../model/projections.dart';
 import 'user_state.dart';
@@ -76,7 +77,7 @@ BookState stepBook(BookState state, JournalEvent event) => switch (event) {
   // PROG-02 et D12 : tous les versets supports, juste ou faux, à n'importe
   // quel niveau ; jamais les versets de contexte ni les distracteurs, qui
   // ne figurent pas dans l'événement.
-  AnswerEvent(:final supportVerseIds) => state.copyWith(
+  AnswerEvent(:final supportVerseIds) => _recordAnswer(state, event).copyWith(
     seen: {
       ...state.seen,
       for (final id in supportVerseIds)
@@ -93,8 +94,59 @@ BookState stepBook(BookState state, JournalEvent event) => switch (event) {
   MilestoneEvent(:final threshold) => state.copyWith(
     shownMilestones: {...state.shownMilestones, threshold},
   ),
-  SeriesEvent() || EncouragementShownEvent() => state,
+  SeriesEvent() => _recordSeries(state, event),
+  EncouragementShownEvent() => state,
 };
+
+/// Début, fin ou abandon d'une série (LUM-072).
+BookState _recordSeries(BookState state, SeriesEvent e) {
+  final record =
+      state.series[e.seriesId] ??
+      SeriesRecord(
+        seriesId: e.seriesId,
+        kind: e.seriesKind,
+        level: e.level,
+        index: e.seriesIndex,
+      );
+  // Une série terminée ou abandonnée le reste.
+  final outcome = record.isInProgress ? e.seriesEventType : record.outcome;
+  return state.copyWith(
+    series: {
+      ...state.series,
+      e.seriesId: record.copyWith(
+        outcome: outcome,
+        questionCount: record.questionCount ?? e.questionCount,
+      ),
+    },
+  );
+}
+
+/// Une réponse dans sa série : seule la première réponse à une question
+/// compte, et une série terminée ne change plus (LUM-072).
+BookState _recordAnswer(BookState state, AnswerEvent e) {
+  final record =
+      state.series[e.seriesId] ??
+      SeriesRecord(
+        seriesId: e.seriesId,
+        kind: e.seriesKind,
+        level: e.level,
+        index: 0,
+      );
+  if (!record.isInProgress || record.answers.containsKey(e.fingerprint)) {
+    return state;
+  }
+  return state.copyWith(
+    series: {
+      ...state.series,
+      e.seriesId: record.copyWith(
+        answers: {
+          ...record.answers,
+          e.fingerprint: e.status == AnswerStatus.correct,
+        },
+      ),
+    },
+  );
+}
 
 /// Le pourcentage exact d'un livre, de 0 à 100 (PROG-03).
 double exactPercentage(BookState state, BookFacts facts) {

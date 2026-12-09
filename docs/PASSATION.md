@@ -20,6 +20,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-072, niveaux et validation des séries
+
+**Fait (branche `lum-072-niveaux`, partie de `lum-071-projections`)**
+- La projection suit maintenant chaque série (`SeriesRecord` : type, niveau, rang, issue, réponses par empreinte ; seule la première réponse à une question compte ; une série terminée ne change plus).
+- `packages/domain/lib/progress/levels.dart` : `seriesScore()`, `reachesThreshold()` (60/70/75 %, en entiers), `seriesStateOf()`, `isExhausted()` (moins de 10 versets nouveaux, 5 pour un livre à un seul niveau), `bookProgress()` (niveaux ouverts, épuisés, séries validées, état du livre), `levelStates()` (verrouillé, ouvert, en cours, terminé), `canStartDiscoverySeries()` et `discoverySeriesInProgress()` (une seule série de découverte à la fois par niveau).
+- `test/progression/niveaux_test.dart` : chaque transition.
+
+**Point à trancher avec Elie224 (GEN-04)** : un niveau est épuisé quand il reste moins de 10 versets nouveaux (5 pour un livre à un seul niveau). Ces derniers versets ne sont alors jamais servis en découverte, et la plupart des livres ne peuvent jamais atteindre 100 %. Proposition : quand il reste moins que le minimum, le générateur les ajoute à la dernière série possible du niveau (ou sert une dernière série courte). À décider dans LUM-050.
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-071, projections
 
 **Fait (branche `lum-071-projections`, partie de `lum-081-encouragements`)**
