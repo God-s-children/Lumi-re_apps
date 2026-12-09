@@ -10,6 +10,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-047, patron QUI
+
+**Fait (branche `cursor/lum-047-qui-4106`, sur LUM-045)**
+- `generateWho` : variantes locuteur (« Qui a dit… ? ») et mention (« Qui est désigné ici ? »).
+- Distracteurs même type, proximité 4.3, exclusion des noms affichés identiques et de `exclu_qui`.
+- Passage = verset exact (D24) ; choix = noms affichés désambiguïsés.
+- Tests `test/patterns/qui_test.dart` : Marc 8:29 (Pierre), Jean-Baptiste vs Jean apôtre.
+
+**Suite pour Elie224** : LUM-048 (ORDRE), puis LUM-046 (EPISODE, après 036).
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-045, patron CHAPITRE
 
 **Fait (branche `cursor/lum-045-chapitre-4106`, sur LUM-044)**
