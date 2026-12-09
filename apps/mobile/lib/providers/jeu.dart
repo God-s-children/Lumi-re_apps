@@ -21,3 +21,14 @@ Future<AnswerValidator> validateur(Ref ref) async {
     ProperNameLexicon(await donnees.corpus.properNames()),
   );
 }
+
+/// Les encouragements (LUM-083) : la banque publiée dans le corpus, qui ne
+/// contient que des messages relus. Tant qu'elle est vide, aucun message
+/// n'est affiché.
+@Riverpod(keepAlive: true)
+Future<BankEncouragementEngine> encouragements(Ref ref) async {
+  final donnees = await ref.watch(coucheDonneesProvider.future);
+  return BankEncouragementEngine.published(
+    await donnees.corpus.encouragements(),
+  );
+}

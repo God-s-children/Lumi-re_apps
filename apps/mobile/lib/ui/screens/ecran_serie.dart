@@ -7,10 +7,12 @@ import '../../l10n/gen/app_localizations.dart';
 import '../../providers/couche_donnees.dart';
 import '../../providers/jeu.dart';
 import '../../series/session_serie.dart';
+import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
 
 /// Série de questions d'un niveau (route `/livre/:id/niveau/:n/serie`,
-/// LUM-097). Le bilan détaillé viendra avec LUM-098.
+/// LUM-097), avec le retour après chaque question et le bilan de fin
+/// (LUM-098).
 class EcranSerie extends ConsumerStatefulWidget {
   const EcranSerie({
     required this.idLivre,
@@ -45,6 +47,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
       donnees: await ref.read(coucheDonneesProvider.future),
       generateur: ref.read(generateurProvider),
       validateur: await ref.read(validateurProvider.future),
+      encouragements: await ref.read(encouragementsProvider.future),
       idLivre: widget.idLivre,
       niveau: widget.niveau,
     );
@@ -112,6 +115,14 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
           }
           final s = etat.data;
           if (s == null) return _fin(l10n.serieEpuisee);
+          if (s.bilan case final bilan?) {
+            return VueBilan(
+              report: bilan,
+              bookName: widget.nomLivre,
+              messages: s.encouragementsBilan,
+              onBack: () => context.go('/livre/${widget.idLivre}'),
+            );
+          }
           if (s.finie || s.toutesRepondues) {
             return _fin(l10n.serieTerminee(s.justes, s.serie.questions.length));
           }
@@ -122,6 +133,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
             verses: s.versets,
             bookName: widget.nomLivre,
             result: s.resultat,
+            encouragement: s.encouragement?.text,
             isLast: s.derniere,
             onValidate: _valider,
             onNext: _suivante,

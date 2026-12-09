@@ -107,3 +107,55 @@ final class ValidateurProvider
 }
 
 String _$validateurHash() => r'f0bbea729f1db7268ee0f4852a56aa96e67c38eb';
+
+/// Les encouragements (LUM-083) : la banque publiée dans le corpus, qui ne
+/// contient que des messages relus. Tant qu'elle est vide, aucun message
+/// n'est affiché.
+
+@ProviderFor(encouragements)
+final encouragementsProvider = EncouragementsProvider._();
+
+/// Les encouragements (LUM-083) : la banque publiée dans le corpus, qui ne
+/// contient que des messages relus. Tant qu'elle est vide, aucun message
+/// n'est affiché.
+
+final class EncouragementsProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<BankEncouragementEngine>,
+          BankEncouragementEngine,
+          FutureOr<BankEncouragementEngine>
+        >
+    with
+        $FutureModifier<BankEncouragementEngine>,
+        $FutureProvider<BankEncouragementEngine> {
+  /// Les encouragements (LUM-083) : la banque publiée dans le corpus, qui ne
+  /// contient que des messages relus. Tant qu'elle est vide, aucun message
+  /// n'est affiché.
+  EncouragementsProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'encouragementsProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$encouragementsHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<BankEncouragementEngine> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<BankEncouragementEngine> create(Ref ref) {
+    return encouragements(ref);
+  }
+}
+
+String _$encouragementsHash() => r'3e13af0c44888ad85d35716dcb154f999819532c';

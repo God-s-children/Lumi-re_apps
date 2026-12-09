@@ -98,6 +98,10 @@
   "@questionMotsManquants": {
     "placeholders": { "mots": { "type": "String" } }
   },
+  "questionMotsEnTrop": "En trop : {mots}",
+  "@questionMotsEnTrop": {
+    "placeholders": { "mots": { "type": "String" } }
+  },
   "questionReference": "{livre} {chapitre}:{verset}",
   "@questionReference": {
     "placeholders": {
@@ -112,5 +116,41 @@
   "@serieTerminee": {
     "placeholders": { "score": { "type": "int" }, "total": { "type": "int" } }
   },
-  "serieRetourLivre": "Revenir au livre"
+  "serieRetourLivre": "Revenir au livre",
+  "bilanTitre": "Bilan de la série",
+  "bilanScore": "{score}/{total} bonnes réponses",
+  "@bilanScore": {
+    "placeholders": { "score": { "type": "int" }, "total": { "type": "int" } }
+  },
+  "bilanValidee": "Série validée",
+  "bilanNonValidee": "Série non validée",
+  "bilanSeuil": "Pour valider : {requis} bonnes réponses sur {total} (seuil de {seuil} %).",
+  "@bilanSeuil": {
+    "placeholders": {
+      "requis": { "type": "int" },
+      "total": { "type": "int" },
+      "seuil": { "type": "int" }
+    }
+  },
+  "bilanRevisionTerminee": "Révision terminée",
+  "bilanLivre": "{livre} : {avant} % avant cette série, {apres} % maintenant.",
+  "@bilanLivre": {
+    "placeholders": {
+      "livre": { "type": "String" },
+      "avant": { "type": "int" },
+      "apres": { "type": "int" }
+    }
+  },
+  "bilanPalier": "Palier atteint : {palier} % du livre.",
+  "@bilanPalier": {
+    "placeholders": { "palier": { "type": "int" } }
+  },
+  "bilanNiveauOuvert": "Niveau {n} ouvert.",
+  "@bilanNiveauOuvert": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "bilanNiveauTermine": "Niveau {n} terminé : tous ses versets sont vus.",
+  "@bilanNiveauTermine": {
+    "placeholders": { "n": { "type": "int" } }
+  }
 }
