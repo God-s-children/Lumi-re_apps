@@ -20,6 +20,19 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-070, journal en ajout seul
+
+**Fait (branche `lum-070-journal`, partie de `lum-008-mini-corpus`)**
+- `packages/domain/lib/journal/event_store.dart` : l'interface `EventStore` — `append`, `appendAll` (idempotents : un `eventId` déjà présent est ignoré), `all`, `byBook`. **Aucune méthode de modification ni de suppression.** Ordre de lecture : date, puis `eventId` ; il ne dépend pas de l'ordre d'arrivée. `appendAll` sert aussi à l'import d'une sauvegarde (union des journaux, CLI-05).
+- `event_id.dart` : `newEventId()`, UUID v4 aléatoire (`Random.secure`).
+- Chaque événement porte maintenant les versions du corpus et du générateur (le ticket le demande ; seul `AnswerEvent` les avait dans LUM-040).
+- `lib/testing/in_memory_event_store.dart` : `InMemoryEventStore`, pour les tests.
+- `test/journal/event_store_test.dart` : passe aussi dans Chrome.
+
+**Suite** : l'implémentation Drift viendra avec LUM-091 et LUM-092 ; les projections (LUM-071) lisent `EventStore.byBook`.
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-008, mini-corpus provisoire
 
 **Fait (branche `lum-008-mini-corpus`, partie de `lum-040-domaine`)**

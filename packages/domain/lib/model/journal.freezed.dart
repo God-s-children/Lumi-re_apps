@@ -51,7 +51,7 @@ JournalEvent _$JournalEventFromJson(
 /// @nodoc
 mixin _$JournalEvent {
 
- String get eventId; String get profileId; String get deviceId;@UtcDateTimeConverter() DateTime get occurredAt;
+ String get eventId; String get profileId; String get deviceId;@UtcDateTimeConverter() DateTime get occurredAt; String get corpusVersion; String get generatorVersion;
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -65,20 +65,20 @@ $JournalEventCopyWith<JournalEvent> get copyWith => _$JournalEventCopyWithImpl<J
 @override
 bool operator ==(Object other) {
   final _this = this as JournalEvent;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JournalEvent&&(identical(other.eventId, _this.eventId) || other.eventId == _this.eventId)&&(identical(other.profileId, _this.profileId) || other.profileId == _this.profileId)&&(identical(other.deviceId, _this.deviceId) || other.deviceId == _this.deviceId)&&(identical(other.occurredAt, _this.occurredAt) || other.occurredAt == _this.occurredAt));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JournalEvent&&(identical(other.eventId, _this.eventId) || other.eventId == _this.eventId)&&(identical(other.profileId, _this.profileId) || other.profileId == _this.profileId)&&(identical(other.deviceId, _this.deviceId) || other.deviceId == _this.deviceId)&&(identical(other.occurredAt, _this.occurredAt) || other.occurredAt == _this.occurredAt)&&(identical(other.corpusVersion, _this.corpusVersion) || other.corpusVersion == _this.corpusVersion)&&(identical(other.generatorVersion, _this.generatorVersion) || other.generatorVersion == _this.generatorVersion));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as JournalEvent;
-  return Object.hash(runtimeType,_this.eventId,_this.profileId,_this.deviceId,_this.occurredAt);
+  return Object.hash(runtimeType,_this.eventId,_this.profileId,_this.deviceId,_this.occurredAt,_this.corpusVersion,_this.generatorVersion);
 }
 
 @override
 String toString() {
   final _this = this as JournalEvent;
-  return 'JournalEvent(eventId: ${_this.eventId}, profileId: ${_this.profileId}, deviceId: ${_this.deviceId}, occurredAt: ${_this.occurredAt})';
+  return 'JournalEvent(eventId: ${_this.eventId}, profileId: ${_this.profileId}, deviceId: ${_this.deviceId}, occurredAt: ${_this.occurredAt}, corpusVersion: ${_this.corpusVersion}, generatorVersion: ${_this.generatorVersion})';
 }
 
 
@@ -89,7 +89,7 @@ abstract mixin class $JournalEventCopyWith<$Res>  {
   factory $JournalEventCopyWith(JournalEvent value, $Res Function(JournalEvent) _then) = _$JournalEventCopyWithImpl;
 @useResult
 $Res call({
- String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion
 });
 
 
@@ -106,13 +106,15 @@ class _$JournalEventCopyWithImpl<$Res>
 
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? corpusVersion = null,Object? generatorVersion = null,}) {
   return _then(_self.copyWith(
 eventId: null == eventId ? _self.eventId : eventId // ignore: cast_nullable_to_non_nullable
 as String,profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
 as String,deviceId: null == deviceId ? _self.deviceId : deviceId // ignore: cast_nullable_to_non_nullable
 as String,occurredAt: null == occurredAt ? _self.occurredAt : occurredAt // ignore: cast_nullable_to_non_nullable
-as DateTime,
+as DateTime,corpusVersion: null == corpusVersion ? _self.corpusVersion : corpusVersion // ignore: cast_nullable_to_non_nullable
+as String,generatorVersion: null == generatorVersion ? _self.generatorVersion : generatorVersion // ignore: cast_nullable_to_non_nullable
+as String,
   ));
 }
 
@@ -206,14 +208,14 @@ return bookReset(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId,  int threshold)?  milestone,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId)?  bookReset,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)?  milestone,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)?  bookReset,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case AnswerEvent() when answer != null:
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent() when series != null:
-return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent() when milestone != null:
-return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.bookId,_that.threshold);case EncouragementShownEvent() when encouragementShown != null:
-return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.messageId,_that.trigger);case BookResetEvent() when bookReset != null:
-return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.bookId);case _:
+return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent() when milestone != null:
+return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId,_that.threshold);case EncouragementShownEvent() when encouragementShown != null:
+return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.messageId,_that.trigger);case BookResetEvent() when bookReset != null:
+return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId);case _:
   return orElse();
 
 }
@@ -231,14 +233,14 @@ return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)  answer,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)  series,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId,  int threshold)  milestone,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)  encouragementShown,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId)  bookReset,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)  answer,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)  series,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)  milestone,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)  encouragementShown,required TResult Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)  bookReset,}) {final _that = this;
 switch (_that) {
 case AnswerEvent():
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent():
-return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent():
-return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.bookId,_that.threshold);case EncouragementShownEvent():
-return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.messageId,_that.trigger);case BookResetEvent():
-return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.bookId);}
+return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent():
+return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId,_that.threshold);case EncouragementShownEvent():
+return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.messageId,_that.trigger);case BookResetEvent():
+return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -252,14 +254,14 @@ return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId,  int threshold)?  milestone,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String bookId)?  bookReset,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesKind seriesKind,  String bookId,  int level,  String fingerprint,  PatternId patternId,  List<String> supportVerseIds,  AnswerStatus status)?  answer,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String seriesId,  SeriesEventType seriesEventType,  String bookId,  int level,  SeriesKind seriesKind,  int seriesIndex,  int? seed)?  series,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId,  int threshold)?  milestone,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String messageId,  EncouragementTrigger trigger)?  encouragementShown,TResult? Function( String eventId,  String profileId,  String deviceId, @UtcDateTimeConverter()  DateTime occurredAt,  String corpusVersion,  String generatorVersion,  String bookId)?  bookReset,}) {final _that = this;
 switch (_that) {
 case AnswerEvent() when answer != null:
 return answer(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesKind,_that.bookId,_that.level,_that.fingerprint,_that.patternId,_that.supportVerseIds,_that.status);case SeriesEvent() when series != null:
-return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent() when milestone != null:
-return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.bookId,_that.threshold);case EncouragementShownEvent() when encouragementShown != null:
-return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.messageId,_that.trigger);case BookResetEvent() when bookReset != null:
-return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.bookId);case _:
+return series(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.seriesId,_that.seriesEventType,_that.bookId,_that.level,_that.seriesKind,_that.seriesIndex,_that.seed);case MilestoneEvent() when milestone != null:
+return milestone(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId,_that.threshold);case EncouragementShownEvent() when encouragementShown != null:
+return encouragementShown(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.messageId,_that.trigger);case BookResetEvent() when bookReset != null:
+return bookReset(_that.eventId,_that.profileId,_that.deviceId,_that.occurredAt,_that.corpusVersion,_that.generatorVersion,_that.bookId);case _:
   return null;
 
 }
@@ -278,8 +280,8 @@ class AnswerEvent implements JournalEvent {
 @override final  String profileId;
 @override final  String deviceId;
 @override@UtcDateTimeConverter() final  DateTime occurredAt;
- final  String corpusVersion;
- final  String generatorVersion;
+@override final  String corpusVersion;
+@override final  String generatorVersion;
  final  String seriesId;
  final  SeriesKind seriesKind;
  final  String bookId;
@@ -378,13 +380,15 @@ as AnswerStatus,
 @JsonSerializable()
 
 class SeriesEvent implements JournalEvent {
-  const SeriesEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.seriesId, required this.seriesEventType, required this.bookId, required this.level, required this.seriesKind, required this.seriesIndex, this.seed,  String? $type}): $type = $type ?? 'series';
+  const SeriesEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.seriesId, required this.seriesEventType, required this.bookId, required this.level, required this.seriesKind, required this.seriesIndex, this.seed,  String? $type}): $type = $type ?? 'series';
   factory SeriesEvent.fromJson(Map<String, dynamic> json) => _$SeriesEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
 @override@UtcDateTimeConverter() final  DateTime occurredAt;
+@override final  String corpusVersion;
+@override final  String generatorVersion;
  final  String seriesId;
  final  SeriesEventType seriesEventType;
  final  String bookId;
@@ -411,18 +415,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is SeriesEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.seriesId, seriesId) || other.seriesId == seriesId)&&(identical(other.seriesEventType, seriesEventType) || other.seriesEventType == seriesEventType)&&(identical(other.bookId, bookId) || other.bookId == bookId)&&(identical(other.level, level) || other.level == level)&&(identical(other.seriesKind, seriesKind) || other.seriesKind == seriesKind)&&(identical(other.seriesIndex, seriesIndex) || other.seriesIndex == seriesIndex)&&(identical(other.seed, seed) || other.seed == seed));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is SeriesEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.seriesId, seriesId) || other.seriesId == seriesId)&&(identical(other.seriesEventType, seriesEventType) || other.seriesEventType == seriesEventType)&&(identical(other.bookId, bookId) || other.bookId == bookId)&&(identical(other.level, level) || other.level == level)&&(identical(other.seriesKind, seriesKind) || other.seriesKind == seriesKind)&&(identical(other.seriesIndex, seriesIndex) || other.seriesIndex == seriesIndex)&&(identical(other.seed, seed) || other.seed == seed));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,seriesId,seriesEventType,bookId,level,seriesKind,seriesIndex,seed);
+    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,corpusVersion,generatorVersion,seriesId,seriesEventType,bookId,level,seriesKind,seriesIndex,seed);
 }
 
 @override
 String toString() {
-    return 'JournalEvent.series(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, seriesId: $seriesId, seriesEventType: $seriesEventType, bookId: $bookId, level: $level, seriesKind: $seriesKind, seriesIndex: $seriesIndex, seed: $seed)';
+    return 'JournalEvent.series(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, corpusVersion: $corpusVersion, generatorVersion: $generatorVersion, seriesId: $seriesId, seriesEventType: $seriesEventType, bookId: $bookId, level: $level, seriesKind: $seriesKind, seriesIndex: $seriesIndex, seed: $seed)';
 }
 
 
@@ -433,7 +437,7 @@ abstract mixin class $SeriesEventCopyWith<$Res> implements $JournalEventCopyWith
   factory $SeriesEventCopyWith(SeriesEvent value, $Res Function(SeriesEvent) _then) = _$SeriesEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String seriesId, SeriesEventType seriesEventType, String bookId, int level, SeriesKind seriesKind, int seriesIndex, int? seed
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion, String seriesId, SeriesEventType seriesEventType, String bookId, int level, SeriesKind seriesKind, int seriesIndex, int? seed
 });
 
 
@@ -450,13 +454,15 @@ class _$SeriesEventCopyWithImpl<$Res>
 
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? seriesId = null,Object? seriesEventType = null,Object? bookId = null,Object? level = null,Object? seriesKind = null,Object? seriesIndex = null,Object? seed = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? corpusVersion = null,Object? generatorVersion = null,Object? seriesId = null,Object? seriesEventType = null,Object? bookId = null,Object? level = null,Object? seriesKind = null,Object? seriesIndex = null,Object? seed = freezed,}) {
   return _then(SeriesEvent(
 eventId: null == eventId ? _self.eventId : eventId // ignore: cast_nullable_to_non_nullable
 as String,profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
 as String,deviceId: null == deviceId ? _self.deviceId : deviceId // ignore: cast_nullable_to_non_nullable
 as String,occurredAt: null == occurredAt ? _self.occurredAt : occurredAt // ignore: cast_nullable_to_non_nullable
-as DateTime,seriesId: null == seriesId ? _self.seriesId : seriesId // ignore: cast_nullable_to_non_nullable
+as DateTime,corpusVersion: null == corpusVersion ? _self.corpusVersion : corpusVersion // ignore: cast_nullable_to_non_nullable
+as String,generatorVersion: null == generatorVersion ? _self.generatorVersion : generatorVersion // ignore: cast_nullable_to_non_nullable
+as String,seriesId: null == seriesId ? _self.seriesId : seriesId // ignore: cast_nullable_to_non_nullable
 as String,seriesEventType: null == seriesEventType ? _self.seriesEventType : seriesEventType // ignore: cast_nullable_to_non_nullable
 as SeriesEventType,bookId: null == bookId ? _self.bookId : bookId // ignore: cast_nullable_to_non_nullable
 as String,level: null == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
@@ -474,13 +480,15 @@ as int?,
 @JsonSerializable()
 
 class MilestoneEvent implements JournalEvent {
-  const MilestoneEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.bookId, required this.threshold,  String? $type}): $type = $type ?? 'milestone';
+  const MilestoneEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.bookId, required this.threshold,  String? $type}): $type = $type ?? 'milestone';
   factory MilestoneEvent.fromJson(Map<String, dynamic> json) => _$MilestoneEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
 @override@UtcDateTimeConverter() final  DateTime occurredAt;
+@override final  String corpusVersion;
+@override final  String generatorVersion;
  final  String bookId;
 /// Le seuil, en pourcentage : 10, 25, 50, 75 ou 100.
  final  int threshold;
@@ -502,18 +510,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is MilestoneEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.bookId, bookId) || other.bookId == bookId)&&(identical(other.threshold, threshold) || other.threshold == threshold));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is MilestoneEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.bookId, bookId) || other.bookId == bookId)&&(identical(other.threshold, threshold) || other.threshold == threshold));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,bookId,threshold);
+    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,corpusVersion,generatorVersion,bookId,threshold);
 }
 
 @override
 String toString() {
-    return 'JournalEvent.milestone(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, bookId: $bookId, threshold: $threshold)';
+    return 'JournalEvent.milestone(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, corpusVersion: $corpusVersion, generatorVersion: $generatorVersion, bookId: $bookId, threshold: $threshold)';
 }
 
 
@@ -524,7 +532,7 @@ abstract mixin class $MilestoneEventCopyWith<$Res> implements $JournalEventCopyW
   factory $MilestoneEventCopyWith(MilestoneEvent value, $Res Function(MilestoneEvent) _then) = _$MilestoneEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String bookId, int threshold
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion, String bookId, int threshold
 });
 
 
@@ -541,13 +549,15 @@ class _$MilestoneEventCopyWithImpl<$Res>
 
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? bookId = null,Object? threshold = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? corpusVersion = null,Object? generatorVersion = null,Object? bookId = null,Object? threshold = null,}) {
   return _then(MilestoneEvent(
 eventId: null == eventId ? _self.eventId : eventId // ignore: cast_nullable_to_non_nullable
 as String,profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
 as String,deviceId: null == deviceId ? _self.deviceId : deviceId // ignore: cast_nullable_to_non_nullable
 as String,occurredAt: null == occurredAt ? _self.occurredAt : occurredAt // ignore: cast_nullable_to_non_nullable
-as DateTime,bookId: null == bookId ? _self.bookId : bookId // ignore: cast_nullable_to_non_nullable
+as DateTime,corpusVersion: null == corpusVersion ? _self.corpusVersion : corpusVersion // ignore: cast_nullable_to_non_nullable
+as String,generatorVersion: null == generatorVersion ? _self.generatorVersion : generatorVersion // ignore: cast_nullable_to_non_nullable
+as String,bookId: null == bookId ? _self.bookId : bookId // ignore: cast_nullable_to_non_nullable
 as String,threshold: null == threshold ? _self.threshold : threshold // ignore: cast_nullable_to_non_nullable
 as int,
   ));
@@ -560,13 +570,15 @@ as int,
 @JsonSerializable()
 
 class EncouragementShownEvent implements JournalEvent {
-  const EncouragementShownEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.messageId, required this.trigger,  String? $type}): $type = $type ?? 'encouragement_shown';
+  const EncouragementShownEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.messageId, required this.trigger,  String? $type}): $type = $type ?? 'encouragement_shown';
   factory EncouragementShownEvent.fromJson(Map<String, dynamic> json) => _$EncouragementShownEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
 @override@UtcDateTimeConverter() final  DateTime occurredAt;
+@override final  String corpusVersion;
+@override final  String generatorVersion;
  final  String messageId;
  final  EncouragementTrigger trigger;
 
@@ -587,18 +599,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is EncouragementShownEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&(identical(other.trigger, trigger) || other.trigger == trigger));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is EncouragementShownEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&(identical(other.trigger, trigger) || other.trigger == trigger));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,messageId,trigger);
+    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,corpusVersion,generatorVersion,messageId,trigger);
 }
 
 @override
 String toString() {
-    return 'JournalEvent.encouragementShown(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, messageId: $messageId, trigger: $trigger)';
+    return 'JournalEvent.encouragementShown(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, corpusVersion: $corpusVersion, generatorVersion: $generatorVersion, messageId: $messageId, trigger: $trigger)';
 }
 
 
@@ -609,7 +621,7 @@ abstract mixin class $EncouragementShownEventCopyWith<$Res> implements $JournalE
   factory $EncouragementShownEventCopyWith(EncouragementShownEvent value, $Res Function(EncouragementShownEvent) _then) = _$EncouragementShownEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String messageId, EncouragementTrigger trigger
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion, String messageId, EncouragementTrigger trigger
 });
 
 
@@ -626,13 +638,15 @@ class _$EncouragementShownEventCopyWithImpl<$Res>
 
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? messageId = null,Object? trigger = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? corpusVersion = null,Object? generatorVersion = null,Object? messageId = null,Object? trigger = null,}) {
   return _then(EncouragementShownEvent(
 eventId: null == eventId ? _self.eventId : eventId // ignore: cast_nullable_to_non_nullable
 as String,profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
 as String,deviceId: null == deviceId ? _self.deviceId : deviceId // ignore: cast_nullable_to_non_nullable
 as String,occurredAt: null == occurredAt ? _self.occurredAt : occurredAt // ignore: cast_nullable_to_non_nullable
-as DateTime,messageId: null == messageId ? _self.messageId : messageId // ignore: cast_nullable_to_non_nullable
+as DateTime,corpusVersion: null == corpusVersion ? _self.corpusVersion : corpusVersion // ignore: cast_nullable_to_non_nullable
+as String,generatorVersion: null == generatorVersion ? _self.generatorVersion : generatorVersion // ignore: cast_nullable_to_non_nullable
+as String,messageId: null == messageId ? _self.messageId : messageId // ignore: cast_nullable_to_non_nullable
 as String,trigger: null == trigger ? _self.trigger : trigger // ignore: cast_nullable_to_non_nullable
 as EncouragementTrigger,
   ));
@@ -645,13 +659,15 @@ as EncouragementTrigger,
 @JsonSerializable()
 
 class BookResetEvent implements JournalEvent {
-  const BookResetEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.bookId,  String? $type}): $type = $type ?? 'book_reset';
+  const BookResetEvent({required this.eventId, required this.profileId, required this.deviceId, @UtcDateTimeConverter() required this.occurredAt, required this.corpusVersion, required this.generatorVersion, required this.bookId,  String? $type}): $type = $type ?? 'book_reset';
   factory BookResetEvent.fromJson(Map<String, dynamic> json) => _$BookResetEventFromJson(json);
 
 @override final  String eventId;
 @override final  String profileId;
 @override final  String deviceId;
 @override@UtcDateTimeConverter() final  DateTime occurredAt;
+@override final  String corpusVersion;
+@override final  String generatorVersion;
  final  String bookId;
 
 @JsonKey(name: 'type')
@@ -671,18 +687,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is BookResetEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.bookId, bookId) || other.bookId == bookId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BookResetEvent&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.occurredAt, occurredAt) || other.occurredAt == occurredAt)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.bookId, bookId) || other.bookId == bookId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,bookId);
+    return Object.hash(runtimeType,eventId,profileId,deviceId,occurredAt,corpusVersion,generatorVersion,bookId);
 }
 
 @override
 String toString() {
-    return 'JournalEvent.bookReset(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, bookId: $bookId)';
+    return 'JournalEvent.bookReset(eventId: $eventId, profileId: $profileId, deviceId: $deviceId, occurredAt: $occurredAt, corpusVersion: $corpusVersion, generatorVersion: $generatorVersion, bookId: $bookId)';
 }
 
 
@@ -693,7 +709,7 @@ abstract mixin class $BookResetEventCopyWith<$Res> implements $JournalEventCopyW
   factory $BookResetEventCopyWith(BookResetEvent value, $Res Function(BookResetEvent) _then) = _$BookResetEventCopyWithImpl;
 @override @useResult
 $Res call({
- String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String bookId
+ String eventId, String profileId, String deviceId,@UtcDateTimeConverter() DateTime occurredAt, String corpusVersion, String generatorVersion, String bookId
 });
 
 
@@ -710,13 +726,15 @@ class _$BookResetEventCopyWithImpl<$Res>
 
 /// Create a copy of JournalEvent
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? bookId = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? eventId = null,Object? profileId = null,Object? deviceId = null,Object? occurredAt = null,Object? corpusVersion = null,Object? generatorVersion = null,Object? bookId = null,}) {
   return _then(BookResetEvent(
 eventId: null == eventId ? _self.eventId : eventId // ignore: cast_nullable_to_non_nullable
 as String,profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
 as String,deviceId: null == deviceId ? _self.deviceId : deviceId // ignore: cast_nullable_to_non_nullable
 as String,occurredAt: null == occurredAt ? _self.occurredAt : occurredAt // ignore: cast_nullable_to_non_nullable
-as DateTime,bookId: null == bookId ? _self.bookId : bookId // ignore: cast_nullable_to_non_nullable
+as DateTime,corpusVersion: null == corpusVersion ? _self.corpusVersion : corpusVersion // ignore: cast_nullable_to_non_nullable
+as String,generatorVersion: null == generatorVersion ? _self.generatorVersion : generatorVersion // ignore: cast_nullable_to_non_nullable
+as String,bookId: null == bookId ? _self.bookId : bookId // ignore: cast_nullable_to_non_nullable
 as String,
   ));
 }
