@@ -20,6 +20,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 (soir) — Djo145 (Dev B) : LUM-092, couche de données Web
+
+**Fait (branche `lum-092-donnees-web`, partie de `lum-091-donnees-android`)**
+- `apps/mobile/web/` : `sqlite3.wasm` (publication `sqlite3-3.9.3`, même version que le paquet, SHA-256 vérifié) et `drift_worker.js` (compilé depuis `tool/drift_worker.dart`). Procédure de mise à jour dans `apps/mobile/README.md`.
+- `lib/data/open_data_layer_web.dart` : corpus en base `corpus-<version>` du navigateur, téléchargé une seule fois avec suivi de progression, anciennes versions supprimées ; base `lumiere-utilisateur` ; demande de stockage persistant. Le numéro de schéma est inscrit dans l'en-tête du corpus (`withUserVersion`) : Drift n'y écrit rien.
+- Interface : écran de chargement avec barre de progression (Web), bandeau unique si le stockage persistant est refusé, diagnostic dans les paramètres (debug ou `--dart-define=LUMIERE_DIAGNOSTIC=true`).
+- **Vérifié dans Chrome** (version compilée, Chrome sans fenêtre piloté) : OPFS avec COOP/COEP, IndexedDB sans ; corpus lu (Marc 4:39, texte exact) ; journal conservé d'un lancement du navigateur à l'autre. **Hors ligne : ne démarre pas** (pas de service worker de cache) ; documenté, à décider avec LUM-103.
+- Reste à faire à la main : **Firefox et Safari** (macOS, iPhone) ; le test `integration_test/web_persistance_test.dart` se lance avec `flutter drive -d chrome` et chromedriver.
+
+---
+
 ## 9 décembre 2026 — Djo145 (Dev B) : LUM-091, couche de données Android
 
 **Fait (branche `lum-091-donnees-android`, partie de `lum-074-cas-limites`, avec `lum-090-squelette` fusionnée)**
