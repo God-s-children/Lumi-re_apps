@@ -1,4 +1,6 @@
 // LUM-050 : propriétés des séries de découverte.
+// Glados : VM seulement (Random JS refuse max=0 au shrink).
+@TestOn('vm')
 library;
 
 import 'package:domain/config/parametres.dart';
