@@ -1,5 +1,14 @@
 # Passation entre développeurs
 
+
+## 2026-12-09 — LUM-048 ORDRE (correctif revue Djo #178)
+
+- `generateOrder` déduplique les libellés d’une suite (D24) ; filet `items` uniques.
+- `generatorVersion` → `2`.
+- Test `libellés en double` dans `ordre_test.dart`.
+- Filet `DiscoverySeriesGenerator` + goldens : sur tip #186 (LUM-050+).
+
+
 Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jour à la fin de chaque session de travail, dans la même pull request que le travail fait. Le plus récent est en haut.
 
 **Règles de passation**
@@ -7,6 +16,16 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 2. Le travail part toujours dans une pull request ; l'autre développeur la relit **avant** la fusion (c'est aussi la « relecture croisée » demandée par plusieurs tickets).
 3. Avant de commencer, on lit la dernière entrée de ce fichier, puis on vérifie dans le ticket que ses dépendances (« Dépend de ») sont terminées.
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-048, patron ORDRE
+
+**Fait (branche `cursor/lum-048-ordre-4106`, sur LUM-047)**
+- `generateOrder` : 3–5 événements d’une même séquence, écarts 4.3, mélange non identité.
+- Supports = versets clés uniquement ; indisponible sans palier B / trop peu d’événements.
+- Tests `test/patterns/ordre_test.dart` : ligne 4 (3) et ligne 10 (5).
+
+**Suite pour Elie224** : LUM-046 (EPISODE, après 036), LUM-049 (VF, après 036), LUM-050.
 
 ---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-047, patron QUI
