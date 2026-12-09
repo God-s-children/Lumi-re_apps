@@ -1,6 +1,6 @@
 # Q7 · Seuils de validation des séries
 
-- **Statut** : Proposé, à valider par Djo145 (4 décembre 2026)
+- **Statut** : Décidé (5 décembre 2026, Djo145)
 - **Tickets concernés** : LUM-072
 - **Source** : feuille de route, section 21 ; ticket LUM-003
 
