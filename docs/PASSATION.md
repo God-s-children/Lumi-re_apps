@@ -10,6 +10,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-011
+
+**Fait (branche `lum-011-parseur`, partie de `lum-010-segond` : fusionner #131 d'abord)**
+- **LUM-011 (#12)** : parseur USFM dans `packages/corpus_tools/lib/usfm/` (`usfm_parser.dart`, `raw_verse.dart`). Il produit des `RawVerse(livreUsfm, chapitre, verset, texte)`.
+- Marqueurs gérés, relevés dans les 66 fichiers de fraLSG : `\w` et `\+w` (attributs Strong retirés), `\wj`, `\qs`, `\it`, `\ord` (texte gardé) ; `\x … \x*` et `\f … \f*` ignorés ; `\s1`, `\r`, `\ms1`, `\mr`, `\b` et toute l'introduction avant `\c 1` ignorés. Tout autre marqueur fait échouer la lecture, avec le fichier et la ligne.
+- Résultat sur la Segond : 31 170 versets, un par balise `\v`, 66 livres. Les titres de psaumes font partie du verset 1, comme dans la Segond.
+- Tests : `usfm_parser_test.dart` (extraits écrits à la main, un par règle) et `usfm_known_verses_test.dart` (66 livres lus, dix versets de référence dont Jean 3:16).
+
+**Suite pour Elie224** : LUM-012 (#13) et LUM-013, qui dépendent de LUM-011.
+
+---
+
 ## 4 décembre 2026 (début d'après-midi) — Elie224 (Dev A) : LUM-010
 
 **Fait (branche `lum-010-segond`)**
