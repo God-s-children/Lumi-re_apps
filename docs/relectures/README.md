@@ -1,4 +1,22 @@
-# Relectures du palier A (LUM-028, LUM-029)
+# Relectures du palier A (LUM-028, LUM-029) et des patrons (LUM-043+)
+
+## Questions générées (LUM-043)
+
+`trou_choix_Mark.csv` : 50 questions `TROU_CHOIX` sur Marc 1–4 (fixture
+`mini_corpus.sqlite`). Régénérer :
+
+```
+cd packages/domain
+dart run tool/gen_trou_choix_relecture.dart
+```
+
+Colonnes : `fingerprint`, `verset`, `ligne`, `énoncé`, `passage`, `choix`,
+`bonne_réponse`, `ok ?`, `commentaire`. Le pré-contrôle machine
+(`questionProblems`) remplit `ok ? = oui` ; une relecture humaine confirme.
+
+---
+
+# Échantillon d'annotations (LUM-028, LUM-029)
 
 Un fichier par livre, `<code OSIS>.csv`, produit par :
 
