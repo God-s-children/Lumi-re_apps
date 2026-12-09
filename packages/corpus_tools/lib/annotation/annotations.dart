@@ -436,9 +436,6 @@ class _Controle {
     for (final (n, e) in _entrees(f)) {
       final id = _texte(f, n, e, 'id');
       _texte(f, n, e, 'titre');
-      // Statut facultatif (LUM-032) : une péricope proposée par le
-      // pré-annotateur porte « propose » jusqu'à la décision du relecteur.
-      if (e['statut'] != null) _statut(f, n, e);
       final debut = _verset(f, n, e, 'debut');
       final fin = _verset(f, n, e, 'fin');
       if (id != null) {

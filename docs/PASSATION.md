@@ -10,6 +10,16 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : restack chaîne annotation + LUM-016
+
+**Fait**
+- Rebase de `lum-023`…`lum-028` sur `lum-031-preannotation` (après LUM-032) : conflits de #144 résolus.
+- `lum-016-corpus` restackée sur le nouveau `lum-028-echantillon` : construction LUM-016 + `data/livres.yaml` (LUM-014) + correctifs de revue, en gardant les commandes LUM-032.
+
+**Suite** : fusionner #143 → #150 dans l’ordre ; puis LUM-050.
+
+---
+
 ## 5 décembre 2026 — Elie224 (Dev A) : revue de LUM-023 à LUM-016
 
 **Corrigé (branche `lum-016-corpus`)**
