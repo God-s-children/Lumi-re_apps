@@ -231,6 +231,32 @@ void main() {
     ]);
   });
 
+  test('péricopes : statut facultatif, « propose » interdit dans un livre '
+      'terminé (LUM-032)', () {
+    expect(
+      controler({
+        'pericopes.yaml': '''
+- {id: PER:a, titre: A, debut: Mark.1.1, fin: Mark.1.2, statut: propose, confiance: 0.9}
+- {id: PER:b, titre: B, debut: Mark.1.3, fin: Mark.1.4}
+''',
+      }),
+      isEmpty,
+    );
+    expect(
+      controler({
+        'pericopes.yaml': '''
+- {id: PER:a, titre: A, debut: Mark.1.1, fin: Mark.1.2, statut: propose}
+- {id: PER:b, titre: B, debut: Mark.1.3, fin: Mark.1.4, statut: ok}
+''',
+      }, statut: 'termine'),
+      [
+        'Mark/pericopes.yaml, entrée 1 : statut « propose » interdit : le '
+            'livre est marqué « termine »',
+        contains('statut inconnu « ok »'),
+      ],
+    );
+  });
+
   test('statut inconnu et confiance hors de 0 à 1', () {
     expect(
       controler({
