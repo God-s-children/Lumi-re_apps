@@ -116,7 +116,9 @@ abstract class MaskableWord with _$MaskableWord {
     required int end,
     required MaskableCategory category,
 
-    /// Intérêt du mot pour une question, de 0 à 1.
+    /// Intérêt du mot pour une question : plus il est élevé, plus le mot
+    /// est intéressant à masquer (LUM-024, arrondi au centième, de 0 à 3
+    /// environ).
     required double score,
   }) = _MaskableWord;
 

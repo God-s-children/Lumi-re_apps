@@ -20,6 +20,23 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-008, mini-corpus provisoire
+
+**Fait (branche `lum-008-mini-corpus`, partie de `lum-040-domaine`)**
+- `packages/domain/test/fixtures/mini_corpus_provisoire.sql` et `.sqlite` : Marc 1 à 4 (149 versets, 138 éligibles), au schéma de la section 3.4 d.
+  - **Rien n'est recopié à la main** : le texte, les mots masquables, la notoriété, la difficulté et le lexique viennent du vrai `corpus.sqlite`. Les niveaux 1 à 5 deviennent le niveau 1, les niveaux 6 à 10 le niveau 2.
+  - Palier B, en exemple : 3 entités, 3 mentions, 2 locuteurs, une péricope par chapitre (titres de la Segond) et un événement par chapitre (citations exactes). Positions calculées sur le texte.
+  - Pour le refaire : `dart run corpus_tools build` (avec `data/livres.yaml`, PR #151), puis dans `packages/corpus_tools` : `dart run tool/write_mini_corpus_sql.dart` et `dart run tool/build_mini_corpus.dart`. Le `.sqlite` est reproductible à l'octet près.
+- `packages/domain/lib/corpus/` : `SqlCorpusRepository`, le seul endroit qui traduit les tables du corpus en modèles, sur une petite interface `SqlReader`. L'application la fournira avec Drift (LUM-091, LUM-092) ; les tests, avec `sqlite3`. Il servira aussi pour le vrai corpus.
+- Tests :
+  - `mini_corpus_schema_test.dart` : tables, colonnes, index et clés du manifeste identiques au bloc SQL de la section 3.4 d. Il vérifie aussi `build/corpus.sqlite` quand il existe (c'est le cas : même schéma).
+  - `sql_corpus_repository_test.dart` : lecture complète, positions et citations exactes.
+  - `corpus_tools/test/mini_corpus_test.dart` : les 149 versets sont identiques à la source USFM.
+
+**Reste** : le critère « se charge dans l'application, sur Android et dans Chrome » sera vérifié avec la couche de données (LUM-091, LUM-092), qui fournira le `SqlReader` sur Drift.
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-040, contrat du domaine
 
 Elie224 a confié LUM-040 à Djo145. Les choix sont dans la fiche **D24**, à valider par Elie224 dans la PR.
