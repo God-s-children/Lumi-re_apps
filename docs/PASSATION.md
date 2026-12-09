@@ -18,6 +18,16 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-049, patron VF
+
+**Fait (branche `cursor/lum-049-vf-4106`, sur LUM-046)**
+- `generateTrueFalse` : verset exact (D24), affirmation locuteur/mention, 50/50 selon la graine.
+- Faux : autre entité même type, non homonyme, proximité 4.3 ; interdit si `sensible`.
+- Tests `test/patterns/vf_test.dart` : passage exact, sensible, homonymes, 45–55 % sur 1 000.
+
+**Suite pour Elie224** : LUM-050 (séries, après 027) ; relecture 50 questions VF quand 036 est prêt.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-046, patron EPISODE
 
 **Fait (branche `cursor/lum-046-episode-4106`, sur LUM-048)**
