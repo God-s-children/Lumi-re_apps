@@ -2,6 +2,7 @@ import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
+import 'carte_retour.dart';
 import 'reponse_choix.dart';
 import 'reponse_ordre.dart';
 import 'reponse_saisie.dart';
@@ -23,6 +24,7 @@ class VueQuestion extends StatefulWidget {
     required this.bookName,
     required this.onValidate,
     this.result,
+    this.encouragement,
     this.onNext,
     this.isLast = false,
     super.key,
@@ -46,6 +48,9 @@ class VueQuestion extends StatefulWidget {
 
   /// Le résultat, une fois la réponse validée ; `null` avant.
   final ValidationResult? result;
+
+  /// L'encouragement affiché avec le retour (LUM-098), s'il y en a un.
+  final String? encouragement;
 
   /// Passe à la question suivante (ou au bilan, si [isLast]).
   final VoidCallback? onNext;
@@ -238,52 +243,16 @@ class _VueQuestionState extends State<VueQuestion> {
     };
   }
 
-  /// Après la réponse : juste ou faux, la réponse attendue, les mots
-  /// manquants, et les versets entiers avec leur référence (VAL-07).
+  /// Après la réponse : le retour (LUM-098), puis le bouton pour
+  /// continuer.
   List<Widget> _retour(ValidationResult r) {
     final l10n = AppLocalizations.of(context);
-    final theme = Theme.of(context);
-    final juste = r.status == AnswerStatus.correct;
     return [
-      Card(
-        color: juste
-            ? theme.colorScheme.primaryContainer
-            : theme.colorScheme.errorContainer,
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                juste ? l10n.questionJuste : l10n.questionFausse,
-                style: theme.textTheme.titleMedium,
-              ),
-              if (!juste) ...[
-                const SizedBox(height: 4),
-                Text(l10n.questionReponseAttendue(r.expectedAnswer)),
-                if (r.missingWords.isNotEmpty)
-                  Text(l10n.questionMotsManquants(r.missingWords.join(', '))),
-              ],
-              const SizedBox(height: 12),
-              for (final id in r.referenceVerseIds)
-                if (widget.verses[id] case final v?)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 6),
-                    child: Text.rich(
-                      TextSpan(
-                        children: [
-                          TextSpan(
-                            text: '${_reference(v)}  ',
-                            style: const TextStyle(fontWeight: FontWeight.bold),
-                          ),
-                          TextSpan(text: v.text),
-                        ],
-                      ),
-                    ),
-                  ),
-            ],
-          ),
-        ),
+      CarteRetour(
+        result: r,
+        verses: widget.verses,
+        reference: _reference,
+        encouragement: widget.encouragement,
       ),
       const SizedBox(height: 12),
       FilledButton(

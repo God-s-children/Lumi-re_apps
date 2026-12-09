@@ -200,6 +200,11 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String questionMotsEnTrop(String mots) {
+    return 'En trop : $mots';
+  }
+
+  @override
   String questionReference(String livre, int chapitre, int verset) {
     return '$livre $chapitre:$verset';
   }
@@ -217,4 +222,46 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get serieRetourLivre => 'Revenir au livre';
+
+  @override
+  String get bilanTitre => 'Bilan de la série';
+
+  @override
+  String bilanScore(int score, int total) {
+    return '$score/$total bonnes réponses';
+  }
+
+  @override
+  String get bilanValidee => 'Série validée';
+
+  @override
+  String get bilanNonValidee => 'Série non validée';
+
+  @override
+  String bilanSeuil(int requis, int total, int seuil) {
+    return 'Pour valider : $requis bonnes réponses sur $total (seuil de $seuil %).';
+  }
+
+  @override
+  String get bilanRevisionTerminee => 'Révision terminée';
+
+  @override
+  String bilanLivre(String livre, int avant, int apres) {
+    return '$livre : $avant % avant cette série, $apres % maintenant.';
+  }
+
+  @override
+  String bilanPalier(int palier) {
+    return 'Palier atteint : $palier % du livre.';
+  }
+
+  @override
+  String bilanNiveauOuvert(int n) {
+    return 'Niveau $n ouvert.';
+  }
+
+  @override
+  String bilanNiveauTermine(int n) {
+    return 'Niveau $n terminé : tous ses versets sont vus.';
+  }
 }

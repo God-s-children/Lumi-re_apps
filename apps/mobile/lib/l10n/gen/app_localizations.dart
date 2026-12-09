@@ -412,6 +412,12 @@ abstract class AppLocalizations {
   /// **'Il manquait : {mots}'**
   String questionMotsManquants(String mots);
 
+  /// No description provided for @questionMotsEnTrop.
+  ///
+  /// In fr, this message translates to:
+  /// **'En trop : {mots}'**
+  String questionMotsEnTrop(String mots);
+
   /// No description provided for @questionReference.
   ///
   /// In fr, this message translates to:
@@ -441,6 +447,66 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Revenir au livre'**
   String get serieRetourLivre;
+
+  /// No description provided for @bilanTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bilan de la série'**
+  String get bilanTitre;
+
+  /// No description provided for @bilanScore.
+  ///
+  /// In fr, this message translates to:
+  /// **'{score}/{total} bonnes réponses'**
+  String bilanScore(int score, int total);
+
+  /// No description provided for @bilanValidee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Série validée'**
+  String get bilanValidee;
+
+  /// No description provided for @bilanNonValidee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Série non validée'**
+  String get bilanNonValidee;
+
+  /// No description provided for @bilanSeuil.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pour valider : {requis} bonnes réponses sur {total} (seuil de {seuil} %).'**
+  String bilanSeuil(int requis, int total, int seuil);
+
+  /// No description provided for @bilanRevisionTerminee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Révision terminée'**
+  String get bilanRevisionTerminee;
+
+  /// No description provided for @bilanLivre.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre} : {avant} % avant cette série, {apres} % maintenant.'**
+  String bilanLivre(String livre, int avant, int apres);
+
+  /// No description provided for @bilanPalier.
+  ///
+  /// In fr, this message translates to:
+  /// **'Palier atteint : {palier} % du livre.'**
+  String bilanPalier(int palier);
+
+  /// No description provided for @bilanNiveauOuvert.
+  ///
+  /// In fr, this message translates to:
+  /// **'Niveau {n} ouvert.'**
+  String bilanNiveauOuvert(int n);
+
+  /// No description provided for @bilanNiveauTermine.
+  ///
+  /// In fr, this message translates to:
+  /// **'Niveau {n} terminé : tous ses versets sont vus.'**
+  String bilanNiveauTermine(int n);
 }
 
 class _AppLocalizationsDelegate
