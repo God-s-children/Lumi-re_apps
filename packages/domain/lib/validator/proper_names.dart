@@ -72,12 +72,25 @@ class ProperNameLexicon {
     final typedKey = accentKey(typed);
     final expectedNorms = {for (final f in acceptedForms) normaliser(f)};
     final expectedKeys = {for (final f in acceptedForms) accentKey(f)};
-    // Le nom attendu et ses variantes du lexique.
-    for (final n in _names) {
-      if (n.keys.any(expectedKeys.contains)) {
-        expectedNorms.addAll(n.norms);
-        expectedKeys.addAll(n.keys);
+    // Le nom attendu et ses variantes du lexique. Une forme acceptée est
+    // d'abord cherchée parmi les formes de référence (avec accents) ; sinon,
+    // parmi les variantes (le verset peut porter « Nabuchodonosor » pour
+    // « Nebucadnetsar »), mais seulement si un seul nom correspond : deux
+    // noms qui ne diffèrent que par l'accent (Saul, Saül) ne sont jamais
+    // confondus.
+    final expected = <_Name>{};
+    for (final f in acceptedForms) {
+      final byKey = _names.where((n) => n.keys.contains(accentKey(f)));
+      if (byKey.isNotEmpty) {
+        expected.addAll(byKey);
+        continue;
       }
+      final byNorm = _names.where((n) => n.norms.contains(normaliser(f)));
+      if (byNorm.length == 1) expected.add(byNorm.single);
+    }
+    for (final n in expected) {
+      expectedNorms.addAll(n.norms);
+      expectedKeys.addAll(n.keys);
     }
     final distance = [for (final f in expectedNorms) typoDistance(typedNorm, f)]
         .fold<int>(1 << 30, (a, b) => b < a ? b : a);
