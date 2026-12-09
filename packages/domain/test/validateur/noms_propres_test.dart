@@ -91,6 +91,36 @@ void main() {
         ),
       ]);
       expect(avecVariante.accepts('Nabuchodonosor', ['Nebucadnetsar']), isTrue);
+      // Relecture d'Elie (#167) : le verset porte la variante, l'utilisateur
+      // tape la forme de référence.
+      expect(avecVariante.accepts('Nebucadnetsar', ['Nabuchodonosor']), isTrue);
+      expect(
+        avecVariante.accepts('Nabuchodonosor', ['Nabuchodonosor']),
+        isTrue,
+      );
+      // Une faute reste tolérée sur la forme de référence.
+      expect(avecVariante.accepts('Nebucadnetzar', ['Nabuchodonosor']), isTrue);
+    });
+
+    test('une variante partagée par deux noms ne les confond pas', () {
+      // « saul » est la forme sans accents de Saul et de Saül : la forme
+      // attendue « Saül » ne fait pas accepter « Saul », même via les
+      // variantes.
+      final homographes = ProperNameLexicon([
+        const ProperName(
+          normalizedForm: 'saul',
+          canonicalForm: 'Saul',
+          type: 'personne',
+        ),
+        const ProperName(
+          normalizedForm: 'saul',
+          canonicalForm: 'Saül',
+          type: 'personne',
+        ),
+      ]);
+      expect(homographes.accepts('Saul', ['Saül']), isFalse);
+      expect(homographes.accepts('Saül', ['Saul']), isFalse);
+      expect(homographes.accepts('Saül', ['Saül']), isTrue);
     });
 
     test('la raison du refus est donnée', () {
