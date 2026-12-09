@@ -207,4 +207,35 @@ class PalierA {
         if (statuts[id]!.eligible) id: calcul.pour(texte),
     };
   }
+
+  /// Réduit le palier aux versets de [livre] dont le chapitre est au plus
+  /// [maxChapitre], et recalcule l'allocation sur ce sous-ensemble (LUM-041).
+  PalierA reduire({required String livre, required int maxChapitre}) {
+    final retenus = [
+      for (final v in versets)
+        if (v.id.startsWith('$livre.'))
+          if (int.parse(v.id.split('.')[1]) <= maxChapitre) v,
+    ];
+    final ids = {for (final v in retenus) v.id};
+    final difficulteReduite = {
+      for (final MapEntry(:key, :value) in difficulte.entries)
+        if (ids.contains(key)) key: value,
+    };
+    return PalierA._(
+      versets: retenus,
+      lexiques: lexiques,
+      statuts: {for (final id in ids) id: statuts[id]!},
+      brute: brute,
+      notoriete: {
+        for (final MapEntry(:key, :value) in notoriete.entries)
+          if (ids.contains(key)) key: value,
+      },
+      surchargesInconnues: [
+        for (final id in surchargesInconnues)
+          if (ids.contains(id)) id,
+      ],
+      difficulte: difficulteReduite,
+      allocation: allouerTout(difficulteReduite),
+    );
+  }
 }

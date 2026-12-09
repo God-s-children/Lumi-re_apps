@@ -1,0 +1,247 @@
+/// Patron QUI (LUM-047).
+library;
+
+import '../../model/corpus.dart';
+import '../../model/question.dart';
+import '../../model/tier_b.dart';
+import '../../text/normaliser.dart';
+import '../generator_version.dart';
+import '../grid.dart';
+import '../prng.dart';
+
+/// Une apparition d'entité dans le livre, pour la proximité 4.3.
+class WhoEntityOccurrence {
+  const WhoEntityOccurrence({
+    required this.entity,
+    required this.verseId,
+    required this.chapter,
+    required this.ordinal,
+  });
+
+  final Entity entity;
+  final String verseId;
+  final int chapter;
+
+  /// Rang du verset dans le livre (ordre canonique).
+  final int ordinal;
+}
+
+/// Variante du patron QUI.
+enum WhoKind {
+  /// « Qui a dit… ? » — la parole est dans l'énoncé, le verset est affiché.
+  speaker,
+
+  /// « Qui est désigné ici ? » — le verset reste exact (D24) ; le nom affiché
+  /// des choix désambiguïse (ex. Jean-Baptiste vs Jean, fils de Zébédée).
+  mention,
+}
+
+/// Génère une question [PatternId.who], ou `null` si le cas est exclu /
+/// sans assez de distracteurs.
+///
+/// Les annotations doivent déjà être filtrées (`valide` / `corrige`) ; un
+/// locuteur `exclu_qui` ne doit pas être passé ici (renvoie `null` si
+/// [excludedFromWho] est vrai).
+Question? generateWho({
+  required Verse verse,
+  required WhoKind kind,
+  required Entity correct,
+  required List<WhoEntityOccurrence> bookOccurrences,
+  required int gridRow,
+  required int seed,
+  required String corpusVersion,
+  List<String> contextVerseIds = const [],
+  List<Pericope> pericopes = const [],
+
+  /// Emprise de la parole (locuteur) ou de la mention dans [verse.text]
+  /// (`start` inclus, `end` inclus).
+  required int start,
+  required int end,
+
+  /// Locuteur collectif / douteux (LUM-030 `exclu_qui`).
+  bool excludedFromWho = false,
+}) {
+  if (excludedFromWho) return null;
+  if (start < 0 || end < start || end >= verse.text.length) return null;
+
+  final settings = gridRowSettings(gridRow);
+  final rng = Prng(seed);
+  final quoteOrForm = verse.text.substring(start, end + 1);
+  if (quoteOrForm.trim().isEmpty) return null;
+
+  final distractors = _pickWhoDistractors(
+    correct: correct,
+    need: settings.choiceCount - 1,
+    proximity: settings.proximity,
+    verse: verse,
+    verseOrdinal: _ordinalOf(verse.id, bookOccurrences) ?? 0,
+    bookOccurrences: bookOccurrences,
+    pericopes: pericopes,
+    contextVerseIds: contextVerseIds,
+    rng: rng,
+  );
+  if (distractors.length < settings.choiceCount - 1) return null;
+
+  final all = [correct, ...distractors];
+  final order = rng.shuffle([for (var i = 0; i < all.length; i++) i]);
+  final choices = [
+    for (final i in order) Choice(parts: [all[i].displayName]),
+  ];
+  final correctIndex = order.indexOf(0);
+
+  final prompt = switch (kind) {
+    WhoKind.speaker => 'Qui a dit : « $quoteOrForm » ?',
+    WhoKind.mention => 'Qui est désigné ici ?',
+  };
+  final passage = [PassageSegment.text(verse.text)];
+  final answerKey = AnswerKey.choice(
+    choices: choices,
+    correctIndex: correctIndex,
+  );
+  final fingerprint = questionFingerprint(
+    generatorVersion: generatorVersion,
+    patternId: PatternId.who,
+    supportVerseIds: [verse.id],
+    prompt: prompt,
+    passage: passage,
+    answerKey: answerKey,
+  );
+
+  return Question(
+    fingerprint: fingerprint,
+    patternId: PatternId.who,
+    gridRow: gridRow,
+    prompt: prompt,
+    passage: passage,
+    passageVerseId: verse.id,
+    contextVerseIds: contextVerseIds,
+    supportVerseIds: [verse.id],
+    answerKey: answerKey,
+    seed: seed,
+    generatorVersion: generatorVersion,
+    corpusVersion: corpusVersion,
+  );
+}
+
+List<Entity> _pickWhoDistractors({
+  required Entity correct,
+  required int need,
+  required DistractorProximity proximity,
+  required Verse verse,
+  required int verseOrdinal,
+  required List<WhoEntityOccurrence> bookOccurrences,
+  required List<Pericope> pericopes,
+  required List<String> contextVerseIds,
+  required Prng rng,
+}) {
+  final correctNorm = normaliser(correct.displayName);
+  final levels = [
+    proximity,
+    // Relâchement progressif (section 4.3) : distant = tout le livre.
+    ...DistractorProximity.values.where((p) => p.index < proximity.index),
+  ];
+
+  for (final level in levels) {
+    final byId = <String, Entity>{};
+    for (final o in bookOccurrences) {
+      if (o.entity.id == correct.id) continue;
+      if (o.entity.type != correct.type) continue;
+      if (normaliser(o.entity.displayName) == correctNorm) continue;
+      if (!_matchesWhoProximity(
+        level: level,
+        occurrence: o,
+        verse: verse,
+        verseOrdinal: verseOrdinal,
+        pericopes: pericopes,
+        contextVerseIds: contextVerseIds,
+      )) {
+        continue;
+      }
+      byId.putIfAbsent(o.entity.id, () => o.entity);
+    }
+    // Un seul choix par nom affiché normalisé (pas deux « Jean »).
+    final seenNames = <String>{correctNorm};
+    final pool = <Entity>[];
+    for (final e in byId.values) {
+      final n = normaliser(e.displayName);
+      if (!seenNames.add(n)) continue;
+      pool.add(e);
+    }
+    if (pool.length < need) continue;
+    return rng.shuffle(pool).take(need).toList();
+  }
+  return const [];
+}
+
+bool _matchesWhoProximity({
+  required DistractorProximity level,
+  required WhoEntityOccurrence occurrence,
+  required Verse verse,
+  required int verseOrdinal,
+  required List<Pericope> pericopes,
+  required List<String> contextVerseIds,
+}) {
+  switch (level) {
+    case DistractorProximity.distant:
+      return true;
+    case DistractorProximity.medium:
+      return (occurrence.chapter - verse.chapter).abs() <= 3;
+    case DistractorProximity.close:
+      return occurrence.chapter == verse.chapter;
+    case DistractorProximity.neighbor:
+      return _samePericopeOrNear(
+        occurrence,
+        verse,
+        verseOrdinal,
+        pericopes,
+        near: 5,
+      );
+    case DistractorProximity.veryClose:
+      return contextVerseIds.contains(occurrence.verseId) ||
+          occurrence.verseId == verse.id;
+  }
+}
+
+bool _samePericopeOrNear(
+  WhoEntityOccurrence occurrence,
+  Verse verse,
+  int verseOrdinal,
+  List<Pericope> pericopes, {
+  required int near,
+}) {
+  if ((occurrence.ordinal - verseOrdinal).abs() <= near) return true;
+  for (final p in pericopes) {
+    if (_inPericope(verse.id, p) && _inPericope(occurrence.verseId, p)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+bool _inPericope(String verseId, Pericope p) {
+  final v = _parseRef(verseId);
+  final a = _parseRef(p.firstVerseId);
+  final b = _parseRef(p.lastVerseId);
+  if (v == null || a == null || b == null) return false;
+  if (v.$1 != a.$1) return false;
+  final key = v.$2 * 1000 + v.$3;
+  final lo = a.$2 * 1000 + a.$3;
+  final hi = b.$2 * 1000 + b.$3;
+  return key >= lo && key <= hi;
+}
+
+(String, int, int)? _parseRef(String id) {
+  final parts = id.split('.');
+  if (parts.length != 3) return null;
+  final c = int.tryParse(parts[1]);
+  final n = int.tryParse(parts[2]);
+  if (c == null || n == null) return null;
+  return (parts[0], c, n);
+}
+
+int? _ordinalOf(String verseId, List<WhoEntityOccurrence> pool) {
+  for (final o in pool) {
+    if (o.verseId == verseId) return o.ordinal;
+  }
+  return null;
+}
