@@ -30,7 +30,8 @@ Une fiche par décision (LUM-002) et par question tranchée (LUM-003). Chaque fi
 | D18 · Identifiant d'application Android | À écrire dans LUM-106 |
 | D19 · Méthode de connexion Google sur le Web | À écrire dans LUM-140 |
 | D22 · Nom de domaine | À écrire dans LUM-108 |
-| [D24 · Contrat du domaine : questions vraies et sans ambiguïté, réponse juste ou fausse, code en anglais](D24-contrat-du-domaine.md) | Proposée, à valider par Elie224 |
+| [D23 · Protection de `main` par convention, sans blocage automatique](D23-protection-main-par-convention.md) | Acceptée |
+| [D24 · Contrat du domaine : questions vraies et sans ambiguïté, réponse juste ou fausse, code en anglais](D24-contrat-du-domaine.md) | Acceptée |
 
 ## Questions tranchées
 
@@ -41,7 +42,7 @@ Une fiche par décision (LUM-002) et par question tranchée (LUM-003). Chaque fi
 | [Q3 · Source de notoriété des versets](Q03-source-notoriete.md) | Décidé, sous réserve |
 | [Q4 · Nom de l'application](Q04-nom-application.md) | Décidé |
 | [Q5 · Compte développeur Google Play](Q05-compte-google-play.md) | Décidé |
-| [Q6 · Appareils de référence pour les mesures de performance](Q06-appareils-de-reference.md) | Proposé, à valider par Djo145 |
-| [Q7 · Seuils de validation des séries](Q07-seuils-de-validation.md) | Proposé, à valider par Djo145 |
+| [Q6 · Appareils de référence pour les mesures de performance](Q06-appareils-de-reference.md) | Décidé |
+| [Q7 · Seuils de validation des séries](Q07-seuils-de-validation.md) | Décidé |
 | [Q8 · Méthode de connexion (J5)](Q08-methode-de-connexion.md) | Décidé |
 | [Q9 · Nom de domaine](Q09-nom-de-domaine.md) | Décidé, nom exact à choisir |

@@ -1,0 +1,151 @@
+# Péricopes (LUM-032), écrites par
+# `corpus_tools preannoter-pericopes`. Les propositions restent
+# au statut « propose » : le relecteur (LUM-036) fusionne,
+# découpe, donne un titre, puis passe le statut à « valide » ou
+# « corrige ». Une nouvelle exécution garde ses décisions. Le
+# commentaire donne la raison de la coupure.
+- {id: PER:mark-001, titre: "Prédication de Jean-Baptiste", debut: Mark.1.1, fin: Mark.1.8, statut: propose, confiance: 0.9}  # début du livre
+- {id: PER:mark-002, titre: "Baptême et tentation de Jésus-Christ", debut: Mark.1.9, fin: Mark.1.13, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-003, titre: "Commencement du ministère de Jésus-Christ", debut: Mark.1.14, fin: Mark.1.15, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-004, titre: "Vocation de quatre disciples", debut: Mark.1.16, fin: Mark.1.20, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-005, titre: "Jésus à Capernaüm. Enseignement dans la synagogue. Guérison d’un démoniaque", debut: Mark.1.21, fin: Mark.1.28, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-006, titre: "Guérison de la belle-mère de Pierre et de plusieurs malades. — Jésus en divers lieux de la Galilée", debut: Mark.1.29, fin: Mark.1.31, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-007, titre: "À titrer", debut: Mark.1.32, fin: Mark.1.39, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-008, titre: "Guérison d’un lépreux", debut: Mark.1.40, fin: Mark.1.45, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-009, titre: "Jésus de retour à Capernaüm. Guérison d’un paralytique", debut: Mark.2.1, fin: Mark.2.8, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-010, titre: "À titrer", debut: Mark.2.9, fin: Mark.2.12, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-011, titre: "Vocation de Lévi (Matthieu)", debut: Mark.2.13, fin: Mark.2.14, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-012, titre: "À titrer", debut: Mark.2.15, fin: Mark.2.17, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-013, titre: "Question des disciples de Jean-Baptiste sur le jeûne", debut: Mark.2.18, fin: Mark.2.19, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-014, titre: "À titrer", debut: Mark.2.20, fin: Mark.2.22, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-015, titre: "Les épis de blé et le sabbat", debut: Mark.2.23, fin: Mark.2.25, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-016, titre: "À titrer", debut: Mark.2.26, fin: Mark.2.27, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-017, titre: "À titrer", debut: Mark.2.28, fin: Mark.2.28, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-018, titre: "L’homme à la main sèche", debut: Mark.3.1, fin: Mark.3.6, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-019, titre: "À titrer", debut: Mark.3.7, fin: Mark.3.12, statut: propose, confiance: 0.7}  # transition « jesus se retira »
+- {id: PER:mark-020, titre: "Choix des douze apôtres", debut: Mark.3.13, fin: Mark.3.19, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-021, titre: "Attaque des scribes et réponse de Jésus. Le péché contre le Saint-Esprit", debut: Mark.3.20, fin: Mark.3.23, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-022, titre: "À titrer", debut: Mark.3.24, fin: Mark.3.30, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-023, titre: "La mère et les frères de Jésus", debut: Mark.3.31, fin: Mark.3.34, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-024, titre: "À titrer", debut: Mark.3.35, fin: Mark.3.35, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-025, titre: "Paraboles du semeur, de la semence, du grain de sénevé", debut: Mark.4.1, fin: Mark.4.2, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-026, titre: "À titrer", debut: Mark.4.3, fin: Mark.4.11, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-027, titre: "À titrer", debut: Mark.4.12, fin: Mark.4.13, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-028, titre: "À titrer", debut: Mark.4.14, fin: Mark.4.20, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-029, titre: "À titrer", debut: Mark.4.21, fin: Mark.4.21, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-030, titre: "À titrer", debut: Mark.4.22, fin: Mark.4.24, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-031, titre: "À titrer", debut: Mark.4.25, fin: Mark.4.25, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-032, titre: "À titrer", debut: Mark.4.26, fin: Mark.4.26, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-033, titre: "À titrer", debut: Mark.4.27, fin: Mark.4.29, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-034, titre: "À titrer", debut: Mark.4.30, fin: Mark.4.30, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-035, titre: "À titrer", debut: Mark.4.31, fin: Mark.4.34, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-036, titre: "La tempête apaisée", debut: Mark.4.35, fin: Mark.4.41, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-037, titre: "Jésus sur le territoire des Gadaréniens. Guérison d’un démoniaque", debut: Mark.5.1, fin: Mark.5.20, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-038, titre: "Résurrection de la fille de Jaïrus, et guérison d’une femme malade depuis douze ans", debut: Mark.5.21, fin: Mark.5.23, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-039, titre: "À titrer", debut: Mark.5.24, fin: Mark.5.43, statut: propose, confiance: 0.7}  # transition « jesus s en alla »
+- {id: PER:mark-040, titre: "Jésus à Nazareth. Incrédulité des habitants", debut: Mark.6.1, fin: Mark.6.6, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-041, titre: "Mission des douze apôtres", debut: Mark.6.7, fin: Mark.6.10, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-042, titre: "À titrer", debut: Mark.6.11, fin: Mark.6.13, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-043, titre: "Mort de Jean-Baptiste", debut: Mark.6.14, fin: Mark.6.29, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-044, titre: "Multiplication des pains", debut: Mark.6.30, fin: Mark.6.44, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-045, titre: "Jésus marche sur les eaux", debut: Mark.6.45, fin: Mark.6.46, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-046, titre: "À titrer", debut: Mark.6.47, fin: Mark.6.52, statut: propose, confiance: 0.7}  # transition « le soir etant venu »
+- {id: PER:mark-047, titre: "Guérisons à Génésareth", debut: Mark.6.53, fin: Mark.6.56, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-048, titre: "Les pharisiens et la tradition", debut: Mark.7.1, fin: Mark.7.9, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-049, titre: "À titrer", debut: Mark.7.10, fin: Mark.7.13, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-050, titre: "À titrer", debut: Mark.7.14, fin: Mark.7.14, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-051, titre: "À titrer", debut: Mark.7.15, fin: Mark.7.18, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-052, titre: "À titrer", debut: Mark.7.19, fin: Mark.7.20, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-053, titre: "À titrer", debut: Mark.7.21, fin: Mark.7.23, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-054, titre: "Jésus sur le territoire de Tyr et de Sidon. La femme cananéenne", debut: Mark.7.24, fin: Mark.7.26, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-055, titre: "À titrer", debut: Mark.7.27, fin: Mark.7.30, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-056, titre: "Jésus de retour vers la mer de Galilée. Guérison d’un sourd-muet", debut: Mark.7.31, fin: Mark.7.37, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-057, titre: "Seconde multiplication des pains", debut: Mark.8.1, fin: Mark.8.1, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-058, titre: "À titrer", debut: Mark.8.2, fin: Mark.8.9, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-059, titre: "Un signe du ciel demandé par les pharisiens. Le levain des pharisiens", debut: Mark.8.10, fin: Mark.8.17, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-060, titre: "À titrer", debut: Mark.8.18, fin: Mark.8.19, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-061, titre: "À titrer", debut: Mark.8.20, fin: Mark.8.21, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-062, titre: "Guérison d’un aveugle à Bethsaïda", debut: Mark.8.22, fin: Mark.8.26, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-063, titre: "Jésus sur le territoire de Césarée de Philippe. Opinions diverses sur le Christ. Confession de Pierre", debut: Mark.8.27, fin: Mark.8.28, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-064, titre: "À titrer", debut: Mark.8.29, fin: Mark.8.30, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-065, titre: "Jésus annonce ses souffrances et sa mort. Comment suivre Jésus", debut: Mark.8.31, fin: Mark.8.34, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-066, titre: "À titrer", debut: Mark.8.35, fin: Mark.8.38, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-067, titre: "À titrer", debut: Mark.9.1, fin: Mark.9.1, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-068, titre: "Jésus sur une haute montagne. La transfiguration", debut: Mark.9.2, fin: Mark.9.12, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-069, titre: "À titrer", debut: Mark.9.13, fin: Mark.9.13, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-070, titre: "Guérison d’un démoniaque", debut: Mark.9.14, fin: Mark.9.18, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-071, titre: "À titrer", debut: Mark.9.19, fin: Mark.9.29, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-072, titre: "Jésus annonce sa mort et sa résurrection", debut: Mark.9.30, fin: Mark.9.32, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-073, titre: "Jésus de retour à Capernaüm. Qui est le plus grand?", debut: Mark.9.33, fin: Mark.9.36, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-074, titre: "À titrer", debut: Mark.9.37, fin: Mark.9.37, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-075, titre: "Les scandales", debut: Mark.9.38, fin: Mark.9.38, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-076, titre: "À titrer", debut: Mark.9.39, fin: Mark.9.51, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-077, titre: "Jésus en Pérée. Le divorce", debut: Mark.10.1, fin: Mark.10.5, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-078, titre: "À titrer", debut: Mark.10.6, fin: Mark.10.11, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-079, titre: "À titrer", debut: Mark.10.12, fin: Mark.10.12, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-080, titre: "Les petits enfants", debut: Mark.10.13, fin: Mark.10.14, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-081, titre: "À titrer", debut: Mark.10.15, fin: Mark.10.16, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-082, titre: "Le jeune homme riche", debut: Mark.10.17, fin: Mark.10.18, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-083, titre: "À titrer", debut: Mark.10.19, fin: Mark.10.24, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-084, titre: "À titrer", debut: Mark.10.25, fin: Mark.10.27, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-085, titre: "L’héritage de la vie éternelle", debut: Mark.10.28, fin: Mark.10.29, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-086, titre: "À titrer", debut: Mark.10.30, fin: Mark.10.31, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-087, titre: "Jésus annonce sa mort et sa résurrection", debut: Mark.10.32, fin: Mark.10.32, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-088, titre: "À titrer", debut: Mark.10.33, fin: Mark.10.34, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-089, titre: "Demande des fils de Zébédée", debut: Mark.10.35, fin: Mark.10.39, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-090, titre: "À titrer", debut: Mark.10.40, fin: Mark.10.42, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-091, titre: "À titrer", debut: Mark.10.43, fin: Mark.10.45, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-092, titre: "L’aveugle Bartimée guéri à Jéricho", debut: Mark.10.46, fin: Mark.10.53, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-093, titre: "Entrée de Jésus à Jérusalem", debut: Mark.11.1, fin: Mark.11.2, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-094, titre: "À titrer", debut: Mark.11.3, fin: Mark.11.11, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-095, titre: "Le figuier maudit. Les vendeurs chassés du temple. Irritation des sacrificateurs", debut: Mark.11.12, fin: Mark.11.19, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-096, titre: "La puissance de la foi", debut: Mark.11.20, fin: Mark.11.22, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-097, titre: "À titrer", debut: Mark.11.23, fin: Mark.11.26, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-098, titre: "L’autorité de Jésus", debut: Mark.11.27, fin: Mark.11.29, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-099, titre: "À titrer", debut: Mark.11.30, fin: Mark.11.33, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-100, titre: "Parabole des vignerons. La pierre de l’angle", debut: Mark.12.1, fin: Mark.12.1, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-101, titre: "À titrer", debut: Mark.12.2, fin: Mark.12.12, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-102, titre: "Questions captieuses proposées à Jésus sur le tribut à César, la résurrection, le plus grand commandement", debut: Mark.12.13, fin: Mark.12.17, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-103, titre: "À titrer", debut: Mark.12.18, fin: Mark.12.24, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-104, titre: "À titrer", debut: Mark.12.25, fin: Mark.12.27, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-105, titre: "À titrer", debut: Mark.12.28, fin: Mark.12.29, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-106, titre: "À titrer", debut: Mark.12.30, fin: Mark.12.34, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-107, titre: "De qui le Christ est-il fils?", debut: Mark.12.35, fin: Mark.12.35, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-108, titre: "À titrer", debut: Mark.12.36, fin: Mark.12.37, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-109, titre: "Les scribes censurés par Jésus", debut: Mark.12.38, fin: Mark.12.38, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-110, titre: "À titrer", debut: Mark.12.39, fin: Mark.12.40, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-111, titre: "La pauvre veuve", debut: Mark.12.41, fin: Mark.12.43, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-112, titre: "À titrer", debut: Mark.12.44, fin: Mark.12.44, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-113, titre: "La destruction de Jérusalem et l’avènement du Fils de l’homme", debut: Mark.13.1, fin: Mark.13.5, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-114, titre: "À titrer", debut: Mark.13.6, fin: Mark.13.13, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-115, titre: "Exhortation à la vigilance", debut: Mark.13.14, fin: Mark.13.37, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-116, titre: "Histoire de la passion. Complot contre Jésus", debut: Mark.14.1, fin: Mark.14.2, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-117, titre: "Parfum répandu sur la tête de Jésus à Béthanie. Trahison de Judas", debut: Mark.14.3, fin: Mark.14.6, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-118, titre: "À titrer", debut: Mark.14.7, fin: Mark.14.11, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-119, titre: "Célébration de la Pâque et institution de la sainte cène", debut: Mark.14.12, fin: Mark.14.13, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-120, titre: "À titrer", debut: Mark.14.14, fin: Mark.14.16, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-121, titre: "À titrer", debut: Mark.14.17, fin: Mark.14.20, statut: propose, confiance: 0.7}  # transition « le soir etant venu »
+- {id: PER:mark-122, titre: "À titrer", debut: Mark.14.21, fin: Mark.14.21, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-123, titre: "À titrer", debut: Mark.14.22, fin: Mark.14.24, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-124, titre: "À titrer", debut: Mark.14.25, fin: Mark.14.25, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-125, titre: "À titrer", debut: Mark.14.26, fin: Mark.14.27, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-126, titre: "À titrer", debut: Mark.14.28, fin: Mark.14.31, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-127, titre: "Gethsémané", debut: Mark.14.32, fin: Mark.14.37, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-128, titre: "À titrer", debut: Mark.14.38, fin: Mark.14.41, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-129, titre: "À titrer", debut: Mark.14.42, fin: Mark.14.42, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-130, titre: "Arrestation de Jésus", debut: Mark.14.43, fin: Mark.14.48, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-131, titre: "À titrer", debut: Mark.14.49, fin: Mark.14.52, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-132, titre: "Jésus devant le sanhédrin présidé par Caïphe. Condamnation", debut: Mark.14.53, fin: Mark.14.65, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-133, titre: "Reniement de Pierre", debut: Mark.14.66, fin: Mark.14.72, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-134, titre: "Jésus devant Pilate, gouverneur romain", debut: Mark.15.1, fin: Mark.15.5, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-135, titre: "Sentence de mort confirmée. Outrages des soldats", debut: Mark.15.6, fin: Mark.15.20, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-136, titre: "Jésus crucifié", debut: Mark.15.21, fin: Mark.15.28, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-137, titre: "À titrer", debut: Mark.15.29, fin: Mark.15.32, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-138, titre: "À titrer", debut: Mark.15.33, fin: Mark.15.41, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-139, titre: "Le corps de Jésus mis dans un sépulcre", debut: Mark.15.42, fin: Mark.15.47, statut: propose, confiance: 0.9}  # titre de section
+- {id: PER:mark-140, titre: "Résurrection et ascension de Jésus-Christ", debut: Mark.16.1, fin: Mark.16.1, statut: propose, confiance: 0.9}  # nouveau chapitre
+- {id: PER:mark-141, titre: "À titrer", debut: Mark.16.2, fin: Mark.16.8, statut: propose, confiance: 0.7}  # transition « le premier jour »
+- {id: PER:mark-142, titre: "À titrer", debut: Mark.16.9, fin: Mark.16.11, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-143, titre: "À titrer", debut: Mark.16.12, fin: Mark.16.14, statut: propose, confiance: 0.7}  # transition « apres cela »
+- {id: PER:mark-144, titre: "À titrer", debut: Mark.16.15, fin: Mark.16.15, statut: propose, confiance: 0.5}  # paragraphe
+- {id: PER:mark-145, titre: "À titrer", debut: Mark.16.16, fin: Mark.16.20, statut: propose, confiance: 0.5}  # paragraphe

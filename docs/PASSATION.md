@@ -10,6 +10,16 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : restack chaîne annotation + LUM-016
+
+**Fait**
+- Rebase de `lum-023`…`lum-028` sur `lum-031-preannotation` (après LUM-032) : conflits de #144 résolus.
+- `lum-016-corpus` restackée sur le nouveau `lum-028-echantillon` : construction LUM-016 + `data/livres.yaml` (LUM-014) + correctifs de revue, en gardant les commandes LUM-032.
+
+**Suite** : fusionner #143 → #150 dans l’ordre ; puis LUM-050.
+
+---
+
 ## 9 décembre 2026 — Djo145 (Dev B) : LUM-091, couche de données Android
 
 **Fait (branche `lum-091-donnees-android`, partie de `lum-074-cas-limites`, avec `lum-090-squelette` fusionnée)**
@@ -539,6 +549,22 @@ Elie224 a confié LUM-040 à Djo145. Les choix sont dans la fiche **D24**, à va
 **En attente** : #130 (décision D23, qui ferme LUM-004) attend l'approbation de Djo145.
 
 **Suite pour Elie224** : LUM-011 (#12, parseur USFM), sur une branche partie de `lum-010-segond` tant que cette PR n'est pas fusionnée.
+
+---
+
+## 4 décembre 2026 (après la reprise de LUM-004) — Elie224 (Dev A) : protection de `main`
+
+**Constat** : la règle « Protection main » est créée dans GitHub, mais **GitHub ne l'applique pas** : le dépôt est privé et l'organisation est au plan gratuit. Test fait avec la PR #129 (faute de formatage volontaire) : l'intégration continue échoue bien, mais la fusion reste possible.
+
+**Décision D23** (`docs/decisions/D23-protection-main-par-convention.md`) : on reste privé et gratuit, et la protection devient une **règle d'équipe** :
+1. jamais de push direct sur `main`, tout passe par une pull request ;
+2. on ne fusionne qu'avec l'intégration continue **verte** ;
+3. on ne fusionne qu'après **l'approbation de l'autre développeur** ;
+4. jamais de push forcé ni de suppression de `main`.
+
+**À faire par Djo145** : lire D23 et l'approuver dans la pull request qui l'ajoute. C'est le dernier critère de LUM-004 (#6).
+
+**LUM-004** : tout le reste est fait. Le ticket se ferme quand cette PR est approuvée et fusionnée.
 
 ---
 
