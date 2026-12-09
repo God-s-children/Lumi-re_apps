@@ -78,13 +78,19 @@ class _VueQuestionState extends State<VueQuestion> {
   void _preparer() {
     final key = widget.question.answerKey;
     _choix = null;
+    // Chaque frappe met à jour l'état du bouton « Valider ».
     _saisies = [
       if (key is TypingAnswerKey)
-        for (var i = 0; i < key.blanks.length; i++) TextEditingController(),
+        for (var i = 0; i < key.blanks.length; i++)
+          TextEditingController()..addListener(_rafraichir),
     ];
     _ordre = key is OrderingAnswerKey
         ? [for (var i = 0; i < key.items.length; i++) i]
         : const [];
+  }
+
+  void _rafraichir() {
+    if (mounted) setState(() {});
   }
 
   void _liberer() {
