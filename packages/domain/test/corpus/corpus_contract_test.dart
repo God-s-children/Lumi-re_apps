@@ -24,9 +24,7 @@ void main() {
   });
 
   group('SqlCorpusRepository (mini_corpus.sqlite)', () {
-    final fixture = File(
-      p.join('test', 'fixtures', 'mini_corpus.sqlite'),
-    );
+    final fixture = File(p.join('test', 'fixtures', 'mini_corpus.sqlite'));
     late Database db;
     late SqlCorpusRepository corpus;
 
@@ -84,7 +82,10 @@ void runCorpusContract(
     for (final c in expectMarkChapters) {
       final versets = await corpus.chapterVerses('Mark', c);
       expect(versets, isNotEmpty);
-      expect(versets.every((v) => v.bookId == 'Mark' && v.chapter == c), isTrue);
+      expect(
+        versets.every((v) => v.bookId == 'Mark' && v.chapter == c),
+        isTrue,
+      );
       final numbers = versets.map((v) => v.number).toList();
       expect(numbers, orderedEquals(List.of(numbers)..sort()));
     }
@@ -98,39 +99,45 @@ void runCorpusContract(
     expect(choisis.map((v) => v.id).toList(), [a, b]);
   });
 
-  test('annotations : positions dans le texte, budget de niveau cohérent', () async {
-    final allocations = await corpus.levelAllocations('Mark');
-    expect(allocations, isNotEmpty);
-    var totalEligible = 0;
-    for (final a in allocations) {
-      final annotations = await corpus.levelAnnotations('Mark', a.level);
-      expect(annotations, hasLength(a.verseCount));
-      totalEligible += annotations.length;
-      for (final an in annotations) {
-        expect(an.eligible, isTrue);
-        expect(an.level, a.level);
-        final texte = (await corpus.verse(an.verseId))!.text;
-        for (final w in an.maskableWords) {
-          expect(w.start, lessThanOrEqualTo(w.end));
-          expect(w.end, lessThan(texte.length));
-          final mot = texte.substring(w.start, w.end + 1);
-          expect(mot, isNotEmpty);
+  test(
+    'annotations : positions dans le texte, budget de niveau cohérent',
+    () async {
+      final allocations = await corpus.levelAllocations('Mark');
+      expect(allocations, isNotEmpty);
+      var totalEligible = 0;
+      for (final a in allocations) {
+        final annotations = await corpus.levelAnnotations('Mark', a.level);
+        expect(annotations, hasLength(a.verseCount));
+        totalEligible += annotations.length;
+        for (final an in annotations) {
+          expect(an.eligible, isTrue);
+          expect(an.level, a.level);
+          final texte = (await corpus.verse(an.verseId))!.text;
+          for (final w in an.maskableWords) {
+            expect(w.start, lessThanOrEqualTo(w.end));
+            expect(w.end, lessThan(texte.length));
+            final mot = texte.substring(w.start, w.end + 1);
+            expect(mot, isNotEmpty);
+          }
         }
       }
-    }
-    expect(totalEligible, greaterThan(0));
-  });
+      expect(totalEligible, greaterThan(0));
+    },
+  );
 
-  test('identifiant de verset inconnu → null ; liste vide pour livre vide', () async {
-    expect(await corpus.verse('Mark.99.1'), isNull);
-    expect(await corpus.annotation('Mark.99.1'), isNull);
-    expect(await corpus.chapterVerses('Mark', 99), isEmpty);
-    expect(await corpus.entities('Gen'), isEmpty);
-    expect(await corpus.mentions('Gen'), isEmpty);
-    expect(await corpus.speakers('Gen'), isEmpty);
-    expect(await corpus.storyEvents('Gen'), isEmpty);
-    expect(await corpus.pericopes('Gen'), isEmpty);
-  });
+  test(
+    'identifiant de verset inconnu → null ; liste vide pour livre vide',
+    () async {
+      expect(await corpus.verse('Mark.99.1'), isNull);
+      expect(await corpus.annotation('Mark.99.1'), isNull);
+      expect(await corpus.chapterVerses('Mark', 99), isEmpty);
+      expect(await corpus.entities('Gen'), isEmpty);
+      expect(await corpus.mentions('Gen'), isEmpty);
+      expect(await corpus.speakers('Gen'), isEmpty);
+      expect(await corpus.storyEvents('Gen'), isEmpty);
+      expect(await corpus.pericopes('Gen'), isEmpty);
+    },
+  );
 
   if (expectFullMark1to4) {
     test('Marc 1 à 4 : 149 versets (Segond)', () async {
