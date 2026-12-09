@@ -121,7 +121,8 @@ InMemoryCorpus _fixtureCorpus() {
     final w2 = next();
     final w3 = next();
     final w4 = next();
-    final text = 'Voici le $w1 et le $w2 avec le $w3 près du $w4 dans le récit.';
+    final text =
+        'Voici le $w1 et le $w2 avec le $w3 près du $w4 dans le récit.';
     verses.add(
       Verse(
         id: id,
