@@ -438,6 +438,11 @@ class _Controle {
       _texte(f, n, e, 'titre');
       final debut = _verset(f, n, e, 'debut');
       final fin = _verset(f, n, e, 'fin');
+      // Statut facultatif (LUM-032) ; s'il est présent, mêmes règles que
+      // mentions / locuteurs (interdit « propose » si le livre est terminé).
+      if (e.containsKey('statut')) {
+        _statut(f, n, e);
+      }
       if (id != null) {
         if (!_idPericope.hasMatch(id)) {
           _erreur(f, n, 'identifiant mal formé « $id » (ex. PER:mark-bapteme)');

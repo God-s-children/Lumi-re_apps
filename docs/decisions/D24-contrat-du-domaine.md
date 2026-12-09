@@ -1,6 +1,6 @@
 # D24 · Contrat du domaine : questions vraies et sans ambiguïté, réponse juste ou fausse, code en anglais
 
-- **Statut** : Proposée par Djo145 le 7 décembre 2026, à valider par Elie224 dans la PR de LUM-040
+- **Statut** : Acceptée (proposée par Djo145 le 7 décembre 2026, validée par Elie224 le 9 décembre 2026 dans la PR #156)
 - **Tickets concernés** : LUM-040, et en conséquence LUM-049, LUM-063, LUM-065, LUM-072, LUM-073, LUM-083, LUM-084
 - **Source** : LUM-040 (contrat commun), que Elie224 a confié à Djo145 ; principes de vérité du projet (D15, PR-3)
 

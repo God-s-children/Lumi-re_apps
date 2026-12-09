@@ -1,21 +1,16 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'app/app.dart';
+import 'providers/erreur_globale.dart';
+
 void main() {
-  runApp(const LumiereApp());
-}
-
-/// Application Lumière.
-///
-/// Squelette provisoire créé par LUM-004 ; la vraie structure (routes,
-/// thème, localisation) arrive avec LUM-090.
-class LumiereApp extends StatelessWidget {
-  const LumiereApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      title: 'Lumière',
-      home: Scaffold(body: Center(child: Text('Lumière'))),
-    );
-  }
+  // Web : des adresses propres (/livre/Mark) plutôt que /#/livre/Mark.
+  usePathUrlStrategy();
+  final conteneur = ProviderContainer();
+  installerGestionErreurs(conteneur);
+  runApp(
+    UncontrolledProviderScope(container: conteneur, child: const LumiereApp()),
+  );
 }
