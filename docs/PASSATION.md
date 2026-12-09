@@ -9,6 +9,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-041, accès au corpus
+
+**Fait (branche `cursor/lum-041-acces-corpus-4106`, sur `lum-040-domaine`)**
+- `SqlCorpusRepository` + `SqlReader` dans `packages/domain/lib/corpus/` (lecture du schéma 3.4 d via `package:sqlite3` en tests ; Drift viendra en LUM-091/092).
+- Fixture `packages/domain/test/fixtures/mini_corpus.sqlite` : Marc 1 à 4 (149 versets), **générée par le vrai pipeline** (`PalierA.reduire` + `construireCorpus`). Régénérer : `cd packages/corpus_tools && dart run tool/build_fixture_mini_corpus.dart`.
+- Batterie commune `test/corpus/corpus_contract_test.dart` : `InMemoryCorpus.markSample` et `SqlCorpusRepository` passent les mêmes tests.
+
+**Pour Djo145** : relecture de la PR ; le mini-corpus provisoire de LUM-008 pourra basculer sur cette fixture (LUM-094).
+
+**Suite pour Elie224** : LUM-042 (PRNG / empreinte), puis LUM-043 / LUM-045.
+
+---
 
 ## 9 décembre 2026 — Elie224 (Dev A) : restack chaîne annotation + LUM-016
 
@@ -17,7 +29,6 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 - `lum-016-corpus` restackée sur le nouveau `lum-028-echantillon` : construction LUM-016 + `data/livres.yaml` (LUM-014) + correctifs de revue, en gardant les commandes LUM-032.
 
 **Suite** : fusionner #143 → #150 dans l’ordre ; puis LUM-050.
-
 ---
 
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-061, distance et seuils
