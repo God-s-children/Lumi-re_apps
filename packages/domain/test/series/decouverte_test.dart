@@ -35,9 +35,7 @@ void main() {
     test('longueur = grille, plafonnée aux candidats', () async {
       final corpus = discoveryCorpus(gridRow: 2, verseCount: 11);
       final gen = DiscoverySeriesGenerator(corpus);
-      final series = (await gen.buildSeries(
-        discoveryRequest(bookId: 'Demo'),
-      ))!;
+      final series = (await gen.buildSeries(discoveryRequest(bookId: 'Demo')))!;
       expect(series.questions, hasLength(11));
     });
 
@@ -93,9 +91,7 @@ void main() {
         hasTierB: false,
       );
       final gen = DiscoverySeriesGenerator(corpus);
-      final series = await gen.buildSeries(
-        discoveryRequest(bookId: 'Solo'),
-      );
+      final series = await gen.buildSeries(discoveryRequest(bookId: 'Solo'));
       expect(series, isNotNull);
       expect(series!.questions.length, greaterThanOrEqualTo(5));
       expect(series.questions.length, lessThanOrEqualTo(seriesLengthForRow(3)));
@@ -104,41 +100,44 @@ void main() {
   });
 
   group('redistribution GEN-08', () {
-    test('ligne 1 sans palier B : TROU_CHOIX ≈ 71 %, CHAPITRE ≈ 29 %', () async {
-      final corpus = discoveryCorpus(
-        gridRow: 1,
-        hasTierB: false,
-        verseCount: 40,
-        chapterCount: 6,
-      );
-      final gen = DiscoverySeriesGenerator(corpus);
-      var fill = 0;
-      var chapter = 0;
-      var other = 0;
-      const n = 1000;
-      for (var i = 0; i < n; i++) {
-        final series = await gen.buildSeries(
-          discoveryRequest(bookId: 'Solo', index: i),
+    test(
+      'ligne 1 sans palier B : TROU_CHOIX ≈ 71 %, CHAPITRE ≈ 29 %',
+      () async {
+        final corpus = discoveryCorpus(
+          gridRow: 1,
+          hasTierB: false,
+          verseCount: 40,
+          chapterCount: 6,
         );
-        expect(series, isNotNull, reason: 'série $i');
-        for (final q in series!.questions) {
-          switch (q.patternId) {
-            case PatternId.fillBlankChoice:
-              fill++;
-            case PatternId.chapter:
-              chapter++;
-            default:
-              other++;
+        final gen = DiscoverySeriesGenerator(corpus);
+        var fill = 0;
+        var chapter = 0;
+        var other = 0;
+        const n = 1000;
+        for (var i = 0; i < n; i++) {
+          final series = await gen.buildSeries(
+            discoveryRequest(bookId: 'Solo', index: i),
+          );
+          expect(series, isNotNull, reason: 'série $i');
+          for (final q in series!.questions) {
+            switch (q.patternId) {
+              case PatternId.fillBlankChoice:
+                fill++;
+              case PatternId.chapter:
+                chapter++;
+              default:
+                other++;
+            }
           }
         }
-      }
-      final total = fill + chapter + other;
-      expect(other, 0);
-      final fillPct = 100.0 * fill / total;
-      final chapterPct = 100.0 * chapter / total;
-      expect(fillPct, closeTo(71, 3));
-      expect(chapterPct, closeTo(29, 3));
-    });
+        final total = fill + chapter + other;
+        expect(other, 0);
+        final fillPct = 100.0 * fill / total;
+        final chapterPct = 100.0 * chapter / total;
+        expect(fillPct, closeTo(71, 3));
+        expect(chapterPct, closeTo(29, 3));
+      },
+    );
   });
 
   group('au moins 2 questions à compléter', () {

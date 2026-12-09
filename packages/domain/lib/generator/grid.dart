@@ -205,11 +205,7 @@ Map<PatternId, int> patternWeightsForRow(int row) {
       PatternId.episode: 30,
       PatternId.trueFalse: 40,
     },
-    8 => {
-      PatternId.fillBlankTyped: 50,
-      PatternId.order: 25,
-      PatternId.who: 25,
-    },
+    8 => {PatternId.fillBlankTyped: 50, PatternId.order: 25, PatternId.who: 25},
     9 => {
       PatternId.fillBlankTyped: 40,
       PatternId.trueFalse: 30,
