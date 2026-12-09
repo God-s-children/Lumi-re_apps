@@ -33,6 +33,9 @@ class SeriesReport {
     this.newMilestones = const [],
     this.unlockedLevels = const [],
     this.completedLevels = const [],
+    this.advancedVerses = 0,
+    this.masteredVerses = 0,
+    this.backToFirstBoxVerses = 0,
   });
 
   final String seriesId;
@@ -71,6 +74,15 @@ class SeriesReport {
   /// Niveaux terminés (épuisés) par cette série.
   final List<int> completedLevels;
 
+  /// Versets qui avancent d'une boîte de révision : revus et sus (PROG-09).
+  final int advancedVerses;
+
+  /// Versets sus après la dernière boîte : ils sortent de la révision.
+  final int masteredVerses;
+
+  /// Versets manqués : ils (re)partent en boîte 1 et reviendront demain.
+  final int backToFirstBoxVerses;
+
   bool get passed => state == SeriesState.passed;
 }
 
@@ -90,7 +102,29 @@ SeriesReport seriesReport({
   ];
   final progressBefore = tracker.bookProgress(facts, before);
   final progressAfter = tracker.bookProgress(facts, events);
-  final record = projectJournal(events).book(series.bookId).series[series.id];
+  final stateAfter = projectJournal(events).book(series.bookId);
+  final record = stateAfter.series[series.id];
+  // Les boîtes de révision avant et après, pour chaque verset de la série.
+  final boxesBefore = projectJournal(before).book(series.bookId).revision;
+  final boxesAfter = stateAfter.revision;
+  var advanced = 0;
+  var mastered = 0;
+  var backToFirst = 0;
+  final touched = {
+    for (final e in events)
+      if (e is AnswerEvent && e.seriesId == series.id) ...e.supportVerseIds,
+  };
+  for (final verseId in touched) {
+    final b = boxesBefore[verseId];
+    final a = boxesAfter[verseId];
+    if (b != null && a == null) {
+      mastered++;
+    } else if (a != null && b != null && a.box > b.box) {
+      advanced++;
+    } else if (a != null && a.box == 1 && (b == null || a.dueAt != b.dueAt)) {
+      backToFirst++;
+    }
+  }
   final gridRow = facts.gridRowByLevel[series.level] ?? 1;
   return SeriesReport(
     seriesId: series.id,
@@ -119,6 +153,9 @@ SeriesReport seriesReport({
       for (final l in progressAfter.exhaustedLevels)
         if (!progressBefore.exhaustedLevels.contains(l)) l,
     ],
+    advancedVerses: advanced,
+    masteredVerses: mastered,
+    backToFirstBoxVerses: backToFirst,
   );
 }
 
