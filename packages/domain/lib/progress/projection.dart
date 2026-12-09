@@ -15,6 +15,7 @@ import '../journal/event_store.dart';
 import '../model/answer.dart';
 import '../model/journal.dart';
 import '../model/projections.dart';
+import 'leitner.dart';
 import 'user_state.dart';
 
 /// L'état projeté de tout [journal].
@@ -77,20 +78,21 @@ BookState stepBook(BookState state, JournalEvent event) => switch (event) {
   // PROG-02 et D12 : tous les versets supports, juste ou faux, à n'importe
   // quel niveau ; jamais les versets de contexte ni les distracteurs, qui
   // ne figurent pas dans l'événement.
-  AnswerEvent(:final supportVerseIds) => _recordAnswer(state, event).copyWith(
-    seen: {
-      ...state.seen,
-      for (final id in supportVerseIds)
-        if (!state.seen.containsKey(id))
-          id: SeenVerse(
-            profileId: event.profileId,
-            bookId: state.bookId,
-            verseId: id,
-            firstSeenAt: event.occurredAt,
-            firstSeenLevel: event.level,
-          ),
-    },
-  ),
+  AnswerEvent(:final supportVerseIds) =>
+    _recordAnswer(applyLeitner(state, event), event).copyWith(
+      seen: {
+        ...state.seen,
+        for (final id in supportVerseIds)
+          if (!state.seen.containsKey(id))
+            id: SeenVerse(
+              profileId: event.profileId,
+              bookId: state.bookId,
+              verseId: id,
+              firstSeenAt: event.occurredAt,
+              firstSeenLevel: event.level,
+            ),
+      },
+    ),
   MilestoneEvent(:final threshold) => state.copyWith(
     shownMilestones: {...state.shownMilestones, threshold},
   ),

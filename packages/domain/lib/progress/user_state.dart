@@ -32,6 +32,9 @@ abstract class BookState with _$BookState {
 
     /// Les séries du livre, par identifiant (LUM-072).
     @Default(<String, SeriesRecord>{}) Map<String, SeriesRecord> series,
+
+    /// La file de révision Leitner, par verset (LUM-073).
+    @Default(<String, RevisionItem>{}) Map<String, RevisionItem> revision,
   }) = _BookState;
 
   /// Les versets éligibles vus, d'après [facts] (D4).
