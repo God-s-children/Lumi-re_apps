@@ -261,6 +261,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-097, écran question
+
+**Fait (branche `lum-097-ecran-question`, partie de `lum-092-donnees-web`)**
+- `apps/mobile/lib/ui/question/` : `VueQuestion` (progression « 3/7 », passage avec ses trous, versets de contexte en gris, référence cachée jusqu'à la réponse, retour après la réponse avec le verset entier et sa référence) et les 4 modes : `ReponseChoix` (A, B, C, D, puis Valider), `ReponseSaisie` (un champ par trou, sans correction automatique, Entrée valide), `ReponseOrdre` (glisser-déposer et boutons ↑ ↓), `ReponseVraiFaux` (deux grands boutons).
+- `apps/mobile/lib/series/session_serie.dart` : `SessionSerie` démarre ou **reprend** la série de découverte (LUM-074), inscrit chaque réponse au journal **au moment de la validation**, puis la fin ou l'abandon. Profil local unique avant J5 (D1).
+- `lib/providers/jeu.dart` : générateur **provisoire** = `FakeSeriesGenerator` (comme le prévoit le ticket) ; le vrai générateur d'Elie224 le remplacera dans LUM-094. Validateur = `LexicalAnswerValidator` avec le lexique du corpus.
+- `EcranSerie` relié (Abandonner avec confirmation). Le bilan détaillé vient avec LUM-098.
+- Tests : `test/ui/question_*_test.dart` (4 modes, toucher et clavier) et `test/series/session_serie_test.dart`. Vu dans Chrome sur une version compilée (série de Marc, texte exact).
+- `--platform chrome` : bloqué sur ce poste (problème connu, l'iframe de test ne démarre pas) ; à lancer par Elie224 dans son environnement.
+
+---
+
 ## 9 décembre 2026 (soir) — Djo145 (Dev B) : LUM-092, couche de données Web
 
 **Fait (branche `lum-092-donnees-web`, partie de `lum-091-donnees-android`)**
