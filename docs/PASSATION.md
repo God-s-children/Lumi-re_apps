@@ -20,6 +20,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 7 décembre 2026 — Djo145 (Dev B) : LUM-071, projections
+
+**Fait (branche `lum-071-projections`, partie de `lum-081-encouragements`)**
+- `packages/domain/lib/progress/` :
+  - `user_state.dart` : `UserState` et `BookState` (versets vus avec date et niveau de la première réponse, paliers déjà affichés, et tous les événements du livre) ;
+  - `projection.dart` : `projectJournal()` (tout le journal) et `applyEvent()` (incrémental). Un événement arrivé en retard fait rejouer son livre : le résultat reste identique. `exactPercentage()`, `pendingMilestones()` (paliers franchis, sans `MilestoneEvent`), `coverageProgress()`.
+- Règles : tous les versets supports sont vus, juste ou faux (D12) ; le contexte n'est jamais marqué ; seuls les versets éligibles comptent (D4) ; pourcentage exact, affiché arrondi à l'inférieur ; une remise à zéro ignore les événements antérieurs du livre, sans effacer le journal.
+- Tests : `test/progression/projection_test.dart` et `test/proprietes/projection_prop_test.dart` (600 journaux aléatoires à graine fixe, comme `allocation_prop_test.dart`, plutôt que glados).
+
+---
+
 ## 7 décembre 2026 — Djo145 (Dev B) : LUM-081, format de la banque d'encouragements
 
 **Fait (branche `lum-081-encouragements`, partie de `lum-070-journal`)**
