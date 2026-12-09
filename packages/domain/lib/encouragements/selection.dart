@@ -31,6 +31,16 @@ class BankEncouragementEngine implements EncouragementEngine {
           ..sort((a, b) => a.id.compareTo(b.id)),
       );
 
+  /// La banque publiée dans le corpus (`CorpusRepository.encouragements`) :
+  /// elle ne contient que des messages actifs et relus, contrôlés avant la
+  /// construction ; le corpus ne garde pas le nom du relecteur, d'où ce
+  /// constructeur qui n'en exige pas. Les messages inactifs restent écartés.
+  BankEncouragementEngine.published(List<EncouragementMessage> bank)
+    : _messages = List.unmodifiable(
+        bank.where((m) => m.active).toList()
+          ..sort((a, b) => a.id.compareTo(b.id)),
+      );
+
   final List<EncouragementMessage> _messages;
 
   /// Vrai si la banque a au moins un message pour [trigger].
