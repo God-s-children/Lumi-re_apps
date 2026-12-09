@@ -18,6 +18,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : correctif ORDRE (revue Djo #178)
+
+**Fait (branche `cursor/lum-053-perf-ci-4106`, tip #186)**
+- `generateOrder` : un libellé unique par suite (D24) ; `null` si ambigu.
+- `DiscoverySeriesGenerator` : filet `questionProblems` avant d’accepter une question.
+- `generatorVersion` → `2` ; goldens régénérés (dont `order.json`).
+
+**Suite pour Elie224** : attendre restack `#156` sur `main` ; LUM-065 ensuite.
+
+**Pour Djo145** : revalider #178 / tip #186 après ce correctif.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : revue locale + CI tip 053
 
 **Fait**
