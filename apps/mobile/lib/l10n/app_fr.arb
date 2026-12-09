@@ -1,0 +1,42 @@
+{
+  "@@locale": "fr",
+  "nomApplication": "Lumière",
+  "@nomApplication": { "description": "Nom de l'application (Q4)." },
+  "accueilTitre": "Accueil",
+  "accueilBienvenue": "Bienvenue dans Lumière",
+  "accueilCommencer": "Choisir un livre",
+  "livresTitre": "Livres",
+  "livreNiveau": "Niveau {n}",
+  "@livreNiveau": {
+    "placeholders": { "n": { "type": "int", "example": "1" } }
+  },
+  "livreRevision": "Révision",
+  "serieTitre": "Série : {nom}, niveau {n}",
+  "@serieTitre": {
+    "placeholders": {
+      "nom": { "type": "String", "example": "Marc" },
+      "n": { "type": "int", "example": "1" }
+    }
+  },
+  "revisionTitre": "Révision : {nom}",
+  "@revisionTitre": {
+    "placeholders": { "nom": { "type": "String", "example": "Marc" } }
+  },
+  "parametresTitre": "Paramètres",
+  "aProposTitre": "À propos",
+  "introTitre": "Introduction",
+  "ecranProvisoire": "Cet écran sera construit dans un prochain ticket.",
+  "pageIntrouvableTitre": "Page introuvable",
+  "pageIntrouvableTexte": "Cette adresse ne correspond à aucune page de Lumière.",
+  "retourAccueil": "Revenir à l'accueil",
+  "erreurTitre": "Un problème est survenu",
+  "erreurTexte": "Nous sommes désolés. Vous pouvez nous signaler le problème, puis revenir à l'accueil.",
+  "erreurSignaler": "Signaler",
+  "erreurCourrielSujet": "Lumière : signalement d'un problème",
+  "erreurCourrielCorps": "Décrivez ici ce que vous faisiez quand le problème est survenu :\n\n\n---\nInformations techniques : {details}",
+  "@erreurCourrielCorps": {
+    "description": "Corps du courriel prérempli. Aucune donnée personnelle (Q1).",
+    "placeholders": { "details": { "type": "String", "example": "StateError (android)" } }
+  },
+  "erreurCourrielImpossible": "Aucune application de courriel n'a pu être ouverte."
+}
