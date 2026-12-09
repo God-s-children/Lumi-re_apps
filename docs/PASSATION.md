@@ -10,6 +10,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-048, patron ORDRE
+
+**Fait (branche `cursor/lum-048-ordre-4106`, sur LUM-047)**
+- `generateOrder` : 3–5 événements d’une même séquence, écarts 4.3, mélange non identité.
+- Supports = versets clés uniquement ; indisponible sans palier B / trop peu d’événements.
+- Tests `test/patterns/ordre_test.dart` : ligne 4 (3) et ligne 10 (5).
+
+**Suite pour Elie224** : LUM-046 (EPISODE, après 036), LUM-049 (VF, après 036), LUM-050.
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-047, patron QUI
 
 **Fait (branche `cursor/lum-047-qui-4106`, sur LUM-045)**
