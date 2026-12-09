@@ -127,6 +127,50 @@ void main() {
       expect(bankProblems([faux]), [contains('variable inconnue')]);
     });
 
+    test('longueur : 60 sous une question, 140 ailleurs (section 4.6 a)', () {
+      // « Vous avez étudié 100 % de la première épître aux
+      // Thessaloniciens. » : 65 caractères au plus long.
+      expect(longestRenderedLength(relu.text), 65);
+      expect(longestRenderedLength('{score}/{total}'), 7);
+
+      const question = EncouragementMessage(
+        id: 'question_correct_01',
+        trigger: EncouragementTrigger.questionCorrect,
+        text: 'Juste ! Vous connaissez bien ce passage.',
+        reviewedBy: 'Djo145',
+        reviewedOn: '2026-12-09',
+        active: true,
+      );
+      expect(bankProblems([question]), isEmpty);
+      // 60 caractères tout juste : accepté ; 61 : refusé.
+      expect(bankProblems([question.copyWith(text: 'a' * 60)]), isEmpty);
+      expect(bankProblems([question.copyWith(text: 'a' * 61)]), [
+        contains('61 caractères au plus long, pour 60 permis'),
+      ]);
+      // Les variables comptent avec leur valeur la plus longue.
+      expect(
+        bankProblems([
+          question.copyWith(
+            text: 'Bravo, vous avancez dans {livre.formeNominale} !',
+          ),
+        ]),
+        [contains('pour 60 permis')],
+      );
+      // Un message de bilan a droit à 140 caractères.
+      expect(
+        bankProblems([relu.copyWith(text: 'a' * 140), generique]),
+        isEmpty,
+      );
+      expect(bankProblems([relu.copyWith(text: 'a' * 141), generique]), [
+        contains('pour 140 permis'),
+      ]);
+      // Un brouillon peut encore être trop long : il sera raccourci.
+      expect(
+        bankProblems([question.copyWith(text: 'a' * 61, active: false)]),
+        isEmpty,
+      );
+    });
+
     test('id en double et conditions incohérentes', () {
       final problemes = bankProblems([
         relu,

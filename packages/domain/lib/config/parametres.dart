@@ -153,6 +153,14 @@ const int encouragementNoRepeatWindow = 5;
 /// (`ENC_MIN_PAR_EVENEMENT`, ENC-07).
 const int encouragementMinPerTrigger = 15;
 
+/// Longueur maximale d'un message affiché sous la correction d'une question
+/// (section 4.6 a, guide éditorial § 2), variables comprises.
+const int encouragementMaxLengthUnderQuestion = 60;
+
+/// Longueur maximale des autres messages (bilan, palier, niveau, révision,
+/// retour après une absence), variables comprises.
+const int encouragementMaxLength = 140;
+
 /// Nombre de jours d'absence qui déclenche l'encouragement de reprise
 /// (`ABSENCE_JOURS`, ENC-01).
 const int absenceDaysForReturn = 7;

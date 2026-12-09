@@ -1,4 +1,5 @@
 import '../config/parametres.dart';
+import '../model/journal.dart';
 import 'bank.dart';
 import 'render.dart';
 
@@ -21,6 +22,19 @@ List<String> bankProblems(List<EncouragementMessage> messages) {
     }
     if (m.active && !m.isReviewed) {
       problem('message actif non relu (reviewed_by et reviewed_on requis)');
+    }
+    // Section 4.6 a : 60 caractères sous la correction d'une question, 140
+    // ailleurs, variables remplacées par leur valeur la plus longue. Seuls
+    // les messages actifs sont tenus : un brouillon peut encore être
+    // raccourci à la rédaction (LUM-084).
+    if (m.active) {
+      final max = _underQuestion.contains(m.trigger)
+          ? encouragementMaxLengthUnderQuestion
+          : encouragementMaxLength;
+      final length = longestRenderedLength(m.text);
+      if (length > max) {
+        problem('$length caractères au plus long, pour $max permis');
+      }
     }
     final c = m.conditions;
     for (final (nom, valeur) in [
@@ -58,3 +72,9 @@ List<String> bankProblems(List<EncouragementMessage> messages) {
   }
   return problems;
 }
+
+/// Les messages affichés sous la correction d'une question.
+const Set<EncouragementTrigger> _underQuestion = {
+  EncouragementTrigger.questionCorrect,
+  EncouragementTrigger.questionIncorrect,
+};
