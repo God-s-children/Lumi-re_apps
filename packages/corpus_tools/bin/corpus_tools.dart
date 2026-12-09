@@ -9,11 +9,15 @@ import 'package:corpus_tools/annotation/noms_propres.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
 import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/annotation/preannotation.dart';
+import 'package:corpus_tools/annotation/preannotation_locuteurs.dart';
+import 'package:corpus_tools/annotation/preannotation_pericopes.dart';
+import 'package:corpus_tools/annotation/structure_usfm.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/corpus/construction.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus_tools.dart';
 import 'package:corpus_tools/encouragements/bank_file.dart';
+import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
 import 'package:corpus_tools/usfm/usfm_parser.dart';
@@ -32,6 +36,10 @@ void main(List<String> arguments) {
       _annotationsCheck(arguments.length > 2 ? arguments[2] : null);
     case 'preannoter' when arguments.length > 1:
       _preannoter(arguments[1]);
+    case 'preannoter-locuteurs' when arguments.length > 1:
+      _preannoterLocuteurs(arguments[1]);
+    case 'preannoter-pericopes' when arguments.length > 1:
+      _preannoterPericopes(arguments[1]);
     case 'eligibilite':
       _eligibilite();
     case 'notoriete':
@@ -158,7 +166,6 @@ void _preannoter(String livre) {
       File(p.join(racine.path, 'data', 'regles', 'regles_preannotation.yaml')),
       livre: livre,
     ),
-    motsVides: lexiques.motsVides,
   );
   final fichierMentions = File(p.join(dossierLivre.path, 'mentions.yaml'));
   final existantes = <YamlMap>[
@@ -197,6 +204,132 @@ void _preannoter(String livre) {
     }
     exitCode = 1;
   }
+}
+
+/// Le fichier USFM du livre [livre] (code OSIS), ou `null`.
+File? _fichierUsfm(Directory racine, String livre) {
+  final dossier = Directory(
+    p.join(racine.path, 'data', 'source', 'fraLSG', 'usfm'),
+  );
+  for (final f in dossier.listSync().whereType<File>()) {
+    if (!f.path.endsWith('.usfm')) continue;
+    final code = RegExp(
+      r'^\\id ([0-9A-Z]{3})',
+      multiLine: true,
+    ).firstMatch(f.readAsStringSync())?.group(1);
+    if (code != null && livreDepuisUsfm(code).osis == livre) return f;
+  }
+  return null;
+}
+
+/// Entrées d'un fichier d'annotation existant (liste YAML), ou liste vide.
+List<YamlMap> _entreesExistantes(File fichier) => [
+  if (fichier.existsSync())
+    for (final e
+        in (loadYaml(fichier.readAsStringSync()) as YamlList?) ?? YamlList())
+      if (e is YamlMap) e,
+];
+
+/// Versets et structure du livre, ou `null` (message déjà écrit).
+(List<(String, String)>, Map<String, InfosVerset>)? _lireLivre(
+  Directory racine,
+  String livre,
+) {
+  final fichier = _fichierUsfm(racine, livre);
+  if (fichier == null) {
+    stderr.writeln('Livre inconnu ou absent de data/source : $livre.');
+    exitCode = 1;
+    return null;
+  }
+  final usfm = fichier.readAsStringSync();
+  final versets = [
+    for (final v in parseUsfm(usfm, fichier: fichier.path))
+      (idDepuisRawVerse(v), v.texte),
+  ];
+  return (versets, lireStructureUsfm(usfm));
+}
+
+/// `preannoter-locuteurs <Livre>` : propose le locuteur de chaque parole
+/// (LUM-032).
+void _preannoterLocuteurs(String livre) {
+  final chrono = Stopwatch()..start();
+  final racine = trouverRacine(Directory.current);
+  final dossierLivre = Directory(
+    p.join(racine.path, 'data', 'annotations', livre),
+  );
+  final fichierMentions = File(p.join(dossierLivre.path, 'mentions.yaml'));
+  if (!fichierMentions.existsSync()) {
+    stderr.writeln(
+      'Pas de ${p.relative(fichierMentions.path, from: racine.path)} : '
+      'lancer d\'abord « preannoter $livre » (LUM-031).',
+    );
+    exitCode = 1;
+    return;
+  }
+  final lu = _lireLivre(racine, livre);
+  if (lu == null) return;
+  final (versets, structure) = lu;
+  final resultat = preannoterLocuteurs(
+    versets: versets,
+    structure: structure,
+    mentions: lireMentions(fichierMentions.readAsStringSync()),
+  );
+  final textes = {for (final (id, t) in versets) id: t};
+  final fichier = File(p.join(dossierLivre.path, 'locuteurs.yaml'));
+  fichier.writeAsStringSync(
+    locuteursEnYaml(
+      resultat.propositions,
+      textes: textes,
+      existantes: _entreesExistantes(fichier),
+    ),
+  );
+  final csv =
+      File(p.join(racine.path, 'build', 'a_verifier_locuteurs_$livre.csv'))
+        ..createSync(recursive: true)
+        ..writeAsStringSync(locuteursAVerifierEnCsv(resultat, textes));
+  final doutes = resultat.propositions.where((x) => x.aVerifier).length;
+  stdout
+    ..writeln(
+      '${versets.length} versets, '
+      '${resultat.propositions.length} paroles avec un locuteur proposé.',
+    )
+    ..writeln(
+      '${resultat.propositions.length - doutes} avec une confiance '
+      '≥ $seuilConfiance, $doutes à vérifier, '
+      '${resultat.sansLocuteur.length} sans locuteur : '
+      '${p.relative(csv.path, from: racine.path)}.',
+    )
+    ..writeln('Durée : ${chrono.elapsedMilliseconds} ms.');
+}
+
+/// `preannoter-pericopes <Livre>` : propose un découpage en péricopes
+/// (LUM-032).
+void _preannoterPericopes(String livre) {
+  final racine = trouverRacine(Directory.current);
+  final lu = _lireLivre(racine, livre);
+  if (lu == null) return;
+  final (versets, structure) = lu;
+  final propositions = preannoterPericopes(
+    versets: versets,
+    structure: structure,
+  );
+  final fichier = File(
+    p.join(racine.path, 'data', 'annotations', livre, 'pericopes.yaml'),
+  )..parent.createSync(recursive: true);
+  fichier.writeAsStringSync(
+    pericopesEnYaml(
+      propositions,
+      livre: livre,
+      rangs: {for (var i = 0; i < versets.length; i++) versets[i].$1: i},
+      existantes: _entreesExistantes(fichier),
+    ),
+  );
+  final titrees = propositions.where((x) => x.titre != titreATrouver).length;
+  stdout.writeln(
+    '${propositions.length} péricopes proposées '
+    '($titrees avec un titre de section) : '
+    '${p.relative(fichier.path, from: racine.path)}.',
+  );
 }
 
 /// `eligibilite` : statut de chaque verset et statistiques livre par livre
