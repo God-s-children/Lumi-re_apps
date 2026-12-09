@@ -32,6 +32,9 @@ Commandes :
            répartit les versets éligibles de chaque livre en niveaux, du
            plus facile au plus difficile ; résumé dans
            build/rapport_allocation.md (LUM-027)
+  encouragements check
+           contrôle data/encouragements/banque.yaml : clés, déclencheurs,
+           variables de la liste fermée, messages actifs relus (LUM-081)
   sample --livre <Livre> [--n 50] [--graine 1] [--forcer]
            tire n versets du livre (tous s'il en a moins), de façon
            reproductible, et écrit docs/relectures/<Livre>.csv à remplir

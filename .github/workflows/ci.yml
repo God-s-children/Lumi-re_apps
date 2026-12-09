@@ -46,6 +46,10 @@ jobs:
         working-directory: packages/corpus_tools
         run: dart run corpus_tools annotations check
 
+      - name: Contrôle de la banque d'encouragements (LUM-081)
+        working-directory: packages/corpus_tools
+        run: dart run corpus_tools encouragements check
+
       # LUM-016 : le corpus se construit dès que data/livres.yaml (LUM-014)
       # existe. --check construit deux fois : échec si le SHA-256 change, si
       # le fichier dépasse 25 Mo ou si une clé étrangère est violée.

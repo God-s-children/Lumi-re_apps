@@ -130,6 +130,7 @@ Manifeste construireCorpus({
   required String versionCorpus,
   required String empreinte,
   required File sortie,
+  List<EncouragementMessage> encouragements = const [],
 }) {
   for (final f in [sortie, File('${sortie.path}-journal')]) {
     if (f.existsSync()) f.deleteSync();
@@ -244,6 +245,17 @@ Manifeste construireCorpus({
           nom.type,
         ]);
       }
+    }
+
+    // Banque d'encouragements (LUM-081) : seuls les messages actifs, tous
+    // relus (vérifié par bankProblems avant la construction).
+    for (final m in encouragements.where((m) => m.active)) {
+      db.execute('INSERT INTO encouragements VALUES (?, ?, ?, ?)', [
+        m.id,
+        m.toJson()['trigger'],
+        jsonEncode(m.conditions.toJson()),
+        m.text,
+      ]);
     }
 
     for (final (cle, valeur) in [

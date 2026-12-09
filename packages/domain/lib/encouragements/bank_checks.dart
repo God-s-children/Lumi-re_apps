@@ -1,0 +1,45 @@
+import '../config/parametres.dart';
+import 'bank.dart';
+import 'render.dart';
+
+/// Les problèmes de la banque (LUM-081) ; une liste vide si elle peut être
+/// intégrée au corpus. `corpus_tools encouragements check` et
+/// `corpus_tools build` échouent s'il y en a.
+///
+/// Un message **actif** doit être relu (PR-3). Un brouillon inactif peut ne
+/// pas l'être, mais son texte doit déjà être bien écrit.
+List<String> bankProblems(List<EncouragementMessage> messages) {
+  final problems = <String>[];
+  final ids = <String>{};
+  for (final m in messages) {
+    void problem(String message) => problems.add('${m.id} : $message');
+    if (m.id.trim().isEmpty) problems.add('message sans id');
+    if (!ids.add(m.id)) problem('id en double');
+    if (m.text.trim().isEmpty) problem('texte vide');
+    for (final p in templateProblems(m.text)) {
+      problem(p);
+    }
+    if (m.active && !m.isReviewed) {
+      problem('message actif non relu (reviewed_by et reviewed_on requis)');
+    }
+    final c = m.conditions;
+    for (final (nom, valeur) in [
+      ('score_min', c.scoreMin),
+      ('score_max', c.scoreMax),
+    ]) {
+      if (valeur != null && (valeur < 0 || valeur > 1)) {
+        problem('$nom doit être entre 0 et 1');
+      }
+    }
+    if (c.scoreMin != null && c.scoreMax != null && c.scoreMin! > c.scoreMax!) {
+      problem('score_min plus grand que score_max');
+    }
+    if (c.levelMin != null && c.levelMax != null && c.levelMin! > c.levelMax!) {
+      problem('level_min plus grand que level_max');
+    }
+    if (c.milestone != null && !coverageMilestones.contains(c.milestone)) {
+      problem('milestone doit valoir ${coverageMilestones.join(', ')}');
+    }
+  }
+  return problems;
+}
