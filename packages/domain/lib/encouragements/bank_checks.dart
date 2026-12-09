@@ -41,5 +41,20 @@ List<String> bankProblems(List<EncouragementMessage> messages) {
       problem('milestone doit valoir ${coverageMilestones.join(', ')}');
     }
   }
+  // ENC-05 : dès qu'un déclencheur a un message actif, il lui faut au moins
+  // un message actif générique (sans condition), pour le repli.
+  final active = messages.where((m) => m.active);
+  for (final trigger in {for (final m in active) m.trigger}) {
+    final hasGeneric = active.any(
+      (m) =>
+          m.trigger == trigger &&
+          m.conditions == const EncouragementConditions(),
+    );
+    if (!hasGeneric) {
+      problems.add(
+        '${trigger.name} : aucun message actif sans condition pour le repli',
+      );
+    }
+  }
   return problems;
 }
