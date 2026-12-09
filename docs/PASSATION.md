@@ -10,6 +10,16 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-046, patron EPISODE
+
+**Fait (branche `cursor/lum-046-episode-4106`, sur LUM-048)**
+- `generateEpisode` : titres de péricopes, distracteurs selon 4.3, indisponible sans péricopes.
+- Tests `test/patterns/episode_test.dart`.
+
+**Suite pour Elie224** : LUM-049 (VF, après 036) ou LUM-050 (séries de découverte).
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-048, patron ORDRE
 
 **Fait (branche `cursor/lum-048-ordre-4106`, sur LUM-047)**
