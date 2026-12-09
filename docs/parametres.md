@@ -18,9 +18,8 @@ Toutes les valeurs réglables de Lumière sont regroupées dans `packages/domain
 | `SERIE_MIN_COURT` | `seriesMinLengthSingleLevel` | 5 | GEN-04 | LUM-050 | Minimum pour un livre à un seul niveau. |
 | `CONTEXTE_MIN_SENSIBLE` | `sensitiveMinContext` | 2 | GEN-07 | LUM-050 | Versets de contexte toujours affichés autour d'un verset sensible hors contexte. |
 | `GEN_GOLDEN_N` | `generatorGoldenCount` | 100 | GEN-11 | LUM-052 | Questions de référence par patron et par livre pilote. |
-| — | `typoToleranceBySeverity` | souple 0/1/2, normal 0/1/1, strict 0/0/1 | VAL-03 | LUM-061 | Fautes tolérées par mot selon la sévérité et la longueur du mot attendu (≤ 4 lettres, 5 à 8, ≥ 9). |
-| — | `shortWordMaxLength`, `mediumWordMaxLength` | 4, 8 | VAL-03 | LUM-061 | Bornes des longueurs de mots de la table des seuils. |
-| — | `properNameMaxTypos` | 1 | VAL-04 | LUM-062 | Fautes tolérées au plus sur un nom propre, à toutes les sévérités. |
+| — | `maxQuestionGenerationMicros` | 50 000 (50 ms) | GEN-10 | LUM-053 | Durée max pour générer une question sur l'appareil de référence (Q6). |
+| — | `maxSeriesGenerationMicros` | 300 000 (300 ms) | GEN-10 | LUM-053 | Durée max pour construire une série sur l'appareil de référence (Q6). |
 | `VAL_CORPUS_MIN` | `validatorTestCorpusMin` | 300 | VAL-08 | LUM-064 | Cas annotés du corpus de test du validateur. |
 | `VAL_FAUX_REFUS_MAX` | `validatorMaxFalseRejectionRate` | 5 % | VAL-08 | LUM-064 | Taux maximal de refus à tort. |
 | `SEUIL_VALIDATION` | `seriesPassThreshold(ligne)` | 60 / 70 / 75 % | PROG-06 | LUM-072 | Part de bonnes réponses pour valider une série (lignes 1–3, 4–6, 7–10, Q7). |

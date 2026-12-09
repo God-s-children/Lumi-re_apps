@@ -1,5 +1,14 @@
 # Passation entre développeurs
 
+
+## 2026-12-09 — LUM-048 ORDRE (correctif revue Djo #178)
+
+- `generateOrder` déduplique les libellés d’une suite (D24) ; filet `items` uniques.
+- `generatorVersion` → `2`.
+- Test `libellés en double` dans `ordre_test.dart`.
+- Filet `DiscoverySeriesGenerator` + goldens : sur tip #186 (LUM-050+).
+
+
 Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jour à la fin de chaque session de travail, dans la même pull request que le travail fait. Le plus récent est en haut.
 
 **Règles de passation**
@@ -7,6 +16,168 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 2. Le travail part toujours dans une pull request ; l'autre développeur la relit **avant** la fusion (c'est aussi la « relecture croisée » demandée par plusieurs tickets).
 3. Avant de commencer, on lit la dernière entrée de ce fichier, puis on vérifie dans le ticket que ses dépendances (« Dépend de ») sont terminées.
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : correctif ORDRE (revue Djo #178)
+
+**Fait (branche `cursor/lum-053-perf-ci-4106`, tip #186)**
+- `generateOrder` : un libellé unique par suite (D24) ; `null` si ambigu.
+- `DiscoverySeriesGenerator` : filet `questionProblems` avant d’accepter une question.
+- `generatorVersion` → `2` ; goldens régénérés (dont `order.json`).
+
+**Suite pour Elie224** : attendre restack `#156` sur `main` ; LUM-065 ensuite.
+
+**Pour Djo145** : revalider #178 / tip #186 après ce correctif.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : revue locale + CI tip 053
+
+**Fait**
+- Revue croisée Elie/Djo + batterie de tests tip `#184` (domain 172/143, golden, perf, mobile).
+- Props Glados marquées `@TestOn('vm')` (Random JS refuse max=0).
+
+**Suite pour Elie224** : relecture PRs Djo `#152`–`#168` ; LUM-065 dès que 063/071/083 branchables.
+
+**Pour Djo145** : fusionner `#130`→`#150`, résoudre `#156`, relire `#166` et échantillon `#171`→`#184`.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-053, perf générateur
+
+**Fait (branche `cursor/lum-053-perf-4106`, sur LUM-052)**
+- Seuils GEN-10 dans `parametres` ; `measureSeriesGeneration` ; `dart test -t perf`.
+- `apps/mobile/integration_test/perf_generateur_test.dart` + `docs/qualite/performances.md` (VM ≈ 22 ms/série).
+
+**Suite pour Elie224** : bloqué sur Djo pour LUM-065 (063/071/083) et LUM-094 ; LUM-037 après 033–036.
+
+**Pour Djo145** : relecture chaîne générateur ; prioriser 071→073 et validateur/encouragements pour débloquer 065.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-052, tests golden du générateur
+
+**Fait (branche `cursor/lum-052-golden-4106`, sur LUM-051)**
+- 100 questions/patron dans `test/golden/*.json` ; `dart test -t golden`.
+- `tool/update_golden.dart` refuse si `generatorVersion` n’a pas changé.
+
+**Suite pour Elie224** : LUM-053 (perf, P1/J2) ou intégration ; relecture VF quand 036 est prêt.
+
+**Pour Djo145** : relecture de la chaîne générateur (#171→#182).
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-051, séries de révision
+
+**Fait (branche `cursor/lum-051-revision-4106`, sur LUM-050)**
+- `DiscoverySeriesGenerator` gère aussi `SeriesKind.review` (GEN-09) : dus ≥ `REVISION_MIN`, longueur ≤ 10, autre patron si possible, empreintes jamais resservies.
+- Tests `test/series/revision_test.dart` (fixtures ; LUM-073 fournit les dus en prod).
+
+**Suite pour Elie224** : LUM-052 (golden) ; relecture VF quand 036 est prêt.
+
+**Pour Djo145** : LUM-073 (Leitner) pour brancher les dus ; relecture #181 / #182.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-050, séries de découverte
+
+**Fait (branche `cursor/lum-050-decouverte-4106`, sur LUM-049)**
+- `DiscoverySeriesGenerator` : candidats du niveau − vus, longueur de grille, redistribution GEN-08, contexte GEN-07, ≥2 trous/série.
+- Grille : `patternWeightsForRow`, `seriesLengthForRow`, `fillPatternForRow`.
+- Tests `test/series/decouverte_test.dart` + `test/proprietes/serie_prop_test.dart`.
+
+**Suite pour Elie224** : LUM-051 (révision, après LUM-073) ; relecture VF quand 036 est prêt.
+
+**Pour Djo145** : fusionner la chaîne d’annotations #143→#150 (restackée) puis la chaîne générateur #171→#180 ; relecture croisée de LUM-050.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-049, patron VF
+
+**Fait (branche `cursor/lum-049-vf-4106`, sur LUM-046)**
+- `generateTrueFalse` : verset exact (D24), affirmation locuteur/mention, 50/50 selon la graine.
+- Faux : autre entité même type, non homonyme, proximité 4.3 ; interdit si `sensible`.
+- Tests `test/patterns/vf_test.dart` : passage exact, sensible, homonymes, 45–55 % sur 1 000.
+
+**Suite pour Elie224** : LUM-050 (séries, après 027) ; relecture 50 questions VF quand 036 est prêt.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-046, patron EPISODE
+
+**Fait (branche `cursor/lum-046-episode-4106`, sur LUM-048)**
+- `generateEpisode` : titres de péricopes, distracteurs selon 4.3, indisponible sans péricopes.
+- Tests `test/patterns/episode_test.dart`.
+
+**Suite pour Elie224** : LUM-049 (VF, après 036) ou LUM-050 (séries de découverte).
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-048, patron ORDRE
+
+**Fait (branche `cursor/lum-048-ordre-4106`, sur LUM-047)**
+- `generateOrder` : 3–5 événements d’une même séquence, écarts 4.3, mélange non identité.
+- Supports = versets clés uniquement ; indisponible sans palier B / trop peu d’événements.
+- Tests `test/patterns/ordre_test.dart` : ligne 4 (3) et ligne 10 (5).
+
+**Suite pour Elie224** : LUM-046 (EPISODE, après 036), LUM-049 (VF, après 036), LUM-050.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-047, patron QUI
+
+**Fait (branche `cursor/lum-047-qui-4106`, sur LUM-045)**
+- `generateWho` : variantes locuteur (« Qui a dit… ? ») et mention (« Qui est désigné ici ? »).
+- Distracteurs même type, proximité 4.3, exclusion des noms affichés identiques et de `exclu_qui`.
+- Passage = verset exact (D24) ; choix = noms affichés désambiguïsés.
+- Tests `test/patterns/qui_test.dart` : Marc 8:29 (Pierre), Jean-Baptiste vs Jean apôtre.
+
+**Suite pour Elie224** : LUM-048 (ORDRE), puis LUM-046 (EPISODE, après 036).
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-045, patron CHAPITRE
+
+**Fait (branche `cursor/lum-045-chapitre-4106`, sur LUM-044)**
+- `generateChapter` : énoncé avec forme génitive du livre, distracteurs par écarts 4.3, réduction du nombre de choix, indisponible si 1 chapitre.
+- Tests `test/patterns/chapitre_test.dart` : Jude indisponible, Marc lignes 1 et 9, livre court.
+
+**Suite pour Elie224** : LUM-047 / LUM-048 / LUM-046 (après 036) selon l’ordre J1.
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-044, patron TROU_LIBRE
+
+**Fait (branche `cursor/lum-044-trou-libre-4106`, sur LUM-043)**
+- `generateFillBlankTyped` : même masquage que TROU_CHOIX, réponse `TypingAnswerKey` (formes acceptées + sévérité de grille).
+- Masquage partagé dans `fill_blank_shared.dart`.
+- Tests `test/patterns/trou_libre_test.dart` : structure, sévérité lignes 4/6/9, reconstitution exacte du verset.
+
+**Suite pour Elie224** : LUM-045 (CHAPITRE).
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-043, patron TROU_CHOIX
+
+**Fait (branche `cursor/lum-043-trou-choix-4106`, sur LUM-042)**
+- `generateFillBlankChoice` : trous pondérés, distracteurs par proximité (grille 4.3), mélange déterministe.
+- Grille `gridRowSettings`, vivier `buildDistractorPool`, distance d'édition.
+- Tests `test/patterns/trou_choix_test.dart` (déterminisme, choix, catégories, proximité 1/6/9, 1 000 graines).
+- Grille de relecture `docs/relectures/trou_choix_Mark.csv` (50 questions Marc 1–4, `questionProblems` vide).
+
+**Suite pour Elie224** : LUM-044 (TROU_LIBRE) ou LUM-045 (CHAPITRE).
+
+---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-042, graine / PRNG / empreinte
+
+**Fait (branche `cursor/lum-042-prng-4106`, sur LUM-041)**
+- `packages/domain/lib/generator/` : `Prng` (Mulberry32, 32 bits masqués), `seriesSeed` / `questionSeed` (GEN-02), `generatorVersion = '1'`.
+- Empreinte : déjà `questionFingerprint` (LUM-040 / D24) — non dupliquée.
+- Tests : `test/determinisme/prng_test.dart` (10 000 valeurs de référence, χ², VM+Chrome) ; `test/proprietes/prng_prop_test.dart` (glados).
+- CI : étape `dart test -p vm,chrome -t determinisme`.
+
+**Suite pour Elie224** : LUM-043 (TROU_CHOIX), puis LUM-045.
+
+---
+
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-041, accès au corpus
+
+**Fait (branche `cursor/lum-041-acces-corpus-4106`, sur `lum-040-domaine`)**
+- `SqlCorpusRepository` + `SqlReader` dans `packages/domain/lib/corpus/` (lecture du schéma 3.4 d via `package:sqlite3` en tests ; Drift viendra en LUM-091/092).
+- Fixture `packages/domain/test/fixtures/mini_corpus.sqlite` : Marc 1 à 4 (149 versets), **générée par le vrai pipeline** (`PalierA.reduire` + `construireCorpus`). Régénérer : `cd packages/corpus_tools && dart run tool/build_fixture_mini_corpus.dart`.
+- Batterie commune `test/corpus/corpus_contract_test.dart` : `InMemoryCorpus.markSample` et `SqlCorpusRepository` passent les mêmes tests.
+
+**Pour Djo145** : relecture de la PR ; le mini-corpus provisoire de LUM-008 pourra basculer sur cette fixture (LUM-094).
+
+**Suite pour Elie224** : LUM-042 (PRNG / empreinte), puis LUM-043 / LUM-045.
 
 ---
 
@@ -17,6 +188,30 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 - `lum-016-corpus` restackée sur le nouveau `lum-028-echantillon` : construction LUM-016 + `data/livres.yaml` (LUM-014) + correctifs de revue, en gardant les commandes LUM-032.
 
 **Suite** : fusionner #143 → #150 dans l’ordre ; puis LUM-050.
+---
+
+## 9 décembre 2026 — Djo145 (Dev B) : LUM-074, cas limites de la progression
+
+**Fait (branche `lum-074-cas-limites`, partie de `lum-063-validation`)**
+- `packages/domain/lib/progress/series_lifecycle.dart` :
+  - `SeriesStore` (interface) et `InMemorySeriesStore` (tests) : la série est enregistrée **entière**, questions comprises, dès son démarrage ; Drift viendra avec LUM-091 et LUM-092 ;
+  - `seriesStarted()` (avec la graine et le nombre de questions), `seriesCompleted()`, `seriesAbandoned()`, `bookReset()` : les événements, construits au même endroit ;
+  - `resumeIndex()` et `unansweredQuestions()` : reprise sur la première question sans réponse (PROG-10) ;
+  - `ResetConfirmation` : la double confirmation de la remise à zéro (PROG-12), pour l'écran des paramètres.
+- `test/progression/cas_limites_test.dart` : les 8 cas limites de la section 11 de la feuille de route, plus la double confirmation.
+
+---
+
+## 9 décembre 2026 — Djo145 (Dev B) : LUM-063, validateur des réponses
+
+**Fait (branche `lum-063-validation`, partie de `lum-062-noms-propres`)**
+- `packages/domain/lib/validator/lexical_answer_validator.dart` : `LexicalAnswerValidator`, l'implémentation d'`AnswerValidator` (LUM-040), construite avec le `ProperNameLexicon` du corpus.
+  - Choix, remise en ordre, vrai ou faux : simple comparaison.
+  - Saisie : chaque trou est évalué séparément ; juste seulement si tous les trous le sont (D24), avec `correctBlanks` trou par trou. Ordre des mots ignoré en sévérité souple, exigé en normale et stricte.
+  - Garde-fous, à toutes les sévérités : négation ajoutée ou absente, nom propre en trop.
+  - Retour : réponse attendue, mots manquants, mots en trop, versets de référence.
+- `test/validateur/validation_test.dart` : les cas du ticket, plus la bonne réponse de chaque question du faux générateur.
+- Le validateur est complet (LUM-060 à 063). Reste LUM-064 : le corpus de 300 cas annotés.
 
 ---
 
