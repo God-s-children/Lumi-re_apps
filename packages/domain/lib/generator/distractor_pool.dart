@@ -1,7 +1,6 @@
 /// Construit le vivier de distracteurs à partir d'un [CorpusRepository].
 library;
 
-import '../model/corpus.dart';
 import '../ports/corpus_repository.dart';
 import 'patterns/fill_blank_choice.dart';
 
