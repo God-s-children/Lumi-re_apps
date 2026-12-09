@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
+import '../../livre/etat_livre.dart';
 import '../../providers/couche_donnees.dart';
 import '../../providers/jeu.dart';
 import '../../providers/livre.dart';
@@ -48,6 +49,10 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   Future<SessionSerie?>? _ouverture;
   SessionSerie? _session;
 
+  /// Révision qui n'a pas pu s'ouvrir alors que des versets sont dus : le
+  /// générateur n'a pas de question nouvelle à poser sur eux (GEN-09).
+  bool _revisionSansQuestion = false;
+
   @override
   void initState() {
     super.initState();
@@ -76,9 +81,18 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
             idLivre: widget.idLivre,
             niveau: niveau,
           );
+    // Pas de révision : parce qu'il n'y a pas assez de versets dus, ou parce
+    // qu'il n'y a plus de question nouvelle ? Le message doit dire vrai.
+    final sansQuestion =
+        session == null &&
+        niveau == null &&
+        (await chargerEtatLivre(donnees, widget.idLivre)).revisionProposee;
     // La barre du haut (bouton « Abandonner ») dépend aussi de la session.
     if (mounted) {
-      setState(() => _session = session);
+      setState(() {
+        _session = session;
+        _revisionSansQuestion = sansQuestion;
+      });
       _journalChange();
     }
     return session;
@@ -164,9 +178,11 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
           final s = etat.data;
           if (s == null) {
             return _fin(
-              widget.niveau == null
-                  ? l10n.revisionIndisponible(reviewMinDueItems)
-                  : l10n.serieEpuisee,
+              widget.niveau != null
+                  ? l10n.serieEpuisee
+                  : _revisionSansQuestion
+                  ? l10n.revisionSansQuestion
+                  : l10n.revisionIndisponible(reviewMinDueItems),
             );
           }
           if (s.bilan case final bilan?) {

@@ -616,6 +616,12 @@ abstract class AppLocalizations {
   /// **'Pas de révision à proposer pour l\'instant : il faut au moins {n} versets à revoir.'**
   String revisionIndisponible(int n);
 
+  /// No description provided for @revisionSansQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pas de nouvelle question à poser sur ces versets pour l\'instant. Ils restent à revoir.'**
+  String get revisionSansQuestion;
+
   /// No description provided for @accueilRevision.
   ///
   /// In fr, this message translates to:

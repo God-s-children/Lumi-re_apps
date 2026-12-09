@@ -369,6 +369,10 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get revisionSansQuestion =>
+      'Pas de nouvelle question à poser sur ces versets pour l\'instant. Ils restent à revoir.';
+
+  @override
   String accueilRevision(String livre, int n) {
     return '$livre : $n versets à revoir';
   }
