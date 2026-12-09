@@ -44,6 +44,8 @@ Future<DataLayer> openDataLayer({
     ),
     events: DriftEventStore(userDb),
     series: DriftSeriesStore(userDb),
+    storage: 'SQLite natif',
+    persistentStorage: true,
     close: () async {
       await corpusDb.close();
       await userDb.close();

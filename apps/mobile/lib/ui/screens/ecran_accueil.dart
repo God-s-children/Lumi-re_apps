@@ -2,6 +2,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
+import '../widgets/bandeau_stockage.dart';
 import '../widgets/ecran_provisoire.dart';
 
 /// Écran d'accueil (route `/`).
@@ -14,6 +15,7 @@ class EcranAccueil extends StatelessWidget {
     return EcranProvisoire(
       titre: l10n.nomApplication,
       texte: l10n.accueilBienvenue,
+      enTete: const [BandeauStockage()],
       liens: [
         LienProvisoire(l10n.accueilCommencer, () => context.go('/livres')),
         LienProvisoire(l10n.introTitre, () => context.go('/intro')),

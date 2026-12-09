@@ -38,5 +38,25 @@
     "description": "Corps du courriel prérempli. Aucune donnée personnelle (Q1).",
     "placeholders": { "details": { "type": "String", "example": "StateError (android)" } }
   },
-  "erreurCourrielImpossible": "Aucune application de courriel n'a pu être ouverte."
+  "erreurCourrielImpossible": "Aucune application de courriel n'a pu être ouverte.",
+  "chargementCorpus": "Préparation des versets…",
+  "chargementCorpusDetail": "Lumière télécharge les versets une seule fois : ensuite, l'application démarre directement.",
+  "bandeauStockage": "Votre navigateur peut effacer vos données de Lumière s'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.",
+  "bandeauStockageCompris": "Compris",
+  "diagnosticTitre": "Diagnostic (développement)",
+  "diagnosticStockage": "Stockage : {nom}",
+  "@diagnosticStockage": {
+    "placeholders": { "nom": { "type": "String", "example": "opfsShared" } }
+  },
+  "diagnosticPersistant": "Stockage persistant : {etat}",
+  "@diagnosticPersistant": {
+    "placeholders": { "etat": { "type": "String", "example": "oui" } }
+  },
+  "diagnosticJournal": "Journal : {n} événement(s)",
+  "@diagnosticJournal": {
+    "placeholders": { "n": { "type": "int", "example": "3" } }
+  },
+  "oui": "oui",
+  "non": "non",
+  "inconnu": "inconnu"
 }

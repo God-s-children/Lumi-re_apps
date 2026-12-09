@@ -1,9 +1,12 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/gen/app_localizations.dart';
+import '../providers/couche_donnees.dart';
 import '../providers/erreur_globale.dart';
 import '../providers/routeur.dart';
+import '../ui/screens/ecran_chargement.dart';
 import '../ui/screens/ecran_erreur.dart';
 import 'theme.dart';
 
@@ -30,7 +33,15 @@ class LumiereApp extends ConsumerWidget {
       supportedLocales: AppLocalizations.supportedLocales,
       builder: (context, page) {
         final erreur = ref.watch(erreurGlobaleProvider);
-        return erreur == null ? page! : EcranErreur(erreur: erreur);
+        if (erreur != null) return EcranErreur(erreur: erreur);
+        // Sur le Web, le premier démarrage télécharge le corpus : écran de
+        // chargement avec une barre de progression (LUM-092).
+        if (kIsWeb) {
+          final donnees = ref.watch(coucheDonneesProvider);
+          if (donnees.hasError) return EcranErreur(erreur: donnees.error!);
+          if (!donnees.hasValue) return const EcranChargement();
+        }
+        return page!;
       },
     );
   }

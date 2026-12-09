@@ -11,6 +11,8 @@ class EcranProvisoire extends StatelessWidget {
     required this.titre,
     this.liens = const [],
     this.texte,
+    this.enTete = const [],
+    this.enPlus = const [],
     super.key,
   });
 
@@ -21,6 +23,12 @@ class EcranProvisoire extends StatelessWidget {
 
   final List<LienProvisoire> liens;
 
+  /// Widgets affichés avant le texte (un bandeau, par exemple).
+  final List<Widget> enTete;
+
+  /// Widgets affichés après les liens (un diagnostic, par exemple).
+  final List<Widget> enPlus;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -29,6 +37,7 @@ class EcranProvisoire extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          ...enTete,
           Text(texte ?? l10n.ecranProvisoire),
           const SizedBox(height: 16),
           for (final lien in liens)
@@ -39,6 +48,7 @@ class EcranProvisoire extends StatelessWidget {
                 child: Text(lien.libelle),
               ),
             ),
+          ...enPlus,
         ],
       ),
     );

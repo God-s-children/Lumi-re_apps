@@ -86,4 +86,45 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get erreurCourrielImpossible =>
       'Aucune application de courriel n\'a pu être ouverte.';
+
+  @override
+  String get chargementCorpus => 'Préparation des versets…';
+
+  @override
+  String get chargementCorpusDetail =>
+      'Lumière télécharge les versets une seule fois : ensuite, l\'application démarre directement.';
+
+  @override
+  String get bandeauStockage =>
+      'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.';
+
+  @override
+  String get bandeauStockageCompris => 'Compris';
+
+  @override
+  String get diagnosticTitre => 'Diagnostic (développement)';
+
+  @override
+  String diagnosticStockage(String nom) {
+    return 'Stockage : $nom';
+  }
+
+  @override
+  String diagnosticPersistant(String etat) {
+    return 'Stockage persistant : $etat';
+  }
+
+  @override
+  String diagnosticJournal(int n) {
+    return 'Journal : $n événement(s)';
+  }
+
+  @override
+  String get oui => 'oui';
+
+  @override
+  String get non => 'non';
+
+  @override
+  String get inconnu => 'inconnu';
 }

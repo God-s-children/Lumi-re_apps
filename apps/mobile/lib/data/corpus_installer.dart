@@ -4,11 +4,9 @@ import 'dart:typed_data';
 
 import 'package:path/path.dart' as p;
 
-/// Chemin de la base du corpus dans les assets (LUM-008, puis LUM-094).
-const String corpusAsset = 'assets/corpus/corpus.sqlite';
+import 'corpus_assets.dart';
 
-/// Chemin de son manifeste (même format que `build/manifest.json`).
-const String corpusManifestAsset = 'assets/corpus/manifest.json';
+export 'corpus_assets.dart';
 
 /// Copie le corpus des assets dans [directory] (dossier de l'application),
 /// s'il n'y est pas déjà dans la même version, et rend le fichier local
@@ -29,7 +27,9 @@ Future<File> installCorpus(
   final version = '${manifest['corpus_version']}';
   final folder = Directory(p.join(directory.path, 'corpus'))
     ..createSync(recursive: true);
-  final target = File(p.join(folder.path, 'corpus-${_safe(version)}.sqlite'));
+  final target = File(
+    p.join(folder.path, 'corpus-${safeCorpusVersion(version)}.sqlite'),
+  );
 
   if (!target.existsSync()) {
     final data = await loadBytes(corpusAsset);
@@ -49,7 +49,3 @@ Future<File> installCorpus(
   }
   return target;
 }
-
-/// Une version utilisable dans un nom de fichier.
-String _safe(String version) =>
-    version.replaceAll(RegExp(r'[^A-Za-z0-9._-]'), '_');
