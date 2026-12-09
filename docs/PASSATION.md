@@ -9,6 +9,16 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-044, patron TROU_LIBRE
+
+**Fait (branche `cursor/lum-044-trou-libre-4106`, sur LUM-043)**
+- `generateFillBlankTyped` : même masquage que TROU_CHOIX, réponse `TypingAnswerKey` (formes acceptées + sévérité de grille).
+- Masquage partagé dans `fill_blank_shared.dart`.
+- Tests `test/patterns/trou_libre_test.dart` : structure, sévérité lignes 4/6/9, reconstitution exacte du verset.
+
+**Suite pour Elie224** : LUM-045 (CHAPITRE).
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-043, patron TROU_CHOIX
 
 **Fait (branche `cursor/lum-043-trou-choix-4106`, sur LUM-042)**
