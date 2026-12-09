@@ -60,6 +60,7 @@ class VueBilan extends StatelessWidget {
         ),
         const SizedBox(height: 8),
         Semantics(
+          container: true,
           header: true,
           label: statut,
           child: ExcludeSemantics(
