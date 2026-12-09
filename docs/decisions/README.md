@@ -31,6 +31,7 @@ Une fiche par décision (LUM-002) et par question tranchée (LUM-003). Chaque fi
 | D19 · Méthode de connexion Google sur le Web | À écrire dans LUM-140 |
 | D22 · Nom de domaine | À écrire dans LUM-108 |
 | [D23 · Protection de `main` par convention, sans blocage automatique](D23-protection-main-par-convention.md) | Acceptée |
+| [D24 · Contrat du domaine : questions vraies et sans ambiguïté, réponse juste ou fausse, code en anglais](D24-contrat-du-domaine.md) | Acceptée |
 
 ## Questions tranchées
 

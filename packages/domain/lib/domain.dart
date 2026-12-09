@@ -5,6 +5,8 @@
 /// sans interface, sur la VM Dart comme dans le navigateur.
 library;
 
+export 'model/model.dart';
+export 'ports/ports.dart';
 export 'text/normaliser.dart';
 
 /// Version du paquet `domain`.
