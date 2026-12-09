@@ -1,8 +1,9 @@
-/// Séries de découverte (LUM-050, GEN-04 à GEN-08).
+/// Séries de découverte et de révision (LUM-050, LUM-051, GEN-04 à GEN-09).
 library;
 
 import '../config/parametres.dart';
 import '../model/corpus.dart';
+import '../model/projections.dart';
 import '../model/question.dart';
 import '../model/series.dart';
 import '../model/tier_b.dart';
@@ -15,7 +16,7 @@ import 'patterns/patterns.dart';
 import 'prng.dart';
 import 'seed.dart';
 
-/// Vrai générateur de séries de découverte.
+/// Vrai générateur de séries (découverte + révision).
 class DiscoverySeriesGenerator implements SeriesGenerator {
   DiscoverySeriesGenerator(this.corpus);
 
@@ -25,9 +26,12 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
   String get version => generatorVersion;
 
   @override
-  Future<Series?> buildSeries(SeriesRequest request) async {
-    if (request.kind != SeriesKind.discovery) return null;
+  Future<Series?> buildSeries(SeriesRequest request) => switch (request.kind) {
+    SeriesKind.discovery => _buildDiscovery(request),
+    SeriesKind.review => _buildReview(request),
+  };
 
+  Future<Series?> _buildDiscovery(SeriesRequest request) async {
     final book = await corpus.book(request.bookId);
     if (book == null) return null;
 
@@ -190,6 +194,184 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       questions: questions,
     );
   }
+
+  /// Séries de révision (GEN-09).
+  Future<Series?> _buildReview(SeriesRequest request) async {
+    final book = await corpus.book(request.bookId);
+    if (book == null) return null;
+
+    final due = [
+      for (final item in request.dueItems)
+        if (item.bookId == request.bookId) item,
+    ];
+    if (due.length < reviewMinDueItems) return null;
+
+    final seed = seriesSeed(
+      profileId: request.profileId,
+      bookId: request.bookId,
+      level: request.level,
+      kind: request.kind,
+      index: request.index,
+    );
+    final shuffled = Prng(seed).shuffle(due);
+
+    final manifest = await corpus.manifest();
+    final corpusVersion = manifest.corpusVersion;
+    final bookCandidates = await buildDistractorPool(corpus, request.bookId);
+    final pericopes = await corpus.pericopes(request.bookId);
+    final entities = {
+      for (final e in await corpus.entities(request.bookId)) e.id: e,
+    };
+    final speakers = await corpus.speakers(request.bookId);
+    final mentions = await corpus.mentions(request.bookId);
+    final events = await corpus.storyEvents(request.bookId);
+
+    final allVerses = <Verse>[];
+    for (final ch in await corpus.chapters(request.bookId)) {
+      allVerses.addAll(await corpus.chapterVerses(request.bookId, ch.number));
+    }
+    final ordinalOf = {
+      for (var i = 0; i < allVerses.length; i++) allVerses[i].id: i,
+    };
+    final verseById = {for (final v in allVerses) v.id: v};
+
+    final annotations = <String, VerseAnnotation>{};
+    for (final item in shuffled) {
+      final a = await corpus.annotation(item.verseId);
+      if (a != null) annotations[item.verseId] = a;
+    }
+
+    final allocations = await corpus.levelAllocations(request.bookId);
+    final gridRowByLevel = {for (final a in allocations) a.level: a.gridRow};
+
+    final whoOccs = <WhoEntityOccurrence>[
+      for (final s in speakers)
+        if (entities[s.entityId] != null && ordinalOf.containsKey(s.verseId))
+          WhoEntityOccurrence(
+            entity: entities[s.entityId]!,
+            verseId: s.verseId,
+            chapter: verseById[s.verseId]!.chapter,
+            ordinal: ordinalOf[s.verseId]!,
+          ),
+      for (final m in mentions)
+        if (entities[m.entityId] != null && ordinalOf.containsKey(m.verseId))
+          WhoEntityOccurrence(
+            entity: entities[m.entityId]!,
+            verseId: m.verseId,
+            chapter: verseById[m.verseId]!.chapter,
+            ordinal: ordinalOf[m.verseId]!,
+          ),
+    ];
+
+    final baseCtx = _GenCtx(
+      book: book,
+      gridRow: 1,
+      corpusVersion: corpusVersion,
+      verseById: verseById,
+      annotations: annotations,
+      allVerses: allVerses,
+      ordinalOf: ordinalOf,
+      bookCandidates: bookCandidates,
+      pericopes: pericopes,
+      whoOccs: whoOccs,
+      speakers: speakers,
+      mentions: mentions,
+      entities: entities,
+      events: events,
+    );
+
+    final forbidden = {
+      ...request.servedFingerprints,
+      for (final item in shuffled) item.lastFingerprint,
+    };
+
+    final questions = <Question>[];
+    for (var i = 0; i < shuffled.length; i++) {
+      if (questions.length >= reviewSeriesLength) break;
+      final item = shuffled[i];
+      final ann = annotations[item.verseId];
+      if (ann == null || !verseById.containsKey(item.verseId)) continue;
+
+      final level = ann.level ?? request.level;
+      final gridRow = gridRowByLevel[level] ?? level.clamp(1, 10);
+      final ctx = baseCtx.withGridRow(gridRow);
+
+      final q = _reviewQuestion(
+        item: item,
+        rank: i,
+        seriesSeed: seed,
+        remaining: {item.verseId},
+        ctx: ctx,
+        forbidden: forbidden,
+      );
+      if (q == null) continue;
+      forbidden.add(q.fingerprint);
+      questions.add(q);
+    }
+
+    if (questions.length < reviewMinDueItems) return null;
+
+    return Series(
+      id: request.seriesId,
+      bookId: request.bookId,
+      level: request.level,
+      kind: SeriesKind.review,
+      index: request.index,
+      seed: seed,
+      questions: questions,
+    );
+  }
+}
+
+/// Patrons mono-verset pour la révision (ORDRE consomme plusieurs supports).
+const _reviewPatterns = [
+  PatternId.fillBlankChoice,
+  PatternId.fillBlankTyped,
+  PatternId.chapter,
+  PatternId.episode,
+  PatternId.who,
+  PatternId.trueFalse,
+];
+
+Question? _reviewQuestion({
+  required RevisionItem item,
+  required int rank,
+  required int seriesSeed,
+  required Set<String> remaining,
+  required _GenCtx ctx,
+  required Set<String> forbidden,
+}) {
+  final rem = remaining.toList();
+  final alternatives = [
+    for (final p in _reviewPatterns)
+      if (p != item.lastPatternId &&
+          _patternPossible(p, remaining: rem, ctx: ctx))
+        p,
+  ];
+  final fallback = [
+    for (final p in _reviewPatterns)
+      if (p == item.lastPatternId &&
+          _patternPossible(p, remaining: rem, ctx: ctx))
+        p,
+  ];
+
+  for (var attempt = 0; attempt < 8; attempt++) {
+    final qSeed = questionSeed(seriesSeed, rank) ^ (attempt * 0x9E3779B9);
+    final rng = Prng(qSeed);
+    final ranked = [...rng.shuffle(alternatives), ...fallback];
+    for (final pattern in ranked) {
+      final q = _tryGenerate(
+        pattern: pattern,
+        remaining: remaining,
+        qSeed: qSeed,
+        ctx: ctx,
+      );
+      if (q == null) continue;
+      if (forbidden.contains(q.fingerprint)) continue;
+      return q;
+    }
+  }
+  return null;
 }
 
 class _GenCtx {
@@ -224,6 +406,23 @@ class _GenCtx {
   final List<Mention> mentions;
   final Map<String, Entity> entities;
   final List<StoryEvent> events;
+
+  _GenCtx withGridRow(int row) => _GenCtx(
+    book: book,
+    gridRow: row,
+    corpusVersion: corpusVersion,
+    verseById: verseById,
+    annotations: annotations,
+    allVerses: allVerses,
+    ordinalOf: ordinalOf,
+    bookCandidates: bookCandidates,
+    pericopes: pericopes,
+    whoOccs: whoOccs,
+    speakers: speakers,
+    mentions: mentions,
+    entities: entities,
+    events: events,
+  );
 }
 
 Map<PatternId, int> _availablePatterns({

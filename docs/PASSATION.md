@@ -10,6 +10,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-051, séries de révision
+
+**Fait (branche `cursor/lum-051-revision-4106`, sur LUM-050)**
+- `DiscoverySeriesGenerator` gère aussi `SeriesKind.review` (GEN-09) : dus ≥ `REVISION_MIN`, longueur ≤ 10, autre patron si possible, empreintes jamais resservies.
+- Tests `test/series/revision_test.dart` (fixtures ; LUM-073 fournit les dus en prod).
+
+**Suite pour Elie224** : LUM-052 (golden) ; relecture VF quand 036 est prêt.
+
+**Pour Djo145** : LUM-073 (Leitner) pour brancher les dus ; relecture #181 / #182.
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-050, séries de découverte
 
 **Fait (branche `cursor/lum-050-decouverte-4106`, sur LUM-049)**
