@@ -5,7 +5,6 @@
 library;
 
 import 'package:domain/domain.dart';
-import 'package:domain/testing/testing.dart';
 import 'package:test/test.dart';
 
 import '../series/discovery_fixture.dart';
@@ -314,7 +313,7 @@ void main() {
       const apres =
           " unique, afin que quiconque croit en lui ne périsse point, "
           "mais qu'il ait la vie éternelle.";
-      expect(avant + 'Fils' + apres, texte);
+      expect('${avant}Fils$apres', texte);
 
       final lexique = ProperNameLexicon(const [
         ProperName(
