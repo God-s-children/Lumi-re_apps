@@ -95,3 +95,56 @@ final class EtatDuLivreFamily extends $Family
   @override
   String toString() => r'etatDuLivreProvider';
 }
+
+/// Les livres dont la révision peut commencer (5 versets dus au moins,
+/// PROG-09), pour l'accueil (LUM-099). À invalider quand une série a
+/// changé le journal.
+
+@ProviderFor(revisionsProposees)
+final revisionsProposeesProvider = RevisionsProposeesProvider._();
+
+/// Les livres dont la révision peut commencer (5 versets dus au moins,
+/// PROG-09), pour l'accueil (LUM-099). À invalider quand une série a
+/// changé le journal.
+
+final class RevisionsProposeesProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<List<RevisionProposee>>,
+          List<RevisionProposee>,
+          FutureOr<List<RevisionProposee>>
+        >
+    with
+        $FutureModifier<List<RevisionProposee>>,
+        $FutureProvider<List<RevisionProposee>> {
+  /// Les livres dont la révision peut commencer (5 versets dus au moins,
+  /// PROG-09), pour l'accueil (LUM-099). À invalider quand une série a
+  /// changé le journal.
+  RevisionsProposeesProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'revisionsProposeesProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$revisionsProposeesHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<List<RevisionProposee>> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<List<RevisionProposee>> create(Ref ref) {
+    return revisionsProposees(ref);
+  }
+}
+
+String _$revisionsProposeesHash() =>
+    r'496d15fc54138ece300d934a52923b639dd4bcbf';

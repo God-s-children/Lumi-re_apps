@@ -1,3 +1,4 @@
+import 'package:domain/config/parametres.dart';
 import 'package:domain/domain.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -18,15 +19,25 @@ class EcranSerie extends ConsumerStatefulWidget {
   const EcranSerie({
     required this.idLivre,
     required this.nomLivre,
-    required this.niveau,
+    required int this.niveau,
     super.key,
   });
+
+  /// La série de révision du livre (route `/livre/:id/revision`, LUM-099) :
+  /// le même écran, sur les versets arrivés à échéance.
+  const EcranSerie.revision({
+    required this.idLivre,
+    required this.nomLivre,
+    super.key,
+  }) : niveau = null;
 
   final String idLivre;
 
   /// Nom court affiché, par exemple « Marc ».
   final String nomLivre;
-  final int niveau;
+
+  /// Le niveau de la série de découverte ; `null` pour une révision.
+  final int? niveau;
 
   @override
   ConsumerState<EcranSerie> createState() => _EcranSerieState();
@@ -44,14 +55,27 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   }
 
   Future<SessionSerie?> _ouvrir() async {
-    final session = await SessionSerie.ouvrir(
-      donnees: await ref.read(coucheDonneesProvider.future),
-      generateur: ref.read(generateurProvider),
-      validateur: await ref.read(validateurProvider.future),
-      encouragements: await ref.read(encouragementsProvider.future),
-      idLivre: widget.idLivre,
-      niveau: widget.niveau,
-    );
+    final donnees = await ref.read(coucheDonneesProvider.future);
+    final generateur = ref.read(generateurProvider);
+    final validateur = await ref.read(validateurProvider.future);
+    final encouragements = await ref.read(encouragementsProvider.future);
+    final niveau = widget.niveau;
+    final session = niveau == null
+        ? await SessionSerie.ouvrirRevision(
+            donnees: donnees,
+            generateur: generateur,
+            validateur: validateur,
+            encouragements: encouragements,
+            idLivre: widget.idLivre,
+          )
+        : await SessionSerie.ouvrir(
+            donnees: donnees,
+            generateur: generateur,
+            validateur: validateur,
+            encouragements: encouragements,
+            idLivre: widget.idLivre,
+            niveau: niveau,
+          );
     // La barre du haut (bouton « Abandonner ») dépend aussi de la session.
     if (mounted) {
       setState(() => _session = session);
@@ -62,7 +86,11 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
 
   /// Le journal vient de changer (série commencée, réponse, fin, abandon) :
   /// l'écran livre, resté dessous, relira son état (LUM-096).
-  void _journalChange() => ref.invalidate(etatDuLivreProvider(widget.idLivre));
+  void _journalChange() {
+    ref
+      ..invalidate(etatDuLivreProvider(widget.idLivre))
+      ..invalidate(revisionsProposeesProvider);
+  }
 
   Future<void> _valider(UserAnswer reponse) async {
     await _session!.valider(reponse);
@@ -113,7 +141,11 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final enJeu = session != null && !session.finie;
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.serieTitre(widget.nomLivre, widget.niveau)),
+        title: Text(
+          widget.niveau == null
+              ? l10n.revisionTitre(widget.nomLivre)
+              : l10n.serieTitre(widget.nomLivre, widget.niveau!),
+        ),
         actions: [
           if (enJeu)
             TextButton(
@@ -130,7 +162,13 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
             return Center(child: Text(l10n.serieChargement));
           }
           final s = etat.data;
-          if (s == null) return _fin(l10n.serieEpuisee);
+          if (s == null) {
+            return _fin(
+              widget.niveau == null
+                  ? l10n.revisionIndisponible(reviewMinDueItems)
+                  : l10n.serieEpuisee,
+            );
+          }
           if (s.bilan case final bilan?) {
             return VueBilan(
               report: bilan,
