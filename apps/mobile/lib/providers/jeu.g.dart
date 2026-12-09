@@ -1,0 +1,109 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'jeu.dart';
+
+// **************************************************************************
+// RiverpodGenerator
+// **************************************************************************
+
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+/// Le générateur de séries. **Provisoire** : le faux générateur de LUM-040
+/// (sept questions fixes sur Marc), comme le prévoit LUM-097 ; le vrai
+/// générateur (Elie224, LUM-041 à 053) le remplace dans LUM-094.
+
+@ProviderFor(generateur)
+final generateurProvider = GenerateurProvider._();
+
+/// Le générateur de séries. **Provisoire** : le faux générateur de LUM-040
+/// (sept questions fixes sur Marc), comme le prévoit LUM-097 ; le vrai
+/// générateur (Elie224, LUM-041 à 053) le remplace dans LUM-094.
+
+final class GenerateurProvider
+    extends
+        $FunctionalProvider<SeriesGenerator, SeriesGenerator, SeriesGenerator>
+    with $Provider<SeriesGenerator> {
+  /// Le générateur de séries. **Provisoire** : le faux générateur de LUM-040
+  /// (sept questions fixes sur Marc), comme le prévoit LUM-097 ; le vrai
+  /// générateur (Elie224, LUM-041 à 053) le remplace dans LUM-094.
+  GenerateurProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'generateurProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$generateurHash();
+
+  @$internal
+  @override
+  $ProviderElement<SeriesGenerator> $createElement($ProviderPointer pointer) =>
+      $ProviderElement(pointer);
+
+  @override
+  SeriesGenerator create(Ref ref) {
+    return generateur(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(SeriesGenerator value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<SeriesGenerator>(value),
+    );
+  }
+}
+
+String _$generateurHash() => r'ee863df55776ea2b380825f1dda126584c09c061';
+
+/// Le validateur des réponses (LUM-060 à 063), avec le lexique des noms
+/// propres du corpus.
+
+@ProviderFor(validateur)
+final validateurProvider = ValidateurProvider._();
+
+/// Le validateur des réponses (LUM-060 à 063), avec le lexique des noms
+/// propres du corpus.
+
+final class ValidateurProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<AnswerValidator>,
+          AnswerValidator,
+          FutureOr<AnswerValidator>
+        >
+    with $FutureModifier<AnswerValidator>, $FutureProvider<AnswerValidator> {
+  /// Le validateur des réponses (LUM-060 à 063), avec le lexique des noms
+  /// propres du corpus.
+  ValidateurProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'validateurProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$validateurHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<AnswerValidator> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<AnswerValidator> create(Ref ref) {
+    return validateur(ref);
+  }
+}
+
+String _$validateurHash() => r'f0bbea729f1db7268ee0f4852a56aa96e67c38eb';
