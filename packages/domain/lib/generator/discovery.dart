@@ -142,9 +142,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       final fillsStillNeeded = minFills - fillCount;
       final mustFill = fillsStillNeeded > 0 && fillsStillNeeded >= slotsLeft;
 
-      final baseWeights = mustFill
-          ? {fill: 1}
-          : patternWeightsForRow(gridRow);
+      final baseWeights = mustFill ? {fill: 1} : patternWeightsForRow(gridRow);
 
       final available = _availablePatterns(
         weights: baseWeights,

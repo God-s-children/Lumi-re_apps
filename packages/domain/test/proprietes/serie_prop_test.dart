@@ -18,30 +18,24 @@ void main() {
     ];
   });
 
-  Glados(any.intInRange(0, 200)).test(
-    'jamais de verset déjà vu ni hors budget',
-    (index) async {
-      final seenCount = index % 8;
-      final seen = budget.take(seenCount).toList();
-      final series = await gen.buildSeries(
-        discoveryRequest(
-          bookId: 'Demo',
-          index: index,
-          seenVerseIds: seen,
-        ),
-      );
-      if (series == null) {
-        expect(budget.length - seen.length, lessThan(seriesMinLength));
-        return;
-      }
-      final seenSet = seen.toSet();
-      final budgetSet = budget.toSet();
-      for (final q in series.questions) {
-        for (final id in q.supportVerseIds) {
-          expect(seenSet.contains(id), isFalse, reason: id);
-          expect(budgetSet.contains(id), isTrue, reason: id);
+  Glados(any.intInRange(0, 200))
+      .test('jamais de verset déjà vu ni hors budget', (index) async {
+        final seenCount = index % 8;
+        final seen = budget.take(seenCount).toList();
+        final series = await gen.buildSeries(
+          discoveryRequest(bookId: 'Demo', index: index, seenVerseIds: seen),
+        );
+        if (series == null) {
+          expect(budget.length - seen.length, lessThan(seriesMinLength));
+          return;
         }
-      }
-    },
-  );
+        final seenSet = seen.toSet();
+        final budgetSet = budget.toSet();
+        for (final q in series.questions) {
+          for (final id in q.supportVerseIds) {
+            expect(seenSet.contains(id), isFalse, reason: id);
+            expect(budgetSet.contains(id), isTrue, reason: id);
+          }
+        }
+      });
 }
