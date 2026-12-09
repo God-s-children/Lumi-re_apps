@@ -10,6 +10,18 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-052, tests golden du générateur
+
+**Fait (branche `cursor/lum-052-golden-4106`, sur LUM-051)**
+- 100 questions/patron dans `test/golden/*.json` ; `dart test -t golden`.
+- `tool/update_golden.dart` refuse si `generatorVersion` n’a pas changé.
+
+**Suite pour Elie224** : LUM-053 (perf, P1/J2) ou intégration ; relecture VF quand 036 est prêt.
+
+**Pour Djo145** : relecture de la chaîne générateur (#171→#182).
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-051, séries de révision
 
 **Fait (branche `cursor/lum-051-revision-4106`, sur LUM-050)**
