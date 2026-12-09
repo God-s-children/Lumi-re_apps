@@ -29,6 +29,23 @@ class DiagnosticDonnees extends ConsumerStatefulWidget {
 
 class _DiagnosticDonneesState extends ConsumerState<DiagnosticDonnees> {
   Future<int>? _taille;
+  Future<(String, String)>? _corpus;
+
+  /// La version du corpus et un verset lu dans la base : la preuve que le
+  /// corpus se charge (critère de LUM-008).
+  Future<(String, String)> _lireCorpus() async {
+    final donnees = await ref.read(coucheDonneesProvider.future);
+    final version = (await donnees.corpus.manifest()).corpusVersion;
+    final livre = await donnees.corpus.book('Mark');
+    final verset = await donnees.corpus.verse('Mark.4.39');
+    return (
+      version,
+      livre == null || verset == null
+          ? '?'
+          : '${livre.shortName} ${verset.chapter}:${verset.number} '
+                '« ${verset.text} »',
+    );
+  }
 
   Future<int> _mesurer(BuildContext context) async {
     // L'adresse est lue avant toute attente.
@@ -60,6 +77,7 @@ class _DiagnosticDonneesState extends ConsumerState<DiagnosticDonnees> {
     final donnees = ref.watch(coucheDonneesProvider).value;
     if (donnees == null) return const SizedBox.shrink();
     _taille ??= _mesurer(context);
+    _corpus ??= _lireCorpus();
     final persistant = switch (donnees.persistentStorage) {
       true => l10n.oui,
       false => l10n.non,
@@ -78,6 +96,12 @@ class _DiagnosticDonneesState extends ConsumerState<DiagnosticDonnees> {
             const SizedBox(height: 8),
             Text(l10n.diagnosticStockage(donnees.storage)),
             Text(l10n.diagnosticPersistant(persistant)),
+            FutureBuilder<(String, String)>(
+              future: _corpus,
+              builder: (context, c) => Text(
+                c.hasData ? l10n.diagnosticCorpus(c.data!.$1, c.data!.$2) : '…',
+              ),
+            ),
             FutureBuilder<int>(
               future: _taille,
               builder: (context, n) =>

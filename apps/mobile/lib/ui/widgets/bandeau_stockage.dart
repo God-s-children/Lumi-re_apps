@@ -27,6 +27,7 @@ class _BandeauStockageState extends ConsumerState<BandeauStockage> {
     }
     final l10n = AppLocalizations.of(context);
     return MaterialBanner(
+      margin: const EdgeInsets.only(bottom: 16),
       content: Text(l10n.bandeauStockage),
       actions: [
         TextButton(

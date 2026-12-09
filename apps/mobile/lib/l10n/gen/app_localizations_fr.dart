@@ -115,6 +115,11 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String diagnosticCorpus(String version, String verset) {
+    return 'Corpus $version : $verset';
+  }
+
+  @override
   String diagnosticJournal(int n) {
     return 'Journal : $n événement(s)';
   }

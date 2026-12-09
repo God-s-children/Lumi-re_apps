@@ -268,6 +268,12 @@ abstract class AppLocalizations {
   /// **'Stockage persistant : {etat}'**
   String diagnosticPersistant(String etat);
 
+  /// No description provided for @diagnosticCorpus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Corpus {version} : {verset}'**
+  String diagnosticCorpus(String version, String verset);
+
   /// No description provided for @diagnosticJournal.
   ///
   /// In fr, this message translates to:

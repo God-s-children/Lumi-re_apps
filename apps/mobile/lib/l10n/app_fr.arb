@@ -52,6 +52,13 @@
   "@diagnosticPersistant": {
     "placeholders": { "etat": { "type": "String", "example": "oui" } }
   },
+  "diagnosticCorpus": "Corpus {version} : {verset}",
+  "@diagnosticCorpus": {
+    "placeholders": {
+      "version": { "type": "String", "example": "mini-provisoire-1" },
+      "verset": { "type": "String", "example": "Marc 4:39 « S’étant réveillé… »" }
+    }
+  },
   "diagnosticJournal": "Journal : {n} événement(s)",
   "@diagnosticJournal": {
     "placeholders": { "n": { "type": "int", "example": "3" } }
