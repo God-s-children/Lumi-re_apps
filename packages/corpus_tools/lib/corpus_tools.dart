@@ -43,6 +43,15 @@ Commandes :
            propose une entité pour chaque mention de nom propre du livre
            (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/
            mentions.yaml et build/a_verifier_<Livre>.csv (LUM-031)
+  preannoter-locuteurs <Livre>
+           propose le locuteur de chaque parole (paroles de Jésus balisées
+           \\wj, verbes « dit », « répondit »… suivis de « : »), à partir de
+           mentions.yaml : écrit data/annotations/<Livre>/locuteurs.yaml et
+           build/a_verifier_locuteurs_<Livre>.csv (LUM-032)
+  preannoter-pericopes <Livre>
+           propose un découpage en péricopes (chapitres, titres de section,
+           transitions, paragraphes) : écrit data/annotations/<Livre>/
+           pericopes.yaml (LUM-032)
   build [--check]
            construit build/corpus.sqlite et build/manifest.json avec les
            livres de data/livres.yaml ; --check construit deux fois et
