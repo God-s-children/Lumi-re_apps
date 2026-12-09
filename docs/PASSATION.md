@@ -9,6 +9,22 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+<<<<<<< HEAD
+=======
+
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-042, graine / PRNG / empreinte
+
+**Fait (branche `cursor/lum-042-prng-4106`, sur LUM-041)**
+- `packages/domain/lib/generator/` : `Prng` (Mulberry32, 32 bits masqués), `seriesSeed` / `questionSeed` (GEN-02), `generatorVersion = '1'`.
+- Empreinte : déjà `questionFingerprint` (LUM-040 / D24) — non dupliquée.
+- Tests : `test/determinisme/prng_test.dart` (10 000 valeurs de référence, χ², VM+Chrome) ; `test/proprietes/prng_prop_test.dart` (glados).
+- CI : étape `dart test -p vm,chrome -t determinisme`.
+
+**Suite pour Elie224** : LUM-043 (TROU_CHOIX), puis LUM-045.
+
+---
+
+>>>>>>> 242dad7 (LUM-042 : PRNG Mulberry32 32 bits, graines et tests déterministes)
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-041, accès au corpus
 
 **Fait (branche `cursor/lum-041-acces-corpus-4106`, sur `lum-040-domaine`)**

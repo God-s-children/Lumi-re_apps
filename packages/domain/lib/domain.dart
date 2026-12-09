@@ -24,6 +24,8 @@ export 'text/normaliser.dart';
 export 'validator/distance.dart';
 export 'validator/lexicons.dart';
 export 'validator/typed_input.dart';
+export 'generator/generator.dart';
 
 /// Version du paquet `domain`.
+
 const String domainVersion = '0.0.1';
