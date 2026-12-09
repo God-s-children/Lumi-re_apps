@@ -86,6 +86,8 @@ Rencontrés lors de l'installation du poste d'Elie224 (4 décembre 2026) :
 | « JAVA_HOME is not set » ; `sdkmanager` échoue | Java n'est pas trouvé | Utiliser le JDK installé avec Android Studio (par exemple `C:\Program Files\Android\openjdk\jdk-21.x` ou `…\Android Studio\jbr`) : définir `JAVA_HOME`, puis `fvm flutter config --jdk-dir="<chemin>"`. |
 | Doctor : « Flutter requires Android SDK 36 and the Android BuildTools 28.0.3 » | Paquets Android manquants | `& "$env:LOCALAPPDATA\Android\sdk\cmdline-tools\latest\bin\sdkmanager.bat" "platforms;android-36" "build-tools;28.0.3" "platform-tools"`, puis `fvm flutter doctor --android-licenses`. |
 | `fvm` introuvable juste après l'installation | La fenêtre PowerShell garde l'ancien PATH | Ouvrir un nouveau PowerShell, ou recharger : `$env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")`. |
+| `dart run build_runner build` reste bloqué sans rien afficher (Git Bash) | La commande attend sur l'entrée standard | Ajouter `< /dev/null` à la fin de la commande. |
+| `sdkmanager` : « Package … not found » et « deprecated » | Les « command-line tools » récents remplacent `sdkmanager` par `android sdk` | `android.exe --sdk="$env:LOCALAPPDATA\Android\Sdk" sdk install platforms/android-36 build-tools/36.0.0 emulator` (noms avec `/` au lieu de `;`). Les licences n'ont plus besoin d'être acceptées à part. |
 
 Sans Chocolatey, FVM s'installe depuis l'archive `windows-x64` des [versions publiées](https://github.com/btwld/fvm/releases), décompressée dans `%USERPROFILE%\fvm`, dossier à ajouter au PATH.
 
