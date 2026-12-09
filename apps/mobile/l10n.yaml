@@ -1,0 +1,9 @@
+# Localisation (LUM-090, CLI-09) : français uniquement pour l'instant, mais
+# toutes les chaînes de l'interface passent par lib/l10n/app_fr.arb.
+arb-dir: lib/l10n
+template-arb-file: app_fr.arb
+output-dir: lib/l10n/gen
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false
+format: true

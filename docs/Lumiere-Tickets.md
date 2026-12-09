@@ -122,7 +122,7 @@ Charge estimée en J1 (S = 1 jour, M = 2,5, L = 5) : environ 60 jours pour Dev A
 **Conventions Git**
 - Branches nommées `lum-<numéro>-<mot-clé>`, par exemple `lum-043-trou-choix`.
 - Une pull request par ticket, avec « Closes #<numéro> » dans la description.
-- `main` est protégée : pull request obligatoire, intégration continue verte, une approbation.
+- `main` est protégée **par convention** (décision D23 : dépôt privé au plan gratuit, GitHub n'applique pas la règle) : pull request obligatoire, intégration continue verte, une approbation de l'autre développeur, jamais de push forcé.
 - Commits en français, à l'impératif : « Ajoute le patron TROU_CHOIX ».
 
 ---
@@ -1012,7 +1012,7 @@ Si un ticket se révèle plus gros que prévu (plus de 3 jours), on le **découp
    - `dart analyze` et `flutter analyze` ;
    - `dart test` dans `packages/*`, puis `flutter test` dans `apps/mobile` ;
    - mise en cache de pub.
-6. Protéger `main` : pull request obligatoire, intégration continue verte, une approbation.
+6. Protéger `main` : pull request obligatoire, intégration continue verte, une approbation. Sur un dépôt privé au plan gratuit, GitHub n'applique pas cette règle : elle devient une règle d'équipe (décision D23).
 7. Ajouter un modèle de pull request (`.github/pull_request_template.md`) avec la case « Tests des dépendances verts » et un modèle de ticket (`.github/ISSUE_TEMPLATE/ticket.md`) reprenant le plan de la section 0.
 
 **Choix technique : monorepo ou plusieurs dépôts**
@@ -1021,8 +1021,8 @@ Si un ticket se révèle plus gros que prévu (plus de 3 jours), on le **découp
 
 **Critères d'acceptation**
 - [ ] Une pull request de démonstration fait tourner l'intégration continue, qui passe au vert.
-- [ ] Une pull request contenant une faute de formatage est bloquée.
-- [ ] La protection de `main` est active.
+- [ ] Une pull request contenant une faute de formatage fait échouer l'intégration continue (test fait avec #129).
+- [ ] La règle d'équipe D23 (protection de `main` par convention) est écrite et acceptée par les deux développeurs.
 
 **Tests de validation**
 - Un test trivial `packages/domain/test/smoke_test.dart` passe.
@@ -1903,7 +1903,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 **Travail à faire** : mesurer le temps de génération sur l'appareil Android de référence et dans Chrome. Optimiser si nécessaire : index SQLite, cache des entités par livre.
 
 **Critères d'acceptation**
-- [ ] Moins de 50 ms par question et moins de 300 ms par série, sur l'appareil Android et le navigateur de référence.
+- [ ] Dans Chrome (navigateur de référence) : moins de 50 ms par question et moins de 300 ms par série. Sur le POCO X5 5G (appareil Android de référence, milieu de gamme) : seuils divisés par deux, soit moins de 25 ms et moins de 150 ms (Q6).
 
 **Tests de validation**
 - `apps/mobile/integration_test/perf_generateur_test.dart`, qui produit un rapport de temps.
@@ -2714,7 +2714,7 @@ Ce ticket se fait **à deux**, en début de J1 : c'est le contrat qui permet ens
 
 **Critères d'acceptation**
 - [ ] L'application Android pèse moins de 50 Mo une fois installée.
-- [ ] Elle démarre en moins de 3 secondes sur l'appareil d'entrée de gamme.
+- [ ] Elle démarre en moins de 3 secondes sur un appareil d'entrée de gamme, soit moins de 1,5 seconde sur le POCO X5 5G de référence (Q6).
 - [ ] Le premier chargement Web (corpus compris) est mesuré sur une connexion 4G simulée, et un objectif est consigné.
 
 **Tests de validation**
