@@ -74,6 +74,14 @@ const int sensitiveMinContext = 2;
 /// pilote (`GEN_GOLDEN_N`, GEN-11).
 const int generatorGoldenCount = 100;
 
+/// Durée maximale pour générer une question (`GEN-10`, LUM-053), en
+/// microsecondes (50 ms).
+const int maxQuestionGenerationMicros = 50 * 1000;
+
+/// Durée maximale pour construire une série (`GEN-10`, LUM-053), en
+/// microsecondes (300 ms).
+const int maxSeriesGenerationMicros = 300 * 1000;
+
 // ---------------------------------------------------------------------------
 // Validateur (section 10)
 // ---------------------------------------------------------------------------

@@ -18,6 +18,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-053, perf générateur
+
+**Fait (branche `cursor/lum-053-perf-4106`, sur LUM-052)**
+- Seuils GEN-10 dans `parametres` ; `measureSeriesGeneration` ; `dart test -t perf`.
+- `apps/mobile/integration_test/perf_generateur_test.dart` + `docs/qualite/performances.md` (VM ≈ 22 ms/série).
+
+**Suite pour Elie224** : bloqué sur Djo pour LUM-065 (063/071/083) et LUM-094 ; LUM-037 après 033–036.
+
+**Pour Djo145** : relecture chaîne générateur ; prioriser 071→073 et validateur/encouragements pour débloquer 065.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-052, tests golden du générateur
 
 **Fait (branche `cursor/lum-052-golden-4106`, sur LUM-051)**
