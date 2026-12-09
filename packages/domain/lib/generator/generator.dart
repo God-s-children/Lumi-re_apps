@@ -3,6 +3,7 @@
 /// L'empreinte d'une question reste [questionFingerprint] (LUM-040 / D24).
 library;
 
+export 'discovery.dart';
 export 'distractor_pool.dart';
 export 'edit_distance.dart';
 export 'generator_version.dart';

@@ -154,3 +154,72 @@ GridRowSettings gridRowSettings(int row) {
   }
   return gridRows[row - 1];
 }
+
+/// Longueur cible d'une série de découverte pour la ligne [row] (section 4.2).
+int seriesLengthForRow(int row) {
+  if (row < 1 || row > 10) {
+    throw RangeError.range(row, 1, 10, 'row');
+  }
+  const lengths = [10, 11, 12, 13, 14, 16, 17, 18, 19, 20];
+  return lengths[row - 1];
+}
+
+/// Poids des patrons d'une ligne (section 4.2), avant redistribution.
+Map<PatternId, int> patternWeightsForRow(int row) {
+  if (row < 1 || row > 10) {
+    throw RangeError.range(row, 1, 10, 'row');
+  }
+  return switch (row) {
+    1 => {
+      PatternId.fillBlankChoice: 50,
+      PatternId.who: 30,
+      PatternId.chapter: 20,
+    },
+    2 => {
+      PatternId.fillBlankChoice: 60,
+      PatternId.who: 20,
+      PatternId.chapter: 20,
+    },
+    3 => {
+      PatternId.fillBlankChoice: 30,
+      PatternId.chapter: 30,
+      PatternId.episode: 40,
+    },
+    4 => {
+      PatternId.order: 40,
+      PatternId.fillBlankTyped: 30,
+      PatternId.chapter: 30,
+    },
+    5 => {
+      PatternId.trueFalse: 40,
+      PatternId.fillBlankTyped: 30,
+      PatternId.who: 30,
+    },
+    6 => {
+      PatternId.fillBlankTyped: 40,
+      PatternId.who: 30,
+      PatternId.trueFalse: 30,
+    },
+    7 => {
+      PatternId.chapter: 30,
+      PatternId.episode: 30,
+      PatternId.trueFalse: 40,
+    },
+    8 => {
+      PatternId.fillBlankTyped: 50,
+      PatternId.order: 25,
+      PatternId.who: 25,
+    },
+    9 => {
+      PatternId.fillBlankTyped: 40,
+      PatternId.trueFalse: 30,
+      PatternId.chapter: 30,
+    },
+    10 => {for (final p in PatternId.values) p: 1},
+    _ => throw StateError('ligne $row'),
+  };
+}
+
+/// Patron « à compléter » garanti pour la ligne (section 4.2).
+PatternId fillPatternForRow(int row) =>
+    row <= 3 ? PatternId.fillBlankChoice : PatternId.fillBlankTyped;

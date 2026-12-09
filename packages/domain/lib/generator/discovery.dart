@@ -1,0 +1,581 @@
+/// Séries de découverte (LUM-050, GEN-04 à GEN-08).
+library;
+
+import '../config/parametres.dart';
+import '../model/corpus.dart';
+import '../model/question.dart';
+import '../model/series.dart';
+import '../model/tier_b.dart';
+import '../ports/corpus_repository.dart';
+import '../ports/series_generator.dart';
+import 'distractor_pool.dart';
+import 'generator_version.dart';
+import 'grid.dart';
+import 'patterns/patterns.dart';
+import 'prng.dart';
+import 'seed.dart';
+
+/// Vrai générateur de séries de découverte.
+class DiscoverySeriesGenerator implements SeriesGenerator {
+  DiscoverySeriesGenerator(this.corpus);
+
+  final CorpusRepository corpus;
+
+  @override
+  String get version => generatorVersion;
+
+  @override
+  Future<Series?> buildSeries(SeriesRequest request) async {
+    if (request.kind != SeriesKind.discovery) return null;
+
+    final book = await corpus.book(request.bookId);
+    if (book == null) return null;
+
+    final allocations = await corpus.levelAllocations(request.bookId);
+    LevelAllocation? allocation;
+    for (final a in allocations) {
+      if (a.level == request.level) {
+        allocation = a;
+        break;
+      }
+    }
+    if (allocation == null || allocation.verseCount == 0) return null;
+    final gridRow = allocation.gridRow;
+
+    final levelAnns = await corpus.levelAnnotations(
+      request.bookId,
+      request.level,
+    );
+    final seen = request.seenVerseIds.toSet();
+    final candidateIds = [
+      for (final a in levelAnns)
+        if (!seen.contains(a.verseId)) a.verseId,
+    ];
+
+    final minLen = book.levelCount <= 1
+        ? seriesMinLengthSingleLevel
+        : seriesMinLength;
+    // NiveauEpuise (GEN-04).
+    if (candidateIds.length < minLen) return null;
+
+    final targetLen = seriesLengthForRow(gridRow);
+    final length = candidateIds.length < targetLen
+        ? candidateIds.length
+        : targetLen;
+    if (length < minLen) return null;
+
+    final seed = seriesSeed(
+      profileId: request.profileId,
+      bookId: request.bookId,
+      level: request.level,
+      kind: request.kind,
+      index: request.index,
+    );
+    final shuffledIds = Prng(seed).shuffle(candidateIds);
+
+    final manifest = await corpus.manifest();
+    final corpusVersion = manifest.corpusVersion;
+    final bookCandidates = await buildDistractorPool(corpus, request.bookId);
+    final pericopes = await corpus.pericopes(request.bookId);
+    final entities = {
+      for (final e in await corpus.entities(request.bookId)) e.id: e,
+    };
+    final speakers = await corpus.speakers(request.bookId);
+    final mentions = await corpus.mentions(request.bookId);
+    final events = await corpus.storyEvents(request.bookId);
+
+    final allVerses = <Verse>[];
+    for (final ch in await corpus.chapters(request.bookId)) {
+      allVerses.addAll(await corpus.chapterVerses(request.bookId, ch.number));
+    }
+    final ordinalOf = {
+      for (var i = 0; i < allVerses.length; i++) allVerses[i].id: i,
+    };
+    final verseById = {for (final v in allVerses) v.id: v};
+    final annotations = {for (final a in levelAnns) a.verseId: a};
+
+    final whoOccs = <WhoEntityOccurrence>[
+      for (final s in speakers)
+        if (entities[s.entityId] != null && ordinalOf.containsKey(s.verseId))
+          WhoEntityOccurrence(
+            entity: entities[s.entityId]!,
+            verseId: s.verseId,
+            chapter: verseById[s.verseId]!.chapter,
+            ordinal: ordinalOf[s.verseId]!,
+          ),
+      for (final m in mentions)
+        if (entities[m.entityId] != null && ordinalOf.containsKey(m.verseId))
+          WhoEntityOccurrence(
+            entity: entities[m.entityId]!,
+            verseId: m.verseId,
+            chapter: verseById[m.verseId]!.chapter,
+            ordinal: ordinalOf[m.verseId]!,
+          ),
+    ];
+
+    final ctx = _GenCtx(
+      book: book,
+      gridRow: gridRow,
+      corpusVersion: corpusVersion,
+      verseById: verseById,
+      annotations: annotations,
+      allVerses: allVerses,
+      ordinalOf: ordinalOf,
+      bookCandidates: bookCandidates,
+      pericopes: pericopes,
+      whoOccs: whoOccs,
+      speakers: speakers,
+      mentions: mentions,
+      entities: entities,
+      events: events,
+    );
+
+    final remaining = shuffledIds.toSet();
+    final questions = <Question>[];
+    final fill = fillPatternForRow(gridRow);
+    var fillCount = 0;
+    const minFills = 2;
+
+    for (var i = 0; i < length; i++) {
+      final qSeed = questionSeed(seed, i);
+      final slotsLeft = length - i;
+      final fillsStillNeeded = minFills - fillCount;
+      final mustFill = fillsStillNeeded > 0 && fillsStillNeeded >= slotsLeft;
+
+      final baseWeights = mustFill
+          ? {fill: 1}
+          : patternWeightsForRow(gridRow);
+
+      final available = _availablePatterns(
+        weights: baseWeights,
+        remaining: remaining.toList(),
+        ctx: ctx,
+      );
+      if (available.isEmpty) break;
+
+      final preferred = _pickWeighted(Prng(qSeed), available);
+      final tryOrder = [
+        preferred,
+        for (final p in available.keys)
+          if (p != preferred) p,
+      ];
+
+      Question? q;
+      for (final pattern in tryOrder) {
+        q = _tryGenerate(
+          pattern: pattern,
+          remaining: remaining,
+          qSeed: qSeed,
+          ctx: ctx,
+        );
+        if (q != null) break;
+      }
+      if (q == null) break;
+
+      for (final id in q.supportVerseIds) {
+        remaining.remove(id);
+      }
+      if (q.patternId.hasBlanks) fillCount++;
+      questions.add(q);
+    }
+
+    if (questions.length < minLen) return null;
+    if (fillCount < minFills) return null;
+
+    return Series(
+      id: request.seriesId,
+      bookId: request.bookId,
+      level: request.level,
+      kind: SeriesKind.discovery,
+      index: request.index,
+      seed: seed,
+      questions: questions,
+    );
+  }
+}
+
+class _GenCtx {
+  _GenCtx({
+    required this.book,
+    required this.gridRow,
+    required this.corpusVersion,
+    required this.verseById,
+    required this.annotations,
+    required this.allVerses,
+    required this.ordinalOf,
+    required this.bookCandidates,
+    required this.pericopes,
+    required this.whoOccs,
+    required this.speakers,
+    required this.mentions,
+    required this.entities,
+    required this.events,
+  });
+
+  final Book book;
+  final int gridRow;
+  final String corpusVersion;
+  final Map<String, Verse> verseById;
+  final Map<String, VerseAnnotation> annotations;
+  final List<Verse> allVerses;
+  final Map<String, int> ordinalOf;
+  final List<DistractorCandidate> bookCandidates;
+  final List<Pericope> pericopes;
+  final List<WhoEntityOccurrence> whoOccs;
+  final List<SpeakerAnnotation> speakers;
+  final List<Mention> mentions;
+  final Map<String, Entity> entities;
+  final List<StoryEvent> events;
+}
+
+Map<PatternId, int> _availablePatterns({
+  required Map<PatternId, int> weights,
+  required List<String> remaining,
+  required _GenCtx ctx,
+}) {
+  final out = <PatternId, int>{};
+  for (final e in weights.entries) {
+    if (e.value <= 0) continue;
+    if (_patternPossible(e.key, remaining: remaining, ctx: ctx)) {
+      out[e.key] = e.value;
+    }
+  }
+  return out;
+}
+
+bool _patternPossible(
+  PatternId pattern, {
+  required List<String> remaining,
+  required _GenCtx ctx,
+}) {
+  final book = ctx.book;
+  final annotations = ctx.annotations;
+  switch (pattern) {
+    case PatternId.fillBlankChoice:
+    case PatternId.fillBlankTyped:
+      final minWords = gridRowSettings(ctx.gridRow).minBlanks;
+      return remaining.any(
+        (id) => (annotations[id]?.maskableWords.length ?? 0) >= minWords,
+      );
+    case PatternId.chapter:
+      return book.chapterCount > 1 && remaining.isNotEmpty;
+    case PatternId.episode:
+      if (ctx.pericopes.isEmpty || !book.hasTierB) return false;
+      return remaining.any(
+        (id) => ctx.pericopes.any((p) => _inPericope(id, p)),
+      );
+    case PatternId.who:
+      if (!book.hasTierB) return false;
+      final spoken = {for (final s in ctx.speakers) s.verseId};
+      final mentioned = {for (final m in ctx.mentions) m.verseId};
+      return remaining.any(
+        (id) => spoken.contains(id) || mentioned.contains(id),
+      );
+    case PatternId.trueFalse:
+      if (!book.hasTierB) return false;
+      final spoken = {for (final s in ctx.speakers) s.verseId};
+      final mentioned = {for (final m in ctx.mentions) m.verseId};
+      return remaining.any(
+        (id) =>
+            !(annotations[id]?.sensitiveOutOfContext ?? true) &&
+            (spoken.contains(id) || mentioned.contains(id)),
+      );
+    case PatternId.order:
+      if (!book.hasTierB) return false;
+      final need = _orderNeed(ctx.gridRow);
+      final rem = remaining.toSet();
+      final bySeq = <String, int>{};
+      for (final e in ctx.events) {
+        if (!rem.contains(e.keyVerseId)) continue;
+        bySeq[e.sequence] = (bySeq[e.sequence] ?? 0) + 1;
+      }
+      return bySeq.values.any((n) => n >= need);
+  }
+}
+
+int _orderNeed(int gridRow) {
+  final proximity = gridRowSettings(gridRow).proximity;
+  return switch (proximity) {
+    DistractorProximity.distant || DistractorProximity.medium => 3,
+    DistractorProximity.close || DistractorProximity.neighbor => 4,
+    DistractorProximity.veryClose => 5,
+  };
+}
+
+PatternId _pickWeighted(Prng rng, Map<PatternId, int> weights) {
+  final entries = weights.entries.toList();
+  final i = rng.weightedIndex([for (final e in entries) e.value]);
+  return entries[i].key;
+}
+
+List<String> _versePoolFor({
+  required PatternId pattern,
+  required List<String> remaining,
+  required _GenCtx ctx,
+}) {
+  final annotations = ctx.annotations;
+  switch (pattern) {
+    case PatternId.fillBlankChoice:
+    case PatternId.fillBlankTyped:
+      final minWords = gridRowSettings(ctx.gridRow).minBlanks;
+      return [
+        for (final id in remaining)
+          if ((annotations[id]?.maskableWords.length ?? 0) >= minWords) id,
+      ];
+    case PatternId.episode:
+      return [
+        for (final id in remaining)
+          if (ctx.pericopes.any((p) => _inPericope(id, p))) id,
+      ];
+    case PatternId.who:
+      final spoken = {for (final s in ctx.speakers) s.verseId};
+      final mentioned = {for (final m in ctx.mentions) m.verseId};
+      return [
+        for (final id in remaining)
+          if (spoken.contains(id) || mentioned.contains(id)) id,
+      ];
+    case PatternId.trueFalse:
+      final spoken = {for (final s in ctx.speakers) s.verseId};
+      final mentioned = {for (final m in ctx.mentions) m.verseId};
+      return [
+        for (final id in remaining)
+          if (!(annotations[id]?.sensitiveOutOfContext ?? true) &&
+              (spoken.contains(id) || mentioned.contains(id)))
+            id,
+      ];
+    case PatternId.chapter:
+    case PatternId.order:
+      return List<String>.of(remaining);
+  }
+}
+
+Question? _tryGenerate({
+  required PatternId pattern,
+  required Set<String> remaining,
+  required int qSeed,
+  required _GenCtx ctx,
+}) {
+  final rng = Prng(qSeed ^ 0xA5A5A5A5);
+
+  if (pattern == PatternId.order) {
+    return generateOrder(
+      bookEvents: ctx.events,
+      hasTierB: ctx.book.hasTierB,
+      gridRow: ctx.gridRow,
+      seed: qSeed,
+      corpusVersion: ctx.corpusVersion,
+      allowedKeyVerseIds: remaining,
+    );
+  }
+
+  final pool = _versePoolFor(
+    pattern: pattern,
+    remaining: remaining.toList(),
+    ctx: ctx,
+  );
+  if (pool.isEmpty) return null;
+
+  final order = rng.shuffle(pool);
+  for (final id in order) {
+    final verse = ctx.verseById[id];
+    final ann = ctx.annotations[id];
+    if (verse == null || ann == null) continue;
+    final context = _contextIds(
+      verse: verse,
+      allVerses: ctx.allVerses,
+      ordinalOf: ctx.ordinalOf,
+      gridRow: ctx.gridRow,
+      sensitive: ann.sensitiveOutOfContext,
+    );
+    final q = _generateOne(
+      pattern: pattern,
+      verse: verse,
+      annotation: ann,
+      seed: qSeed,
+      contextVerseIds: context,
+      ctx: ctx,
+    );
+    if (q != null) return q;
+  }
+  return null;
+}
+
+List<String> _contextIds({
+  required Verse verse,
+  required List<Verse> allVerses,
+  required Map<String, int> ordinalOf,
+  required int gridRow,
+  required bool sensitive,
+}) {
+  final settings = gridRowSettings(gridRow);
+  var radius = settings.contextRadius;
+  if (sensitive && radius < sensitiveMinContext) {
+    radius = sensitiveMinContext;
+  }
+  if (radius <= 0) return const [];
+  final i = ordinalOf[verse.id];
+  if (i == null) return const [];
+  final out = <String>[];
+  for (var d = 1; d <= radius; d++) {
+    if (i - d >= 0) out.add(allVerses[i - d].id);
+    if (i + d < allVerses.length) out.add(allVerses[i + d].id);
+  }
+  out.sort((a, b) => ordinalOf[a]!.compareTo(ordinalOf[b]!));
+  return out;
+}
+
+Question? _generateOne({
+  required PatternId pattern,
+  required Verse verse,
+  required VerseAnnotation annotation,
+  required int seed,
+  required List<String> contextVerseIds,
+  required _GenCtx ctx,
+}) {
+  final book = ctx.book;
+  final gridRow = ctx.gridRow;
+  final corpusVersion = ctx.corpusVersion;
+  switch (pattern) {
+    case PatternId.fillBlankChoice:
+      return generateFillBlankChoice(
+        verse: verse,
+        annotation: annotation,
+        book: book,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+        bookCandidates: ctx.bookCandidates,
+        contextVerseIds: contextVerseIds,
+        pericopes: ctx.pericopes,
+      );
+    case PatternId.fillBlankTyped:
+      return generateFillBlankTyped(
+        verse: verse,
+        annotation: annotation,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+        contextVerseIds: contextVerseIds,
+      );
+    case PatternId.chapter:
+      return generateChapter(
+        verse: verse,
+        book: book,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+        contextVerseIds: contextVerseIds,
+      );
+    case PatternId.episode:
+      return generateEpisode(
+        verse: verse,
+        bookPericopes: ctx.pericopes,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+        contextVerseIds: contextVerseIds,
+      );
+    case PatternId.who:
+      for (final speech in ctx.speakers) {
+        if (speech.verseId != verse.id) continue;
+        final entity = ctx.entities[speech.entityId];
+        if (entity == null) continue;
+        final q = generateWho(
+          verse: verse,
+          kind: WhoKind.speaker,
+          correct: entity,
+          bookOccurrences: ctx.whoOccs,
+          gridRow: gridRow,
+          seed: seed,
+          corpusVersion: corpusVersion,
+          contextVerseIds: contextVerseIds,
+          pericopes: ctx.pericopes,
+          start: speech.start,
+          end: speech.end,
+        );
+        if (q != null) return q;
+      }
+      for (final mention in ctx.mentions) {
+        if (mention.verseId != verse.id) continue;
+        final entity = ctx.entities[mention.entityId];
+        if (entity == null) continue;
+        final q = generateWho(
+          verse: verse,
+          kind: WhoKind.mention,
+          correct: entity,
+          bookOccurrences: ctx.whoOccs,
+          gridRow: gridRow,
+          seed: seed,
+          corpusVersion: corpusVersion,
+          contextVerseIds: contextVerseIds,
+          pericopes: ctx.pericopes,
+          start: mention.start,
+          end: mention.end,
+        );
+        if (q != null) return q;
+      }
+      return null;
+    case PatternId.trueFalse:
+      for (final speech in ctx.speakers) {
+        if (speech.verseId != verse.id) continue;
+        final entity = ctx.entities[speech.entityId];
+        if (entity == null) continue;
+        final q = generateTrueFalse(
+          verse: verse,
+          sensitiveOutOfContext: annotation.sensitiveOutOfContext,
+          subject: TrueFalseSubject.speaker,
+          correct: entity,
+          bookOccurrences: ctx.whoOccs,
+          gridRow: gridRow,
+          seed: seed,
+          corpusVersion: corpusVersion,
+          contextVerseIds: contextVerseIds,
+          pericopes: ctx.pericopes,
+          sameRoleEntityIds: {
+            for (final s in ctx.speakers)
+              if (s.entityId != speech.entityId) s.entityId,
+          },
+        );
+        if (q != null) return q;
+      }
+      for (final mention in ctx.mentions) {
+        if (mention.verseId != verse.id) continue;
+        final entity = ctx.entities[mention.entityId];
+        if (entity == null) continue;
+        final q = generateTrueFalse(
+          verse: verse,
+          sensitiveOutOfContext: annotation.sensitiveOutOfContext,
+          subject: TrueFalseSubject.mention,
+          correct: entity,
+          bookOccurrences: ctx.whoOccs,
+          gridRow: gridRow,
+          seed: seed,
+          corpusVersion: corpusVersion,
+          contextVerseIds: contextVerseIds,
+          pericopes: ctx.pericopes,
+        );
+        if (q != null) return q;
+      }
+      return null;
+    case PatternId.order:
+      return null;
+  }
+}
+
+bool _inPericope(String verseId, Pericope p) {
+  final v = _parseRef(verseId);
+  final a = _parseRef(p.firstVerseId);
+  final b = _parseRef(p.lastVerseId);
+  if (v == null || a == null || b == null || v.$1 != a.$1) return false;
+  final key = v.$2 * 1000 + v.$3;
+  return key >= a.$2 * 1000 + a.$3 && key <= b.$2 * 1000 + b.$3;
+}
+
+(String, int, int)? _parseRef(String id) {
+  final parts = id.split('.');
+  if (parts.length != 3) return null;
+  final c = int.tryParse(parts[1]);
+  final n = int.tryParse(parts[2]);
+  if (c == null || n == null) return null;
+  return (parts[0], c, n);
+}
