@@ -5,5 +5,7 @@
 /// sans interface, sur la VM Dart comme dans le navigateur.
 library;
 
+export 'text/normaliser.dart';
+
 /// Version du paquet `domain`.
 const String domainVersion = '0.0.1';

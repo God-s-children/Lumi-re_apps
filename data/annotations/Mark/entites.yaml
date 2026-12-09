@@ -1,0 +1,505 @@
+# Entités de Marc (LUM-031).
+#
+# « formes » liste les formes du lexique qui peuvent désigner l'entité : le
+# pré-annotateur s'en sert pour trouver les candidates de chaque mention. Les
+# homonymes (Jean, Jacques, Simon, Marie, Joses, Philippe, Seigneur…) sont
+# départagés par les règles de data/regles/regles_preannotation.yaml.
+
+- id: PERS:jesus
+  type: personne
+  nom_affiche: "Jésus"
+  formes: ["Jésus", "Christ", "Jésus-Christ", "Fils", "Saint", "Seigneur"]
+  homonymes: []
+  description: "Jésus de Nazareth, le Christ."
+- id: PERS:dieu
+  type: personne
+  nom_affiche: "Dieu"
+  formes: ["Dieu", "Père", "Très-Haut", "Seigneur"]
+  homonymes: []
+  description: "Dieu le Père."
+- id: PERS:saint-esprit
+  type: personne
+  nom_affiche: "le Saint-Esprit"
+  formes: ["Saint-Esprit", "Esprit-Saint", "Esprit"]
+  homonymes: []
+  description: "L’Esprit de Dieu."
+- id: PERS:jean-baptiste
+  type: personne
+  nom_affiche: "Jean-Baptiste"
+  formes: ["Jean", "Jean-Baptiste"]
+  homonymes: [PERS:jean-apotre]
+  description: "Jean, qui baptisait dans le Jourdain."
+- id: PERS:jean-apotre
+  type: personne
+  nom_affiche: "Jean, fils de Zébédée"
+  formes: ["Jean"]
+  homonymes: [PERS:jean-baptiste]
+  description: "L’apôtre Jean, frère de Jacques."
+- id: PERS:simon-pierre
+  type: personne
+  nom_affiche: "Simon Pierre"
+  formes: ["Simon", "Pierre"]
+  homonymes: [PERS:simon-le-cananite, PERS:simon-frere-de-jesus, PERS:simon-le-lepreux, PERS:simon-de-cyrene]
+  description: "L’apôtre Simon, surnommé Pierre."
+- id: PERS:simon-le-cananite
+  type: personne
+  nom_affiche: "Simon le Cananite"
+  formes: ["Simon", "Cananite"]
+  homonymes: [PERS:simon-pierre, PERS:simon-frere-de-jesus, PERS:simon-le-lepreux, PERS:simon-de-cyrene]
+  description: "L’un des douze apôtres (Marc 3:18)."
+- id: PERS:simon-frere-de-jesus
+  type: personne
+  nom_affiche: "Simon, frère de Jésus"
+  formes: ["Simon"]
+  homonymes: [PERS:simon-pierre, PERS:simon-le-cananite, PERS:simon-le-lepreux, PERS:simon-de-cyrene]
+  description: "Cité en Marc 6:3."
+- id: PERS:simon-le-lepreux
+  type: personne
+  nom_affiche: "Simon le lépreux"
+  formes: ["Simon"]
+  homonymes: [PERS:simon-pierre, PERS:simon-le-cananite, PERS:simon-frere-de-jesus, PERS:simon-de-cyrene]
+  description: "Hôte de Jésus à Béthanie (Marc 14:3)."
+- id: PERS:simon-de-cyrene
+  type: personne
+  nom_affiche: "Simon de Cyrène"
+  formes: ["Simon"]
+  homonymes: [PERS:simon-pierre, PERS:simon-le-cananite, PERS:simon-frere-de-jesus, PERS:simon-le-lepreux]
+  description: "Il porte la croix de Jésus (Marc 15:21)."
+- id: PERS:jacques-fils-de-zebedee
+  type: personne
+  nom_affiche: "Jacques, fils de Zébédée"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-dalphee, PERS:jacques-frere-de-jesus, PERS:jacques-le-mineur]
+  description: "L’apôtre Jacques, frère de Jean."
+- id: PERS:jacques-fils-dalphee
+  type: personne
+  nom_affiche: "Jacques, fils d’Alphée"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-de-zebedee, PERS:jacques-frere-de-jesus, PERS:jacques-le-mineur]
+  description: "L’un des douze apôtres (Marc 3:18)."
+- id: PERS:jacques-frere-de-jesus
+  type: personne
+  nom_affiche: "Jacques, frère de Jésus"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-de-zebedee, PERS:jacques-fils-dalphee, PERS:jacques-le-mineur]
+  description: "Cité en Marc 6:3."
+- id: PERS:jacques-le-mineur
+  type: personne
+  nom_affiche: "Jacques le mineur"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-de-zebedee, PERS:jacques-fils-dalphee, PERS:jacques-frere-de-jesus]
+  description: "Fils de Marie, témoin de la crucifixion (Marc 15:40)."
+- id: PERS:marie-mere-de-jesus
+  type: personne
+  nom_affiche: "Marie, mère de Jésus"
+  formes: ["Marie"]
+  homonymes: [PERS:marie-de-magdala, PERS:marie-mere-de-jacques]
+  description: "Citée en Marc 6:3."
+- id: PERS:marie-de-magdala
+  type: personne
+  nom_affiche: "Marie de Magdala"
+  formes: ["Marie"]
+  homonymes: [PERS:marie-mere-de-jesus, PERS:marie-mere-de-jacques]
+  description: "Témoin de la crucifixion et de la résurrection."
+- id: PERS:marie-mere-de-jacques
+  type: personne
+  nom_affiche: "Marie, mère de Jacques et de Joses"
+  formes: ["Marie"]
+  homonymes: [PERS:marie-mere-de-jesus, PERS:marie-de-magdala]
+  description: "Témoin de la crucifixion (Marc 15:40)."
+- id: PERS:joses-frere-de-jesus
+  type: personne
+  nom_affiche: "Joses, frère de Jésus"
+  formes: ["Joses"]
+  homonymes: [PERS:joses-fils-de-marie]
+  description: "Cité en Marc 6:3."
+- id: PERS:joses-fils-de-marie
+  type: personne
+  nom_affiche: "Joses, fils de Marie"
+  formes: ["Joses"]
+  homonymes: [PERS:joses-frere-de-jesus]
+  description: "Frère de Jacques le mineur (Marc 15:40)."
+- id: PERS:philippe-apotre
+  type: personne
+  nom_affiche: "Philippe"
+  formes: ["Philippe"]
+  homonymes: [PERS:philippe-frere-dherode, PERS:philippe-le-tetrarque]
+  description: "L’un des douze apôtres."
+- id: PERS:philippe-frere-dherode
+  type: personne
+  nom_affiche: "Philippe, frère d’Hérode"
+  formes: ["Philippe"]
+  homonymes: [PERS:philippe-apotre, PERS:philippe-le-tetrarque]
+  description: "Premier mari d’Hérodias (Marc 6:17)."
+- id: PERS:philippe-le-tetrarque
+  type: personne
+  nom_affiche: "Philippe le tétrarque"
+  formes: ["Philippe"]
+  homonymes: [PERS:philippe-apotre, PERS:philippe-frere-dherode]
+  description: "Il a donné son nom à Césarée de Philippe."
+- id: PERS:judas-iscariot
+  type: personne
+  nom_affiche: "Judas Iscariot"
+  formes: ["Judas", "Iscariot"]
+  homonymes: []
+  description: "L’apôtre qui livra Jésus."
+- id: PERS:andre
+  type: personne
+  nom_affiche: "André"
+  formes: ["André"]
+  homonymes: []
+  description: "Apôtre, frère de Simon Pierre."
+- id: PERS:barthelemy
+  type: personne
+  nom_affiche: "Barthélemy"
+  formes: ["Barthélemy"]
+  homonymes: []
+  description: "L’un des douze apôtres."
+- id: PERS:matthieu
+  type: personne
+  nom_affiche: "Matthieu"
+  formes: ["Matthieu"]
+  homonymes: []
+  description: "L’un des douze apôtres."
+- id: PERS:thomas
+  type: personne
+  nom_affiche: "Thomas"
+  formes: ["Thomas"]
+  homonymes: []
+  description: "L’un des douze apôtres."
+- id: PERS:thaddee
+  type: personne
+  nom_affiche: "Thaddée"
+  formes: ["Thaddée"]
+  homonymes: []
+  description: "L’un des douze apôtres."
+- id: PERS:zebedee
+  type: personne
+  nom_affiche: "Zébédée"
+  formes: ["Zébédée"]
+  homonymes: []
+  description: "Père de Jacques et de Jean."
+- id: PERS:alphee
+  type: personne
+  nom_affiche: "Alphée"
+  formes: ["Alphée"]
+  homonymes: []
+  description: "Père de Lévi (Marc 2:14) et de Jacques (Marc 3:18)."
+- id: PERS:levi
+  type: personne
+  nom_affiche: "Lévi"
+  formes: ["Lévi"]
+  homonymes: []
+  description: "Collecteur d’impôts, fils d’Alphée."
+- id: PERS:jude
+  type: personne
+  nom_affiche: "Jude"
+  formes: ["Jude"]
+  homonymes: []
+  description: "Frère de Jésus (Marc 6:3)."
+- id: PERS:herode-antipas
+  type: personne
+  nom_affiche: "Hérode Antipas"
+  formes: ["Hérode"]
+  homonymes: []
+  description: "Tétrarque de Galilée."
+- id: PERS:herodias
+  type: personne
+  nom_affiche: "Hérodias"
+  formes: ["Hérodias"]
+  homonymes: []
+  description: "Femme d’Hérode Antipas."
+- id: PERS:salome
+  type: personne
+  nom_affiche: "Salomé"
+  formes: ["Salomé"]
+  homonymes: []
+  description: "Témoin de la crucifixion."
+- id: PERS:pilate
+  type: personne
+  nom_affiche: "Pilate"
+  formes: ["Pilate"]
+  homonymes: []
+  description: "Gouverneur romain de Judée."
+- id: PERS:cesar
+  type: personne
+  nom_affiche: "César"
+  formes: ["César"]
+  homonymes: []
+  description: "L’empereur romain."
+- id: PERS:barabbas
+  type: personne
+  nom_affiche: "Barabbas"
+  formes: ["Barabbas"]
+  homonymes: []
+  description: "Prisonnier relâché à la place de Jésus."
+- id: PERS:jairus
+  type: personne
+  nom_affiche: "Jaïrus"
+  formes: ["Jaïrus"]
+  homonymes: []
+  description: "Chef de synagogue."
+- id: PERS:bartimee
+  type: personne
+  nom_affiche: "Bartimée"
+  formes: ["Bartimée"]
+  homonymes: []
+  description: "Aveugle de Jéricho."
+- id: PERS:timee
+  type: personne
+  nom_affiche: "Timée"
+  formes: ["Timée"]
+  homonymes: []
+  description: "Père de Bartimée."
+- id: PERS:alexandre
+  type: personne
+  nom_affiche: "Alexandre"
+  formes: ["Alexandre"]
+  homonymes: []
+  description: "Fils de Simon de Cyrène."
+- id: PERS:rufus
+  type: personne
+  nom_affiche: "Rufus"
+  formes: ["Rufus"]
+  homonymes: []
+  description: "Fils de Simon de Cyrène."
+- id: PERS:moise
+  type: personne
+  nom_affiche: "Moïse"
+  formes: ["Moïse"]
+  homonymes: []
+  description: "Le législateur d’Israël."
+- id: PERS:elie
+  type: personne
+  nom_affiche: "Élie"
+  formes: ["Élie"]
+  homonymes: []
+  description: "Le prophète Élie."
+- id: PERS:esaie
+  type: personne
+  nom_affiche: "Ésaïe"
+  formes: ["Ésaïe"]
+  homonymes: []
+  description: "Le prophète Ésaïe."
+- id: PERS:david
+  type: personne
+  nom_affiche: "David"
+  formes: ["David"]
+  homonymes: []
+  description: "Le roi David."
+- id: PERS:abraham
+  type: personne
+  nom_affiche: "Abraham"
+  formes: ["Abraham"]
+  homonymes: []
+  description: "Le patriarche."
+- id: PERS:isaac
+  type: personne
+  nom_affiche: "Isaac"
+  formes: ["Isaac"]
+  homonymes: []
+  description: "Le patriarche, fils d’Abraham."
+- id: PERS:jacob
+  type: personne
+  nom_affiche: "Jacob"
+  formes: ["Jacob"]
+  homonymes: []
+  description: "Le patriarche, fils d’Isaac."
+- id: PERS:abiathar
+  type: personne
+  nom_affiche: "Abiathar"
+  formes: ["Abiathar"]
+  homonymes: []
+  description: "Souverain sacrificateur au temps de David."
+- id: PERS:joseph-darimathee
+  type: personne
+  nom_affiche: "Joseph d’Arimathée"
+  formes: ["Joseph"]
+  homonymes: []
+  description: "Il ensevelit Jésus."
+- id: LIEU:galilee
+  type: lieu
+  nom_affiche: "la Galilée"
+  formes: ["Galilée"]
+  homonymes: []
+  description: "Région du nord."
+- id: LIEU:jerusalem
+  type: lieu
+  nom_affiche: "Jérusalem"
+  formes: ["Jérusalem"]
+  homonymes: []
+  description: "Ville sainte, en Judée."
+- id: LIEU:judee
+  type: lieu
+  nom_affiche: "la Judée"
+  formes: ["Judée"]
+  homonymes: []
+  description: "Région du sud."
+- id: LIEU:nazareth
+  type: lieu
+  nom_affiche: "Nazareth"
+  formes: ["Nazareth"]
+  homonymes: []
+  description: "Ville de Galilée."
+- id: LIEU:jourdain
+  type: lieu
+  nom_affiche: "le Jourdain"
+  formes: ["Jourdain"]
+  homonymes: []
+  description: "Fleuve."
+- id: LIEU:bethanie
+  type: lieu
+  nom_affiche: "Béthanie"
+  formes: ["Béthanie"]
+  homonymes: []
+  description: "Village près de Jérusalem."
+- id: LIEU:magdala
+  type: lieu
+  nom_affiche: "Magdala"
+  formes: ["Magdala"]
+  homonymes: []
+  description: "Ville au bord du lac de Galilée."
+- id: LIEU:capernaum
+  type: lieu
+  nom_affiche: "Capernaüm"
+  formes: ["Capernaüm"]
+  homonymes: []
+  description: "Ville au bord du lac de Galilée."
+- id: LIEU:tyr
+  type: lieu
+  nom_affiche: "Tyr"
+  formes: ["Tyr"]
+  homonymes: []
+  description: "Ville de Phénicie."
+- id: LIEU:sidon
+  type: lieu
+  nom_affiche: "Sidon"
+  formes: ["Sidon"]
+  homonymes: []
+  description: "Ville de Phénicie."
+- id: LIEU:decapole
+  type: lieu
+  nom_affiche: "la Décapole"
+  formes: ["Décapole"]
+  homonymes: []
+  description: "Région des dix villes."
+- id: LIEU:bethsaida
+  type: lieu
+  nom_affiche: "Bethsaïda"
+  formes: ["Bethsaïda"]
+  homonymes: []
+  description: "Ville au bord du lac de Galilée."
+- id: LIEU:idumee
+  type: lieu
+  nom_affiche: "l’Idumée"
+  formes: ["Idumée"]
+  homonymes: []
+  description: "Région au sud de la Judée."
+- id: LIEU:genesareth
+  type: lieu
+  nom_affiche: "Génésareth"
+  formes: ["Génésareth"]
+  homonymes: []
+  description: "Plaine au bord du lac de Galilée."
+- id: LIEU:dalmanutha
+  type: lieu
+  nom_affiche: "Dalmanutha"
+  formes: ["Dalmanutha"]
+  homonymes: []
+  description: "Lieu au bord du lac de Galilée."
+- id: LIEU:cesaree-de-philippe
+  type: lieu
+  nom_affiche: "Césarée de Philippe"
+  formes: ["Césarée"]
+  homonymes: []
+  description: "Ville au nord de la Galilée."
+- id: LIEU:jericho
+  type: lieu
+  nom_affiche: "Jéricho"
+  formes: ["Jéricho"]
+  homonymes: []
+  description: "Ville près du Jourdain."
+- id: LIEU:bethphage
+  type: lieu
+  nom_affiche: "Bethphagé"
+  formes: ["Bethphagé"]
+  homonymes: []
+  description: "Village près du mont des Oliviers."
+- id: LIEU:cyrene
+  type: lieu
+  nom_affiche: "Cyrène"
+  formes: ["Cyrène"]
+  homonymes: []
+  description: "Ville d’Afrique du Nord."
+- id: LIEU:golgotha
+  type: lieu
+  nom_affiche: "Golgotha"
+  formes: ["Golgotha"]
+  homonymes: []
+  description: "Lieu de la crucifixion."
+- id: LIEU:arimathee
+  type: lieu
+  nom_affiche: "Arimathée"
+  formes: ["Arimathée"]
+  homonymes: []
+  description: "Ville de Judée."
+- id: LIEU:gethsemane
+  type: lieu
+  nom_affiche: "Gethsémané"
+  formes: ["Gethsémané"]
+  homonymes: []
+  description: "Jardin au pied du mont des Oliviers."
+- id: PEUPLE:israel
+  type: peuple
+  nom_affiche: "Israël"
+  formes: ["Israël"]
+  homonymes: []
+  description: "Le peuple d’Israël."
+- id: PEUPLE:juifs
+  type: peuple
+  nom_affiche: "les Juifs"
+  formes: ["Juifs", "Juif"]
+  homonymes: []
+  description: "Le peuple juif."
+- id: PEUPLE:galileens
+  type: peuple
+  nom_affiche: "les Galiléens"
+  formes: ["Galiléen", "Galiléens"]
+  homonymes: []
+  description: "Habitants de la Galilée."
+- id: PEUPLE:gadareniens
+  type: peuple
+  nom_affiche: "les Gadaréniens"
+  formes: ["Gadaréniens"]
+  homonymes: []
+  description: "Habitants de la région de Gadara."
+- id: AUTRE:satan
+  type: autre
+  nom_affiche: "Satan"
+  formes: ["Satan"]
+  homonymes: []
+  description: "L’adversaire, ange déchu."
+- id: AUTRE:beelzebul
+  type: autre
+  nom_affiche: "Béelzébul"
+  formes: ["Béelzébul"]
+  homonymes: []
+  description: "Prince des démons."
+- id: AUTRE:legion
+  type: autre
+  nom_affiche: "Légion"
+  formes: ["Légion"]
+  homonymes: []
+  description: "Nom du démon (Marc 5:9)."
+- id: AUTRE:boanerges
+  type: autre
+  nom_affiche: "Boanergès"
+  formes: ["Boanergès"]
+  homonymes: []
+  description: "Surnom de Jacques et Jean, « fils du tonnerre »."
+- id: AUTRE:paque
+  type: autre
+  nom_affiche: "la Pâque"
+  formes: ["Pâque"]
+  homonymes: []
+  description: "Fête de la Pâque."

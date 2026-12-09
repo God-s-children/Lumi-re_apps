@@ -1,0 +1,91 @@
+# Règles du pré-annotateur des entités (LUM-031, ANN-B1).
+#
+# Une règle favorise une entité pour une forme, quand son déclencheur est
+# présent. Le score d'une entité candidate est la somme des poids des règles
+# déclenchées. La confiance de la meilleure candidate vaut
+#   (1 + son score) / somme sur les candidates de (1 + score),
+# soit 1 s'il n'y a qu'une candidate, et 0,5 pour deux candidates sans
+# aucune règle. Une confiance d'au moins 0,9 envoie la mention en
+# relecture rapide ; en dessous, elle est aussi listée dans
+# build/a_verifier_<livre>.csv.
+#
+# Champs :
+# - livre      : facultatif ; limite la règle à un livre (code OSIS).
+# - forme      : la forme de la mention (texte exact).
+# - entite     : l'entité favorisée.
+# - poids      : nombre positif. Repères : 100 pour un indice textuel sûr
+#                (« Jacques, fils d’Alphée »), 10 pour un mot du contexte,
+#                3 pour une préférence par défaut.
+# - un seul déclencheur parmi :
+#   - mots      : un de ces mots (comparés après normaliser()) est présent
+#                 dans le verset ou à ± « fenetre » versets (0 par défaut) ;
+#   - entites   : une forme de l'une de ces entités est présente dans la
+#                 même fenêtre ;
+#   - suivi_de  : le texte qui suit la mention commence par cette chaîne ;
+#   - precede_de: le texte qui précède la mention se termine par cette
+#                 chaîne ;
+#   - toujours  : true (préférence par défaut).
+#
+# Héritage : dans un même chapitre, une mention qu'aucune règle ne départage
+# (toutes ses candidates ont le même score) reprend l'entité de la dernière
+# mention de la même forme résolue par les règles avec au moins 0,9, si
+# cette entité fait partie de ses candidates (confiance 0,9).
+
+# ---------- Jean : Jean-Baptiste ou l’apôtre ----------
+- {livre: Mark, forme: Jean, entite: PERS:jean-baptiste, poids: 10, fenetre: 1,
+   mots: [Jourdain, baptême, baptisait, baptiser, baptisé, désert, Hérode, Hérodias, prison, décapiter, prophète, jeûnaient, jeûnent]}
+- {livre: Mark, forme: Jean, entite: PERS:jean-baptiste, poids: 100, precede_de: "disciples de "}
+- {livre: Mark, forme: Jean, entite: PERS:jean-baptiste, poids: 100, precede_de: "baptême de "}
+- {livre: Mark, forme: Jean, entite: PERS:jean-apotre, poids: 10, mots: [Pierre, Jacques, Zébédée]}
+- {livre: Mark, forme: Jean, entite: PERS:jean-apotre, poids: 5, mots: [disciples]}
+- {livre: Mark, forme: Jean, entite: PERS:jean-apotre, poids: 100, precede_de: "Jacques et "}
+- {livre: Mark, forme: Jean, entite: PERS:jean-apotre, poids: 100, precede_de: "Jacques, "}
+- {livre: Mark, forme: Jean, entite: PERS:jean-apotre, poids: 100, precede_de: "Jacques, et "}
+- {livre: Mark, forme: Jean, entite: PERS:jean-apotre, poids: 100, precede_de: "Zébédée, et "}
+
+# ---------- Jacques ----------
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 3, toujours: true}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 10, mots: [Zébédée, Jean, Pierre]}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 100, suivi_de: ", fils de Zébédée"}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 100, suivi_de: " et Jean"}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 100, suivi_de: ", et Jean"}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 100, suivi_de: ", Jean"}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 100, suivi_de: ", et à Jean"}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-de-zebedee, poids: 100, precede_de: "Jean, frère de "}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-fils-dalphee, poids: 100, suivi_de: ", fils d’Alphée"}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-frere-de-jesus, poids: 500, mots: [charpentier]}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-le-mineur, poids: 200, suivi_de: " le mineur"}
+- {livre: Mark, forme: Jacques, entite: PERS:jacques-le-mineur, poids: 200, precede_de: "mère de "}
+
+# ---------- Simon ----------
+- {livre: Mark, forme: Simon, entite: PERS:simon-pierre, poids: 3, toujours: true}
+- {livre: Mark, forme: Simon, entite: PERS:simon-pierre, poids: 40, fenetre: 1, mots: [André, Pierre, Jacques, Jean]}
+- {livre: Mark, forme: Simon, entite: PERS:simon-le-cananite, poids: 500, suivi_de: " le Cananite"}
+- {livre: Mark, forme: Simon, entite: PERS:simon-frere-de-jesus, poids: 500, mots: [charpentier]}
+- {livre: Mark, forme: Simon, entite: PERS:simon-le-lepreux, poids: 500, suivi_de: " le lépreux"}
+- {livre: Mark, forme: Simon, entite: PERS:simon-de-cyrene, poids: 500, suivi_de: " de Cyrène"}
+
+# ---------- Marie ----------
+- {livre: Mark, forme: Marie, entite: PERS:marie-mere-de-jesus, poids: 100, mots: [charpentier]}
+- {livre: Mark, forme: Marie, entite: PERS:marie-de-magdala, poids: 100, suivi_de: " de Magdala"}
+- {livre: Mark, forme: Marie, entite: PERS:marie-mere-de-jacques, poids: 100, suivi_de: ", mère de"}
+
+# ---------- Joses ----------
+- {livre: Mark, forme: Joses, entite: PERS:joses-frere-de-jesus, poids: 100, mots: [charpentier]}
+- {livre: Mark, forme: Joses, entite: PERS:joses-fils-de-marie, poids: 100, precede_de: "mère de "}
+- {livre: Mark, forme: Joses, entite: PERS:joses-fils-de-marie, poids: 100, precede_de: "mineur et de "}
+
+# ---------- Philippe ----------
+- {livre: Mark, forme: Philippe, entite: PERS:philippe-apotre, poids: 100, mots: [André, Barthélemy]}
+- {livre: Mark, forme: Philippe, entite: PERS:philippe-frere-dherode, poids: 100, precede_de: "femme de "}
+- {livre: Mark, forme: Philippe, entite: PERS:philippe-le-tetrarque, poids: 100, precede_de: "Césarée de "}
+
+# ---------- Seigneur : Dieu ou Jésus ----------
+- {livre: Mark, forme: Seigneur, entite: PERS:dieu, poids: 10, mots: [Dieu]}
+- {livre: Mark, forme: Seigneur, entite: PERS:dieu, poids: 100, suivi_de: " notre Dieu"}
+- {livre: Mark, forme: Seigneur, entite: PERS:dieu, poids: 100, suivi_de: ", ton Dieu"}
+- {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, fenetre: 1, mots: [enlevé, travaillait]}
+- {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, suivi_de: " Jésus"}
+- {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, precede_de: "à mon "}
+- {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, precede_de: "appelle "}
+- {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, precede_de: "Oui, "}

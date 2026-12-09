@@ -119,6 +119,19 @@ void main() {
     );
   });
 
+  test('une ligne qui commence par \\wj ou une note continue le verset', () {
+    expect(
+      lire([
+        r'\id MRK',
+        r'\c 1',
+        r'\v 15 Il disait:',
+        r'\wj Le temps est accompli,\wj*',
+        r'\x a \xo 1.15 \xt Ga 4:4.\x*repentez-vous.',
+      ]),
+      ['MRK 1:15 Il disait: Le temps est accompli, repentez-vous.'],
+    );
+  });
+
   test('l’introduction avant le premier \\c est ignorée', () {
     expect(
       lire([

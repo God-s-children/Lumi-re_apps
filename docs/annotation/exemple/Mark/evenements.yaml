@@ -1,0 +1,16 @@
+# Événements de Marc 1:1-11 (exemple du format, LUM-030).
+#
+# On ne compare que des événements d’une même séquence : les rangs y sont
+# uniques et continus (1, 2, 3…).
+- id: EVT:predication-de-jean
+  libelle: Jean-Baptiste prêche dans le désert
+  sequence: debut-evangile-marc
+  rang: 1
+  verset_cle: Mark.1.4
+  versets: [Mark.1.4, Mark.1.5, Mark.1.6, Mark.1.7, Mark.1.8]
+- id: EVT:bapteme-de-jesus
+  libelle: Jésus est baptisé par Jean
+  sequence: debut-evangile-marc
+  rang: 2
+  verset_cle: Mark.1.9
+  versets: [Mark.1.9, Mark.1.10, Mark.1.11]

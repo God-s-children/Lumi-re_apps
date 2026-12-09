@@ -381,7 +381,7 @@ Bible Louis Segond 1910, canon protestant
 | Table | Contenu pour ce verset |
 | --- | --- |
 | `verses` | `id = Mark.4.39`, `ord = 41004039`, `book_id = Mark`, `chapter = 4`, `number = 39`, `text = « Il se réveilla, menaça le vent… »`, `text_norm = « il se reveilla menaca le vent … »` |
-| `verse_annotations` | `eligible = 1`, `maskable_json = [{mot: "vent", …}, {mot: "calme", …}, …]`, `notoriety = 0,8x`, `difficulty = 0,2x`, `level = 2`, `sensitive = 0` |
+| `verse_annotations` | `eligible = 1`, `maskable_json = [{d: …, f: …, c: "autre", s: …}, …]` (un objet par mot masquable, comme « vent » ; le mot est `text[d..f]`), `notoriety = 0,8x`, `difficulty = 0,2x`, `level = 2`, `sensitive = 0` |
 | `mentions` (palier B) | aucune : le verset ne cite pas de nom (« Il » désigne Jésus, ce que porte le locuteur ci-dessous) |
 | `speakers` (palier B) | la parole « Silence! tais-toi! » est attribuée à `PERS:jesus` |
 | `events` (palier B) | ce verset est le **verset clé** de l'événement « Jésus apaise la tempête » (séquence « Ministère en Galilée ») |
@@ -432,7 +432,7 @@ CREATE TABLE verse_annotations (
   verse_id TEXT PRIMARY KEY REFERENCES verses(id),
   eligible INTEGER NOT NULL,           -- 0/1
   exclusion_reason TEXT,               -- 'trop_court', 'genealogie', 'derogation', …
-  maskable_json TEXT NOT NULL,         -- [{debut, fin, forme, forme_norm, categorie, score}]
+  maskable_json TEXT NOT NULL,         -- [{d, f, c, s}] : début, fin (inclus), catégorie, score ; voir LUM-016
   notoriety REAL NOT NULL,             -- 0..1
   difficulty REAL NOT NULL,            -- 0..1
   level INTEGER,                       -- niveau alloué, NULL si non éligible

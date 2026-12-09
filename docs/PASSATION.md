@@ -10,6 +10,305 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 9 décembre 2026 — Elie224 (Dev A) : restack chaîne annotation + LUM-016
+
+**Fait**
+- Rebase de `lum-023`…`lum-028` sur `lum-031-preannotation` (après LUM-032) : conflits de #144 résolus.
+- `lum-016-corpus` restackée sur le nouveau `lum-028-echantillon` : construction LUM-016 + `data/livres.yaml` (LUM-014) + correctifs de revue, en gardant les commandes LUM-032.
+
+**Suite** : fusionner #143 → #150 dans l’ordre ; puis LUM-050.
+
+---
+
+## 5 décembre 2026 — Elie224 (Dev A) : revue de LUM-023 à LUM-016
+
+**Corrigé (branche `lum-016-corpus`)**
+- `data/lexiques/mots_vides.txt` : « sont » manquait, alors que toutes les autres formes d'« être » et d'« avoir » y sont (« est », « ont », « furent »…). Il apparaissait donc parmi les mots masquables (Marc 2:9). Les nombres d'éligibles, de niveaux et de mots masquables bougent légèrement.
+- `docs/relectures/Mark.csv` regénéré (même graine, 2026) avec le lexique corrigé.
+- `corpus_tools sample` lit maintenant le texte et les lexiques comme le corpus (`lireVersetsCorpus`, `LexiquesPalierA`), au lieu d'une copie du code.
+- Le script qui a produit `data/source/openbible/correspondance_kjv.tsv` est versionné : `packages/corpus_tools/tool/correspondance_kjv.py` (il était resté hors du dépôt). Il redonne exactement la table actuelle.
+- Commentaire de `masquablesEnJson()` corrigé : le corpus utilise le format court de `masquablesCorpusJson()`.
+- Simplification, sans changement de comportement :
+  - `palier_a.dart` gagne `textesVersets()`, `statutsEligibilite()` et `LexiquesPalierA.masquables()` ;
+  - les commandes `noms-propres`, `annotations check`, `preannoter`, `eligibilite` et `sample` s'en servent, au lieu de relire chacune les fichiers USFM et les lexiques à sa façon ;
+  - les tests `eligibilite`, `masquables`, `notoriete`, `allocation` et `sample` aussi ;
+  - une ligne de plus de 80 caractères coupée dans `annotations.dart` et dans `bin/corpus_tools.dart`.
+
+---
+
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-016 (sans data/livres.yaml)
+
+**Fait (branche `lum-016-corpus`, partie de `lum-028-echantillon`)**
+- **LUM-016** : `fvm dart run corpus_tools build [--check]` écrit `build/corpus.sqlite` et `build/manifest.json`.
+  - `lib/corpus/schema.dart` : le schéma de la section 3.4 d, recopié tel quel.
+  - `lib/corpus/livres.dart` : lecture de `data/livres.yaml` au format du ticket LUM-014 (id, nom_court, nom_long, forme_nominale, forme_genitive, testament, categorie, rang). Le corpus ne contient que les livres de ce fichier : Marc seul suffit en J1.
+  - `lib/corpus/construction.dart` : insertions dans l'ordre canonique, aucune date, `VACUUM` ; contrôle des clés étrangères ; manifeste (version, SHA-256, taille, livres, versets, éligibles, version de l'allocation).
+  - `lib/annotation/palier_a.dart` : la chaîne LUM-023 à LUM-027 en un seul endroit, utilisée par `build` et par les commandes `eligibilite`, `notoriete`, `difficulte` et `allocation`.
+  - `data/VERSION` : `0.1.0`.
+  - `maskable_json` au format compact `[{d, f, c, s}]` (début, fin incluse, catégorie, score au centième) : la forme se déduit du texte. Sans cela, le fichier aurait dépassé 25 Mo. Section 3.4 d mise à jour.
+  - CI : étape `build --check` et publication de `corpus.sqlite` en artefact, dès que `data/livres.yaml` existe.
+- Tests `build_reproducible_test.dart` et `build_content_test.dart`, avec des métadonnées provisoires des 66 livres (`test/support/livres_provisoires.dart`, pour les tests seulement).
+- Nouvelle dépendance : `sqlite3` (SQLite fourni par le paquet) ; `crypto` passe en dépendance normale.
+
+**Reste** :
+- `data/livres.yaml` (LUM-014, Djo145) : dès qu'il existe, `build` produit le vrai corpus.
+- Palier B : les tables existent mais restent vides tant qu'aucun livre n'est `termine` (Marc est `en_cours`, LUM-033). L'import des entités, mentions, locuteurs, événements et péricopes viendra avec ces relectures.
+
+**Suite pour Elie224** : LUM-040 avec Djo145 (contrat du domaine), qui débloque LUM-041 et LUM-042.
+
+---
+
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-028
+
+**Fait (branche `lum-028-echantillon`, partie de `lum-027-allocation`)**
+- **LUM-028** : `packages/corpus_tools/lib/annotation/echantillon.dart` et la commande `fvm dart run corpus_tools sample --livre X --n 50 --graine Y [--forcer]`.
+  - Écrit `docs/relectures/<livre>.csv` (UTF-8 avec BOM, séparateur `;`) : id, texte, éligible, motif, mots masquables, puis « ok ? » et « commentaire » à remplir.
+  - Tirage reproductible avec un générateur xorshift32 écrit dans le projet (l'algorithme de `Random` de Dart n'est pas garanti d'une version à l'autre) ; n versets, ou tous si le livre en a moins (LUM-029).
+  - Refuse d'écraser un fichier existant sans `--forcer`.
+  - Mode d'emploi pour les relecteurs : `docs/relectures/README.md`.
+- Test `packages/corpus_tools/test/sample_test.dart` : même graine donne le même échantillon (avec des valeurs figées), nombre de lignes égal à n, CSV (BOM, en-tête, champs protégés), 50 versets de Marc.
+
+**Suite pour Elie224** : LUM-016 dès que LUM-014 (Djo145) est livré ; relance faite sur #15.
+
+---
+
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-027
+
+**Fait (branche `lum-027-allocation`, partie de `lum-026-difficulte`)**
+- **LUM-027** : `packages/corpus_tools/lib/annotation/allocation.dart` (ANN-ALLOC-1 à 4).
+  - `nbNiveaux = clamp(floor(N_éligibles / 30), 1, 10)` ; paramètres `versetsMinParNiveau` et `grilleLivreUnique` dans `parametres.dart` et `docs/parametres.md`.
+  - Tri par (difficulté croissante, ordre du verset dans le livre), puis tranches contiguës de tailles égales à un près ; quand la division ne tombe pas juste, les premiers niveaux ont un verset de plus.
+  - Ligne de grille `round(1 + (i − 1) × 9 / (n − 1))`, ligne 3 pour un livre à un seul niveau.
+  - `versionAllocation = 1`, `niveauParVerset()` : prêts pour LUM-016, qui écrira `verse_annotations.level`, `level_allocation` et la version dans le manifeste (le point 4 du ticket se fait donc à la construction de la base).
+- Commande `fvm dart run corpus_tools allocation` : rapport `build/rapport_allocation.md` (niveaux, lignes de grille, tailles par livre).
+- Tests : `test/allocation_test.dart` (exemples du ticket sur les données réelles, somme des tranches, déterminisme, écart de taille au plus 1, lignes de grille) et `test/proprietes/allocation_prop_test.dart` (N de 1 à 2 000 : aucun verset perdu ni dupliqué).
+
+**Suite pour Elie224** : LUM-016 (construction de `corpus.sqlite`), qui rassemble LUM-023 à LUM-027.
+
+---
+
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-026
+
+**Fait (branche `lum-026-difficulte`, partie de `lum-025-notoriete`)**
+- **LUM-026** : `packages/corpus_tools/lib/annotation/difficulte.dart`. Difficulté = 0,6 × (1 − notoriété) + 0,25 × longueur + 0,15 × densité de noms propres, entre 0 et 1.
+  - Longueur : rang centile du nombre de mots porteurs de sens du verset dans son livre (0 = le plus court, 1 = le plus long), comme la notoriété.
+  - Densité : part de noms propres parmi les mots porteurs (données de LUM-023).
+  - Poids `diffPoidsNotoriete`, `diffPoidsLongueur`, `diffPoidsNoms` dans `packages/domain/lib/config/parametres.dart` et `docs/parametres.md`. Ils doivent être positifs et faire 1 (vérifié à l'exécution).
+- `centileParLivre()` (dans `notoriete.dart`) sert maintenant à la notoriété et à la longueur.
+- Commande `fvm dart run corpus_tools difficulte` : rapport `build/rapport_difficulte.md` (min, médiane, max et les 3 versets les plus faciles de chaque livre).
+- Test `packages/corpus_tools/test/difficulte_test.dart` : bornes 0 et 1, monotonie (plus de notoriété donne moins de difficulté ; plus long ou plus de noms propres donne plus de difficulté), poids invalides refusés, calcul sur un petit exemple.
+
+**Suite pour Elie224** : LUM-027 (allocation des versets par niveau).
+
+---
+
+## 4 décembre 2026 (nuit) — Elie224 (Dev A) : LUM-025
+
+**Fait (branche `lum-025-notoriete`, partie de `lum-024-masquables`)**
+- **LUM-025** : notoriété des versets à partir des références croisées d'OpenBible.info (licence CC-BY).
+  - Source figée dans `data/source/openbible/` : `cross_references.txt` (344 799 références, données du 30 novembre 2026), `SHA256SUMS`, `LICENCE.md` (licence, attribution, empreinte de l'archive). L'archive `cross-references.zip` reste ignorée par Git.
+  - `correspondance_kjv.tsv` : 1 383 identifiants KJV ramenés à la Segond (titres des psaumes, limites de chapitre différentes). Les chapitres à division de verset différente sont listés dans `LICENCE.md`, pour LUM-015 en J2.
+  - `packages/corpus_tools/lib/annotation/notoriete.dart` : notoriété brute = somme des votes positifs vers le verset (une plage compte pour chacun de ses versets) ; notoriété finale = rang centile parmi les versets éligibles du livre, entre 0 et 1, ex aequo au rang moyen.
+  - Surcharges : `data/regles/notoriete_surcharges.yaml` (le Notre Père, Matthieu 6:9-13, à 0,99).
+  - Commande `fvm dart run corpus_tools notoriete` : rapport `build/rapport_notoriete.md` (les 5 versets les plus cités de chaque livre).
+  - Test `packages/corpus_tools/test/notoriete_test.dart` : parsing, plages, votes négatifs, correspondance, bornes 0 et 1, surcharges, somme SHA-256 ; Jean 3:16 et Genèse 1:1 dans les 5 % supérieurs de leur livre.
+- Attribution pour LUM-102 (écran « À propos ») : « Références croisées : OpenBible.info, licence CC-BY. » (constante `attributionOpenBible`).
+
+**Suite pour Elie224** : LUM-026 (difficulté), puis LUM-027 (allocation des niveaux).
+
+---
+
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-024
+
+**Fait (branche `lum-024-masquables`, partie de `lum-023-eligibilite`)**
+- **LUM-024 (#23)** : `packages/corpus_tools/lib/annotation/masquables.dart`. Pour chaque verset éligible, les mots porteurs de sens (ni mots vides, ni négations), chacun avec :
+  - sa forme affichée, sa forme normalisée, sa catégorie (`nom_propre`, `titre_divin`, `autre`) ;
+  - sa position (index du premier et du dernier caractère) et son rang (`occurrence`), qui distingue deux mots identiques ;
+  - son score : nom propre +3, titre divin +2, rareté dans le livre façon IDF de +0 à +2, au moins 5 lettres +1.
+- Tri par score décroissant, puis par position. `masquer()` et `remplir()` pour les trous ; `masquablesEnJson()` donne le futur `maskable_json` de LUM-016.
+- Exemple, Marc 4:39 : réveillé, calme, Tais-toi, cessa, menaça, Silence, grand, vent, vent, mer, dit.
+- Test `packages/corpus_tools/test/masquables_test.dart` : l'ordre attendu sur Marc 4:39, les deux « vent », ni mots vides ni négations, catégories et bonus. Sur toute la Segond, chaque verset éligible a au moins un mot, et masquer puis remplir redonne le texte exact.
+
+**Suite pour Elie224** : LUM-025 (notoriété, OpenBible.info) : il faudra télécharger l'archive des références croisées, comme pour la Segond.
+
+---
+
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-023
+
+**Fait (branche `lum-023-eligibilite`, partie de `lum-031-preannotation`)**
+- **LUM-023 (#22)** : `packages/corpus_tools/lib/annotation/eligibilite.dart` et commande `corpus_tools eligibilite`.
+  - Un verset n'est pas éligible s'il a moins de 4 mots porteurs de sens (`trop_court`), si plus de la moitié de ses mots porteurs sont des noms propres (`noms_propres`), ou s'il correspond à un motif de généalogie, de liste ou de dénombrement (`genealogie`, `liste`, `denombrement`) : « engendra », âges (« vécut … ans »), « fils de … fils de », « Voici les fils de », « X mourut ; et Y régna à sa place », « … mille … cents », etc.
+  - Chaque verset a un statut et, s'il est exclu, un motif.
+  - `data/regles/derogations_eligibilite.yaml` : dérogations avec commentaire obligatoire. Jean 11:35 (« Jésus pleura. ») est forcé éligible ; 10 versets de généalogies et de listes de 1 Chroniques que les motifs ne voient pas sont forcés non éligibles.
+  - `build/rapport_eligibilite.md` : statistiques livre par livre (en attendant le rapport de build de LUM-016).
+- **Paramètres** : `packages/domain/lib/config/parametres.dart` (`eligMinMots = 4`, `eligMaxNomsPropres = 0,5`) et `docs/parametres.md`, créés ici. **LUM-040 les complète** avec les autres paramètres.
+- **Résultats** : environ 92 % des versets sont éligibles. Les généalogies sont exclues à plus de 90 % : Genèse 5, 10, 11:10-32 (Genèse 11:1-9 est le récit de Babel, qui reste éligible), 36, et 1 Chroniques 1 à 9 (avec les 10 dérogations : 371 versets exclus sur 407 ; les récits de ces chapitres, comme la prière de Jaebets, restent éligibles).
+- Test `packages/corpus_tools/test/eligibilite_test.dart`.
+
+**À faire plus tard** : LUM-029 (relecture des exclusions par échantillon).
+
+**Suite pour Elie224** : LUM-024 (mots masquables).
+
+---
+
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-031a et 031b
+
+**Fait (branche `lum-031-preannotation`, partie de `lum-022-noms-propres-66-livres`)**
+- **LUM-031 (#31)** : `packages/corpus_tools/lib/annotation/preannotation.dart` (moteur, 031a) et commande `corpus_tools preannoter Mark`.
+  - Pour chaque forme du lexique trouvée dans un verset, les candidates sont les entités qui ont cette forme dans leur nouveau champ `formes` (ajouté au format de LUM-030, et contrôlé par `annotations check`).
+  - Une seule candidate : confiance 1. Plusieurs : les règles de `data/regles/regles_preannotation.yaml` départagent (déclencheurs `mots` ou `entites` dans une fenêtre de ±N versets, `suivi_de`, `precede_de`, `toujours`). Confiance = (1 + score) / somme des (1 + score).
+  - Héritage : une mention qu'aucune règle ne départage reprend, dans le même chapitre, l'entité de la dernière mention de la même forme résolue avec au moins 0,9.
+  - Sortie : `data/annotations/Mark/mentions.yaml` (statut `propose` ; les décisions déjà prises par un relecteur sont gardées) et `build/a_verifier_Mark.csv`.
+- **Règles de Marc (031b)** : Jean (Baptiste ou apôtre), Jacques (4 personnes), Simon (5), Marie (3), Joses (2), Philippe (3), Seigneur (Dieu ou Jésus). `data/annotations/Mark/entites.yaml` : 83 entités avec leurs formes.
+- **Résultat sur Marc** : 577 mentions, dont 570 avec une confiance d'au moins 0,9. Les 7 cas à vérifier sont de vraies ambiguïtés : « le Seigneur » en 1:3, 5:19, 11:3, 11:9, 12:11 et 13:20, et « Simon » en 1:36.
+- **Lexique** : 18 faux noms qui apparaissaient dans Marc (« Allez », « Oui », « Rabbi », « Hosanna »…) sont passés dans `rejetes`. L'heuristique qui les avait laissés passer est corrigée. Le test des livres validés vérifie maintenant toutes les formes présentes dans le texte.
+- Test `packages/corpus_tools/test/preannotation_test.dart` : moteur sur des cas écrits à la main, puis Marc 1:4, 1:19, 6:14, 15:40, un cas douteux listé à part, durée, stabilité, sortie conforme au contrôle de LUM-030.
+
+**Reste** : LUM-031c (mesure) après la relecture des mentions de Marc par LUM-033.
+
+**Suite pour Elie224** : LUM-023 (règles d'éligibilité des versets).
+
+---
+
+## 4 décembre 2026 (soir) — Elie224 (Dev A) : LUM-022, Marc validé
+
+- **Marc validé à 100 %** (critère J1 de LUM-022, #21) : relecteur **Djo145**, le 4 décembre 2026. C'est inscrit dans `relecture.valides` de `noms_propres.yaml`.
+- Décisions : **Père, Fils, Esprit et Saint sont des titres divins** (ajoutés à `titres_divins.txt`, retirés de `a_trancher`).
+- Restent à trancher pour les 66 livres : Agneau, Oint, Rocher, Juste, Roi, Maître, Parole, Puissant, Fort, **Aï** et **On** (conflit avec les mots vides « ai » et « on »).
+- Tests : « Marc validé, avec relecteur et date » et « livres validés : plus rien à trancher ni à vérifier ».
+- **LUM-031 est débloqué** (pré-annotateur des entités, sur Marc).
+
+---
+
+## 4 décembre 2026 (fin d'après-midi) — Elie224 (Dev A) : LUM-022, premier jet des 66 livres
+
+**Fait (branche `lum-022-noms-propres-66-livres`, partie de `revue-j1-1`)**
+- **LUM-022 (#21)** : `data/lexiques/noms_propres.yaml` couvre maintenant **toute la Bible**, et plus seulement Marc. Il contient 3 206 noms (2 542 personnes, 439 lieux, 213 peuples, 12 « autres »), 663 candidats rejetés (mots vides, verbes, noms communs en tête de vers) et 15 cas **à trancher**.
+- **Classement automatique** d'après le contexte dans tout le texte : « fils de X », « le roi X », « X engendra » donnent une personne ; « ville de X », « pays de X », « désert de X » donnent un lieu ; les terminaisons -ites, -iens, -éens, -ins donnent un peuple. Le champ `note` donne les indices. Les choix faits à la main pour Marc sont gardés. Sans indice, le type par défaut est « personne » : les villes des listes de Josué (« Kabtseel, Éder, Jagur… ») sont donc souvent classées « personne » et marquées `a_verifier`. Sur un échantillon de 58 noms connus, 26 lieux sur 29 et 25 personnes sur 29 sont bien classés.
+- **1 837 noms marqués `a_verifier`** : peu d'indices, indices contradictoires, mot qui existe aussi en minuscule, nom vu seulement en début de phrase, formes regroupées (Égypte et Egypte, Lévite et Lévites…). Saül et Saul restent séparés.
+- **Titres divins** (`titres_divins.txt`) : Éternel, Dieu, Seigneur, Christ, Jésus-Christ, Très-Haut, Tout-Puissant, Saint-Esprit, Esprit-Saint, Messie, Emmanuel, Sauveur, Créateur.
+- **Anges et puissances**, de type « autre » : Michel, Gabriel, Satan, Béelzébul, Bélial, Abaddon, Apollyon.
+- **À trancher** : 13 titres possibles (Père, Fils, Esprit, Saint, Agneau, Oint, Rocher, Juste, Roi, Maître, Parole, Puissant, Fort) et 2 conflits avec les mots vides : **Aï** (la ville ; normalisé, il donne « ai », un mot vide) et **On** (la ville d'Égypte ; « on » est un mot vide).
+- Le test « relecture signée » exige désormais aussi qu'il ne reste aucun `a_verifier`.
+
+**Pour relire** : commencer par Marc (J1), puis livre par livre (les entrées sont rangées par livre de première apparition). Pour chaque entrée douteuse, corriger le type si besoin, puis retirer `a_verifier`.
+
+---
+
+## 4 décembre 2026 (fin d'après-midi) — Elie224 (Dev A) : revue de tout le travail du jour
+
+**Corrigé (branche `revue-j1-1`, partie de `lum-030-format-annotations`)**
+- **Bug du parseur (LUM-011)** : une ligne qui commençait par un marqueur de caractère (`\wj …`) ou par une note (`\x …`) était refusée comme « marqueur inconnu ». Elle continue maintenant le verset en cours. La Segond actuelle n'a pas ce cas, mais une mise à jour d'eBible.org aurait pu casser la lecture. Test ajouté.
+- **Bug du contrôle des annotations (LUM-030)** : « Jean » était compté dans « Jean-Baptiste », car le trait d'union n'était pas traité comme une partie du mot. Une mention fausse pouvait donc passer le contrôle. Test ajouté.
+- **LUM-013** : 30e cas de normalisation ajouté (« tout en majuscules »), comme le demande le ticket.
+- **CI** : `actions/checkout@v5` à la place de `v4` (Node 20 est obsolète).
+- **Documentation** : `packages/corpus_tools/README.md` liste les commandes et les dossiers (exigé par la définition de « Done ») ; les descriptions de `pubspec.yaml` sont en français. `docs/runbooks/installation_poste.md` : phrase devenue fausse retirée (LUM-004 est fait), rappel de `fvm flutter pub get` après chaque `git pull`, vérification des tests et de l'analyse.
+
+**Corrigé dans GitHub**
+- #11 (LUM-010) et #5 (LUM-002) : critères d'acceptation cochés.
+- #4 (LUM-001) : mention « À propos » notée sur LUM-102 (#88), comme demandé par le ticket ; critères cochés, sauf la validation par Djo145.
+
+**Reste à faire (personne d'autre ne le fera)**
+- **Djo145** : relire après coup #126, #127, #128 et #131 (fusionnées sans relecture) ; relire la chaîne #130 → #140 dans l'ordre ; valider Q6 et Q7 (#3) ; installer son poste (#9) ; LUM-014.
+- **Elie224** : vérifier les 10 chapitres dans Wikisource (LUM-015, #137) ; relire LUM-022 (#139) avec un relecteur ; LUM-006 (#8, projet GitHub) ; déplacer dans le projet les tickets en cours de relecture vers « In review » (#6, #12, #13, #14, #16, #19, #20, #21, #30).
+- **Point de rencontre à planifier : LUM-040 (#41), à faire ensemble.** Presque tous les tickets de Djo145 en dépendent (LUM-008, 070, 081…), et LUM-041 à 044 de Dev A aussi. Sans lui, Djo145 sera bloqué juste après LUM-090.
+- **LUM-014 (Djo145)** dépend de LUM-012, qui n'est pas encore dans `main` : attendre la fusion de #133, ou partir de la branche `lum-012-osis`.
+- **Question pour le binôme** : « aucune » (féminin de « aucun ») et « nulle » ne sont pas dans les négations, car le ticket LUM-020 fixe une liste de 10 mots. Faut-il les ajouter ? Si oui, il faut modifier le ticket et le test.
+
+---
+
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-030
+
+**Fait (branche `lum-030-format-annotations`, partie de `lum-022-noms-propres-marc`)**
+- **LUM-030 (#30)** : format des annotations du palier B documenté dans `docs/annotation/format.md`, avec un exemple complet sur Marc 1:1-11 dans `docs/annotation/exemple/Mark/` (entités, mentions, locuteurs, événements, péricopes, versets sensibles).
+- Un dossier par livre dans `data/annotations/<OSIS>/`, avec un `livre.yaml` (`statut: en_cours` ou `termine`) en plus des six fichiers du ticket.
+- Commande `corpus_tools annotations check [dossier]` (`lib/annotation/annotations.dart`) : versets, entités, formes (mot entier, occurrence), rangs, péricopes, statuts. Ajoutée à la CI (étape « Contrôle des annotations »).
+- Choix : les péricopes d'un livre `en_cours` peuvent avoir des trous (annotation progressive) ; la couverture complète n'est exigée que pour un livre `termine`.
+- Test `packages/corpus_tools/test/annotations_check_test.dart` : un cas fautif par type d'erreur, plus l'exemple de la documentation et `data/annotations/`.
+
+**Suite pour Elie224** : LUM-031 (pré-annotateur des entités), qui dépend aussi de la relecture de LUM-022.
+
+---
+
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-022, premier jet pour Marc
+
+**Fait (branche `lum-022-noms-propres-marc`, partie de `lum-021-noms-propres`)**
+- **LUM-022 (#21)**, premier jet **à relire** : `data/lexiques/noms_propres.yaml` classe les 96 candidats de Marc. On y trouve 39 personnes, 22 lieux, 4 peuples et 7 « autres » (Satan, Béelzébul, Légion, Iscariot, Cananite, Boanergès, Pâque). Il y a aussi 14 candidats rejetés, chacun avec sa raison, et 4 candidats **à trancher**.
+- `data/lexiques/titres_divins.txt` : Éternel, Dieu, Seigneur, Christ, Jésus-Christ, Très-Haut, Tout-Puissant, Saint-Esprit, Esprit-Saint.
+- **À trancher par le relecteur** : Père, Fils, Esprit, Saint (majuscule de respect : titres divins ou non ?).
+- `packages/corpus_tools/lib/lexiques/noms_propres_lexique.dart` : lecture et validation du YAML (`yaml` passe en dépendance normale de `corpus_tools`).
+- Test `packages/corpus_tools/test/noms_propres_yaml_test.dart` : schéma, aucune forme en double, chaque forme présente dans le corpus, chaque candidat de Marc classé. Le test « relecture signée » est ignoré tant que le relecteur n'a pas signé. Le test d'intersection de LUM-020 (mots vides et noms propres) s'exécute maintenant.
+
+**Reste pour fermer LUM-022 pour J1** : relire chaque ligne avec un relecteur, trancher les 4 cas, remplir `relecteur` et `date` dans le YAML. Pour J2 : les 65 autres livres.
+
+**Suite pour Elie224** : LUM-030.
+
+---
+
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-021
+
+**Fait (branche `lum-021-noms-propres`, partie de `lum-015-integrite`)**
+- **LUM-021 (#20)** : `packages/corpus_tools/lib/annotation/noms_propres.dart`. Un candidat est un mot à majuscule **hors début de phrase** (début de verset, ou après `.`, `!`, `?`, `:`, `…`, guillemet ou parenthèse ouvrants). Les noms composés restent entiers (`Jésus-Christ`) ; l'apostrophe sépare (`d’Israël` donne `Israël`).
+- Commande `corpus_tools noms-propres` (dans `packages/corpus_tools`) : écrit `build/noms_propres_candidats.csv` avec les colonnes `forme, occurrences, en_minuscule, suggestion, variantes_orthographe, variantes_proches, exemple, extrait`.
+- Aides pour la relecture (LUM-022) : `en_minuscule` (« Pierre » et « pierre ») et `suggestion` (« mot vide : rejeter » pour « Et », « Car »… qui commencent un vers poétique). Variantes en deux colonnes : `variantes_orthographe` (signal fort : mêmes lettres sans accents, comme Saül et Saul, Égypte et Egypte, ou simple pluriel, comme Lévite et Lévites) et `variantes_proches` (signal faible : une lettre de différence, pour les noms de 6 lettres ou plus, comme Barsabas et Barsabbas). La distance 2 demandée par le ticket a été écartée : elle signalait les deux tiers de la liste, car les noms bibliques se ressemblent (Aaron, Ardon, Arnon, Saron…).
+- Test `packages/corpus_tools/test/noms_propres_extraction_test.dart`.
+
+**Suite pour Elie224** : LUM-022 (relecture des candidats, avec un relecteur), puis LUM-030.
+
+---
+
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-015
+
+**Fait (branche `lum-015-integrite`, partie de `lum-020-mots-vides`)**
+- **LUM-015 (#16)**, avancé de J2 à maintenant (il ne dépend que de LUM-012).
+- `data/source/versification_reference.txt` : nombre de versets de chaque chapitre des 66 livres, construit à partir du texte. Les nombres de chapitres sont aussi dans `CodeLivre.chapitres` (`osis_codes.dart`), repris de la section 3.4 f (1 189 au total).
+- Commande `corpus_tools check` (`cd packages/corpus_tools` puis `fvm dart run corpus_tools check`) : livres manquants, nombres anormaux de chapitres ou de versets, lacunes, versets vides, doublons, caractères hors liste. Écrit `build/rapport_integrite.md` et échoue sur toute anomalie non justifiée.
+- `data/source/versification.md` : écarts connus avec d'autres versifications (Joël 3 chapitres, Malachie 4, 3 Jean 15 versets, titres de psaumes, Actes 28:29, 1 Samuel 6:19) et section « Anomalies acceptées » (vide : le texte n'a aucune anomalie).
+- Test `packages/corpus_tools/test/integrity_test.dart`.
+
+**Reste pour fermer LUM-015** : vérifier par échantillonnage, dans le fac-similé de Wikisource, les 10 chapitres listés dans `versification.md` (cocher avec nom et date). C'est une vérification humaine.
+
+**Suite pour Elie224** : LUM-021 (extraction des noms propres).
+
+---
+
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-020
+
+**Fait (branche `lum-020-mots-vides`, partie de `lum-013-normalisation` : fusionner #132, #133 et #135 d'abord)**
+- **LUM-020 (#19)** : `data/lexiques/mots_vides.txt` (liste française standard, plus les mots fréquents et peu porteurs de sens de la Segond : « car », « voici », « alors », « ainsi »…) et `data/lexiques/negations.txt` (les 10 négations du ticket). Un mot par ligne, normalisé, trié.
+- Volontairement **absents** des mots vides : les négations (dont « point »), « plus » (« ne… plus ») et « or » (le métal, fréquent dans la Segond).
+- `packages/corpus_tools/lib/lexiques/lexique.dart` : `lireLexique()` refuse un mot non normalisé ou en double.
+- Test `packages/corpus_tools/test/lexiques_test.dart`. Le test d'intersection avec les noms propres et les titres divins est écrit ; il est **ignoré** tant que LUM-022 n'a pas créé `noms_propres.yaml` et `titres_divins.txt`, puis s'exécute tout seul.
+
+**Rappel de l'ordre de Dev A** (section 1) : 020 → 021 → 022 (relecture) → 030 → 031 → 023… LUM-014 est à Djo145.
+
+**Suite pour Elie224** : LUM-021 (extraction des noms propres).
+
+---
+
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-013
+
+**Fait (branche `lum-013-normalisation`, partie de `lum-012-osis` : fusionner #131, #132 et #133 d'abord)**
+- **LUM-013 (#14)** : `normaliser()` et `formeAffichee()` dans `packages/domain/lib/text/normaliser.dart` (dépendance `unorm_dart`), exportées par `package:domain/domain.dart`. Le validateur utilisera **la même** fonction.
+- `corpus_tools` dépend maintenant de `domain`. `packages/corpus_tools/lib/text/verset_corpus.dart` : `VersetCorpus` (identifiant, ordre, texte NFC, texte normalisé).
+- Tests : `packages/domain/test/text/normaliser_test.dart` (29 cas nommés, plus formes décomposées et idempotence), lancés sur la VM **et dans Chrome** (étape ajoutée à la CI) ; `packages/corpus_tools/test/verset_corpus_test.dart` (toute la Segond : déjà en NFC, forme normalisée uniquement en `a-z`).
+
+**Suite pour Elie224** : LUM-020 (mots vides). LUM-014 (métadonnées des livres) est à **Djo145**, à livrer avant que Dev A arrive à LUM-016.
+
+---
+
+## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-012
+
+**Fait (branche `lum-012-osis`, partie de `lum-011-parseur` : fusionner #131 puis #132 d'abord)**
+- **LUM-012 (#13)** : table des 66 livres (rang, code USFM, code OSIS) dans `packages/corpus_tools/lib/books/osis_codes.dart`, reprise de la section 3.4 f.
+- Identifiants `Livre.chapitre.verset` (`Mark.4.39`) et ordre numérique (`41004039`) dans `packages/corpus_tools/lib/ids/verse_ids.dart`.
+- Registre `data/source/ids_retires.txt` (vide pour l'instant) : un identifiant qui y figure ne peut plus être attribué.
+- Test `packages/corpus_tools/test/ids_test.dart` : unicité, format, stabilité entre deux exécutions, 66 codes couverts sur toute la Segond.
+
+**Suite pour Elie224** : LUM-013 (normalisation du texte, dans `packages/domain`).
+
+---
+
 ## 4 décembre 2026 (après-midi) — Elie224 (Dev A) : LUM-011
 
 **Fait (branche `lum-011-parseur`, partie de `lum-010-segond` : fusionner #131 d'abord)**
