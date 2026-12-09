@@ -21,6 +21,7 @@ Future<List<UserAnswer>> afficher(
   WidgetTester tester,
   Question question, {
   ValidationResult? result,
+  String? encouragement,
 }) async {
   final validees = <UserAnswer>[];
   // Un écran de téléphone en hauteur : toute la question est visible.
@@ -43,6 +44,7 @@ Future<List<UserAnswer>> afficher(
           bookName: 'Marc',
           onValidate: validees.add,
           result: result,
+          encouragement: encouragement,
           onNext: () {},
         ),
       ),

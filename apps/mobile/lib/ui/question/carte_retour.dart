@@ -49,6 +49,7 @@ class CarteRetour extends StatelessWidget {
           children: [
             // Annoncé dès qu'il apparaît.
             Semantics(
+              container: true,
               liveRegion: true,
               header: true,
               label: statut,
