@@ -9,6 +9,15 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 4. L'ordre de travail de chacun est dans `docs/Lumiere-Tickets.md`, section 1, « Ordre conseillé en J1 ».
 
 ---
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-045, patron CHAPITRE
+
+**Fait (branche `cursor/lum-045-chapitre-4106`, sur LUM-044)**
+- `generateChapter` : énoncé avec forme génitive du livre, distracteurs par écarts 4.3, réduction du nombre de choix, indisponible si 1 chapitre.
+- Tests `test/patterns/chapitre_test.dart` : Jude indisponible, Marc lignes 1 et 9, livre court.
+
+**Suite pour Elie224** : LUM-047 / LUM-048 / LUM-046 (après 036) selon l’ordre J1.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-044, patron TROU_LIBRE
 
 **Fait (branche `cursor/lum-044-trou-libre-4106`, sur LUM-043)**
