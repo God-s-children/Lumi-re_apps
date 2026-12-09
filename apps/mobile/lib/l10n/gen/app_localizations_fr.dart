@@ -30,7 +30,80 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String get livreRevision => 'Révision';
+  String get livreChargement => 'Lecture de votre progression…';
+
+  @override
+  String livreProgression(int vus, int total, int pourcentage) {
+    return '$vus versets vus sur $total ($pourcentage %)';
+  }
+
+  @override
+  String get livreEtatVerrouille => 'Verrouillé';
+
+  @override
+  String get livreEtatOuvert => 'Ouvert';
+
+  @override
+  String get livreEtatEnCours => 'En cours';
+
+  @override
+  String get livreEtatTermine => 'Terminé';
+
+  @override
+  String livreCommentOuvrir(int n) {
+    return 'Validez $n séries du niveau précédent pour l\'ouvrir.';
+  }
+
+  @override
+  String livreSeriesValidees(int validees, int requises) {
+    return 'Séries validées : $validees sur $requises pour ouvrir le niveau suivant.';
+  }
+
+  @override
+  String get livreNiveauTermine => 'Tous les versets de ce niveau sont vus.';
+
+  @override
+  String livreSerieEnCours(int suivante, int total) {
+    return 'Série en cours : question $suivante sur $total.';
+  }
+
+  @override
+  String get livreSerieEnCoursSansTotal => 'Une série est en cours.';
+
+  @override
+  String livreDerniereValidee(int score, int total) {
+    return 'Dernière série : $score/$total, validée.';
+  }
+
+  @override
+  String livreDerniereNonValidee(int score, int total) {
+    return 'Dernière série : $score/$total, non validée.';
+  }
+
+  @override
+  String get livreDerniereAbandonnee => 'Dernière série : abandonnée.';
+
+  @override
+  String get livreContinuer => 'Continuer';
+
+  @override
+  String get livreNouvelleSerie => 'Nouvelle série';
+
+  @override
+  String livreActionNiveau(int n, String action) {
+    return 'Niveau $n : $action';
+  }
+
+  @override
+  String livreRevisionDue(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Révision : $n versets à revoir',
+      one: 'Révision : 1 verset à revoir',
+    );
+    return '$_temp0';
+  }
 
   @override
   String serieTitre(String nom, int n) {

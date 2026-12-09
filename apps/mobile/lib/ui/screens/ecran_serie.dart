@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/couche_donnees.dart';
 import '../../providers/jeu.dart';
+import '../../providers/livre.dart';
 import '../../series/session_serie.dart';
 import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
@@ -52,18 +53,31 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
       niveau: widget.niveau,
     );
     // La barre du haut (bouton « Abandonner ») dépend aussi de la session.
-    if (mounted) setState(() => _session = session);
+    if (mounted) {
+      setState(() => _session = session);
+      _journalChange();
+    }
     return session;
   }
 
+  /// Le journal vient de changer (série commencée, réponse, fin, abandon) :
+  /// l'écran livre, resté dessous, relira son état (LUM-096).
+  void _journalChange() => ref.invalidate(etatDuLivreProvider(widget.idLivre));
+
   Future<void> _valider(UserAnswer reponse) async {
     await _session!.valider(reponse);
-    if (mounted) setState(() {});
+    if (mounted) {
+      setState(() {});
+      _journalChange();
+    }
   }
 
   Future<void> _suivante() async {
     await _session!.suivante();
-    if (mounted) setState(() {});
+    if (mounted) {
+      setState(() {});
+      _journalChange();
+    }
   }
 
   Future<void> _abandonner() async {
@@ -87,7 +101,9 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     );
     if (confirme != true) return;
     await _session!.abandonner();
-    if (mounted) context.go('/livre/${widget.idLivre}');
+    if (!mounted) return;
+    _journalChange();
+    context.go('/livre/${widget.idLivre}');
   }
 
   @override
