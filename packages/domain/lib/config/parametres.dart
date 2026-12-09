@@ -78,6 +78,26 @@ const int generatorGoldenCount = 100;
 // Validateur (section 10)
 // ---------------------------------------------------------------------------
 
+/// Fautes de frappe tolérées par mot (VAL-03, section 4.4), selon la
+/// sévérité (`lenient`, `normal`, `strict`) et la longueur du mot attendu :
+/// `[4 lettres ou moins, 5 à 8, 9 ou plus]`. Une faute est une lettre en
+/// trop, en moins, remplacée, ou deux lettres voisines inversées.
+const Map<String, List<int>> typoToleranceBySeverity = {
+  'lenient': [0, 1, 2],
+  'normal': [0, 1, 1],
+  'strict': [0, 0, 1],
+};
+
+/// Longueur maximale d'un mot « court » (VAL-03) : 4 lettres.
+const int shortWordMaxLength = 4;
+
+/// Longueur maximale d'un mot « moyen » (VAL-03) : 8 lettres.
+const int mediumWordMaxLength = 8;
+
+/// Fautes tolérées au plus sur un nom propre, quelle que soit la sévérité
+/// (VAL-04).
+const int properNameMaxTypos = 1;
+
 /// Nombre minimal de cas annotés du corpus de test du validateur
 /// (`VAL_CORPUS_MIN`, VAL-08).
 const int validatorTestCorpusMin = 300;
