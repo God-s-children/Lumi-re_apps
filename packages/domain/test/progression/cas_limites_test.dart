@@ -121,6 +121,8 @@ void main() {
     }
     expect(resumeIndex(serie, await etat()), isNull);
     await journal.append(seriesCompleted(serie, stamp(at(0, 30))));
+    await persistSeries(stockage, serie.copyWith(state: SeriesState.passed));
+    expect(await stockage.load('serie-1'), isNull);
     final e = await etat();
     expect(
       seriesStateOf(

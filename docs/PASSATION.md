@@ -3,14 +3,18 @@
 
 ## 10 décembre 2026 — Elie224 (Dev A) : correctifs audit SQL/perf (côté domain)
 
-**Fait (branche `cursor/sql-empty-in-lexique-4106`)**
+**Fait (branche `cursor/sql-empty-in-lexique-4106`, PR #195)**
 - `SqlCorpusRepository.verses([])` : retour immédiat (évite `IN ()`).
 - `properNames()` : cache par instance de dépôt.
-- Ping Djo (#188) : SHA-256 Web, journal en RAM, séries sans purge, `customSelect`.
+- **PERF-01** : `LiveJournal` — `UserState` en mémoire, `append` via `applyEvent` (plus de `all()` à chaque réponse).
+- **PERF-02** : `SeriesStore.delete` / `purgeFinished` + `persistSeries` (JSON série retiré après fin/abandon).
+- Ping Djo (#188) : SEC-01 SHA-256 Web, SQL-03 `customSelect`, SEC-02 `user_version`.
 
-**Suite pour Elie224** : relecture Djo ; LUM-037 / annotations si libre.
+**CI** : job bloqué par billing Actions org (pas un échec de tests) — à corriger dans Billing & plans, puis relancer.
 
-**Pour Djo145** : traiter SEC-01 / PERF-01 sur #188 (détails dans le commentaire PR).
+**Suite pour Elie224** : brancher l’UI sur `LiveJournal` ; LUM-037 / annotations si libre.
+
+**Pour Djo145** : SEC-01 sur #188 ; utiliser `LiveJournal` + `purgeFinished` côté Web/Android.
 
 ---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-065 compatibilité des modèles
