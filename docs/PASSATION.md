@@ -1,6 +1,33 @@
 # Passation entre développeurs
 
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-093, calculs hors du fil d'interface
+
+**Fait (branche `lum-093-calculs-hors-fil`, partie de `lum-099-revision`)**
+- `apps/mobile/lib/calcul/` :
+  - `Executeur` : lance un calcul (fonction de premier niveau + argument, comme `compute`). Android : `Isolate.run`. Web : pas d'isolat, le calcul attend le prochain tour de la boucle d'événements puis tourne dans le fil d'interface. `ExecuteurDirect` pour les tests.
+  - `chargerInstantane` : tout ce que le corpus sait d'un livre, lu une fois et gardé en mémoire. Le générateur fait une lecture par verset (723 requêtes pour une série de Marc) ; sur l'instantané, plus aucune.
+  - `GenerateurHorsFil` : lit le livre une fois, puis construit chaque série par l'exécuteur. Même série que le générateur appelé directement (GEN-01), vérifié en découverte et en révision.
+- `executeurProvider`, `calculEnCoursProvider` (état de chargement) et `IndicateurCalcul` (barre fine sous la barre du haut de l'écran de série, annoncée aux lecteurs d'écran).
+- Projections complètes passées par l'exécuteur : état du livre, révisions proposées sur l'accueil, ouverture d'une série, bilan.
+- **`packages/domain`, générateur (code d'Elie224, à relire)** : `DiscoverySeriesGenerator(corpus, {pause})`. `pause`, si elle est donnée, est appelée entre deux questions ; sur le Web l'application s'en sert pour rendre la main. Sans elle, rien ne change ; avec elle, la série est la même (testé).
+- `generateurProvider` passe déjà par `GenerateurHorsFil`, mais sa fabrique donne encore le faux générateur : LUM-094 change `fabriqueGenerateur` et la version, rien d'autre.
+- Tests : `test/calcul/` (instantané, mêmes séries dans un autre isolat et par étapes, exécuteur, état de chargement, projections), `test/ui/indicateur_calcul_test.dart`, `integration_test/perf_serie_test.dart`.
+- Les tests de widgets tournent sur une horloge simulée : ils remplacent `executeurProvider` par `ExecuteurDirect` (pas de vrai isolat).
+
+**Mesures (vrai corpus complet `build/corpus.sqlite`, poste de bureau)**
+- Une série de Marc directement sur SQLite : 400 ms, 723 requêtes. Lecture de l'instantané : 160 ms, une fois par livre.
+- Calcul seul d'une série : **190 ms pour Marc, 530 ms pour les Psaumes** (VM) ; 260 ms et 620 ms dans Chrome. D'un bloc dans le fil d'interface, c'est un gel visible : l'isolat est nécessaire.
+- Tout ce coût vient d'**un seul motif, `fillBlankChoice`** : environ 27 ms par question sur Marc, 85 ms sur les Psaumes (il grandit avec le livre). Les autres motifs prennent moins d'1 ms. Sur les Psaumes, c'est au-dessus du budget de 50 ms par question de GEN-10, que LUM-053 mesure sur un petit corpus de démonstration. **À voir avec Elie224.**
+
+**Critère d'acceptation (aucune image de plus de 50 ms)**
+- **Android** : `integration_test/perf_serie_test.dart` sur l'émulateur (Pixel, API 36, mode debug, corpus embarqué Marc 1 à 4) : 8 séries construites en 574 ms pendant une animation, 93 images, médiane 21 ms, **pire image 25 ms, aucune au-dessus de 50 ms**. La capture de la frise DevTools sur l'appareil de référence reste à faire (pas d'appareil physique sur ce poste).
+- **Web : non tenu pour l'instant.** Le découpage entre deux questions ramène le gel d'une série de Marc de 260 ms à des étapes de 35 à 54 ms dans Chrome sur un poste de bureau (100 ms pour les Psaumes) : au-dessus de 50 ms sur un téléphone. Une étape, c'est une question `fillBlankChoice` ; on ne peut pas la couper de l'extérieur. Deux suites possibles, à décider : alléger ce motif dans le générateur (profite aussi à Android), ou un web worker dédié comme le prévoit le ticket.
+
+**Suite** : décider avec Elie224 de la suite pour le Web (motif `fillBlankChoice` ou web worker), puis LUM-094 et LUM-103.
+
+---
+
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-092, corrections de l'audit d'Elie224 (SEC-01, SEC-02, SQL-03)
 
 **Fait (branche `lum-092-donnees-web`, PR #188)**
