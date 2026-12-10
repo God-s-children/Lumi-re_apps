@@ -283,6 +283,9 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get calculEnCours => 'Calcul en cours';
+
+  @override
   String get serieChargement => 'Préparation de la série…';
 
   @override

@@ -1,5 +1,6 @@
 import 'package:domain/domain.dart';
 
+import '../calcul/executeur.dart';
 import '../data/data_layer.dart';
 
 /// Ce que l'écran livre affiche (LUM-096) : la progression, chaque niveau
@@ -158,12 +159,20 @@ EtatNiveau _niveau(
 }
 
 /// Lit le corpus et le journal de [donnees], puis calcule l'état du livre.
+///
+/// La projection du journal est faite par [executeur] (LUM-093) : hors du
+/// fil d'interface quand c'est celui de la plateforme.
 Future<EtatLivre> chargerEtatLivre(
   DataLayer donnees,
   String idLivre, {
   DateTime? maintenant,
-}) async => etatLivre(
+  Executeur executeur = const ExecuteurDirect(),
+}) async => executeur.executer(_etatLivre, (
   faits: await loadBookFacts(donnees.corpus, idLivre),
   journal: await donnees.events.byBook(idLivre),
   maintenant: maintenant ?? DateTime.now().toUtc(),
-);
+));
+
+EtatLivre _etatLivre(
+  ({BookFacts faits, List<JournalEvent> journal, DateTime maintenant}) a,
+) => etatLivre(faits: a.faits, journal: a.journal, maintenant: a.maintenant);
