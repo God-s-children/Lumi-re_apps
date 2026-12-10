@@ -7,6 +7,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:crypto/crypto.dart';
 import 'package:domain/domain.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -29,7 +30,13 @@ class CorpusEnVersion extends CachingAssetBundle {
     if (key == corpusAsset) return ByteData.sublistView(corpus);
     if (key == corpusManifestAsset) {
       return ByteData.sublistView(
-        utf8.encode(jsonEncode({'corpus_version': version})),
+        utf8.encode(
+          jsonEncode({
+            'corpus_version': version,
+            // Sans empreinte, le corpus est refusé (SEC-01).
+            'sha256': sha256.convert(corpus).toString(),
+          }),
+        ),
       );
     }
     return rootBundle.load(key);
