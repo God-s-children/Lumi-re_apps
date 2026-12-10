@@ -11,10 +11,15 @@ import 'package:domain/testing/testing.dart';
 ///
 /// Il répond comme le corpus pour [bookId] ; pour un autre livre, il ne
 /// connaît rien.
+///
+/// [ligneDeGrille], si elle est donnée, remplace la ligne de grille de tous
+/// les niveaux du livre : c'est l'outil de test qui fait apparaître les 7
+/// patrons (LUM-094). Le reste de l'instantané ne change pas.
 Future<InMemoryCorpus> chargerInstantane(
   CorpusRepository corpus,
-  String bookId,
-) async {
+  String bookId, {
+  int? ligneDeGrille,
+}) async {
   final manifest = await corpus.manifest();
   final book = await corpus.book(bookId);
   if (book == null) return InMemoryCorpus(manifest: manifest);
@@ -23,7 +28,10 @@ Future<InMemoryCorpus> chargerInstantane(
   final verses = [
     for (final c in chapters) ...await corpus.chapterVerses(bookId, c.number),
   ];
-  final allocations = await corpus.levelAllocations(bookId);
+  final allocations = [
+    for (final a in await corpus.levelAllocations(bookId))
+      ligneDeGrille == null ? a : a.copyWith(gridRow: ligneDeGrille),
+  ];
 
   // Les annotations des niveaux viennent en une requête par niveau ; celles
   // des versets hors niveau (non éligibles), une par une.

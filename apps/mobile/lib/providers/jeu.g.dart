@@ -8,36 +8,24 @@ part of 'jeu.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// Le générateur de séries, hors du fil d'interface (LUM-093) : le livre
-/// est lu une fois, puis la série est construite par l'[executeurProvider].
-///
-/// **Provisoire** : la fabrique donne le faux générateur de LUM-040 (sept
-/// questions fixes sur Marc), comme le prévoit LUM-097 ; le vrai générateur
-/// (Elie224, LUM-041 à 053) le remplace dans LUM-094, en changeant
-/// [fabriqueGenerateur] et la version.
+/// Le générateur de séries : le vrai générateur (Elie224, LUM-041 à 053),
+/// hors du fil d'interface (LUM-093). Le livre est lu une fois, puis la
+/// série est construite par l'[executeurProvider].
 
 @ProviderFor(generateur)
 final generateurProvider = GenerateurProvider._();
 
-/// Le générateur de séries, hors du fil d'interface (LUM-093) : le livre
-/// est lu une fois, puis la série est construite par l'[executeurProvider].
-///
-/// **Provisoire** : la fabrique donne le faux générateur de LUM-040 (sept
-/// questions fixes sur Marc), comme le prévoit LUM-097 ; le vrai générateur
-/// (Elie224, LUM-041 à 053) le remplace dans LUM-094, en changeant
-/// [fabriqueGenerateur] et la version.
+/// Le générateur de séries : le vrai générateur (Elie224, LUM-041 à 053),
+/// hors du fil d'interface (LUM-093). Le livre est lu une fois, puis la
+/// série est construite par l'[executeurProvider].
 
 final class GenerateurProvider
     extends
         $FunctionalProvider<SeriesGenerator, SeriesGenerator, SeriesGenerator>
     with $Provider<SeriesGenerator> {
-  /// Le générateur de séries, hors du fil d'interface (LUM-093) : le livre
-  /// est lu une fois, puis la série est construite par l'[executeurProvider].
-  ///
-  /// **Provisoire** : la fabrique donne le faux générateur de LUM-040 (sept
-  /// questions fixes sur Marc), comme le prévoit LUM-097 ; le vrai générateur
-  /// (Elie224, LUM-041 à 053) le remplace dans LUM-094, en changeant
-  /// [fabriqueGenerateur] et la version.
+  /// Le générateur de séries : le vrai générateur (Elie224, LUM-041 à 053),
+  /// hors du fil d'interface (LUM-093). Le livre est lu une fois, puis la
+  /// série est construite par l'[executeurProvider].
   GenerateurProvider._()
     : super(
         from: null,
@@ -71,7 +59,7 @@ final class GenerateurProvider
   }
 }
 
-String _$generateurHash() => r'1a1c88f93892c9242c67b824d491fa4efe2b5dd1';
+String _$generateurHash() => r'e2c3f0e0ad681ec4868607570b8fab58b0b8ce9b';
 
 /// Le validateur des réponses (LUM-060 à 063), avec le lexique des noms
 /// propres du corpus.

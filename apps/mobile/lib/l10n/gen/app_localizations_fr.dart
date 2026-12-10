@@ -283,6 +283,42 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get outilsTestTitre => 'Outils de test';
+
+  @override
+  String get outilsTestAvertissement =>
+      'Pour les essais seulement : absents de l\'application publiée.';
+
+  @override
+  String outilsTestHorloge(int jours) {
+    String _temp0 = intl.Intl.pluralLogic(
+      jours,
+      locale: localeName,
+      other: 'Horloge : avancée de $jours jours.',
+      one: 'Horloge : avancée d\'1 jour.',
+      zero: 'Horloge : heure réelle.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get outilsTestAvancerUnJour => 'Avancer d\'un jour';
+
+  @override
+  String get outilsTestRemettreHorloge => 'Revenir à l\'heure réelle';
+
+  @override
+  String get outilsTestLigneCorpus => 'Ligne de grille : celle du niveau.';
+
+  @override
+  String outilsTestLigneForcee(int ligne) {
+    return 'Ligne de grille imposée : $ligne.';
+  }
+
+  @override
+  String get outilsTestLigneAucune => 'Celle du niveau';
+
+  @override
   String get calculEnCours => 'Calcul en cours';
 
   @override

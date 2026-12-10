@@ -10,6 +10,7 @@ import '../../providers/calcul.dart';
 import '../../providers/couche_donnees.dart';
 import '../../providers/jeu.dart';
 import '../../providers/livre.dart';
+import '../../providers/outils_test.dart';
 import '../../series/session_serie.dart';
 import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
@@ -67,6 +68,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final validateur = await ref.read(validateurProvider.future);
     final encouragements = await ref.read(encouragementsProvider.future);
     final executeur = ref.read(executeurProvider);
+    final horloge = ref.read(horlogeProvider);
     final niveau = widget.niveau;
     final session = niveau == null
         ? await SessionSerie.ouvrirRevision(
@@ -75,6 +77,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
             validateur: validateur,
             encouragements: encouragements,
             executeur: executeur,
+            maintenant: horloge,
             idLivre: widget.idLivre,
           )
         : await SessionSerie.ouvrir(
@@ -83,6 +86,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
             validateur: validateur,
             encouragements: encouragements,
             executeur: executeur,
+            maintenant: horloge,
             idLivre: widget.idLivre,
             niveau: niveau,
           );
@@ -91,7 +95,11 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final sansQuestion =
         session == null &&
         niveau == null &&
-        (await chargerEtatLivre(donnees, widget.idLivre)).revisionProposee;
+        (await chargerEtatLivre(
+          donnees,
+          widget.idLivre,
+          maintenant: horloge(),
+        )).revisionProposee;
     // La barre du haut (bouton « Abandonner ») dépend aussi de la session.
     if (mounted) {
       setState(() {

@@ -526,6 +526,54 @@ abstract class AppLocalizations {
   /// **'{livre} {chapitre}:{verset}'**
   String questionReference(String livre, int chapitre, int verset);
 
+  /// No description provided for @outilsTestTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Outils de test'**
+  String get outilsTestTitre;
+
+  /// No description provided for @outilsTestAvertissement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pour les essais seulement : absents de l\'application publiée.'**
+  String get outilsTestAvertissement;
+
+  /// No description provided for @outilsTestHorloge.
+  ///
+  /// In fr, this message translates to:
+  /// **'{jours, plural, =0{Horloge : heure réelle.} =1{Horloge : avancée d\'1 jour.} other{Horloge : avancée de {jours} jours.}}'**
+  String outilsTestHorloge(int jours);
+
+  /// No description provided for @outilsTestAvancerUnJour.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avancer d\'un jour'**
+  String get outilsTestAvancerUnJour;
+
+  /// No description provided for @outilsTestRemettreHorloge.
+  ///
+  /// In fr, this message translates to:
+  /// **'Revenir à l\'heure réelle'**
+  String get outilsTestRemettreHorloge;
+
+  /// No description provided for @outilsTestLigneCorpus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ligne de grille : celle du niveau.'**
+  String get outilsTestLigneCorpus;
+
+  /// No description provided for @outilsTestLigneForcee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ligne de grille imposée : {ligne}.'**
+  String outilsTestLigneForcee(int ligne);
+
+  /// No description provided for @outilsTestLigneAucune.
+  ///
+  /// In fr, this message translates to:
+  /// **'Celle du niveau'**
+  String get outilsTestLigneAucune;
+
   /// Annoncé aux lecteurs d'écran pendant la construction d'une série ou d'un bilan.
   ///
   /// In fr, this message translates to:

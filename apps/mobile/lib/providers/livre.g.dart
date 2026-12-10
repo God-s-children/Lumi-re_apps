@@ -70,7 +70,7 @@ final class EtatDuLivreProvider
   }
 }
 
-String _$etatDuLivreHash() => r'1ff9707b9feaddf60525cee72d3a36a046f6750a';
+String _$etatDuLivreHash() => r'c314da6d9ab3b5fe1925a1b8e32df00b8d6a581b';
 
 /// L'état d'un livre pour son écran (LUM-096), relu dans le journal. À
 /// invalider quand une série a changé le journal.
@@ -147,4 +147,4 @@ final class RevisionsProposeesProvider
 }
 
 String _$revisionsProposeesHash() =>
-    r'0c46c0c966b5e942a9471b66047b22b52b98efbc';
+    r'837fd72bee30d7cb26c100c73b543204fea9a5b5';
