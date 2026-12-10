@@ -60,6 +60,8 @@ void main() {
     final choisis = await corpus.verses(['Mark.4.39', 'Mark.1.1', 'Inconnu']);
     expect(choisis.map((v) => v.id), ['Mark.1.1', 'Mark.4.39']);
     expect(await corpus.verse('Mark.5.1'), isNull);
+    // Liste vide : pas de `IN ()` (audit SQL-02).
+    expect(await corpus.verses(const []), isEmpty);
   });
 
   test(
@@ -117,5 +119,7 @@ void main() {
     final noms = await corpus.properNames();
     expect(noms.map((n) => n.normalizedForm), contains('jesus'));
     expect(noms.map((n) => n.canonicalForm), contains('Lévi'));
+    // Deuxième appel : même instance mise en cache (audit PERF-03).
+    expect(identical(await corpus.properNames(), noms), isTrue);
   });
 }

@@ -1,6 +1,18 @@
 # Passation entre développeurs
 
 
+## 10 décembre 2026 — Elie224 (Dev A) : correctifs audit SQL/perf (côté domain)
+
+**Fait (branche `cursor/sql-empty-in-lexique-4106`)**
+- `SqlCorpusRepository.verses([])` : retour immédiat (évite `IN ()`).
+- `properNames()` : cache par instance de dépôt.
+- Ping Djo (#188) : SHA-256 Web, journal en RAM, séries sans purge, `customSelect`.
+
+**Suite pour Elie224** : relecture Djo ; LUM-037 / annotations si libre.
+
+**Pour Djo145** : traiter SEC-01 / PERF-01 sur #188 (détails dans le commentaire PR).
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-065 compatibilité des modèles
 
 **Fait (branche `cursor/lum-065-compatibilite-4106`, sur `main` après #168)**
