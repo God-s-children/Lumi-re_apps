@@ -5,6 +5,7 @@ import 'dart:typed_data';
 import 'package:path/path.dart' as p;
 
 import 'corpus_assets.dart';
+import 'corpus_database.dart';
 
 export 'corpus_assets.dart';
 
@@ -17,10 +18,17 @@ export 'corpus_assets.dart';
 /// puis supprime les anciens. La base de l'utilisateur (`user.sqlite`) n'est
 /// jamais touchée. La copie passe par un fichier temporaire renommé à la
 /// fin : un arrêt pendant la copie ne laisse pas de corpus à moitié écrit.
+///
+/// Avant la copie, les octets sont comparés à l'empreinte SHA-256 du
+/// manifeste ([checkCorpusBytes]) : un corpus altéré n'est pas installé.
+/// Le numéro de schéma attendu par Drift ([userVersion]) est inscrit dans
+/// la copie **ici, une fois** : le fichier installé n'est ensuite ouvert
+/// qu'en lecture seule.
 Future<File> installCorpus(
   Directory directory, {
   required Future<String> Function(String asset) loadString,
   required Future<ByteData> Function(String asset) loadBytes,
+  int userVersion = CorpusDatabase.version,
 }) async {
   final manifest =
       jsonDecode(await loadString(corpusManifestAsset)) as Map<String, dynamic>;
@@ -31,11 +39,18 @@ Future<File> installCorpus(
     p.join(folder.path, 'corpus-${safeCorpusVersion(version)}.sqlite'),
   );
 
-  if (!target.existsSync()) {
+  // Une copie faite avant que le numéro de schéma soit inscrit à
+  // l'installation est refaite : elle ne s'ouvrirait pas en lecture seule.
+  if (!target.existsSync() || _userVersion(target) != userVersion) {
     final data = await loadBytes(corpusAsset);
+    final bytes = data.buffer.asUint8List(
+      data.offsetInBytes,
+      data.lengthInBytes,
+    );
+    checkCorpusBytes(bytes, manifest);
     final temporary = File('${target.path}.tmp');
     await temporary.writeAsBytes(
-      data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
+      withUserVersion(bytes, userVersion),
       flush: true,
     );
     await temporary.rename(target.path);
@@ -48,4 +63,13 @@ Future<File> installCorpus(
     }
   }
   return target;
+}
+
+int? _userVersion(File file) {
+  final reader = file.openSync();
+  try {
+    return userVersionOf(reader.readSync(sqliteHeaderLength));
+  } finally {
+    reader.closeSync();
+  }
 }

@@ -58,10 +58,7 @@ Future<DataLayer> openDataLayer() async {
     databaseName: corpusName,
     sqlite3Uri: _sqlite3,
     driftWorkerUri: _worker,
-    initializeDatabase: () async => withUserVersion(
-      await _download(ui_web.assetManager.getAssetUrl(corpusAsset)),
-      CorpusDatabase.version,
-    ),
+    initializeDatabase: () => _verifiedCorpus(manifest),
   );
   final user = await WasmDatabase.open(
     databaseName: userDatabaseName,
@@ -92,6 +89,31 @@ Future<DataLayer> openDataLayer() async {
       await userDb.close();
     },
   );
+}
+
+/// Le corpus téléchargé, **vérifié** contre l'empreinte SHA-256 de
+/// [manifest] avant d'être remis à SQLite ([checkCorpusBytes]), puis marqué
+/// du numéro de schéma de Drift.
+///
+/// Si le fichier reçu n'est pas le bon (réponse tronquée, cache périmé), il
+/// est redemandé une fois à une adresse que le cache ne connaît pas. Au
+/// second échec, l'erreur remonte : la base n'est pas créée, et le prochain
+/// démarrage réessaiera.
+Future<Uint8List> _verifiedCorpus(Map<String, dynamic> manifest) async {
+  final url = ui_web.assetManager.getAssetUrl(corpusAsset);
+  Uint8List bytes;
+  try {
+    bytes = await _download(url);
+    checkCorpusBytes(bytes, manifest);
+  } on CorpusIntegrityException {
+    bytes = await _download(
+      Uri.parse(url)
+          .replace(queryParameters: {'sha256': '${manifest['sha256'] ?? ''}'})
+          .toString(),
+    );
+    checkCorpusBytes(bytes, manifest);
+  }
+  return withUserVersion(bytes, CorpusDatabase.version);
 }
 
 /// Télécharge [url] en suivant la progression dans
