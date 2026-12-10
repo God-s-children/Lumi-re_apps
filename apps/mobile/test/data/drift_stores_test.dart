@@ -160,4 +160,53 @@ void main() {
     addTearDown(seconde.close);
     expect((await DriftEventStore(seconde).all()).single.eventId, 'a');
   });
+
+  group(
+    'DriftSqlReader : une seule lecture, valeurs en paramètres (SQL-03)',
+    () {
+      void refuse(String sql, [List<Object?> arguments = const []]) => expect(
+        () => checkReadOnlySql(sql, arguments),
+        throwsArgumentError,
+        reason: sql,
+      );
+
+      test('les lectures du dépôt passent', () {
+        checkReadOnlySql('SELECT * FROM books ORDER BY rang', const []);
+        checkReadOnlySql('SELECT * FROM books WHERE id = ?', const ['Mark']);
+        checkReadOnlySql('select * from verses where id in (?, ?)', const [
+          'a',
+          'b',
+        ]);
+        checkReadOnlySql('WITH t AS (SELECT 1) SELECT * FROM t', const []);
+      });
+
+      test('une écriture est refusée', () {
+        refuse('DELETE FROM verses');
+        refuse('UPDATE meta SET value = ?', ['x']);
+        refuse('PRAGMA query_only = OFF');
+        refuse('ATTACH DATABASE ? AS autre', ['x']);
+      });
+
+      test('une seconde instruction est refusée', () {
+        refuse('SELECT * FROM books; DROP TABLE verses');
+      });
+
+      test('une valeur collée dans le texte est refusée', () {
+        // Ce que donnerait une saisie concaténée au lieu d'un paramètre.
+        refuse("SELECT * FROM books WHERE id = 'Mark'");
+        refuse("SELECT * FROM books WHERE id = '' OR 1=1 --'");
+        refuse('SELECT * FROM books /* tout */');
+      });
+
+      test('autant de ? que de paramètres', () {
+        refuse('SELECT * FROM books WHERE id = ?');
+        refuse('SELECT * FROM books', ['Mark']);
+      });
+
+      test('le lecteur applique le contrôle avant d\'interroger la base', () {
+        final lecteur = DriftSqlReader(db);
+        expect(lecteur.select('DELETE FROM events'), throwsArgumentError);
+      });
+    },
+  );
 }

@@ -11,7 +11,8 @@ jobs:
   verifier:
     name: Formatage, analyse et tests
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # LUM-065 : la batterie compatibilite (1 000 séries × VM+Chrome) dépasse 20 min.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
 
@@ -32,7 +33,8 @@ jobs:
 
       - name: Tests du paquet domain
         working-directory: packages/domain
-        run: dart test
+        # -x compatibilite : la batterie LUM-065 tourne ensuite sur VM et Chrome.
+        run: dart test -x compatibilite
 
       - name: Tests du texte dans le navigateur (LUM-013)
         working-directory: packages/domain
@@ -41,6 +43,10 @@ jobs:
       - name: Déterminisme PRNG VM et Chrome (LUM-042)
         working-directory: packages/domain
         run: dart test -p vm,chrome -t determinisme
+
+      - name: Compatibilité des modèles VM et Chrome (LUM-065)
+        working-directory: packages/domain
+        run: dart test -p vm,chrome -t compatibilite
 
       - name: Tests des outils du corpus
         working-directory: packages/corpus_tools
