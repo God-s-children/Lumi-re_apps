@@ -1,6 +1,20 @@
 # Passation entre développeurs
 
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-103, déploiement Web sur Cloudflare Pages
+
+**Fait (branche `lum-103-deploiement-web`, partie de `lum-093-calculs-hors-fil`)**
+- `.github/workflows/deploiement-web.yml` : construit le site (`flutter build web --release --wasm --no-web-resources-cdn`) et le publie sur Cloudflare Pages. Aperçu à chaque pull request (`pr-<numéro>`), aperçu `main` à chaque fusion, production à chaque tag `v*`. Après la publication, il vérifie par `curl` les en-têtes COOP et COEP, une adresse profonde et le type du WebAssembly.
+- `apps/mobile/web/_headers` et `_redirects`.
+- `docs/DEPLOIEMENT-WEB.md` : la mise en place (compte, projet, jeton, secrets) et les tests manuels.
+- **Rien n'est encore en ligne** : le projet Cloudflare et les deux secrets GitHub restent à créer (`docs/DEPLOIEMENT-WEB.md`). Sans eux, le workflow ne fait rien et ne met aucune pull request en échec. Il n'a donc jamais tourné.
+- **Vu en local dans Chrome** (version WebAssembly, servie avec COOP et COEP) : la page est isolée, les deux bases de Drift sont dans OPFS (rien dans IndexedDB), `/livre/Mark` rechargée s'ouvre, aucune requête ne part hors du site. Les fichiers `_headers` et `_redirects` eux-mêmes ne sont lus que par Cloudflare : à confirmer au premier aperçu.
+- À savoir : Cloudflare Pages refuse tout fichier de plus de 25 Mio, et le corpus complet fait 24,85 Mio (le workflow échoue avec un message clair au-delà).
+
+**Suite** : créer le projet Cloudflare et les secrets, puis tests manuels sur Android et iPhone ; LUM-094 avec Elie224.
+
+---
+
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-093, calculs hors du fil d'interface
 
 **Fait (branche `lum-093-calculs-hors-fil`, partie de `lum-099-revision`)**
