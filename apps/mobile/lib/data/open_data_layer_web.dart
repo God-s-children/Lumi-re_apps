@@ -4,6 +4,7 @@ import 'dart:js_interop';
 import 'dart:ui_web' as ui_web;
 
 import 'package:domain/domain.dart';
+import 'package:drift/drift.dart' show Variable;
 import 'package:drift/wasm.dart';
 import 'package:flutter/services.dart';
 import 'package:web/web.dart' as web;
@@ -42,30 +43,12 @@ Future<DataLayer> openDataLayer() async {
   final corpusName =
       'corpus-${safeCorpusVersion('${manifest['corpus_version']}')}';
 
-  // Les anciennes versions du corpus ne servent plus.
-  final probe = await WasmDatabase.probe(
-    sqlite3Uri: _sqlite3,
-    driftWorkerUri: _worker,
-  );
-  for (final existing in probe.existingDatabases) {
-    final (_, name) = existing;
-    if (name.startsWith('corpus-') && name != corpusName) {
-      await probe.deleteDatabase(existing);
-    }
-  }
-
-  final corpus = await WasmDatabase.open(
-    databaseName: corpusName,
-    sqlite3Uri: _sqlite3,
-    driftWorkerUri: _worker,
-    initializeDatabase: () => _verifiedCorpus(manifest),
-  );
+  final corpusDb = await _openCorpus(manifest, corpusName);
   final user = await WasmDatabase.open(
     databaseName: userDatabaseName,
     sqlite3Uri: _sqlite3,
     driftWorkerUri: _worker,
   );
-  final corpusDb = CorpusDatabase(corpus.resolvedExecutor);
   final userDb = UserDatabase(user.resolvedExecutor);
 
   final persistent = await _requestPersistentStorage();
@@ -89,6 +72,108 @@ Future<DataLayer> openDataLayer() async {
       await userDb.close();
     },
   );
+}
+
+/// Ouvre la base [corpusName] du navigateur, en la créant s'il le faut à
+/// partir du corpus téléchargé et vérifié.
+///
+/// Le corpus est téléchargé **avant** l'ouverture : s'il est refusé, aucune
+/// base n'est créée. Une fois la base ouverte, on vérifie qu'elle contient
+/// bien le corpus du manifeste ; une base vide ou d'une autre version
+/// (démarrage interrompu, stockage abîmé) est supprimée et refaite une
+/// fois. Cette lecture force aussi Drift, qui n'ouvre une base qu'à sa
+/// première requête, à le faire pendant l'écran de chargement.
+Future<CorpusDatabase> _openCorpus(
+  Map<String, dynamic> manifest,
+  String corpusName, {
+  bool secondTry = false,
+}) async {
+  // Sans `databaseName`, la sonde ne voit pas les bases d'IndexedDB : le
+  // corpus serait retéléchargé à chaque démarrage.
+  final probe = await WasmDatabase.probe(
+    sqlite3Uri: _sqlite3,
+    driftWorkerUri: _worker,
+    databaseName: corpusName,
+  );
+  final exists = probe.existingDatabases.any((e) => e.$2 == corpusName);
+
+  // Les anciennes versions du corpus ne servent plus.
+  final old = <ExistingDatabase>{
+    for (final e in probe.existingDatabases)
+      if (e.$2 != corpusName && e.$2.startsWith('corpus-')) e,
+    for (final name in await _indexedDbNames())
+      if (name != corpusName && name.startsWith('corpus-'))
+        (WebStorageApi.indexedDb, name),
+  };
+  for (final existing in old) {
+    try {
+      await probe.deleteDatabase(existing);
+    } on Object {
+      // Une ancienne version qui reste ne gêne pas la nouvelle.
+    }
+  }
+
+  Uint8List? bytes = exists ? null : await _verifiedCorpus(manifest);
+  final corpus = await WasmDatabase.open(
+    databaseName: corpusName,
+    sqlite3Uri: _sqlite3,
+    driftWorkerUri: _worker,
+    initializeDatabase: () async => bytes ??= await _verifiedCorpus(manifest),
+  );
+  final db = CorpusDatabase(corpus.resolvedExecutor);
+
+  Object? problem;
+  try {
+    final rows = await db
+        .customSelect(
+          'SELECT value FROM meta WHERE key = ?',
+          variables: [const Variable('corpus_version')],
+        )
+        .get();
+    final version = rows.isEmpty ? null : rows.single.data['value'];
+    if (version != '${manifest['corpus_version']}') {
+      problem = CorpusIntegrityException(
+        'la base du navigateur contient la version $version, '
+        '${manifest['corpus_version']} attendue.',
+      );
+    }
+  } on Object catch (e) {
+    problem = e;
+  }
+  if (problem == null) return db;
+
+  // La base n'est pas le corpus attendu : elle ne doit pas rester.
+  await db.close();
+  final after = await WasmDatabase.probe(
+    sqlite3Uri: _sqlite3,
+    driftWorkerUri: _worker,
+  );
+  // Dans chaque stockage, qu'il annonce cette base ou non : une base
+  // laissée à moitié créée n'est pas toujours dans la liste.
+  for (final storage in WebStorageApi.values) {
+    try {
+      await after.deleteDatabase((storage, corpusName));
+    } on Object {
+      // Ce stockage n'existe pas dans ce navigateur, ou n'a pas cette base.
+    }
+  }
+  if (secondTry) {
+    throw problem is CorpusIntegrityException
+        ? problem
+        : CorpusIntegrityException('la base du navigateur est illisible.');
+  }
+  return _openCorpus(manifest, corpusName, secondTry: true);
+}
+
+/// Les noms des bases IndexedDB de ce site ; vide si le navigateur ne sait
+/// pas les lister.
+Future<Set<String>> _indexedDbNames() async {
+  try {
+    final list = (await web.window.indexedDB.databases().toDart).toDart;
+    return {for (final info in list) info.name};
+  } on Object {
+    return {};
+  }
 }
 
 /// Le corpus téléchargé, **vérifié** contre l'empreinte SHA-256 de

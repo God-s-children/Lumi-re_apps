@@ -1,6 +1,24 @@
 # Passation entre développeurs
 
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-092, corrections de l'audit d'Elie224 (SEC-01, SEC-02, SQL-03)
+
+**Fait (branche `lum-092-donnees-web`, PR #188)**
+- **SEC-01, intégrité du corpus** : `checkCorpusBytes` (`lib/data/corpus_assets.dart`) compare les octets à l'empreinte SHA-256 du manifeste (et à sa taille) **avant** toute ouverture, sur le Web comme sur Android. Sinon `CorpusIntegrityException` : rien n'est installé. Un manifeste sans empreinte est refusé aussi.
+- **Web, trois défauts trouvés en vérifiant** :
+  - Drift n'ouvre une base qu'à sa première requête : le corpus n'était téléchargé qu'à la première lecture, après l'accueil. Il est maintenant téléchargé et vérifié pendant l'écran de chargement ;
+  - un téléchargement en échec laissait une base **vide** du même nom, gardée aux démarrages suivants. Le corpus est maintenant téléchargé avant la création de la base, et la base ouverte est contrôlée (`meta.corpus_version` = manifeste) ; une base vide ou d'une autre version est supprimée et refaite une fois ;
+  - la sonde de Drift ne voit pas les bases d'IndexedDB sans `databaseName` : les anciennes versions du corpus n'étaient pas supprimées dans ce stockage. Elles le sont maintenant (`indexedDB.databases()`).
+  - Un fichier refusé est redemandé une fois à une adresse que le cache ne connaît pas (`?sha256=…`).
+- **SEC-02, corpus jamais ouvert en écriture (Android)** : le numéro de schéma de Drift est inscrit dans les octets par `installCorpus`, une fois, avant l'écriture du fichier. `openCorpusDatabase` n'ouvre plus qu'avec `PRAGMA query_only`. Une copie installée par une version précédente (sans ce numéro) est refaite.
+- **SQL-03** : `DriftSqlReader` refuse (`checkReadOnlySql`) tout ce qui n'est pas **une** lecture (`SELECT` ou `WITH`), sans `;`, sans commentaire, sans chaîne écrite dans le texte, avec autant de `?` que de paramètres. Règle d'équipe écrite dans sa documentation : SQL figé, valeurs en paramètres.
+- Tests : `test/data/android_corpus_copy_test.dart`, `test/data/mise_a_jour_corpus_test.dart`, `test/data/drift_stores_test.dart`.
+- **Vu dans Chrome** (version compilée) : corpus tronqué → écran d'erreur, aucune base laissée ; corpus rétabli → un seul téléchargement, puis aucun au démarrage suivant ; base vide laissée par l'ancien code → supprimée et refaite ; nouvelle version du corpus → l'ancienne base est supprimée.
+- **Non refait** : le test d'intégration sur l'émulateur Android. L'ouverture Android est couverte par les tests sur la VM (même code SQLite natif).
+- PERF-01 et PERF-02 : traités par Elie224 dans #195 (`LiveJournal`, `purgeFinished`). À brancher dans l'application une fois #195 fusionnée.
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-065 compatibilité des modèles
 
 **Fait (branche `cursor/lum-065-compatibilite-4106`, sur `main` après #168)**
