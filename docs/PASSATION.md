@@ -1,6 +1,18 @@
 # Passation entre développeurs
 
 
+## 9 décembre 2026 — Elie224 (Dev A) : LUM-065 compatibilité des modèles
+
+**Fait (branche `cursor/lum-065-compatibilite-4106`, sur `main` après #168)**
+- `test/compatibilite/modeles_compatibles_test.dart` : 1 000 séries (100 × 10 lignes), mini-corpus + `corpus.sqlite` (VM), Jean 3:16 (fils/Fils/fls vs Esprit).
+- CI : `dart test -p vm,chrome -t compatibilite` ; timeout job 45 min ; `-x compatibilite` sur le `dart test` domain.
+- #168 (LUM-063) fusionnée après CI + relecture.
+
+**Suite pour Elie224** : relecture Djo de LUM-065 ; fusionner #169 si CI verte ; #170 CONFLICTING côté Djo ; ensuite LUM-037 / LUM-094.
+
+**Pour Djo145** : relire LUM-065 ; restack #170 ; prioriser LUM-064 / banque active (LUM-084–085) pour remplacer la banque de secours du test.
+
+---
 ## 2026-12-09 — LUM-048 ORDRE (correctif revue Djo #178)
 
 - `generateOrder` déduplique les libellés d’une suite (D24) ; filet `items` uniques.
