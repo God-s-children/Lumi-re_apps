@@ -96,6 +96,13 @@ class DriftSeriesStore implements SeriesStore {
 
 /// [SqlReader] (LUM-008) sur une base Drift : `SqlCorpusRepository` lit
 /// ainsi le corpus sur Android comme sur le Web.
+///
+/// **Règle** : le texte SQL est écrit dans le code, jamais construit avec
+/// une valeur venue d'ailleurs (saisie, identifiant, filtre). Toute valeur
+/// passe par un `?` et par `arguments`. Pour limiter ce qu'une entorse à
+/// cette règle pourrait faire, seule **une** requête de lecture est
+/// acceptée ([checkReadOnlySql]) ; le corpus est de plus ouvert en lecture
+/// seule.
 class DriftSqlReader implements SqlReader {
   DriftSqlReader(this._db);
 
@@ -105,14 +112,47 @@ class DriftSqlReader implements SqlReader {
   Future<List<Map<String, Object?>>> select(
     String sql, [
     List<Object?> arguments = const [],
-  ]) async => [
-    for (final row
-        in await _db
-            .customSelect(
-              sql,
-              variables: [for (final a in arguments) Variable(a)],
-            )
-            .get())
-      row.data,
-  ];
+  ]) async {
+    checkReadOnlySql(sql, arguments);
+    return [
+      for (final row
+          in await _db
+              .customSelect(
+                sql,
+                variables: [for (final a in arguments) Variable(a)],
+              )
+              .get())
+        row.data,
+    ];
+  }
+}
+
+final RegExp _readOnlyStart = RegExp(
+  r'^\s*(SELECT|WITH)\b',
+  caseSensitive: false,
+);
+
+/// Refuse (`ArgumentError`) tout [sql] qui n'est pas une seule requête de
+/// lecture dont chaque valeur est un paramètre :
+/// - il commence par `SELECT` ou `WITH` ;
+/// - il ne contient ni `;` (une seule instruction), ni commentaire, ni
+///   chaîne ou nombre écrit en dur à la place d'un paramètre entre
+///   guillemets simples ;
+/// - il a autant de `?` que d'[arguments].
+void checkReadOnlySql(String sql, List<Object?> arguments) {
+  String? reason;
+  if (!_readOnlyStart.hasMatch(sql)) {
+    reason = 'seules les lectures (SELECT, WITH) sont permises';
+  } else if (sql.contains(';')) {
+    reason = 'une seule instruction par appel';
+  } else if (sql.contains('--') || sql.contains('/*')) {
+    reason = 'pas de commentaire dans le SQL';
+  } else if (sql.contains("'")) {
+    reason = 'pas de chaîne dans le SQL : passer la valeur en paramètre';
+  } else if ('?'.allMatches(sql).length != arguments.length) {
+    reason = 'autant de ? que de paramètres';
+  }
+  if (reason != null) {
+    throw ArgumentError.value(sql, 'sql', 'Requête refusée : $reason');
+  }
 }
