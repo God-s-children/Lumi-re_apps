@@ -149,6 +149,32 @@ void main() {
     expect(await series.load('inconnue'), isNull);
   });
 
+  test('purgeFinished efface les séries terminées (PERF-02)', () async {
+    final series = DriftSeriesStore(db);
+    final ouverte = (await const FakeSeriesGenerator().buildSeries(
+      const SeriesRequest(
+        seriesId: 'ouverte',
+        profileId: 'profil-1',
+        bookId: 'Mark',
+        level: 1,
+        kind: SeriesKind.discovery,
+        index: 0,
+      ),
+    ))!;
+    final finie = ouverte.copyWith(
+      id: 'finie',
+      index: 1,
+      state: SeriesState.passed,
+    );
+    await series.save(ouverte);
+    await series.save(finie);
+    expect(await series.purgeFinished(), 1);
+    expect(await series.load('ouverte'), ouverte);
+    expect(await series.load('finie'), isNull);
+    await series.delete('ouverte');
+    expect(await series.load('ouverte'), isNull);
+  });
+
   test('le journal survit à la fermeture de l\'application', () async {
     final dossier = Directory.systemTemp.createTempSync('lumiere');
     addTearDown(() => dossier.deleteSync(recursive: true));

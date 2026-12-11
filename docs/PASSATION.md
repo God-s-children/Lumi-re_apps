@@ -1,6 +1,22 @@
 # Passation entre développeurs
 
 
+## 10 décembre 2026 — Elie224 (Dev A) : correctifs audit SQL/perf (côté domain)
+
+**Fait (branche `cursor/sql-empty-in-lexique-4106`, PR #195)**
+- `SqlCorpusRepository.verses([])` : retour immédiat (évite `IN ()`).
+- `properNames()` : cache par instance de dépôt.
+- **PERF-01** : `LiveJournal` — `UserState` en mémoire, `append` via `applyEvent` (plus de `all()` à chaque réponse).
+- **PERF-02** : `SeriesStore.delete` / `purgeFinished` + `persistSeries` (JSON série retiré après fin/abandon).
+- Ping Djo (#188) : SEC-01 SHA-256 Web, SQL-03 `customSelect`, SEC-02 `user_version`.
+
+**CI GitHub** : **suspendue** (quota Actions / pas de budget). La porte qualité = **tests locaux** (`dart test` / `flutter test` / analyze). Pas d’attente de check verte pour avancer ni pour merger (décision Elie224, 11 déc.).
+
+**Suite pour Elie224** : merger #195 quand tu veux (sans CI) ; brancher l’UI sur `LiveJournal` ; LUM-037 / annotations si libre.
+
+**Pour Djo145** : SEC-01 sur #188 ; utiliser `LiveJournal` + `purgeFinished` côté Web/Android.
+
+---
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-065 compatibilité des modèles
 
 **Fait (branche `cursor/lum-065-compatibilite-4106`, sur `main` après #168)**
