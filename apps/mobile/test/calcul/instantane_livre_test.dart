@@ -69,15 +69,20 @@ void main() {
   test('le livre est lu en peu de requêtes, pas une par verset', () async {
     final corpus = CorpusCompte((await ouvrirDonnees()).corpus);
     await chargerInstantane(corpus, 'Mark');
-    // Marc 1 à 4 : 149 versets. Une lecture par chapitre et par niveau, et
+    // Une lecture pour le manifeste, le livre, les chapitres, les
+    // allocations, chaque chapitre, chaque niveau, le palier B (5), et
     // une par verset hors niveau.
+    final chapitres = await corpus.chapters('Mark');
+    final niveaux = await corpus.levelAllocations('Mark');
     final horsNiveau = [
-      for (final c in await corpus.chapters('Mark'))
+      for (final c in chapitres)
         for (final v in await corpus.chapterVerses('Mark', c.number))
           if ((await corpus.annotation(v.id))?.level == null) v,
     ].length;
+    final plafond =
+        4 + chapitres.length + niveaux.length + 5 + horsNiveau;
     final avant = corpus.lectures;
     await chargerInstantane(corpus, 'Mark');
-    expect(corpus.lectures - avant, lessThanOrEqualTo(20 + horsNiveau));
+    expect(corpus.lectures - avant, lessThanOrEqualTo(plafond));
   });
 }

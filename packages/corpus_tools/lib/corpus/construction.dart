@@ -26,6 +26,7 @@ import 'package:corpus_tools/annotation/allocation.dart';
 import 'package:corpus_tools/annotation/masquables.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
 import 'package:corpus_tools/annotation/palier_a.dart';
+import 'package:corpus_tools/annotation/palier_b.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus/schema.dart';
@@ -121,9 +122,10 @@ class Manifeste {
       '${const JsonEncoder.withIndent('  ').convert(toJson())}\n';
 }
 
-/// Écrit [sortie] (`corpus.sqlite`) à partir du palier A et des métadonnées
-/// des [livres], et rend le manifeste. Remplace un fichier existant. Lève une
-/// [StateError] si une clé étrangère est violée.
+/// Écrit [sortie] (`corpus.sqlite`) à partir du palier A, du palier B
+/// ([dossierAnnotations], `data/annotations/` par défaut si fourni) et des
+/// métadonnées des [livres], et rend le manifeste. Remplace un fichier
+/// existant. Lève une [StateError] si une clé étrangère est violée.
 Manifeste construireCorpus({
   required PalierA palier,
   required List<MetaLivre> livres,
@@ -131,6 +133,7 @@ Manifeste construireCorpus({
   required String empreinte,
   required File sortie,
   List<EncouragementMessage> encouragements = const [],
+  Directory? dossierAnnotations,
 }) {
   for (final f in [sortie, File('${sortie.path}-journal')]) {
     if (f.existsSync()) f.deleteSync();
@@ -185,7 +188,7 @@ Manifeste construireCorpus({
           duLivre.length,
           duLivre.where((v) => palier.statuts[v.id]!.eligible).length,
           palier.allocation[livre.id]?.length ?? 0,
-          0, // palier_b : aucun livre n'a encore d'annotation terminée.
+          0, // palier_b : rempli après data/annotations/.
         ],
       );
       for (final MapEntry(key: numero, value: nombre) in chapitres.entries) {
@@ -256,6 +259,18 @@ Manifeste construireCorpus({
         jsonEncode(m.conditions.toJson()),
         m.text,
       ]);
+    }
+
+    // Palier B (LUM-030…036) : data/annotations/<Livre>/*.yaml
+    if (dossierAnnotations != null) {
+      final textes = {for (final v in versets) v.id: v.texte};
+      final ords = {for (final v in versets) v.id: v.ordre};
+      insererPalierB(
+        db,
+        dossierAnnotations: dossierAnnotations,
+        textes: textes,
+        ords: ords,
+      );
     }
 
     for (final (cle, valeur) in [

@@ -190,7 +190,7 @@ void main() {
     });
   });
 
-  test('l\'asset embarqué correspond à son manifeste et au mini-corpus', () {
+  test('l\'asset embarqué correspond à son manifeste', () {
     final asset = File(p.join('assets', 'corpus', 'corpus.sqlite'));
     final manifeste = jsonDecode(
       File(p.join('assets', 'corpus', 'manifest.json')).readAsStringSync(),
@@ -198,20 +198,7 @@ void main() {
     final octets = asset.readAsBytesSync();
     expect(sha256.convert(octets).toString(), manifeste['sha256']);
     expect(octets.length, manifeste['size']);
-    // Même fichier que packages/domain/test/fixtures (LUM-008).
-    expect(
-      octets,
-      File(
-        p.join(
-          '..',
-          '..',
-          'packages',
-          'domain',
-          'test',
-          'fixtures',
-          'mini_corpus_provisoire.sqlite',
-        ),
-      ).readAsBytesSync(),
-    );
+    expect(manifeste['books'], 66);
+    expect(manifeste['verses'], greaterThan(30000));
   });
 }

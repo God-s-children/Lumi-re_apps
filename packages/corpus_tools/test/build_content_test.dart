@@ -90,6 +90,7 @@ void main() {
       versionCorpus: lireVersionCorpus(data),
       empreinte: empreinteSources(data),
       sortie: fichier,
+      dossierAnnotations: Directory(p.join(data, 'annotations')),
       encouragements: const [
         EncouragementMessage(
           id: 'coverage_milestone_25_01',
@@ -231,6 +232,50 @@ void main() {
 
     test('taille sous 25 Mo', () {
       expect(fichier.lengthSync(), lessThan(tailleMaxCorpus));
+    });
+
+    test('palier B de Marc : mentions et événements validés', () {
+      expect(
+        nombre("SELECT palier_b FROM books WHERE id = 'Mark'"),
+        1,
+      );
+      expect(nombre('SELECT COUNT(*) FROM entities'), greaterThan(50));
+      expect(
+        nombre(
+          "SELECT COUNT(*) FROM mentions m "
+          "JOIN verses v ON v.id = m.verse_id WHERE v.book_id = 'Mark'",
+        ),
+        greaterThan(500),
+      );
+      expect(
+        nombre("SELECT COUNT(*) FROM events WHERE book_id = 'Mark'"),
+        greaterThan(50),
+      );
+      // Locuteurs / péricopes encore « propose » : hors base.
+      expect(
+        nombre(
+          "SELECT COUNT(*) FROM speakers s "
+          "JOIN verses v ON v.id = s.verse_id WHERE v.book_id = 'Mark'",
+        ),
+        0,
+      );
+      expect(
+        nombre("SELECT COUNT(*) FROM pericopes WHERE book_id = 'Mark'"),
+        0,
+      );
+      final m = db
+          .select(
+            "SELECT m.forme, m.debut, m.fin, v.text FROM mentions m "
+            "JOIN verses v ON v.id = m.verse_id "
+            "WHERE m.verse_id = 'Mark.1.1' AND m.forme = 'Jésus-Christ' "
+            'LIMIT 1',
+          )
+          .single;
+      final texte = m['text'] as String;
+      expect(
+        texte.substring(m['debut'] as int, (m['fin'] as int) + 1),
+        'Jésus-Christ',
+      );
     });
   });
 }

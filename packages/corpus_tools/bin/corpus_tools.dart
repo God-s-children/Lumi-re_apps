@@ -462,6 +462,7 @@ void _build(List<String> options) {
     empreinte: empreinte,
     sortie: File(p.join(racine.path, 'build', nom)),
     encouragements: banque,
+    dossierAnnotations: Directory(p.join(data, 'annotations')),
   );
 
   final manifeste = construire('corpus.sqlite');
