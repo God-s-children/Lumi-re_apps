@@ -590,6 +590,27 @@ Elie224 a confié LUM-040 à Djo145. Les choix sont dans la fiche **D24**, à va
 
 ---
 
+## 8 décembre 2026 — Elie224 (Dev A) : LUM-033, LUM-035, LUM-015 (sans attendre Djo)
+
+**Branche** : `cursor/lum-033-mentions-marc-4106` (partie de `lum-014-livres`).
+
+**Fait**
+- **LUM-033 (#33)** : les 577 mentions de Marc ne sont plus en `propose` — 572 `valide`, 5 `corrige`. Première relecture **Elie224** (2026-12-08). Cas tranchés sous 0,9 : `Seigneur` en 1:3, 5:19, 11:9, 12:11, 13:20 → `PERS:dieu` ; 11:3 → `PERS:jesus` ; `Simon` 1:36 → `PERS:simon-pierre`.
+- **LUM-035 (#35)** : `evenements.yaml` — **77** événements (≥ 60), 5 séquences (`ministere-en-galilee`, `revelation-et-chemin`, `montee-a-jerusalem`, `semaine-a-jerusalem`, `passion-et-resurrection`). Première rédaction Elie224.
+- **LUM-015 (#16)** : les 10 chapitres d'échantillon sont cochés dans `data/source/versification.md` (comptage des ancres Wikisource Segond 1910 = table). `corpus_tools check` : 0 anomalie.
+- Contrôle : `corpus_tools annotations check` vert (livre encore `en_cours` : locuteurs / péricopes / sensibles pas validés).
+
+**Reste**
+- **Djo145** : seconde relecture LUM-033 (consigner son nom dans `livre.yaml` → `relecture_mentions.seconde`) et relecture des libellés LUM-035.
+- **LUM-034 / LUM-036** : dépendent de LUM-032 (Djo) + validation des propositions locuteurs/péricopes.
+- **LUM-031c** : mesure après seconde relecture de 033.
+- **LUM-006** : reste l'UI projet GitHub (Auto-add, champs Priority/Size/Jalon, Blocked by) — pas automatisable ici sans droits projet.
+- **LUM-041+** : toujours bloqué par LUM-040 (Djo).
+
+**Suite pour Elie224** : attendre 040 pour 041 ; sinon aider la validation 034/036 dès que 032 est fusionnable.
+
+---
+
 ## 5 décembre 2026 — Djo145 (Dev B) : relectures, LUM-014, 003, 090, 080 et 032
 
 **Fait**

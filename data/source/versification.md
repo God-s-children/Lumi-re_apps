@@ -32,13 +32,13 @@ La table de référence a été construite à partir du texte. Elle doit être c
 
 | Chapitre | Versets dans la table | Vérifié |
 | --- | --- | --- |
-| Genèse 1 | 31 | [ ] |
-| Psaumes 3 | 9 | [ ] |
-| Psaumes 119 | 176 | [ ] |
-| Joël 2 | 32 | [ ] |
-| Joël 3 | 21 | [ ] |
-| Malachie 4 | 6 | [ ] |
-| Marc 16 | 20 | [ ] |
-| Actes 28 | 31 | [ ] |
-| Romains 16 | 27 | [ ] |
-| 3 Jean 1 | 15 | [ ] |
+| Genèse 1 | 31 | [x] Elie224, 2026-12-08 (Wikisource *Bible Segond 1910/Genèse*, ancres `1-1`…`1-31`) |
+| Psaumes 3 | 9 | [x] Elie224, 2026-12-08 (Wikisource *Livre des Psaumes*, ancres `3-1`…`3-9`) |
+| Psaumes 119 | 176 | [x] Elie224, 2026-12-08 (Wikisource *Livre des Psaumes*, ancres `119-1`…`119-176`) |
+| Joël 2 | 32 | [x] Elie224, 2026-12-08 (Wikisource *Bible Segond 1910/Joël*, ancres `2-1`…`2-32`) |
+| Joël 3 | 21 | [x] Elie224, 2026-12-08 (Wikisource *Bible Segond 1910/Joël*, ancres `3-1`…`3-21`) |
+| Malachie 4 | 6 | [x] Elie224, 2026-12-08 (Wikisource *Bible Segond 1910/Malachie*, ancres `4-1`…`4-6`) |
+| Marc 16 | 20 | [x] Elie224, 2026-12-08 (Wikisource *Évangile selon Marc*, ancres `16-1`…`16-20`) |
+| Actes 28 | 31 | [x] Elie224, 2026-12-08 (Wikisource *Actes des Apôtres*, ancres `28-1`…`28-31`) |
+| Romains 16 | 27 | [x] Elie224, 2026-12-08 (Wikisource *Épître aux Romains*, ancres `16-1`…`16-27`) |
+| 3 Jean 1 | 15 | [x] Elie224, 2026-12-08 (Wikisource *Troisième épître de Jean*, ancres `1-1`…`1-15`) |
