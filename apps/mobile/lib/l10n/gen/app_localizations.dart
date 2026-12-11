@@ -130,11 +130,113 @@ abstract class AppLocalizations {
   /// **'Niveau {n}'**
   String livreNiveau(int n);
 
-  /// No description provided for @livreRevision.
+  /// No description provided for @livreChargement.
   ///
   /// In fr, this message translates to:
-  /// **'Révision'**
-  String get livreRevision;
+  /// **'Lecture de votre progression…'**
+  String get livreChargement;
+
+  /// No description provided for @livreProgression.
+  ///
+  /// In fr, this message translates to:
+  /// **'{vus} versets vus sur {total} ({pourcentage} %)'**
+  String livreProgression(int vus, int total, int pourcentage);
+
+  /// No description provided for @livreEtatVerrouille.
+  ///
+  /// In fr, this message translates to:
+  /// **'Verrouillé'**
+  String get livreEtatVerrouille;
+
+  /// No description provided for @livreEtatOuvert.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouvert'**
+  String get livreEtatOuvert;
+
+  /// No description provided for @livreEtatEnCours.
+  ///
+  /// In fr, this message translates to:
+  /// **'En cours'**
+  String get livreEtatEnCours;
+
+  /// No description provided for @livreEtatTermine.
+  ///
+  /// In fr, this message translates to:
+  /// **'Terminé'**
+  String get livreEtatTermine;
+
+  /// No description provided for @livreCommentOuvrir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Validez {n} séries du niveau précédent pour l\'ouvrir.'**
+  String livreCommentOuvrir(int n);
+
+  /// No description provided for @livreSeriesValidees.
+  ///
+  /// In fr, this message translates to:
+  /// **'Séries validées : {validees} sur {requises} pour ouvrir le niveau suivant.'**
+  String livreSeriesValidees(int validees, int requises);
+
+  /// No description provided for @livreNiveauTermine.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tous les versets de ce niveau sont vus.'**
+  String get livreNiveauTermine;
+
+  /// No description provided for @livreSerieEnCours.
+  ///
+  /// In fr, this message translates to:
+  /// **'Série en cours : question {suivante} sur {total}.'**
+  String livreSerieEnCours(int suivante, int total);
+
+  /// No description provided for @livreSerieEnCoursSansTotal.
+  ///
+  /// In fr, this message translates to:
+  /// **'Une série est en cours.'**
+  String get livreSerieEnCoursSansTotal;
+
+  /// No description provided for @livreDerniereValidee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Dernière série : {score}/{total}, validée.'**
+  String livreDerniereValidee(int score, int total);
+
+  /// No description provided for @livreDerniereNonValidee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Dernière série : {score}/{total}, non validée.'**
+  String livreDerniereNonValidee(int score, int total);
+
+  /// No description provided for @livreDerniereAbandonnee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Dernière série : abandonnée.'**
+  String get livreDerniereAbandonnee;
+
+  /// No description provided for @livreContinuer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer'**
+  String get livreContinuer;
+
+  /// No description provided for @livreNouvelleSerie.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nouvelle série'**
+  String get livreNouvelleSerie;
+
+  /// No description provided for @livreActionNiveau.
+  ///
+  /// In fr, this message translates to:
+  /// **'Niveau {n} : {action}'**
+  String livreActionNiveau(int n, String action);
+
+  /// No description provided for @livreRevisionDue.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{Révision : 1 verset à revoir} other{Révision : {n} versets à revoir}}'**
+  String livreRevisionDue(int n);
 
   /// No description provided for @serieTitre.
   ///
