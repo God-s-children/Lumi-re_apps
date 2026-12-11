@@ -2,6 +2,7 @@ import 'package:domain/domain.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../livre/etat_livre.dart';
+import 'calcul.dart';
 import 'couche_donnees.dart';
 
 part 'livre.g.dart';
@@ -11,7 +12,11 @@ part 'livre.g.dart';
 @riverpod
 Future<EtatLivre> etatDuLivre(Ref ref, String idLivre) async {
   final donnees = await ref.watch(coucheDonneesProvider.future);
-  return chargerEtatLivre(donnees, idLivre);
+  return chargerEtatLivre(
+    donnees,
+    idLivre,
+    executeur: ref.watch(executeurProvider),
+  );
 }
 
 /// Une révision à proposer : le livre et son nombre de versets dus.
@@ -23,14 +28,27 @@ typedef RevisionProposee = ({Book livre, int versetsDus});
 @riverpod
 Future<List<RevisionProposee>> revisionsProposees(Ref ref) async {
   final donnees = await ref.watch(coucheDonneesProvider.future);
-  final etat = projectJournal(await donnees.events.all());
-  final maintenant = DateTime.now().toUtc();
+  final livres = await donnees.corpus.books();
+  final dus = await ref.watch(executeurProvider).executer(_versetsDus, (
+    journal: await donnees.events.all(),
+    livres: [for (final l in livres) l.id],
+    maintenant: DateTime.now().toUtc(),
+  ));
   return [
-    for (final livre in await donnees.corpus.books())
-      if (isReviewAvailable(etat.book(livre.id), maintenant))
-        (
-          livre: livre,
-          versetsDus: dueItems(etat.book(livre.id), maintenant).length,
-        ),
+    for (final livre in livres)
+      if (dus[livre.id] case final n?) (livre: livre, versetsDus: n),
   ];
+}
+
+/// Pour chaque livre dont la révision peut commencer, son nombre de versets
+/// dus. Projection complète du journal : faite hors du fil d'interface.
+Map<String, int> _versetsDus(
+  ({List<JournalEvent> journal, List<String> livres, DateTime maintenant}) a,
+) {
+  final etat = projectJournal(a.journal);
+  return {
+    for (final id in a.livres)
+      if (isReviewAvailable(etat.book(id), a.maintenant))
+        id: dueItems(etat.book(id), a.maintenant).length,
+  };
 }

@@ -8,6 +8,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:lumiere/app/app.dart';
 import 'package:lumiere/data/data_layer.dart';
 import 'package:lumiere/livre/etat_livre.dart';
+import 'package:lumiere/calcul/executeur.dart';
+import 'package:lumiere/providers/calcul.dart';
 import 'package:lumiere/providers/couche_donnees.dart';
 import 'package:lumiere/providers/livre.dart';
 import 'package:lumiere/providers/routeur.dart';
@@ -19,6 +21,9 @@ Future<GoRouter> ouvrir(WidgetTester tester, String adresse) async {
     ProviderScope(
       overrides: [
         routeurProvider.overrideWithValue(routeur),
+        // Les tests de widgets tournent sur une horloge simulée : pas de
+        // vrai isolat (LUM-093).
+        executeurProvider.overrideWithValue(const ExecuteurDirect()),
         // Les données en mémoire (extrait de Marc) : l'écran livre et la
         // série se chargent comme dans l'application.
         coucheDonneesProvider.overrideWith(

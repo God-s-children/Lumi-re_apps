@@ -1,6 +1,7 @@
 import 'package:domain/config/parametres.dart';
 import 'package:domain/domain.dart';
 
+import '../calcul/executeur.dart';
 import '../data/data_layer.dart';
 
 /// Profil et appareil : avant les comptes (J5), un seul profil local et
@@ -25,6 +26,7 @@ class SessionSerie {
     required this.index,
     required this._nouvelId,
     required this._maintenant,
+    required this._executeur,
   });
 
   /// Ouvre la série de découverte de [niveau] : reprend celle qui est en
@@ -39,9 +41,12 @@ class SessionSerie {
     BankEncouragementEngine? encouragements,
     String Function()? nouvelId,
     DateTime Function()? maintenant,
+    Executeur executeur = const ExecuteurDirect(),
   }) async {
-    final etat = projectJournal(await donnees.events.byBook(idLivre))
-        .book(idLivre);
+    final etat = await executeur.executer(_etatDuLivre, (
+      journal: await donnees.events.byBook(idLivre),
+      idLivre: idLivre,
+    ));
     return _ouvrir(
       donnees: donnees,
       generateur: generateur,
@@ -49,6 +54,7 @@ class SessionSerie {
       encouragements: encouragements,
       nouvelId: nouvelId ?? newEventId,
       maintenant: maintenant ?? () => DateTime.now().toUtc(),
+      executeur: executeur,
       etat: etat,
       enCours: discoverySeriesInProgress(etat, niveau),
       demande: (id) => SeriesRequest(
@@ -77,10 +83,13 @@ class SessionSerie {
     BankEncouragementEngine? encouragements,
     String Function()? nouvelId,
     DateTime Function()? maintenant,
+    Executeur executeur = const ExecuteurDirect(),
   }) async {
     final horloge = maintenant ?? () => DateTime.now().toUtc();
-    final etat = projectJournal(await donnees.events.byBook(idLivre))
-        .book(idLivre);
+    final etat = await executeur.executer(_etatDuLivre, (
+      journal: await donnees.events.byBook(idLivre),
+      idLivre: idLivre,
+    ));
     final enCours = etat.series.values
         .where((s) => s.kind == SeriesKind.review && s.isInProgress)
         .firstOrNull;
@@ -93,6 +102,7 @@ class SessionSerie {
       encouragements: encouragements,
       nouvelId: nouvelId ?? newEventId,
       maintenant: horloge,
+      executeur: executeur,
       etat: etat,
       enCours: enCours,
       demande: (id) => SeriesRequest(
@@ -124,6 +134,7 @@ class SessionSerie {
     required BankEncouragementEngine? encouragements,
     required String Function() nouvelId,
     required DateTime Function() maintenant,
+    required Executeur executeur,
     required BookState etat,
     required SeriesRecord? enCours,
     required SeriesRequest Function(String id) demande,
@@ -140,6 +151,7 @@ class SessionSerie {
           index: resumeIndex(serie, etat) ?? serie.questions.length,
           nouvelId: nouvelId,
           maintenant: maintenant,
+          executeur: executeur,
         )..justes = enCours.correctCount;
         await session._chargerLivre();
         // Toutes les réponses étaient données, mais l'application s'est
@@ -177,6 +189,7 @@ class SessionSerie {
       index: 0,
       nouvelId: nouvelId,
       maintenant: maintenant,
+      executeur: executeur,
     );
     await session._chargerLivre();
     await session._chargerVersets();
@@ -188,6 +201,7 @@ class SessionSerie {
   final BankEncouragementEngine? _encouragements;
   final String Function() _nouvelId;
   final DateTime Function() _maintenant;
+  final Executeur _executeur;
 
   final Series serie;
 
@@ -374,11 +388,13 @@ class SessionSerie {
     finie = true;
     final fin = _tampon();
     await _donnees.events.append(seriesCompleted(serie, fin));
-    final rapport = seriesReport(
-      series: serie,
-      facts: await loadBookFacts(_donnees.corpus, serie.bookId),
+    // Le bilan reprojette tout le journal du livre : hors du fil
+    // d'interface (LUM-093).
+    final rapport = await _executeur.executer(_bilan, (
+      serie: serie,
+      faits: await loadBookFacts(_donnees.corpus, serie.bookId),
       journal: await _donnees.events.byBook(serie.bookId),
-    );
+    ));
     encouragementsBilan = await _encourager(
       seriesEncouragementContexts(
         rapport,
@@ -400,3 +416,11 @@ class SessionSerie {
     await _donnees.events.append(seriesAbandoned(serie, _tampon()));
   }
 }
+
+/// L'état d'un livre d'après son journal (projection complète).
+BookState _etatDuLivre(({List<JournalEvent> journal, String idLivre}) a) =>
+    projectJournal(a.journal).book(a.idLivre);
+
+SeriesReport _bilan(
+  ({Series serie, BookFacts faits, List<JournalEvent> journal}) a,
+) => seriesReport(series: a.serie, facts: a.faits, journal: a.journal);

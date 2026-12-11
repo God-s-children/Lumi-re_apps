@@ -19,9 +19,17 @@ import 'seed.dart';
 
 /// Vrai générateur de séries (découverte + révision).
 class DiscoverySeriesGenerator implements SeriesGenerator {
-  DiscoverySeriesGenerator(this.corpus);
+  DiscoverySeriesGenerator(this.corpus, {this.pause});
 
   final CorpusRepository corpus;
+
+  /// Appelée entre deux questions, si elle est donnée (LUM-093, CLI-04).
+  ///
+  /// Sur le Web, où il n'y a pas d'isolat, l'application s'en sert pour
+  /// rendre la main au navigateur (`Future.delayed(Duration.zero)`) : la
+  /// construction d'une série ne bloque pas l'affichage plus longtemps que
+  /// celle d'une question. Elle ne change rien à la série construite.
+  final Future<void> Function()? pause;
 
   @override
   String get version => generatorVersion;
@@ -142,6 +150,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     const minFills = 2;
 
     for (var i = 0; i < length; i++) {
+      if (i > 0) await pause?.call();
       final qSeed = questionSeed(seed, i);
       final slotsLeft = length - i;
       final fillsStillNeeded = minFills - fillCount;
@@ -308,6 +317,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       if (q == null) continue;
       forbidden.add(q.fingerprint);
       questions.add(q);
+      await pause?.call();
     }
 
     if (questions.length < reviewMinDueItems) return null;

@@ -526,6 +526,12 @@ abstract class AppLocalizations {
   /// **'{livre} {chapitre}:{verset}'**
   String questionReference(String livre, int chapitre, int verset);
 
+  /// Annoncé aux lecteurs d'écran pendant la construction d'une série ou d'un bilan.
+  ///
+  /// In fr, this message translates to:
+  /// **'Calcul en cours'**
+  String get calculEnCours;
+
   /// No description provided for @serieChargement.
   ///
   /// In fr, this message translates to:

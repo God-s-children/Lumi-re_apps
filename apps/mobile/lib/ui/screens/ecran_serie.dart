@@ -6,12 +6,14 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
 import '../../livre/etat_livre.dart';
+import '../../providers/calcul.dart';
 import '../../providers/couche_donnees.dart';
 import '../../providers/jeu.dart';
 import '../../providers/livre.dart';
 import '../../series/session_serie.dart';
 import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
+import '../widgets/indicateur_calcul.dart';
 
 /// Série de questions d'un niveau (route `/livre/:id/niveau/:n/serie`,
 /// LUM-097), avec le retour après chaque question et le bilan de fin
@@ -64,6 +66,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final generateur = ref.read(generateurProvider);
     final validateur = await ref.read(validateurProvider.future);
     final encouragements = await ref.read(encouragementsProvider.future);
+    final executeur = ref.read(executeurProvider);
     final niveau = widget.niveau;
     final session = niveau == null
         ? await SessionSerie.ouvrirRevision(
@@ -71,6 +74,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
             generateur: generateur,
             validateur: validateur,
             encouragements: encouragements,
+            executeur: executeur,
             idLivre: widget.idLivre,
           )
         : await SessionSerie.ouvrir(
@@ -78,6 +82,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
             generateur: generateur,
             validateur: validateur,
             encouragements: encouragements,
+            executeur: executeur,
             idLivre: widget.idLivre,
             niveau: niveau,
           );
@@ -160,6 +165,7 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
               ? l10n.revisionTitre(widget.nomLivre)
               : l10n.serieTitre(widget.nomLivre, widget.niveau!),
         ),
+        bottom: const IndicateurCalcul(),
         actions: [
           if (enJeu)
             TextButton(

@@ -9,6 +9,8 @@ import 'package:go_router/go_router.dart';
 import 'package:lumiere/app/app.dart';
 import 'package:lumiere/data/data_layer.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
+import 'package:lumiere/calcul/executeur.dart';
+import 'package:lumiere/providers/calcul.dart';
 import 'package:lumiere/providers/couche_donnees.dart';
 import 'package:lumiere/providers/jeu.dart';
 import 'package:lumiere/providers/routeur.dart';
@@ -39,6 +41,9 @@ Future<GoRouter> ouvrir(
     ProviderScope(
       overrides: [
         routeurProvider.overrideWithValue(routeur),
+        // Les tests de widgets tournent sur une horloge simulée : pas de
+        // vrai isolat (LUM-093).
+        executeurProvider.overrideWithValue(const ExecuteurDirect()),
         coucheDonneesProvider.overrideWith(
           (ref) async => DataLayer(
             corpus: InMemoryCorpus.markSample(),
