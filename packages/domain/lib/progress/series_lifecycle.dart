@@ -20,6 +20,26 @@ abstract interface class SeriesStore {
 
   /// La série d'identifiant [seriesId], ou `null`.
   Future<Series?> load(String seriesId);
+
+  /// Supprime la série [seriesId] (no-op si absente).
+  ///
+  /// Après fin ou abandon, la reprise (PROG-10) n'a plus besoin du JSON
+  /// complet : le journal suffit (PERF-02).
+  Future<void> delete(String seriesId);
+
+  /// Supprime toutes les séries dont l'état n'est plus
+  /// [SeriesState.inProgress]. Renvoie le nombre de lignes effacées.
+  Future<int> purgeFinished();
+}
+
+/// Enregistre [series] puis, si elle n'est plus en cours, la retire du
+/// magasin (la progression reste dans le journal).
+Future<void> persistSeries(SeriesStore store, Series series) async {
+  if (series.state == SeriesState.inProgress) {
+    await store.save(series);
+    return;
+  }
+  await store.delete(series.id);
 }
 
 /// Les champs communs d'un événement du journal.

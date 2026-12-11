@@ -1,6 +1,14 @@
 # Passation entre développeurs
 
 
+## 11 décembre 2026 — Elie224 : restack #196 (LUM-093) sur `main`
+
+**Fait** : conflits après merge #188→#194 résolus (versions LUM-093 + clé `calculEnCours` + PASSATION).
+
+**Suite** : merger #196 puis #197 / #198.
+
+---
+
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-093, calculs hors du fil d'interface
 
 **Fait (branche `lum-093-calculs-hors-fil`, partie de `lum-099-revision`)**
@@ -28,6 +36,22 @@
 
 ---
 
+## 10 décembre 2026 — Elie224 (Dev A) : correctifs audit SQL/perf (côté domain)
+
+**Fait (branche `cursor/sql-empty-in-lexique-4106`, PR #195)**
+- `SqlCorpusRepository.verses([])` : retour immédiat (évite `IN ()`).
+- `properNames()` : cache par instance de dépôt.
+- **PERF-01** : `LiveJournal` — `UserState` en mémoire, `append` via `applyEvent` (plus de `all()` à chaque réponse).
+- **PERF-02** : `SeriesStore.delete` / `purgeFinished` + `persistSeries` (JSON série retiré après fin/abandon).
+- Ping Djo (#188) : SEC-01 SHA-256 Web, SQL-03 `customSelect`, SEC-02 `user_version`.
+
+**CI GitHub** : **suspendue** (quota Actions / pas de budget). La porte qualité = **tests locaux** (`dart test` / `flutter test` / analyze). Pas d’attente de check verte pour avancer ni pour merger (décision Elie224, 11 déc.).
+
+**Suite pour Elie224** : #188→#194 fusionnées ; merger #196→#198 après restack ; brancher `LiveJournal` dans l’UI.
+
+**Pour Djo145** : brancher `LiveJournal` / `purgeFinished` dans l’app.
+
+---
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-092, corrections de l'audit d'Elie224 (SEC-01, SEC-02, SQL-03)
 
 **Fait (branche `lum-092-donnees-web`, PR #188)**

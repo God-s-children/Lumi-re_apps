@@ -25,6 +25,10 @@ class SqlCorpusRepository implements CorpusRepository {
   /// Taille des paquets d'identifiants dans une requête `IN (...)`.
   static const int _chunk = 500;
 
+  /// Lexique chargé une fois par instance (évite de relire toute la table
+  /// à chaque construction de validateur).
+  List<ProperName>? _properNamesCache;
+
   @override
   Future<CorpusManifest> manifest() async {
     final meta = {
@@ -85,6 +89,9 @@ class SqlCorpusRepository implements CorpusRepository {
   @override
   Future<List<Verse>> verses(List<String> verseIds) async {
     final ids = verseIds.toSet().toList();
+    // `IN ()` est invalide en SQL : une liste vide ne doit jamais générer
+    // la requête (audit SQL-02).
+    if (ids.isEmpty) return const [];
     final rows = <Map<String, Object?>>[];
     for (var i = 0; i < ids.length; i += _chunk) {
       final part = ids.sublist(i, (i + _chunk).clamp(0, ids.length));
@@ -146,16 +153,21 @@ class SqlCorpusRepository implements CorpusRepository {
   ];
 
   @override
-  Future<List<ProperName>> properNames() async => [
-    for (final r in await _db.select(
-      'SELECT * FROM proper_names ORDER BY forme_norm',
-    ))
-      ProperName(
-        normalizedForm: r['forme_norm'] as String,
-        canonicalForm: r['canonique'] as String,
-        type: r['type'] as String,
-      ),
-  ];
+  Future<List<ProperName>> properNames() async {
+    final cached = _properNamesCache;
+    if (cached != null) return cached;
+    final names = [
+      for (final r in await _db.select(
+        'SELECT * FROM proper_names ORDER BY forme_norm',
+      ))
+        ProperName(
+          normalizedForm: r['forme_norm'] as String,
+          canonicalForm: r['canonique'] as String,
+          type: r['type'] as String,
+        ),
+    ];
+    return _properNamesCache = List.unmodifiable(names);
+  }
 
   @override
   Future<List<Entity>> entities(String bookId) async => [
