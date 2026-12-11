@@ -586,6 +586,48 @@ abstract class AppLocalizations {
   /// **'Révision terminée'**
   String get bilanRevisionTerminee;
 
+  /// No description provided for @bilanRevisionAvancent.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =0{Aucun verset n\'avance de boîte cette fois.} =1{1 verset avance d\'une boîte : vous le reverrez plus tard.} other{{n} versets avancent d\'une boîte : vous les reverrez plus tard.}}'**
+  String bilanRevisionAvancent(int n);
+
+  /// No description provided for @bilanRevisionAcquis.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{1 verset est acquis : il sort des révisions.} other{{n} versets sont acquis : ils sortent des révisions.}}'**
+  String bilanRevisionAcquis(int n);
+
+  /// No description provided for @bilanRevisionRetour.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{1 verset repart en boîte 1 : vous le reverrez demain.} other{{n} versets repartent en boîte 1 : vous les reverrez demain.}}'**
+  String bilanRevisionRetour(int n);
+
+  /// No description provided for @bilanARevoir.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{1 verset manqué : vous le reverrez en révision dès demain.} other{{n} versets manqués : vous les reverrez en révision dès demain.}}'**
+  String bilanARevoir(int n);
+
+  /// No description provided for @revisionIndisponible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pas de révision à proposer pour l\'instant : il faut au moins {n} versets à revoir.'**
+  String revisionIndisponible(int n);
+
+  /// No description provided for @revisionSansQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pas de nouvelle question à poser sur ces versets pour l\'instant. Ils restent à revoir.'**
+  String get revisionSansQuestion;
+
+  /// No description provided for @accueilRevision.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre} : {n} versets à revoir'**
+  String accueilRevision(String livre, int n);
+
   /// No description provided for @bilanLivre.
   ///
   /// In fr, this message translates to:

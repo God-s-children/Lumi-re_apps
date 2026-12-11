@@ -261,6 +261,22 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-099, série de révision
+
+**Fait (branche `lum-099-revision`, partie de `lum-096-ecran-livre`)**
+- `SessionSerie.ouvrirRevision` : reprend la révision en cours, sinon exige 5 versets dus (PROG-09), puis demande au générateur une série `review` sur ces versets, sans reposer une question déjà posée (GEN-09). Découverte et révision partagent le même déroulement (réponses au journal, reprise, abandon).
+- `packages/domain`, `seriesReport` : pour une révision, les versets qui avancent d'une boîte, ceux qui sont acquis (dernière boîte) et ceux qui reviennent en boîte 1. `seriesEncouragementContexts` envoie « révision terminée » au lieu de « série validée ».
+- `VueBilan` : bilan propre à la révision (« Révision terminée », score, lignes des boîtes ; ni seuil ni pourcentage du livre, qu'une révision ne change pas). Pour une découverte, une ligne dit combien de versets manqués seront à revoir.
+- `EcranSerie.revision` remplace l'écran provisoire. Si la révision ne peut pas s'ouvrir, l'écran dit pourquoi : pas encore 5 versets à revoir, ou pas de nouvelle question à poser sur ces versets.
+- Accueil : un bouton par livre qui a une révision à proposer (« Marc : 10 versets à revoir »), en plus du bouton de l'écran livre.
+- Tests : `test/series/revision_session_test.dart`, `test/ui/revision_test.dart`, `test/ui/bilan_test.dart` ; `domain` : groupe « révision : les boîtes » de `test/progression/bilan_serie_test.dart`.
+- **Vu dans Chrome** (vrai corpus de Marc, horloge avancée de 2 jours après une série manquée) : l'accueil et l'écran livre proposent « 10 versets à revoir », et l'écran de révision s'ouvre.
+- **Limite jusqu'à LUM-094** : le générateur provisoire (`FakeSeriesGenerator`) n'a que 7 questions, toutes déjà posées quand une révision devient possible. Dans l'application, la révision affiche donc « Pas de nouvelle question à poser sur ces versets pour l'instant. Ils restent à revoir. ». Une révision jouée de bout en bout n'est vérifiée que par les tests (générateur de test). À revoir dans le navigateur dès que le vrai générateur est branché.
+
+**Suite** : LUM-094 avec Elie224 (vrai générateur dans `generateurProvider`), puis LUM-093 et LUM-103.
+
+---
+
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-096, écran livre
 
 **Fait (branche `lum-096-ecran-livre`, partie de `lum-098-retour-bilan`)**

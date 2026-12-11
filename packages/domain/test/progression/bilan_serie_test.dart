@@ -101,6 +101,126 @@ void main() {
     });
   });
 
+  group('révision : les boîtes (LUM-099, PROG-09)', () {
+    /// Une série de révision d'une question par verset de [verses].
+    Series revision(String id, int questions) => Series(
+      id: id,
+      bookId: 'Mark',
+      level: 1,
+      kind: SeriesKind.review,
+      index: 0,
+      seed: 1,
+      questions: List.filled(
+        questions,
+        FakeSeriesGenerator.sampleQuestions().first,
+      ),
+    );
+
+    /// Le journal d'une révision : chaque verset de [answers], juste ou non.
+    List<JournalEvent> revue(String id, Map<String, bool> answers, int day) => [
+      j.series(
+        SeriesEventType.started,
+        when: at(day),
+        seriesId: id,
+        kind: SeriesKind.review,
+        questionCount: answers.length,
+      ),
+      for (final MapEntry(key: verse, value: correct) in answers.entries)
+        j.answer(
+          [verse],
+          when: at(day, 1),
+          seriesId: id,
+          kind: SeriesKind.review,
+          correct: correct,
+        ),
+      j.series(
+        SeriesEventType.completed,
+        when: at(day, 2),
+        seriesId: id,
+        kind: SeriesKind.review,
+      ),
+    ];
+
+    test('versets qui avancent, versets qui repartent en boîte 1', () {
+      // Découverte : 5 justes, 5 faux (versets 6 à 10, en boîte 1).
+      final journal = [
+        ...jouee('a', correct: 5),
+        ...revue('r', {
+          'Mark.1.6': true,
+          'Mark.1.7': true,
+          'Mark.1.8': true,
+          'Mark.1.9': false,
+          'Mark.1.10': false,
+        }, 2),
+      ];
+      final r = seriesReport(
+        series: revision('r', 5),
+        facts: livre,
+        journal: journal,
+      );
+      expect(r.kind, SeriesKind.review);
+      expect(r.score, 3);
+      expect(r.total, 5);
+      expect(r.advancedVerses, 3);
+      expect(r.backToFirstBoxVerses, 2);
+      expect(r.masteredVerses, 0);
+      // Une révision ne change pas la couverture du livre (PROG-03).
+      expect(r.percentBefore, r.percentAfter);
+      expect(r.newMilestones, isEmpty);
+    });
+
+    test('su après la boîte 5 : le verset sort de la révision', () {
+      final journal = [
+        j.answer(['Mark.1.1'], when: at(0), correct: false),
+        // Boîtes 2, 3, 4 et 5.
+        for (final day in [1, 4, 11, 25])
+          j.answer(
+            ['Mark.1.1'],
+            when: at(day),
+            kind: SeriesKind.review,
+            seriesId: 'r$day',
+          ),
+        ...revue('fin', {'Mark.1.1': true}, 55),
+      ];
+      final r = seriesReport(
+        series: revision('fin', 1),
+        facts: livre,
+        journal: journal,
+      );
+      expect(r.masteredVerses, 1);
+      expect(r.advancedVerses, 0);
+      expect(r.backToFirstBoxVerses, 0);
+    });
+
+    test('en découverte, les versets manqués entrent en boîte 1', () {
+      final r = seriesReport(
+        series: serie('a'),
+        facts: livre,
+        journal: jouee('a', correct: 7),
+      );
+      expect(r.backToFirstBoxVerses, 3);
+      expect(r.advancedVerses, 0);
+    });
+
+    test('une révision appelle le message « révision terminée »', () {
+      final r = seriesReport(
+        series: revision('r', 5),
+        facts: livre,
+        journal: [
+          ...jouee('a', correct: 5),
+          ...revue('r', {for (var v = 6; v <= 10; v++) 'Mark.1.$v': true}, 2),
+        ],
+      );
+      expect(
+        [
+          for (final c in seriesEncouragementContexts(r, eventId: 'fin-r'))
+            c.trigger,
+        ],
+        [EncouragementTrigger.reviewCompleted],
+      );
+    });
+  });
+
   group('paliers : une seule fois (PROG-04)', () {
     test('un palier déjà enregistré n\'est plus nouveau', () {
       final r = seriesReport(

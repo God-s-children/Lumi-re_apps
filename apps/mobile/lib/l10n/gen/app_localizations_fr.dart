@@ -319,6 +319,65 @@ class AppLocalizationsFr extends AppLocalizations {
   String get bilanRevisionTerminee => 'Révision terminée';
 
   @override
+  String bilanRevisionAvancent(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n versets avancent d\'une boîte : vous les reverrez plus tard.',
+      one: '1 verset avance d\'une boîte : vous le reverrez plus tard.',
+      zero: 'Aucun verset n\'avance de boîte cette fois.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String bilanRevisionAcquis(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n versets sont acquis : ils sortent des révisions.',
+      one: '1 verset est acquis : il sort des révisions.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String bilanRevisionRetour(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n versets repartent en boîte 1 : vous les reverrez demain.',
+      one: '1 verset repart en boîte 1 : vous le reverrez demain.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String bilanARevoir(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n versets manqués : vous les reverrez en révision dès demain.',
+      one: '1 verset manqué : vous le reverrez en révision dès demain.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String revisionIndisponible(int n) {
+    return 'Pas de révision à proposer pour l\'instant : il faut au moins $n versets à revoir.';
+  }
+
+  @override
+  String get revisionSansQuestion =>
+      'Pas de nouvelle question à poser sur ces versets pour l\'instant. Ils restent à revoir.';
+
+  @override
+  String accueilRevision(String livre, int n) {
+    return '$livre : $n versets à revoir';
+  }
+
+  @override
   String bilanLivre(String livre, int avant, int apres) {
     return '$livre : $avant % avant cette série, $apres % maintenant.';
   }
