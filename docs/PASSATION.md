@@ -10,9 +10,9 @@
 - **PERF-02** : `SeriesStore.delete` / `purgeFinished` + `persistSeries` (JSON série retiré après fin/abandon).
 - Ping Djo (#188) : SEC-01 SHA-256 Web, SQL-03 `customSelect`, SEC-02 `user_version`.
 
-**CI** : job bloqué par billing Actions org (pas un échec de tests) — à corriger dans Billing & plans, puis relancer.
+**CI GitHub** : **suspendue** (quota Actions / pas de budget). La porte qualité = **tests locaux** (`dart test` / `flutter test` / analyze). Pas d’attente de check verte pour avancer ni pour merger (décision Elie224, 11 déc.).
 
-**Suite pour Elie224** : brancher l’UI sur `LiveJournal` ; LUM-037 / annotations si libre.
+**Suite pour Elie224** : merger #195 quand tu veux (sans CI) ; brancher l’UI sur `LiveJournal` ; LUM-037 / annotations si libre.
 
 **Pour Djo145** : SEC-01 sur #188 ; utiliser `LiveJournal` + `purgeFinished` côté Web/Android.
 
