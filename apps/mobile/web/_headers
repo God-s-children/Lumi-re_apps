@@ -1,0 +1,10 @@
+# Cloudflare Pages (LUM-103, section 5.2).
+#
+# COOP et COEP isolent la page : Drift peut alors utiliser OPFS, le stockage
+# rapide du navigateur, au lieu d'IndexedDB. Tout ce que la page charge vient
+# du site lui-même (--no-web-resources-cdn) : rien n'est bloqué par COEP.
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+/*.wasm
+  Content-Type: application/wasm

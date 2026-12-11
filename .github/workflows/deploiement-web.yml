@@ -1,0 +1,168 @@
+# Déploiement Web sur Cloudflare Pages (LUM-103, section 5.2).
+#
+# - Pull request : un aperçu, à l'adresse pr-<numéro>.<projet>.pages.dev.
+# - Fusion dans main : l'aperçu main.<projet>.pages.dev.
+# - Tag v* : la production.
+#
+# Le site est construit ici (flutter build web --wasm), puis envoyé tel quel
+# à Cloudflare, qui ne construit rien. Mise en place : docs/DEPLOIEMENT-WEB.md.
+name: Déploiement Web
+
+on:
+  pull_request:
+    paths:
+      - apps/mobile/**
+      - packages/domain/**
+      - .github/workflows/deploiement-web.yml
+      - .fvmrc
+      - pubspec.yaml
+      - pubspec.lock
+  push:
+    branches: [main]
+    tags: ['v*']
+
+# Un seul déploiement à la fois par branche ; un nouveau commit annule le
+# précédent, sauf pour la production.
+concurrency:
+  group: deploiement-web-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+permissions:
+  contents: read
+  deployments: write
+  pull-requests: write
+
+jobs:
+  deployer:
+    name: Construire et publier
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Une pull request venue d'un autre dépôt n'a pas accès aux secrets.
+    if: >-
+      github.event_name != 'pull_request' ||
+      github.event.pull_request.head.repo.full_name == github.repository
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      PROJET: ${{ vars.CLOUDFLARE_PAGES_PROJECT || 'lumiere' }}
+    steps:
+      # Tant que le projet Cloudflare n'existe pas (docs/DEPLOIEMENT-WEB.md),
+      # ce workflow ne fait rien et ne met aucune pull request en échec.
+      - name: Secrets Cloudflare présents ?
+        id: secrets
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "presents=oui" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Secrets CLOUDFLARE_API_TOKEN et CLOUDFLARE_ACCOUNT_ID absents : pas de déploiement (voir docs/DEPLOIEMENT-WEB.md)."
+          fi
+
+      - name: Environnement et branche Cloudflare
+        id: cible
+        if: steps.secrets.outputs.presents == 'oui'
+        env:
+          NUMERO: ${{ github.event.pull_request.number }}
+        run: |
+          if [ "${GITHUB_REF#refs/tags/}" != "$GITHUB_REF" ]; then
+            # La branche de production du projet Cloudflare s'appelle
+            # « production » : seul un tag v* y publie.
+            echo "branche=production" >> "$GITHUB_OUTPUT"
+            echo "diagnostic=false" >> "$GITHUB_OUTPUT"
+          elif [ -n "$NUMERO" ]; then
+            echo "branche=pr-$NUMERO" >> "$GITHUB_OUTPUT"
+            echo "diagnostic=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "branche=main" >> "$GITHUB_OUTPUT"
+            echo "diagnostic=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v5
+        if: steps.secrets.outputs.presents == 'oui'
+
+      - name: Installer Flutter (version de .fvmrc)
+        if: steps.secrets.outputs.presents == 'oui'
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version-file: .fvmrc
+          cache: true
+
+      - name: Dépendances (espace de travail)
+        if: steps.secrets.outputs.presents == 'oui'
+        run: flutter pub get
+
+      # --wasm : WebAssembly, avec repli automatique sur JavaScript.
+      # --no-web-resources-cdn : le moteur de rendu est servi par le site,
+      #   pas par un CDN de Google : rien ne quitte le site, et COEP ne
+      #   bloque rien.
+      # LUMIERE_DIAGNOSTIC : sur les aperçus, l'écran Paramètres indique le
+      #   stockage choisi par Drift (OPFS attendu).
+      - name: Construire le site
+        if: steps.secrets.outputs.presents == 'oui'
+        working-directory: apps/mobile
+        run: >-
+          flutter build web --release --wasm --no-web-resources-cdn
+          --dart-define=LUMIERE_DIAGNOSTIC=${{ steps.cible.outputs.diagnostic }}
+
+      - name: Fichiers de Cloudflare dans le dossier publié
+        if: steps.secrets.outputs.presents == 'oui'
+        working-directory: apps/mobile/build/web
+        run: |
+          test -f _headers
+          test -f _redirects
+          # Cloudflare Pages refuse tout fichier de plus de 25 Mio.
+          gros=$(find . -type f -size +25M)
+          if [ -n "$gros" ]; then
+            echo "::error::Fichier de plus de 25 Mio, refusé par Cloudflare Pages : $gros"
+            exit 1
+          fi
+
+      - name: Publier sur Cloudflare Pages
+        id: publication
+        if: steps.secrets.outputs.presents == 'oui'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: >-
+            pages deploy apps/mobile/build/web
+            --project-name=${{ env.PROJET }}
+            --branch=${{ steps.cible.outputs.branche }}
+            --commit-hash=${{ github.event.pull_request.head.sha || github.sha }}
+
+      # Test de validation du ticket : COOP et COEP sont bien servis, une
+      # adresse profonde rend l'application, le WebAssembly a le bon type.
+      - name: Vérifier le site publié
+        if: steps.secrets.outputs.presents == 'oui'
+        env:
+          URL: ${{ steps.publication.outputs.deployment-url }}
+        run: |
+          test -n "$URL"
+          entetes() { curl -sSIL --retry 5 --retry-delay 5 --retry-all-errors "$1" | tr -d '\r'; }
+          racine=$(entetes "$URL/")
+          echo "$racine"
+          echo "$racine" | grep -qi '^cross-origin-opener-policy: same-origin$'
+          echo "$racine" | grep -qi '^cross-origin-embedder-policy: require-corp$'
+          profonde=$(entetes "$URL/livre/Mark")
+          echo "$profonde" | grep -qi '^HTTP/[0-9.]* 200'
+          echo "$profonde" | grep -qi '^content-type: text/html'
+          echo "$profonde" | grep -qi '^cross-origin-embedder-policy: require-corp$'
+          entetes "$URL/main.dart.wasm" | grep -qi '^content-type: application/wasm'
+
+      - name: Adresse de l'aperçu
+        if: steps.secrets.outputs.presents == 'oui'
+        env:
+          URL: ${{ steps.publication.outputs.deployment-url }}
+          ALIAS: ${{ steps.publication.outputs.pages-deployment-alias-url }}
+          NUMERO: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "### Site publié"
+            echo "- Ce commit : $URL"
+            if [ -n "$ALIAS" ]; then echo "- Adresse stable de la branche : $ALIAS"; fi
+          } | tee message.md >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$NUMERO" ]; then
+            gh pr comment "$NUMERO" --repo "$GITHUB_REPOSITORY" \
+              --body-file message.md --edit-last --create-if-none
+          fi
