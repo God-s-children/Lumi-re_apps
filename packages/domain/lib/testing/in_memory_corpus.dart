@@ -1,3 +1,4 @@
+import '../encouragements/bank.dart';
 import '../model/corpus.dart';
 import '../model/tier_b.dart';
 import '../ports/corpus_repository.dart';
@@ -23,6 +24,7 @@ class InMemoryCorpus implements CorpusRepository {
     List<SpeakerAnnotation> speakers = const [],
     List<StoryEvent> storyEvents = const [],
     List<Pericope> pericopes = const [],
+    List<EncouragementMessage> encouragements = const [],
   }) : _corpusManifest = manifest,
        _categories = List.unmodifiable(categories),
        _books = List.unmodifiable(books),
@@ -35,7 +37,8 @@ class InMemoryCorpus implements CorpusRepository {
        _mentions = List.unmodifiable(mentions),
        _speakers = List.unmodifiable(speakers),
        _storyEvents = List.unmodifiable(storyEvents),
-       _pericopes = List.unmodifiable(pericopes);
+       _pericopes = List.unmodifiable(pericopes),
+       _encouragements = List.unmodifiable(encouragements);
 
   /// Marc 1.1–3 et 4.35–41, avec des annotations de palier A et B.
   ///
@@ -283,6 +286,7 @@ class InMemoryCorpus implements CorpusRepository {
   final List<SpeakerAnnotation> _speakers;
   final List<StoryEvent> _storyEvents;
   final List<Pericope> _pericopes;
+  final List<EncouragementMessage> _encouragements;
 
   /// Tous les versets, dans l'ordre canonique (accès direct pour les tests).
   List<Verse> get allVerses => _verses;
@@ -365,6 +369,9 @@ class InMemoryCorpus implements CorpusRepository {
   @override
   Future<List<Pericope>> pericopes(String bookId) async =>
       _pericopes.where((p) => p.bookId == bookId).toList();
+
+  @override
+  Future<List<EncouragementMessage>> encouragements() async => _encouragements;
 
   static String _bookOf(String verseId) => verseId.split('.').first;
 }

@@ -205,5 +205,6 @@ void main() {
     await c.speakers('Mark');
     await c.storyEvents('Mark');
     await c.pericopes('Mark');
+    await c.encouragements();
   });
 }

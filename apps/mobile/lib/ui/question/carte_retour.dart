@@ -1,0 +1,113 @@
+import 'package:domain/domain.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../l10n/gen/app_localizations.dart';
+
+/// Le retour après une réponse (LUM-098, VAL-07) : le statut, la réponse
+/// attendue, les mots manquants ou en trop, les versets entiers avec leur
+/// référence, puis un encouragement court.
+///
+/// Le statut se lit **sans les couleurs** : une icône de forme différente
+/// (coche ou croix) et un mot, annoncés ensemble aux lecteurs d'écran.
+class CarteRetour extends StatelessWidget {
+  const CarteRetour({
+    required this.result,
+    required this.verses,
+    required this.reference,
+    this.encouragement,
+    super.key,
+  });
+
+  final ValidationResult result;
+
+  /// Les versets de la question, par identifiant.
+  final Map<String, Verse> verses;
+
+  /// La référence d'un verset (« Marc 4:39 »).
+  final String Function(Verse) reference;
+
+  /// Le message d'encouragement, s'il y en a un (banque relue).
+  final String? encouragement;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final juste = result.status == AnswerStatus.correct;
+    final couleur = juste
+        ? theme.colorScheme.onPrimaryContainer
+        : theme.colorScheme.onErrorContainer;
+    final statut = juste ? l10n.questionJuste : l10n.questionFausse;
+    return Card(
+      color: juste
+          ? theme.colorScheme.primaryContainer
+          : theme.colorScheme.errorContainer,
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // Annoncé dès qu'il apparaît.
+            Semantics(
+              container: true,
+              liveRegion: true,
+              header: true,
+              label: statut,
+              child: ExcludeSemantics(
+                child: Row(
+                  children: [
+                    Icon(
+                      juste ? Icons.check_circle : Icons.cancel,
+                      color: couleur,
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        statut,
+                        style: theme.textTheme.titleMedium?.copyWith(
+                          color: couleur,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text(l10n.questionReponseAttendue(result.expectedAnswer)),
+            if (result.missingWords.isNotEmpty)
+              Text(l10n.questionMotsManquants(result.missingWords.join(', '))),
+            if (result.extraWords.isNotEmpty)
+              Text(l10n.questionMotsEnTrop(result.extraWords.join(', '))),
+            const SizedBox(height: 12),
+            for (final id in result.referenceVerseIds)
+              if (verses[id] case final v?)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 6),
+                  child: Text.rich(
+                    TextSpan(
+                      children: [
+                        TextSpan(
+                          text: '${reference(v)}  ',
+                          style: const TextStyle(fontWeight: FontWeight.bold),
+                        ),
+                        TextSpan(text: v.text),
+                      ],
+                    ),
+                  ),
+                ),
+            if (encouragement case final message?) ...[
+              const SizedBox(height: 8),
+              Text(
+                message,
+                style: theme.textTheme.bodyMedium?.copyWith(
+                  fontStyle: FontStyle.italic,
+                ),
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}

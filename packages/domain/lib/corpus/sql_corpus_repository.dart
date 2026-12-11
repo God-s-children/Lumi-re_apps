@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../encouragements/bank.dart';
 import '../model/corpus.dart';
 import '../model/tier_b.dart';
 import '../ports/corpus_repository.dart';
@@ -261,6 +262,24 @@ class SqlCorpusRepository implements CorpusRepository {
         firstVerseId: r['first_id'] as String,
         lastVerseId: r['last_id'] as String,
       ),
+  ];
+
+  @override
+  Future<List<EncouragementMessage>> encouragements() async => [
+    for (final r in await _db.select(
+      'SELECT id, evenement, conditions_json, texte FROM encouragements '
+      'ORDER BY id',
+    ))
+      // Les colonnes reprennent les clés JSON de la banque (`trigger` en
+      // snake_case, conditions `score_min`…) : fromJson les relit telles
+      // quelles. Seuls des messages actifs et relus entrent dans le corpus.
+      EncouragementMessage.fromJson({
+        'id': r['id'],
+        'trigger': r['evenement'],
+        'conditions': jsonDecode(r['conditions_json'] as String),
+        'text': r['texte'],
+        'active': true,
+      }),
   ];
 
   static Testament _testament(Object? id) => switch (id) {

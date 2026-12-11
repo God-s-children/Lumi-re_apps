@@ -1,3 +1,4 @@
+import '../encouragements/bank.dart';
 import '../model/corpus.dart';
 import '../model/tier_b.dart';
 
@@ -57,4 +58,9 @@ abstract interface class CorpusRepository {
   Future<List<StoryEvent>> storyEvents(String bookId);
 
   Future<List<Pericope>> pericopes(String bookId);
+
+  /// La banque d'encouragements publiée (LUM-081) : le corpus n'en contient
+  /// que les messages actifs, tous relus (contrôlé par `bankProblems` avant
+  /// la construction). Vide tant qu'aucun message n'est relu.
+  Future<List<EncouragementMessage>> encouragements();
 }

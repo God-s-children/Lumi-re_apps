@@ -261,6 +261,35 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
 
 ---
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-098, retour, bilan et encouragements
+
+**Fait (branche `lum-098-retour-bilan`, partie de `lum-097-ecran-question`)**
+- `packages/domain` :
+  - `progress/series_report.dart` : `seriesReport` (score, seuil de la ligne de grille, validée ou non, pourcentage du livre avant et après, paliers nouveaux, niveaux ouverts ou terminés), `milestoneEvents` (un `MilestoneEvent` par palier : un palier n'est célébré qu'une fois), `seriesEncouragementContexts` (palier le plus haut, niveau ouvert, série, niveau terminé) ;
+  - `progress/book_facts.dart` : `loadBookFacts` tire les `BookFacts` du corpus ;
+  - `CorpusRepository.encouragements()` (**interface modifiée, à relire par Elie224**) et `BankEncouragementEngine.published` : la banque publiée dans le corpus ;
+  - contrôle de la banque : **60 caractères** sous une question, **140** ailleurs, variables remplacées par leur valeur la plus longue (guide éditorial § 2), pour les messages actifs.
+- `apps/mobile` : `CarteRetour` (statut lisible sans les couleurs : coche ou croix et un mot, annoncés aux lecteurs d'écran ; réponse attendue, mots manquants ou en trop, verset et référence, encouragement), `VueBilan` (score, seuil, pourcentage avant et après, palier, niveaux, 2 encouragements au plus). `SessionSerie` inscrit `EncouragementShownEvent` et `MilestoneEvent` ; à la reprise, le score compte les réponses déjà données et une série entièrement répondue se termine.
+- **La banque publiée est vide** : les 10 messages de `data/encouragements/banque.yaml` sont des brouillons inactifs (LUM-084, LUM-085). L'application n'affiche alors **aucun** message, jamais un texte non relu. Le brouillon `question_incorrect_01` fait 61 caractères : à raccourcir à la rédaction.
+- Tests : `test/ui/retour_test.dart`, `test/ui/bilan_test.dart`, `test/series/bilan_session_test.dart` ; `domain` : `test/progression/bilan_serie_test.dart`.
+- **Vu dans Chrome** (version compilée, vrai corpus de Marc) : une série entière jouée jusqu'au bilan (« 0/7 », « Série non validée », seuil, « Marc : 0 % avant cette série, 7 % maintenant »), retour de chaque mode avec l'icône et la phrase.
+
+**Suite** : LUM-099 (révision), LUM-096 (écran livre), puis LUM-094 avec Elie224 (vrai générateur).
+
+---
+
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-097, écran question
+
+**Fait (branche `lum-097-ecran-question`, partie de `lum-092-donnees-web`)**
+- `apps/mobile/lib/ui/question/` : `VueQuestion` (progression « 3/7 », passage avec ses trous, versets de contexte en gris, référence cachée jusqu'à la réponse, retour après la réponse avec le verset entier et sa référence) et les 4 modes : `ReponseChoix` (A, B, C, D, puis Valider), `ReponseSaisie` (un champ par trou, sans correction automatique, Entrée valide), `ReponseOrdre` (glisser-déposer et boutons ↑ ↓), `ReponseVraiFaux` (deux grands boutons).
+- `apps/mobile/lib/series/session_serie.dart` : `SessionSerie` démarre ou **reprend** la série de découverte (LUM-074), inscrit chaque réponse au journal **au moment de la validation**, puis la fin ou l'abandon. Profil local unique avant J5 (D1).
+- `lib/providers/jeu.dart` : générateur **provisoire** = `FakeSeriesGenerator` (comme le prévoit le ticket) ; le vrai générateur d'Elie224 le remplacera dans LUM-094. Validateur = `LexicalAnswerValidator` avec le lexique du corpus.
+- `EcranSerie` relié (Abandonner avec confirmation). Le bilan détaillé vient avec LUM-098.
+- Tests : `test/ui/question_*_test.dart` (4 modes, toucher et clavier) et `test/series/session_serie_test.dart`. Vu dans Chrome sur une version compilée (série de Marc, texte exact).
+- `--platform chrome` : bloqué sur ce poste (problème connu, l'iframe de test ne démarre pas) ; à lancer par Elie224 dans son environnement.
+
+---
+
 ## 9 décembre 2026 (soir) — Djo145 (Dev B) : LUM-092, couche de données Web
 
 **Fait (branche `lum-092-donnees-web`, partie de `lum-091-donnees-android`)**
