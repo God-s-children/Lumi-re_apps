@@ -12,9 +12,10 @@ import 'user_state.dart';
 /// (LUM-071 à LUM-073).
 ///
 /// Chaque appel reprojette le journal donné : c'est simple et toujours
-/// juste. L'application, qui garde un [UserState] à jour avec `applyEvent`,
-/// peut appeler directement les fonctions de `projection.dart`,
-/// `levels.dart` et `leitner.dart`.
+/// juste, mais **coûteux** si [journal] est tout le magasin à chaque
+/// réponse. Préférer [LiveJournal] (PERF-01) : un [UserState] tenu à jour
+/// avec `applyEvent`, puis les fonctions de `projection.dart`,
+/// `levels.dart` et `leitner.dart` sur `state.book(...)`.
 class JournalProgressTracker implements ProgressTracker {
   const JournalProgressTracker();
 

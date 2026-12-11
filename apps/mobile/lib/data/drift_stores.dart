@@ -92,6 +92,26 @@ class DriftSeriesStore implements SeriesStore {
         ? null
         : Series.fromJson(jsonDecode(row.json) as Map<String, dynamic>);
   }
+
+  @override
+  Future<void> delete(String seriesId) => (_db.delete(
+    _db.storedSeries,
+  )..where((t) => t.seriesId.equals(seriesId))).go();
+
+  @override
+  Future<int> purgeFinished() async {
+    final rows = await _db.select(_db.storedSeries).get();
+    var removed = 0;
+    for (final row in rows) {
+      final series = Series.fromJson(
+        jsonDecode(row.json) as Map<String, dynamic>,
+      );
+      if (series.state == SeriesState.inProgress) continue;
+      await delete(series.id);
+      removed++;
+    }
+    return removed;
+  }
 }
 
 /// [SqlReader] (LUM-008) sur une base Drift : `SqlCorpusRepository` lit

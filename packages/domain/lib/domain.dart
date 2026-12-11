@@ -18,6 +18,7 @@ export 'progress/book_facts.dart';
 export 'progress/journal_progress_tracker.dart';
 export 'progress/leitner.dart';
 export 'progress/levels.dart';
+export 'progress/live_journal.dart';
 export 'progress/projection.dart';
 export 'progress/series_lifecycle.dart';
 export 'progress/series_report.dart';
