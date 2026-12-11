@@ -1,26 +1,23 @@
 import 'package:domain/domain.dart';
-import 'package:domain/testing/testing.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../calcul/generateur_hors_fil.dart';
 import 'calcul.dart';
 import 'couche_donnees.dart';
+import 'outils_test.dart';
 
 part 'jeu.g.dart';
 
-/// Le générateur de séries, hors du fil d'interface (LUM-093) : le livre
-/// est lu une fois, puis la série est construite par l'[executeurProvider].
-///
-/// **Provisoire** : la fabrique donne le faux générateur de LUM-040 (sept
-/// questions fixes sur Marc), comme le prévoit LUM-097 ; le vrai générateur
-/// (Elie224, LUM-041 à 053) le remplace dans LUM-094, en changeant
-/// [fabriqueGenerateur] et la version.
+/// Le générateur de séries : le vrai générateur (Elie224, LUM-041 à 053),
+/// hors du fil d'interface (LUM-093). Le livre est lu une fois, puis la
+/// série est construite par l'[executeurProvider].
 @Riverpod(keepAlive: true)
 SeriesGenerator generateur(Ref ref) => GenerateurHorsFil(
   corpus: () async => (await ref.read(coucheDonneesProvider.future)).corpus,
   fabrique: fabriqueGenerateur,
   executeur: ref.watch(executeurProvider),
-  version: const FakeSeriesGenerator().version,
+  version: generatorVersion,
+  ligneDeGrille: () => ref.read(ligneDeGrilleForceeProvider),
 );
 
 /// Le générateur qui travaille sur l'instantané d'un livre. Fonction de
@@ -28,7 +25,7 @@ SeriesGenerator generateur(Ref ref) => GenerateurHorsFil(
 SeriesGenerator fabriqueGenerateur(
   CorpusRepository corpus,
   Future<void> Function()? pause,
-) => const FakeSeriesGenerator();
+) => DiscoverySeriesGenerator(corpus, pause: pause);
 
 /// Le validateur des réponses (LUM-060 à 063), avec le lexique des noms
 /// propres du corpus.

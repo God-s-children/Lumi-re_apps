@@ -3,6 +3,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../livre/etat_livre.dart';
 import 'calcul.dart';
+import 'outils_test.dart';
 import 'couche_donnees.dart';
 
 part 'livre.g.dart';
@@ -15,6 +16,7 @@ Future<EtatLivre> etatDuLivre(Ref ref, String idLivre) async {
   return chargerEtatLivre(
     donnees,
     idLivre,
+    maintenant: ref.watch(horlogeProvider)(),
     executeur: ref.watch(executeurProvider),
   );
 }
@@ -32,7 +34,7 @@ Future<List<RevisionProposee>> revisionsProposees(Ref ref) async {
   final dus = await ref.watch(executeurProvider).executer(_versetsDus, (
     journal: await donnees.events.all(),
     livres: [for (final l in livres) l.id],
-    maintenant: DateTime.now().toUtc(),
+    maintenant: ref.watch(horlogeProvider)(),
   ));
   return [
     for (final livre in livres)

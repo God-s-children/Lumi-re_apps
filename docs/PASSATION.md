@@ -1,6 +1,28 @@
 # Passation entre développeurs
 
 
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-094, tranche verticale (partie application)
+
+**Fait (branche `lum-094-tranche-verticale`, partie de `lum-103-deploiement-web`)**
+- **Le vrai générateur est branché** : `generateurProvider` rend `DiscoverySeriesGenerator` (découverte et révision) à travers `GenerateurHorsFil`. Plus aucun générateur factice dans l'application.
+- **Outils de test** (écran Paramètres, seulement en debug ou avec `--dart-define=LUMIERE_DIAGNOSTIC=true`, donc sur les aperçus Web mais jamais en production) :
+  - « Avancer d'un jour » : décale l'horloge de l'application (`horlogeProvider`), pour voir venir les révisions sans attendre ;
+  - « Ligne de grille » 1 à 10 : impose une ligne de la grille à tous les niveaux, pour voir les patrons des niveaux que le mini-corpus n'a pas.
+- **Deux défauts trouvés par le scénario et corrigés** dans `VueQuestion` :
+  - après la réponse, le retour et le bouton « Question suivante » pouvaient rester sous le bas de l'écran sur une question longue : la page défile maintenant jusqu'à eux, et revient en haut à la question suivante ;
+  - deux questions à saisie de suite : la seconde gardait le champ de la première et perdait la frappe. Le champ est maintenant neuf à chaque question.
+- **Scénario J1 automatisé** : `apps/mobile/integration_test/j1_tranche_verticale_test.dart` (choix de Marc, série de 10 avec 6 réponses fausses, fermeture puis reprise à la question 4, bilan et pourcentage, un jour plus tard la révision est proposée sur l'accueil et se lance). Réussi sur l'émulateur Android (API 36). Dans Chrome (WebAssembly), une série entière jouée à la main par script jusqu'au bilan ; le scénario lui-même n'y a pas été lancé.
+
+**Pas fait, et pourquoi**
+- **Le corpus embarqué reste le mini-corpus** (Marc 1 à 4, 2 niveaux). Le vrai corpus construit par `corpus_tools` n'a pas encore le palier B pour Marc (entités, locuteurs, événements, péricopes : PR #166 d'Elie224, non fusionnée), et il reste à décider comment embarquer 25 Mio.
+- Conséquences : 6 patrons sur 7 visibles (le patron « ordre » attend les événements de Marc) ; la banque d'encouragements est vide ; les niveaux 3 à 10 n'existent pas encore dans l'application.
+- La « fermeture brutale » du scénario détruit l'application dans le test, elle ne tue pas le processus Android : à refaire à la main sur un téléphone.
+- La revue de 50 questions à la main et les tests sur de vrais appareils restent à faire. Le ticket n'est donc **pas terminé**.
+
+**Suite** : avec Elie224, fusionner le palier B de Marc puis embarquer le vrai corpus ; rejouer le scénario J1 dessus ; revue des 50 questions.
+
+---
+
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-103, déploiement Web sur Cloudflare Pages
 
 **Fait (branche `lum-103-deploiement-web`, partie de `lum-093-calculs-hors-fil`)**

@@ -31,14 +31,18 @@ class GenerateurHorsFil implements SeriesGenerator {
     required this._fabrique,
     required this._executeur,
     required this.version,
+    this._ligneDeGrille,
   });
 
   final Future<CorpusRepository> Function() _corpus;
   final FabriqueGenerateur _fabrique;
   final Executeur _executeur;
 
-  /// Un instantané par livre : le corpus ne change pas tant que
-  /// l'application est ouverte.
+  /// La ligne de grille imposée par les outils de test, ou `null`.
+  final int? Function()? _ligneDeGrille;
+
+  /// Un instantané par livre (et par ligne de grille imposée) : le corpus
+  /// ne change pas tant que l'application est ouverte.
   final Map<String, Future<InMemoryCorpus>> _instantanes = {};
 
   @override
@@ -55,16 +59,23 @@ class GenerateurHorsFil implements SeriesGenerator {
     ));
   }
 
-  Future<InMemoryCorpus> _instantane(String bookId) =>
-      _instantanes[bookId] ??= () async {
-        try {
-          return await chargerInstantane(await _corpus(), bookId);
-        } on Object {
-          // Un échec de lecture n'est pas gardé : le prochain appel relit.
-          _instantanes.remove(bookId)?.ignore();
-          rethrow;
-        }
-      }();
+  Future<InMemoryCorpus> _instantane(String bookId) {
+    final ligne = _ligneDeGrille?.call();
+    final cle = ligne == null ? bookId : '$bookId#$ligne';
+    return _instantanes[cle] ??= () async {
+      try {
+        return await chargerInstantane(
+          await _corpus(),
+          bookId,
+          ligneDeGrille: ligne,
+        );
+      } on Object {
+        // Un échec de lecture n'est pas gardé : le prochain appel relit.
+        _instantanes.remove(cle)?.ignore();
+        rethrow;
+      }
+    }();
+  }
 }
 
 typedef _Construction = ({

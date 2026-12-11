@@ -65,6 +65,11 @@ class _VueQuestionState extends State<VueQuestion> {
   late List<TextEditingController> _saisies;
   late List<int> _ordre;
 
+  final ScrollController _defilement = ScrollController();
+
+  /// Repère le début du retour, pour l'amener à l'écran après la réponse.
+  final GlobalKey _debutRetour = GlobalKey();
+
   @override
   void initState() {
     super.initState();
@@ -77,7 +82,30 @@ class _VueQuestionState extends State<VueQuestion> {
     if (old.question.fingerprint != widget.question.fingerprint) {
       _liberer();
       _preparer();
+      // Une nouvelle question se lit depuis le haut. Après l'image : déplacer
+      // la vue pendant la construction préviendrait la barre de titre, qui
+      // n'a pas le droit de se redessiner à ce moment-là.
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && _defilement.hasClients) _defilement.jumpTo(0);
+      });
+    } else if (old.result == null && widget.result != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _montrerRetour());
     }
+  }
+
+  /// Après la réponse, amène le retour et le bouton « Question suivante » à
+  /// l'écran : sur une question longue, ils sont sous le bas de l'écran, et
+  /// rien ne dirait qu'il faut faire défiler pour continuer.
+  void _montrerRetour() {
+    final repere = _debutRetour.currentContext;
+    if (!mounted || repere == null) return;
+    Scrollable.ensureVisible(
+      repere,
+      duration: MediaQuery.disableAnimationsOf(context)
+          ? Duration.zero
+          : const Duration(milliseconds: 250),
+      curve: Curves.easeOut,
+    );
   }
 
   void _preparer() {
@@ -107,6 +135,7 @@ class _VueQuestionState extends State<VueQuestion> {
   @override
   void dispose() {
     _liberer();
+    _defilement.dispose();
     super.dispose();
   }
 
@@ -140,31 +169,40 @@ class _VueQuestionState extends State<VueQuestion> {
     final theme = Theme.of(context);
     final gris = theme.colorScheme.onSurface.withValues(alpha: 0.6);
 
-    return ListView(
+    // Une colonne entière plutôt qu'une liste paresseuse : le retour existe
+    // dès la réponse, même hors de l'écran, et peut y être amené.
+    return SingleChildScrollView(
+      controller: _defilement,
       padding: const EdgeInsets.all(16),
-      children: [
-        Text(
-          l10n.questionProgression(widget.position, widget.total),
-          style: theme.textTheme.labelLarge,
-        ),
-        LinearProgressIndicator(value: widget.position / widget.total),
-        const SizedBox(height: 16),
-        Text(q.prompt, style: theme.textTheme.titleMedium),
-        const SizedBox(height: 12),
-        ..._passage(gris),
-        const SizedBox(height: 16),
-        _modeDeReponse(),
-        const SizedBox(height: 16),
-        if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
-          FilledButton(
-            onPressed: _reponse == null ? null : _valider,
-            style: const ButtonStyle(
-              minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
-            ),
-            child: Text(l10n.questionValider),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            l10n.questionProgression(widget.position, widget.total),
+            style: theme.textTheme.labelLarge,
           ),
-        if (_repondu) ..._retour(widget.result!),
-      ],
+          LinearProgressIndicator(value: widget.position / widget.total),
+          const SizedBox(height: 16),
+          Text(q.prompt, style: theme.textTheme.titleMedium),
+          const SizedBox(height: 12),
+          ..._passage(gris),
+          const SizedBox(height: 16),
+          _modeDeReponse(),
+          const SizedBox(height: 16),
+          if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
+            FilledButton(
+              onPressed: _reponse == null ? null : _valider,
+              style: const ButtonStyle(
+                minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+              ),
+              child: Text(l10n.questionValider),
+            ),
+          if (_repondu) ...[
+            SizedBox(key: _debutRetour),
+            ..._retour(widget.result!),
+          ],
+        ],
+      ),
     );
   }
 
@@ -223,6 +261,10 @@ class _VueQuestionState extends State<VueQuestion> {
         onSelected: _repondu ? null : (i) => setState(() => _choix = i),
       ),
       TypingAnswerKey() => ReponseSaisie(
+        // Un champ neuf par question : sur un téléphone, un champ repris
+        // de la question précédente (désactivé après la réponse, puis
+        // réactivé) gardait le focus sans recevoir la frappe.
+        key: ValueKey(widget.question.fingerprint),
         controllers: _saisies,
         enabled: !_repondu,
         onSubmit: () {

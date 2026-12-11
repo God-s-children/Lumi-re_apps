@@ -161,6 +161,16 @@
       "verset": { "type": "int" }
     }
   },
+  "outilsTestTitre": "Outils de test",
+  "outilsTestAvertissement": "Pour les essais seulement : absents de l'application publiée.",
+  "outilsTestHorloge": "{jours, plural, =0{Horloge : heure réelle.} =1{Horloge : avancée d'1 jour.} other{Horloge : avancée de {jours} jours.}}",
+  "@outilsTestHorloge": {"placeholders": {"jours": {"type": "int"}}},
+  "outilsTestAvancerUnJour": "Avancer d'un jour",
+  "outilsTestRemettreHorloge": "Revenir à l'heure réelle",
+  "outilsTestLigneCorpus": "Ligne de grille : celle du niveau.",
+  "outilsTestLigneForcee": "Ligne de grille imposée : {ligne}.",
+  "@outilsTestLigneForcee": {"placeholders": {"ligne": {"type": "int"}}},
+  "outilsTestLigneAucune": "Celle du niveau",
   "calculEnCours": "Calcul en cours",
   "@calculEnCours": {"description": "Annoncé aux lecteurs d'écran pendant la construction d'une série ou d'un bilan."},
   "serieChargement": "Préparation de la série…",
