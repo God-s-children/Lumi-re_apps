@@ -11,6 +11,7 @@ import 'package:crypto/crypto.dart';
 import 'package:domain/domain.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/data/corpus_database.dart';
 import 'package:lumiere/data/corpus_installer.dart';
 import 'package:lumiere/data/open_data_layer_native.dart';
 import 'package:path/path.dart' as p;
@@ -38,6 +39,18 @@ class CorpusBundle extends CachingAssetBundle {
     }
     throw StateError('asset inconnu : $key');
   }
+}
+
+/// Des assets dont le corpus n'est pas celui que décrit le manifeste.
+class _BundleAltere extends CachingAssetBundle {
+  _BundleAltere(this.manifeste, this.corpus);
+
+  final ByteData manifeste;
+  final Uint8List corpus;
+
+  @override
+  Future<ByteData> load(String key) async =>
+      key == corpusManifestAsset ? manifeste : ByteData.sublistView(corpus);
 }
 
 /// Une copie du mini-corpus dont la version est [version].
@@ -132,7 +145,10 @@ void main() {
 
   test('toute écriture dans le corpus est refusée', () async {
     final copie = File(p.join(dossier.path, 'corpus.sqlite'))
-      ..writeAsBytesSync(corpusEnVersion('v1'));
+      ..writeAsBytesSync(
+        withUserVersion(corpusEnVersion('v1'), CorpusDatabase.version),
+      );
+    final avant = sha256.convert(copie.readAsBytesSync());
     final corpus = openCorpusDatabase(copie);
     addTearDown(corpus.close);
     expect(
@@ -147,5 +163,47 @@ void main() {
         .customSelect('SELECT COUNT(*) AS n FROM verses')
         .getSingle();
     expect(n.data['n'], 149);
+    // SEC-02 : l'ouverture elle-même n'a rien écrit dans le fichier.
+    await corpus.close();
+    expect(sha256.convert(copie.readAsBytesSync()), avant);
+  });
+
+  test('un corpus altéré n\'est pas ouvert (SEC-01)', () async {
+    final altere = corpusEnVersion('v1');
+    final bundle = CorpusBundle(altere, 'v1');
+    // Le manifeste décrit le bon fichier ; les octets servis en diffèrent.
+    final manifeste = await bundle.load(corpusManifestAsset);
+    final servi = Uint8List.fromList(altere)..[altere.length - 1] ^= 0xFF;
+    await expectLater(
+      openDataLayer(
+        directory: dossier,
+        bundle: _BundleAltere(manifeste, servi),
+      ),
+      throwsA(isA<CorpusIntegrityException>()),
+    );
+    expect(Directory(p.join(dossier.path, 'corpus')).listSync(), isEmpty);
+  });
+
+  test('toutes les lectures du corpus passent le garde-fou SQL', () async {
+    final donnees = await openDataLayer(
+      directory: dossier,
+      bundle: CorpusBundle(corpusEnVersion('v1'), 'v1'),
+    );
+    addTearDown(donnees.close);
+    final c = donnees.corpus;
+    await c.manifest();
+    await c.categories();
+    await c.books();
+    await c.chapters('Mark');
+    await c.verses(['Mark.1.1', 'Mark.4.39']);
+    await c.chapterVerses('Mark', 1);
+    await c.annotation('Mark.1.1');
+    await c.levelAllocations('Mark');
+    await c.properNames();
+    await c.entities('Mark');
+    await c.mentions('Mark');
+    await c.speakers('Mark');
+    await c.storyEvents('Mark');
+    await c.pericopes('Mark');
   });
 }

@@ -12,11 +12,29 @@
 
 **CI GitHub** : **suspendue** (quota Actions / pas de budget). La porte qualité = **tests locaux** (`dart test` / `flutter test` / analyze). Pas d’attente de check verte pour avancer ni pour merger (décision Elie224, 11 déc.).
 
-**Suite pour Elie224** : merger #195 quand tu veux (sans CI) ; brancher l’UI sur `LiveJournal` ; LUM-037 / annotations si libre.
+**Suite pour Elie224** : #195 fusionnée ; relecture/merge pile Djo #188→#198 ; brancher `LiveJournal` dans l’UI.
 
-**Pour Djo145** : SEC-01 sur #188 ; utiliser `LiveJournal` + `purgeFinished` côté Web/Android.
+**Pour Djo145** : brancher `LiveJournal` / `purgeFinished` dans l’app après merge de cette pile.
 
 ---
+## 10 décembre 2026 — Djo145 (Dev B) : LUM-092, corrections de l'audit d'Elie224 (SEC-01, SEC-02, SQL-03)
+
+**Fait (branche `lum-092-donnees-web`, PR #188)**
+- **SEC-01, intégrité du corpus** : `checkCorpusBytes` (`lib/data/corpus_assets.dart`) compare les octets à l'empreinte SHA-256 du manifeste (et à sa taille) **avant** toute ouverture, sur le Web comme sur Android. Sinon `CorpusIntegrityException` : rien n'est installé. Un manifeste sans empreinte est refusé aussi.
+- **Web, trois défauts trouvés en vérifiant** :
+  - Drift n'ouvre une base qu'à sa première requête : le corpus n'était téléchargé qu'à la première lecture, après l'accueil. Il est maintenant téléchargé et vérifié pendant l'écran de chargement ;
+  - un téléchargement en échec laissait une base **vide** du même nom, gardée aux démarrages suivants. Le corpus est maintenant téléchargé avant la création de la base, et la base ouverte est contrôlée (`meta.corpus_version` = manifeste) ; une base vide ou d'une autre version est supprimée et refaite une fois ;
+  - la sonde de Drift ne voit pas les bases d'IndexedDB sans `databaseName` : les anciennes versions du corpus n'étaient pas supprimées dans ce stockage. Elles le sont maintenant (`indexedDB.databases()`).
+  - Un fichier refusé est redemandé une fois à une adresse que le cache ne connaît pas (`?sha256=…`).
+- **SEC-02, corpus jamais ouvert en écriture (Android)** : le numéro de schéma de Drift est inscrit dans les octets par `installCorpus`, une fois, avant l'écriture du fichier. `openCorpusDatabase` n'ouvre plus qu'avec `PRAGMA query_only`. Une copie installée par une version précédente (sans ce numéro) est refaite.
+- **SQL-03** : `DriftSqlReader` refuse (`checkReadOnlySql`) tout ce qui n'est pas **une** lecture (`SELECT` ou `WITH`), sans `;`, sans commentaire, sans chaîne écrite dans le texte, avec autant de `?` que de paramètres. Règle d'équipe écrite dans sa documentation : SQL figé, valeurs en paramètres.
+- Tests : `test/data/android_corpus_copy_test.dart`, `test/data/mise_a_jour_corpus_test.dart`, `test/data/drift_stores_test.dart`.
+- **Vu dans Chrome** (version compilée) : corpus tronqué → écran d'erreur, aucune base laissée ; corpus rétabli → un seul téléchargement, puis aucun au démarrage suivant ; base vide laissée par l'ancien code → supprimée et refaite ; nouvelle version du corpus → l'ancienne base est supprimée.
+- **Non refait** : le test d'intégration sur l'émulateur Android. L'ouverture Android est couverte par les tests sur la VM (même code SQLite natif).
+- PERF-01 et PERF-02 : traités par Elie224 dans #195 (`LiveJournal`, `purgeFinished`). À brancher dans l'application une fois #195 fusionnée.
+
+---
+
 ## 9 décembre 2026 — Elie224 (Dev A) : LUM-065 compatibilité des modèles
 
 **Fait (branche `cursor/lum-065-compatibilite-4106`, sur `main` après #168)**
@@ -240,6 +258,17 @@ Ce fichier dit **où en est le projet** et **qui reprend quoi**. On le met à jo
   - Retour : réponse attendue, mots manquants, mots en trop, versets de référence.
 - `test/validateur/validation_test.dart` : les cas du ticket, plus la bonne réponse de chaque question du faux générateur.
 - Le validateur est complet (LUM-060 à 063). Reste LUM-064 : le corpus de 300 cas annotés.
+
+---
+
+## 9 décembre 2026 (soir) — Djo145 (Dev B) : LUM-092, couche de données Web
+
+**Fait (branche `lum-092-donnees-web`, partie de `lum-091-donnees-android`)**
+- `apps/mobile/web/` : `sqlite3.wasm` (publication `sqlite3-3.9.3`, même version que le paquet, SHA-256 vérifié) et `drift_worker.js` (compilé depuis `tool/drift_worker.dart`). Procédure de mise à jour dans `apps/mobile/README.md`.
+- `lib/data/open_data_layer_web.dart` : corpus en base `corpus-<version>` du navigateur, téléchargé une seule fois avec suivi de progression, anciennes versions supprimées ; base `lumiere-utilisateur` ; demande de stockage persistant. Le numéro de schéma est inscrit dans l'en-tête du corpus (`withUserVersion`) : Drift n'y écrit rien.
+- Interface : écran de chargement avec barre de progression (Web), bandeau unique si le stockage persistant est refusé, diagnostic dans les paramètres (debug ou `--dart-define=LUMIERE_DIAGNOSTIC=true`).
+- **Vérifié dans Chrome** (version compilée, Chrome sans fenêtre piloté) : OPFS avec COOP/COEP, IndexedDB sans ; corpus lu (Marc 4:39, texte exact) ; journal conservé d'un lancement du navigateur à l'autre. **Hors ligne : ne démarre pas** (pas de service worker de cache) ; documenté, à décider avec LUM-103.
+- Reste à faire à la main : **Firefox et Safari** (macOS, iPhone) ; le test `integration_test/web_persistance_test.dart` se lance avec `flutter drive -d chrome` et chromedriver.
 
 ---
 

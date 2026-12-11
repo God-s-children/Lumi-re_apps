@@ -225,6 +225,78 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Aucune application de courriel n\'a pu être ouverte.'**
   String get erreurCourrielImpossible;
+
+  /// No description provided for @chargementCorpus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Préparation des versets…'**
+  String get chargementCorpus;
+
+  /// No description provided for @chargementCorpusDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lumière télécharge les versets une seule fois : ensuite, l\'application démarre directement.'**
+  String get chargementCorpusDetail;
+
+  /// No description provided for @bandeauStockage.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.'**
+  String get bandeauStockage;
+
+  /// No description provided for @bandeauStockageCompris.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compris'**
+  String get bandeauStockageCompris;
+
+  /// No description provided for @diagnosticTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Diagnostic (développement)'**
+  String get diagnosticTitre;
+
+  /// No description provided for @diagnosticStockage.
+  ///
+  /// In fr, this message translates to:
+  /// **'Stockage : {nom}'**
+  String diagnosticStockage(String nom);
+
+  /// No description provided for @diagnosticPersistant.
+  ///
+  /// In fr, this message translates to:
+  /// **'Stockage persistant : {etat}'**
+  String diagnosticPersistant(String etat);
+
+  /// No description provided for @diagnosticCorpus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Corpus {version} : {verset}'**
+  String diagnosticCorpus(String version, String verset);
+
+  /// No description provided for @diagnosticJournal.
+  ///
+  /// In fr, this message translates to:
+  /// **'Journal : {n} événement(s)'**
+  String diagnosticJournal(int n);
+
+  /// No description provided for @oui.
+  ///
+  /// In fr, this message translates to:
+  /// **'oui'**
+  String get oui;
+
+  /// No description provided for @non.
+  ///
+  /// In fr, this message translates to:
+  /// **'non'**
+  String get non;
+
+  /// No description provided for @inconnu.
+  ///
+  /// In fr, this message translates to:
+  /// **'inconnu'**
+  String get inconnu;
 }
 
 class _AppLocalizationsDelegate

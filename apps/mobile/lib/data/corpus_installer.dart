@@ -4,11 +4,10 @@ import 'dart:typed_data';
 
 import 'package:path/path.dart' as p;
 
-/// Chemin de la base du corpus dans les assets (LUM-008, puis LUM-094).
-const String corpusAsset = 'assets/corpus/corpus.sqlite';
+import 'corpus_assets.dart';
+import 'corpus_database.dart';
 
-/// Chemin de son manifeste (même format que `build/manifest.json`).
-const String corpusManifestAsset = 'assets/corpus/manifest.json';
+export 'corpus_assets.dart';
 
 /// Copie le corpus des assets dans [directory] (dossier de l'application),
 /// s'il n'y est pas déjà dans la même version, et rend le fichier local
@@ -19,23 +18,39 @@ const String corpusManifestAsset = 'assets/corpus/manifest.json';
 /// puis supprime les anciens. La base de l'utilisateur (`user.sqlite`) n'est
 /// jamais touchée. La copie passe par un fichier temporaire renommé à la
 /// fin : un arrêt pendant la copie ne laisse pas de corpus à moitié écrit.
+///
+/// Avant la copie, les octets sont comparés à l'empreinte SHA-256 du
+/// manifeste ([checkCorpusBytes]) : un corpus altéré n'est pas installé.
+/// Le numéro de schéma attendu par Drift ([userVersion]) est inscrit dans
+/// la copie **ici, une fois** : le fichier installé n'est ensuite ouvert
+/// qu'en lecture seule.
 Future<File> installCorpus(
   Directory directory, {
   required Future<String> Function(String asset) loadString,
   required Future<ByteData> Function(String asset) loadBytes,
+  int userVersion = CorpusDatabase.version,
 }) async {
   final manifest =
       jsonDecode(await loadString(corpusManifestAsset)) as Map<String, dynamic>;
   final version = '${manifest['corpus_version']}';
   final folder = Directory(p.join(directory.path, 'corpus'))
     ..createSync(recursive: true);
-  final target = File(p.join(folder.path, 'corpus-${_safe(version)}.sqlite'));
+  final target = File(
+    p.join(folder.path, 'corpus-${safeCorpusVersion(version)}.sqlite'),
+  );
 
-  if (!target.existsSync()) {
+  // Une copie faite avant que le numéro de schéma soit inscrit à
+  // l'installation est refaite : elle ne s'ouvrirait pas en lecture seule.
+  if (!target.existsSync() || _userVersion(target) != userVersion) {
     final data = await loadBytes(corpusAsset);
+    final bytes = data.buffer.asUint8List(
+      data.offsetInBytes,
+      data.lengthInBytes,
+    );
+    checkCorpusBytes(bytes, manifest);
     final temporary = File('${target.path}.tmp');
     await temporary.writeAsBytes(
-      data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
+      withUserVersion(bytes, userVersion),
       flush: true,
     );
     await temporary.rename(target.path);
@@ -50,6 +65,11 @@ Future<File> installCorpus(
   return target;
 }
 
-/// Une version utilisable dans un nom de fichier.
-String _safe(String version) =>
-    version.replaceAll(RegExp(r'[^A-Za-z0-9._-]'), '_');
+int? _userVersion(File file) {
+  final reader = file.openSync();
+  try {
+    return userVersionOf(reader.readSync(sqliteHeaderLength));
+  } finally {
+    reader.closeSync();
+  }
+}

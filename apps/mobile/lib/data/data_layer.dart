@@ -1,4 +1,10 @@
 import 'package:domain/domain.dart';
+import 'package:flutter/foundation.dart';
+
+/// Progression du premier téléchargement du corpus sur le Web, de 0 à 1 ;
+/// `null` quand il n'y a rien à télécharger (LUM-092). L'écran de
+/// chargement l'affiche.
+final ValueNotifier<double?> corpusDownloadProgress = ValueNotifier(null);
 
 /// La couche de données de l'application (LUM-091, LUM-092) : le corpus en
 /// lecture seule, le journal et les séries de l'utilisateur.
@@ -11,13 +17,35 @@ class DataLayer {
     required this.corpus,
     required this.events,
     required this.series,
+    required this.storage,
     required Future<void> Function() close,
-  }) : _closeDatabases = close;
+    this.persistentStorage,
+    this.showStorageWarning = false,
+    void Function()? markStorageWarningSeen,
+  }) : _closeDatabases = close,
+       _onStorageWarningSeen = markStorageWarningSeen;
 
   final CorpusRepository corpus;
   final EventStore events;
   final SeriesStore series;
+
+  /// Le stockage utilisé, pour le diagnostic : « SQLite natif », ou sur le
+  /// Web celui que Drift a choisi (OPFS, IndexedDB…).
+  final String storage;
+
+  /// Sur le Web : vrai si le navigateur a accordé un stockage persistant,
+  /// faux s'il l'a refusé, `null` s'il ne sait pas le dire.
+  final bool? persistentStorage;
+
+  /// Vrai s'il faut afficher, une seule fois, le bandeau qui conseille
+  /// d'exporter une sauvegarde (stockage persistant refusé, LUM-092).
+  final bool showStorageWarning;
+
   final Future<void> Function() _closeDatabases;
+  final void Function()? _onStorageWarningSeen;
+
+  /// Note que le bandeau a été vu : il ne s'affichera plus.
+  void markStorageWarningSeen() => _onStorageWarningSeen?.call();
 
   /// Ferme les bases.
   Future<void> close() => _closeDatabases();

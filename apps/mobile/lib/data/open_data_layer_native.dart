@@ -5,7 +5,6 @@ import 'package:drift/native.dart';
 import 'package:flutter/services.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
-import 'package:sqlite3/sqlite3.dart';
 
 import 'corpus_database.dart';
 import 'corpus_installer.dart';
@@ -44,6 +43,8 @@ Future<DataLayer> openDataLayer({
     ),
     events: DriftEventStore(userDb),
     series: DriftSeriesStore(userDb),
+    storage: 'SQLite natif',
+    persistentStorage: true,
     close: () async {
       await corpusDb.close();
       await userDb.close();
@@ -55,24 +56,15 @@ String _sha256(String manifest) =>
     RegExp(r'"sha256"\s*:\s*"([0-9a-f]+)"').firstMatch(manifest)?.group(1) ??
     '';
 
-/// Ouvre la copie locale du corpus **en lecture seule**.
+/// Ouvre la copie locale du corpus **en lecture seule**, et seulement
+/// ainsi : la connexion refuse toute écriture dès le départ
+/// (`PRAGMA query_only`).
 ///
-/// Le numéro de schéma de Drift est d'abord inscrit dans cette copie : Drift
-/// n'a alors rien à écrire à l'ouverture, et la connexion peut refuser
-/// toute écriture dès le départ (`PRAGMA query_only`).
-CorpusDatabase openCorpusDatabase(File corpusFile) {
-  final raw = sqlite3.open(corpusFile.path);
-  try {
-    if (raw.userVersion != CorpusDatabase.version) {
-      raw.userVersion = CorpusDatabase.version;
-    }
-  } finally {
-    raw.close();
-  }
-  return CorpusDatabase(
-    NativeDatabase.createInBackground(
-      corpusFile,
-      setup: (db) => db.execute('PRAGMA query_only = ON'),
-    ),
-  );
-}
+/// Le numéro de schéma de Drift est déjà dans le fichier, inscrit une fois
+/// par [installCorpus] : Drift n'a rien à écrire à l'ouverture.
+CorpusDatabase openCorpusDatabase(File corpusFile) => CorpusDatabase(
+  NativeDatabase.createInBackground(
+    corpusFile,
+    setup: (db) => db.execute('PRAGMA query_only = ON'),
+  ),
+);
