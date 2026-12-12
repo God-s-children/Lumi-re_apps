@@ -1,6 +1,31 @@
 # Passation entre développeurs
 
 
+## 12 décembre 2026 — Djo145 (Dev B) : LUM-034 et LUM-036, première relecture de Marc
+
+**Fait (branches `lum-034-locuteurs-marc` puis `lum-036-pericopes-marc`, parties de `perf-journal-vivant`)**
+- **Locuteurs** (`data/annotations/Mark/locuteurs.yaml`) : les 401 propositions sont relues. Il reste 347 paroles : 249 validées, 98 corrigées.
+  - Les morceaux d'une même parole que le pré-annotateur séparait (« Suivez-moi, et je vous ferai pêcheurs » / « d'hommes. ») sont réunis : sinon le patron QUI posait « Qui a dit : "d'hommes." ? ».
+  - 2 locuteurs changés (6:14 Hérode, 6:24 Hérodias), 5 paroles raccourcies (elles débordaient sur le récit), 11 paroles ajoutées dont le locuteur est nommé (Jean-Baptiste, Jaïrus, Pierre, Bartimée, Judas, Pilate, et la voix de 1:11 et 9:7 attribuée à Dieu).
+  - 28 paroles gardées avec `exclu_qui: true` : locuteur sans entité (foule, scribe, centenier…), citation de l'Écriture dite par Jésus, morceau trop court. **Attention** : quand le commentaire donne un « locuteur réel », le champ `entite` (proposition d'origine) est faux. Le format n'a pas d'autre moyen de garder une parole sans entité ; le build les ignore.
+- **Péricopes** (`pericopes.yaml`) : les 145 coupures proposées sont réunies en 90 épisodes titrés, sans trou de 1:1 à 16:20. **Versets sensibles** (`sensibles.yaml`, nouveau) : 31.
+- `annotations check` : 0 erreur, y compris avec `statut: termine` (laissé à `en_cours` jusqu'aux secondes relectures).
+- **Documents de relecture** dans `docs/relecture/` : `marc-locuteurs.md`, `marc-pericopes.md`, et `lum-094-50-questions.md` (50 questions du vrai générateur, avec six remarques).
+
+**Vérifié en local avec ces annotations (corpus 0.1.2, non commité)**
+- `corpus_tools build --check` : reproductible, **26 206 208 octets, soit 8 Kio sous la limite de 25 Mio**. Le prochain livre annoté ne passera pas : il faut découper ou compresser le corpus avant LUM-038.
+- Application : les **7 patrons** sortent sur Marc (le test « 6 des 7 patrons » de `outils_test_test.dart` est à mettre à jour quand le corpus sera embarqué) ; le reste de la suite passe ; scénario J1 réussi sur l'émulateur.
+- Le corpus 0.1.2 n'est **pas embarqué** : j'attends la seconde relecture pour ne pas ajouter 25 Mo au dépôt deux fois.
+
+**Pour Elie224**
+- Seconde relecture des deux fichiers (les documents de `docs/relecture/` sont faits pour ça).
+- **Numérotation** : dans le corpus, Marc 9 a 51 versets et Marc 10 en a 53. Marc 9:50 et 10:52 de la Segond 1910 sont coupés en deux (LUM-015).
+- **Générateur**, vu dans la revue des 50 questions : « c'est Dieu qui parle » est jugé faux quand Jésus parle ; « Qui est désigné ici ? » ne dit pas de quel mot il s'agit, et s'emploie pour un lieu ; « Géraséniens » dans un libellé d'événement alors que le texte dit « Gadaréniens ».
+
+**Suite** : seconde relecture, puis `echo 0.1.2 > data/VERSION`, `dart run corpus_tools build --check`, `dart run tool/embarquer_corpus.dart`, et mise à jour du test des patrons.
+
+---
+
 ## 12 décembre 2026 — Djo145 (Dev B) : PERF-01 et PERF-02 branchés dans l'application, #200 vérifiée
 
 **#200 (corpus 0.1.1 embarqué) vérifiée en local sur `f6c9295`**
