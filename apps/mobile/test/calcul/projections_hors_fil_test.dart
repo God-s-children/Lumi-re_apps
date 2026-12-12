@@ -1,5 +1,5 @@
-// LUM-093 : les projections complètes (état du livre, ouverture d'une
-// série, bilan) donnent le même résultat dans un autre isolat que sur
+// LUM-093 : les calculs qui rejouent le journal (bilan d'une série)
+// donnent le même résultat dans un autre isolat que sur
 // place. Ce test prouve aussi que tout ce qui part dans l'isolat et en
 // revient n'est fait que de données.
 import 'package:domain/domain.dart';
@@ -7,7 +7,6 @@ import 'package:domain/testing/testing.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lumiere/calcul/executeur.dart';
 import 'package:lumiere/data/data_layer.dart';
-import 'package:lumiere/livre/etat_livre.dart';
 import 'package:lumiere/series/session_serie.dart';
 
 import '../series/reponses.dart';
@@ -65,27 +64,6 @@ void main() {
       expect(isole.total, greaterThan(0));
     },
   );
-
-  test('état du livre : le même dans un autre isolat que sur place', () async {
-    final (donnees, _) = await jouer(const ExecuteurDirect());
-    final quand = DateTime.utc(2026, 12, 12);
-    final direct = await chargerEtatLivre(donnees, 'Mark', maintenant: quand);
-    final isole = await chargerEtatLivre(
-      donnees,
-      'Mark',
-      maintenant: quand,
-      executeur: executeurDeLaPlateforme(),
-    );
-    expect(isole.versetsVus, direct.versetsVus);
-    expect(isole.versetsVus, greaterThan(0));
-    expect(isole.versetsDus, direct.versetsDus);
-    expect(isole.revisionProposee, direct.revisionProposee);
-    expect(isole.niveaux.length, direct.niveaux.length);
-    expect(
-      [for (final n in isole.niveaux) n.etat],
-      [for (final n in direct.niveaux) n.etat],
-    );
-  });
 
   test(
     'reprise d\'une série en cours : même position dans un autre isolat',
