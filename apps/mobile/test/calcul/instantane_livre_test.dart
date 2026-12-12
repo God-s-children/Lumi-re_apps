@@ -79,8 +79,7 @@ void main() {
         for (final v in await corpus.chapterVerses('Mark', c.number))
           if ((await corpus.annotation(v.id))?.level == null) v,
     ].length;
-    final plafond =
-        4 + chapitres.length + niveaux.length + 5 + horsNiveau;
+    final plafond = 4 + chapitres.length + niveaux.length + 5 + horsNiveau;
     final avant = corpus.lectures;
     await chargerInstantane(corpus, 'Mark');
     expect(corpus.lectures - avant, lessThanOrEqualTo(plafond));
