@@ -248,14 +248,23 @@ void main() {
         nombre("SELECT COUNT(*) FROM events WHERE book_id = 'Mark'"),
         greaterThan(50),
       );
-      // Locuteurs / péricopes encore « propose » : hors base.
+      // Locuteurs relus (LUM-034) : en base, sauf ceux qui sont exclus du
+      // patron QUI. Péricopes encore « propose » : hors base.
       expect(
         nombre(
           "SELECT COUNT(*) FROM speakers s "
           "JOIN verses v ON v.id = s.verse_id WHERE v.book_id = 'Mark'",
         ),
-        0,
+        greaterThan(300),
       );
+      final parole = db
+          .select(
+            'SELECT s.*, v.text FROM speakers s '
+            "JOIN verses v ON v.id = s.verse_id WHERE s.verse_id = 'Mark.6.24'",
+          )
+          .single;
+      expect(parole.values, contains('PERS:herodias'));
+      expect(parole['text'], contains('La tête de Jean-Baptiste.'));
       expect(
         nombre("SELECT COUNT(*) FROM pericopes WHERE book_id = 'Mark'"),
         0,
