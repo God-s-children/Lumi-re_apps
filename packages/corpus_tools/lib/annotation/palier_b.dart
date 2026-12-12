@@ -40,9 +40,8 @@ void insererPalierB(
   required Map<String, int> ords,
 }) {
   if (!dossierAnnotations.existsSync()) return;
-  final livres =
-      dossierAnnotations.listSync().whereType<Directory>().toList()
-        ..sort((a, b) => a.path.compareTo(b.path));
+  final livres = dossierAnnotations.listSync().whereType<Directory>().toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
   for (final dossier in livres) {
     final osis = p.basename(dossier.path);
     final ok = _insererLivre(
