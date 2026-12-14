@@ -53,6 +53,7 @@ dependencies:
   path: ^1.9.1
   sqlite3: ^3.9.3
   web: ^1.1.2
+  shared_preferences: ^2.5.6
 
 dev_dependencies:
   flutter_test:
@@ -85,6 +86,10 @@ flutter:
     # Les licences des polices (SIL OFL 1.1), affichées avec les autres.
     - assets/fonts/OFL-Literata.txt
     - assets/fonts/OFL-LumiereSans.txt
+
+  # La scène de l'accueil (LUM-106) : la lumière dans la brume.
+  shaders:
+    - shaders/lumiere.frag
 
   # Les polices de l'identité (LUM-106), réduites aux caractères latins :
   # Lumiere Sans (Andika de SIL, renommée comme sa licence le demande) pour

@@ -5,6 +5,11 @@
   "accueilTitre": "Accueil",
   "accueilBienvenue": "Bienvenue dans Lumière",
   "accueilCommencer": "Choisir un livre",
+  "accueilVerset": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+  "@accueilVerset": {
+    "description": "Psaume 119:105, tel quel dans la Segond 1910 du corpus (vérifié dans corpus.sqlite)."
+  },
+  "accueilVersetReference": "Psaumes 119:105",
   "livresTitre": "Livres",
   "catalogueChargement": "Lecture des livres…",
   "cataloguePourcentage": "{pourcentage} %",
@@ -79,7 +84,7 @@
   "@livreRevisionDue": {
     "placeholders": { "n": { "type": "int" } }
   },
-  "serieTitre": "Série : {nom}, niveau {n}",
+  "serieTitre": "{nom}, niveau {n}",
   "@serieTitre": {
     "placeholders": {
       "nom": { "type": "String", "example": "Marc" },
@@ -91,6 +96,13 @@
     "placeholders": { "nom": { "type": "String", "example": "Marc" } }
   },
   "parametresTitre": "Paramètres",
+  "parametresApparence": "Apparence",
+  "parametresThemeAppareil": "Comme l'appareil",
+  "parametresThemeAppareilDetail": "Jour ou nuit, selon le réglage de votre téléphone ou de votre ordinateur",
+  "parametresThemeJour": "Jour",
+  "parametresThemeJourDetail": "Un fond clair, couleur de pierre",
+  "parametresThemeNuit": "Nuit",
+  "parametresThemeNuitDetail": "Des couleurs sombres et douces, pour lire le soir",
   "aProposTitre": "À propos",
   "introTitre": "Introduction",
   "ecranProvisoire": "Cette page arrive bientôt.",

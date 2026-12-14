@@ -152,10 +152,10 @@ void main() {
   /// Remonte avec le bouton retour de la barre du haut, jusqu'à l'accueil.
   Future<void> revenirAccueil(WidgetTester tester) async {
     for (var i = 0; i < 4; i++) {
-      if (find.text('Bienvenue dans Lumière').evaluate().isNotEmpty) return;
+      if (find.text('Choisir un livre').evaluate().isNotEmpty) return;
       await toucher(tester, find.byTooltip('Retour'));
     }
-    await attendre(tester, find.text('Bienvenue dans Lumière'));
+    await attendre(tester, find.text('Choisir un livre'));
   }
 
   Future<void> ouvrirMarc(WidgetTester tester) async {
@@ -241,7 +241,7 @@ void main() {
 
     // 5. Un jour plus tard sur l'horloge de test (outils des paramètres).
     await revenirAccueil(tester);
-    await toucher(tester, find.text('Paramètres'));
+    await toucher(tester, find.byTooltip('Paramètres'));
     await toucher(tester, find.text('Avancer d\'un jour'));
     await attendre(tester, find.text('Horloge : avancée d\'1 jour.'));
     await revenirAccueil(tester);

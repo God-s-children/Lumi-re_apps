@@ -12,7 +12,6 @@ import 'package:lumiere/calcul/executeur.dart';
 import 'package:lumiere/providers/calcul.dart';
 import 'package:lumiere/providers/couche_donnees.dart';
 import 'package:lumiere/providers/livre.dart';
-import 'package:lumiere/providers/outils_test.dart';
 import 'package:lumiere/l10n/gen/app_localizations_fr.dart';
 import 'package:lumiere/providers/routeur.dart';
 
@@ -71,10 +70,10 @@ String adresseCourante(GoRouter routeur) =>
 
 void main() {
   const routes = {
-    '/': 'Bienvenue dans Lumière',
+    '/': 'Choisir un livre',
     '/livres': 'Livres',
     '/livre/Mark': 'Marc',
-    '/livre/Mark/niveau/1/serie': 'Série : Marc, niveau 1',
+    '/livre/Mark/niveau/1/serie': 'Marc, niveau 1',
     '/livre/Mark/revision': 'Révision : Marc',
     '/parametres': 'Paramètres',
     '/a-propos': 'À propos',
@@ -141,12 +140,12 @@ void main() {
       expect(find.text('Choisir un livre'), findsOneWidget);
       expect(find.text('Introduction'), findsNothing);
       expect(find.text('À propos'), findsNothing);
-      // Les paramètres portent les outils de test : ils restent en debug
-      // (les tests tournent en debug), jamais dans l'application publiée.
-      expect(
-        find.text('Paramètres'),
-        outilsDeTestActifs ? findsOneWidget : findsNothing,
-      );
+      // Les paramètres ont maintenant un vrai réglage (le thème jour ou
+      // nuit) : ils sont ouverts à tous, depuis l'icône en haut à droite.
+      await tester.tap(find.byTooltip('Paramètres'));
+      await tester.pumpAndSettle();
+      expect(find.text('Nuit'), findsOneWidget);
+      expect(find.text('Cette page arrive bientôt.'), findsNothing);
     });
 
     testWidgets('une page pas encore faite parle à l\'utilisateur, pas au '
