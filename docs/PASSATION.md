@@ -19,7 +19,6 @@
 
 **Pour Elie224**
 - Seconde relecture des deux fichiers (les documents de `docs/relecture/` sont faits pour ça).
-- **Numérotation** : dans le corpus, Marc 9 a 51 versets et Marc 10 en a 53. Marc 9:50 et 10:52 de la Segond 1910 sont coupés en deux (LUM-015).
 - **Générateur**, vu dans la revue des 50 questions : « c'est Dieu qui parle » est jugé faux quand Jésus parle ; « Qui est désigné ici ? » ne dit pas de quel mot il s'agit, et s'emploie pour un lieu ; « Géraséniens » dans un libellé d'événement alors que le texte dit « Gadaréniens ».
 
 **Suite** : seconde relecture, puis `echo 0.1.2 > data/VERSION`, `dart run corpus_tools build --check`, `dart run tool/embarquer_corpus.dart`, et mise à jour du test des patrons.

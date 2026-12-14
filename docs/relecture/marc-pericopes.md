@@ -139,6 +139,6 @@ Fichier : `data/annotations/Mark/sensibles.yaml`. Ces versets, lus seuls, trompe
 | 15:35 | Quelques-uns de ceux qui étaient là, l’ayant entendu, dirent: Voici, il appelle Élie. | méprise des assistants (« il appelle Élie ») | ☐ |
 | 15:36 | Et l’un d’eux courut remplir une éponge de vinaigre, et, l’ayant fixée à un roseau, il lui donna à boire, en disant: Laissez, voyons si Élie viendra le descendre. | moquerie d’un assistant | ☐ |
 
-## 3. Numérotation à signaler
+## 3. Numérotation
 
-Dans le corpus, Marc 9 a 51 versets et Marc 10 en a 53 : Marc 9:50 et 10:52 de la Segond 1910 y sont chacun coupés en deux (9:50 et 9:51 ; 10:52 et 10:53). Les péricopes suivent la numérotation du corpus. À corriger dans le corpus (LUM-015).
+Marc 9 compte 51 versets et Marc 10 en compte 53 : c'est bien la numérotation de l'édition de 1910 (vérifié sur le fac-similé de Wikisource, ancres `9-51` et `10-53`). Les péricopes la suivent.

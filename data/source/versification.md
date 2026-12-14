@@ -38,6 +38,8 @@ La table de référence a été construite à partir du texte. Elle doit être c
 | Joël 2 | 32 | [x] Elie224, 2026-12-08 (Wikisource *Bible Segond 1910/Joël*, ancres `2-1`…`2-32`) |
 | Joël 3 | 21 | [x] Elie224, 2026-12-08 (Wikisource *Bible Segond 1910/Joël*, ancres `3-1`…`3-21`) |
 | Malachie 4 | 6 | [x] Elie224, 2026-12-08 (Wikisource *Bible Segond 1910/Malachie*, ancres `4-1`…`4-6`) |
+| Marc 9 | 51 | [x] Djo145, 2026-12-14 (Wikisource *Bible Segond 1910/Évangile selon Marc*, ancres `9-1`…`9-51` : « Ayez du sel en vous-mêmes… » est le verset 51) |
+| Marc 10 | 53 | [x] Djo145, 2026-12-14 (Wikisource *Bible Segond 1910/Évangile selon Marc*, ancres `10-1`…`10-53` : « Aussitôt il recouvra la vue… » est le verset 53) |
 | Marc 16 | 20 | [x] Elie224, 2026-12-08 (Wikisource *Évangile selon Marc*, ancres `16-1`…`16-20`) |
 | Actes 28 | 31 | [x] Elie224, 2026-12-08 (Wikisource *Actes des Apôtres*, ancres `28-1`…`28-31`) |
 | Romains 16 | 27 | [x] Elie224, 2026-12-08 (Wikisource *Épître aux Romains*, ancres `16-1`…`16-27`) |
