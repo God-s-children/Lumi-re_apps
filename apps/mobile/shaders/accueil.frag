@@ -131,9 +131,9 @@ float luciole(vec2 p, float densite, float graine, float t) {
   if (h < 0.6) return 0.0;
   vec2 pos = 0.3 + 0.4 * vec2(hasard(id + 2.9 + graine), hasard(id + 5.3 + graine));
   pos += 0.18 * vec2(sin(t * 0.21 + h * 17.0), sin(t * 0.17 + h * 29.0));
-  vec2 d = (f - pos) * densite;
+  vec2 d = f - pos;
   float r2 = dot(d, d);
-  float eclat = exp(-r2 * 900.0) + 0.25 * exp(-r2 * 60.0);
+  float eclat = exp(-r2 * 5000.0) + 0.3 * exp(-r2 * 300.0);
   float allume = 0.5 + 0.5 * sin(t * (0.5 + h * 0.6) + h * 30.0);
   return eclat * allume * allume * allume;
 }
@@ -175,7 +175,7 @@ void main() {
   // premier plan touché est celui qu'on voit.
   // Puis quelques pas de dichotomie entre le dernier plan manqué et le
   // premier touché, pour que les contours restent nets.
-  float pasMax = voyage > 0.0 ? float(PAS) : 14.0;
+  float pasMax = voyage > 0.0 ? float(PAS) : 11.0;
   float touche = 0.0;
   float manque = 1.0;
   for (int i = 0; i < PAS; i++) {
@@ -190,7 +190,7 @@ void main() {
     if (profondeur(projeter(s, l, camera, avance)) >= l) break;
     manque = l;
   }
-  for (int i = 0; i < 5; i++) {
+  for (int i = 0; i < 4; i++) {
     float milieu = 0.5 * (touche + manque);
     if (profondeur(projeter(s, milieu, camera, avance)) >= milieu) {
       touche = milieu;
@@ -224,20 +224,21 @@ void main() {
     sin(uv.y * 260.0 - t * 2.2) * 0.0007,
     sin(uv.x * 180.0 + t * 1.6) * 0.0005
   );
-  // Les nuages se gonflent et dérivent, très lentement.
-  vec2 derive = vec2(
-    nuage(uv * vec2(3.0, 6.0) + vec2(t * 0.012, 0.0)),
-    nuage(uv * vec2(3.0, 6.0) + vec2(5.2, t * 0.008))
-  ) - 0.5;
-  uc += ciel * derive * vec2(0.006, 0.003);
+  // Les nuages se gonflent et dérivent, très lentement ; des voiles
+  // passent devant. Le bruit ne se calcule que dans le ciel.
+  float voiles = 0.0;
+  if (ciel > 0.002) {
+    vec2 derive = vec2(
+      nuage(uv * vec2(3.0, 6.0) + vec2(t * 0.012, 0.0)),
+      nuage(uv * vec2(3.0, 6.0) + vec2(5.2, t * 0.008))
+    ) - 0.5;
+    uc += ciel * derive * vec2(0.006, 0.003);
+    voiles = nuage(uv * vec2(2.2, 7.0) + vec2(-t * 0.018, t * 0.002));
+    voiles = smoothstep(0.45, 0.85, voiles) * ciel * smoothstep(0.32, 0.05, uv.y);
+  }
 
   vec3 couleur = texture(uImage, miroir(uc)).rgb;
-
-  // Des voiles de nuages qui passent devant le ciel.
-  float voiles = nuage(uv * vec2(2.2, 7.0) + vec2(-t * 0.018, t * 0.002));
-  voiles = smoothstep(0.45, 0.85, voiles);
-  vec3 teinteNuage = mix(couleur, vec3(1.0, 0.86, 0.74), 0.5);
-  couleur = mix(couleur, teinteNuage, ciel * voiles * 0.22 * smoothstep(0.32, 0.05, uv.y));
+  couleur = mix(couleur, mix(couleur, vec3(1.0, 0.86, 0.74), 0.5), voiles * 0.22);
 
   // Le soleil : son halo respire, ses rayons tournent à peine.
   vec2 versSoleil = (uv - SOLEIL) * vec2(FORMAT_IMAGE, 1.0);
@@ -246,24 +247,27 @@ void main() {
   float halo = exp(-distanceSoleil * distanceSoleil * 60.0) * 0.45
       + exp(-distanceSoleil * 4.0) * 0.16;
   float angle = atan(versSoleil.y, versSoleil.x);
-  float rayons = nuage(vec2(angle * 6.0 + t * 0.03, t * 0.05));
+  vec2 pRayons = vec2(angle * 6.0 + t * 0.03, t * 0.05);
+  float rayons = 0.65 * bruit(pRayons) + 0.35 * bruit(pRayons * 2.03 + 17.0);
   rayons = smoothstep(0.42, 0.78, rayons) * exp(-distanceSoleil * 2.6);
   rayons *= 1.0 - 0.6 * smoothstep(0.55, 0.85, h);
   float lumiereSoleil = halo * souffle + rayons * 0.14;
 
   // La brume du lointain, avec une nappe qui flotte dans la vallée.
   float lointain = (1.0 - h) * (1.0 - h);
-  float nappe = nuage(uv * vec2(4.0, 14.0) + vec2(t * 0.01, 0.0));
-  nappe *= smoothstep(0.03, 0.12, h) * smoothstep(0.42, 0.18, h);
+  float nappe = smoothstep(0.03, 0.12, h) * smoothstep(0.42, 0.18, h);
+  if (nappe > 0.0) {
+    nappe *= nuage(uv * vec2(4.0, 14.0) + vec2(t * 0.01, 0.0));
+  }
 
   // Le scintillement de l'eau, là où le soleil s'y reflète.
-  vec2 cellule = uv * vec2(420.0, 900.0) + vec2(-t * 3.0, 0.0);
+  vec2 cellule = uv * vec2(170.0, 400.0) + vec2(-t * 1.2, 0.0);
   float eclat = hasard(floor(cellule));
   float clin = pow(max(0.0, sin(t * (1.5 + eclat * 2.5) + eclat * 50.0)), 12.0);
   vec2 dansCellule = fract(cellule) - 0.5;
-  float point = 1.0 - smoothstep(0.1, 0.45, length(dansCellule));
+  float point = 1.0 - smoothstep(0.05, 0.3, length(dansCellule * vec2(1.0, 0.6)));
   float reflet = smoothstep(0.45, 0.85, dot(couleur, vec3(0.299, 0.587, 0.114)));
-  float scintillement = eau * point * clin * step(0.7, eclat) * reflet;
+  float scintillement = eau * point * clin * step(0.6, eclat) * reflet;
 
   // Le jour : l'heure dorée, adoucie.
   vec3 jour = couleur;
@@ -328,17 +332,17 @@ void main() {
   // (la page).
   float pollen = 0.0;
   float lucioles = 0.0;
-  for (int c = 0; c < 4; c++) {
+  for (int c = 0; c < 3; c++) {
     float fc = float(c);
-    float l = 0.3 + fc * 0.21;              // 0,3 0,51 0,72 0,93
-    float densite = 26.0 - fc * 7.0;
+    float l = 0.4 + fc * 0.26;              // 0,4 0,66 0,92
+    float densite = 22.0 - fc * 7.0;
     float flou = abs(l - PROFONDEUR_PAGE) * 3.0;
     if (1.0 - avance * approche(l) < 0.05) continue;
     vec2 p = projeter(s, l, camera, avance);
     float devant = 1.0 - smoothstep(l - 0.02, l + 0.04, lVu);
-    float g = grains(p, densite, fc + 1.0, t, flou, 0.05 + fc * 0.025);
-    pollen += g * devant * (1.0 - 0.65 * step(2.5, fc));
-    if (nuit > 0.001 && c < 3) {
+    float g = grains(p, densite, fc + 1.0, t, flou, 0.06 + fc * 0.03);
+    pollen += g * devant * (1.0 - 0.6 * step(1.5, fc));
+    if (nuit > 0.001) {
       // Les lucioles restent au-dessus du pré, sous la crête.
       float pre = smoothstep(0.3, 0.4, p.y) * smoothstep(0.85, 0.62, p.y);
       lucioles += luciole(p, 10.0 + fc * 3.0, fc + 9.0, t) * devant * pre;

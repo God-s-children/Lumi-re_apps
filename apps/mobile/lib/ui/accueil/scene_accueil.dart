@@ -184,6 +184,7 @@ class _SceneAccueilState extends ConsumerState<SceneAccueil>
           shader: shader,
           ressources: ressources,
           palette: palette,
+          pixels: MediaQuery.devicePixelRatioOf(context),
         ),
       );
     } else if (_echec) {
@@ -262,6 +263,7 @@ class _PeintreScene extends CustomPainter {
     required this.shader,
     required this.ressources,
     required this.palette,
+    required this.pixels,
   }) : super(repaint: Listenable.merge([etat, pointeur, ?voyage]));
 
   final ValueListenable<_EtatScene> etat;
@@ -271,8 +273,29 @@ class _PeintreScene extends CustomPainter {
   final _Ressources ressources;
   final Palette palette;
 
+  /// Pixels physiques par pixel logique.
+  final double pixels;
+
   /// La marge que la parallaxe peut découvrir, de chaque côté.
   static const _marge = 0.03;
+
+  /// La largeur de la photo d'origine, en pixels.
+  static const _largeurPhoto = 1536.0;
+
+  /// La part de la résolution de l'écran à laquelle calculer la scène.
+  ///
+  /// Au-delà d'un pixel calculé par pixel de la photo, on ne gagne aucun
+  /// détail : sur un téléphone, l'écran a souvent deux fois plus de pixels
+  /// que la partie visible de la photo. La scène se calcule alors en plus
+  /// petit, puis s'agrandit : trois à quatre fois moins de calcul, pour la
+  /// batterie, sans perte visible.
+  double _echelleRendu(Size taille, _Cadrage cadrage) {
+    final format = taille.width / taille.height;
+    var visible = format > 1.5 ? 1.0 : format / 1.5;
+    if (visible < cadrage.largeurMin) visible = cadrage.largeurMin;
+    final pixelsPhoto = visible * (1 - _marge) * _largeurPhoto * 1.1;
+    return (pixelsPhoto / (taille.width * pixels)).clamp(0.5, 1.0);
+  }
 
   /// 0 le jour, 1 la nuit, et entre les deux pendant que le thème change :
   /// lu sur la clarté du fond.
@@ -288,8 +311,33 @@ class _PeintreScene extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     if (size.isEmpty) return;
-    final e = etat.value;
     final cadrage = _Cadrage.pour(size);
+    final echelle = _echelleRendu(size, cadrage);
+    if (echelle > 0.9) {
+      _peindre(canvas, size, cadrage);
+      return;
+    }
+    final rendu = Size(
+      (size.width * pixels * echelle).ceilToDouble(),
+      (size.height * pixels * echelle).ceilToDouble(),
+    );
+    final enregistreur = ui.PictureRecorder();
+    _peindre(Canvas(enregistreur), rendu, cadrage);
+    final dessin = enregistreur.endRecording();
+    final image = dessin.toImageSync(rendu.width.toInt(), rendu.height.toInt());
+    dessin.dispose();
+    canvas.drawImageRect(
+      image,
+      Offset.zero & rendu,
+      Offset.zero & size,
+      Paint()..filterQuality = FilterQuality.low,
+    );
+    // Le dessin garde sa propre référence à l'image.
+    image.dispose();
+  }
+
+  void _peindre(Canvas canvas, Size size, _Cadrage cadrage) {
+    final e = etat.value;
     var i = 0;
     void f(double v) => shader.setFloat(i++, v);
     f(size.width);
@@ -322,7 +370,8 @@ class _PeintreScene extends CustomPainter {
   bool shouldRepaint(_PeintreScene ancien) =>
       ancien.shader != shader ||
       ancien.palette != palette ||
-      ancien.voyage != voyage;
+      ancien.voyage != voyage ||
+      ancien.pixels != pixels;
 }
 
 /// Sans shader : la photo, cadrée comme la scène, qui se fond dans le
