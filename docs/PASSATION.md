@@ -1,6 +1,22 @@
 # Passation entre développeurs
 
 
+## 14 décembre 2026 — Djo145 (Dev B) : LUM-095, catalogue des livres
+
+**Fait (branche `lum-095-catalogue`, après `lum-047-049-qui-vf-precis`)**
+- `/livres` liste les 66 livres par catégorie (8), dans l'ordre canonique. Chaque livre a son nom, une barre de progression et son pourcentage, le badge « Couvert » à 100 %, et « N à revoir » quand des versets sont à revoir aujourd'hui.
+- `lib/livre/catalogue.dart` : `construireCatalogue`, une fonction pure. Le pourcentage est celui de l'écran du livre (`bookProgress`, arrondi à l'inférieur). Un livre jamais commencé est à 0 % sans rien lire dans le corpus : seuls les livres commencés chargent leurs faits.
+- `catalogueProvider` (`providers/livre.dart`) est invalidé par `EcranSerie` à **chaque réponse** enregistrée, comme l'écran du livre.
+- Lecteur d'écran : chaque ligne se lit « Marc : 26 % des versets vus » ; les catégories sont des en-têtes.
+- Le scénario J1 fait défiler la liste jusqu'à Marc, qui n'est plus visible sans défiler.
+
+**Vérifié en local**
+- `test/ui/catalogue_test.dart` (12 tests) : journal factice (0, 50, 75 et 100 %, verset à revoir le lendemain d'une réponse fausse), vue (catégories, barres, « Couvert », « 3 à revoir », toucher, lecteur d'écran), et les 66 livres du corpus embarqué dans l'ordre canonique.
+- `flutter test` complet : 211 réussis ; `flutter analyze` propre ; J1 réussi sur l'émulateur Android.
+- Chrome : la liste s'affiche, Marc passe à 1 % après une série, et une série de la Genèse (versets à trou seulement) se joue.
+
+---
+
 ## 14 décembre 2026 — Djo145 (Dev B) : questions QUI et vrai/faux précises (LUM-047, LUM-049), générateur 3
 
 Suite de la revue des 50 questions (`docs/relecture/lum-094-50-questions.md`, section « Suite donnée »).
