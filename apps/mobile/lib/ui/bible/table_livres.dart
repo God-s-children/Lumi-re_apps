@@ -219,6 +219,7 @@ class _LigneLivre extends StatelessWidget {
       button: true,
       label: l10n.bibleLivreSemantique(livre.nom, livre.nombreChapitres),
       excludeSemantics: true,
+      onTap: onTap,
       child: InkWell(
         onTap: onTap,
         borderRadius: const BorderRadius.all(Radius.circular(8)),

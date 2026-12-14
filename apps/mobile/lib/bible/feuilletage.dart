@@ -68,8 +68,9 @@ class Feuilletage {
   /// quand elle est posée. Adoucie : la feuille se soulève, file, puis se
   /// pose.
   double avancee(int k, double t) {
-    final brut = ((t - debuts[k]) / durees[k]).clamp(0.0, 1.0);
-    return Curves.easeInOutSine.transform(brut);
+    if (t <= debuts[k]) return 0;
+    if (t >= debuts[k] + durees[k] - 1e-9) return 1;
+    return Curves.easeInOutSine.transform((t - debuts[k]) / durees[k]);
   }
 
   /// L'avancée de tout le feuilletage, de 0 à 1 : la tranche dorée passe

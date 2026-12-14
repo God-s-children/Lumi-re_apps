@@ -48,6 +48,7 @@ class EnTeteCourant extends StatelessWidget {
           label: titre,
           hint: tooltipTitre,
           excludeSemantics: true,
+          onTap: onTitre,
           child: InkWell(
             onTap: onTitre,
             borderRadius: const BorderRadius.all(Radius.circular(rayonPierre)),

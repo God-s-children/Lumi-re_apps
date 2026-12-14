@@ -69,6 +69,7 @@ class _GrilleChapitres extends StatelessWidget {
                   selected: choisi,
                   label: l10n.bibleChapitre(n),
                   excludeSemantics: true,
+                  onTap: () => Navigator.of(context).pop(n),
                   child: Material(
                     color: choisi ? palette.lampeVoile : Colors.transparent,
                     shape: RoundedRectangleBorder(
