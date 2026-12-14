@@ -113,16 +113,31 @@ class CadreBible extends StatelessWidget {
             ),
           );
           final enHaut = MediaQuery.paddingOf(context).top + 72;
+          // Au doigt, la zone à toucher déborde un peu sur la page : la
+          // tranche seule serait trop étroite. Sur ordinateur, elle s'en
+          // tient à la tranche : la souris est précise, et la barre de
+          // défilement de la page longe son bord droit (elle doit rester
+          // saisissable, et la molette doit faire défiler partout).
+          final deborde = switch (ScrollConfiguration.of(context)
+              .getPlatform(context)) {
+            TargetPlatform.linux ||
+            TargetPlatform.macOS ||
+            TargetPlatform.windows => 0.0,
+            _ => 14.0,
+          };
           Widget bord(bool gauche, VoidCallback? action) => Positioned(
             left: gauche ? 0 : null,
             right: gauche ? null : 0,
             top: enHaut,
             bottom: 0,
-            width: place + 14,
+            width: place + deborde,
             child: ExcludeSemantics(
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                onTap: action,
+              child: MouseRegion(
+                cursor: SystemMouseCursors.click,
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: action,
+                ),
               ),
             ),
           );

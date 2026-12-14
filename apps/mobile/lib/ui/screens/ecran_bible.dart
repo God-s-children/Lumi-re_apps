@@ -15,30 +15,28 @@ import 'ecran_lecture_bible.dart';
 /// La table est au tout début du volume : la tranche dorée est presque
 /// entière à droite. Toucher un livre ouvre son premier chapitre en
 /// feuilletant jusqu'à lui (voir [EcranLectureBible]).
-class EcranBible extends ConsumerStatefulWidget {
+///
+/// La table défile avec le `PrimaryScrollController` de l'écran : les
+/// touches du clavier (page suivante, flèches sur le Web) la font défiler
+/// sur toutes les plateformes, ordinateur compris.
+class EcranBible extends ConsumerWidget {
   const EcranBible({super.key});
-
-  @override
-  ConsumerState<EcranBible> createState() => _EcranBibleState();
-}
-
-class _EcranBibleState extends ConsumerState<EcranBible> {
-  final _defilement = ScrollController();
-
-  @override
-  void dispose() {
-    _defilement.dispose();
-    super.dispose();
-  }
 
   /// Ouvre [lieu] : la page de lecture feuillette depuis la table, à
   /// l'endroit où elle est.
-  void _ouvrir(Lieu lieu) => context.go(
-    lieu.adresse,
-    extra: DepartTable(_defilement.hasClients ? _defilement.offset : 0),
-  );
+  void _ouvrir(BuildContext context, Lieu lieu) {
+    final defilement = PrimaryScrollController.maybeOf(context);
+    context.go(
+      lieu.adresse,
+      extra: DepartTable(
+        defilement != null && defilement.positions.length == 1
+            ? defilement.offset
+            : 0,
+      ),
+    );
+  }
 
-  void _retour() {
+  void _retour(BuildContext context) {
     if (context.canPop()) {
       context.pop();
     } else {
@@ -47,7 +45,7 @@ class _EcranBibleState extends ConsumerState<EcranBible> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final plan = ref.watch(planBibleProvider);
     final reprendre = ref.watch(derniereLectureProvider);
@@ -59,10 +57,12 @@ class _EcranBibleState extends ConsumerState<EcranBible> {
           AsyncData(:final value) => TableDesLivres(
             plan: value,
             reprendre: reprendre,
-            controleur: _defilement,
-            onLivre: (id) => _ouvrir(Lieu(id, 1)),
-            onReprendre: reprendre == null ? null : () => _ouvrir(reprendre),
-            onRetour: _retour,
+            controleur: PrimaryScrollController.maybeOf(context),
+            onLivre: (id) => _ouvrir(context, Lieu(id, 1)),
+            onReprendre: reprendre == null
+                ? null
+                : () => _ouvrir(context, reprendre),
+            onRetour: () => _retour(context),
           ),
           // L'erreur remonte à l'écran d'erreur global (LUM-090).
           AsyncError(:final error, :final stackTrace) =>

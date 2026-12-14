@@ -25,11 +25,19 @@ class PageChapitre extends ConsumerWidget {
     this.onTable,
     this.onChapitres,
     this.onAller,
+    this.primaire = false,
     super.key,
   });
 
   final Lieu lieu;
   final PlanBible plan;
+
+  /// Vrai pour la page posée, que l'on lit : son défilement est celui de
+  /// l'écran (`PrimaryScrollController`), si bien que les touches du
+  /// clavier (page suivante, flèches sur le Web, espace) le font défiler
+  /// sur toutes les plateformes. Faux pour une page qui tourne : une seule
+  /// page à la fois peut tenir ce rôle.
+  final bool primaire;
 
   /// Revient à la table des livres.
   final VoidCallback? onTable;
@@ -67,6 +75,7 @@ class PageChapitre extends ConsumerWidget {
                 suivant: plan.suivant(lieu),
                 plan: plan,
                 onAller: onAller,
+                primaire: primaire,
               ),
               // L'erreur remonte à l'écran d'erreur global (LUM-090).
               AsyncError(:final error, :final stackTrace) =>
@@ -89,6 +98,7 @@ class _Texte extends StatelessWidget {
     required this.suivant,
     required this.plan,
     required this.onAller,
+    required this.primaire,
   });
 
   final Lieu lieu;
@@ -98,6 +108,7 @@ class _Texte extends StatelessWidget {
   final Lieu? suivant;
   final PlanBible plan;
   final ValueChanged<Lieu>? onAller;
+  final bool primaire;
 
   @override
   Widget build(BuildContext context) {
@@ -110,6 +121,7 @@ class _Texte extends StatelessWidget {
       builder: (context, contraintes) {
         final marges = margesPage(contraintes.maxWidth);
         return ListView.builder(
+          primary: primaire,
           padding: marges.copyWith(
             top: 20,
             bottom: 24 + MediaQuery.paddingOf(context).bottom,

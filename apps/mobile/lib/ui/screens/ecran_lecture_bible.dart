@@ -129,16 +129,20 @@ class _EcranLectureBibleState extends ConsumerState<EcranLectureBible>
     super.dispose();
   }
 
-  Widget _page(PlanBible plan, Lieu lieu) => KeyedSubtree(
-    key: _cles.putIfAbsent(lieu, GlobalKey.new),
-    child: PageChapitre(
-      lieu: lieu,
-      plan: plan,
-      onTable: _versTable,
-      onChapitres: () => _choisirChapitre(plan),
-      onAller: _aller,
-    ),
-  );
+  /// La page de [lieu] ; [primaire] pour la page posée, que l'on lit (voir
+  /// [PageChapitre.primaire]).
+  Widget _page(PlanBible plan, Lieu lieu, {bool primaire = false}) =>
+      KeyedSubtree(
+        key: _cles.putIfAbsent(lieu, GlobalKey.new),
+        child: PageChapitre(
+          lieu: lieu,
+          plan: plan,
+          primaire: primaire,
+          onTable: _versTable,
+          onChapitres: () => _choisirChapitre(plan),
+          onAller: _aller,
+        ),
+      );
 
   List<Widget> _vierges(int nombre, Lieu cible) => [
     for (var k = 0; k < nombre; k++)
@@ -289,6 +293,15 @@ class _EcranLectureBibleState extends ConsumerState<EcranLectureBible>
     }
     final plan = _plan;
     if (plan == null) return KeyEventResult.ignored;
+    final fleche =
+        evenement.logicalKey == LogicalKeyboardKey.arrowRight ||
+        evenement.logicalKey == LogicalKeyboardKey.arrowLeft;
+    // Une flèche gardée enfoncée tourne les pages une à une : la répétition
+    // attend que la page en cours soit posée, sinon chaque page
+    // recommencerait à tourner sans jamais finir.
+    if (fleche && evenement is KeyRepeatEvent && _tour != null) {
+      return KeyEventResult.handled;
+    }
     if (evenement.logicalKey == LogicalKeyboardKey.arrowRight) {
       _aller(plan.suivant(_affiche));
       return KeyEventResult.handled;
@@ -354,7 +367,9 @@ class _EcranLectureBibleState extends ConsumerState<EcranLectureBible>
             child: IgnorePointer(
               ignoring: tour != null,
               child: tour == null
-                  ? PileDeFeuillets(dessous: _page(plan_, _affiche))
+                  ? PileDeFeuillets(
+                      dessous: _page(plan_, _affiche, primaire: true),
+                    )
                   : PileDeFeuillets(
                       dessous: tour.dessous,
                       feuilletage: tour.feuilletage,
