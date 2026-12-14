@@ -118,6 +118,12 @@ abstract class AppLocalizations {
   /// **'Choisir un livre'**
   String get accueilCommencer;
 
+  /// Bouton de l'accueil qui ouvre la lecture de la Bible (route /bible).
+  ///
+  /// In fr, this message translates to:
+  /// **'Lire la Bible'**
+  String get accueilLireBible;
+
   /// Psaume 119:105, tel quel dans la Segond 1910 du corpus (vérifié dans corpus.sqlite).
   ///
   /// In fr, this message translates to:

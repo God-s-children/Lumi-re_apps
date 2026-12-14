@@ -22,6 +22,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get accueilCommencer => 'Choisir un livre';
 
   @override
+  String get accueilLireBible => 'Lire la Bible';
+
+  @override
   String get accueilVerset =>
       'Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.';
 

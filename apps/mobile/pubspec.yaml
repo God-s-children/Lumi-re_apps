@@ -86,10 +86,13 @@ flutter:
     # Les licences des polices (SIL OFL 1.1), affichées avec les autres.
     - assets/fonts/OFL-Literata.txt
     - assets/fonts/OFL-LumiereSans.txt
+    # La scène de l'accueil : la photo adoucie et ses données (profondeur,
+    # eau et papier, vent), préparées par tool/scene_accueil.
+    - assets/images/accueil/
 
-  # La scène de l'accueil (LUM-106) : la lumière dans la brume.
+  # La scène de l'accueil : la Bible ouverte au soleil couchant, en relief.
   shaders:
-    - shaders/lumiere.frag
+    - shaders/accueil.frag
 
   # Les polices de l'identité (LUM-106), réduites aux caractères latins :
   # Lumiere Sans (Andika de SIL, renommée comme sa licence le demande) pour
