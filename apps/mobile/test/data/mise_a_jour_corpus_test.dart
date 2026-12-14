@@ -57,8 +57,13 @@ class _BundleAltere extends CachingAssetBundle {
 Uint8List corpusEnVersion(String version) {
   final dossier = Directory.systemTemp.createTempSync('corpus');
   try {
-    final f = File(p.join('assets', 'corpus', 'corpus.sqlite'))
-        .copySync(p.join(dossier.path, 'c.sqlite'));
+    final f = File(p.join(dossier.path, 'c.sqlite'))
+      ..writeAsBytesSync(
+        gunzipCorpus(
+          File(p.join('assets', 'corpus', 'corpus.sqlite.gz'))
+              .readAsBytesSync(),
+        ),
+      );
     final db = sqlite3.open(f.path);
     db.execute("UPDATE meta SET value = ? WHERE key = 'corpus_version'", [
       version,

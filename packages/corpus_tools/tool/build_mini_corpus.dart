@@ -1,14 +1,16 @@
 // LUM-008 : construit packages/domain/test/fixtures/mini_corpus_provisoire.sqlite
 // à partir de mini_corpus_provisoire.sql. Le fichier .sqlite est versionné :
 // l'application (LUM-091, LUM-092) et la progression (LUM-071) le lisent.
-// Le script en met aussi une copie, avec son manifeste (même format que
-// build/manifest.json, LUM-016), dans apps/mobile/assets/corpus/ : c'est
-// le corpus embarqué dans l'application jusqu'à LUM-094.
+// Le script en met aussi une copie compressée (corpus.sqlite.gz), avec son
+// manifeste (même format que build/manifest.json, LUM-016), dans
+// apps/mobile/assets/corpus/ : c'était le corpus embarqué dans
+// l'application jusqu'à LUM-094. Il remplace le corpus plein.
 //
 // Usage, depuis packages/corpus_tools : dart run tool/build_mini_corpus.dart
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:corpus_tools/corpus/compression.dart';
 import 'package:crypto/crypto.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqlite3/sqlite3.dart';
@@ -48,9 +50,11 @@ void main() {
   );
   final dossier = Directory(p.join(assets.path, 'corpus'))
     ..createSync(recursive: true);
-  final copie = sortie.copySync(p.join(dossier.path, 'corpus.sqlite'));
-  final octets = copie.readAsBytesSync();
-  final lecture = sqlite3.open(copie.path, mode: OpenMode.readOnly);
+  final octets = sortie.readAsBytesSync();
+  ecrireCorpusCompresse(sortie, File(p.join(dossier.path, nomCorpusCompresse)));
+  final ancien = File(p.join(dossier.path, 'corpus.sqlite'));
+  if (ancien.existsSync()) ancien.deleteSync();
+  final lecture = sqlite3.open(sortie.path, mode: OpenMode.readOnly);
   final String version;
   final String allocation;
   final int livres, versets, eligibles;

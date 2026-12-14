@@ -35,7 +35,10 @@ import 'package:domain/domain.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqlite3/sqlite3.dart';
 
-/// Taille maximale du corpus, en octets (critère de LUM-016).
+/// Taille maximale du corpus **compressé en gzip** (`corpus.sqlite.gz`), en
+/// octets (critère de LUM-016, CORP-09) : c'est le fichier embarqué dans
+/// l'application et servi sur le Web, où Cloudflare Pages refuse les
+/// fichiers de plus de 25 Mio.
 const int tailleMaxCorpus = 25 * 1024 * 1024;
 
 final RegExp _semver = RegExp(r'^\d+\.\d+\.\d+$');

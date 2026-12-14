@@ -47,7 +47,7 @@ class CorpusEnVersion extends CachingAssetBundle {
 Future<Uint8List> corpusEnVersion(Directory dossier, String version) async {
   final data = await rootBundle.load(corpusAsset);
   final f = File(p.join(dossier.path, 'source-$version.sqlite'))
-    ..writeAsBytesSync(data.buffer.asUint8List());
+    ..writeAsBytesSync(gunzipCorpus(data.buffer.asUint8List()));
   final db = sqlite3.open(f.path);
   db.execute("UPDATE meta SET value = ? WHERE key = 'corpus_version'", [
     version,
