@@ -62,6 +62,9 @@ class VueQuestion extends StatefulWidget {
 
 class _VueQuestionState extends State<VueQuestion> {
   int? _choix;
+
+  /// Vrai ou faux : la valeur touchée, pour la montrer après la correction.
+  bool? _vraiFaux;
   late List<TextEditingController> _saisies;
   late List<int> _ordre;
 
@@ -111,6 +114,7 @@ class _VueQuestionState extends State<VueQuestion> {
   void _preparer() {
     final key = widget.question.answerKey;
     _choix = null;
+    _vraiFaux = null;
     // Chaque frappe met à jour l'état du bouton « Valider ».
     _saisies = [
       if (key is TypingAnswerKey)
@@ -277,10 +281,15 @@ class _VueQuestionState extends State<VueQuestion> {
         order: _ordre,
         onChanged: _repondu ? null : (o) => setState(() => _ordre = o),
       ),
-      TrueFalseAnswerKey() => ReponseVraiFaux(
+      TrueFalseAnswerKey(:final isTrue) => ReponseVraiFaux(
+        choisie: _vraiFaux,
+        bonne: _repondu ? isTrue : null,
         onAnswer: _repondu
             ? null
-            : (v) => widget.onValidate(UserAnswer.trueFalse(value: v)),
+            : (v) {
+                setState(() => _vraiFaux = v);
+                widget.onValidate(UserAnswer.trueFalse(value: v));
+              },
       ),
     };
   }

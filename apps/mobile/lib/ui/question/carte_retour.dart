@@ -1,6 +1,7 @@
 import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/theme.dart';
 import '../../l10n/gen/app_localizations.dart';
 
 /// Le retour après une réponse (LUM-098, VAL-07) : le statut, la réponse
@@ -34,14 +35,13 @@ class CarteRetour extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final juste = result.status == AnswerStatus.correct;
-    final couleur = juste
-        ? theme.colorScheme.onPrimaryContainer
-        : theme.colorScheme.onErrorContainer;
+    final reussite = CouleursReponse.of(context);
+    final couleur = juste ? reussite.texte : theme.colorScheme.onErrorContainer;
     final statut = juste ? l10n.questionJuste : l10n.questionFausse;
     return Card(
-      color: juste
-          ? theme.colorScheme.primaryContainer
-          : theme.colorScheme.errorContainer,
+      // Vert pour une bonne réponse, comme la case de la bonne réponse : la
+      // couleur de la marque est celle d'une réponse sélectionnée.
+      color: juste ? reussite.fond : theme.colorScheme.errorContainer,
       child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
