@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/erreur_globale.dart';
 import '../../providers/routeur.dart';
+import '../widgets/largeur_lisible.dart';
 
 /// Destinataire du courriel « Signaler ».
 ///
@@ -38,39 +39,41 @@ class EcranErreur extends ConsumerWidget {
     final plateforme = kIsWeb ? 'web' : defaultTargetPlatform.name;
     return Scaffold(
       appBar: AppBar(title: Text(l10n.erreurTitre)),
-      body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          Text(l10n.erreurTexte),
-          const SizedBox(height: 16),
-          FilledButton(
-            onPressed: () async {
-              final messager = ScaffoldMessenger.maybeOf(context);
-              final ouvert = await launchUrl(
-                lienSignalement(
-                  sujet: l10n.erreurCourrielSujet,
-                  corps: l10n.erreurCourrielCorps(
-                    '${erreur.runtimeType} ($plateforme)',
+      body: LargeurLisible(
+        builder: (context, marges) => ListView(
+          padding: const EdgeInsets.all(16) + marges,
+          children: [
+            Text(l10n.erreurTexte),
+            const SizedBox(height: 16),
+            FilledButton(
+              onPressed: () async {
+                final messager = ScaffoldMessenger.maybeOf(context);
+                final ouvert = await launchUrl(
+                  lienSignalement(
+                    sujet: l10n.erreurCourrielSujet,
+                    corps: l10n.erreurCourrielCorps(
+                      '${erreur.runtimeType} ($plateforme)',
+                    ),
                   ),
-                ),
-              );
-              if (!ouvert) {
-                messager?.showSnackBar(
-                  SnackBar(content: Text(l10n.erreurCourrielImpossible)),
                 );
-              }
-            },
-            child: Text(l10n.erreurSignaler),
-          ),
-          const SizedBox(height: 8),
-          OutlinedButton(
-            onPressed: () {
-              ref.read(erreurGlobaleProvider.notifier).effacer();
-              ref.read(routeurProvider).go('/');
-            },
-            child: Text(l10n.retourAccueil),
-          ),
-        ],
+                if (!ouvert) {
+                  messager?.showSnackBar(
+                    SnackBar(content: Text(l10n.erreurCourrielImpossible)),
+                  );
+                }
+              },
+              child: Text(l10n.erreurSignaler),
+            ),
+            const SizedBox(height: 8),
+            OutlinedButton(
+              onPressed: () {
+                ref.read(erreurGlobaleProvider.notifier).effacer();
+                ref.read(routeurProvider).go('/');
+              },
+              child: Text(l10n.retourAccueil),
+            ),
+          ],
+        ),
       ),
     );
   }

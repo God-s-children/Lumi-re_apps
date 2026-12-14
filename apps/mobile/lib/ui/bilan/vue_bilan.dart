@@ -2,6 +2,7 @@ import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
+import '../widgets/largeur_lisible.dart';
 
 /// Le bilan d'une série terminée (LUM-098, section 4.6 a) : le score,
 /// « validée » ou « non validée » avec le seuil, le pourcentage du livre
@@ -48,101 +49,103 @@ class VueBilan extends StatelessWidget {
         : r.passed
         ? l10n.bilanValidee
         : l10n.bilanNonValidee;
-    return ListView(
-      padding: const EdgeInsets.all(24),
-      children: [
-        Text(
-          l10n.bilanTitre,
-          style: theme.textTheme.headlineSmall,
-          textAlign: TextAlign.center,
-        ),
-        const SizedBox(height: 16),
-        Text(
-          l10n.bilanScore(r.score, r.total),
-          style: theme.textTheme.titleLarge,
-          textAlign: TextAlign.center,
-        ),
-        const SizedBox(height: 8),
-        Semantics(
-          container: true,
-          header: true,
-          label: statut,
-          child: ExcludeSemantics(
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(
-                  revision || r.passed ? Icons.verified : Icons.replay,
-                  color: revision || r.passed
-                      ? theme.colorScheme.primary
-                      : theme.colorScheme.error,
-                ),
-                const SizedBox(width: 8),
-                Text(statut, style: theme.textTheme.titleMedium),
-              ],
-            ),
-          ),
-        ),
-        if (!revision) ...[
-          const SizedBox(height: 4),
+    return LargeurLisible(
+      builder: (context, marges) => ListView(
+        padding: const EdgeInsets.all(24) + marges,
+        children: [
           Text(
-            l10n.bilanSeuil(_requises, r.total, r.thresholdPercent),
+            l10n.bilanTitre,
+            style: theme.textTheme.headlineSmall,
             textAlign: TextAlign.center,
           ),
-        ],
-        const SizedBox(height: 24),
-        if (revision) ...[
-          // Le bilan d'une révision parle des boîtes, pas de validation ni
-          // de couverture du livre, qu'elle ne change pas (LUM-099).
-          Text(l10n.bilanRevisionAvancent(r.advancedVerses)),
-          if (r.masteredVerses > 0)
-            Text(l10n.bilanRevisionAcquis(r.masteredVerses)),
-          if (r.backToFirstBoxVerses > 0)
-            Text(l10n.bilanRevisionRetour(r.backToFirstBoxVerses)),
-        ] else ...[
-          Text(l10n.bilanLivre(bookName, r.percentBefore, r.percentAfter)),
-          const SizedBox(height: 8),
-          LinearProgressIndicator(
-            value: r.percentAfter / 100,
-            semanticsLabel: bookName,
-            semanticsValue: '${r.percentAfter} %',
+          const SizedBox(height: 16),
+          Text(
+            l10n.bilanScore(r.score, r.total),
+            style: theme.textTheme.titleLarge,
+            textAlign: TextAlign.center,
           ),
-          const SizedBox(height: 16),
-          if (r.backToFirstBoxVerses > 0)
-            Text(l10n.bilanARevoir(r.backToFirstBoxVerses)),
-        ],
-        if (r.newMilestones.isNotEmpty)
-          Text(l10n.bilanPalier(r.newMilestones.last)),
-        for (final n in r.unlockedLevels) Text(l10n.bilanNiveauOuvert(n)),
-        for (final n in r.completedLevels) Text(l10n.bilanNiveauTermine(n)),
-        if (messages.isNotEmpty) ...[
-          const SizedBox(height: 16),
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+          const SizedBox(height: 8),
+          Semantics(
+            container: true,
+            header: true,
+            label: statut,
+            child: ExcludeSemantics(
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  for (final m in messages)
-                    Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 4),
-                      child: Text(m.text, style: theme.textTheme.bodyLarge),
-                    ),
+                  Icon(
+                    revision || r.passed ? Icons.verified : Icons.replay,
+                    color: revision || r.passed
+                        ? theme.colorScheme.primary
+                        : theme.colorScheme.error,
+                  ),
+                  const SizedBox(width: 8),
+                  Text(statut, style: theme.textTheme.titleMedium),
                 ],
               ),
             ),
           ),
-        ],
-        const SizedBox(height: 24),
-        FilledButton(
-          onPressed: onBack,
-          autofocus: true,
-          style: const ButtonStyle(
-            minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+          if (!revision) ...[
+            const SizedBox(height: 4),
+            Text(
+              l10n.bilanSeuil(_requises, r.total, r.thresholdPercent),
+              textAlign: TextAlign.center,
+            ),
+          ],
+          const SizedBox(height: 24),
+          if (revision) ...[
+            // Le bilan d'une révision parle des boîtes, pas de validation ni
+            // de couverture du livre, qu'elle ne change pas (LUM-099).
+            Text(l10n.bilanRevisionAvancent(r.advancedVerses)),
+            if (r.masteredVerses > 0)
+              Text(l10n.bilanRevisionAcquis(r.masteredVerses)),
+            if (r.backToFirstBoxVerses > 0)
+              Text(l10n.bilanRevisionRetour(r.backToFirstBoxVerses)),
+          ] else ...[
+            Text(l10n.bilanLivre(bookName, r.percentBefore, r.percentAfter)),
+            const SizedBox(height: 8),
+            LinearProgressIndicator(
+              value: r.percentAfter / 100,
+              semanticsLabel: bookName,
+              semanticsValue: '${r.percentAfter} %',
+            ),
+            const SizedBox(height: 16),
+            if (r.backToFirstBoxVerses > 0)
+              Text(l10n.bilanARevoir(r.backToFirstBoxVerses)),
+          ],
+          if (r.newMilestones.isNotEmpty)
+            Text(l10n.bilanPalier(r.newMilestones.last)),
+          for (final n in r.unlockedLevels) Text(l10n.bilanNiveauOuvert(n)),
+          for (final n in r.completedLevels) Text(l10n.bilanNiveauTermine(n)),
+          if (messages.isNotEmpty) ...[
+            const SizedBox(height: 16),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    for (final m in messages)
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 4),
+                        child: Text(m.text, style: theme.textTheme.bodyLarge),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+          const SizedBox(height: 24),
+          FilledButton(
+            onPressed: onBack,
+            autofocus: true,
+            style: const ButtonStyle(
+              minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+            ),
+            child: Text(l10n.serieRetourLivre),
           ),
-          child: Text(l10n.serieRetourLivre),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }

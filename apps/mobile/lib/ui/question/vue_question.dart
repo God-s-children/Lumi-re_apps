@@ -2,6 +2,7 @@ import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
+import '../widgets/largeur_lisible.dart';
 import 'carte_retour.dart';
 import 'reponse_choix.dart';
 import 'reponse_ordre.dart';
@@ -175,37 +176,39 @@ class _VueQuestionState extends State<VueQuestion> {
 
     // Une colonne entière plutôt qu'une liste paresseuse : le retour existe
     // dès la réponse, même hors de l'écran, et peut y être amené.
-    return SingleChildScrollView(
-      controller: _defilement,
-      padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            l10n.questionProgression(widget.position, widget.total),
-            style: theme.textTheme.labelLarge,
-          ),
-          LinearProgressIndicator(value: widget.position / widget.total),
-          const SizedBox(height: 16),
-          Text(q.prompt, style: theme.textTheme.titleMedium),
-          const SizedBox(height: 12),
-          ..._passage(gris),
-          const SizedBox(height: 16),
-          _modeDeReponse(),
-          const SizedBox(height: 16),
-          if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
-            FilledButton(
-              onPressed: _reponse == null ? null : _valider,
-              style: const ButtonStyle(
-                minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
-              ),
-              child: Text(l10n.questionValider),
+    return LargeurLisible(
+      builder: (context, marges) => SingleChildScrollView(
+        controller: _defilement,
+        padding: const EdgeInsets.all(16) + marges,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              l10n.questionProgression(widget.position, widget.total),
+              style: theme.textTheme.labelLarge,
             ),
-          if (_repondu) ...[
-            SizedBox(key: _debutRetour),
-            ..._retour(widget.result!),
+            LinearProgressIndicator(value: widget.position / widget.total),
+            const SizedBox(height: 16),
+            Text(q.prompt, style: theme.textTheme.titleMedium),
+            const SizedBox(height: 12),
+            ..._passage(gris),
+            const SizedBox(height: 16),
+            _modeDeReponse(),
+            const SizedBox(height: 16),
+            if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
+              FilledButton(
+                onPressed: _reponse == null ? null : _valider,
+                style: const ButtonStyle(
+                  minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+                ),
+                child: Text(l10n.questionValider),
+              ),
+            if (_repondu) ...[
+              SizedBox(key: _debutRetour),
+              ..._retour(widget.result!),
+            ],
           ],
-        ],
+        ),
       ),
     );
   }
