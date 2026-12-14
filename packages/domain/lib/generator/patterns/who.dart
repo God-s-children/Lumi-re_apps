@@ -44,13 +44,33 @@ enum WhoKind {
 /// n'est pas Dieu.
 const divineEntityIds = {'PERS:jesus', 'PERS:dieu', 'PERS:saint-esprit'};
 
-/// Vrai si [a] et [b] ne doivent pas être opposés dans une même question.
-bool notOpposable(Entity a, Entity b) =>
-    divineEntityIds.contains(a.id) && divineEntityIds.contains(b.id);
+/// Les groupes d'entités qu'une question n'oppose jamais : la Trinité
+/// ([divineEntityIds]), et Israël et les Juifs (« faux » à « "Juifs" désigne
+/// Israël » se discuterait).
+const nonOpposableGroups = <Set<String>>[
+  divineEntityIds,
+  {'PEUPLE:israel', 'PEUPLE:juifs'},
+];
 
-/// Le mot cité est déjà le nom affiché de l'entité : rien à désambiguïser.
-bool formIsDisplayName(String form, Entity entity) =>
-    normaliser(form) == normaliser(entity.displayName);
+/// Vrai si [a] et [b] ne doivent pas être opposés dans une même question.
+bool notOpposable(Entity a, Entity b) => nonOpposableGroups.any(
+  (group) => group.contains(a.id) && group.contains(b.id),
+);
+
+/// Article en tête d'un nom affiché (« la Galilée », « les Juifs »,
+/// « l'Éternel »).
+final RegExp _leadingArticle = RegExp(
+  r'^(le|la|les)\s+|^l[’\x27]\s*',
+  caseSensitive: false,
+);
+
+/// Le mot cité est déjà le nom affiché de l'entité, à l'article près
+/// (« Galilée » et « la Galilée ») : rien à désambiguïser.
+bool formIsDisplayName(String form, Entity entity) {
+  String sansArticle(String s) =>
+      normaliser(s.trim().replaceFirst(_leadingArticle, ''));
+  return sansArticle(form) == sansArticle(entity.displayName);
+}
 
 /// « Qui », « Quel lieu » ou « Quel peuple », selon l'entité.
 String whoWord(Entity entity) {
@@ -61,6 +81,21 @@ String whoWord(Entity entity) {
     _ => 'Qui',
   };
 }
+
+/// Une parole ou un mot du verset, prêt à être cité entre guillemets : sans
+/// la virgule, le point-virgule ou les deux-points qui le suivent dans le
+/// verset (« Ne l'en empêchez pas, » devient « Ne l'en empêchez pas »).
+String quoteForPrompt(String text) =>
+    text.trim().replaceFirst(RegExp(r'[\s,;:]+$'), '');
+
+/// La citation [quote] finit-elle une phrase (point, point d'exclamation ou
+/// d'interrogation, points de suspension) ? L'énoncé ne remet alors pas de
+/// point après le guillemet fermant.
+bool endsSentence(String quote) => RegExp(r'[.!?…]$').hasMatch(quote);
+
+/// [name] suivi de « qui » : une apposition (« Jacques, fils de Zébédée »)
+/// se ferme par une virgule.
+String nameBeforeQui(String name) => name.contains(',') ? '$name,' : name;
 
 /// Génère une question [PatternId.who], ou `null` si le cas est exclu /
 /// sans assez de distracteurs.
@@ -92,8 +127,8 @@ Question? generateWho({
 
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
-  final quoteOrForm = verse.text.substring(start, end + 1);
-  if (quoteOrForm.trim().isEmpty) return null;
+  final quoteOrForm = quoteForPrompt(verse.text.substring(start, end + 1));
+  if (quoteOrForm.isEmpty) return null;
   if (kind == WhoKind.mention && formIsDisplayName(quoteOrForm, correct)) {
     return null;
   }

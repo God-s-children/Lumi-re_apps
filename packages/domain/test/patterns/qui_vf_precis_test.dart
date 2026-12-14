@@ -129,6 +129,21 @@ void main() {
       }
     });
 
+    test('Israël et les Juifs ne sont pas opposés non plus', () {
+      const israel = Entity(
+        id: 'PEUPLE:israel',
+        type: 'PEUPLE',
+        displayName: 'Israël',
+      );
+      const juifs = Entity(
+        id: 'PEUPLE:juifs',
+        type: 'PEUPLE',
+        displayName: 'les Juifs',
+      );
+      expect(notOpposable(juifs, israel), isTrue);
+      expect(notOpposable(israel, jesus), isFalse);
+    });
+
     test('quand Pierre parle, Jésus et Dieu restent des distracteurs '
         'possibles', () {
       expect(notOpposable(pierre, jesus), isFalse);
@@ -152,7 +167,57 @@ void main() {
         end: parole.length - 1,
       )!;
       expect(q.prompt, startsWith('Vrai ou faux : c’est '));
-      expect(q.prompt, endsWith('qui dit « $parole ».'));
+      // La parole finit par un point : pas de second point après « ».
+      expect(q.prompt, endsWith('qui dit « $parole »'));
+    });
+
+    test('une apposition se ferme par une virgule avant « qui »', () {
+      var vu = false;
+      for (var seed = 1; seed <= 40 && !vu; seed++) {
+        final q = generateTrueFalse(
+          verse: v727,
+          sensitiveOutOfContext: false,
+          subject: TrueFalseSubject.speaker,
+          correct: jacques,
+          bookOccurrences: [occ(jesus, 'Mark.7.27', 300)],
+          gridRow: 5,
+          seed: seed,
+          corpusVersion: 't',
+          start: 0,
+          end: parole.length - 1,
+        );
+        if (q != null && q.prompt.contains('Jacques')) {
+          expect(q.prompt, contains('c’est Jacques, fils de Zébédée, qui dit'));
+          vu = true;
+        }
+      }
+      expect(vu, isTrue, reason: 'aucune affirmation « vraie » sur 40 graines');
+      expect(
+        nameBeforeQui('Jacques, fils de Zébédée'),
+        'Jacques, fils de Zébédée,',
+      );
+      expect(nameBeforeQui('Jésus'), 'Jésus');
+    });
+
+    test('la parole est citée sans la virgule qui la suit', () {
+      const t = 'Ne l’en empêchez pas, car il n’est personne qui...';
+      const p = 'Ne l’en empêchez pas,';
+      final q = generateTrueFalse(
+        verse: verse('Mark.9.39', t),
+        sensitiveOutOfContext: false,
+        subject: TrueFalseSubject.speaker,
+        correct: jesus,
+        bookOccurrences: occurrences,
+        gridRow: 5,
+        seed: 3,
+        corpusVersion: 't',
+        start: 0,
+        end: p.length - 1,
+      )!;
+      expect(q.prompt, endsWith('qui dit « Ne l’en empêchez pas ».'));
+      expect(quoteForPrompt('péchés: '), 'péchés');
+      expect(endsSentence('Combien avez-vous de pains?'), isTrue);
+      expect(endsSentence('Ne l’en empêchez pas'), isFalse);
     });
 
     const texte = 'Jean parut dans le désert, baptisant et prêchant.';
@@ -227,6 +292,39 @@ void main() {
         q.prompt,
         'Quel lieu est désigné par « la ville sainte » dans ce verset ?',
       );
+    });
+
+    test('le mot est le nom de la réponse à l’article près : pas de '
+        'question (« Galilée », « la Galilée »)', () {
+      const galilee = Entity(
+        id: 'LIEU:galilee',
+        type: 'LIEU',
+        displayName: 'la Galilée',
+      );
+      expect(formIsDisplayName('Galilée', galilee), isTrue);
+      expect(
+        formIsDisplayName(
+          'Juifs',
+          const Entity(
+            id: 'PEUPLE:juifs',
+            type: 'PEUPLE',
+            displayName: 'les Juifs',
+          ),
+        ),
+        isTrue,
+      );
+      expect(
+        formIsDisplayName(
+          'Esprit',
+          const Entity(
+            id: 'PERS:saint-esprit',
+            type: 'PERS',
+            displayName: 'le Saint-Esprit',
+          ),
+        ),
+        isFalse,
+      );
+      expect(formIsDisplayName('Lazare', galilee), isFalse);
     });
 
     test('le mot est déjà le nom de la réponse : pas de question', () {

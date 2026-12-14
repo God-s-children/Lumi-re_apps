@@ -46,8 +46,8 @@ Question? generateTrueFalse({
 }) {
   if (sensitiveOutOfContext) return null;
   if (start < 0 || end < start || end >= verse.text.length) return null;
-  final quoteOrForm = verse.text.substring(start, end + 1);
-  if (quoteOrForm.trim().isEmpty) return null;
+  final quoteOrForm = quoteForPrompt(verse.text.substring(start, end + 1));
+  if (quoteOrForm.isEmpty) return null;
   // « Jésus » désigne Jésus : rien à vérifier.
   if (subject == TrueFalseSubject.mention &&
       formIsDisplayName(quoteOrForm, correct)) {
@@ -79,7 +79,8 @@ Question? generateTrueFalse({
 
   final prompt = switch (subject) {
     TrueFalseSubject.speaker =>
-      'Vrai ou faux : c’est ${named.displayName} qui dit « $quoteOrForm ».',
+      'Vrai ou faux : c’est ${nameBeforeQui(named.displayName)} qui dit '
+          '« $quoteOrForm »${endsSentence(quoteOrForm) ? '' : '.'}',
     TrueFalseSubject.mention =>
       'Vrai ou faux : dans ce verset, « $quoteOrForm » désigne '
           '${named.displayName}.',
