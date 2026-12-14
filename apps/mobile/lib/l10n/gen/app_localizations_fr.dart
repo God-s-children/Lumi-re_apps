@@ -25,6 +25,33 @@ class AppLocalizationsFr extends AppLocalizations {
   String get livresTitre => 'Livres';
 
   @override
+  String get catalogueChargement => 'Lecture des livres…';
+
+  @override
+  String cataloguePourcentage(int pourcentage) {
+    return '$pourcentage %';
+  }
+
+  @override
+  String get catalogueCouvert => 'Couvert';
+
+  @override
+  String catalogueARevoir(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n à revoir',
+      one: '1 à revoir',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String catalogueLivreSemantique(String nom, int pourcentage) {
+    return '$nom : $pourcentage % des versets vus';
+  }
+
+  @override
   String livreNiveau(int n) {
     return 'Niveau $n';
   }

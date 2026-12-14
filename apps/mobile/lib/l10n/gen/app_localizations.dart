@@ -124,6 +124,36 @@ abstract class AppLocalizations {
   /// **'Livres'**
   String get livresTitre;
 
+  /// No description provided for @catalogueChargement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lecture des livres…'**
+  String get catalogueChargement;
+
+  /// No description provided for @cataloguePourcentage.
+  ///
+  /// In fr, this message translates to:
+  /// **'{pourcentage} %'**
+  String cataloguePourcentage(int pourcentage);
+
+  /// No description provided for @catalogueCouvert.
+  ///
+  /// In fr, this message translates to:
+  /// **'Couvert'**
+  String get catalogueCouvert;
+
+  /// No description provided for @catalogueARevoir.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{1 à revoir} other{{n} à revoir}}'**
+  String catalogueARevoir(int n);
+
+  /// No description provided for @catalogueLivreSemantique.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} : {pourcentage} % des versets vus'**
+  String catalogueLivreSemantique(String nom, int pourcentage);
+
   /// No description provided for @livreNiveau.
   ///
   /// In fr, this message translates to:

@@ -112,11 +112,13 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   }
 
   /// Le journal vient de changer (série commencée, réponse, fin, abandon) :
-  /// l'écran livre, resté dessous, relira son état (LUM-096).
+  /// l'écran livre, resté dessous, relira son état (LUM-096), et le
+  /// catalogue ses pourcentages (LUM-095).
   void _journalChange() {
     ref
       ..invalidate(etatDuLivreProvider(widget.idLivre))
-      ..invalidate(revisionsProposeesProvider);
+      ..invalidate(revisionsProposeesProvider)
+      ..invalidate(catalogueProvider);
   }
 
   Future<void> _valider(UserAnswer reponse) async {
