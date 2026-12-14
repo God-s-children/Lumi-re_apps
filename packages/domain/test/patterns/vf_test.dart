@@ -80,6 +80,8 @@ void main() {
         gridRow: 5,
         seed: 1,
         corpusVersion: 't',
+        start: 0,
+        end: v.text.length - 1,
       ),
       isNull,
     );
@@ -102,6 +104,8 @@ void main() {
       corpusVersion: 't',
       pericopes: pericopes,
       sameRoleEntityIds: {pierre.id, jeanBaptiste.id, herode.id},
+      start: v.text.indexOf('Silence'),
+      end: v.text.length - 1,
     )!;
     expect(q.patternId, PatternId.trueFalse);
     expect(q.passage.single, isA<TextSegment>());
@@ -135,6 +139,8 @@ void main() {
         gridRow: 5,
         seed: seed,
         corpusVersion: 't',
+        start: 0,
+        end: 3,
       );
       if (q == null) continue;
       final key = q.answerKey as TrueFalseAnswerKey;
@@ -175,6 +181,8 @@ void main() {
         corpusVersion: 't',
         pericopes: pericopes,
         sameRoleEntityIds: {pierre.id, herode.id, jeanBaptiste.id},
+        start: v.text.indexOf('Silence'),
+        end: v.text.length - 1,
       );
       if (q == null) continue;
       generated++;
@@ -226,6 +234,8 @@ void main() {
         for (final s in speakers)
           if (s.entityId != correct.id) s.entityId,
       },
+      start: speech.start,
+      end: speech.end,
     );
     expect(q, isNotNull);
     expect(

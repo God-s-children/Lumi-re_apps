@@ -31,9 +31,35 @@ enum WhoKind {
   /// « Qui a dit… ? » — la parole est dans l'énoncé, le verset est affiché.
   speaker,
 
-  /// « Qui est désigné ici ? » — le verset reste exact (D24) ; le nom affiché
-  /// des choix désambiguïse (ex. Jean-Baptiste vs Jean, fils de Zébédée).
+  /// « Qui est désigné par « Jean » dans ce verset ? » — le verset reste
+  /// exact (D24) ; le mot est cité dans l'énoncé, et le nom affiché des choix
+  /// désambiguïse (ex. Jean-Baptiste vs Jean, fils de Zébédée). Pas de
+  /// question quand le mot est déjà le nom de la réponse (« Jésus »).
   mention,
+}
+
+/// Jésus, Dieu (le Père) et le Saint-Esprit : jamais opposés l'un à l'autre
+/// dans une question (distracteur, affirmation fausse). Dire « faux » à
+/// « c'est Dieu qui parle » quand Jésus parle laisserait entendre que Jésus
+/// n'est pas Dieu.
+const divineEntityIds = {'PERS:jesus', 'PERS:dieu', 'PERS:saint-esprit'};
+
+/// Vrai si [a] et [b] ne doivent pas être opposés dans une même question.
+bool notOpposable(Entity a, Entity b) =>
+    divineEntityIds.contains(a.id) && divineEntityIds.contains(b.id);
+
+/// Le mot cité est déjà le nom affiché de l'entité : rien à désambiguïser.
+bool formIsDisplayName(String form, Entity entity) =>
+    normaliser(form) == normaliser(entity.displayName);
+
+/// « Qui », « Quel lieu » ou « Quel peuple », selon l'entité.
+String whoWord(Entity entity) {
+  final prefix = entity.id.split(':').first;
+  return switch (prefix) {
+    'LIEU' => 'Quel lieu',
+    'PEUPLE' => 'Quel peuple',
+    _ => 'Qui',
+  };
 }
 
 /// Génère une question [PatternId.who], ou `null` si le cas est exclu /
@@ -68,6 +94,9 @@ Question? generateWho({
   final rng = Prng(seed);
   final quoteOrForm = verse.text.substring(start, end + 1);
   if (quoteOrForm.trim().isEmpty) return null;
+  if (kind == WhoKind.mention && formIsDisplayName(quoteOrForm, correct)) {
+    return null;
+  }
 
   final distractors = _pickWhoDistractors(
     correct: correct,
@@ -91,7 +120,8 @@ Question? generateWho({
 
   final prompt = switch (kind) {
     WhoKind.speaker => 'Qui a dit : « $quoteOrForm » ?',
-    WhoKind.mention => 'Qui est désigné ici ?',
+    WhoKind.mention =>
+      '${whoWord(correct)} est désigné par « $quoteOrForm » dans ce verset ?',
   };
   final passage = [PassageSegment.text(verse.text)];
   final answerKey = AnswerKey.choice(
@@ -147,6 +177,7 @@ List<Entity> _pickWhoDistractors({
       if (o.entity.id == correct.id) continue;
       if (o.entity.type != correct.type) continue;
       if (normaliser(o.entity.displayName) == correctNorm) continue;
+      if (notOpposable(o.entity, correct)) continue;
       if (!_matchesWhoProximity(
         level: level,
         occurrence: o,

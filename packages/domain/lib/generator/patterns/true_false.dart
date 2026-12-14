@@ -37,8 +37,22 @@ Question? generateTrueFalse({
 
   /// Entités du même rôle (autres locuteurs / mentions), pour « très proches ».
   Set<String> sameRoleEntityIds = const {},
+
+  /// Emprise de la parole (locuteur) ou du mot (mention) dans [verse.text]
+  /// (`start` inclus, `end` inclus) : citée dans l'affirmation, pour qu'elle
+  /// porte sur une seule parole ou un seul mot du verset.
+  required int start,
+  required int end,
 }) {
   if (sensitiveOutOfContext) return null;
+  if (start < 0 || end < start || end >= verse.text.length) return null;
+  final quoteOrForm = verse.text.substring(start, end + 1);
+  if (quoteOrForm.trim().isEmpty) return null;
+  // « Jésus » désigne Jésus : rien à vérifier.
+  if (subject == TrueFalseSubject.mention &&
+      formIsDisplayName(quoteOrForm, correct)) {
+    return null;
+  }
 
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
@@ -65,9 +79,10 @@ Question? generateTrueFalse({
 
   final prompt = switch (subject) {
     TrueFalseSubject.speaker =>
-      'Vrai ou faux : dans ce verset, c’est ${named.displayName} qui parle.',
+      'Vrai ou faux : c’est ${named.displayName} qui dit « $quoteOrForm ».',
     TrueFalseSubject.mention =>
-      'Vrai ou faux : dans ce verset, c’est ${named.displayName} qui est désigné.',
+      'Vrai ou faux : dans ce verset, « $quoteOrForm » désigne '
+          '${named.displayName}.',
   };
   final passage = [PassageSegment.text(verse.text)];
   final answerKey = AnswerKey.trueFalse(isTrue: isTrue);
@@ -125,6 +140,7 @@ Entity? _pickFalseEntity({
       if (o.entity.id == correct.id) continue;
       if (o.entity.type != correct.type) continue;
       if (normaliser(o.entity.displayName) == correctNorm) continue;
+      if (notOpposable(o.entity, correct)) continue;
       if (!_matchesVfProximity(
         level: level,
         occurrence: o,
