@@ -43,7 +43,7 @@ class SceneAccueil extends ConsumerStatefulWidget {
 
   /// Sur un écran en hauteur, la part de l'écran que prend la photo : le
   /// reste, en bas, est le papier où se posent les boutons.
-  static const partImagePortrait = 0.7;
+  static const partImagePortrait = 0.74;
 
   @override
   ConsumerState<SceneAccueil> createState() => _SceneAccueilState();

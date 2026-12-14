@@ -337,7 +337,7 @@ void main() {
     vec2 p = projeter(s, l, camera, avance);
     float devant = 1.0 - smoothstep(l - 0.02, l + 0.04, lVu);
     float g = grains(p, densite, fc + 1.0, t, flou, 0.05 + fc * 0.025);
-    pollen += g * devant * (1.0 - 0.45 * step(2.5, fc));
+    pollen += g * devant * (1.0 - 0.65 * step(2.5, fc));
     if (nuit > 0.001 && c < 3) {
       // Les lucioles restent au-dessus du pré, sous la crête.
       float pre = smoothstep(0.3, 0.4, p.y) * smoothstep(0.85, 0.62, p.y);
@@ -360,11 +360,11 @@ void main() {
   couleur = mix(couleur, uFond, smoothstep(uFondu, uFondu + 0.16, uv.y));
 
   // Le voyage : la page s'illumine, puis tout devient le papier du fond.
-  float clarte = smoothstep(0.3, 0.85, voyage);
+  float clarte = smoothstep(0.4, 0.9, voyage);
   vec2 versPage = (ecran - 0.5) * vec2(formatEcran, 1.0);
   float eclatPage = exp(-dot(versPage, versPage) * mix(6.0, 0.5, clarte));
   couleur = mix(couleur, mix(uFond, vec3(1.0, 0.97, 0.9), 0.5 * (1.0 - nuit)), clarte * eclatPage * 0.6);
-  couleur = mix(couleur, uFond, smoothstep(0.6, 0.97, voyage));
+  couleur = mix(couleur, uFond, smoothstep(0.7, 0.98, voyage));
 
   // L'allumage, depuis la couleur du fond.
   couleur = mix(uFond, couleur, adoucir(uAllumage));
