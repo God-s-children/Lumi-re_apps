@@ -301,7 +301,7 @@ abstract class AppLocalizations {
   /// No description provided for @ecranProvisoire.
   ///
   /// In fr, this message translates to:
-  /// **'Cet écran sera construit dans un prochain ticket.'**
+  /// **'Cette page arrive bientôt.'**
   String get ecranProvisoire;
 
   /// No description provided for @pageIntrouvableTitre.
@@ -373,7 +373,7 @@ abstract class AppLocalizations {
   /// No description provided for @bandeauStockage.
   ///
   /// In fr, this message translates to:
-  /// **'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.'**
+  /// **'Votre navigateur peut effacer vos données de Lumière s\'il manque de place.'**
   String get bandeauStockage;
 
   /// No description provided for @bandeauStockageCompris.
@@ -483,6 +483,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Continuer la série'**
   String get questionContinuer;
+
+  /// No description provided for @questionCaseBonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'{reponse} : bonne réponse'**
+  String questionCaseBonne(String reponse);
+
+  /// No description provided for @questionCaseVotreBonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'{reponse} : votre réponse, juste'**
+  String questionCaseVotreBonne(String reponse);
+
+  /// No description provided for @questionCaseVotreFausse.
+  ///
+  /// In fr, this message translates to:
+  /// **'{reponse} : votre réponse, fausse'**
+  String questionCaseVotreFausse(String reponse);
 
   /// No description provided for @questionVrai.
   ///

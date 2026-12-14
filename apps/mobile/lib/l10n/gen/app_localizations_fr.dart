@@ -152,8 +152,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get introTitre => 'Introduction';
 
   @override
-  String get ecranProvisoire =>
-      'Cet écran sera construit dans un prochain ticket.';
+  String get ecranProvisoire => 'Cette page arrive bientôt.';
 
   @override
   String get pageIntrouvableTitre => 'Page introuvable';
@@ -196,7 +195,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get bandeauStockage =>
-      'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.';
+      'Votre navigateur peut effacer vos données de Lumière s\'il manque de place.';
 
   @override
   String get bandeauStockageCompris => 'Compris';
@@ -262,6 +261,21 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get questionContinuer => 'Continuer la série';
+
+  @override
+  String questionCaseBonne(String reponse) {
+    return '$reponse : bonne réponse';
+  }
+
+  @override
+  String questionCaseVotreBonne(String reponse) {
+    return '$reponse : votre réponse, juste';
+  }
+
+  @override
+  String questionCaseVotreFausse(String reponse) {
+    return '$reponse : votre réponse, fausse';
+  }
 
   @override
   String get questionVrai => 'Vrai';

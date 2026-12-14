@@ -6,8 +6,10 @@ import '../../l10n/gen/app_localizations.dart';
 import '../../providers/couche_donnees.dart';
 
 /// Sur le Web, si le navigateur refuse un stockage persistant, un bandeau
-/// conseille, **une seule fois**, d'exporter une sauvegarde (LUM-092,
-/// LUM-100). Ailleurs, rien.
+/// le dit, **une seule fois** (LUM-092). Ailleurs, rien.
+///
+/// Il ne conseille pas encore d'exporter une sauvegarde : l'export n'existe
+/// pas avant LUM-100. Le conseil reviendra avec lui.
 class BandeauStockage extends ConsumerStatefulWidget {
   const BandeauStockage({super.key});
 

@@ -93,7 +93,7 @@
   "parametresTitre": "Paramètres",
   "aProposTitre": "À propos",
   "introTitre": "Introduction",
-  "ecranProvisoire": "Cet écran sera construit dans un prochain ticket.",
+  "ecranProvisoire": "Cette page arrive bientôt.",
   "pageIntrouvableTitre": "Page introuvable",
   "pageIntrouvableTexte": "Cette adresse ne correspond à aucune page de Lumière.",
   "retourAccueil": "Revenir à l'accueil",
@@ -109,7 +109,7 @@
   "erreurCourrielImpossible": "Aucune application de courriel n'a pu être ouverte.",
   "chargementCorpus": "Préparation des versets…",
   "chargementCorpusDetail": "Lumière télécharge les versets une seule fois : ensuite, l'application démarre directement.",
-  "bandeauStockage": "Votre navigateur peut effacer vos données de Lumière s'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.",
+  "bandeauStockage": "Votre navigateur peut effacer vos données de Lumière s'il manque de place.",
   "bandeauStockageCompris": "Compris",
   "diagnosticTitre": "Diagnostic (développement)",
   "diagnosticStockage": "Stockage : {nom}",
@@ -147,6 +147,18 @@
   "questionAbandonnerTexte": "La série ne sera pas validée. Les questions déjà répondues restent comptées.",
   "questionAbandonnerConfirmer": "Abandonner",
   "questionContinuer": "Continuer la série",
+  "questionCaseBonne": "{reponse} : bonne réponse",
+  "@questionCaseBonne": {
+    "placeholders": { "reponse": { "type": "String", "example": "B. Comment" } }
+  },
+  "questionCaseVotreBonne": "{reponse} : votre réponse, juste",
+  "@questionCaseVotreBonne": {
+    "placeholders": { "reponse": { "type": "String" } }
+  },
+  "questionCaseVotreFausse": "{reponse} : votre réponse, fausse",
+  "@questionCaseVotreFausse": {
+    "placeholders": { "reponse": { "type": "String" } }
+  },
   "questionVrai": "Vrai",
   "questionFaux": "Faux",
   "questionTrou": "Mot manquant {n}",

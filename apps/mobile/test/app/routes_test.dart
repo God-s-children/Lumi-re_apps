@@ -12,6 +12,8 @@ import 'package:lumiere/calcul/executeur.dart';
 import 'package:lumiere/providers/calcul.dart';
 import 'package:lumiere/providers/couche_donnees.dart';
 import 'package:lumiere/providers/livre.dart';
+import 'package:lumiere/providers/outils_test.dart';
+import 'package:lumiere/l10n/gen/app_localizations_fr.dart';
 import 'package:lumiere/providers/routeur.dart';
 
 Future<GoRouter> ouvrir(WidgetTester tester, String adresse) async {
@@ -128,5 +130,37 @@ void main() {
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/');
+  });
+
+  group('audit design, point 1 : aucune page en construction ouverte depuis '
+      'l\'accueil', () {
+    testWidgets('l\'accueil ne mène ni à l\'introduction ni à « À propos »', (
+      tester,
+    ) async {
+      await ouvrir(tester, '/');
+      expect(find.text('Choisir un livre'), findsOneWidget);
+      expect(find.text('Introduction'), findsNothing);
+      expect(find.text('À propos'), findsNothing);
+      // Les paramètres portent les outils de test : ils restent en debug
+      // (les tests tournent en debug), jamais dans l'application publiée.
+      expect(
+        find.text('Paramètres'),
+        outilsDeTestActifs ? findsOneWidget : findsNothing,
+      );
+    });
+
+    testWidgets('une page pas encore faite parle à l\'utilisateur, pas au '
+        'développeur', (tester) async {
+      await ouvrir(tester, '/a-propos');
+      expect(find.text('Cette page arrive bientôt.'), findsOneWidget);
+      expect(find.textContaining('ticket'), findsNothing);
+    });
+
+    test('le bandeau du stockage ne conseille pas un export qui n\'existe '
+        'pas encore', () {
+      final texte = AppLocalizationsFr().bandeauStockage;
+      expect(texte, isNot(contains('export')));
+      expect(texte, isNot(contains('sauvegarde')));
+    });
   });
 }
