@@ -283,5 +283,59 @@
   "bilanNiveauTermine": "Niveau {n} terminé : tous ses versets sont vus.",
   "@bilanNiveauTermine": {
     "placeholders": { "n": { "type": "int" } }
+  },
+  "bibleTitre": "La Sainte Bible",
+  "@bibleTitre": { "description": "Titre de la table des livres, comme sur la page de titre d'une Bible imprimée." },
+  "bibleVersion": "Version Louis Segond 1910",
+  "bibleTableTitre": "Table des livres",
+  "bibleAncienTestament": "Ancien Testament",
+  "bibleNouveauTestament": "Nouveau Testament",
+  "bibleChargement": "Ouverture de la Bible…",
+  "bibleReprendre": "Reprendre : {livre} {chapitre}",
+  "@bibleReprendre": {
+    "placeholders": {
+      "livre": { "type": "String", "example": "Psaumes" },
+      "chapitre": { "type": "int", "example": "23" }
+    }
+  },
+  "bibleLivreSemantique": "{livre}, {n, plural, =1{1 chapitre} other{{n} chapitres}}",
+  "@bibleLivreSemantique": {
+    "placeholders": {
+      "livre": { "type": "String", "example": "Genèse" },
+      "n": { "type": "int", "example": "50" }
+    }
+  },
+  "bibleReference": "{livre} {chapitre}",
+  "@bibleReference": {
+    "description": "Le livre et le chapitre, par exemple « Psaumes 23 ».",
+    "placeholders": {
+      "livre": { "type": "String", "example": "Psaumes" },
+      "chapitre": { "type": "int", "example": "23" }
+    }
+  },
+  "bibleChapitre": "Chapitre {n}",
+  "@bibleChapitre": {
+    "placeholders": { "n": { "type": "int", "example": "1" } }
+  },
+  "bibleChoisirChapitre": "Choisir un chapitre",
+  "bibleChoisirChapitreDe": "Chapitres de {livre}",
+  "@bibleChoisirChapitreDe": {
+    "placeholders": { "livre": { "type": "String", "example": "Psaumes" } }
+  },
+  "bibleChapitreSuivant": "Chapitre suivant : {reference}",
+  "@bibleChapitreSuivant": {
+    "placeholders": { "reference": { "type": "String", "example": "Psaumes 24" } }
+  },
+  "bibleChapitrePrecedent": "Chapitre précédent : {reference}",
+  "@bibleChapitrePrecedent": {
+    "placeholders": { "reference": { "type": "String", "example": "Psaumes 22" } }
+  },
+  "bibleSuivant": "Suivant",
+  "bibleSuivantSemantique": "Chapitre suivant",
+  "biblePrecedent": "Précédent",
+  "biblePrecedentSemantique": "Chapitre précédent",
+  "bibleVerset": "Verset {n}",
+  "@bibleVerset": {
+    "placeholders": { "n": { "type": "int", "example": "1" } }
   }
 }

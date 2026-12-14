@@ -1,12 +1,16 @@
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+import '../bible/plan_bible.dart';
 import '../data/livres_provisoires.dart';
 
 import '../ui/screens/ecran_a_propos.dart';
 import '../ui/screens/ecran_accueil.dart';
+import '../ui/screens/ecran_bible.dart';
 import '../ui/screens/ecran_intro.dart';
 import '../ui/screens/ecran_introuvable.dart';
+import '../ui/screens/ecran_lecture_bible.dart';
 import '../ui/screens/ecran_livre.dart';
 import '../ui/screens/ecran_livres.dart';
 import '../ui/screens/ecran_parametres.dart';
@@ -17,9 +21,9 @@ part 'routeur.g.dart';
 /// Les adresses de l'application (LUM-090, CLI-02).
 ///
 /// Les routes sont imbriquées sous `/` : sur Android, le bouton « retour »
-/// remonte d'un niveau (série → livre → accueil). Sur le Web, `context.go`
-/// met à jour l'adresse, et le bouton « précédent » du navigateur suit
-/// l'historique.
+/// remonte d'un niveau (série → livre → accueil, lecture → table des
+/// livres → accueil). Sur le Web, `context.go` met à jour l'adresse, et le
+/// bouton « précédent » du navigateur suit l'historique.
 GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
   initialLocation: adresseInitiale,
   errorBuilder: (context, state) => const EcranIntrouvable(),
@@ -65,6 +69,53 @@ GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
           ],
         ),
         GoRoute(
+          path: 'bible',
+          // La table des livres apparaît en fondu : l'accueil s'est déjà
+          // approché de la Bible ouverte.
+          pageBuilder: (context, state) => CustomTransitionPage(
+            key: state.pageKey,
+            transitionDuration: const Duration(milliseconds: 350),
+            transitionsBuilder: _fondu,
+            child: const EcranBible(),
+          ),
+          routes: [
+            GoRoute(
+              path: ':livre/:chapitre',
+              pageBuilder: (context, state) {
+                final id = state.pathParameters['livre']!;
+                final chapitre = int.tryParse(
+                  state.pathParameters['chapitre']!,
+                );
+                if (!nomsCourtsProvisoires.containsKey(id) ||
+                    chapitre == null ||
+                    chapitre < 1) {
+                  return MaterialPage(
+                    key: state.pageKey,
+                    child: const EcranIntrouvable(),
+                  );
+                }
+                // Une seule page de lecture, quel que soit le chapitre (une
+                // clé fixe) : changer d'adresse tourne ses pages au lieu
+                // d'empiler un nouvel écran. Elle arrive sans transition,
+                // le feuilletage en tient lieu, et repart en fondu.
+                return CustomTransitionPage(
+                  key: const ValueKey('bible-lecture'),
+                  transitionDuration: Duration.zero,
+                  reverseTransitionDuration: const Duration(milliseconds: 300),
+                  transitionsBuilder: _fondu,
+                  child: EcranLectureBible(
+                    lieu: Lieu(id, chapitre),
+                    depart: switch (state.extra) {
+                      final DepartTable d => d,
+                      _ => null,
+                    },
+                  ),
+                );
+              },
+            ),
+          ],
+        ),
+        GoRoute(
           path: 'parametres',
           builder: (context, state) => const EcranParametres(),
         ),
@@ -76,6 +127,16 @@ GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
       ],
     ),
   ],
+);
+
+Widget _fondu(
+  BuildContext context,
+  Animation<double> animation,
+  Animation<double> secondaire,
+  Widget child,
+) => FadeTransition(
+  opacity: CurveTween(curve: Curves.easeOut).animate(animation),
+  child: child,
 );
 
 /// Le routeur de l'application, gardé en vie pour toute sa durée.
