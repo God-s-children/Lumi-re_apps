@@ -82,27 +82,27 @@ class Palette extends ThemeExtension<Palette> {
   /// La lumière de la scène d'accueil, au plus clair.
   final Color lueur;
 
-  /// Le jour : pierre claire.
+  /// Le jour : le papier d'une vieille Bible, avec sa tranche dorée.
   static const jour = Palette(
-    fond: Color(0xFFECE6DE),
-    surface: Color(0xFFF7F3EE),
-    surfaceBasse: Color(0xFFE3DCD2),
+    fond: Color(0xFFFBF2E8),
+    surface: Color(0xFFFFFAF3),
+    surfaceBasse: Color(0xFFF0E3D1),
     encre: Color(0xFF38312B),
     encreDouce: Color(0xFF655A4F),
-    trait: Color(0xFFCFC5B8),
-    contour: Color(0xFF857868),
-    lampe: Color(0xFFC99A55),
+    trait: Color(0xFFE3D3BE),
+    contour: Color(0xFF8A7A66),
+    lampe: Color(0xFFD29B52),
     surLampe: Color(0xFF2E2721),
     lampeTexte: Color(0xFF7E5420),
-    lampeVoile: Color(0xFFF1E2C8),
+    lampeVoile: Color(0xFFF6E4C8),
     olive: Color(0xFF5D7748),
-    oliveFond: Color(0xFFE1E7D6),
+    oliveFond: Color(0xFFE5EBD8),
     oliveTexte: Color(0xFF33452A),
     grenade: Color(0xFFA6463D),
-    grenadeFond: Color(0xFFF1DCD7),
+    grenadeFond: Color(0xFFF6E0DA),
     grenadeTexte: Color(0xFF682821),
-    brume: Color(0xFFDDD1C1),
-    lueur: Color(0xFFFFF3DD),
+    brume: Color(0xFFEEE0CB),
+    lueur: Color(0xFFFFF6E6),
   );
 
   /// La nuit : une veillée à la lampe, brun profond mais pas noir.
