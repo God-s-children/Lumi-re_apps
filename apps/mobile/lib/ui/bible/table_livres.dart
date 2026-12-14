@@ -147,7 +147,7 @@ class _TitreTestament extends StatelessWidget {
         children: [
           filet(),
           Flexible(
-            flex: 4,
+            flex: 10,
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 14),
               child: Text(
@@ -157,7 +157,7 @@ class _TitreTestament extends StatelessWidget {
                   fontFamily: policeLecture,
                   fontSize: 16,
                   fontWeight: FontWeight.w600,
-                  letterSpacing: 2.4,
+                  letterSpacing: 2,
                   color: palette.lampeTexte,
                 ),
               ),
@@ -227,21 +227,18 @@ class _LigneLivre extends StatelessWidget {
           constraints: const BoxConstraints(minHeight: 48),
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
-            child: Row(
-              children: [
-                Flexible(
-                  child: Text(
-                    livre.nom,
-                    style: TextStyle(
-                      fontFamily: policeLecture,
-                      fontSize: 18,
-                      height: 1.3,
-                      color: palette.encre,
-                    ),
+            child: LayoutBuilder(
+              builder: (context, contraintes) {
+                final styleNom = DefaultTextStyle.of(context).style.merge(
+                  TextStyle(
+                    fontFamily: policeLecture,
+                    fontSize: 18,
+                    height: 1.3,
+                    color: palette.encre,
                   ),
-                ),
-                const Expanded(child: _Points()),
-                Text(
+                );
+                final nom = Text(livre.nom, style: styleNom);
+                final nombre = Text(
                   '${livre.nombreChapitres}',
                   style: TextStyle(
                     fontFamily: policeLecture,
@@ -249,8 +246,32 @@ class _LigneLivre extends StatelessWidget {
                     color: palette.encreDouce,
                     fontFeatures: const [FontFeature.oldstyleFigures()],
                   ),
-                ),
-              ],
+                );
+                // La ligne de points quand le nom tient sur une ligne ;
+                // sinon (un texte très agrandi), le nom passe à la ligne
+                // sans couper ses mots.
+                final echelle = MediaQuery.textScalerOf(context);
+                final mesure = TextPainter(
+                  text: TextSpan(text: livre.nom, style: styleNom),
+                  textDirection: TextDirection.ltr,
+                  textScaler: echelle,
+                )..layout();
+                final tient =
+                    mesure.width + echelle.scale(56) <= contraintes.maxWidth;
+                mesure.dispose();
+                return Row(
+                  children: [
+                    if (tient) ...[
+                      nom,
+                      const Expanded(child: _Points()),
+                    ] else ...[
+                      Expanded(child: nom),
+                      const SizedBox(width: 12),
+                    ],
+                    nombre,
+                  ],
+                );
+              },
             ),
           ),
         ),

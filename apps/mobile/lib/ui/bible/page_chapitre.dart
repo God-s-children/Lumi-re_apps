@@ -287,7 +287,9 @@ class _Lettrine extends StatelessWidget {
               style: styleChiffre,
               textScaler: TextScaler.noScaling,
             );
-            if (reste < largeur / 2 || texte.isEmpty) {
+            if (reste < largeur / 2 ||
+                texte.isEmpty ||
+                _motLePlusLarge(texte, style, echelle) > reste) {
               chiffre.dispose();
               return Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -353,6 +355,21 @@ class _Lettrine extends StatelessWidget {
       ),
     );
   }
+}
+
+/// La largeur du mot le plus long de [texte] : s'il ne tient pas à côté de
+/// la lettrine, il serait coupé en deux.
+double _motLePlusLarge(String texte, TextStyle style, TextScaler echelle) {
+  final mots = texte.split(RegExp(r'\s+'));
+  final long = mots.reduce((a, b) => b.length > a.length ? b : a);
+  final mesure = TextPainter(
+    text: TextSpan(text: long, style: style),
+    textDirection: TextDirection.ltr,
+    textScaler: echelle,
+  )..layout();
+  final largeur = mesure.width;
+  mesure.dispose();
+  return largeur;
 }
 
 /// La fin du chapitre : un fleuron, puis le chapitre précédent et le

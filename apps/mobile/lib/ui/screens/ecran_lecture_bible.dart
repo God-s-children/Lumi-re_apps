@@ -31,13 +31,17 @@ class DepartTable {
 ///
 /// La page reste la même d'un chapitre à l'autre (sa route garde la même
 /// clé) : quand l'adresse change, que ce soit par les boutons, un
-/// glissement du doigt, la tranche touchée, les flèches du clavier, le
-/// choix du chapitre ou le bouton « précédent » du navigateur, la page
-/// tourne vers l'endroit demandé :
+/// glissement du doigt, la tranche touchée, les flèches du clavier ou le
+/// choix du chapitre, la page tourne vers l'endroit demandé :
 ///
 /// - au chapitre voisin, une seule page tourne ;
 /// - plus loin, on feuillette : de 4 à 16 pages selon la distance dans le
 ///   volume, pendant que la tranche dorée passe d'un côté à l'autre.
+///
+/// Sur le Web, l'adresse suit le chapitre (on peut la garder ou la
+/// partager), mais l'historique du navigateur n'en garde qu'une : son
+/// bouton « précédent » ramène à la table des livres, comme la flèche de
+/// l'en-tête et le bouton « retour » d'Android.
 ///
 /// Ouverte depuis la table des livres ([depart]), elle feuillette depuis
 /// la table. Avec « réduire les animations » (`disableAnimations`), la
@@ -254,8 +258,10 @@ class _EcranLectureBibleState extends ConsumerState<EcranLectureBible>
     });
   }
 
+  /// Va à [lieu] sans ajouter d'étape à l'historique du navigateur.
   void _aller(Lieu? lieu) {
-    if (lieu != null) context.go(lieu.adresse);
+    if (lieu == null) return;
+    Router.neglect(context, () => context.go(lieu.adresse));
   }
 
   void _versTable() {

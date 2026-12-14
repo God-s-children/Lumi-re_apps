@@ -391,7 +391,36 @@ void main() {
       semantique.dispose();
     });
 
-    testWidgets('le bouton « précédent » du navigateur tourne la page en '
+    testWidgets('sur le Web, l\'historique garde la lecture en une seule '
+        'étape : « précédent » ramène à la table', (tester) async {
+      sansAnimations(tester);
+      final historique = <(String, bool)>[];
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+        SystemChannels.navigation,
+        (appel) async {
+          if (appel.method == 'routeInformationUpdated') {
+            final args = appel.arguments as Map<Object?, Object?>;
+            historique.add((args['uri']! as String, args['replace']! as bool));
+          }
+          return null;
+        },
+      );
+      addTearDown(
+        () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+          SystemChannels.navigation,
+          null,
+        ),
+      );
+      await ouvrirBible(tester, corpus, '/bible');
+      await tester.tap(find.text('Genèse'));
+      await tester.pumpAndSettle();
+      await tester.sendKeyEvent(LogicalKeyboardKey.arrowRight);
+      await tester.pumpAndSettle();
+      expect(historique, contains(('/bible/Gen/1', false)));
+      expect(historique.last, ('/bible/Gen/2', true));
+    });
+
+    testWidgets('revenir à un chapitre par son adresse tourne la page en '
         'arrière', (tester) async {
       final routeur = await ouvrirBible(tester, corpus, '/bible/Ps/23');
       routeur.go('/bible/Ps/24');
