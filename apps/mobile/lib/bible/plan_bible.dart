@@ -46,7 +46,14 @@ class LivrePlan {
   String get id => livre.id;
 
   /// Nom court de la Segond, par exemple « Psaumes ».
-  String get nom => livre.shortName;
+  ///
+  /// Le numéro d'un livre (« 1 Thessaloniciens ») est suivi d'une espace
+  /// insécable : il ne se retrouve jamais seul en bout de ligne quand le
+  /// texte est agrandi.
+  String get nom =>
+      livre.shortName.replaceFirstMapped(_numero, (m) => '${m[1]}\u00A0');
+
+  static final _numero = RegExp(r'^(\d) ');
 
   int get nombreChapitres => versetsParChapitre.length;
 

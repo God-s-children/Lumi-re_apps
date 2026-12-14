@@ -318,7 +318,7 @@
     "placeholders": { "n": { "type": "int", "example": "1" } }
   },
   "bibleChoisirChapitre": "Choisir un chapitre",
-  "bibleChoisirChapitreDe": "Chapitres de {livre}",
+  "bibleChoisirChapitreDe": "{livre} : les chapitres",
   "@bibleChoisirChapitreDe": {
     "placeholders": { "livre": { "type": "String", "example": "Psaumes" } }
   },
@@ -330,10 +330,6 @@
   "@bibleChapitrePrecedent": {
     "placeholders": { "reference": { "type": "String", "example": "Psaumes 22" } }
   },
-  "bibleSuivant": "Suivant",
-  "bibleSuivantSemantique": "Chapitre suivant",
-  "biblePrecedent": "Précédent",
-  "biblePrecedentSemantique": "Chapitre précédent",
   "bibleVerset": "Verset {n}",
   "@bibleVerset": {
     "placeholders": { "n": { "type": "int", "example": "1" } }

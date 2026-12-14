@@ -883,7 +883,7 @@ abstract class AppLocalizations {
   /// No description provided for @bibleChoisirChapitreDe.
   ///
   /// In fr, this message translates to:
-  /// **'Chapitres de {livre}'**
+  /// **'{livre} : les chapitres'**
   String bibleChoisirChapitreDe(String livre);
 
   /// No description provided for @bibleChapitreSuivant.
@@ -897,30 +897,6 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Chapitre précédent : {reference}'**
   String bibleChapitrePrecedent(String reference);
-
-  /// No description provided for @bibleSuivant.
-  ///
-  /// In fr, this message translates to:
-  /// **'Suivant'**
-  String get bibleSuivant;
-
-  /// No description provided for @bibleSuivantSemantique.
-  ///
-  /// In fr, this message translates to:
-  /// **'Chapitre suivant'**
-  String get bibleSuivantSemantique;
-
-  /// No description provided for @biblePrecedent.
-  ///
-  /// In fr, this message translates to:
-  /// **'Précédent'**
-  String get biblePrecedent;
-
-  /// No description provided for @biblePrecedentSemantique.
-  ///
-  /// In fr, this message translates to:
-  /// **'Chapitre précédent'**
-  String get biblePrecedentSemantique;
 
   /// No description provided for @bibleVerset.
   ///

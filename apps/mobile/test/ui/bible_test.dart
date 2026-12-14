@@ -1,7 +1,6 @@
 // La Bible en entier : la table des livres (/bible), la lecture d'un
 // chapitre (/bible/:livre/:chapitre), le feuilletage et la tranche dorée.
 // Le texte est celui du corpus embarqué (Segond 1910), jamais inventé.
-import 'package:domain/domain.dart';
 import 'package:domain/testing/testing.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -105,6 +104,11 @@ void main() {
       expect(plan.precedent(const Lieu('Matt', 1)), const Lieu('Mal', 4));
       expect(plan.precedent(const Lieu('Gen', 1)), isNull);
       expect(plan.suivant(const Lieu('Rev', 22)), isNull);
+    });
+
+    test('le numéro d\'un livre ne se sépare pas de son nom', () {
+      expect(plan.livre('1Thess')!.nom, '1\u00A0Thessaloniciens');
+      expect(plan.livre('Ps')!.nom, 'Psaumes');
     });
 
     test('un chapitre hors du livre n\'existe pas', () {
@@ -333,6 +337,28 @@ void main() {
       expect(find.textContaining(ps22v2), findsOneWidget);
     });
 
+    testWidgets('une flèche gardée enfoncée tourne les pages une à une', (
+      tester,
+    ) async {
+      final routeur = await ouvrirBible(tester, corpus, '/bible/Ps/22');
+      await tester.sendKeyDownEvent(LogicalKeyboardKey.arrowRight);
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(adresseCourante(routeur), '/bible/Ps/23');
+      // La répétition de la touche attend que la page soit posée.
+      for (var i = 0; i < 5; i++) {
+        await tester.sendKeyRepeatEvent(LogicalKeyboardKey.arrowRight);
+        await tester.pump(const Duration(milliseconds: 60));
+      }
+      expect(adresseCourante(routeur), '/bible/Ps/23');
+      await tester.pump(const Duration(milliseconds: 600));
+      await tester.sendKeyRepeatEvent(LogicalKeyboardKey.arrowRight);
+      await tester.pump();
+      expect(adresseCourante(routeur), '/bible/Ps/24');
+      await tester.sendKeyUpEvent(LogicalKeyboardKey.arrowRight);
+      await tester.pumpAndSettle();
+      expect(find.textContaining(ps24v2), findsOneWidget);
+    });
+
     testWidgets('glisser le doigt vers la gauche, puis vers la droite', (
       tester,
     ) async {
@@ -379,7 +405,7 @@ void main() {
       final routeur = await ouvrirBible(tester, corpus, '/bible/Ps/23');
       await tester.tap(find.byTooltip('Choisir un chapitre'));
       await tester.pumpAndSettle();
-      expect(find.text('Chapitres de Psaumes'), findsOneWidget);
+      expect(find.text('Psaumes : les chapitres'), findsOneWidget);
       await tester.tap(find.bySemanticsLabel('Chapitre 1'));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 500));
@@ -438,11 +464,14 @@ void main() {
   });
 
   group('l\'affichage', () {
-    for (final adresse in ['/bible', '/bible/Gen/1', '/bible/Ps/23']) {
-      testWidgets('$adresse à 360 × 640, texte agrandi à 160 % : rien ne '
-          'déborde', (tester) async {
+    for (final (adresse, echelle) in [
+      for (final adresse in ['/bible', '/bible/Gen/1', '/bible/Ps/23'])
+        for (final echelle in [1.6, 2.0]) (adresse, echelle),
+    ]) {
+      testWidgets('$adresse à 360 × 640, texte agrandi à ${echelle * 100} % : '
+          'rien ne déborde', (tester) async {
         fenetre(tester, 360, 640);
-        tester.platformDispatcher.textScaleFactorTestValue = 1.6;
+        tester.platformDispatcher.textScaleFactorTestValue = echelle;
         addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
         await ouvrirBible(
           tester,
@@ -530,14 +559,30 @@ void main() {
     });
   });
 
-  test('le texte affiché est celui du corpus, sans retouche', () async {
-    final versets = await corpus.chapterVerses('Ps', 23);
-    expect(versets, hasLength(6));
-    expect(versets[3].text, startsWith(ps23v4));
+  testWidgets('le texte affiché est celui du corpus, verset par verset, '
+      'sans retouche', (tester) async {
+    final semantique = tester.ensureSemantics();
+    fenetre(tester, 800, 8000);
+    await ouvrirBible(tester, corpus, '/bible/Gen/1');
+    final versets = await corpus.chapterVerses('Gen', 1);
+    expect(versets, hasLength(31));
     expect(
-      (await corpus.chapterVerses('Gen', 1)).first.text,
+      versets.first.text,
       'Au commencement, Dieu créa les cieux et la terre.',
     );
-    expect(Testament.values, hasLength(2));
+    // Le premier verset contourne la lettrine : il est lu en entier.
+    expect(
+      find.bySemanticsLabel('Chapitre 1. Verset 1, ${versets.first.text}'),
+      findsOneWidget,
+    );
+    for (final v in versets.skip(1)) {
+      expect(
+        find.bySemanticsLabel('Verset ${v.number}, ${v.text}'),
+        findsOneWidget,
+        reason: 'Genèse 1:${v.number}',
+      );
+      expect(find.textContaining(v.text), findsOneWidget);
+    }
+    semantique.dispose();
   });
 }

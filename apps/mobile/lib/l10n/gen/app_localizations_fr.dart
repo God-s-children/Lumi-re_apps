@@ -559,7 +559,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String bibleChoisirChapitreDe(String livre) {
-    return 'Chapitres de $livre';
+    return '$livre : les chapitres';
   }
 
   @override
@@ -571,18 +571,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String bibleChapitrePrecedent(String reference) {
     return 'Chapitre précédent : $reference';
   }
-
-  @override
-  String get bibleSuivant => 'Suivant';
-
-  @override
-  String get bibleSuivantSemantique => 'Chapitre suivant';
-
-  @override
-  String get biblePrecedent => 'Précédent';
-
-  @override
-  String get biblePrecedentSemantique => 'Chapitre précédent';
 
   @override
   String bibleVerset(int n) {
