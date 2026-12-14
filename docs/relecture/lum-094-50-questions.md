@@ -15,6 +15,18 @@ Rien de faux dans les versets ni dans les réponses attendues. Six points à dé
 5. **« Géraséniens » dans un libellé d'événement** (question 33), alors que la Segond 1910 dit « Gadaréniens » (Marc 5:1). Libellé à corriger dans `evenements.yaml` (LUM-035).
 6. **Mots à trouver peu parlants** : « Quel » (question 15), « loin » (question 10).
 
+### Suite donnée (14 décembre 2026, générateur 3, branche `lum-047-049-qui-vf-precis`)
+
+Les questions ci-dessous ont été tirées avec le générateur 2 : leurs énoncés QUI et vrai/faux ne sont plus ceux que l'application pose.
+
+- **1** corrigé : Jésus, Dieu et le Saint-Esprit ne sont plus jamais opposés (ni distracteur, ni personne de l'affirmation fausse). Israël et les Juifs non plus : « faux » à « "Juifs" désigne Israël » se discuterait.
+- **2** corrigé : l'énoncé cite le mot (« Qui est désigné par « Seigneur » dans ce verset ? ») ou la parole (« Vrai ou faux : c'est Jésus qui dit « Ne crains pas, crois seulement. » »). Une affirmation porte ainsi sur une seule parole ou un seul mot, même quand la personne fausse parle aussi ailleurs dans le verset.
+- **3** corrigé : « Quel lieu… » pour un lieu, « Quel peuple… » pour un peuple.
+- **4** corrigé : la tournure « c'est X qui est désigné » n'existe plus.
+- **5** corrigé dans `evenements.yaml` : « Gadaréniens », comme Marc 5:1 ; et « une femme syro-phénicienne », comme Marc 7:26.
+- **6** reste à décider : le choix du mot à trouver dans les versets à trou.
+- Vus en relisant 200 questions QUI et vrai/faux du générateur 3, et corrigés : pas de question quand le mot est le nom de la réponse à l'article près (« Galilée », « la Galilée ») ; virgule après une apposition (« c'est Jacques, fils de Zébédée, qui dit ») ; pas de second point quand la parole finit déjà sa phrase ; pas de virgule ni de point-virgule en fin de citation.
+
 ## Les 50 questions
 
 ### Question 1 — Verset à trou, choix (niveau 1)
