@@ -89,6 +89,32 @@ def trace(points, taille=(LARGEUR, HAUTEUR)):
     return np.asarray(image, dtype=np.float32) / 255
 
 
+def affiner_crete(rgb, crete):
+    """La crête tracée à la main n'est qu'approchée : dans chaque colonne,
+    on la descend ou la remonte jusqu'à la vraie limite entre le ciel et la
+    colline, là où la lumière chute le plus (le ciel est plus clair)."""
+    luma = lissage(rgb @ np.array([0.2126, 0.7152, 0.0722], np.float32), 1.5)
+    chute = np.zeros_like(luma)
+    chute[3:-3] = luma[:-6] - luma[6:]
+    affinee = crete.copy()
+    for x in range(LARGEUR):
+        haut = int(crete[x]) - 12
+        bas = int(crete[x]) + 40
+        affinee[x] = haut + int(np.argmax(chute[haut:bas, x]))
+    # Le disque du soleil, plus clair que tout, creuserait une encoche :
+    # devant lui, la crête passe tout droit.
+    a, b = 985, 1115
+    affinee[a:b] = np.linspace(affinee[a], affinee[b], b - a)
+    # Une crête sans dents : médiane puis lissage le long de la ligne.
+    n = 15
+    etendue = np.pad(affinee, n, mode='edge')
+    affinee = np.array([np.median(etendue[x:x + 2 * n + 1])
+                        for x in range(LARGEUR)])
+    affinee = lissage(affinee[None, :], 3)[0]
+    # À gauche, l'arbre cache la crête : on garde le tracé.
+    return np.where(np.arange(LARGEUR) < 250, crete, affinee)
+
+
 def adoucir(rgb):
     """Une heure dorée plus douce : un peu moins de saturation (surtout
     pour les oranges les plus vifs du ciel), et une épaule sur les hautes
@@ -129,7 +155,8 @@ def main(source, profondeur, sortie):
 
     # Le ciel : au-dessus de la crête, là où le modèle ne voit rien de
     # proche (les trous entre les feuilles de l'arbre en font partie).
-    crete = np.interp(np.arange(LARGEUR), *zip(*CRETE)) / HAUTEUR
+    crete = affiner_crete(rgb, np.interp(np.arange(LARGEUR), *zip(*CRETE)))
+    crete = crete / HAUTEUR
     ciel = (y < crete[None, :]) & (d < 0.12)
     ciel = lissage(ciel.astype(np.float32), 1.5)
 

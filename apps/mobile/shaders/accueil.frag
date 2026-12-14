@@ -280,6 +280,10 @@ void main() {
   vec3 nocturne = vec3(0.0);
   if (nuit > 0.001) {
     float luma = dot(couleur, vec3(0.2126, 0.7152, 0.0722));
+    // Dans le feuillage de l'arbre, le ciel est ce qui reste clair entre
+    // les feuilles : la silhouette suit leurs vrais contours.
+    float arbre = step(uv.x, 0.45) * step(uv.y, 0.36) * (1.0 - ciel);
+    float cielEntreFeuilles = max(ciel, arbre * smoothstep(0.6, 0.78, luma));
     // Le disque du soleil disparaît derrière la colline.
     if (distanceSoleil < 0.08) {
       vec3 autour = vec3(0.0);
@@ -302,7 +306,7 @@ void main() {
     // Les collines lointaines et le haut de l'arbre deviennent des
     // silhouettes, plus sombres que le ciel.
     sol *= mix(0.72, 1.0, smoothstep(0.06, 0.4, h)) * mix(0.8, 1.0, smoothstep(0.08, 0.3, uv.y));
-    nocturne = mix(sol, cielNuit, ciel);
+    nocturne = mix(sol, cielNuit, cielEntreFeuilles);
     // La lueur au-dessus de la crête, où le soleil s'est couché.
     vec2 versLueur = (uv - SOLEIL - vec2(0.0, 0.01)) * vec2(FORMAT_IMAGE * 0.5, 2.6);
     float lueur = exp(-dot(versLueur, versLueur) * 5.0);
