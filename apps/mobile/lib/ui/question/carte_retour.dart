@@ -16,6 +16,7 @@ class CarteRetour extends StatelessWidget {
     required this.verses,
     required this.reference,
     this.encouragement,
+    this.answerShown = false,
     super.key,
   });
 
@@ -29,6 +30,13 @@ class CarteRetour extends StatelessWidget {
 
   /// Le message d'encouragement, s'il y en a un (banque relue).
   final String? encouragement;
+
+  /// Vrai quand l'écran montre déjà la bonne réponse telle quelle : la
+  /// case verte d'un choix ou d'un vrai/faux, l'ordre remis par
+  /// l'utilisateur. Après une réponse juste, « Réponse attendue » ne ferait
+  /// alors que la répéter. Après une saisie, elle reste : une faute de
+  /// frappe tolérée y montre la forme exacte.
+  final bool answerShown;
 
   @override
   Widget build(BuildContext context) {
@@ -74,7 +82,8 @@ class CarteRetour extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 8),
-            Text(l10n.questionReponseAttendue(result.expectedAnswer)),
+            if (!juste || !answerShown)
+              Text(l10n.questionReponseAttendue(result.expectedAnswer)),
             if (result.missingWords.isNotEmpty)
               Text(l10n.questionMotsManquants(result.missingWords.join(', '))),
             if (result.extraWords.isNotEmpty)

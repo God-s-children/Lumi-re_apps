@@ -307,6 +307,7 @@ class _VueQuestionState extends State<VueQuestion> {
         verses: widget.verses,
         reference: _reference,
         encouragement: widget.encouragement,
+        answerShown: widget.question.answerKey is! TypingAnswerKey,
       ),
       const SizedBox(height: 12),
       FilledButton(

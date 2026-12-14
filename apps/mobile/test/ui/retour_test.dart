@@ -79,14 +79,45 @@ void main() {
     });
 
     testWidgets(
-      'la réponse attendue s\'affiche aussi après une réponse juste',
+      'après une saisie juste, la réponse attendue s\'affiche aussi',
       (tester) async {
         // Utile après une faute de frappe tolérée : on voit la forme exacte.
-        await afficher(tester, question, result: juste);
+        await afficher(
+          tester,
+          questionDu(PatternId.fillBlankTyped),
+          result: juste,
+        );
         expect(find.text('Réponse attendue : foi'), findsOneWidget);
         expect(find.textContaining('Il manquait'), findsNothing);
       },
     );
+
+    testWidgets(
+      'après un choix juste, pas de « Réponse attendue » : la case verte '
+      'la montre déjà (audit design, point 4)',
+      (tester) async {
+        await afficher(tester, question, result: juste);
+        expect(find.textContaining('Réponse attendue'), findsNothing);
+        expect(find.text('Juste !'), findsOneWidget);
+      },
+    );
+
+    testWidgets('après un vrai/faux juste, pas de « Réponse attendue »', (
+      tester,
+    ) async {
+      final vf = questionDu(PatternId.trueFalse);
+      await afficher(
+        tester,
+        vf,
+        result: ValidationResult(
+          status: AnswerStatus.correct,
+          expectedAnswer: 'Vrai',
+          correctBlanks: const [true],
+          referenceVerseIds: [?vf.passageVerseId],
+        ),
+      );
+      expect(find.textContaining('Réponse attendue'), findsNothing);
+    });
 
     testWidgets('le verset entier, avec sa référence', (tester) async {
       await afficher(tester, question, result: faux);
@@ -123,7 +154,7 @@ void main() {
           .map((t) => t.data)
           .whereType<String>()
           .toList();
-      expect(textes, ['Juste !', 'Réponse attendue : foi']);
+      expect(textes, ['Juste !']);
     });
   });
 }

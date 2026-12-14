@@ -122,7 +122,8 @@ void main() {
       case TrueFalseAnswerKey(:final isTrue):
         await toucher(tester, find.text(juste == isTrue ? 'Vrai' : 'Faux'));
     }
-    // Le retour : une phrase, et la réponse attendue (toujours affichée).
+    // Le retour : une phrase, et la réponse attendue, sauf après une
+    // réponse juste que l'écran montre déjà (une case verte, l'ordre remis).
     await attendre(
       tester,
       find.byWidgetPredicate(
@@ -133,7 +134,11 @@ void main() {
       ),
     );
     final jugeeJuste = find.text('Juste !').evaluate().isNotEmpty;
-    expect(find.textContaining('Réponse attendue'), findsWidgets);
+    final attendueVisible = !jugeeJuste || q.answerKey is TypingAnswerKey;
+    expect(
+      find.textContaining('Réponse attendue'),
+      attendueVisible ? findsWidgets : findsNothing,
+    );
     if (q.answerKey is! OrderingAnswerKey) {
       expect(
         jugeeJuste,
