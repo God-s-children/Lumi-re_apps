@@ -1,6 +1,25 @@
 # Passation entre développeurs
 
 
+## 14 décembre 2026 — Djo145 (Dev B) : corpus embarqué compressé (CORP-09)
+
+**Pourquoi** : le corpus 0.1.2 (Marc relu) fait 26 206 208 octets, à 8 Kio de la limite de 25 Mio par fichier de Cloudflare Pages. Le prochain livre annoté ne passait plus.
+
+**Fait (branche `corpus-compresse`)**
+- L'asset est `apps/mobile/assets/corpus/corpus.sqlite.gz` : **6 194 323 octets** pour une base de 26 177 536 (corpus 0.1.1, inchangé). Le manifeste décrit toujours la base **décompressée** : l'empreinte SHA-256 est vérifiée après décompression.
+- Android : `installCorpus` décompresse (`dart:io`) avant de vérifier et d'installer `corpus-<version>.sqlite`, une fois par version comme avant.
+- Web : `_verifiedCorpus` décompresse avec `DecompressionStream` (natif au navigateur). Si le serveur envoie le fichier avec `Content-Encoding: gzip`, le navigateur l'a déjà décompressé : on le reconnaît à sa signature (`isGzip`), rien n'est décompressé deux fois. Une archive abîmée est traitée comme un corpus altéré : redemandée une fois, puis refusée.
+- `corpus_tools` : `build` écrit aussi `build/corpus.sqlite.gz`, et **la limite de 25 Mio porte sur ce fichier** (`tailleMaxCorpus`, CORP-09 mis à jour dans la feuille de route). `tool/embarquer_corpus.dart` et `tool/build_mini_corpus.dart` écrivent le `.gz` et suppriment l'ancien `.sqlite`. La compression est la même sur toutes les machines (pas de date, système « inconnu » dans l'en-tête) : le fichier embarqué ne change pas selon qui le construit.
+
+**Vérifié en local**
+- `apps/mobile` : `flutter test` complet, 199 réussis (3 nouveaux : gzip installé, archive tronquée refusée, signature) ; `flutter analyze` propre. `corpus_tools` : analyse propre.
+- Chrome (WebAssembly, COOP et COEP, profil neuf) : le `.gz` est téléchargé et décompressé, une série de Marc va jusqu'au bilan.
+- Émulateur Android (installation neuve) : scénario J1 et `integration_test/mise_a_jour_corpus_test.dart` réussis. `corpus_tools` : 266 réussis, 1 ignoré.
+
+**Pour Elie224** : relire le choix de CORP-09 (limite sur le fichier compressé). Avec la compression, embarquer le corpus 0.1.2 ne coûte plus que 6 Mo au dépôt.
+
+---
+
 ## 12 décembre 2026 — Djo145 (Dev B) : LUM-034 et LUM-036, première relecture de Marc
 
 **Fait (branches `lum-034-locuteurs-marc` puis `lum-036-pericopes-marc`, parties de `perf-journal-vivant`)**
