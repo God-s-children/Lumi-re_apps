@@ -280,10 +280,13 @@ void main() {
   vec3 nocturne = vec3(0.0);
   if (nuit > 0.001) {
     float luma = dot(couleur, vec3(0.2126, 0.7152, 0.0722));
-    // Dans le feuillage de l'arbre, le ciel est ce qui reste clair entre
-    // les feuilles : la silhouette suit leurs vrais contours.
-    float arbre = step(uv.x, 0.45) * step(uv.y, 0.36) * (1.0 - ciel);
-    float cielEntreFeuilles = max(ciel, arbre * smoothstep(0.6, 0.78, luma));
+    // Près du feuillage de l'arbre, la profondeur adoucie arrondirait la
+    // silhouette : là, le ciel est ce qui reste clair entre les feuilles,
+    // et la silhouette suit leurs vrais contours.
+    float arbre = (1.0 - smoothstep(0.42, 0.47, uv.x)) * (1.0 - smoothstep(0.3, 0.36, uv.y));
+    float cielLoin = 1.0 - smoothstep(0.003, 0.02, h);
+    float cielClair = (1.0 - smoothstep(0.05, 0.25, h)) * smoothstep(0.6, 0.78, luma);
+    float cielEntreFeuilles = mix(ciel, max(cielLoin, cielClair), arbre);
     // Le disque du soleil disparaît derrière la colline.
     if (distanceSoleil < 0.08) {
       vec3 autour = vec3(0.0);
