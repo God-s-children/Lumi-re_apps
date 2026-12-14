@@ -140,7 +140,7 @@ class VueBilan extends StatelessWidget {
             onPressed: onBack,
             autofocus: true,
             style: const ButtonStyle(
-              minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+              minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
             ),
             child: Text(l10n.serieRetourLivre),
           ),

@@ -45,7 +45,7 @@ class EcranProvisoire extends StatelessWidget {
             for (final lien in liens)
               Padding(
                 padding: const EdgeInsets.only(bottom: 8),
-                child: FilledButton.tonal(
+                child: OutlinedButton(
                   onPressed: lien.action,
                   child: Text(lien.libelle),
                 ),

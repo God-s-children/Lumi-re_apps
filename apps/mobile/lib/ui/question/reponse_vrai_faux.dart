@@ -58,7 +58,7 @@ class ReponseVraiFaux extends StatelessWidget {
         );
       }
       return Expanded(
-        child: FilledButton.tonal(
+        child: OutlinedButton(
           onPressed: onAnswer == null ? null : () => onAnswer!(valeur),
           style: const ButtonStyle(
             minimumSize: WidgetStatePropertyAll(Size.fromHeight(72)),

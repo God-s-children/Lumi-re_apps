@@ -1,6 +1,7 @@
 import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/theme.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../widgets/largeur_lisible.dart';
 import 'carte_retour.dart';
@@ -172,7 +173,6 @@ class _VueQuestionState extends State<VueQuestion> {
     final l10n = AppLocalizations.of(context);
     final q = widget.question;
     final theme = Theme.of(context);
-    final gris = theme.colorScheme.onSurface.withValues(alpha: 0.6);
 
     // Une colonne entière plutôt qu'une liste paresseuse : le retour existe
     // dès la réponse, même hors de l'écran, et peut y être amené.
@@ -191,7 +191,7 @@ class _VueQuestionState extends State<VueQuestion> {
             const SizedBox(height: 16),
             Text(q.prompt, style: theme.textTheme.titleMedium),
             const SizedBox(height: 12),
-            ..._passage(gris),
+            ..._passage(),
             const SizedBox(height: 16),
             _modeDeReponse(),
             const SizedBox(height: 16),
@@ -199,7 +199,7 @@ class _VueQuestionState extends State<VueQuestion> {
               FilledButton(
                 onPressed: _reponse == null ? null : _valider,
                 style: const ButtonStyle(
-                  minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+                  minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
                 ),
                 child: Text(l10n.questionValider),
               ),
@@ -214,8 +214,9 @@ class _VueQuestionState extends State<VueQuestion> {
   }
 
   /// Le passage et son contexte, dans l'ordre du texte.
-  List<Widget> _passage(Color gris) {
+  List<Widget> _passage() {
     final q = widget.question;
+    final lecture = StylesLecture.of(context);
     final ids = {...q.contextVerseIds, ?q.passageVerseId}.toList()
       ..sort((a, b) {
         final va = widget.verses[a];
@@ -227,13 +228,10 @@ class _VueQuestionState extends State<VueQuestion> {
     return [
       for (final id in ids)
         Padding(
-          padding: const EdgeInsets.only(bottom: 8),
+          padding: const EdgeInsets.only(bottom: 10),
           child: id == q.passageVerseId
               ? _versetAvecTrous()
-              : Text(
-                  widget.verses[id]?.text ?? '',
-                  style: TextStyle(color: gris),
-                ),
+              : Text(widget.verses[id]?.text ?? '', style: lecture.contexte),
         ),
     ];
   }
@@ -241,16 +239,20 @@ class _VueQuestionState extends State<VueQuestion> {
   Widget _versetAvecTrous() {
     final q = widget.question;
     final plusieurs = q.blankCount > 1;
+    final trou = TextStyle(
+      fontWeight: FontWeight.w600,
+      color: Palette.of(context).lampeTexte,
+    );
     return Text.rich(
       TextSpan(
-        style: Theme.of(context).textTheme.bodyLarge,
+        style: StylesLecture.of(context).verset,
         children: [
           for (final s in q.passage)
             switch (s) {
               TextSegment(:final text) => TextSpan(text: text),
               BlankSegment(:final blankIndex) => TextSpan(
                 text: plusieurs ? ' ____ (${blankIndex + 1}) ' : ' ____ ',
-                style: const TextStyle(fontWeight: FontWeight.bold),
+                style: trou,
               ),
             },
         ],
@@ -314,7 +316,7 @@ class _VueQuestionState extends State<VueQuestion> {
         onPressed: widget.onNext,
         autofocus: true,
         style: const ButtonStyle(
-          minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+          minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
         ),
         child: Text(
           widget.isLast ? l10n.questionVoirBilan : l10n.questionSuivante,

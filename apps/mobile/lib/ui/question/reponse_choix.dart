@@ -1,6 +1,7 @@
 import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/theme.dart';
 import '../../l10n/gen/app_localizations.dart';
 import 'case_corrigee.dart';
 
@@ -85,7 +86,9 @@ class _Contenu extends StatelessWidget {
     children: [
       Text('$lettre.', style: const TextStyle(fontWeight: FontWeight.bold)),
       const SizedBox(width: 12),
-      Expanded(child: Text(texte)),
+      Expanded(
+        child: Text(texte, style: const TextStyle(fontWeight: FontWeight.w400)),
+      ),
     ],
   );
 }
@@ -106,22 +109,27 @@ class _Bouton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final contenu = _Contenu(lettre: lettre, texte: texte);
-    const style = ButtonStyle(
-      minimumSize: WidgetStatePropertyAll(Size.fromHeight(56)),
+    final p = Palette.of(context);
+    // La réponse choisie s'éclaire : un voile de lumière et un contour
+    // plus marqué, avant la correction.
+    final style = ButtonStyle(
+      minimumSize: const WidgetStatePropertyAll(Size.fromHeight(56)),
       alignment: Alignment.centerLeft,
-      padding: WidgetStatePropertyAll(
+      padding: const WidgetStatePropertyAll(
         EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      ),
+      backgroundColor: WidgetStatePropertyAll(
+        choisi ? p.lampeVoile : Colors.transparent,
+      ),
+      side: WidgetStatePropertyAll(
+        choisi
+            ? BorderSide(color: p.lampeTexte, width: 2)
+            : BorderSide(color: p.contour),
       ),
     );
     return Semantics(
       selected: choisi,
-      child: choisi
-          ? FilledButton.tonal(
-              onPressed: onPressed,
-              style: style,
-              child: contenu,
-            )
-          : OutlinedButton(onPressed: onPressed, style: style, child: contenu),
+      child: OutlinedButton(onPressed: onPressed, style: style, child: contenu),
     );
   }
 }

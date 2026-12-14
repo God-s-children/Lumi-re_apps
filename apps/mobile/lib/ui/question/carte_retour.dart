@@ -100,7 +100,14 @@ class CarteRetour extends StatelessWidget {
                           text: '${reference(v)}  ',
                           style: const TextStyle(fontWeight: FontWeight.bold),
                         ),
-                        TextSpan(text: v.text),
+                        TextSpan(
+                          text: v.text,
+                          style: const TextStyle(
+                            fontFamily: policeLecture,
+                            fontSize: 17,
+                            height: 1.5,
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -109,7 +116,8 @@ class CarteRetour extends StatelessWidget {
               const SizedBox(height: 8),
               Text(
                 message,
-                style: theme.textTheme.bodyMedium?.copyWith(
+                style: theme.textTheme.bodyLarge?.copyWith(
+                  fontFamily: policeLecture,
                   fontStyle: FontStyle.italic,
                 ),
               ),

@@ -34,7 +34,7 @@ class AccesRevision extends ConsumerWidget {
                 l10n.accueilRevision(r.livre.shortName, r.versetsDus),
               ),
               style: const ButtonStyle(
-                minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+                minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
               ),
             ),
           ),

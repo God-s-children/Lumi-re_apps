@@ -51,12 +51,12 @@ class VueLivre extends StatelessWidget {
           const SizedBox(height: 16),
           // La révision n'est proposée qu'à partir de 5 versets dus (PROG-09).
           if (etat.revisionProposee) ...[
-            FilledButton.tonalIcon(
+            OutlinedButton.icon(
               onPressed: onRevision,
               icon: const Icon(Icons.history),
               label: Text(l10n.livreRevisionDue(etat.versetsDus)),
               style: const ButtonStyle(
-                minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+                minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
               ),
             ),
             const SizedBox(height: 16),
@@ -105,7 +105,7 @@ class _CarteNiveau extends StatelessWidget {
         : n.peutCommencer
         ? l10n.livreNouvelleSerie
         : null;
-    final attenue = theme.colorScheme.onSurface.withValues(alpha: 0.6);
+    final attenue = theme.colorScheme.onSurfaceVariant;
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
       child: Padding(
@@ -172,7 +172,7 @@ class _CarteNiveau extends StatelessWidget {
                 child: FilledButton(
                   onPressed: onSerie,
                   style: const ButtonStyle(
-                    minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+                    minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
                   ),
                   child: Text(action),
                 ),

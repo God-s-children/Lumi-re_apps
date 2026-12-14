@@ -80,7 +80,8 @@ class CaseCorrigee extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
         decoration: ShapeDecoration(
           color: fond,
-          shape: StadiumBorder(
+          shape: RoundedRectangleBorder(
+            borderRadius: const BorderRadius.all(Radius.circular(rayonPierre)),
             side: BorderSide(color: bord, width: epaisseur),
           ),
         ),

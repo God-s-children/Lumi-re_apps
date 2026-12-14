@@ -82,6 +82,28 @@ flutter:
   # remplace dans LUM-094.
   assets:
     - assets/corpus/
+    # Les licences des polices (SIL OFL 1.1), affichées avec les autres.
+    - assets/fonts/OFL-Literata.txt
+    - assets/fonts/OFL-LumiereSans.txt
+
+  # Les polices de l'identité (LUM-106), réduites aux caractères latins :
+  # Lumiere Sans (Andika de SIL, renommée comme sa licence le demande) pour
+  # l'interface, Literata pour les versets.
+  fonts:
+    - family: LumiereSans
+      fonts:
+        - asset: assets/fonts/LumiereSans-Regular.ttf
+        - asset: assets/fonts/LumiereSans-Bold.ttf
+          weight: 700
+    - family: Literata
+      fonts:
+        - asset: assets/fonts/Literata-Regular.ttf
+        - asset: assets/fonts/Literata-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Literata-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Literata-SemiBold.ttf
+          weight: 600
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
