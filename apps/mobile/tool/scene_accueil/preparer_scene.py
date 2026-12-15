@@ -11,10 +11,12 @@
 Écrit dans le dossier de sortie :
 
 - `scene.jpg` : l'image, adoucie (un peu moins saturée, hautes lumières
-  moins dures), le texte des pages réduit à des traits gris (l'image
-  d'origine y imite des lettres), en 1536 x 1024. On garde la taille d'origine : sur un
-  ordinateur, l'image couvre tout l'écran, et la page de droite doit rester
-  nette quand la caméra s'en approche.
+  moins dures), en 1536 x 1024. Sur les pages, l'image d'origine imite des
+  lettres : à leur place, le vrai texte du Psaume 119 (Segond 1910), lu
+  dans le corpus de l'application (`assets/corpus/corpus.sqlite.gz`) et
+  imprimé avec Literata (`assets/fonts`). On garde la taille d'origine :
+  sur un ordinateur, l'image couvre tout l'écran, et la page de droite
+  doit rester nette quand la caméra s'en approche.
 - `donnees.png` : 768 x 512, opaque (pas de canal alpha, que le décodeur
   prémultiplierait) :
     - R : la profondeur finale, 0 pour le ciel, 1 pour la pierre au premier
@@ -24,14 +26,23 @@
     - B : la force du vent (feuilles de l'arbre, herbe, buissons).
   Le ciel se déduit de R (il est seul à valoir presque 0).
 
-Dépend de numpy et Pillow seulement. Les tracés à la main (ligne des
-collines, ruisseau, pages) sont en pixels de l'image d'origine.
+Dépend de numpy et Pillow seulement (et de gzip et sqlite3, de la
+bibliothèque standard, pour lire le corpus). Les tracés à la main (ligne
+des collines, ruisseau, pages, lignes de texte) sont en pixels de l'image
+d'origine.
 """
 
+import gzip
+import sqlite3
 import sys
+from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+ASSETS = Path(__file__).resolve().parents[2] / 'assets'
+CORPUS = ASSETS / 'corpus' / 'corpus.sqlite.gz'
+POLICES = ASSETS / 'fonts'
 
 LARGEUR, HAUTEUR = 1536, 1024
 LARGEUR_DONNEES, HAUTEUR_DONNEES = 768, 512
@@ -63,13 +74,43 @@ PAGES = [
     (620, 775), (560, 790), (450, 795), (330, 800), (240, 812), (196, 700),
     (188, 540),
 ]
-# Les blocs de texte imprimés sur les deux pages (titre courant et
-# « Psaumes » compris). L'image d'origine y montre de fausses lettres, que
-# l'approche de la caméra agrandirait : elles deviennent des traits gris
-# (voir `abstraire_texte`).
-TEXTE_GAUCHE = [(284, 479), (528, 479), (536, 490), (650, 702), (370, 748)]
-TEXTE_DROITE = [(565, 500), (636, 478), (765, 478), (835, 508), (1002, 700),
-                (690, 738)]
+
+# Le texte imprimé sur les pages : le Psaume 119 de la Segond 1910, lu dans
+# le corpus de l'application au moment où le script tourne (voir
+# `imprimer_psaume`). Le verset 105, celui de l'accueil, tombe sur la page
+# de droite, là où plonge la caméra.
+LIVRE, CHAPITRE = 'Ps', 119
+PREMIER_VERSET, DERNIER_VERSET = 61, 112
+
+# Les deux pages : le milieu (à mi-hauteur des minuscules) de la première
+# et de la dernière ligne de texte, de gauche à droite, suivi pas à pas sur
+# les lignes de la photo (elles montent depuis la reliure, s'arrondissent,
+# puis redescendent vers la tranche). Leurs bouts donnent les bords des
+# colonnes, droits. Voir `Page`.
+PAGE_GAUCHE = dict(
+    haut=[(294, 507), (335, 501.5), (373, 495.8), (412, 490.5), (440, 488),
+          (462, 487), (488, 489), (503, 492)],
+    bas=[(368, 722), (394, 717.5), (421, 712.6), (447, 707.2), (473, 701.6),
+         (500, 695.7), (526, 689.8), (556, 686.4), (577, 683.6),
+         (598, 681.8), (618, 681.9), (639, 684.3), (662, 690)],
+)
+PAGE_DROITE = dict(
+    haut=[(608, 527), (629, 520.3), (647, 516.2), (664, 514.1), (681, 513.8),
+          (699, 514.8), (716, 516.7), (740, 521.7), (775, 527.5),
+          (811, 532.9), (846, 540.6)],
+    bas=[(702, 702), (723, 687), (745, 677.5), (768, 672.5), (791, 671),
+         (813, 671.5), (836, 674), (850, 676), (891, 682.5), (931, 687.5),
+         (975, 690.5)],
+)
+# Là où la photo imitait des lettres (titre et grands chiffres compris) :
+# le papier y est refait avant d'imprimer le psaume.
+ENCRE_GAUCHE = [(282, 492), (330, 484), (390, 478), (440, 476), (500, 479),
+                (522, 492), (600, 610), (668, 694), (600, 702), (470, 724),
+                (372, 748), (345, 700), (315, 600)]
+ENCRE_DROITE = [(578, 525), (600, 505), (640, 479), (700, 477), (765, 481),
+                (800, 492), (845, 515), (905, 575), (985, 668), (990, 700),
+                (940, 702), (840, 692), (760, 694), (712, 714), (688, 712),
+                (660, 660), (630, 610), (603, 575)]
 # Le signet rouge, qui n'est pas du papier.
 SIGNET = [(690, 735), (720, 740), (760, 800), (830, 935), (800, 930),
           (770, 900), (700, 790)]
@@ -128,42 +169,313 @@ def lisse(x):
     return x * x * (3 - 2 * x)
 
 
-def abstraire_texte(rgb):
-    """Sur les pages, le texte de l'image n'est qu'une imitation : de
-    fausses lettres, qu'aucune Bible ne contient. L'application ne montre
-    que le vrai texte de la Segond 1910 ; ici, chaque ligne devient un trait
-    gris, comme un texte vu de trop loin pour être lu.
+def lire_psaume(corpus):
+    """Le nom du livre et les versets (numéro, texte) du passage, tels que
+    le corpus de l'application les donne (la Segond 1910)."""
+    with gzip.open(corpus) as f:
+        octets = f.read()
+    base = sqlite3.connect(':memory:')
+    base.deserialize(octets)
+    (nom,) = base.execute(
+        'SELECT nom_court FROM books WHERE id = ?', (LIVRE,)).fetchone()
+    versets = base.execute(
+        'SELECT number, text FROM verses WHERE book_id = ? AND chapter = ?'
+        ' AND number BETWEEN ? AND ? ORDER BY number',
+        (LIVRE, CHAPITRE, PREMIER_VERSET, DERNIER_VERSET),
+    ).fetchall()
+    base.close()
+    assert [n for n, _ in versets] == list(
+        range(PREMIER_VERSET, DERNIER_VERSET + 1))
+    return nom, versets
 
-    - Le papier sous l'encre se retrouve en prenant, autour de chaque
-      pixel, le plus clair (les lettres sont plus foncées que lui), puis en
-      l'adoucissant : l'ombre de la reliure et la lumière du soleil restent.
-    - L'encre, étalée le long des lignes (à l'horizontale, les lignes
-      penchent à peine), puis posée en gris léger sur ce papier.
-    """
-    luma_poids = np.array([0.2126, 0.7152, 0.0722], np.float32)
-    blocs = np.clip(trace(TEXTE_GAUCHE) + trace(TEXTE_DROITE), 0, 1)
-    blocs = lissage(blocs, 2)
+
+# La mise en page, en em (la taille du texte) : deux colonnes par page.
+RANGEES = 38       # lignes par colonne
+INTERLIGNE = 1.2
+COLONNE = 18.0     # la largeur d'une colonne
+ENTRE = 1.4        # entre les deux colonnes, un filet au milieu
+RETRAIT = 1.0      # les lignes qui continuent un verset
+STROPHE = 0.6      # le blanc entre deux strophes de huit versets, en lignes
+EM = 40            # pixels par em, à plat
+
+
+class Polices:
+    def __init__(self):
+        self.texte = ImageFont.truetype(str(POLICES / 'Literata-Medium.ttf'), EM)
+        self.numero = ImageFont.truetype(
+            str(POLICES / 'Literata-SemiBold.ttf'), round(EM * 0.72))
+        self.titre = ImageFont.truetype(
+            str(POLICES / 'Literata-SemiBold.ttf'), round(EM * 1.3))
+
+    def largeur(self, texte, police=None):
+        return (police or self.texte).getlength(texte) / EM
+
+
+def composer(versets, polices):
+    """Range les versets dans les quatre colonnes des deux pages, comme dans
+    une Bible imprimée : chaque verset commence une ligne, son numéro en
+    petit gras ; les lignes qui le continuent sont en retrait, justifiées
+    sauf la dernière ; un blanc sépare les strophes de huit versets. Les
+    mots sont ceux du corpus, dans l'ordre, sans rien couper ni ajouter.
+
+    Renvoie, par colonne, les morceaux à imprimer (x en em, rang de la
+    ligne, texte, police), et le numéro du dernier verset entamé (la page
+    peut s'arrêter au milieu d'un verset, comme dans un livre)."""
+    espace = polices.largeur(' ')
+    colonnes = [[]]
+    y = 0.0
+    dernier = None
+    for numero, texte in versets:
+        if (numero - 1) % 8 == 0 and y > 0:
+            y += STROPHE
+        lignes, courante = [], []
+        retrait = polices.largeur(str(numero), polices.numero) + 0.3
+        for mot in texte.split(' '):
+            essai = ' '.join(courante + [mot])
+            if courante and polices.largeur(essai) > COLONNE - retrait:
+                lignes.append((retrait, courante))
+                courante, retrait = [], RETRAIT
+            courante.append(mot)
+        lignes.append((retrait, courante))
+        for i, (retrait, mots) in enumerate(lignes):
+            if y > RANGEES - 1 + 1e-6:
+                if len(colonnes) == 4:
+                    return colonnes, dernier
+                colonnes.append([])
+                y = 0.0
+            if i == 0:
+                colonnes[-1].append((0.0, y, str(numero), polices.numero))
+            dernier = numero
+            largeurs = [polices.largeur(m) for m in mots]
+            jeu = espace
+            if i < len(lignes) - 1 and len(mots) > 1:
+                jeu = (COLONNE - retrait - sum(largeurs)) / (len(mots) - 1)
+                if jeu > 3 * espace:
+                    jeu = espace
+            x = retrait
+            for mot, l in zip(mots, largeurs):
+                colonnes[-1].append((x, y, mot, polices.texte))
+                x += l + jeu
+            y += 1
+    return colonnes, dernier
+
+
+def imprimer_page(colonnes, titre, polices):
+    """L'encre d'une page à plat (0 le papier, 1 l'encre), et où tombe le
+    bloc de texte : (x, y) du milieu de la première ligne à gauche, largeur
+    et hauteur jusqu'au milieu de la dernière ligne, en pixels."""
+    largeur = 2 * COLONNE + ENTRE
+    hauteur = (RANGEES - 1) * INTERLIGNE
+    marge, dessus, dessous = 1.0, 3.2 * INTERLIGNE, 1.2 * INTERLIGNE
+    image = Image.new('L', (round((largeur + 2 * marge) * EM),
+                            round((hauteur + dessus + dessous) * EM)), 0)
+    dessin = ImageDraw.Draw(image)
+    ox, oy = marge * EM, dessus * EM
+
+    def ligne(y):
+        return oy + y * INTERLIGNE * EM
+
+    # Le milieu de la ligne est à mi-hauteur des minuscules.
+    sous_milieu = 0.255 * EM
+    for c, morceaux in enumerate(colonnes):
+        x0 = c * (COLONNE + ENTRE)
+        for x, y, texte, police in morceaux:
+            dessin.text((ox + (x0 + x) * EM, ligne(y) + sous_milieu), texte,
+                        font=police, fill=255, anchor='ls')
+    # Le filet entre les colonnes, le titre courant et son filet.
+    filet = 0.05 * EM
+    milieu = ox + (COLONNE + ENTRE / 2) * EM
+    dessin.rectangle((milieu - filet / 2, ligne(-0.8), milieu + filet / 2,
+                      ligne(RANGEES - 0.6)), fill=255)
+    dessin.rectangle((ox, ligne(-1.15) - filet / 2, ox + largeur * EM,
+                      ligne(-1.15) + filet / 2), fill=255)
+    approche = 0.18
+    total = sum(polices.largeur(c, polices.titre) for c in titre)
+    total += approche * (len(titre) - 1)
+    x = ox + (largeur - total) / 2 * EM
+    for c in titre:
+        dessin.text((x, ligne(-2.0) + sous_milieu), c, font=polices.titre,
+                    fill=255, anchor='ls')
+        x += (polices.largeur(c, polices.titre) + approche) * EM
+    encre = np.asarray(image, dtype=np.float32) / 255
+    return encre, (ox, oy, largeur * EM, hauteur * EM)
+
+
+def homographie(coins):
+    """La perspective qui envoie le carré unité sur les quatre coins (haut
+    gauche, haut droit, bas droit, bas gauche)."""
+    a, b = [], []
+    for (u, v), (x, y) in zip([(0, 0), (1, 0), (1, 1), (0, 1)], coins):
+        a += [[u, v, 1, 0, 0, 0, -u * x, -v * x], [0, 0, 0, u, v, 1, -u * y, -v * y]]
+        b += [x, y]
+    return np.append(np.linalg.solve(np.array(a, float), np.array(b, float)),
+                     1).reshape(3, 3)
+
+
+def projeter(h, u, v):
+    w = h[2, 0] * u + h[2, 1] * v + h[2, 2]
+    return np.stack([(h[0, 0] * u + h[0, 1] * v + h[0, 2]) / w,
+                     (h[1, 0] * u + h[1, 1] * v + h[1, 2]) / w], -1)
+
+
+def couper(base, vers, ligne):
+    """Pour chaque demi-droite base + t vers, le t où elle croise la ligne
+    brisée (prolongée à ses deux bouts), le plus proche de 0."""
+    ligne = np.asarray(ligne, dtype=float)
+    ligne = np.vstack([ligne[0] - 2 * (ligne[1] - ligne[0]), ligne,
+                       ligne[-1] + 2 * (ligne[-1] - ligne[-2])])
+    t = np.full(len(base), np.nan)
+    for a, b in zip(ligne[:-1], ligne[1:]):
+        e = b - a
+        det = vers[:, 1] * e[0] - vers[:, 0] * e[1]
+        r = a - base
+        with np.errstate(divide='ignore', invalid='ignore'):
+            ti = (r[:, 1] * e[0] - r[:, 0] * e[1]) / det
+            si = (vers[:, 0] * r[:, 1] - vers[:, 1] * r[:, 0]) / det
+        ok = (si >= 0) & (si <= 1) & (np.abs(det) > 1e-12)
+        t = np.where(ok & (np.isnan(t) | (np.abs(ti) < np.abs(t))), ti, t)
+    assert not np.isnan(t).any()
+    return t
+
+
+class Page:
+    """Le bloc de texte d'une page de la photo : (u, v) dans le carré unité
+    (u de gauche à droite, v du milieu de la première ligne au milieu de la
+    dernière) -> pixel de l'image.
+
+    Une perspective (homographie) sur les quatre coins donne la fuite : les
+    lignes du haut, plus loin, sont plus serrées. Par-dessus, un carreau de
+    Coons ajoute la courbure : l'écart entre la première (la dernière)
+    ligne tracée sur la photo et sa version droite se répartit d'une ligne
+    à l'autre, en douceur. Les bords des colonnes restent droits, comme des
+    droites parallèles à la reliure."""
+
+    def __init__(self, haut, bas, n=257):
+        coins = [haut[0], haut[-1], bas[-1], bas[0]]
+        self.h = homographie(coins)
+        self.s = np.linspace(0, 1, n)
+        zero, un = np.zeros(n), np.ones(n)
+        self.ecart_haut = self._ecart(self.s, zero, un, haut)
+        self.ecart_bas = self._ecart(self.s, un, zero, bas)
+
+    def _ecart(self, u, v, autre_v, ligne):
+        """Pour chaque u, de combien la ligne tracée s'écarte de la ligne
+        droite, mesuré le long de la verticale de la page en u."""
+        base = projeter(self.h, u, v)
+        vers = projeter(self.h, u, autre_v) - base
+        vers /= np.linalg.norm(vers, axis=1, keepdims=True)
+        return vers * couper(base, vers, ligne)[:, None]
+
+    def _le_long(self, ecart, u):
+        return np.stack([np.interp(u, self.s, ecart[:, 0]),
+                         np.interp(u, self.s, ecart[:, 1])], -1)
+
+    def point(self, u, v):
+        return (projeter(self.h, u, v)
+                + (1 - v)[..., None] * self._le_long(self.ecart_haut, u)
+                + v[..., None] * self._le_long(self.ecart_bas, u))
+
+    def inverse(self, xy):
+        """Les (u, v) des pixels xy (n, 2), par la méthode de Newton, en
+        partant de la seule perspective."""
+        uv = projeter(np.linalg.inv(self.h), xy[:, 0], xy[:, 1])
+        e = 1e-4
+        for _ in range(10):
+            u, v = uv[:, 0], uv[:, 1]
+            f = self.point(u, v) - xy
+            du = (self.point(u + e, v) - self.point(u - e, v)) / (2 * e)
+            dv = (self.point(u, v + e) - self.point(u, v - e)) / (2 * e)
+            det = du[:, 0] * dv[:, 1] - du[:, 1] * dv[:, 0]
+            pas = np.stack([f[:, 0] * dv[:, 1] - f[:, 1] * dv[:, 0],
+                            du[:, 0] * f[:, 1] - du[:, 1] * f[:, 0]], -1)
+            uv = np.clip(uv - pas / det[:, None], -1, 2)
+        return uv
+
+
+def poser(encre, bloc, page, finesse=4):
+    """L'encre à plat posée sur la page de la photo : pour chaque pixel, la
+    part couverte d'encre, moyenne de finesse x finesse échantillons (un
+    anticrénelage) lus dans l'image à plat."""
+    ox, oy, largeur, hauteur = bloc
+    h, w = encre.shape
+    # La boîte de l'image à plat, une fois posée.
+    t = np.linspace(0, 1, 64)
+    u0, u1 = -ox / largeur, (w - ox) / largeur
+    v0, v1 = -oy / hauteur, (h - oy) / hauteur
+    bord = np.concatenate([
+        page.point(u0 + (u1 - u0) * t, np.full_like(t, v0)),
+        page.point(u0 + (u1 - u0) * t, np.full_like(t, v1)),
+        page.point(np.full_like(t, u0), v0 + (v1 - v0) * t),
+        page.point(np.full_like(t, u1), v0 + (v1 - v0) * t),
+    ])
+    x0, y0 = np.floor(bord.min(0)).astype(int) - 2
+    x1, y1 = np.ceil(bord.max(0)).astype(int) + 2
+    x0, y0 = max(x0, 0), max(y0, 0)
+    x1, y1 = min(x1, LARGEUR), min(y1, HAUTEUR)
+    sous = (np.arange(finesse) + 0.5) / finesse
+    xs = (np.arange(x0, x1)[:, None] + sous[None, :]).ravel()
+    ys = (np.arange(y0, y1)[:, None] + sous[None, :]).ravel()
+    gx, gy = np.meshgrid(xs, ys)
+    uv = page.inverse(np.stack([gx.ravel(), gy.ravel()], -1))
+    # Dans l'image à plat (centres des pixels en + 0,5), bilinéaire.
+    px = ox + uv[:, 0] * largeur - 0.5
+    py = oy + uv[:, 1] * hauteur - 0.5
+    ix, iy = np.floor(px).astype(int), np.floor(py).astype(int)
+    fx, fy = px - ix, py - iy
+    dedans = (ix >= 0) & (iy >= 0) & (ix < w - 1) & (iy < h - 1)
+    ix, iy = np.clip(ix, 0, w - 2), np.clip(iy, 0, h - 2)
+    valeur = ((encre[iy, ix] * (1 - fx) + encre[iy, ix + 1] * fx) * (1 - fy)
+              + (encre[iy + 1, ix] * (1 - fx) + encre[iy + 1, ix + 1] * fx) * fy)
+    valeur = np.where(dedans, valeur, 0)
+    valeur = valeur.reshape(y1 - y0, finesse, x1 - x0, finesse).mean((1, 3))
+    couverture = np.zeros((HAUTEUR, LARGEUR), dtype=np.float32)
+    couverture[y0:y1, x0:x1] = valeur
+    return couverture
+
+
+def imprimer_psaume(rgb, corpus):
+    """Les pages de la photo imitaient des lettres, qu'aucune Bible ne
+    contient. On y imprime le vrai texte : le Psaume 119 de la Segond 1910,
+    lu dans le corpus de l'application.
+
+    - Le papier sous les fausses lettres se retrouve par une fermeture (le
+      plus clair autour de chaque pixel, puis le plus sombre : les traits
+      fins disparaissent, l'ombre de la reliure et la lumière restent).
+    - Le texte est composé et imprimé à plat, en grand (deux colonnes de
+      Literata, numéros des versets en petit gras, titre courant), puis
+      posé sur chaque page en suivant sa forme (voir `Page`), avec un
+      anticrénelage.
+    - L'encre, brun très sombre, se multiplie au papier : le dégradé du
+      soleil, l'ombre de la reliure et l'éclat doré restent dessous ; un
+      peu moins noire là où la lumière éblouit, et à peine floue, comme
+      sur la photo."""
+    nom, versets = lire_psaume(corpus)
+    polices = Polices()
+    colonnes, dernier = composer(versets, polices)
+    assert dernier == DERNIER_VERSET and len(colonnes) == 4, dernier
+    titre = f'{nom.upper()} {CHAPITRE}'
+
     image = Image.fromarray((rgb * 255 + 0.5).astype(np.uint8))
-    papier = image.filter(ImageFilter.MaxFilter(9))
-    papier = papier.filter(ImageFilter.GaussianBlur(5))
+    papier = image.filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.MinFilter(7))
+    papier = papier.filter(ImageFilter.GaussianBlur(3))
     papier = np.asarray(papier, dtype=np.float32) / 255
-    luma_papier = papier @ luma_poids
-    encre = (luma_papier - rgb @ luma_poids) / np.maximum(luma_papier, 1e-3)
-    encre = np.clip(encre, 0, 1)
-    # Les lettres effacées (avec leur bord adouci) ; ailleurs, l'image
-    # reste telle quelle, sans halo sur les bords des pages.
-    tache = Image.fromarray((encre * 255).astype(np.uint8))
-    tache = np.asarray(tache.filter(ImageFilter.MaxFilter(3)), np.float32)
-    tache = lisse(np.clip((tache / 255 - 0.04) / 0.11, 0, 1))
-    propre = rgb + (papier - rgb) * tache[..., None]
-    # Les traits : l'encre étalée sur 15 pixels le long de la ligne.
-    n = 7
-    cumul = np.cumsum(np.pad(encre, ((0, 0), (n + 1, n)), mode='edge'), axis=1)
-    etalee = (cumul[:, 2 * n + 1:] - cumul[:, :-2 * n - 1]) / (2 * n + 1)
-    etalee = lissage(etalee, 0.6)
-    traits = lisse(np.clip((etalee * 1.6 - 0.10) / 0.30, 0, 1))
-    gris = propre * (1 - 0.3 * traits[..., None])
-    return rgb + (gris - rgb) * blocs[..., None]
+    zone = lissage(np.clip(trace(ENCRE_GAUCHE) + trace(ENCRE_DROITE), 0, 1), 2)
+    # Un grain très fin, comme celui du papier autour.
+    grain = lissage(np.random.default_rng(119).normal(size=zone.shape), 0.7)
+    papier = papier * (1 + 0.009 * grain[..., None] / grain.std())
+    propre = rgb + (papier - rgb) * zone[..., None]
+
+    couverture = np.zeros((HAUTEUR, LARGEUR), dtype=np.float32)
+    for page, morceaux in ((PAGE_GAUCHE, colonnes[:2]), (PAGE_DROITE, colonnes[2:])):
+        encre, bloc = imprimer_page(morceaux, titre, polices)
+        couverture = np.maximum(couverture, poser(encre, bloc, Page(**page)))
+    couverture = lissage(couverture, 0.35)
+    luma = propre @ np.array([0.2126, 0.7152, 0.0722], np.float32)
+    eblouie = lisse(np.clip((luma - 0.72) / 0.23, 0, 1))[..., None]
+    eblouie = 1 - np.array([0.55, 0.45, 0.4], np.float32) * eblouie
+    sombre = np.array([0.86, 0.92, 0.93], np.float32)
+    encre = couverture[..., None] * sombre * eblouie
+    return propre * (1 - encre)
 
 
 def adoucir(rgb):
@@ -189,7 +501,7 @@ def main(source, profondeur, sortie):
     image = Image.open(source).convert('RGB')
     assert image.size == (LARGEUR, HAUTEUR), image.size
     rgb = np.asarray(image, dtype=np.float32) / 255
-    douce = adoucir(abstraire_texte(rgb))
+    douce = adoucir(imprimer_psaume(rgb, CORPUS))
     Image.fromarray((douce * 255 + 0.5).astype(np.uint8)).save(
         f'{sortie}/scene.jpg', quality=88, optimize=True, progressive=True,
     )
