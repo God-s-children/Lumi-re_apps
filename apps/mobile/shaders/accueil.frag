@@ -42,7 +42,8 @@ const float FORMAT_IMAGE = 1.5;            // 1536 x 1024
 const vec2 SOLEIL = vec2(0.6854, 0.2604);  // dans l'image
 const vec2 PAGE = vec2(0.50, 0.585);       // le milieu de la page de droite
 const float PROFONDEUR_PAGE = 0.77;
-const int PAS = 24;
+const int PAS = 32;      // pas de la marche pendant le voyage (11 au repos)
+const int AFFINAGE = 6;  // pas de dichotomie : des contours sans marches
 
 float hasard(vec2 p) {
   p = fract(p * vec2(123.34, 456.21));
@@ -190,7 +191,7 @@ void main() {
     if (profondeur(projeter(s, l, camera, avance)) >= l) break;
     manque = l;
   }
-  for (int i = 0; i < 4; i++) {
+  for (int i = 0; i < AFFINAGE; i++) {
     float milieu = 0.5 * (touche + manque);
     if (profondeur(projeter(s, milieu, camera, avance)) >= milieu) {
       touche = milieu;
