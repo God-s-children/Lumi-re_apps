@@ -11,7 +11,7 @@ L'accueil montre une Bible ouverte sur une pierre, au soleil couchant, en relief
 
 | Fichier | Contenu |
 | --- | --- |
-| `scene.jpg` | L'image, adoucie : un peu moins saturée (surtout les oranges les plus vifs du ciel), hautes lumières moins dures. JPEG qualité 88, taille d'origine : sur un ordinateur, elle couvre l'écran, et la page de droite doit rester nette quand la caméra s'en approche. |
+| `scene.jpg` | L'image, adoucie : un peu moins saturée (surtout les oranges les plus vifs du ciel), hautes lumières moins dures. Sur les pages, l'image d'origine imite des lettres (aucun vrai texte biblique) : chaque ligne y devient un trait gris, comme un texte vu de trop loin pour être lu. L'application ne montre que le vrai texte de la Segond 1910. JPEG qualité 88, taille d'origine : sur un ordinateur, elle couvre l'écran, et la page de droite doit rester nette quand la caméra s'en approche. |
 | `donnees.png` | 768 x 512, opaque. **R** : la profondeur finale (0 le ciel, 1 la pierre au premier plan). **G** : 0,5 partout, l'eau du ruisseau vers 0, le papier des pages vers 1. **B** : la force du vent (feuillage de l'arbre, herbe). Le ciel se déduit de R. |
 
 Pas de canal alpha dans `donnees.png` : le décodeur prémultiplierait les autres canaux par lui.

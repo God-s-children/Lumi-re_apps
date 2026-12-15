@@ -11,7 +11,8 @@
 Écrit dans le dossier de sortie :
 
 - `scene.jpg` : l'image, adoucie (un peu moins saturée, hautes lumières
-  moins dures), en 1536 x 1024. On garde la taille d'origine : sur un
+  moins dures), le texte des pages réduit à des traits gris (l'image
+  d'origine y imite des lettres), en 1536 x 1024. On garde la taille d'origine : sur un
   ordinateur, l'image couvre tout l'écran, et la page de droite doit rester
   nette quand la caméra s'en approche.
 - `donnees.png` : 768 x 512, opaque (pas de canal alpha, que le décodeur
@@ -30,7 +31,7 @@ collines, ruisseau, pages) sont en pixels de l'image d'origine.
 import sys
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 LARGEUR, HAUTEUR = 1536, 1024
 LARGEUR_DONNEES, HAUTEUR_DONNEES = 768, 512
@@ -62,6 +63,13 @@ PAGES = [
     (620, 775), (560, 790), (450, 795), (330, 800), (240, 812), (196, 700),
     (188, 540),
 ]
+# Les blocs de texte imprimés sur les deux pages (titre courant et
+# « Psaumes » compris). L'image d'origine y montre de fausses lettres, que
+# l'approche de la caméra agrandirait : elles deviennent des traits gris
+# (voir `abstraire_texte`).
+TEXTE_GAUCHE = [(284, 479), (528, 479), (536, 490), (650, 702), (370, 748)]
+TEXTE_DROITE = [(565, 500), (636, 478), (765, 478), (835, 508), (1002, 700),
+                (690, 738)]
 # Le signet rouge, qui n'est pas du papier.
 SIGNET = [(690, 735), (720, 740), (760, 800), (830, 935), (800, 930),
           (770, 900), (700, 790)]
@@ -115,6 +123,49 @@ def affiner_crete(rgb, crete):
     return np.where(np.arange(LARGEUR) < 250, crete, affinee)
 
 
+def lisse(x):
+    """Le palier doux (smoothstep) de 0 à 1, pour x déjà dans [0, 1]."""
+    return x * x * (3 - 2 * x)
+
+
+def abstraire_texte(rgb):
+    """Sur les pages, le texte de l'image n'est qu'une imitation : de
+    fausses lettres, qu'aucune Bible ne contient. L'application ne montre
+    que le vrai texte de la Segond 1910 ; ici, chaque ligne devient un trait
+    gris, comme un texte vu de trop loin pour être lu.
+
+    - Le papier sous l'encre se retrouve en prenant, autour de chaque
+      pixel, le plus clair (les lettres sont plus foncées que lui), puis en
+      l'adoucissant : l'ombre de la reliure et la lumière du soleil restent.
+    - L'encre, étalée le long des lignes (à l'horizontale, les lignes
+      penchent à peine), puis posée en gris léger sur ce papier.
+    """
+    luma_poids = np.array([0.2126, 0.7152, 0.0722], np.float32)
+    blocs = np.clip(trace(TEXTE_GAUCHE) + trace(TEXTE_DROITE), 0, 1)
+    blocs = lissage(blocs, 2)
+    image = Image.fromarray((rgb * 255 + 0.5).astype(np.uint8))
+    papier = image.filter(ImageFilter.MaxFilter(9))
+    papier = papier.filter(ImageFilter.GaussianBlur(5))
+    papier = np.asarray(papier, dtype=np.float32) / 255
+    luma_papier = papier @ luma_poids
+    encre = (luma_papier - rgb @ luma_poids) / np.maximum(luma_papier, 1e-3)
+    encre = np.clip(encre, 0, 1)
+    # Les lettres effacées (avec leur bord adouci) ; ailleurs, l'image
+    # reste telle quelle, sans halo sur les bords des pages.
+    tache = Image.fromarray((encre * 255).astype(np.uint8))
+    tache = np.asarray(tache.filter(ImageFilter.MaxFilter(3)), np.float32)
+    tache = lisse(np.clip((tache / 255 - 0.04) / 0.11, 0, 1))
+    propre = rgb + (papier - rgb) * tache[..., None]
+    # Les traits : l'encre étalée sur 15 pixels le long de la ligne.
+    n = 7
+    cumul = np.cumsum(np.pad(encre, ((0, 0), (n + 1, n)), mode='edge'), axis=1)
+    etalee = (cumul[:, 2 * n + 1:] - cumul[:, :-2 * n - 1]) / (2 * n + 1)
+    etalee = lissage(etalee, 0.6)
+    traits = lisse(np.clip((etalee * 1.6 - 0.10) / 0.30, 0, 1))
+    gris = propre * (1 - 0.3 * traits[..., None])
+    return rgb + (gris - rgb) * blocs[..., None]
+
+
 def adoucir(rgb):
     """Une heure dorée plus douce : un peu moins de saturation (surtout
     pour les oranges les plus vifs du ciel), et une épaule sur les hautes
@@ -138,7 +189,7 @@ def main(source, profondeur, sortie):
     image = Image.open(source).convert('RGB')
     assert image.size == (LARGEUR, HAUTEUR), image.size
     rgb = np.asarray(image, dtype=np.float32) / 255
-    douce = adoucir(rgb)
+    douce = adoucir(abstraire_texte(rgb))
     Image.fromarray((douce * 255 + 0.5).astype(np.uint8)).save(
         f'{sortie}/scene.jpg', quality=88, optimize=True, progressive=True,
     )
