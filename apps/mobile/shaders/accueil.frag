@@ -50,6 +50,10 @@ const float PROFONDEUR_PAGE = 0.77;
 // (voir projeter) y ajoute la parallaxe d'un vrai déplacement.
 const float PLONGEON = 0.83;
 const float RELIEF = 1.1;
+// Au-delà du pré (l < LOINTAIN : l'arbre en haut à gauche, les collines,
+// le ciel), le relief ne garde qu'une part PENTE_LOINTAIN de l'écart.
+const float LOINTAIN = 0.45;
+const float PENTE_LOINTAIN = 0.2;
 const int PAS = 32;      // pas de la marche pendant le voyage (11 au repos)
 const int AFFINAGE = 6;  // pas de dichotomie : des contours sans marches
 
@@ -102,6 +106,19 @@ float adoucir(float x) {
   return x * x * x * (x * (x * 6.0 - 15.0) + 10.0);
 }
 
+// L'écart du plan l à la page pour le relief : tel quel devant la page et
+// jusqu'au pré, puis PENTE_LOINTAIN fois moins vite au-delà de LOINTAIN
+// (raccordé en douceur sur ± 0,1). Sans cela, le feuillage de l'arbre, en
+// haut à gauche, grandissait bien moins que le ciel derrière lui, et ses
+// bords s'étiraient en traînées pendant le plongeon. Nul à la page,
+// toujours décroissant.
+float distanceRelief(float l) {
+  float x = LOINTAIN - l;
+  float k = clamp(x + 0.1, 0.0, 0.2);
+  float rampe = k * k * 2.5 + max(x - 0.1, 0.0);  // max(x, 0) adouci
+  return PROFONDEUR_PAGE - l - (1.0 - PENTE_LOINTAIN) * rampe;
+}
+
 // Où se trouve, dans l'image, le point du plan de profondeur l vu en s ?
 // La caméra se décale de [camera] (les plans proches bougent plus que le
 // ciel, la page reste en place). Pendant le voyage, elle s'approche de la
@@ -109,8 +126,9 @@ float adoucir(float x) {
 // vue), et un peu plus ce qui est devant elle que ce qui est derrière
 // ([relief]) : assez pour le relief, pas assez pour qu'un pas de la
 // profondeur ou le bord d'un plan se voie.
+// Le lointain recule presque d'un bloc, comme un décor (voir distanceRelief).
 vec2 projeter(vec2 s, float l, vec2 camera, float echelle, float relief) {
-  float ecart = exp(relief * (PROFONDEUR_PAGE - l));
+  float ecart = exp(relief * distanceRelief(l));
   return PAGE + ((s - PAGE) * ecart - camera * (l - PROFONDEUR_PAGE)) * echelle;
 }
 
