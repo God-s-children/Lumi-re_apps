@@ -1,11 +1,11 @@
 # La scène de l'accueil
 
-L'accueil montre une Bible ouverte sur une pierre, au soleil couchant, en relief et vivante (`lib/ui/accueil/scene_accueil.dart`, `shaders/accueil.frag`). Ce dossier prépare ses deux images, rangées dans `assets/images/accueil/`.
+L'accueil montre une Bible ouverte sur une pierre, au soleil couchant, en relief et vivante (`lib/ui/accueil/scene_accueil.dart`, `shaders/accueil.frag`). Ce dossier prépare ses trois images, rangées dans `assets/images/accueil/`.
 
 ## Provenance
 
 - **L'image** (1536 x 1024) a été fournie par le propriétaire du projet (Djo145) le 15 décembre 2026, pour l'accueil de Lumière.
-- **La carte de profondeur** a été calculée une seule fois, hors de l'application, avec **Depth Anything V2 Small** (licence Apache-2.0), sur cette image (en 1036 x 686). L'application ne contient aucun modèle d'apprentissage automatique ni aucun calcul de ce genre : elle lit seulement le fichier `donnees.png` qui en résulte.
+- **La carte de profondeur** a été calculée une seule fois, hors de l'application, avec **Depth Anything V2 Small** (licence Apache-2.0), sur cette image (en 1036 x 686). L'application ne contient aucun modèle d'apprentissage automatique ni aucun calcul de ce genre : elle lit seulement les fichiers `donnees.png` et `relief.png` qui en résultent.
 
 ## Les fichiers
 
@@ -13,8 +13,15 @@ L'accueil montre une Bible ouverte sur une pierre, au soleil couchant, en relief
 | --- | --- |
 | `scene.jpg` | L'image, adoucie : un peu moins saturée (surtout les oranges les plus vifs du ciel), hautes lumières moins dures. Sur les pages, l'image d'origine imite des lettres (aucun vrai texte biblique) : elles sont remplacées par le vrai texte du **Psaume 119:71–120** de la Segond 1910 (voir plus bas). JPEG qualité 88, taille d'origine : sur un ordinateur, elle couvre l'écran, et la page de droite doit rester nette quand la caméra s'en approche. |
 | `donnees.png` | 768 x 512, opaque. **R** : la profondeur finale (0 le ciel, 1 la pierre au premier plan). **G** : 0,5 partout, l'eau du ruisseau vers 0, le papier des pages vers 1. **B** : la force du vent (feuillage de l'arbre, herbe). Le ciel se déduit de R. |
+| `relief.png` | 768 x 512, opaque. La même profondeur finale, sur 16 bits : **R** l'octet fort, **G** l'octet faible, **B** nul. Le shader s'en sert pour la marche dans la profondeur (la parallaxe et le plongeon). |
 
-Pas de canal alpha dans `donnees.png` : le décodeur prémultiplierait les autres canaux par lui.
+Pas de canal alpha dans ces deux images : le décodeur prémultiplierait les autres canaux par lui.
+
+### Pourquoi 16 bits pour la profondeur
+
+Pendant le plongeon (« Lire la Bible »), la caméra s'approche de la page de droite : tout grandit autour d'elle, et ce qui est devant un peu plus que ce qui est derrière (le relief). Sur 8 bits, la profondeur va par paliers de 1/255 ; chacun change un peu cet agrandissement, de quelques pixels une fois la page six fois plus près : les bords des pages et les tranches dorées faisaient des marches d'escalier, et le texte de la page de gauche ondulait. Sur 16 bits, les paliers sont 256 fois plus fins.
+
+Le shader lit les deux octets interpolés (bilinéaire) et les recombine : d = (65280 R + 255 G) / 65535. C'est exact, même entre deux pixels où l'octet faible repasse de 255 à 0 (l'octet fort monte alors d'autant) : l'interpolation est linéaire, la recombinaison aussi.
 
 ### La profondeur
 
@@ -40,7 +47,7 @@ L'étape `imprimer_psaume` :
 
 ## Refaire les images
 
-Avec Python, numpy et Pillow, l'image d'origine et la profondeur du modèle (`.npy`) ; le script lit le corpus et les polices dans `assets/` :
+Avec Python, numpy et Pillow, l'image d'origine et la profondeur du modèle (`.npy`) ; le script lit le corpus et les polices dans `assets/`, et refait les trois images à l'identique :
 
 ```sh
 python -P tool/scene_accueil/preparer_scene.py bible.png profondeur.npy assets/images/accueil

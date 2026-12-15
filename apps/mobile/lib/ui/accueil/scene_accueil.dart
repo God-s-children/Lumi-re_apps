@@ -36,10 +36,12 @@ class SceneAccueil extends ConsumerStatefulWidget {
   final ValueListenable<double>? voyage;
   final Widget? child;
 
-  /// La photo (adoucie) et ses données : profondeur, eau et papier, vent
-  /// (voir `tool/scene_accueil/README.md`).
+  /// La photo (adoucie) et ses données : profondeur, eau et papier, vent,
+  /// et la profondeur sur 16 bits du plongeon (voir
+  /// `tool/scene_accueil/README.md`).
   static const image = 'assets/images/accueil/scene.jpg';
   static const donnees = 'assets/images/accueil/donnees.png';
+  static const relief = 'assets/images/accueil/relief.png';
 
   /// Sur un écran en hauteur, la part de l'écran que prend la photo : le
   /// reste, en bas, est le papier où se posent les boutons.
@@ -49,14 +51,15 @@ class SceneAccueil extends ConsumerStatefulWidget {
   ConsumerState<SceneAccueil> createState() => _SceneAccueilState();
 }
 
-/// Ce que le shader reçoit : le programme et les deux images, chargés une
+/// Ce que le shader reçoit : le programme et les trois images, chargés une
 /// fois pour toute l'application.
 class _Ressources {
-  _Ressources(this.programme, this.image, this.donnees);
+  _Ressources(this.programme, this.image, this.donnees, this.relief);
 
   final ui.FragmentProgram programme;
   final ui.Image image;
   final ui.Image donnees;
+  final ui.Image relief;
 
   static Future<_Ressources>? _chargement;
 
@@ -67,8 +70,9 @@ class _Ressources {
     final images = await Future.wait([
       _decoder(SceneAccueil.image),
       _decoder(SceneAccueil.donnees),
+      _decoder(SceneAccueil.relief),
     ]);
-    return _Ressources(programme, images[0], images[1]);
+    return _Ressources(programme, images[0], images[1], images[2]);
   }();
 
   static Future<ui.Image> _decoder(String chemin) async {
@@ -358,11 +362,10 @@ class _PeintreScene extends CustomPainter {
     f(palette.fond.b);
     shader
       ..setImageSampler(0, ressources.image, filterQuality: FilterQuality.low)
-      ..setImageSampler(
-        1,
-        ressources.donnees,
-        filterQuality: FilterQuality.low,
-      );
+      ..setImageSampler(1, ressources.donnees, filterQuality: FilterQuality.low)
+      // Interpolée (bilinéaire) sans mipmaps : le shader relit la
+      // profondeur sur ses deux octets (voir `profondeur`).
+      ..setImageSampler(2, ressources.relief, filterQuality: FilterQuality.low);
     canvas.drawRect(Offset.zero & size, Paint()..shader = shader);
   }
 

@@ -1,4 +1,4 @@
-"""Prépare les deux images de la scène d'accueil (voir README.md à côté).
+"""Prépare les trois images de la scène d'accueil (voir README.md à côté).
 
     python -P preparer_scene.py <bible.png> <profondeur.npy> <dossier de sortie>
 
@@ -25,6 +25,9 @@
       pages (vers 1), qui ne se touchent pas ;
     - B : la force du vent (feuilles de l'arbre, herbe, buissons).
   Le ciel se déduit de R (il est seul à valoir presque 0).
+- `relief.png` : la même profondeur sur 16 bits, pour le plongeon (voir
+  `relief_16_bits`) ; 768 x 512, opaque, R l'octet fort, G l'octet
+  faible, B nul.
 
 Dépend de numpy et Pillow seulement (et de gzip et sqlite3, de la
 bibliothèque standard, pour lire le corpus). Les tracés à la main (ligne
@@ -576,6 +579,27 @@ def main(source, profondeur, sortie):
     donnees = Image.fromarray((np.clip(donnees, 0, 1) * 255 + 0.5).astype(np.uint8))
     donnees = donnees.resize((LARGEUR_DONNEES, HAUTEUR_DONNEES), Image.LANCZOS)
     donnees.save(f'{sortie}/donnees.png', optimize=True)
+
+    # La même profondeur, en 16 bits : le plongeon s'y fie (voir
+    # `relief_16_bits`).
+    relief_16_bits(profondeur_finale).save(f'{sortie}/relief.png', optimize=True)
+
+
+def relief_16_bits(profondeur):
+    """La profondeur finale sur 16 bits, dans une image opaque de la taille
+    de `donnees.png` : R l'octet fort, G l'octet faible, B nul.
+
+    Sur 8 bits, chaque palier de profondeur décale l'image de plusieurs
+    pixels quand la caméra plonge : les bords des pages font des marches
+    d'escalier et le texte ondule. Le shader relit d = (256 R + G) / 65535
+    sur des valeurs déjà interpolées (bilinéaire) : c'est exact, car
+    l'interpolation est linéaire et le décodage aussi ; quand l'octet
+    faible repasse de 255 à 0, l'octet fort monte d'autant."""
+    p = Image.fromarray(np.clip(profondeur, 0, 1).astype(np.float32), 'F')
+    p = np.asarray(p.resize((LARGEUR_DONNEES, HAUTEUR_DONNEES), Image.LANCZOS))
+    n = np.round(np.clip(p, 0, 1) * 65535).astype(np.uint32)
+    octets = np.stack([n >> 8, n & 255, np.zeros_like(n)], -1).astype(np.uint8)
+    return Image.fromarray(octets, 'RGB')
 
 
 if __name__ == '__main__':

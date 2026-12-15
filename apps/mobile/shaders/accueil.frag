@@ -18,6 +18,9 @@
 //
 // Le fichier donnees.png : R la profondeur (0 le ciel, 1 le premier plan),
 // G l'eau (vers 0) et le papier des pages (vers 1), B la force du vent.
+// Le fichier relief.png : la même profondeur sur 16 bits (R l'octet fort,
+// G l'octet faible), pour la marche dans la profondeur : sur 8 bits, ses
+// paliers se verraient pendant le plongeon.
 #version 460 core
 #include <flutter/runtime_effect.glsl>
 
@@ -35,6 +38,7 @@ uniform vec3 uFond;       // la couleur du fond de l'écran (le papier)
 
 uniform sampler2D uImage;
 uniform sampler2D uDonnees;
+uniform sampler2D uRelief;
 
 out vec4 fragColor;
 
@@ -42,6 +46,10 @@ const float FORMAT_IMAGE = 1.5;            // 1536 x 1024
 const vec2 SOLEIL = vec2(0.6854, 0.2604);  // dans l'image
 const vec2 PAGE = vec2(0.50, 0.585);       // le milieu de la page de droite
 const float PROFONDEUR_PAGE = 0.77;
+// Le voyage : la page vient 1 / 0,17 = 6 fois plus près, et le relief
+// (voir projeter) y ajoute la parallaxe d'un vrai déplacement.
+const float PLONGEON = 0.83;
+const float RELIEF = 1.1;
 const int PAS = 32;      // pas de la marche pendant le voyage (11 au repos)
 const int AFFINAGE = 6;  // pas de dichotomie : des contours sans marches
 
@@ -79,8 +87,13 @@ vec2 miroir(vec2 uv) {
   return 1.0 - abs(1.0 - abs(uv));
 }
 
+// La profondeur sur 16 bits, interpolée entre les pixels de la carte.
+// L'octet fort et l'octet faible s'interpolent chacun ; leur somme
+// pondérée reste exacte (l'interpolation est linéaire), même là où
+// l'octet faible repasse de 255 à 0.
 float profondeur(vec2 uv) {
-  return texture(uDonnees, miroir(uv)).r;
+  vec2 octets = texture(uRelief, miroir(uv)).rg;
+  return dot(octets, vec2(65280.0, 255.0) / 65535.0);
 }
 
 // Le plongeon du voyage, adouci au début et à la fin.
@@ -89,19 +102,16 @@ float adoucir(float x) {
   return x * x * x * (x * (x * 6.0 - 15.0) + 10.0);
 }
 
-// Combien un plan de profondeur l grandit quand la caméra avance : le
-// lointain (collines, arbre, pré) reste un décor qui ne s'étire pas, la
-// pierre et le livre viennent vers nous.
-float approche(float l) {
-  return l * l * smoothstep(0.15, 0.6, l);
-}
-
 // Où se trouve, dans l'image, le point du plan de profondeur l vu en s ?
 // La caméra se décale de [camera] (les plans proches bougent plus que le
-// ciel, la page reste en place) et avance de [avance] vers la page.
-vec2 projeter(vec2 s, float l, vec2 camera, float avance) {
-  float echelle = max(1.0 - avance * approche(l), 0.02);
-  return PAGE + (s - PAGE) * echelle - camera * (l - PROFONDEUR_PAGE);
+// ciel, la page reste en place). Pendant le voyage, elle s'approche de la
+// page : tout grandit autour d'elle ([echelle], la part de l'image encore
+// vue), et un peu plus ce qui est devant elle que ce qui est derrière
+// ([relief]) : assez pour le relief, pas assez pour qu'un pas de la
+// profondeur ou le bord d'un plan se voie.
+vec2 projeter(vec2 s, float l, vec2 camera, float echelle, float relief) {
+  float ecart = exp(relief * (PROFONDEUR_PAGE - l));
+  return PAGE + ((s - PAGE) * ecart - camera * (l - PROFONDEUR_PAGE)) * echelle;
 }
 
 // Une couche de grains (pollen le jour, lucioles la nuit) dans un plan de
@@ -170,7 +180,8 @@ void main() {
   ) * 0.0045;
   camera += uPointeur * vec2(0.007, 0.004);
   camera += vec2(0.0, -0.05) * voyage;
-  float avance = 1.4 * voyage;
+  float echelle = 1.0 - PLONGEON * voyage;
+  float relief = RELIEF * voyage;
 
   // La marche dans la profondeur, du plus proche au plus lointain : le
   // premier plan touché est celui qu'on voit.
@@ -183,24 +194,19 @@ void main() {
     if (float(i) >= pasMax) break;
     float l = 1.0 - float(i) / (pasMax - 1.0);
     touche = l;
-    if (1.0 - avance * approche(l) < 0.03) {
-      // Ce plan est déjà derrière la caméra.
-      manque = l;
-      continue;
-    }
-    if (profondeur(projeter(s, l, camera, avance)) >= l) break;
+    if (profondeur(projeter(s, l, camera, echelle, relief)) >= l) break;
     manque = l;
   }
   for (int i = 0; i < AFFINAGE; i++) {
     float milieu = 0.5 * (touche + manque);
-    if (profondeur(projeter(s, milieu, camera, avance)) >= milieu) {
+    if (profondeur(projeter(s, milieu, camera, echelle, relief)) >= milieu) {
       touche = milieu;
     } else {
       manque = milieu;
     }
   }
   float lVu = touche;
-  vec2 uv = projeter(s, lVu, camera, avance);
+  vec2 uv = projeter(s, lVu, camera, echelle, relief);
 
   vec3 donnees = texture(uDonnees, miroir(uv)).rgb;
   float h = donnees.r;
@@ -345,8 +351,7 @@ void main() {
     float l = 0.4 + fc * 0.26;              // 0,4 0,66 0,92
     float densite = 22.0 - fc * 7.0;
     float flou = abs(l - PROFONDEUR_PAGE) * 3.0;
-    if (1.0 - avance * approche(l) < 0.05) continue;
-    vec2 p = projeter(s, l, camera, avance);
+    vec2 p = projeter(s, l, camera, echelle, relief);
     float devant = 1.0 - smoothstep(l - 0.02, l + 0.04, lVu);
     float g = grains(p, densite, fc + 1.0, t, flou, 0.06 + fc * 0.03);
     pollen += g * devant * (1.0 - 0.6 * step(1.5, fc));
