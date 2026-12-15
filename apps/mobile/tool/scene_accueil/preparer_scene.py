@@ -78,9 +78,10 @@ PAGES = [
 # Le texte imprimé sur les pages : le Psaume 119 de la Segond 1910, lu dans
 # le corpus de l'application au moment où le script tourne (voir
 # `imprimer_psaume`). Le verset 105, celui de l'accueil, tombe sur la page
-# de droite, là où plonge la caméra.
+# de droite, là où plonge la caméra : sa première ligne finit au point
+# `PAGE` du shader (768, 599), au milieu de la colonne de gauche.
 LIVRE, CHAPITRE = 'Ps', 119
-PREMIER_VERSET, DERNIER_VERSET = 61, 112
+PREMIER_VERSET, DERNIER_VERSET = 71, 120
 
 # Les deux pages : le milieu (à mi-hauteur des minuscules) de la première
 # et de la dernière ligne de texte, de gauche à droite, suivi pas à pas sur
@@ -190,7 +191,10 @@ def lire_psaume(corpus):
 
 
 # La mise en page, en em (la taille du texte) : deux colonnes par page.
-RANGEES = 38       # lignes par colonne
+# Les lignes par colonne, page de gauche puis page de droite : autant que
+# sur la photo, où les lignes de la page de droite sont plus grandes (plus
+# serrées, elles s'y mêleraient pendant le plongeon).
+RANGEES = (43, 31)
 INTERLIGNE = 1.2
 COLONNE = 18.0     # la largeur d'une colonne
 ENTRE = 1.4        # entre les deux colonnes, un filet au milieu
@@ -238,7 +242,7 @@ def composer(versets, polices):
             courante.append(mot)
         lignes.append((retrait, courante))
         for i, (retrait, mots) in enumerate(lignes):
-            if y > RANGEES - 1 + 1e-6:
+            if y > RANGEES[(len(colonnes) - 1) // 2] - 1 + 1e-6:
                 if len(colonnes) == 4:
                     return colonnes, dernier
                 colonnes.append([])
@@ -260,12 +264,12 @@ def composer(versets, polices):
     return colonnes, dernier
 
 
-def imprimer_page(colonnes, titre, polices):
+def imprimer_page(colonnes, rangees, titre, polices):
     """L'encre d'une page à plat (0 le papier, 1 l'encre), et où tombe le
     bloc de texte : (x, y) du milieu de la première ligne à gauche, largeur
     et hauteur jusqu'au milieu de la dernière ligne, en pixels."""
     largeur = 2 * COLONNE + ENTRE
-    hauteur = (RANGEES - 1) * INTERLIGNE
+    hauteur = (rangees - 1) * INTERLIGNE
     marge, dessus, dessous = 1.0, 3.2 * INTERLIGNE, 1.2 * INTERLIGNE
     image = Image.new('L', (round((largeur + 2 * marge) * EM),
                             round((hauteur + dessus + dessous) * EM)), 0)
@@ -286,7 +290,7 @@ def imprimer_page(colonnes, titre, polices):
     filet = 0.05 * EM
     milieu = ox + (COLONNE + ENTRE / 2) * EM
     dessin.rectangle((milieu - filet / 2, ligne(-0.8), milieu + filet / 2,
-                      ligne(RANGEES - 0.6)), fill=255)
+                      ligne(rangees - 0.6)), fill=255)
     dessin.rectangle((ox, ligne(-1.15) - filet / 2, ox + largeur * EM,
                       ligne(-1.15) + filet / 2), fill=255)
     approche = 0.18
@@ -466,8 +470,9 @@ def imprimer_psaume(rgb, corpus):
     propre = rgb + (papier - rgb) * zone[..., None]
 
     couverture = np.zeros((HAUTEUR, LARGEUR), dtype=np.float32)
-    for page, morceaux in ((PAGE_GAUCHE, colonnes[:2]), (PAGE_DROITE, colonnes[2:])):
-        encre, bloc = imprimer_page(morceaux, titre, polices)
+    for page, morceaux, rangees in ((PAGE_GAUCHE, colonnes[:2], RANGEES[0]),
+                                    (PAGE_DROITE, colonnes[2:], RANGEES[1])):
+        encre, bloc = imprimer_page(morceaux, rangees, titre, polices)
         couverture = np.maximum(couverture, poser(encre, bloc, Page(**page)))
     couverture = lissage(couverture, 0.35)
     luma = propre @ np.array([0.2126, 0.7152, 0.0722], np.float32)
