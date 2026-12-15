@@ -126,6 +126,9 @@ void main() {
     (const Size(360, 640), 1.6),
     (const Size(390, 844), 1.6),
     (const Size(1440, 900), 1.6),
+    // Un téléphone couché.
+    (const Size(844, 390), 1.0),
+    (const Size(844, 390), 1.6),
   ]) {
     for (final theme in [ThemeMode.light, ThemeMode.dark]) {
       testWidgets(
