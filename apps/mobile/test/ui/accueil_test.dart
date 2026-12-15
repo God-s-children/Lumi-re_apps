@@ -78,6 +78,15 @@ Future<GoRouter> ouvrir(
 String adresse(GoRouter routeur) =>
     routeur.routerDelegate.currentConfiguration.uri.toString();
 
+/// L'opacité du contenu de l'accueil (1 : lisible, 0 : effacé).
+double opaciteAccueil(WidgetTester tester) => tester
+    .widget<Opacity>(
+      find
+          .ancestor(of: find.text('Lumière'), matching: find.byType(Opacity))
+          .first,
+    )
+    .opacity;
+
 void main() {
   testWidgets("l'accueil montre la scène, le nom, le verset et les deux "
       'boutons', (tester) async {
@@ -188,12 +197,57 @@ void main() {
     routeur.pop();
     await tester.pumpAndSettle();
     expect(adresse(routeur), '/');
-    final opacite = tester.widget<Opacity>(
-      find
-          .ancestor(of: find.text('Lumière'), matching: find.byType(Opacity))
-          .first,
-    );
-    expect(opacite.opacity, 1);
+    expect(opaciteAccueil(tester), 1);
+  });
+
+  testWidgets('pendant le plongeon, les autres boutons ne répondent plus', (
+    tester,
+  ) async {
+    final routeur = await ouvrir(tester);
+    await tester.tap(find.text('Lire la Bible'));
+    await tester.pump();
+    await tester.pump(EcranAccueil.dureeVoyage ~/ 4);
+    await tester.tap(find.text('Choisir un livre'), warnIfMissed: false);
+    await tester.tap(find.byTooltip('Paramètres'), warnIfMissed: false);
+    await tester.pump();
+    expect(adresse(routeur), '/');
+    await tester.pumpAndSettle();
+    expect(adresse(routeur), '/bible');
+  });
+
+  testWidgets('une adresse ouverte pendant le plongeon n\'est pas remplacée '
+      'par la lecture, et l\'accueil se retrouve au retour', (tester) async {
+    final routeur = await ouvrir(tester);
+    await tester.tap(find.text('Lire la Bible'));
+    await tester.pump();
+    await tester.pump(EcranAccueil.dureeVoyage ~/ 2);
+    routeur.go('/livres');
+    await tester.pumpAndSettle();
+    expect(adresse(routeur), '/livres');
+
+    routeur.pop();
+    await tester.pumpAndSettle();
+    expect(adresse(routeur), '/');
+    expect(opaciteAccueil(tester), 1);
+    // Et les boutons répondent de nouveau.
+    await tester.tap(find.text('Choisir un livre'));
+    await tester.pumpAndSettle();
+    expect(adresse(routeur), '/livres');
+  });
+
+  testWidgets('« Lire la Bible » pendant le retour replonge dans la page', (
+    tester,
+  ) async {
+    final routeur = await ouvrir(tester);
+    await tester.tap(find.text('Lire la Bible'));
+    await tester.pumpAndSettle();
+    routeur.pop();
+    await tester.pump();
+    await tester.pump(EcranAccueil.dureeVoyage ~/ 2);
+    // On ressort : le texte revient peu à peu, les boutons répondent.
+    await tester.tap(find.text('Lire la Bible'), warnIfMissed: false);
+    await tester.pumpAndSettle();
+    expect(adresse(routeur), '/bible');
   });
 
   testWidgets('« Choisir un livre » mène aux livres', (tester) async {

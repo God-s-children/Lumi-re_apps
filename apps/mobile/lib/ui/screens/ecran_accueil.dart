@@ -44,6 +44,12 @@ class _EcranAccueilState extends State<EcranAccueil>
     super.didChangeDependencies();
     // De retour sur l'accueil après la lecture : on ressort de la page.
     final courante = ModalRoute.of(context)?.isCurrent ?? true;
+    if (!courante && _voyage.status == AnimationStatus.forward) {
+      // Une autre page s'est ouverte pendant le plongeon : il s'arrête là
+      // (caché, il reprendrait au retour et ouvrirait la lecture).
+      _voyage.stop();
+      return;
+    }
     if (courante && _voyage.value > 0 && !_voyage.isAnimating) {
       if (MediaQuery.disableAnimationsOf(context)) {
         _voyage.value = 0;
@@ -53,12 +59,22 @@ class _EcranAccueilState extends State<EcranAccueil>
     }
   }
 
+  /// Le plongeon est en cours (ou fini) : l'accueil ne répond plus.
+  bool get _enVoyage =>
+      _voyage.status == AnimationStatus.forward ||
+      _voyage.status == AnimationStatus.completed;
+
   Future<void> _lireLaBible() async {
-    if (_voyage.isAnimating) return;
+    if (_enVoyage) return;
     if (!MediaQuery.disableAnimationsOf(context)) {
-      await _voyage.forward(from: 0).orCancel.catchError((_) {});
+      // Pendant qu'on ressort de la page, on y replonge d'où l'on est.
+      await _voyage.forward().orCancel.catchError((_) {});
     }
-    if (mounted) context.go('/bible');
+    if (!mounted) return;
+    // Pendant le plongeon, une autre adresse a pu s'ouvrir (le clavier, le
+    // navigateur) : on ne la remplace pas. Au retour, on ressortira.
+    if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+    context.go('/bible');
   }
 
   @override
@@ -78,7 +94,10 @@ class _EcranAccueilState extends State<EcranAccueil>
 
     // Un halo de la couleur du fond autour des lettres : elles restent
     // nettes sur la photo, sans cadre.
+    // Le premier, serré, garde les petites lettres (la référence) lisibles
+    // même devant le soleil.
     final halo = [
+      Shadow(color: palette.fond.withValues(alpha: 0.85), blurRadius: 5),
       Shadow(color: palette.fond.withValues(alpha: 0.9), blurRadius: 14),
       Shadow(color: palette.fond.withValues(alpha: 0.6), blurRadius: 28),
     ];
@@ -159,9 +178,14 @@ class _EcranAccueilState extends State<EcranAccueil>
         child: AnimatedBuilder(
           animation: _voyage,
           // Pendant le voyage, le texte s'efface : seule la page reste.
-          builder: (context, contenu) => Opacity(
-            opacity: (1 - _voyage.value * 2.5).clamp(0.0, 1.0),
-            child: contenu,
+          // Les boutons ne répondent plus : un autre choix, pendant le
+          // plongeon, serait aussitôt remplacé par la lecture.
+          builder: (context, contenu) => IgnorePointer(
+            ignoring: _enVoyage,
+            child: Opacity(
+              opacity: (1 - _voyage.value * 2.5).clamp(0.0, 1.0),
+              child: contenu,
+            ),
           ),
           child: Stack(
             fit: StackFit.expand,
