@@ -123,7 +123,14 @@ class _CarteNiveau extends StatelessWidget {
                       ),
                     ),
                   ),
-                  Text(mot, style: theme.textTheme.labelLarge),
+                  const SizedBox(width: 8),
+                  Flexible(
+                    child: Text(
+                      mot,
+                      style: theme.textTheme.labelLarge,
+                      textAlign: TextAlign.end,
+                    ),
+                  ),
                 ],
               ),
             ),

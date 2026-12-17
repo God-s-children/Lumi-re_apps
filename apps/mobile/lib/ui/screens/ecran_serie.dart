@@ -12,6 +12,7 @@ import '../../providers/jeu.dart';
 import '../../providers/livre.dart';
 import '../../providers/outils_test.dart';
 import '../../series/session_serie.dart';
+import '../../sync/pilote_sync.dart';
 import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
 import '../widgets/indicateur_calcul.dart';
@@ -114,8 +115,14 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   /// Le journal vient de changer (série commencée, réponse, fin, abandon) :
   /// l'écran livre, resté dessous, relira son état (LUM-096).
   void _journalChange() {
+    final enQuestion = _session != null && !_session!.finie;
+    ref.read(questionEnCoursProvider.notifier).definir(enQuestion);
+    if (_session?.finie ?? false) {
+      ref.read(demandeSyncProvider.notifier).maintenant();
+    }
     ref
       ..invalidate(etatDuLivreProvider(widget.idLivre))
+      ..invalidate(catalogueProvider)
       ..invalidate(revisionsProposeesProvider);
   }
 

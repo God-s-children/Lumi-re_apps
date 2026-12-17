@@ -39,11 +39,27 @@ void main() {
     maintenant: () => DateTime.utc(2026, 12, 10, 9).add(Duration(minutes: n)),
   );
 
+  test('une série en cours dont le texte a disparu est abandonnée', () async {
+    final premiere = (await ouvrir())!;
+    await donnees.series.delete(premiere.serie.id);
+    final suite = (await ouvrir())!;
+    expect(suite.serie.id, isNot(premiere.serie.id));
+    final types = [
+      for (final e in await journal.all())
+        if (e is SeriesEvent && e.seriesId == premiere.serie.id)
+          e.seriesEventType,
+    ];
+    expect(types, [SeriesEventType.started, SeriesEventType.abandoned]);
+  });
+
   test('le démarrage inscrit la série, avec son nombre de questions', () async {
     final s = (await ouvrir())!;
     final debut = (await journal.all()).single as SeriesEvent;
     expect(debut.seriesEventType, SeriesEventType.started);
-    expect(debut.questionCount, 7);
+    expect(
+      debut.questionCount,
+      FakeSeriesGenerator.sampleQuestions().length,
+    );
     expect(s.index, 0);
     expect(s.versets.keys, containsAll(s.question.supportVerseIds));
   });
@@ -93,7 +109,7 @@ void main() {
         await s.suivante();
       }
       expect(s.finie, isTrue);
-      expect(s.justes, 7);
+      expect(s.justes, FakeSeriesGenerator.sampleQuestions().length);
       final etat = projectJournal(await journal.all()).book('Mark');
       expect(
         seriesStateOf(

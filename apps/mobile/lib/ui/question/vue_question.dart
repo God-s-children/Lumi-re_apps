@@ -1,4 +1,6 @@
 import 'package:domain/domain.dart';
+import 'package:flutter/services.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
@@ -67,9 +69,6 @@ class _VueQuestionState extends State<VueQuestion> {
 
   final ScrollController _defilement = ScrollController();
 
-  /// Repère le début du retour, pour l'amener à l'écran après la réponse.
-  final GlobalKey _debutRetour = GlobalKey();
-
   @override
   void initState() {
     super.initState();
@@ -88,24 +87,7 @@ class _VueQuestionState extends State<VueQuestion> {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted && _defilement.hasClients) _defilement.jumpTo(0);
       });
-    } else if (old.result == null && widget.result != null) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _montrerRetour());
     }
-  }
-
-  /// Après la réponse, amène le retour et le bouton « Question suivante » à
-  /// l'écran : sur une question longue, ils sont sous le bas de l'écran, et
-  /// rien ne dirait qu'il faut faire défiler pour continuer.
-  void _montrerRetour() {
-    final repere = _debutRetour.currentContext;
-    if (!mounted || repere == null) return;
-    Scrollable.ensureVisible(
-      repere,
-      duration: MediaQuery.disableAnimationsOf(context)
-          ? Duration.zero
-          : const Duration(milliseconds: 250),
-      curve: Curves.easeOut,
-    );
   }
 
   void _preparer() {
@@ -158,6 +140,34 @@ class _VueQuestionState extends State<VueQuestion> {
     if (r != null && !_repondu) widget.onValidate(r);
   }
 
+  /// Entrée valide la réponse, ou passe à la suite (LUM-104).
+  ///
+  /// Si un bouton a le focus (choix, flèche, Valider), c'est lui qui
+  /// reçoit Entrée : le raccourci ne doit pas l'empêcher de s'activer.
+  void _entree() {
+    final ctx = FocusManager.instance.primaryFocus?.context;
+    if (ctx != null) {
+      final action = Actions.maybeFind<ActivateIntent>(ctx);
+      if (action != null && action.isEnabled(const ActivateIntent())) {
+        Actions.invoke(ctx, const ActivateIntent());
+        return;
+      }
+    }
+    if (_repondu) {
+      widget.onNext?.call();
+    } else {
+      _valider();
+    }
+  }
+
+  /// Les touches 1 à 5 choisissent une réponse (LUM-104).
+  void _chiffre(int index) {
+    if (_repondu || widget.question.answerKey is! ChoiceAnswerKey) return;
+    final choix = widget.question.answerKey as ChoiceAnswerKey;
+    if (index >= choix.choices.length) return;
+    setState(() => _choix = index);
+  }
+
   String _reference(Verse v) =>
       AppLocalizations.of(context)
           .questionReference(widget.bookName, v.chapter, v.number);
@@ -171,45 +181,121 @@ class _VueQuestionState extends State<VueQuestion> {
 
     // Une colonne entière plutôt qu'une liste paresseuse : le retour existe
     // dès la réponse, même hors de l'écran, et peut y être amené.
-    return SingleChildScrollView(
-      controller: _defilement,
-      padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            l10n.questionProgression(widget.position, widget.total),
-            style: theme.textTheme.labelLarge,
-          ),
-          LinearProgressIndicator(value: widget.position / widget.total),
-          const SizedBox(height: 16),
-          Text(q.prompt, style: theme.textTheme.titleMedium),
-          const SizedBox(height: 12),
-          ..._passage(gris),
-          const SizedBox(height: 16),
-          _modeDeReponse(),
-          const SizedBox(height: 16),
-          if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
-            FilledButton(
-              onPressed: _reponse == null ? null : _valider,
-              style: const ButtonStyle(
-                minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+    // Écrire un verset entier : Entrée passe à la ligne. Le bouton
+    // « Valider » envoie la réponse.
+    final ecrire = q.patternId == PatternId.writeVerse && !_repondu;
+    return CallbackShortcuts(
+      bindings: {
+        if (!ecrire) const SingleActivator(LogicalKeyboardKey.enter): _entree,
+        if (!ecrire)
+          const SingleActivator(LogicalKeyboardKey.numpadEnter): _entree,
+        const SingleActivator(LogicalKeyboardKey.escape): () {
+          if (context.canPop()) context.pop();
+        },
+        const SingleActivator(LogicalKeyboardKey.digit1): () => _chiffre(0),
+        const SingleActivator(LogicalKeyboardKey.digit2): () => _chiffre(1),
+        const SingleActivator(LogicalKeyboardKey.digit3): () => _chiffre(2),
+        const SingleActivator(LogicalKeyboardKey.digit4): () => _chiffre(3),
+        const SingleActivator(LogicalKeyboardKey.digit5): () => _chiffre(4),
+      },
+      child: Focus(
+        autofocus: true,
+        child: Column(
+          children: [
+            Expanded(
+              child: SingleChildScrollView(
+                controller: _defilement,
+                keyboardDismissBehavior:
+                    ScrollViewKeyboardDismissBehavior.onDrag,
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text(
+                      l10n.questionProgression(widget.position, widget.total),
+                      style: theme.textTheme.labelLarge,
+                    ),
+                    LinearProgressIndicator(
+                      value: widget.position / widget.total,
+                    ),
+                    const SizedBox(height: 12),
+                    Text(q.prompt, style: theme.textTheme.titleSmall),
+                    const SizedBox(height: 8),
+                    ..._passage(),
+                    if (q.contextVerseIds.isNotEmpty) ...[
+                      const SizedBox(height: 4),
+                      ExpansionTile(
+                        tilePadding: EdgeInsets.zero,
+                        childrenPadding: const EdgeInsets.only(bottom: 8),
+                        title: Text(l10n.questionContexte),
+                        children: _contexte(gris),
+                      ),
+                    ],
+                    const SizedBox(height: 8),
+                    _modeDeReponse(),
+                  ],
+                ),
               ),
-              child: Text(l10n.questionValider),
             ),
-          if (_repondu) ...[
-            SizedBox(key: _debutRetour),
-            ..._retour(widget.result!),
+            if (_repondu)
+              CarteRetour(
+                key: ValueKey(q.fingerprint),
+                result: widget.result!,
+                verses: widget.verses,
+                reference: _reference,
+                encouragement: widget.encouragement,
+                onNext: widget.onNext,
+                isLast: widget.isLast,
+              ),
+            if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
+              SafeArea(
+                top: false,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+                  child: FilledButton(
+                    onPressed: _reponse == null ? null : _valider,
+                    style: ButtonStyle(
+                      backgroundColor: WidgetStateProperty.resolveWith(
+                        (states) => states.contains(WidgetState.disabled)
+                            ? const Color(0xFFE5E5E5)
+                            : const Color(0xFF58A700),
+                      ),
+                      foregroundColor: WidgetStateProperty.resolveWith(
+                        (states) => states.contains(WidgetState.disabled)
+                            ? const Color(0xFFAFAFAF)
+                            : Colors.white,
+                      ),
+                      minimumSize: const WidgetStatePropertyAll(
+                        Size.fromHeight(48),
+                      ),
+                      shape: const WidgetStatePropertyAll(
+                        RoundedRectangleBorder(
+                          borderRadius: BorderRadius.all(Radius.circular(16)),
+                        ),
+                      ),
+                    ),
+                    child: Text(l10n.questionValider),
+                  ),
+                ),
+              ),
           ],
-        ],
+        ),
       ),
     );
   }
 
-  /// Le passage et son contexte, dans l'ordre du texte.
-  List<Widget> _passage(Color gris) {
+  /// Le verset à compléter, ou le texte dont on demande la référence.
+  /// « Écrivez Jean 1:1 » n'affiche pas le verset : il est la réponse.
+  /// Le contexte reste replié : sur un téléphone, quatre versets autour
+  /// poussaient le champ de saisie sous l'écran.
+  List<Widget> _passage() {
+    if (widget.question.patternId == PatternId.writeVerse) return const [];
+    return [_versetAvecTrous()];
+  }
+
+  List<Widget> _contexte(Color gris) {
     final q = widget.question;
-    final ids = {...q.contextVerseIds, ?q.passageVerseId}.toList()
+    final ids = {...q.contextVerseIds}.toList()
       ..sort((a, b) {
         final va = widget.verses[a];
         final vb = widget.verses[b];
@@ -252,7 +338,9 @@ class _VueQuestionState extends State<VueQuestion> {
   }
 
   Widget _modeDeReponse() {
-    final key = widget.question.answerKey;
+    final q = widget.question;
+    final l10n = AppLocalizations.of(context);
+    final key = q.answerKey;
     return switch (key) {
       ChoiceAnswerKey(:final choices, :final correctIndex) => ReponseChoix(
         choices: choices,
@@ -267,6 +355,17 @@ class _VueQuestionState extends State<VueQuestion> {
         key: ValueKey(widget.question.fingerprint),
         controllers: _saisies,
         enabled: !_repondu,
+        label: switch (q.patternId) {
+          PatternId.writeVerse => l10n.questionSaisieVerset,
+          PatternId.citeReference => l10n.questionSaisieReference,
+          _ => null,
+        },
+        maxLines: q.patternId == PatternId.writeVerse ? 6 : 1,
+        capitalization: q.patternId == PatternId.writeVerse
+            ? TextCapitalization.sentences
+            : q.patternId == PatternId.citeReference
+            ? TextCapitalization.words
+            : TextCapitalization.none,
         onSubmit: () {
           setState(() {});
           _valider();
@@ -283,30 +382,5 @@ class _VueQuestionState extends State<VueQuestion> {
             : (v) => widget.onValidate(UserAnswer.trueFalse(value: v)),
       ),
     };
-  }
-
-  /// Après la réponse : le retour (LUM-098), puis le bouton pour
-  /// continuer.
-  List<Widget> _retour(ValidationResult r) {
-    final l10n = AppLocalizations.of(context);
-    return [
-      CarteRetour(
-        result: r,
-        verses: widget.verses,
-        reference: _reference,
-        encouragement: widget.encouragement,
-      ),
-      const SizedBox(height: 12),
-      FilledButton(
-        onPressed: widget.onNext,
-        autofocus: true,
-        style: const ButtonStyle(
-          minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
-        ),
-        child: Text(
-          widget.isLast ? l10n.questionVoirBilan : l10n.questionSuivante,
-        ),
-      ),
-    ];
   }
 }

@@ -1,26 +1,38 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../data/livres_provisoires.dart';
 import '../../l10n/gen/app_localizations.dart';
-import '../widgets/ecran_provisoire.dart';
+import '../../providers/livre.dart';
+import '../livre/vue_catalogue.dart';
 
 /// Catalogue des livres (route `/livres`, LUM-095).
-class EcranLivres extends StatelessWidget {
+class EcranLivres extends ConsumerWidget {
   const EcranLivres({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
-    return EcranProvisoire(
-      titre: l10n.livresTitre,
-      liens: [
-        // Marc, livre pilote (D11), en attendant le catalogue.
-        LienProvisoire(
-          nomsCourtsProvisoires['Mark']!,
-          () => context.go('/livre/Mark'),
+    final catalogue = ref.watch(catalogueProvider);
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(l10n.livresTitre),
+        actions: [
+          TextButton(
+            onPressed: () => context.push('/partie'),
+            child: const Text('Jouer ensemble'),
+          ),
+        ],
+      ),
+      body: switch (catalogue) {
+        AsyncData(:final value) => VueCatalogue(
+          groupes: value,
+          onLivre: (livre) => context.go('/livre/${livre.id}'),
         ),
-      ],
+        AsyncError(:final error, :final stackTrace) =>
+          Error.throwWithStackTrace(error, stackTrace),
+        _ => Center(child: Text(l10n.livreChargement)),
+      },
     );
   }
 }

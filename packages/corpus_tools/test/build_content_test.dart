@@ -288,9 +288,41 @@ void main() {
           .single;
       final texte = m['text'] as String;
       expect(
-        texte.substring(m['debut'] as int, (m['fin'] as int) + 1),
-        'Jésus-Christ',
+        texte.substring(m['debut']! as int, (m['fin']! as int) + 1),
+        m['forme'],
       );
+    });
+
+    test('les 65 autres livres ont un palier B tiré du texte', () {
+      expect(nombre('SELECT COUNT(*) FROM books WHERE palier_b = 1'), 66);
+      expect(
+        nombre("SELECT COUNT(*) FROM pericopes WHERE book_id = 'Luke'"),
+        greaterThan(20),
+      );
+      expect(
+        nombre(
+          "SELECT COUNT(*) FROM speakers s JOIN verses v ON v.id = s.verse_id "
+          "WHERE v.book_id = 'Luke'",
+        ),
+        greaterThan(20),
+      );
+      expect(
+        nombre(
+          'SELECT COUNT(*) FROM speakers s JOIN verses v ON v.id = s.verse_id '
+          "WHERE v.book_id = 'Luke' AND (s.debut < 0 OR s.fin < s.debut "
+          'OR s.fin >= LENGTH(v.text))',
+        ),
+        0,
+      );
+      expect(
+        nombre("SELECT COUNT(*) FROM events WHERE book_id = 'Gen'"),
+        greaterThan(20),
+      );
+      expect(
+        nombre("SELECT COUNT(*) FROM pericopes WHERE book_id = 'Mark'"),
+        90,
+      );
+      expect(nombre("SELECT COUNT(*) FROM verses WHERE text_norm != ''"), 0);
     });
   });
 }

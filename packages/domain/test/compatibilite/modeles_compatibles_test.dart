@@ -126,13 +126,14 @@ Future<int> _batterie({
         greaterThanOrEqualTo(2),
         reason: '$seriesId grille ${allocation.gridRow}',
       );
-      if (allocation.gridRow <= 3) {
-        expect(
-          fills.every((q) => q.patternId == PatternId.fillBlankChoice),
-          isTrue,
-          reason: seriesId,
-        );
-      } else if (allocation.gridRow < 10) {
+      expect(
+        series.questions
+            .where((q) => q.patternId == PatternId.fillBlankTyped)
+            .length,
+        greaterThanOrEqualTo(2),
+        reason: seriesId,
+      );
+      if (allocation.gridRow > 3 && allocation.gridRow < 10) {
         expect(
           fills.every((q) => q.patternId == PatternId.fillBlankTyped),
           isTrue,

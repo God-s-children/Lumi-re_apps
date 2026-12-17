@@ -4,6 +4,7 @@
 // verset entier avec sa référence, encouragement court.
 import 'package:domain/domain.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/ui/question/carte_retour.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'question_support.dart';
@@ -115,15 +116,23 @@ void main() {
 
     testWidgets('aucun message quand la banque n\'en a pas', (tester) async {
       await afficher(tester, question, result: juste);
-      final carte = find.byType(Card);
-      final textes = tester
-          .widgetList<Text>(
-            find.descendant(of: carte, matching: find.byType(Text)),
-          )
-          .map((t) => t.data)
-          .whereType<String>()
-          .toList();
-      expect(textes, ['Juste !', 'Réponse attendue : foi']);
+      expect(find.text('Juste !'), findsOneWidget);
+      expect(find.text('Réponse attendue : foi'), findsOneWidget);
+      expect(find.textContaining('Vous connaissez'), findsNothing);
     });
+  });
+
+  testWidgets('juste : bandeau vert ; raté : bandeau rouge', (tester) async {
+    await afficher(tester, question, result: juste);
+    expect(
+      tester.widget<Material>(find.byKey(const Key('bandeau-retour'))).color,
+      CarteRetour.fondJuste,
+    );
+    await afficher(tester, question, result: faux);
+    expect(
+      tester.widget<Material>(find.byKey(const Key('bandeau-retour'))).color,
+      CarteRetour.fondFaux,
+    );
+    expect(find.text('Question suivante'), findsOneWidget);
   });
 }

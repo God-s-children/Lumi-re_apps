@@ -86,4 +86,20 @@ const List<Verse> markSampleVerses = [
     text: 'Ils furent saisis d’une grande frayeur, et ils se dirent les uns aux autres: Quel est donc celui-ci, à qui obéissent même le vent et la mer?',
     normalizedText: 'ils furent saisis d une grande frayeur et ils se dirent les uns aux autres quel est donc celui ci a qui obeissent meme le vent et la mer',
   ),
+  Verse(
+    id: 'Mark.2.1',
+    bookId: 'Mark',
+    chapter: 2,
+    number: 1,
+    text: 'Quelques jours après, Jésus revint à Capernaüm. On apprit qu’il était à la maison,',
+    normalizedText: 'quelques jours apres jesus revint a capernaum on apprit qu il etait a la maison',
+  ),
+  Verse(
+    id: 'Mark.2.2',
+    bookId: 'Mark',
+    chapter: 2,
+    number: 2,
+    text: 'et il s’assembla un si grand nombre de personnes que l’espace devant la porte ne pouvait plus les contenir. Il leur annonçait la parole.',
+    normalizedText: 'et il s assembla un si grand nombre de personnes que l espace devant la porte ne pouvait plus les contenir il leur annoncait la parole',
+  ),
 ];

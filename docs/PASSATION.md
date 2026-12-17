@@ -1,6 +1,71 @@
 # Passation entre développeurs
 
 
+## 13 décembre 2026 — en local : serveur, compte, rapports
+
+**Fait (sur `lum-036-pericopes-marc`, rien n'est commité)**
+- **LUM-142, LUM-143, LUM-144, LUM-147 (API)** : `apps/server` (Shelf, migrations PostgreSQL, sessions, événements, export et suppression). `docker-compose.dev.yml` lance PostgreSQL 16.11. Les tests `dart test -t db` n'ont pas pu s'exécuter : Docker Desktop ne démarre pas, le disque C: n'a plus qu'environ 1,4 Go de libre.
+- **LUM-140 (code)** : vérificateur d'ID token Google, tests avec une clé locale. Décision D19 : page `/connexion` sans COOP. Le projet Google Cloud n'existe pas.
+- **LUM-145 (cœur)** : `ServiceSync` testé avec un faux serveur (lots, pagination, coupure, délai, 401).
+- **LUM-146, LUM-147 (écrans)** : Compte, suppression en deux confirmations, `/supprimer-compte`, `/confidentialite`.
+- **LUM-107 (filtre)** : `filtrerAvantEnvoi` et l'interrupteur. Aucun envoi sans DSN. Le compte Sentry n'est pas créé.
+- **LUM-037** : `docs/annotation/mesures.md`. **LUM-132** : `docs/runbooks/maintenance.md`. **LUM-141 / LUM-148 (procédures)** : `docs/runbooks/serveur.md`, Dockerfile, compose de production, workflow. L'instance, le domaine et les secrets ne sont pas créés.
+
+**Pas fait, et pourquoi**
+- Rien de ce qui demande un compte, une carte, un domaine, une clé de signature, un identifiant d'application, un DSN ou une seconde personne n'est simulé.
+
+## 13 décembre 2026 — en local : les patrons sur les 66 livres
+
+**Fait (sur `lum-036-pericopes-marc`, rien n'est commité)**
+- Le corpus passe en **0.1.3** (21,5 Mo, sous la limite). `text_norm` est vide et recalculé à la lecture : c'est ce qui laisse de la place.
+- Marc reste le palier B relu (locuteurs, péricopes, mentions, événements).
+- Les 65 autres livres reçoivent les titres de section comme épisodes et comme suite à remettre dans l'ordre, et les paroles `\wj` attribuées à Jésus. « Qui est désigné » vient du lexique des noms propres, à la lecture, sans être écrit dans le fichier.
+- Ce n'est pas une relecture. Les titres sont ceux de l'édition. Les noms ambigus (« Jean ») ne sont pas départagés.
+
+## 13 décembre 2026 — en local : corpus 0.1.2 embarqué
+
+**Fait (sur `lum-036-pericopes-marc`, rien n'est commité)**
+- `data/VERSION` passe à **0.1.2**. `corpus_tools build --check` est reproductible : 26 206 208 octets, SHA-256 `ab5030b0d44e6a7f83a0b705676694eabc117eb35988a99212423b8df8446ec0`, sous la limite de 25 Mio.
+- Le corpus est copié dans `apps/mobile/assets/corpus/`. Il contient les locuteurs et les péricopes de la première relecture de Marc, donc les sept patrons peuvent sortir (le test des patrons attend maintenant l'épisode).
+- Le statut du livre reste `en_cours`. La seconde relecture n'est pas faite.
+
+**Pas fait, et pourquoi**
+- Rien n'est poussé. Le fichier fait 25 Mio : le prochain livre annoté ne passera plus.
+
+## 13 décembre 2026 — en local : LUM-095, LUM-100, LUM-101, LUM-102, LUM-104, LUM-082
+
+**Fait (sur `lum-036-pericopes-marc`, rien n'est commité)**
+- **LUM-095** : catalogue `/livres` (catégories, 66 livres, pourcentage PROG-03, badge Couvert, révisions dues).
+- **LUM-100** : export et import `lumiere-sauvegarde-AAAA-MM-JJ.json.gz` (gzip, format 1, SHA-256). Un second import n'ajoute rien. Un fichier corrompu est refusé.
+- **LUM-101** : cibles d'au moins 48 dp, sémantique du catalogue, test des consignes d'accessibilité (cibles, contraste, libellés) et texte à 200 %.
+- **LUM-102** : introduction au premier lancement, paramètres (texte 100/150/200, thème, rapports de plantage, export, import, réinitialisation d'un livre en deux confirmations, signalement), page À propos (Segond 1910, OpenBible.info CC-BY, version, confidentialité, licences).
+- **LUM-104** : colonne limitée à 720 px ; Entrée valide ou passe à la suite ; Échap revient en arrière ; les touches 1 à 5 choisissent une réponse. Entrée sur un bouton déjà focalisé active ce bouton.
+- **LUM-082** : `corpus_tools encouragements check` énumère les grammaires de `data/encouragements/grammaires.yaml`, refuse une combinaison absente de `expansions_relues.txt` (fichier `build/expansions_a_relire.txt`) et refuse plus de 200 combinaisons. Aucune grammaire n'est encore rédigée : le fichier n'existe pas, le contrôle de la banque seule ne change pas.
+
+**Pas fait, et pourquoi**
+- Rien n'est poussé : les pull requests ouvertes ne sont pas fusionnées.
+- LUM-034 et LUM-036 attendent encore la seconde relecture (un autre relecteur).
+- LUM-084 / LUM-085 : la banque d'encouragements n'est pas rédigée ici. Le relecteur ne peut pas être l'auteur.
+- LUM-064 : les 300 cas demandent de vraies saisies de la tranche J1, qui ne sont pas dans le dépôt.
+- LUM-103, LUM-105, LUM-106, J3 à J6 : comptes, secrets, identifiant d'application, clés de signature. Rien de cela n'est inventé ni commité.
+- Les rapports de plantage (LUM-107) : le réglage est enregistré. Sentry n'est pas branché, le DSN n'est pas là.
+- La seconde relecture de LUM-034 et LUM-036 n'est pas faite. Le corpus 0.1.2 est tout de même embarqué en local (entrée au-dessus) pour que les autres patrons de questions sortent.
+
+## 13 décembre 2026 — en local : LUM-095, catalogue des livres
+
+**Fait (sur `lum-036-pericopes-marc`, qui contient déjà les pull requests #200, #201, #202 et #203)**
+- Le catalogue (`/livres`) remplace l'écran provisoire : les 8 catégories, les 66 livres dans l'ordre canonique, la barre de pourcentage, le badge « Couvert » et le nombre de versets à revoir.
+- Le pourcentage suit les règles de l'écran livre (PROG-03). `CorpusRepository.eligibleVerseIdsByBook` lit les identifiants éligibles sans charger les mots masquables.
+- Le catalogue se relit quand une série change le journal.
+- Tests : `apps/mobile/test/ui/catalogue_test.dart` ; le contrat du corpus couvre la nouvelle lecture.
+
+**Pas fait, et pourquoi**
+- Rien n'est poussé : les pull requests ouvertes ne sont pas fusionnées.
+- LUM-034 et LUM-036 attendent encore la seconde relecture.
+- La suite de cette session (LUM-100, LUM-101, LUM-102, LUM-104, LUM-082) est dans l'entrée au-dessus.
+
+---
+
 ## 12 décembre 2026 — Djo145 (Dev B) : LUM-034 et LUM-036, première relecture de Marc
 
 **Fait (branches `lum-034-locuteurs-marc` puis `lum-036-pericopes-marc`, parties de `perf-journal-vivant`)**

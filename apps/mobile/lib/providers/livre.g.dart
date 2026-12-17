@@ -8,14 +8,14 @@ part of 'livre.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// L'état d'un livre pour son écran (LUM-096), relu dans le journal. À
-/// invalider quand une série a changé le journal.
+/// L'état d'un livre pour son écran (LUM-096), d'après l'état en mémoire
+/// du journal. À invalider quand une série a changé le journal.
 
 @ProviderFor(etatDuLivre)
 final etatDuLivreProvider = EtatDuLivreFamily._();
 
-/// L'état d'un livre pour son écran (LUM-096), relu dans le journal. À
-/// invalider quand une série a changé le journal.
+/// L'état d'un livre pour son écran (LUM-096), d'après l'état en mémoire
+/// du journal. À invalider quand une série a changé le journal.
 
 final class EtatDuLivreProvider
     extends
@@ -25,8 +25,8 @@ final class EtatDuLivreProvider
           FutureOr<EtatLivre>
         >
     with $FutureModifier<EtatLivre>, $FutureProvider<EtatLivre> {
-  /// L'état d'un livre pour son écran (LUM-096), relu dans le journal. À
-  /// invalider quand une série a changé le journal.
+  /// L'état d'un livre pour son écran (LUM-096), d'après l'état en mémoire
+  /// du journal. À invalider quand une série a changé le journal.
   EtatDuLivreProvider._({
     required EtatDuLivreFamily super.from,
     required String super.argument,
@@ -70,10 +70,10 @@ final class EtatDuLivreProvider
   }
 }
 
-String _$etatDuLivreHash() => r'c314da6d9ab3b5fe1925a1b8e32df00b8d6a581b';
+String _$etatDuLivreHash() => r'efa0331c9220204294d598ca45272104fa82fd9b';
 
-/// L'état d'un livre pour son écran (LUM-096), relu dans le journal. À
-/// invalider quand une série a changé le journal.
+/// L'état d'un livre pour son écran (LUM-096), d'après l'état en mémoire
+/// du journal. À invalider quand une série a changé le journal.
 
 final class EtatDuLivreFamily extends $Family
     with $FunctionalFamilyOverride<FutureOr<EtatLivre>, String> {
@@ -86,8 +86,8 @@ final class EtatDuLivreFamily extends $Family
         isAutoDispose: true,
       );
 
-  /// L'état d'un livre pour son écran (LUM-096), relu dans le journal. À
-  /// invalider quand une série a changé le journal.
+  /// L'état d'un livre pour son écran (LUM-096), d'après l'état en mémoire
+  /// du journal. À invalider quand une série a changé le journal.
 
   EtatDuLivreProvider call(String idLivre) =>
       EtatDuLivreProvider._(argument: idLivre, from: this);
@@ -95,6 +95,58 @@ final class EtatDuLivreFamily extends $Family
   @override
   String toString() => r'etatDuLivreProvider';
 }
+
+/// Le catalogue des livres (LUM-095) : catégories, pourcentages et
+/// révisions dues, d'après l'état en mémoire du journal. À invalider
+/// quand une série a changé le journal.
+
+@ProviderFor(catalogue)
+final catalogueProvider = CatalogueProvider._();
+
+/// Le catalogue des livres (LUM-095) : catégories, pourcentages et
+/// révisions dues, d'après l'état en mémoire du journal. À invalider
+/// quand une série a changé le journal.
+
+final class CatalogueProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<List<GroupeCatalogue>>,
+          List<GroupeCatalogue>,
+          FutureOr<List<GroupeCatalogue>>
+        >
+    with
+        $FutureModifier<List<GroupeCatalogue>>,
+        $FutureProvider<List<GroupeCatalogue>> {
+  /// Le catalogue des livres (LUM-095) : catégories, pourcentages et
+  /// révisions dues, d'après l'état en mémoire du journal. À invalider
+  /// quand une série a changé le journal.
+  CatalogueProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'catalogueProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$catalogueHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<List<GroupeCatalogue>> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<List<GroupeCatalogue>> create(Ref ref) {
+    return catalogue(ref);
+  }
+}
+
+String _$catalogueHash() => r'40c6ce8b06f52be874e2453cf8478608e4e651fa';
 
 /// Les livres dont la révision peut commencer (5 versets dus au moins,
 /// PROG-09), pour l'accueil (LUM-099). À invalider quand une série a
@@ -147,4 +199,4 @@ final class RevisionsProposeesProvider
 }
 
 String _$revisionsProposeesHash() =>
-    r'837fd72bee30d7cb26c100c73b543204fea9a5b5';
+    r'c36b2d66ff431171efa0a701ed431aaeeef6fbc1';

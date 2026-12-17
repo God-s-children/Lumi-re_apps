@@ -1,6 +1,6 @@
-// LUM-094 : sur un petit écran, le retour et le bouton « Question
-// suivante » arrivent sous le bas de l'écran. Après la réponse, l'écran
-// défile jusqu'à eux ; à la question suivante, il revient en haut.
+// LUM-094 : le retour est calé en bas. Sur un petit écran, « Question
+// suivante » reste touchable sans faire défiler. La question suivante
+// se lit depuis le haut.
 import 'package:domain/domain.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
@@ -72,7 +72,7 @@ void main() {
 
     await afficherPetit(tester, question, result: faux);
     await tester.pumpAndSettle();
-    expect(defilement(tester), greaterThan(0));
+    expect(defilement(tester), 0);
     expect(find.text('Question suivante').hitTestable(), findsOneWidget);
     expect(
       find.text('Ce n\'est pas la bonne réponse.').hitTestable(),
@@ -97,7 +97,7 @@ void main() {
     await tester.pumpAndSettle();
     await afficherPetit(tester, question, result: faux);
     await tester.pumpAndSettle();
-    expect(defilement(tester), greaterThan(0));
+    expect(find.text('Question suivante').hitTestable(), findsOneWidget);
 
     await afficherPetit(tester, questionDu(PatternId.chapter));
     await tester.pumpAndSettle();

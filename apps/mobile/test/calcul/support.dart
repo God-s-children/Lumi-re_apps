@@ -94,6 +94,9 @@ class CorpusCompte implements CorpusRepository {
   Future<List<VerseAnnotation>> levelAnnotations(String bookId, int level) =>
       _lire(() => _c.levelAnnotations(bookId, level));
   @override
+  Future<Map<String, List<String>>> eligibleVerseIdsByBook() =>
+      _lire(_c.eligibleVerseIdsByBook);
+  @override
   Future<List<LevelAllocation>> levelAllocations(String bookId) =>
       _lire(() => _c.levelAllocations(bookId));
   @override

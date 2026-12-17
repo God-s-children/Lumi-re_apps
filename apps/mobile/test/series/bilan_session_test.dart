@@ -109,8 +109,8 @@ void main() {
       final s = await ouvrir(banque: banqueComplete());
       await toutJuste(s);
       final b = s.bilan!;
-      expect(b.score, 7);
-      expect(b.total, 7);
+      expect(b.score, FakeSeriesGenerator.sampleQuestions().length);
+      expect(b.total, FakeSeriesGenerator.sampleQuestions().length);
       expect(b.thresholdPercent, 60);
       expect(b.passed, isTrue);
       expect(b.percentBefore, 0);
@@ -180,7 +180,10 @@ void main() {
       expect(s.finie, isFalse);
       final reprise = await ouvrir();
       expect(reprise.finie, isTrue);
-      expect(reprise.bilan?.score, 7);
+      expect(
+        reprise.bilan?.score,
+        FakeSeriesGenerator.sampleQuestions().length,
+      );
       final fins = (await journal.all()).whereType<SeriesEvent>().where(
         (e) => e.seriesEventType == SeriesEventType.completed,
       );

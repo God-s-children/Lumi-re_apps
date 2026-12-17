@@ -208,6 +208,8 @@ int _gridRowFor(PatternId pattern, int seed) => switch (pattern) {
   PatternId.order => 4,
   PatternId.who => 2,
   PatternId.trueFalse => 5,
+  PatternId.writeVerse => 1,
+  PatternId.citeReference => 1,
 };
 
 Question? _generate({
@@ -308,6 +310,24 @@ Question? _generate({
         if (q != null) return q;
       }
       return null;
+    case PatternId.writeVerse:
+      return generateWriteVerse(
+        verse: verse,
+        annotation: annotation,
+        book: book,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+      );
+    case PatternId.citeReference:
+      return generateCiteReference(
+        verse: verse,
+        annotation: annotation,
+        book: book,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+      );
     case PatternId.trueFalse:
       for (final speech in speakers) {
         if (speech.verseId != verse.id) continue;

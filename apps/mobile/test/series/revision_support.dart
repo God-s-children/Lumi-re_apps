@@ -34,9 +34,9 @@ JournalEvent reponseFausse(String verset, DateTime quand) =>
 /// Un générateur de test. En révision, il sert les questions de l'extrait
 /// qui portent sur un verset dû. Il garde la dernière demande reçue.
 ///
-/// Le faux générateur du domaine n'a que 7 questions : une fois posées, il
-/// n'aurait plus rien de nouveau pour une révision (GEN-09). Ici, les
-/// empreintes déjà servies ne l'empêchent pas de répondre.
+/// Le faux générateur du domaine n'a qu'une question par patron : une fois
+/// posées, il n'aurait plus rien de nouveau pour une révision (GEN-09).
+/// Ici, les empreintes déjà servies ne l'empêchent pas de répondre.
 class GenerateurRevision implements SeriesGenerator {
   SeriesRequest? derniereDemande;
 

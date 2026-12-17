@@ -1,0 +1,16 @@
+# PostgreSQL local pour le développement et les tests (LUM-142).
+# Mot de passe de développement uniquement : il ne sert jamais en production.
+services:
+  postgres:
+    image: postgres:16.11
+    environment:
+      POSTGRES_USER: lumiere
+      POSTGRES_PASSWORD: lumiere
+      POSTGRES_DB: lumiere
+    ports:
+      - "54329:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lumiere -d lumiere"]
+      interval: 2s
+      timeout: 5s
+      retries: 20

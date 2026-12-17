@@ -34,7 +34,11 @@ Commandes :
            build/rapport_allocation.md (LUM-027)
   encouragements check
            contrôle data/encouragements/banque.yaml : clés, déclencheurs,
-           variables de la liste fermée, messages actifs relus (LUM-081)
+           variables de la liste fermée, messages actifs relus (LUM-081).
+           Si data/encouragements/grammaires.yaml existe, énumère les
+           combinaisons et exige qu'elles soient dans
+           expansions_relues.txt (LUM-082) ; sinon écrit
+           build/expansions_a_relire.txt
   sample --livre <Livre> [--n 50] [--graine 1] [--forcer]
            tire n versets du livre (tous s'il en a moins), de façon
            reproductible, et écrit docs/relectures/<Livre>.csv à remplir
@@ -54,7 +58,9 @@ Commandes :
            pericopes.yaml (LUM-032)
   build [--check]
            construit build/corpus.sqlite et build/manifest.json avec les
-           livres de data/livres.yaml et le palier B de data/annotations/ ;
+           livres de data/livres.yaml et le palier B de data/annotations/.
+           Les livres sans annotation relue reçoivent les titres de section,
+           les paroles de Jésus et, à la lecture, les noms du lexique.
            --check construit deux fois et vérifie que le résultat est
            identique et sous 25 Mo (LUM-016)
 ''';

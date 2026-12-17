@@ -10,6 +10,9 @@ class ReponseSaisie extends StatelessWidget {
     required this.controllers,
     required this.onSubmit,
     this.enabled = true,
+    this.label,
+    this.maxLines = 1,
+    this.capitalization = TextCapitalization.none,
     super.key,
   });
 
@@ -20,10 +23,18 @@ class ReponseSaisie extends StatelessWidget {
   final VoidCallback onSubmit;
   final bool enabled;
 
+  /// Libellé du champ quand il n'y en a qu'un. Sinon, « Mot manquant ».
+  final String? label;
+
+  /// Plusieurs lignes pour écrire un verset entier.
+  final int maxLines;
+  final TextCapitalization capitalization;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final n = controllers.length;
+    final plusieursLignes = maxLines > 1;
     return Column(
       children: [
         for (var i = 0; i < n; i++)
@@ -35,17 +46,28 @@ class ReponseSaisie extends StatelessWidget {
               autofocus: i == 0,
               autocorrect: false,
               enableSuggestions: false,
-              textCapitalization: TextCapitalization.none,
-              textInputAction: i == n - 1
-                  ? TextInputAction.done
-                  : TextInputAction.next,
-              onSubmitted: (_) {
-                if (i == n - 1) onSubmit();
-              },
+              keyboardType: plusieursLignes
+                  ? TextInputType.multiline
+                  : TextInputType.text,
+              minLines: plusieursLignes ? 3 : 1,
+              maxLines: maxLines,
+              textCapitalization: capitalization,
+              textInputAction: plusieursLignes
+                  ? TextInputAction.newline
+                  : (i == n - 1 ? TextInputAction.done : TextInputAction.next),
+              scrollPadding: const EdgeInsets.only(bottom: 96),
+              onSubmitted: plusieursLignes
+                  ? null
+                  : (_) {
+                      if (i == n - 1) onSubmit();
+                    },
               decoration: InputDecoration(
-                labelText: n == 1
-                    ? l10n.questionTrouUnique
-                    : l10n.questionTrou(i + 1),
+                labelText:
+                    label ??
+                    (n == 1
+                        ? l10n.questionTrouUnique
+                        : l10n.questionTrou(i + 1)),
+                alignLabelWithHint: plusieursLignes,
                 border: const OutlineInputBorder(),
               ),
             ),

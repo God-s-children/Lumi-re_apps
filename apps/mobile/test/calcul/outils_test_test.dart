@@ -142,8 +142,8 @@ void main() {
     );
 
     test(
-      'en imposant chaque ligne, on voit 6 des 7 patrons sur le corpus '
-      'embarqué ; « épisode » attend les péricopes de Marc (LUM-036)',
+      'en imposant chaque ligne, les 7 patrons sortent sur le corpus '
+      'embarqué (locuteurs et péricopes de Marc)',
       () async {
         final corpus = (await ouvrirDonnees()).corpus;
         final vus = <PatternId>{};
@@ -167,10 +167,44 @@ void main() {
           PatternId.fillBlankTyped,
           PatternId.who,
           PatternId.chapter,
+          PatternId.episode,
           PatternId.order,
           PatternId.trueFalse,
         });
       },
     );
+
+    test('Luc et la Genèse ne sont pas seulement des phrases à trou', () async {
+      final corpus = (await ouvrirDonnees()).corpus;
+
+      Future<Set<PatternId>> patrons(String livre, int ligne) async {
+        final instantane = await chargerInstantane(
+          corpus,
+          livre,
+          ligneDeGrille: ligne,
+        );
+        final vus = <PatternId>{};
+        for (var i = 0; i < 3; i++) {
+          final serie = await DiscoverySeriesGenerator(instantane).buildSeries(
+            decouverte(i, niveau: ligne).copyWith(bookId: livre),
+          );
+          vus.addAll([
+            for (final q in serie?.questions ?? const <Question>[]) q.patternId,
+          ]);
+        }
+        return vus;
+      }
+
+      final luc = await patrons('Luke', 3);
+      expect(luc, contains(PatternId.episode));
+      expect(luc, isNot({PatternId.fillBlankChoice}));
+
+      final genese = await patrons('Gen', 1);
+      expect(
+        genese,
+        anyOf(contains(PatternId.who), contains(PatternId.chapter)),
+      );
+      expect(genese, isNot({PatternId.fillBlankChoice}));
+    });
   });
 }

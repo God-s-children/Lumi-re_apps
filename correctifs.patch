@@ -1,0 +1,397 @@
+diff --git a/packages/corpus_tools/lib/annotation/eligibilite.dart b/packages/corpus_tools/lib/annotation/eligibilite.dart
+index fa49e63..0db61c2 100644
+--- a/packages/corpus_tools/lib/annotation/eligibilite.dart
++++ b/packages/corpus_tools/lib/annotation/eligibilite.dart
+@@ -96,29 +96,44 @@ const _d = MotifExclusion.denombrement;
+ /// accents, ponctuation remplacée par des espaces.
+ const List<_Motif> _motifs = [
+   _Motif(_g, r'\bengendra\b'),
+-  _Motif(_g, r'\bfils d', occurrences: 2, nomsPropres: 3),
++  _Motif(_g, r'\bfils d(?!e l homme)', occurrences: 2, nomsPropres: 3),
+   _Motif(_d, r'\bmille\b', aussi: r'\bcents?\b'),
+   _Motif(_g, r'\bvecut\b.*\bans\b|\bjours d.*\bfurent de\b.*\bans\b'),
+   _Motif(
+     _l,
+     r'\b(voici|ce sont la|tels sont|telles sont|c etaient|ce furent) '
+     r'(les|la|le) (fils|filles|chefs|familles|posterite|generations|noms|'
+-    r'descendants)\b',
++    r'descendants|rois)(?! de l homme)\b',
+   ),
+   _Motif(_l, r'\bchef\b', occurrences: 3),
+   _Motif(_g, r'\bnaquit\b', nomsPropres: 2),
+   _Motif(_l, r'\bselon leurs (familles|generations)\b'),
+   _Motif(_l, r'\bmourut\b.*\bregna\b'),
+-  _Motif(_l, r'^(et )?(les )?(fils|filles) d'),
++  // Listes généalogiques (« Les fils de Japhet furent… », « Les fils de
++  // Gomer: A… »). Évite les récits (« Les fils de Zébédée… s'approchèrent »).
++  _Motif(
++    _l,
++    r'^(et )?(les )?(fils|filles) d(?!e l homme).*\b(furent|sont)\b',
++  ),
++  // Listes courtes « Les fils de X: A, B, C » (pas un récit long).
++  _Motif(
++    _l,
++    r'^(et )?(les )?(fils|filles) d(?!e l homme)\w* \w+( \w+){1,14}$',
++  ),
++  // « Fils de X… » en tête (1 Chroniques), hors « Fils de l'homme ».
++  _Motif(_l, r'^fils d(?!e l homme)', nomsPropres: 2),
+   _Motif(_g, r'\bson fils\b', occurrences: 2),
+   _Motif(
+     _l,
+-    r'\b(premier ne|second|troisieme|quatrieme|cinquieme|sixieme|septieme|'
+-    r'huitieme|neuvieme|dixieme)\b',
++    r'(?<!\b(a|au|de) la )\b(premier ne|second|troisieme|quatrieme|cinquieme|'
++    r'sixieme|septieme|huitieme|neuvieme|dixieme)\b(?! (heure|jour|mois|fois))',
+     occurrences: 2,
+   ),
+-  _Motif(_g, r'\b(naquirent|enfanta|engendrerent)\b', nomsPropres: 3),
+-  _Motif(_l, r'\bposterite d'),
++  // Seuil 4 : évite Gn 4:1 (récit Adam/Ève/Caïn), garde les listes longues.
++  _Motif(_g, r'\b(naquirent|enfanta|engendrerent)\b', nomsPropres: 4),
++  // Seuil 3 : évite Rm 11:1 (Abraham, Benjamin), garde les listes de postérité.
++  _Motif(_l, r'\bposterite d', nomsPropres: 3),
++  _Motif(_g, r'\blivre de la posterite\b'),
+   _Motif(_d, r'\btotal des\b'),
+   _Motif(
+     _l,
+@@ -127,6 +142,7 @@ const List<_Motif> _motifs = [
+   ),
+   _Motif(_l, r'\bchefs? de (famille|maison)'),
+   _Motif(_g, r'\ble nom de sa femme\b'),
++  // « des fils de … » en tête : listes (1 Chr), pas les récits « Les fils de ».
+   _Motif(_l, r'^des (fils|\w+ites)\b'),
+   _Motif(
+     _l,
+diff --git a/packages/corpus_tools/lib/annotation/masquables.dart b/packages/corpus_tools/lib/annotation/masquables.dart
+index d1e0ddc..d902f81 100644
+--- a/packages/corpus_tools/lib/annotation/masquables.dart
++++ b/packages/corpus_tools/lib/annotation/masquables.dart
+@@ -23,9 +23,76 @@ abstract final class CategorieMot {
+   static const autre = 'autre';
+ }
+ 
++/// Mot : lettres, éventuellement liées par un tiret (`Tais-toi`, `est-ce`).
++/// L'apostrophe n'est pas un lien : `l'homme` reste deux jetons, et les
++/// mots entiers du type `aujourd'hui` sont filtrés à part.
+ final RegExp _mot = RegExp(r'\p{L}+(?:-\p{L}+)*', unicode: true);
+ final RegExp _lettre = RegExp(r'\p{L}', unicode: true);
+ 
++/// Caractères ignorés avant un mot pour savoir s'il commence une phrase.
++const String _ouvrants = ' \t«‹"“([—–-';
++
++/// Ponctuation qui termine une phrase.
++const String _finsDePhrase = '.!?:…';
++
++/// Mots entiers coupés par l'apostrophe (formes affichées, minuscules).
++const List<String> _motsEntiersVides = [
++  "aujourd'hui",
++  'aujourd’hui',
++  "quelqu'un",
++  'quelqu’un',
++];
++
++/// Clitiques admis dans un composé (`a-t-il`, `est-ce`).
++const Set<String> _clitiques = {
++  't',
++  'ce',
++  'il',
++  'elle',
++  'on',
++  'je',
++  'tu',
++  'nous',
++  'vous',
++};
++
++/// Teste si le mot à [position] commence une phrase.
++bool _debutDePhrase(String texte, int position) {
++  var i = position - 1;
++  while (i >= 0 && _ouvrants.contains(texte[i])) {
++    i--;
++  }
++  return i < 0 || _finsDePhrase.contains(texte[i]);
++}
++
++/// Teste si [start, end) est un fragment d'un mot entier vide (apostrophe).
++bool _estFragmentMotEntierVide(String texte, int start, int end) {
++  final lower = texte.toLowerCase();
++  for (final mot in _motsEntiersVides) {
++    var from = 0;
++    while (true) {
++      final i = lower.indexOf(mot, from);
++      if (i < 0) break;
++      if (start >= i && end <= i + mot.length) return true;
++      from = i + 1;
++    }
++  }
++  return false;
++}
++
++/// Teste si un mot composé est formé uniquement de mots vides ou clitiques.
++bool _estComposeDeMotsVides(String forme, Set<String> motsVides) {
++  if (!forme.contains('-')) return false;
++  final parties = forme.split('-');
++  for (final partie in parties) {
++    final n = normaliser(partie);
++    if (!motsVides.contains(n) && !_clitiques.contains(n)) {
++      return false;
++    }
++  }
++  return true;
++}
++
+ /// Un mot masquable d'un verset.
+ class MotMasquable {
+   /// Crée un mot masquable.
+@@ -125,10 +192,15 @@ class CalculMasquables {
+     for (final m in _mot.allMatches(texte)) {
+       final forme = m.group(0)!;
+       final n = normaliser(forme);
+-      if (motsVides.contains(n) || negations.contains(n)) continue;
++      if (motsVides.contains(n) ||
++          negations.contains(n) ||
++          _estFragmentMotEntierVide(texte, m.start, m.end) ||
++          _estComposeDeMotsVides(forme, motsVides)) {
++        continue;
++      }
+       final categorie = nomsPropres.contains(forme)
+           ? CategorieMot.nomPropre
+-          : titresDivins.contains(forme)
++          : (titresDivins.contains(forme) && !_debutDePhrase(texte, m.start))
+           ? CategorieMot.titreDivin
+           : CategorieMot.autre;
+       final bonus = switch (categorie) {
+diff --git a/packages/corpus_tools/lib/annotation/palier_a.dart b/packages/corpus_tools/lib/annotation/palier_a.dart
+index c6be8cd..e1a971a 100644
+--- a/packages/corpus_tools/lib/annotation/palier_a.dart
++++ b/packages/corpus_tools/lib/annotation/palier_a.dart
+@@ -49,7 +49,7 @@ Map<String, StatutEligibilite> statutsEligibilite(
+     ReglesEligibilite(
+       motsVides: lexiques.motsVides,
+       negations: lexiques.negations,
+-      nomsPropres: lexiques.formesNomsPropres,
++      nomsPropres: lexiques.formesNomsPropresCandidats,
+     ).evaluerTout(
+       versets,
+       derogations: lireDerogations(
+@@ -95,9 +95,14 @@ class LexiquesPalierA {
+   /// Titres divins (formes exactes).
+   final Set<String> titresDivins;
+ 
+-  /// Formes exactes des noms propres.
++  /// Formes validées des noms propres (hors `a_verifier`) : masquables.
+   late final Set<String> formesNomsPropres = nomsPropres.formes.toSet();
+ 
++  /// Formes candidates (y compris `a_verifier`) : éligibilité.
++  late final Set<String> formesNomsPropresCandidats = nomsPropres
++      .formesCandidats
++      .toSet();
++
+   /// Calcul des mots masquables pour les versets d'**un** livre (LUM-024).
+   CalculMasquables masquables(List<(String, String)> versetsDuLivre) =>
+       CalculMasquables(
+diff --git a/packages/corpus_tools/lib/lexiques/noms_propres_lexique.dart b/packages/corpus_tools/lib/lexiques/noms_propres_lexique.dart
+index 0fbafa8..a700cb2 100644
+--- a/packages/corpus_tools/lib/lexiques/noms_propres_lexique.dart
++++ b/packages/corpus_tools/lib/lexiques/noms_propres_lexique.dart
+@@ -150,8 +150,20 @@ class LexiqueNomsPropres {
+       aTrancher.isEmpty &&
+       aVerifier.isEmpty;
+ 
+-  /// Toutes les formes des noms validés.
+-  List<String> get formes => [for (final n in noms) ...n.formes];
++  /// Formes des noms validés (exclut les entrées `a_verifier`).
++  ///
++  /// Sert aux mots masquables : une entrée douteuse ne doit pas recevoir le
++  /// bonus `nom_propre` (revue #142).
++  List<String> get formes => [
++    for (final n in noms)
++      if (!n.aVerifier) ...n.formes,
++  ];
++
++  /// Toutes les formes candidates, y compris `a_verifier`.
++  ///
++  /// Sert aux heuristiques d'éligibilité (ratio de noms, motifs à seuil) :
++  /// le premier jet marque encore beaucoup de vrais noms `a_verifier`.
++  List<String> get formesCandidats => [for (final n in noms) ...n.formes];
+ }
+ 
+ List<YamlMap> _liste(YamlMap racine, String cle) {
+diff --git a/packages/corpus_tools/test/correctifs_revue_test.dart b/packages/corpus_tools/test/correctifs_revue_test.dart
+new file mode 100644
+index 0000000..044ff02
+--- /dev/null
++++ b/packages/corpus_tools/test/correctifs_revue_test.dart
+@@ -0,0 +1,159 @@
++// Tests pour les correctifs de la revue Djo145 (#142, #144, #145).
++import 'dart:io';
++
++import 'package:corpus_tools/annotation/eligibilite.dart';
++import 'package:corpus_tools/annotation/masquables.dart';
++import 'package:corpus_tools/annotation/palier_a.dart';
++import 'package:corpus_tools/integrity/integrite.dart';
++import 'package:corpus_tools/lexiques/lexique.dart';
++import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
++import 'package:path/path.dart' as p;
++import 'package:test/test.dart';
++
++void main() {
++  final racine = trouverRacine(Directory.current);
++  final data = p.join(racine.path, 'data');
++  final lexiques = LexiquesPalierA.lire(data);
++  final versets = textesVersets(data);
++  final statuts = statutsEligibilite(data, versets, lexiques);
++
++  final parLivre = <String, List<(String, String)>>{};
++  for (final (id, texte) in versets) {
++    parLivre.putIfAbsent(id.split('.').first, () => []).add((id, texte));
++  }
++
++  CalculMasquables calcul(String livre) =>
++      lexiques.masquables(parLivre[livre]!);
++
++  String texte(String id) => parLivre[id.substring(0, id.indexOf('.'))]!
++      .firstWhere((v) => v.$1 == id)
++      .$2;
++
++  group('Correctif #142 : entrées a_verifier exclues', () {
++    test('les formes a_verifier ne sont pas utilisées', () {
++      final lexique = lexiques.nomsPropres;
++      final aVerifier = lexique.aVerifier;
++      final formes = lexique.formes.toSet();
++
++      for (final nom in aVerifier) {
++        for (final forme in nom.formes) {
++          expect(formes, isNot(contains(forme)),
++              reason: '$forme (a_verifier) ne doit pas être dans formes');
++        }
++      }
++    });
++
++    test('Heureux et Pause ne sont plus des noms propres', () {
++      final ps3 = calcul('Ps').pour(texte('Ps.3.3'));
++      final mt5 = calcul('Matt').pour(texte('Matt.5.3'));
++      final pause = ps3.where((m) => m.forme == 'Pause');
++      final heureux = mt5.where((m) => m.forme == 'Heureux');
++      for (final m in pause) {
++        expect(
++          m.categorie,
++          isNot(equals(CategorieMot.nomPropre)),
++          reason: 'Pause (a_verifier) ne doit pas être nom_propre',
++        );
++      }
++      for (final m in heureux) {
++        expect(
++          m.categorie,
++          isNot(equals(CategorieMot.nomPropre)),
++          reason: 'Heureux (a_verifier) ne doit pas être nom_propre',
++        );
++      }
++    });
++  });
++
++  group('Correctif #142 : Fils en début de phrase', () {
++    test('Fils en début de phrase (Ez 2:1) n\'est pas un titre divin', () {
++      final ezek = calcul('Ezek');
++      final mots = ezek.pour(texte('Ezek.2.1'));
++      final fils = mots.where((m) => m.forme == 'Fils');
++
++      if (fils.isNotEmpty) {
++        expect(fils.first.categorie, isNot(equals(CategorieMot.titreDivin)),
++            reason: 'Fils en début de phrase ne doit pas être titre_divin');
++      }
++    });
++
++    test('Esprit en début de phrase (Mc 9:25) n\'est pas un titre divin', () {
++      final marc = calcul('Mark');
++      final mots = marc.pour(texte('Mark.9.25'));
++      final esprit = mots.where((m) => m.forme == 'Esprit');
++
++      if (esprit.isNotEmpty) {
++        expect(esprit.first.categorie, isNot(equals(CategorieMot.titreDivin)),
++            reason: 'Esprit (démon) en début de phrase ne doit pas être titre_divin');
++      }
++    });
++
++    test('Fils hors début de phrase (Mc 1:11) est un titre divin', () {
++      final marc = calcul('Mark');
++      final mots = marc.pour(texte('Mark.1.11'));
++      final fils = mots.where((m) => m.forme == 'Fils');
++
++      if (fils.isNotEmpty) {
++        expect(fils.first.categorie, equals(CategorieMot.titreDivin),
++            reason: 'Fils hors début de phrase doit être titre_divin');
++      }
++    });
++  });
++
++  group('Correctif #144 : motifs d\'éligibilité trop larges', () {
++    final versetsEligibles = {
++      'Mark.10.35': 'Les fils de Zébédée',
++      'Mark.14.41': 'le Fils de l\'homme est livré',
++      'Mark.15.33': 'sixième heure... neuvième heure',
++      'Gen.2.2': 'au septième jour',
++      'Gen.4.1': 'Adam, Ève, Caïn',
++      'John.21.17': 'pour la troisième fois',
++      'Rom.11.1': 'postérité d\'Abraham',
++    };
++
++    versetsEligibles.forEach((id, description) {
++      test('$id ($description) est éligible', () {
++        expect(statuts[id]?.eligible, isTrue,
++            reason: '$id doit être éligible');
++      });
++    });
++  });
++
++  group('Correctif #145 : mots coupés et composés de mots vides', () {
++    test('aujourd\'hui n\'est pas masquable', () {
++      final marc = calcul('Mark');
++      final mots = marc.pour('Jésus dit aujourd\'hui à Pierre la vérité.');
++
++      expect(mots.map((m) => m.forme), isNot(contains('aujourd')));
++      expect(mots.map((m) => m.forme), isNot(contains('hui')));
++    });
++
++    test('quelqu\'un n\'est pas masquable', () {
++      final marc = calcul('Mark');
++      final mots = marc.pour(texte('Mark.4.23'));
++
++      expect(mots.map((m) => m.forme), isNot(contains('quelqu')));
++    });
++
++    test('est-ce n\'est pas masquable', () {
++      final marc = calcul('Mark');
++      final mots = marc.pour('Est-ce lui qui vient?');
++
++      expect(mots.map((m) => m.forme), isNot(contains('est-ce')));
++    });
++
++    test('lui-même n\'est pas masquable', () {
++      final marc = calcul('Mark');
++      final mots = marc.pour('Il le dit lui-même à Pierre.');
++
++      expect(mots.map((m) => m.forme), isNot(contains('lui-même')));
++    });
++
++    test('a-t-il n\'est pas masquable', () {
++      final marc = calcul('Mark');
++      final mots = marc.pour('A-t-il dit la vérité?');
++
++      expect(mots.map((m) => m.forme), isNot(contains('a-t-il')));
++    });
++  });
++}
+diff --git a/packages/corpus_tools/test/eligibilite_test.dart b/packages/corpus_tools/test/eligibilite_test.dart
+index ac90f21..bf398a3 100644
+--- a/packages/corpus_tools/test/eligibilite_test.dart
++++ b/packages/corpus_tools/test/eligibilite_test.dart
+@@ -18,7 +18,7 @@ void main() {
+     negations: lireLexique(File(p.join(data, 'lexiques', 'negations.txt'))),
+     nomsPropres: LexiqueNomsPropres.lire(
+       File(p.join(data, 'lexiques', 'noms_propres.yaml')),
+-    ).formes.toSet(),
++    ).formesCandidats.toSet(),
+   );
+   final derogations = lireDerogations(
+     File(p.join(data, 'regles', 'derogations_eligibilite.yaml')),

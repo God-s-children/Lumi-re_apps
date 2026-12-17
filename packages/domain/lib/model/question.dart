@@ -19,7 +19,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'question.freezed.dart';
 part 'question.g.dart';
 
-/// Les 7 patrons de question (section 9). Entre parenthèses, le nom de la
+/// Les patrons de question (section 9). Entre parenthèses, le nom de la
 /// feuille de route.
 @JsonEnum(fieldRename: FieldRename.snake)
 enum PatternId {
@@ -43,12 +43,18 @@ enum PatternId {
 
   /// Vrai ou faux, sur une affirmation à propos d'un verset affiché tel quel
   /// (`VF`, palier B).
-  trueFalse;
+  trueFalse,
+
+  /// « Écrivez Jean 1:1 » : la référence est donnée, le texte est tapé.
+  writeVerse,
+
+  /// Le texte est affiché, la référence (livre chapitre:verset) est tapée.
+  citeReference;
 
   /// Le mode de réponse de ce patron.
   AnswerMode get answerMode => switch (this) {
     fillBlankChoice || chapter || episode || who => AnswerMode.choice,
-    fillBlankTyped => AnswerMode.typing,
+    fillBlankTyped || writeVerse || citeReference => AnswerMode.typing,
     order => AnswerMode.ordering,
     trueFalse => AnswerMode.trueFalse,
   };

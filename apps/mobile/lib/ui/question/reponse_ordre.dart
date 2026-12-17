@@ -52,6 +52,9 @@ class ReponseOrdre extends StatelessWidget {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   IconButton(
+                    style: IconButton.styleFrom(
+                      minimumSize: const Size(48, 48),
+                    ),
                     tooltip: l10n.questionMonter,
                     icon: const Icon(Icons.arrow_upward),
                     onPressed: actif && position > 0
@@ -59,6 +62,9 @@ class ReponseOrdre extends StatelessWidget {
                         : null,
                   ),
                   IconButton(
+                    style: IconButton.styleFrom(
+                      minimumSize: const Size(48, 48),
+                    ),
                     tooltip: l10n.questionDescendre,
                     icon: const Icon(Icons.arrow_downward),
                     onPressed: actif && position < order.length - 1

@@ -27,6 +27,7 @@ import 'package:corpus_tools/annotation/masquables.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
 import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/annotation/palier_b.dart';
+import 'package:corpus_tools/annotation/palier_b_automatique.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus/schema.dart';
@@ -209,7 +210,9 @@ Manifeste construireCorpus({
           chapitre,
           numero,
           v.texte,
-          v.texteNormalise,
+          // La forme normalisée se recalcule à la lecture. La stocker
+          // deux fois ferait dépasser 25 Mo dès qu'on ajoute les autres livres.
+          '',
         ]);
         final statut = palier.statuts[v.id]!;
         db.execute(
@@ -271,6 +274,10 @@ Manifeste construireCorpus({
         textes: textes,
         ords: ords,
       );
+      final usfm = Directory(
+        p.join(dossierAnnotations.path, '..', 'source', 'fraLSG', 'usfm'),
+      );
+      completerPalierBDepuisLeTexte(db, dossierUsfm: usfm);
     }
 
     for (final (cle, valeur) in [

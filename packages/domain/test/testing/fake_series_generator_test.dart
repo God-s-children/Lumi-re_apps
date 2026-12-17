@@ -1,5 +1,5 @@
 // LUM-040 : FakeSeriesGenerator renvoie une question valide de chacun des
-// 7 patrons, au texte exact de la Segond (décision D24).
+// patrons, au texte exact de la Segond (décision D24).
 import 'package:domain/domain.dart';
 import 'package:domain/testing/testing.dart';
 import 'package:test/test.dart';
@@ -8,7 +8,7 @@ void main() {
   final questions = FakeSeriesGenerator.sampleQuestions();
   final versets = {for (final v in markSampleVerses) v.id: v};
 
-  test('une question de chacun des 7 patrons', () {
+  test('une question de chaque patron', () {
     expect(questions.map((q) => q.patternId), PatternId.values);
   });
 
@@ -28,7 +28,10 @@ void main() {
   });
 
   test('les empreintes sont uniques et recalculables (GEN-03)', () {
-    expect(questions.map((q) => q.fingerprint).toSet(), hasLength(7));
+    expect(
+      questions.map((q) => q.fingerprint).toSet(),
+      hasLength(questions.length),
+    );
     for (final q in questions) {
       expect(q.fingerprint, matches(RegExp(r'^[0-9a-f]{32}$')));
       expect(
@@ -82,10 +85,10 @@ void main() {
     const generateur = FakeSeriesGenerator();
 
     test(
-      'découverte : les 7 questions, puis plus rien quand tout est vu',
+      'découverte : une question par patron, puis plus rien quand tout est vu',
       () async {
         final serie = (await generateur.buildSeries(demande()))!;
-        expect(serie.questions, hasLength(7));
+        expect(serie.questions, hasLength(questions.length));
         expect(serie.state, SeriesState.inProgress);
         expect(serie.id, 'serie-1');
         final tout = [for (final q in questions) ...q.supportVerseIds];

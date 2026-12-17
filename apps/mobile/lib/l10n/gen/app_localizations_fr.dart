@@ -25,6 +25,14 @@ class AppLocalizationsFr extends AppLocalizations {
   String get livresTitre => 'Livres';
 
   @override
+  String get catalogueCouvert => 'Couvert';
+
+  @override
+  String cataloguePourcentage(int pourcentage) {
+    return '$pourcentage %';
+  }
+
+  @override
   String livreNiveau(int n) {
     return 'Niveau $n';
   }
@@ -51,7 +59,13 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String livreCommentOuvrir(int n) {
-    return 'Validez $n séries du niveau précédent pour l\'ouvrir.';
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Validez $n séries du niveau précédent pour l\'ouvrir.',
+      one: 'Validez 1 série du niveau précédent pour l\'ouvrir.',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -123,6 +137,118 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get introTitre => 'Introduction';
+
+  @override
+  String get introPrincipe =>
+      'Lumière vous fait parcourir la Bible, livre par livre, sous forme de questions. Aucune question n\'est inventée : chacune vient du texte de la Louis Segond 1910.';
+
+  @override
+  String get introRevision =>
+      'Les versets ratés reviennent en révision : un jour plus tard, puis 3, 7, 14 et 30 jours.';
+
+  @override
+  String get introCompte =>
+      'Aucun compte n\'est nécessaire. Votre progression reste sur cet appareil. Exportez une sauvegarde depuis les paramètres pour ne pas la perdre.';
+
+  @override
+  String get introSuivant => 'Suivant';
+
+  @override
+  String get introCommencer => 'Commencer';
+
+  @override
+  String get parametresTaille => 'Taille du texte';
+
+  @override
+  String parametresTailleValeur(int pourcentage) {
+    return '$pourcentage %';
+  }
+
+  @override
+  String get parametresTheme => 'Thème';
+
+  @override
+  String get parametresThemeSysteme => 'Système';
+
+  @override
+  String get parametresThemeClair => 'Clair';
+
+  @override
+  String get parametresThemeSombre => 'Sombre';
+
+  @override
+  String get parametresRapports => 'Envoyer les rapports de plantage';
+
+  @override
+  String get parametresSauvegarde => 'Sauvegarde';
+
+  @override
+  String get parametresExporter => 'Exporter la sauvegarde';
+
+  @override
+  String get parametresImporter => 'Importer une sauvegarde';
+
+  @override
+  String parametresImportee(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n réponses ajoutées.',
+      one: '1 réponse ajoutée.',
+      zero: 'Aucune réponse nouvelle.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get parametresSauvegardeRefusee =>
+      'Ce fichier n\'est pas une sauvegarde Lumière valide.';
+
+  @override
+  String get parametresReinitialiser => 'Réinitialiser un livre';
+
+  @override
+  String get parametresReinitialiserChoix => 'Livre à réinitialiser';
+
+  @override
+  String get parametresReinitialiser1 => 'Confirmer la réinitialisation';
+
+  @override
+  String get parametresReinitialiser2 =>
+      'Confirmer une seconde fois : la progression de ce livre sera effacée.';
+
+  @override
+  String parametresReinitialise(String nom) {
+    return '$nom a été réinitialisé.';
+  }
+
+  @override
+  String get aProposSegond =>
+      'Bible Louis Segond 1910, domaine public, canon de 66 livres.';
+
+  @override
+  String get aProposOpenBible =>
+      'Références croisées : OpenBible.info, licence CC-BY.';
+
+  @override
+  String get aProposLicences => 'Licences des bibliothèques';
+
+  @override
+  String aProposVersion(String version) {
+    return 'Version de l\'application : $version';
+  }
+
+  @override
+  String aProposCorpus(String version) {
+    return 'Version du corpus : $version';
+  }
+
+  @override
+  String get aProposConfidentialite => 'Politique de confidentialité';
+
+  @override
+  String get aProposConfidentialiteTexte =>
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
 
   @override
   String get ecranProvisoire =>
@@ -249,6 +375,15 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get questionTrouUnique => 'Mot manquant';
+
+  @override
+  String get questionSaisieVerset => 'Texte du verset';
+
+  @override
+  String get questionSaisieReference => 'Référence';
+
+  @override
+  String get questionContexte => 'Versets autour';
 
   @override
   String get questionMonter => 'Monter';
@@ -435,4 +570,73 @@ class AppLocalizationsFr extends AppLocalizations {
   String bilanNiveauTermine(int n) {
     return 'Niveau $n terminé : tous ses versets sont vus.';
   }
+
+  @override
+  String get compteTitre => 'Compte';
+
+  @override
+  String get compteExplication =>
+      'Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L\'application reste utilisable sans compte.';
+
+  @override
+  String get compteConnexion => 'Se connecter avec Google';
+
+  @override
+  String get compteNonConfigure =>
+      'Le projet Google Cloud n\'est pas encore créé. Vous pouvez continuer sans compte.';
+
+  @override
+  String compteFusion(int n) {
+    return '$n réponses de cet appareil ont été ajoutées à votre compte.';
+  }
+
+  @override
+  String get compteAutre =>
+      'Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.';
+
+  @override
+  String get compteEffacer =>
+      'Effacer les données de cet appareil puis se connecter';
+
+  @override
+  String get compteDeconnexion => 'Se déconnecter';
+
+  @override
+  String get compteGarderQuestion => 'Garder la progression sur cet appareil ?';
+
+  @override
+  String get compteGarder => 'Garder la progression';
+
+  @override
+  String get compteOublier => 'Oublier la progression de cet appareil';
+
+  @override
+  String get compteExporter => 'Exporter mes données';
+
+  @override
+  String get compteSupprimer => 'Supprimer mon compte';
+
+  @override
+  String get compteSupprimer1 =>
+      'Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.';
+
+  @override
+  String get compteSupprimer2 =>
+      'Confirmez une seconde fois la suppression du compte.';
+
+  @override
+  String get compteIndicateurNonConnecte => 'Non connecté';
+
+  @override
+  String get compteIndicateurSynchronise => 'Synchronisé';
+
+  @override
+  String get compteIndicateurAttente => 'En attente de connexion';
+
+  @override
+  String get supprimerCompteTitre => 'Supprimer un compte';
+
+  @override
+  String get supprimerCompteTexte =>
+      'Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n\'avez plus l\'application, écrivez à l\'adresse de contact du domaine dès qu\'il est en place. Aucun domaine n\'est acheté pour l\'instant.';
 }

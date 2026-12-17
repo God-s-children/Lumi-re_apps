@@ -112,6 +112,9 @@ void main() {
         final gen = DiscoverySeriesGenerator(corpus);
         var fill = 0;
         var chapter = 0;
+        var typed = 0;
+        var write = 0;
+        var cite = 0;
         var other = 0;
         const n = 1000;
         for (var i = 0; i < n; i++) {
@@ -123,19 +126,28 @@ void main() {
             switch (q.patternId) {
               case PatternId.fillBlankChoice:
                 fill++;
+              case PatternId.fillBlankTyped:
+                typed++;
               case PatternId.chapter:
                 chapter++;
+              case PatternId.writeVerse:
+                write++;
+              case PatternId.citeReference:
+                cite++;
               default:
                 other++;
             }
           }
         }
-        final total = fill + chapter + other;
+        final total = fill + chapter + typed + write + cite + other;
         expect(other, 0);
-        final fillPct = 100.0 * fill / total;
-        final chapterPct = 100.0 * chapter / total;
-        expect(fillPct, closeTo(71, 3));
-        expect(chapterPct, closeTo(29, 3));
+        // Deux complétions, une récitation, une référence, puis le mélange.
+        final reste = total - typed - write - cite;
+        expect(100.0 * typed / total, closeTo(20, 3));
+        expect(100.0 * write / total, closeTo(10, 3));
+        expect(100.0 * cite / total, closeTo(10, 3));
+        expect(100.0 * fill / reste, closeTo(71, 4));
+        expect(100.0 * chapter / reste, closeTo(29, 4));
       },
     );
   });
@@ -157,9 +169,27 @@ void main() {
             .where((q) => q.patternId.hasBlanks)
             .toList();
         expect(fills.length, greaterThanOrEqualTo(2));
+        expect(
+          series.questions
+              .where((q) => q.patternId == PatternId.fillBlankTyped)
+              .length,
+          greaterThanOrEqualTo(2),
+        );
+        expect(
+          series.questions
+              .where((q) => q.patternId == PatternId.writeVerse)
+              .length,
+          greaterThanOrEqualTo(1),
+        );
+        expect(
+          series.questions
+              .where((q) => q.patternId == PatternId.citeReference)
+              .length,
+          greaterThanOrEqualTo(1),
+        );
         if (row <= 3) {
           expect(
-            fills.every((q) => q.patternId == PatternId.fillBlankChoice),
+            fills.any((q) => q.patternId == PatternId.fillBlankChoice),
             isTrue,
           );
         } else if (row < 10) {

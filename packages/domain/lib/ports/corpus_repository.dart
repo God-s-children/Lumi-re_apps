@@ -41,6 +41,13 @@ abstract interface class CorpusRepository {
   /// Les annotations des versets éligibles d'un niveau : son budget (D5).
   Future<List<VerseAnnotation>> levelAnnotations(String bookId, int level);
 
+  /// Identifiants des versets éligibles, par livre, dans l'ordre canonique.
+  ///
+  /// Sert au pourcentage du catalogue (PROG-03, LUM-095) sans charger les
+  /// mots masquables de chaque verset. Un livre sans verset éligible est
+  /// absent.
+  Future<Map<String, List<String>>> eligibleVerseIdsByBook();
+
   /// Ligne de grille et taille de chaque niveau du livre.
   Future<List<LevelAllocation>> levelAllocations(String bookId);
 

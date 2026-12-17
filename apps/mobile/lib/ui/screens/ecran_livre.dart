@@ -7,8 +7,7 @@ import '../../providers/livre.dart';
 import '../livre/vue_livre.dart';
 
 /// Écran d'un livre (route `/livre/:id`, LUM-096) : les niveaux et leur
-/// état, la révision. Pour J1 on y arrive directement (Marc) ; le
-/// catalogue viendra avec LUM-095.
+/// état, la révision. On y arrive depuis le catalogue (LUM-095).
 class EcranLivre extends ConsumerWidget {
   const EcranLivre({required this.idLivre, required this.nomLivre, super.key});
 

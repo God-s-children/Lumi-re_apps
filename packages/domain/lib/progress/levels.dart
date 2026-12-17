@@ -108,8 +108,8 @@ BookProgress bookProgress(BookState state, BookFacts facts) {
     for (var l = 1; l <= facts.levelCount; l++)
       if (isExhausted(state, facts, l)) l,
   ];
-  // PROG-05 : le niveau 1 est ouvert d'office ; N+1 s'ouvre après deux
-  // séries validées à N, ou quand N est épuisé.
+  // PROG-05 : le niveau 1 est ouvert d'office ; N+1 s'ouvre après le nombre
+  // de séries validées requis à N, ou quand N est épuisé.
   final unlocked = <int>[1];
   for (var l = 1; l < facts.levelCount; l++) {
     if ((passed[l] ?? 0) >= passedSeriesToUnlockNextLevel ||

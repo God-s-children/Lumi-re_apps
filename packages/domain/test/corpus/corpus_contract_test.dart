@@ -74,6 +74,21 @@ void runCorpusContract(
     expect(livres, orderedEquals(List.of(livres)));
   });
 
+  test('versets éligibles par livre, dans l’ordre, sans les autres', () async {
+    final parLivre = await corpus.eligibleVerseIdsByBook();
+    final marc = parLivre['Mark'] ?? const <String>[];
+    expect(marc, isNotEmpty);
+    var precedent = 0;
+    for (final id in marc) {
+      expect((await corpus.annotation(id))?.eligible, isTrue);
+      final verset = (await corpus.verse(id))!;
+      expect(verset.bookId, 'Mark');
+      final ordre = verset.chapter * 1000 + verset.number;
+      expect(ordre, greaterThan(precedent));
+      precedent = ordre;
+    }
+  });
+
   test('chapitres dans l’ordre, versets d’un chapitre ordonnés', () async {
     final chapitres = await corpus.chapters('Mark');
     expect(chapitres.map((c) => c.number), containsAll(expectMarkChapters));

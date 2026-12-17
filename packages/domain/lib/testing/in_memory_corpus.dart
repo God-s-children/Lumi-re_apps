@@ -339,6 +339,17 @@ class InMemoryCorpus implements CorpusRepository {
   ];
 
   @override
+  Future<Map<String, List<String>>> eligibleVerseIdsByBook() async {
+    final parLivre = <String, List<String>>{};
+    for (final v in _verses) {
+      if (_annotations[v.id]?.eligible ?? false) {
+        (parLivre[v.bookId] ??= []).add(v.id);
+      }
+    }
+    return parLivre;
+  }
+
+  @override
   Future<List<LevelAllocation>> levelAllocations(String bookId) async =>
       _levelAllocations.where((a) => a.bookId == bookId).toList();
 

@@ -46,4 +46,39 @@ void main() {
     await tester.pumpAndSettle();
     expect(validees, isEmpty);
   });
+
+  testWidgets('Écrivez Marc 2:1 : le verset se tape, il n’est pas affiché', (
+    tester,
+  ) async {
+    final ecrire = questionDu(PatternId.writeVerse);
+    final validees = await afficher(tester, ecrire);
+    expect(find.text('Écrivez Marc 2:1.'), findsOneWidget);
+    expect(find.text('Texte du verset'), findsOneWidget);
+    expect(find.textContaining('____'), findsNothing);
+    expect(find.textContaining('Capernaüm'), findsNothing);
+    final champ = tester.widget<TextField>(find.byType(TextField));
+    expect(champ.maxLines, 6);
+    await tester.enterText(
+      find.byType(TextField),
+      'Quelques jours après, Jésus revint à Capernaüm.',
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Valider'));
+    expect(validees, hasLength(1));
+  });
+
+  testWidgets('le verset est affiché, la référence se tape', (tester) async {
+    final citer = questionDu(PatternId.citeReference);
+    final validees = await afficher(tester, citer);
+    expect(find.text('Quelle est la référence de ce verset ?'), findsOneWidget);
+    expect(find.textContaining('annonçait la parole'), findsOneWidget);
+    expect(find.text('Référence'), findsOneWidget);
+    expect(referenceVisible(tester), isFalse);
+    await tester.enterText(find.byType(TextField), 'Marc 2:2');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Valider'));
+    expect(validees, [
+      const UserAnswer.typing(blanks: ['Marc 2:2']),
+    ]);
+  });
 }

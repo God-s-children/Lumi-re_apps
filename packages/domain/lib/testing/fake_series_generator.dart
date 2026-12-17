@@ -12,7 +12,7 @@ import 'mark_sample_verses.dart';
 /// Un faux générateur, pour construire la progression et les écrans sans
 /// attendre le vrai (LUM-040).
 ///
-/// Il sert toujours les 7 mêmes questions, une par patron, sur
+/// Il sert toujours les mêmes questions, une par patron, sur
 /// [InMemoryCorpus.markSample] : chacune porte sur un verset différent
 /// (GEN-05) et respecte `questionProblems` (décision D24).
 class FakeSeriesGenerator implements SeriesGenerator {
@@ -24,7 +24,7 @@ class FakeSeriesGenerator implements SeriesGenerator {
   @override
   String get version => generatorVersion;
 
-  /// Les 7 questions, dans l'ordre des patrons de [PatternId].
+  /// Les questions, dans l'ordre des patrons de [PatternId].
   static List<Question> sampleQuestions() => _questions;
 
   /// En découverte : les questions dont aucun verset support n'est déjà vu.
@@ -251,5 +251,37 @@ final List<Question> _questions = List.unmodifiable([
     supportVerseIds: ['Mark.4.36'],
     answerKey: const AnswerKey.trueFalse(isTrue: false),
     seed: 7,
+  ),
+  // Récitation : la référence est donnée, le texte du verset est tapé.
+  _question(
+    patternId: PatternId.writeVerse,
+    gridRow: 1,
+    prompt: 'Écrivez Marc 2:1.',
+    passage: const [PassageSegment.blank(0)],
+    passageVerseId: 'Mark.2.1',
+    supportVerseIds: ['Mark.2.1'],
+    answerKey: AnswerKey.typing(
+      blanks: [
+        Blank(acceptedForms: [_verses['Mark.2.1']!.text]),
+      ],
+      severity: Severity.normal,
+    ),
+    seed: 8,
+  ),
+  // Référence : le texte est affiché, « Marc 2:2 » est tapé.
+  _question(
+    patternId: PatternId.citeReference,
+    gridRow: 1,
+    prompt: 'Quelle est la référence de ce verset ?',
+    passage: _whole('Mark.2.2'),
+    passageVerseId: 'Mark.2.2',
+    supportVerseIds: ['Mark.2.2'],
+    answerKey: const AnswerKey.typing(
+      blanks: [
+        Blank(acceptedForms: ['Marc 2:2']),
+      ],
+      severity: Severity.normal,
+    ),
+    seed: 9,
   ),
 ]);

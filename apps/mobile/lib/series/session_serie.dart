@@ -137,7 +137,29 @@ class SessionSerie {
     // Une série commencée et non terminée reprend à la question suivante.
     if (enCours != null) {
       final serie = await donnees.series.load(enCours.seriesId);
-      if (serie != null) {
+      if (serie == null) {
+        // La série est encore « en cours » dans le journal, mais son texte
+        // a disparu. Sans cet abandon, le niveau reste bloqué : on ne peut
+        // plus la reprendre, ni en commencer une autre.
+        final manifeste = await donnees.corpus.manifest();
+        final livre = demande(enCours.seriesId).bookId;
+        await donnees.events.append(
+          JournalEvent.series(
+            eventId: nouvelId(),
+            profileId: profilLocal,
+            deviceId: appareilLocal,
+            occurredAt: maintenant(),
+            corpusVersion: manifeste.corpusVersion,
+            generatorVersion: generateur.version,
+            seriesId: enCours.seriesId,
+            seriesEventType: SeriesEventType.abandoned,
+            bookId: livre,
+            level: enCours.level,
+            seriesKind: enCours.kind,
+            seriesIndex: enCours.index,
+          ),
+        );
+      } else {
         final session = SessionSerie._(
           donnees: donnees,
           validateur: validateur,

@@ -1,6 +1,7 @@
 import 'package:domain/domain.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+import '../livre/catalogue.dart';
 import '../livre/etat_livre.dart';
 import 'outils_test.dart';
 import 'couche_donnees.dart';
@@ -21,6 +22,21 @@ Future<EtatLivre> etatDuLivre(Ref ref, String idLivre) async {
 
 /// Une révision à proposer : le livre et son nombre de versets dus.
 typedef RevisionProposee = ({Book livre, int versetsDus});
+
+/// Le catalogue des livres (LUM-095) : catégories, pourcentages et
+/// révisions dues, d'après l'état en mémoire du journal. À invalider
+/// quand une série a changé le journal.
+@riverpod
+Future<List<GroupeCatalogue>> catalogue(Ref ref) async {
+  final donnees = await ref.watch(coucheDonneesProvider.future);
+  return grouperCatalogue(
+    categories: await donnees.corpus.categories(),
+    livres: await donnees.corpus.books(),
+    etat: await donnees.events.etat(),
+    eligiblesParLivre: await donnees.corpus.eligibleVerseIdsByBook(),
+    maintenant: ref.watch(horlogeProvider)(),
+  );
+}
 
 /// Les livres dont la révision peut commencer (5 versets dus au moins,
 /// PROG-09), pour l'accueil (LUM-099). À invalider quand une série a

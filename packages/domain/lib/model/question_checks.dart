@@ -54,7 +54,13 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
       problem('le verset du passage n\'est pas un verset support');
     }
   }
-  if (q.patternId.hasBlanks) {
+  if (q.patternId == PatternId.writeVerse) {
+    // Un seul trou : le verset entier. Le texte attendu est la bonne réponse,
+    // donc le passage reconstruit reste le verset exact (D24).
+    if (!_sameList(blanks, const [0])) {
+      problem('le patron writeVerse a un seul trou');
+    }
+  } else if (q.patternId.hasBlanks) {
     if (blanks.isEmpty) problem('aucun trou');
     final expected = [for (var i = 0; i < blanks.length; i++) i];
     if (!_sameList(blanks, expected)) {
@@ -94,8 +100,13 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
         fill = choices[correctIndex].parts;
       }
     case TypingAnswerKey(blanks: final keys):
-      if (keys.length != blanks.length) {
-        problem('${keys.length} réponses pour ${blanks.length} trous');
+      // La référence n'est pas un trou dans le verset : le passage reste
+      // le texte exact, et la réponse tapée est « Jean 3:16 ».
+      final attendus = q.patternId == PatternId.citeReference
+          ? 1
+          : blanks.length;
+      if (keys.length != attendus) {
+        problem('${keys.length} réponses pour $attendus trous');
       }
       for (final b in keys) {
         if (b.acceptedForms.isEmpty ||

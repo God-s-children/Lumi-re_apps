@@ -4,6 +4,8 @@ import '../encouragements/bank.dart';
 import '../model/corpus.dart';
 import '../model/tier_b.dart';
 import '../ports/corpus_repository.dart';
+import '../text/normaliser.dart';
+import 'mentions_depuis_lexique.dart';
 import 'sql_reader.dart';
 
 /// [CorpusRepository] sur une base au schéma de la section 3.4 d :
@@ -28,6 +30,11 @@ class SqlCorpusRepository implements CorpusRepository {
   /// Lexique chargé une fois par instance (évite de relire toute la table
   /// à chaque construction de validateur).
   List<ProperName>? _properNamesCache;
+
+  /// Mentions calculées depuis le lexique, pour un livre sans mentions
+  /// écrites. `null` : le livre a déjà ses mentions en base (Marc).
+  final Map<String, ({List<Mention> mentions, List<Entity> entities})?>
+  _mentionsLexique = {};
 
   @override
   Future<CorpusManifest> manifest() async {
@@ -139,6 +146,19 @@ class SqlCorpusRepository implements CorpusRepository {
   ];
 
   @override
+  Future<Map<String, List<String>>> eligibleVerseIdsByBook() async {
+    final parLivre = <String, List<String>>{};
+    for (final r in await _db.select(
+      'SELECT v.book_id AS book_id, a.verse_id AS verse_id '
+      'FROM verse_annotations a JOIN verses v ON v.id = a.verse_id '
+      'WHERE a.eligible = 1 ORDER BY v.ord',
+    )) {
+      (parLivre[r['book_id'] as String] ??= []).add(r['verse_id'] as String);
+    }
+    return parLivre;
+  }
+
+  @override
   Future<List<LevelAllocation>> levelAllocations(String bookId) async => [
     for (final r in await _db.select(
       'SELECT * FROM level_allocation WHERE book_id = ? ORDER BY level',
@@ -170,38 +190,80 @@ class SqlCorpusRepository implements CorpusRepository {
   }
 
   @override
-  Future<List<Entity>> entities(String bookId) async => [
-    for (final r in await _db.select(
-      'SELECT * FROM entities WHERE id IN ('
-      'SELECT m.entity_id FROM mentions m JOIN verses v ON v.id = m.verse_id '
-      'WHERE v.book_id = ? UNION '
-      'SELECT s.entity_id FROM speakers s JOIN verses v ON v.id = s.verse_id '
-      'WHERE v.book_id = ?) ORDER BY id',
-      [bookId, bookId],
-    ))
-      Entity(
-        id: r['id'] as String,
-        type: r['type'] as String,
-        displayName: r['nom_affiche'] as String,
-        description: r['description'] as String?,
-      ),
-  ];
+  Future<List<Entity>> entities(String bookId) async {
+    final stockees = [
+      for (final r in await _db.select(
+        'SELECT * FROM entities WHERE id IN ('
+        'SELECT m.entity_id FROM mentions m JOIN verses v ON v.id = m.verse_id '
+        'WHERE v.book_id = ? UNION '
+        'SELECT s.entity_id FROM speakers s JOIN verses v ON v.id = s.verse_id '
+        'WHERE v.book_id = ?) ORDER BY id',
+        [bookId, bookId],
+      ))
+        Entity(
+          id: r['id'] as String,
+          type: r['type'] as String,
+          displayName: r['nom_affiche'] as String,
+          description: r['description'] as String?,
+        ),
+    ];
+    final calculees = await _mentionsCalculees(bookId);
+    if (calculees == null) return stockees;
+    final parId = {for (final e in stockees) e.id: e};
+    for (final e in calculees.entities) {
+      parId.putIfAbsent(e.id, () => e);
+    }
+    final liste = parId.values.toList()..sort((a, b) => a.id.compareTo(b.id));
+    return liste;
+  }
 
   @override
-  Future<List<Mention>> mentions(String bookId) async => [
-    for (final r in await _db.select(
-      'SELECT m.* FROM mentions m JOIN verses v ON v.id = m.verse_id '
-      'WHERE v.book_id = ? ORDER BY v.ord, m.debut',
+  Future<List<Mention>> mentions(String bookId) async {
+    final stockees = [
+      for (final r in await _db.select(
+        'SELECT m.* FROM mentions m JOIN verses v ON v.id = m.verse_id '
+        'WHERE v.book_id = ? ORDER BY v.ord, m.debut',
+        [bookId],
+      ))
+        Mention(
+          verseId: r['verse_id'] as String,
+          start: r['debut'] as int,
+          end: r['fin'] as int,
+          form: r['forme'] as String,
+          entityId: r['entity_id'] as String,
+        ),
+    ];
+    if (stockees.isNotEmpty) {
+      _mentionsLexique[bookId] = null;
+      return stockees;
+    }
+    return (await _mentionsCalculees(bookId))?.mentions ?? const [];
+  }
+
+  /// `null` si le livre a des mentions déjà écrites. Sinon, les noms du
+  /// lexique retrouvés dans le texte.
+  Future<({List<Mention> mentions, List<Entity> entities})?> _mentionsCalculees(
+    String bookId,
+  ) async {
+    if (_mentionsLexique.containsKey(bookId)) return _mentionsLexique[bookId];
+    final deja = await _db.select(
+      'SELECT 1 FROM mentions m JOIN verses v ON v.id = m.verse_id '
+      'WHERE v.book_id = ? LIMIT 1',
       [bookId],
-    ))
-      Mention(
-        verseId: r['verse_id'] as String,
-        start: r['debut'] as int,
-        end: r['fin'] as int,
-        form: r['forme'] as String,
-        entityId: r['entity_id'] as String,
-      ),
-  ];
+    );
+    if (deja.isNotEmpty) return _mentionsLexique[bookId] = null;
+    final versets = [
+      for (final r in await _db.select(
+        'SELECT id, text FROM verses WHERE book_id = ? ORDER BY ord',
+        [bookId],
+      ))
+        (id: r['id'] as String, text: r['text'] as String),
+    ];
+    return _mentionsLexique[bookId] = mentionsDepuisLexique(
+      noms: await properNames(),
+      versets: versets,
+    );
+  }
 
   @override
   Future<List<SpeakerAnnotation>> speakers(String bookId) async => [
@@ -308,7 +370,10 @@ class SqlCorpusRepository implements CorpusRepository {
     chapter: r['chapter'] as int,
     number: r['number'] as int,
     text: r['text'] as String,
-    normalizedText: r['text_norm'] as String,
+    normalizedText: switch (r['text_norm']) {
+      final String s when s.isNotEmpty => s,
+      _ => normaliser(r['text'] as String),
+    },
   );
 
   static VerseAnnotation _annotation(Map<String, Object?> r) => VerseAnnotation(

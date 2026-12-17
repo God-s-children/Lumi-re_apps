@@ -24,7 +24,7 @@ CREATE TABLE books (
   nb_versets INTEGER NOT NULL,
   nb_eligibles INTEGER NOT NULL,
   nb_niveaux INTEGER NOT NULL,         -- 1..10 (ANN-ALLOC-1)
-  palier_b INTEGER NOT NULL DEFAULT 0  -- 1 si annoté manuellement (Marc et Genèse au lancement)
+  palier_b INTEGER NOT NULL DEFAULT 0  -- 1 si les patrons du palier B sont proposés
 );
 CREATE TABLE chapters (id TEXT PRIMARY KEY, book_id TEXT NOT NULL REFERENCES books(id),
                        numero INTEGER NOT NULL, nb_versets INTEGER NOT NULL,
@@ -36,7 +36,7 @@ CREATE TABLE verses (
   chapter INTEGER NOT NULL,
   number INTEGER NOT NULL,
   text TEXT NOT NULL,                  -- texte affiché (NFC)
-  text_norm TEXT NOT NULL,             -- texte normalisé (VAL-01)
+  text_norm TEXT NOT NULL,             -- VAL-01, ou '' si recalculé à la lecture
   UNIQUE(book_id, chapter, number)
 );
 
@@ -56,7 +56,8 @@ CREATE TABLE level_allocation (book_id TEXT NOT NULL REFERENCES books(id), level
                                PRIMARY KEY(book_id, level));
 CREATE TABLE proper_names (forme_norm TEXT PRIMARY KEY, canonique TEXT NOT NULL, type TEXT NOT NULL);
 
--- Palier B (Marc et Genèse au lancement, autres livres au jalon J6)
+-- Palier B : Marc est relu ; les autres livres sont tirés du texte
+-- (titres de section, paroles de Jésus, lexique des noms propres).
 CREATE TABLE entities (id TEXT PRIMARY KEY, type TEXT NOT NULL,   -- 'PERS:jean-baptiste'
                        nom_affiche TEXT NOT NULL, description TEXT);
 CREATE TABLE mentions (verse_id TEXT NOT NULL REFERENCES verses(id), debut INTEGER NOT NULL,

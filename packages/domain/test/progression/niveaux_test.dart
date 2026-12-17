@@ -164,23 +164,21 @@ void main() {
       expect(levelStates(e, livre)[1], LevelState.inProgress);
     });
 
-    test('deux séries validées ouvrent le niveau suivant', () {
+    test('une série validée ouvre le niveau suivant', () {
       final une = etat(serie('a', correct: 10, total: 10));
-      expect(bookProgress(une, livre).unlockedLevels, [1]);
+      expect(bookProgress(une, livre).unlockedLevels, [1, 2]);
+      expect(bookProgress(une, livre).passedSeriesByLevel, {1: 1});
+      expect(levelStates(une, livre)[2], LevelState.open);
       final deux = etat([
         ...serie('a', correct: 10, total: 10),
         ...serie('b', correct: 8, total: 10, from: 11, day: 1),
       ]);
-      expect(bookProgress(deux, livre).unlockedLevels, [1, 2]);
       expect(bookProgress(deux, livre).passedSeriesByLevel, {1: 2});
-      expect(levelStates(deux, livre)[2], LevelState.open);
+      expect(levelStates(deux, livre)[3], LevelState.locked);
     });
 
     test('une série non validée ne compte pas', () {
-      final e = etat([
-        ...serie('a', correct: 10, total: 10),
-        ...serie('b', correct: 5, total: 10, from: 11, day: 1),
-      ]);
+      final e = etat(serie('a', correct: 5, total: 10));
       expect(bookProgress(e, livre).unlockedLevels, [1]);
     });
 

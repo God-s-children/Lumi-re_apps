@@ -75,7 +75,7 @@ void main() {
       expect(find.text('Verrouillé'), findsOneWidget);
       expect(find.byIcon(Icons.lock), findsOneWidget);
       expect(
-        find.text('Validez 2 séries du niveau précédent pour l\'ouvrir.'),
+        find.text('Validez 1 série du niveau précédent pour l\'ouvrir.'),
         findsOneWidget,
       );
       // Aucun bouton pour y jouer.
@@ -206,7 +206,7 @@ void main() {
       ]),
     );
     expect(
-      find.text('Séries validées : 1 sur 2 pour ouvrir le niveau suivant.'),
+      find.text('Séries validées : 1 sur 1 pour ouvrir le niveau suivant.'),
       findsOneWidget,
     );
   });

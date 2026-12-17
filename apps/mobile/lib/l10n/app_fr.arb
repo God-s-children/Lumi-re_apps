@@ -6,6 +6,11 @@
   "accueilBienvenue": "Bienvenue dans Lumière",
   "accueilCommencer": "Choisir un livre",
   "livresTitre": "Livres",
+  "catalogueCouvert": "Couvert",
+  "cataloguePourcentage": "{pourcentage} %",
+  "@cataloguePourcentage": {
+    "placeholders": { "pourcentage": { "type": "int", "example": "26" } }
+  },
   "livreNiveau": "Niveau {n}",
   "@livreNiveau": {
     "placeholders": { "n": { "type": "int", "example": "1" } }
@@ -23,7 +28,7 @@
   "livreEtatOuvert": "Ouvert",
   "livreEtatEnCours": "En cours",
   "livreEtatTermine": "Terminé",
-  "livreCommentOuvrir": "Validez {n} séries du niveau précédent pour l'ouvrir.",
+  "livreCommentOuvrir": "{n, plural, =1{Validez 1 série du niveau précédent pour l'ouvrir.} other{Validez {n} séries du niveau précédent pour l'ouvrir.}}",
   "@livreCommentOuvrir": {
     "placeholders": { "n": { "type": "int" } }
   },
@@ -76,6 +81,50 @@
   "parametresTitre": "Paramètres",
   "aProposTitre": "À propos",
   "introTitre": "Introduction",
+  "introPrincipe": "Lumière vous fait parcourir la Bible, livre par livre, sous forme de questions. Aucune question n'est inventée : chacune vient du texte de la Louis Segond 1910.",
+  "introRevision": "Les versets ratés reviennent en révision : un jour plus tard, puis 3, 7, 14 et 30 jours.",
+  "introCompte": "Aucun compte n'est nécessaire. Votre progression reste sur cet appareil. Exportez une sauvegarde depuis les paramètres pour ne pas la perdre.",
+  "introSuivant": "Suivant",
+  "introCommencer": "Commencer",
+  "parametresTaille": "Taille du texte",
+  "parametresTailleValeur": "{pourcentage} %",
+  "@parametresTailleValeur": {
+    "placeholders": { "pourcentage": { "type": "int" } }
+  },
+  "parametresTheme": "Thème",
+  "parametresThemeSysteme": "Système",
+  "parametresThemeClair": "Clair",
+  "parametresThemeSombre": "Sombre",
+  "parametresRapports": "Envoyer les rapports de plantage",
+  "parametresSauvegarde": "Sauvegarde",
+  "parametresExporter": "Exporter la sauvegarde",
+  "parametresImporter": "Importer une sauvegarde",
+  "parametresImportee": "{n, plural, =0{Aucune réponse nouvelle.} =1{1 réponse ajoutée.} other{{n} réponses ajoutées.}}",
+  "@parametresImportee": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "parametresSauvegardeRefusee": "Ce fichier n'est pas une sauvegarde Lumière valide.",
+  "parametresReinitialiser": "Réinitialiser un livre",
+  "parametresReinitialiserChoix": "Livre à réinitialiser",
+  "parametresReinitialiser1": "Confirmer la réinitialisation",
+  "parametresReinitialiser2": "Confirmer une seconde fois : la progression de ce livre sera effacée.",
+  "parametresReinitialise": "{nom} a été réinitialisé.",
+  "@parametresReinitialise": {
+    "placeholders": { "nom": { "type": "String" } }
+  },
+  "aProposSegond": "Bible Louis Segond 1910, domaine public, canon de 66 livres.",
+  "aProposOpenBible": "Références croisées : OpenBible.info, licence CC-BY.",
+  "aProposLicences": "Licences des bibliothèques",
+  "aProposVersion": "Version de l'application : {version}",
+  "@aProposVersion": {
+    "placeholders": { "version": { "type": "String" } }
+  },
+  "aProposCorpus": "Version du corpus : {version}",
+  "@aProposCorpus": {
+    "placeholders": { "version": { "type": "String" } }
+  },
+  "aProposConfidentialite": "Politique de confidentialité",
+  "aProposConfidentialiteTexte": "Lumière s'utilise sans compte : la progression reste sur l'appareil. Si vous choisissez une connexion Google, le serveur enregistre l'adresse électronique, l'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l'Union européenne. Conservation jusqu'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l'écran Compte. Les rapports de plantage, s'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.",
   "ecranProvisoire": "Cet écran sera construit dans un prochain ticket.",
   "pageIntrouvableTitre": "Page introuvable",
   "pageIntrouvableTexte": "Cette adresse ne correspond à aucune page de Lumière.",
@@ -137,6 +186,9 @@
     "placeholders": { "n": { "type": "int" } }
   },
   "questionTrouUnique": "Mot manquant",
+  "questionSaisieVerset": "Texte du verset",
+  "questionSaisieReference": "Référence",
+  "questionContexte": "Versets autour",
   "questionMonter": "Monter",
   "questionDescendre": "Descendre",
   "questionJuste": "Juste !",
@@ -240,5 +292,26 @@
   "bilanNiveauTermine": "Niveau {n} terminé : tous ses versets sont vus.",
   "@bilanNiveauTermine": {
     "placeholders": { "n": { "type": "int" } }
-  }
+  },
+  "compteTitre": "Compte",
+  "compteExplication": "Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L'application reste utilisable sans compte.",
+  "compteConnexion": "Se connecter avec Google",
+  "compteNonConfigure": "Le projet Google Cloud n'est pas encore créé. Vous pouvez continuer sans compte.",
+  "compteFusion": "{n} réponses de cet appareil ont été ajoutées à votre compte.",
+  "@compteFusion": { "placeholders": { "n": { "type": "int" } } },
+  "compteAutre": "Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.",
+  "compteEffacer": "Effacer les données de cet appareil puis se connecter",
+  "compteDeconnexion": "Se déconnecter",
+  "compteGarderQuestion": "Garder la progression sur cet appareil ?",
+  "compteGarder": "Garder la progression",
+  "compteOublier": "Oublier la progression de cet appareil",
+  "compteExporter": "Exporter mes données",
+  "compteSupprimer": "Supprimer mon compte",
+  "compteSupprimer1": "Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.",
+  "compteSupprimer2": "Confirmez une seconde fois la suppression du compte.",
+  "compteIndicateurNonConnecte": "Non connecté",
+  "compteIndicateurSynchronise": "Synchronisé",
+  "compteIndicateurAttente": "En attente de connexion",
+  "supprimerCompteTitre": "Supprimer un compte",
+  "supprimerCompteTexte": "Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n'avez plus l'application, écrivez à l'adresse de contact du domaine dès qu'il est en place. Aucun domaine n'est acheté pour l'instant."
 }

@@ -1,6 +1,9 @@
 // LUM-097a : choix A, B, C, D, au toucher et au clavier.
 import 'package:domain/domain.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/ui/question/reponse_choix.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'question_support.dart';
 
@@ -36,6 +39,15 @@ void main() {
     expect(validees, [const UserAnswer.choice(choiceIndex: 2)]);
   });
 
+  testWidgets('la touche 3 choisit C, Entrée valide', (tester) async {
+    final validees = await afficher(tester, q);
+    await tester.sendKeyEvent(LogicalKeyboardKey.digit3);
+    await tester.pump();
+    await tester.sendKeyEvent(LogicalKeyboardKey.enter);
+    await tester.pump();
+    expect(validees, [const UserAnswer.choice(choiceIndex: 2)]);
+  });
+
   testWidgets('après la réponse : retour, référence et bonne réponse', (
     tester,
   ) async {
@@ -54,5 +66,33 @@ void main() {
     expect(referenceVisible(tester), isTrue);
     expect(find.text('Question suivante'), findsOneWidget);
     expect(find.text('Valider'), findsNothing);
+  });
+
+  testWidgets('le bon choix devient vert, le mauvais devient rouge', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: ReponseChoix(
+            choices: const [
+              Choice(parts: ['force']),
+              Choice(parts: ['foi']),
+            ],
+            selected: 0,
+            correctIndex: 1,
+            onSelected: null,
+          ),
+        ),
+      ),
+    );
+    expect(find.byIcon(Icons.check), findsOneWidget);
+    expect(find.byIcon(Icons.close), findsOneWidget);
+    final boutons = tester
+        .widgetList<FilledButton>(find.byType(FilledButton))
+        .toList();
+    Color? fond(FilledButton b) => b.style?.backgroundColor?.resolve({});
+    expect(fond(boutons[0]), const Color(0xFFFFDFE0));
+    expect(fond(boutons[1]), const Color(0xFFD7FFB8));
   });
 }

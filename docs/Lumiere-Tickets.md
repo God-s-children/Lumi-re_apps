@@ -70,9 +70,9 @@ Références : exigences de la feuille de route v2
 
 ## 1. Mise en place GitHub et règles de travail
 
-**Où se trouve quoi** : le code et les tickets sont dans le dépôt [God-s-children/Lumi-re_apps](https://github.com/God-s-children/Lumi-re_apps), et le suivi dans le projet [Lumiere](https://github.com/orgs/God-s-children/projects/1). Les 110 tickets, les 14 epics (E0 à E13) et le ticket « Ce qui n'est pas prévu » y sont créés (#1 à #125 ; LUM-008, ajouté ensuite, porte le numéro #125). La correspondance entre chaque code `LUM-xxx` et son numéro GitHub est dans les commentaires de LUM-000 (#1). Ce document est rangé dans le dépôt sous `docs/Lumiere-Tickets.md`.
+**Où se trouve quoi** : le code et les tickets sont dans le dépôt [God-s-children/Lumi-re_apps](https://github.com/God-s-children/Lumi-re_apps), et le suivi dans le projet [Lumiere](https://github.com/orgs/God-s-children/projects/1). Les 110 tickets, les 14 epics (E0 à E13) et le ticket « Ce qui n'est pas prévu » y sont créés (#1 à #125 ; LUM-008, ajouté ensuite, porte le numéro #125). La correspondance entre chaque code `LUM-xxx` et son numéro GitHub est dans les commentaires de LUM-000 (#1). Ce document est rangé dans le dépôt sous `docs/Lumiere-Tickets.md`. Les tickets du jalon J7 sont sur GitHub : E14 (#207), LUM-150 (#208), LUM-151 (#209), LUM-152 (#210), LUM-153 (#211), LUM-154 (#212), LUM-155 (#213).
 
-**Étiquettes** : `priorité:P0` à `P2`, `jalon:J1` à `J6`, `taille:S` à `L`, et les étiquettes de domaine `epic`, `decision`, `infra`, `corpus`, `annotation`, `generateur`, `validateur`, `progression`, `encouragements`, `app`, `web`, `android`, `deploiement`, `qualite`, `beta`, `contenu`, `serveur`, `compte`.
+**Étiquettes** : `priorité:P0` à `P2`, `jalon:J1` à `J7`, `taille:S` à `L`, et les étiquettes de domaine `epic`, `decision`, `infra`, `corpus`, `annotation`, `generateur`, `validateur`, `progression`, `encouragements`, `app`, `web`, `android`, `deploiement`, `qualite`, `beta`, `contenu`, `serveur`, `compte`, `jeu`.
 
 **Jalons**
 
@@ -84,6 +84,7 @@ Références : exigences de la feuille de route v2
 | **J4 – Lancement public** | Google Play en production et site Web public | LUM-130 et LUM-131 terminés |
 | **J5 – Comptes et synchronisation** | Connexion Google facultative, progression synchronisée entre téléphone et Web, serveur sur Oracle Cloud | LUM-149 terminé |
 | **J6 – Enrichissement du contenu** | Annotation manuelle (palier B) des autres livres, livre après livre, publiée par mises à jour | Continu : chaque livre est un ticket (LUM-039) |
+| **J7 – Jeu entre joueurs** | Partie entre 2, 3 ou 4 comptes, scores, gagnant, discussion écrite et vocale, camarades | LUM-154 et LUM-155 terminés |
 
 **Pourquoi les comptes viennent après le lancement (J5 après J4)** : le jeu complet fonctionne sans serveur. Lancer d'abord permet d'avoir de vrais utilisateurs plus tôt, et de construire le serveur une fois le cœur stabilisé. Si vous voulez les comptes **dès** le lancement, il suffit de faire passer E12 avant E10 : LUM-120 dépendra alors aussi de LUM-149, et la fiche « Sécurité des données » (LUM-114) devra déclarer les données de compte dès la bêta.
 
@@ -380,7 +381,7 @@ Bible Louis Segond 1910, canon protestant
 
 | Table | Contenu pour ce verset |
 | --- | --- |
-| `verses` | `id = Mark.4.39`, `ord = 41004039`, `book_id = Mark`, `chapter = 4`, `number = 39`, `text = « Il se réveilla, menaça le vent… »`, `text_norm = « il se reveilla menaca le vent … »` |
+| `verses` | `id = Mark.4.39`, `ord = 41004039`, `book_id = Mark`, `chapter = 4`, `number = 39`, `text = « Il se réveilla, menaça le vent… »`, `text_norm` vide dans le corpus plein (la forme `il se reveilla menaca le vent …` est recalculée à la lecture) |
 | `verse_annotations` | `eligible = 1`, `maskable_json = [{d: …, f: …, c: "autre", s: …}, …]` (un objet par mot masquable, comme « vent » ; le mot est `text[d..f]`), `notoriety = 0,8x`, `difficulty = 0,2x`, `level = 2`, `sensitive = 0` |
 | `mentions` (palier B) | aucune : le verset ne cite pas de nom (« Il » désigne Jésus, ce que porte le locuteur ci-dessous) |
 | `speakers` (palier B) | la parole « Silence! tais-toi! » est attribuée à `PERS:jesus` |
@@ -411,7 +412,7 @@ CREATE TABLE books (
   nb_versets INTEGER NOT NULL,
   nb_eligibles INTEGER NOT NULL,
   nb_niveaux INTEGER NOT NULL,         -- 1..10 (ANN-ALLOC-1)
-  palier_b INTEGER NOT NULL DEFAULT 0  -- 1 si annoté manuellement (Marc et Genèse au lancement)
+  palier_b INTEGER NOT NULL DEFAULT 0  -- 1 si les patrons du palier B sont proposés
 );
 CREATE TABLE chapters (id TEXT PRIMARY KEY, book_id TEXT NOT NULL REFERENCES books(id),
                        numero INTEGER NOT NULL, nb_versets INTEGER NOT NULL,
@@ -423,7 +424,7 @@ CREATE TABLE verses (
   chapter INTEGER NOT NULL,
   number INTEGER NOT NULL,
   text TEXT NOT NULL,                  -- texte affiché (NFC)
-  text_norm TEXT NOT NULL,             -- texte normalisé (VAL-01)
+  text_norm TEXT NOT NULL,             -- VAL-01, ou '' si recalculé à la lecture
   UNIQUE(book_id, chapter, number)
 );
 
@@ -855,6 +856,7 @@ Les annotations de Marc (033 à 036) se font **en parallèle**. Elles sont néce
 4. En réussissant ses séries, il ouvre les niveaux suivants (jusqu'à 10 par livre), de plus en plus exigeants.
 5. Les versets ratés lui sont reproposés en révision : le lendemain, puis à 3, 7, 14 et 30 jours.
 6. À partir du jalon J5, il peut se connecter avec son compte Google pour retrouver sa progression sur son téléphone et sur le Web.
+7. À partir du jalon J7, s'il est connecté, il peut ouvrir une partie à 2, 3 ou 4 joueurs. Tout le monde répond aux mêmes questions. Chacun voit son score, puis le gagnant. Entre les questions, ils peuvent s'écrire et se parler. À la fin, ils peuvent devenir camarades.
 
 #### 4. Principes qu'on ne négocie pas
 - Aucun modèle d'IA ne rédige de question, de correction ou de message.
@@ -870,6 +872,7 @@ Les annotations de Marc (033 à 036) se font **en parallèle**. Elles sont néce
 - La révision espacée, le pourcentage d'étude, les encouragements.
 - Les rapports de plantage, sans donnée personnelle.
 - La sauvegarde manuelle (export et import), puis des comptes facultatifs avec synchronisation (J5).
+- À partir du jalon J7, une partie entre 2, 3 ou 4 comptes connectés (LUM-150). Le jeu en solo reste possible sans compte.
 
 **Ce qui n'est pas prévu** : l'application iPhone native, l'IA, la publicité. Les raisons sont données en fin de section 8.
 
@@ -879,7 +882,7 @@ Les annotations de Marc (033 à 036) se font **en parallèle**. Elles sont néce
 | Corpus | Transformer la Bible téléchargée (eBible.org) et nos annotations en une base `corpus.sqlite` | CLI Dart `corpus_tools` |
 | Cœur métier | Générer les questions, corriger, calculer la progression, choisir les encouragements | Paquet Dart pur `domain` |
 | Application | Écrans, stockage local de la progression | Flutter, Riverpod, go_router, Drift (SQLite) |
-| Serveur (J5) | Comptes Google, synchronisation de la progression | Dart (Shelf), PostgreSQL, Oracle Cloud |
+| Serveur (J5, puis J7) | Comptes Google, synchronisation de la progression. À J7 : salons, scores, discussion, camarades | Dart (Shelf), PostgreSQL, Oracle Cloud, WebSocket. La voix passe en direct entre les téléphones (WebRTC), le serveur ne fait que les mettre en relation |
 | Hébergement | Publication | Google Play, Cloudflare Pages, Oracle Cloud |
 
 Le cœur métier repose sur **cinq algorithmes écrits par nous** : le générateur de questions, le validateur de réponses, le moteur de progression, le moteur d'encouragement et le pré-annotateur. Leur type et leurs raisons sont donnés en section 2.4, et le fonctionnement des encouragements en section 4.6. Le détail technique complet est dans les sections 2 à 6 de ce document.
@@ -893,6 +896,7 @@ Le cœur métier repose sur **cinq algorithmes écrits par nous** : le générat
 | **J4 – Lancement public** | Lumière est sur Google Play et sur le Web. |
 | **J5 – Comptes et synchronisation** | On se connecte avec Google, et la progression suit d'un appareil à l'autre. |
 | **J6 – Enrichissement** | Chaque mise à jour ajoute les questions enrichies d'un nouveau livre. |
+| **J7 – Jeu entre joueurs** | Deux, trois ou quatre comptes jouent la même série. Chacun a son score, un classement désigne le gagnant, ils peuvent s'écrire, se parler, et devenir camarades. |
 
 **Critères de réussite du projet**
 - Moins de 2 % de questions fausses ou ambiguës dans les relectures (LUM-110).
@@ -1251,7 +1255,7 @@ Si un ticket se révèle plus gros que prévu (plus de 3 jours), on le **découp
 **Pourquoi P0** : c'est le fichier que l'application lit. Sans lui, pas de générateur et pas d'écrans réels.
 **Travail à faire** :
 1. Définir le schéma SQLite, **détaillé en entier en section 3.4 d** (résumé ci-dessous) :
-   - `books`, `chapters`, `verses(id, book_id, chapter, number, text, text_norm)` ;
+   - `books`, `chapters`, `verses(id, book_id, chapter, number, text, text_norm)` ; dans le corpus plein `text_norm` est vide et recalculé à la lecture, pour rester sous 25 Mo ;
    - `verse_annotations(verse_id, eligible, exclusion_reason, maskable_json, notoriety, difficulty, level, sensitive)` ;
    - `entities`, `mentions`, `events`, `event_verses`, `speakers`, `pericopes` ;
    - `level_allocation(book_id, level, grid_row)` ;
@@ -3276,6 +3280,300 @@ Après le lancement, chaque mise à jour ajoute l'annotation manuelle (palier B)
 
 ---
 
+### E14 — Jeu entre joueurs (jalon J7) `epic` `jeu`
+
+**Objectif de l'epic** : permettre à **2, 3 ou 4 comptes connectés** de jouer la même série de questions, chacun avec son score, de désigner le gagnant, d'échanger **par écrit** et **à la voix**, et de **devenir camarades**.
+
+**Contexte** : le quiz seul (jalons J1 à J4) se joue sur un seul appareil, sans compte. Les comptes et le serveur arrivent au jalon J5 (E12). Une partie entre plusieurs personnes a besoin de savoir qui est qui : elle vient donc **après** LUM-143 (sessions) et LUM-146 (écran Compte). Sans connexion, l'entrée « Jouer ensemble » explique qu'un compte est nécessaire et mène à l'écran Compte. Le quiz seul ne change pas.
+
+Les questions et la correction sont celles du générateur et du validateur déjà en place (LUM-050, LUM-063). Aucune question n'est écrite à la main. Aucun modèle d'IA n'intervient. Le ton des textes de l'interface reste celui du guide éditorial. Les messages des joueurs sont les leurs.
+
+La partie **n'écrit rien dans le journal** du livre. Elle ne débloque pas un niveau et ne change pas le pourcentage d'étude. Le score de la partie n'existe que pour cette partie.
+
+**Ce que vit le joueur**
+1. Il choisit « Jouer ensemble », puis le livre, le niveau (1 à 10) et le nombre de places : 2, 3 ou 4.
+2. L'application affiche un code. Les autres le saisissent, ou acceptent une invitation d'un camarade.
+3. Quand le nombre choisi est atteint, la partie commence. Dix questions, les mêmes pour tout le monde.
+4. Chacun répond sur son écran. Le bandeau vert ou rouge reste le sien. La bonne réponse n'apparaît pour personne tant que tout le monde n'a pas répondu, ou que le temps est écoulé.
+5. Entre les questions, discussion écrite et vocale. Pendant une question ouverte, les deux sont fermées, pour que la réponse ne circule pas.
+6. À la fin : le classement, le score de chacun, le gagnant, ou « Égalité » si plusieurs ont le même score le plus haut. Chacun peut proposer aux autres de devenir camarades.
+
+**Règles communes** (détaillées et testées dans LUM-150)
+- Une bonne réponse vaut **1 point**. Une mauvaise réponse, une absence de réponse, ou le temps écoulé, vaut **0**. Seule la première réponse compte.
+- Temps : 20 s pour un choix, un vrai/faux, un chapitre, un épisode ou un « qui » ; 30 s pour un ordre ; 45 s pour un trou à saisir ; 30 s pour une référence ; 90 s pour un verset à écrire.
+- Le code dure 30 minutes si la partie n'a pas commencé. Un joueur déconnecté en cours de partie a **60 secondes** pour revenir. Passé ce délai, il est absent : ses questions restantes valent 0, les autres continuent.
+- En salle d'attente, l'hôte peut annuler, ou baisser le nombre de places sans descendre sous le nombre de joueurs déjà présents, et jamais sous 2.
+
+**Architecture**
+```
+Téléphones et navigateurs (comptes Google)
+  questions affichées sans la clé de réponse
+  réponse envoyée au serveur
+  voix en direct entre les appareils (WebRTC), sans enregistrement
+        │
+        │  HTTPS + WebSocket, jeton de LUM-143
+        ▼
+Serveur Shelf
+  crée la salle, tire la série (générateur du paquet domain, corpus embarqué)
+  corrige avec le validateur du paquet domain
+  tient le score, classe, ferme la discussion pendant la question
+        │
+        ▼
+PostgreSQL
+  salle, joueurs, réponses, camarades, blocages
+  pas de message conservé après la fin de la salle
+  pas d'audio
+```
+
+**Choix technique : qui corrige**
+- **Le serveur corrige, avec le même validateur que le jeu seul (retenu).** **Pour** : le score ne dépend pas du téléphone, et la clé de réponse ne part pas vers les clients avant la fin de la question. **Contre** : le serveur doit embarquer le corpus.
+- **Chaque téléphone corrige et annonce son score (écarté)** : un client modifié pourrait s'attribuer les points.
+
+**Choix technique : qui peut entrer**
+- **Code à 6 caractères, ou invitation d'un camarade (retenu).** L'alphabet est `ABCDEFGHJKLMNPQRSTUVWXYZ23456789` (sans 0, O, 1, I). **Pour** : les joueurs se connaissent, ou se retrouvent par un code qu'ils se sont donné. **Contre** : pas de rencontre au hasard.
+- **File d'attente publique avec des inconnus (écartée)** : la voix et l'écrit entre inconnus demandent une modération que le binôme n'a pas.
+
+**Chemin** : 150 → 151 → 152 → 153 ; 152 → 154 ; 152 et 147 → 155. La discussion vocale (154) et les camarades (155) se font en parallèle une fois la partie jouable.
+
+**Hors feuille de route v2.** Décidé avec Elie224 le 14 décembre 2026. Priorité P2 : le lancement et les comptes ne dépendent pas de cet epic.
+
+#### LUM-150 · Règles de la partie : score, temps, égalité, absence
+**Dev A · M · Priorité P2 · J7** · `jeu` `generateur` `validateur`
+**Dépend de** : LUM-040, LUM-050, LUM-063 · **Bloque** : LUM-151, LUM-152, LUM-153, LUM-154, LUM-155
+**Pourquoi P2** : ces règles sont le contrat du jeu entre joueurs. Elles ne bloquent ni le quiz seul, ni les comptes.
+
+**Contexte** : aujourd'hui, une série est calculée sur l'appareil et corrigée sur l'appareil. Pour une partie à plusieurs, il faut des règles pures, sans écran et sans réseau, que le serveur et les tests pourront appeler. Le générateur et le validateur existants sont réutilisés. On n'ajoute pas de patron de question.
+
+**Objectif** : un module Dart pur qui, à partir des réponses de 2 à 4 joueurs, produit le score, le classement, le gagnant ou l'égalité, et l'état d'une salle.
+
+**Travail à faire** :
+1. Dans `packages/domain`, modèles :
+   - `PlacesPartie` : 2, 3 ou 4 seulement ;
+   - `StatutSalle` : `attente`, `enCours`, `terminee`, `annulee` ;
+   - `JoueurPartie` : identifiant de compte, nom affiché (jamais le courriel), présent ou absent ;
+   - `ReponsePartie` : indice de question, réponse brute, instant, ou `tempsEcoule` ;
+   - `BilanPartie` : score par joueur, rang, liste des gagnants (un ou plusieurs en cas d'égalité).
+2. `tempsImparti(PatternId)` : 20 s (`fillBlankChoice`, `chapter`, `episode`, `who`, `trueFalse`), 30 s (`order`), 45 s (`fillBlankTyped`), 30 s (`citeReference`), 90 s (`writeVerse`).
+3. `pointsDe(reponse, cle)` : 1 si le validateur de LUM-063 dit que la première réponse est juste, sinon 0. `tempsEcoule` vaut 0.
+4. `classement(scores)` : tri par score décroissant, puis par nom affiché. Les joueurs du score le plus haut sont tous gagnants. Un seul gagnant produit le libellé « Gagnant ». Plusieurs produisent « Égalité ».
+5. `apresAbsence(joueur, delai)` : un joueur sans nouvelle depuis 60 s passe absent. Ses questions encore ouvertes valent 0. Les autres joueurs continuent. S'il ne reste qu'un joueur présent, la partie va au bout et le bilan s'affiche quand même.
+6. `serieDePartie(livre, niveau, graine)` : exactement **10** questions, via le générateur de découverte de ce niveau. La graine est celle de la salle, pas celle du profil local (LUM-145 reste inchangé pour le jeu seul).
+7. `QuestionPublique` : la question envoyée aux téléphones, **sans** forme acceptée, sans index correct, sans ordre correct, sans booléen correct. La clé reste sur le serveur jusqu'à la clôture de la question.
+
+**Critères d'acceptation**
+- [ ] 2, 3 et 4 places sont acceptées. 1 et 5 sont refusées.
+- [ ] Une bonne réponse vaut 1, une mauvaise vaut 0, le temps écoulé vaut 0, une deuxième réponse sur la même question est ignorée.
+- [ ] Deux joueurs au même score le plus haut sont tous les deux gagnants, libellé « Égalité ». Un score strictement supérieur produit un seul gagnant.
+- [ ] Un joueur absent depuis 60 s marque 0 sur le reste, sans arrêter la partie.
+- [ ] Une série de partie contient 10 questions, et la même graine produit la même série.
+- [ ] `QuestionPublique` ne contient aucune clé de réponse.
+- [ ] Aucun événement de journal de livre n'est produit par ces fonctions.
+
+**Tests de validation**
+- `packages/domain/test/partie/regles_partie_test.dart` : places, points, première réponse seule, temps écoulé, égalité, un gagnant, absence à 60 s, série de 10 questions stable pour une graine, question publique sans clé.
+- `packages/domain/test/partie/question_publique_test.dart` : pour chaque `PatternId`, le JSON public n'a ni `acceptedForms`, ni `correctIndex`, ni `correctOrder`, ni `correctBool`.
+- Commande : depuis `packages/domain`, `dart test test/partie`.
+
+**Références** : hors feuille de route v2. S'appuie sur GEN (LUM-050) et sur le validateur (LUM-063).
+
+#### LUM-151 · Salon : choix des places, code, attente
+**Dev A + Dev B · L, découpé en 151a (serveur) et 151b (écrans) · Priorité P2 · J7** · `jeu` `serveur` `app`
+**Dépend de** : LUM-150, LUM-143, LUM-146 · **Bloque** : LUM-152
+**Pourquoi P2** : sans salon, les joueurs ne peuvent pas se retrouver. Cela ne bloque pas le quiz seul.
+
+**Contexte** : l'utilisateur a demandé de **choisir** 2, 3 ou 4 joueurs, puis de jouer ensemble une fois ce choix fait. Le salon est cette attente. L'identité vient du jeton de LUM-143. Le nom affiché est le prénom du compte Google, jamais le courriel.
+
+**Objectif** : créer une salle, la rejoindre par un code, voir qui est là, et démarrer seulement quand le nombre choisi est complet.
+
+**Travail à faire, 151a (serveur)** :
+1. Migration PostgreSQL : tables `salles` (code, hôte, livre, niveau, places, statut, graine, créée_le, expire_le) et `salle_joueurs` (salle, compte, nom affiché, rejoint_le, absent).
+2. `POST /v1/parties` (authentifié) : corps `{ livre, niveau, places }`. `places` vaut 2, 3 ou 4. `niveau` vaut 1 à 10. Le livre doit avoir assez de versets pour ce niveau, sinon erreur `livre_insuffisant` et aucune salle créée. Réponse : `{ code, places, expireLe }`. Le code est tiré dans l'alphabet de l'epic, unique parmi les salles non terminées.
+3. `POST /v1/parties/{code}/rejoindre` (authentifié). Refus si le code est inconnu, expiré (30 min sans démarrage), annulé, complet, ou si le compte est déjà dedans (dans ce cas, la réponse est idempotente : le joueur retrouve sa place).
+4. `POST /v1/parties/{code}/quitter`. Si l'hôte quitte pendant l'attente, la salle passe `annulee` et les autres sont prévenus. Un autre joueur qui quitte libère une place.
+5. `POST /v1/parties/{code}/places` : l'hôte seul peut baisser le nombre, pas sous le nombre de présents, pas sous 2, pas au-dessus de 4.
+6. WebSocket authentifié `/v1/parties/{code}` : à chaque arrivée, départ ou changement de places, le serveur envoie la liste des présents. Quand le nombre de présents égale `places`, le statut passe `enCours` et LUM-152 prend le relais.
+7. Limitation du débit : 10 créations de salle par heure et par compte. Journalisation sans code secret inutilement recopié dans un autre système, et **sans courriel**.
+
+**Travail à faire, 151b (écrans)** :
+1. Entrée « Jouer ensemble » depuis l'écran des livres. Sans compte : texte « Connectez-vous pour jouer avec d'autres personnes » et lien vers l'écran Compte. Le quiz seul reste accessible.
+2. Écran de création : livre, niveau, choix exclusif 2, 3 ou 4, bouton « Créer la partie ».
+3. Écran d'attente : le code en grand, bouton pour le copier, liste des présents, nombre encore attendu. L'hôte voit « Annuler » et, s'il y a déjà au moins 2 présents, « Commencer à ce nombre » qui appelle la baisse de places.
+4. Écran « Rejoindre » : champ du code, 6 caractères, majuscules automatiques. Erreurs lisibles : code inconnu, salle pleine, salle expirée, salle annulée.
+5. Les mêmes écrans sur une largeur de téléphone (360 dp) et dans la colonne Web (720 px, LUM-104).
+
+**Critères d'acceptation**
+- [ ] Un compte crée une salle à 2, à 3 et à 4 places, et reçoit un code de 6 caractères de l'alphabet prévu.
+- [ ] La partie ne démarre pas tant que le nombre choisi n'est pas atteint.
+- [ ] Le joueur dont l'arrivée complète la salle fait passer la salle à `enCours`.
+- [ ] Une salle pleine refuse un joueur de plus. Un code expiré ou annulé est refusé. Rejoindre deux fois le même code ne crée pas deux places.
+- [ ] Si l'hôte annule, les autres quittent l'attente et voient « La partie a été annulée ».
+- [ ] L'hôte peut démarrer avec moins de places seulement si au moins 2 joueurs sont là, et le nombre affiché devient le nombre de présents.
+- [ ] Un livre trop court pour le niveau choisi ne crée pas de salle.
+- [ ] Sans compte, « Jouer ensemble » mène au compte et ne crée pas de salle.
+- [ ] Le courriel n'apparaît ni dans l'API, ni à l'écran.
+
+**Tests de validation**
+- `apps/server/test/api/parties_salon_test.dart` : création 2/3/4, refus de 1 et de 5, code dans l'alphabet, rejoindre, idempotence, salle pleine, expiration à 30 min, annulation par l'hôte, baisse de places, livre insuffisant, isolation (un compte ne lit pas une salle dont il n'est pas membre).
+- `apps/mobile/test/ui/salon_partie_test.dart` : choix 2/3/4, code affiché, liste des présents, erreurs de code, écran sans compte, pas de débordement à 360×640.
+- Commandes : depuis `apps/server`, `dart test test/api/parties_salon_test.dart` ; depuis `apps/mobile`, `flutter test test/ui/salon_partie_test.dart`.
+
+**Références** : hors feuille de route v2. Sessions : LUM-143. Compte : LUM-146.
+
+#### LUM-152 · Partie, scores et gagnant
+**Dev A + Dev B · L, découpé en 152a (serveur) et 152b (écran de question) · Priorité P2 · J7** · `jeu` `serveur` `app` `validateur`
+**Dépend de** : LUM-151, LUM-150 · **Bloque** : LUM-153, LUM-154, LUM-155
+**Pourquoi P2** : c'est le cœur demandé, une fois le salon prêt. Le quiz seul n'en dépend pas.
+
+**Contexte** : les joueurs sont dans la salle. Il faut leur poser **les mêmes** questions, garder **un score chacun**, et afficher **le gagnant** à la fin. Le bandeau de correction déjà en place (vert si juste, rouge s'il rate, avec la réponse et le verset) sert pour le joueur qui vient de répondre. Les autres ne voient pas sa saisie. Ils voient seulement, après la clôture, s'il a eu juste ou raté, et le nouveau score.
+
+**Objectif** : jouer 10 questions synchronisées, corriger côté serveur, terminer par un classement.
+
+**Travail à faire, 152a (serveur)** :
+1. Au passage `enCours`, tirer la série de 10 questions (LUM-150) et la conserver **avec** les clés, côté serveur seulement.
+2. Envoyer la question courante en `QuestionPublique`, plus le temps imparti et les scores actuels.
+3. Recevoir la réponse d'un joueur : `{ index, reponse }`. Corriger avec le validateur. Enregistrer 0 ou 1. Ignorer une seconde réponse. Si le joueur est absent, refuser.
+4. Clôturer la question quand chaque joueur présent a répondu, ou quand le temps imparti est écoulé. Alors seulement, envoyer la correction officielle (réponse attendue, verset, référence) et, pour chaque joueur, juste ou raté, plus le score cumulé.
+5. Passer à la question suivante. Après la dixième clôture, calculer le `BilanPartie`, passer la salle à `terminee`, envoyer le classement.
+6. Déconnexion : le WebSocket qui se tait 60 s marque le joueur absent (LUM-150). Un retour avant 60 s le remet présent, sur la question en cours, sans récupérer une question déjà close.
+7. La correction **n'ajoute aucun événement** au journal de progression du livre (LUM-070).
+
+**Travail à faire, 152b (écran)** :
+1. Réutiliser l'écran de question du jeu seul pour afficher l'énoncé et saisir la réponse. Le bouton « Valider » envoie au serveur. Il reste gris tant qu'il n'y a rien à envoyer, comme en solo.
+2. Après l'envoi, le joueur voit « Réponse envoyée » et le score des autres, sans la bonne réponse.
+3. À la clôture, le bandeau du jeu seul s'affiche pour **sa** réponse : vert et « Juste ! », ou rouge et « Ce n'est pas la bonne réponse. », avec la réponse attendue et le verset. Les autres joueurs apparaissent avec une coche ou une croix et leur score.
+4. Écran de fin : rang, score sur 10, « Gagnant : … » ou « Égalité : … ». Bouton « Retour aux livres ». Les boutons camarades sont ceux de LUM-155.
+5. Si la salle est annulée ou si le joueur est seul après le départ de tous les autres, l'écran le dit et propose de quitter. S'il reste au moins deux présents, la partie continue.
+
+**Critères d'acceptation**
+- [ ] Les 2, 3 ou 4 joueurs reçoivent les mêmes 10 questions, dans le même ordre, sans la clé.
+- [ ] Une réponse juste donne 1 point, une réponse fausse donne 0, le silence jusqu'au bout du temps donne 0.
+- [ ] Personne ne reçoit la bonne réponse avant la clôture.
+- [ ] À la clôture, chaque joueur voit son bandeau selon **sa** réponse, et le score de chacun.
+- [ ] Le bilan nomme un gagnant, ou tous les joueurs à égalité au score le plus haut.
+- [ ] Un joueur revenu avant 60 s reprend la question en cours. Après 60 s, il reste à 0 sur la suite et les autres finissent.
+- [ ] Après la partie, le pourcentage du livre et le journal de chaque compte sont inchangés.
+- [ ] Le même scénario tient sur un téléphone et dans le navigateur.
+
+**Tests de validation**
+- `apps/server/test/api/parties_jeu_test.dart` : deux puis quatre clients factices, mêmes questions, clé absente du message public, point juste, zéro si faux, zéro si temps écoulé, seconde réponse ignorée, clôture quand tout le monde a répondu, clôture au temps, égalité, un gagnant, absence à 60 s, retour avant 60 s, aucun événement de journal écrit.
+- `apps/mobile/test/ui/partie_test.dart` : envoi, attente sans la bonne réponse, bandeau vert, bandeau rouge, classement, égalité, départ d'un joueur.
+- `packages/domain/test/partie/regles_partie_test.dart` reste vert (LUM-150).
+- Commandes : `dart test test/api/parties_jeu_test.dart` dans `apps/server` ; `flutter test test/ui/partie_test.dart` dans `apps/mobile`.
+
+**Références** : hors feuille de route v2. Règles : LUM-150. Salon : LUM-151.
+
+#### LUM-153 · Discussion écrite
+**Dev A + Dev B · M · Priorité P2 · J7** · `jeu` `serveur` `app`
+**Dépend de** : LUM-152 · **Bloque** : —
+**Pourquoi P2** : l'écrit est demandé pour que les joueurs échangent pendant la rencontre. La partie et le score n'en dépendent pas.
+
+**Contexte** : la discussion sert dans la salle d'attente, entre deux questions (une fois la correction affichée), et sur l'écran du gagnant. Elle est **fermée tant qu'une question est ouverte**, sinon un joueur enverrait la réponse aux autres. Les messages ne sont pas un historique à conserver : ils disparaissent à la fin de la salle. Ils ne font pas partie de l'export du compte (LUM-147).
+
+**Objectif** : envoyer et lire des messages courts entre les membres de la salle, et nulle part ailleurs.
+
+**Travail à faire** :
+1. Message WebSocket `{ "type": "message", "texte": "…" }`, réservé aux membres de la salle.
+2. Refus si le texte est vide, dépasse **200 caractères**, ou si le joueur a déjà envoyé **10 messages dans la minute**.
+3. Refus avec l'erreur `question_en_cours` tant que la question n'est pas close. Les messages déjà à l'écran restent visibles, on ne peut plus en ajouter.
+4. Les autres membres reçoivent le prénom et le texte. Pas le courriel.
+5. À `terminee` ou `annulee`, le serveur oublie les messages. Aucune table ne les garde. Un joueur qui rouvre l'application ne les retrouve pas.
+6. Un compte bloqué (LUM-155) ne peut ni envoyer ni recevoir dans une salle où l'autre est présent : le rejoindre est déjà refusé par LUM-155. Ce ticket vérifie seulement qu'un message n'est pas diffusé à un socket qui n'est plus membre.
+7. Écran : fil sous la salle d'attente, sous le bandeau entre deux questions, et sous le classement. Champ et bouton « Envoyer ». Le champ est désactivé pendant la question, avec la phrase « La discussion reprend après la correction. ».
+
+**Critères d'acceptation**
+- [ ] Un message d'un membre est lu par les autres membres de la même salle, et par personne d'autre.
+- [ ] Un message vide ou de plus de 200 caractères est refusé. Le onzième message dans la minute est refusé.
+- [ ] Pendant une question ouverte, l'envoi est refusé et le champ est désactivé.
+- [ ] Après la correction, l'envoi redevient possible, jusqu'à la question suivante.
+- [ ] Après la fin ou l'annulation, plus aucun message n'est lisible, ni par l'API, ni dans l'export du compte.
+- [ ] Le courriel n'apparaît pas dans le fil.
+
+**Tests de validation**
+- `apps/server/test/api/messages_partie_test.dart` : diffusion aux membres seulement, vide, 201 caractères, 11e message, refus pendant la question, acceptation entre les questions, oubli à la clôture, absence dans l'export.
+- `apps/mobile/test/ui/discussion_partie_test.dart` : envoi, réception, champ désactivé pendant la question, phrase « La discussion reprend après la correction. ».
+- Commandes : `dart test test/api/messages_partie_test.dart` dans `apps/server` ; `flutter test test/ui/discussion_partie_test.dart` dans `apps/mobile`.
+
+**Références** : hors feuille de route v2. Partie : LUM-152. Export : LUM-147.
+
+#### LUM-154 · Discussion vocale
+**Dev A + Dev B · L, découpé en 154a (mise en relation) et 154b (micro dans l'application) · Priorité P2 · J7** · `jeu` `serveur` `app`
+**Dépend de** : LUM-152 · **Bloque** : —
+**Pourquoi P2** : la voix est demandée en plus de l'écrit. Si elle échoue sur un appareil, l'écrit de LUM-153 suffit pour terminer la partie. Le score n'en dépend pas.
+
+**Contexte** : avec 4 personnes au plus, chaque appareil peut parler directement aux autres. Le serveur ne transporte pas la voix : il ne fait qu'échanger les messages de mise en relation (WebRTC). **Rien n'est enregistré**, ni sur le téléphone, ni sur le serveur, ni dans PostgreSQL. Il n'y a pas de colonne audio, ni de fichier.
+
+La voix suit les mêmes fenêtres que l'écrit : salle d'attente, entre deux questions, écran du gagnant. Elle est coupée pendant une question ouverte.
+
+**Objectif** : parler en direct, en appuyant sur un bouton, sans que la voix survive à la partie.
+
+**Travail à faire, 154a (mise en relation)** :
+1. Messages WebSocket `offre`, `reponse`, `candidat`, relayés uniquement aux membres de la salle, sans être écrits en base.
+2. Quand un joueur quitte, envoyer `voix_finie` aux autres pour qu'ils coupent ce flux.
+3. Vérifier par le schéma de migration qu'aucune table de J7 n'a de colonne audio, texte de message durable, ou objet binaire.
+
+**Travail à faire, 154b (micro)** :
+1. Bouton « Parler », maintenu pour parler, relâché pour couper. Un appui dure 30 s au plus, puis le micro se ferme.
+2. Demander l'autorisation du micro la première fois. Si elle est refusée, le bouton disparaît et une phrase reste : « Le micro est désactivé. La discussion écrite reste disponible. » La partie continue.
+3. Si la mise en relation échoue, la même phrase s'affiche. Aucun score n'est perdu.
+4. Pendant une question ouverte, le bouton est désactivé et un flux encore ouvert est coupé.
+5. Android : permission `RECORD_AUDIO`, demandée au moment du bouton, pas au lancement de l'application. Web : `getUserMedia` au même moment. Aucune API d'enregistrement (`MediaRecorder`, fichier, ou équivalent) n'est appelée.
+6. Sur un navigateur sans micro, l'écrit reste utilisable.
+
+**Critères d'acceptation**
+- [ ] Deux comptes dans la même salle échangent la mise en relation. Un compte hors de la salle ne reçoit pas ces messages.
+- [ ] Aucune donnée audio n'est écrite en base, dans l'export du compte, ni dans un fichier de l'application.
+- [ ] Relâcher le bouton, ou atteindre 30 s, coupe l'envoi.
+- [ ] Pendant une question, le micro est coupé et le bouton est inactif.
+- [ ] Micro refusé ou mise en relation impossible : la partie et l'écrit fonctionnent encore, avec la phrase prévue.
+- [ ] Le départ d'un joueur coupe sa voix pour les autres.
+
+**Tests de validation**
+- `apps/server/test/api/voix_partie_test.dart` : relais `offre` / `reponse` / `candidat` aux membres seulement, `voix_finie` au départ, aucun écrit en base pendant un échange de signalisation.
+- `apps/mobile/test/ui/voix_partie_test.dart` : bouton « Parler », coupure à 30 s, bouton inactif pendant la question, phrase de repli si le micro est refusé, aucun appel d'enregistrement (doublure du micro).
+- Essai manuel, consigné dans `docs/PASSATION.md` au moment de la réalisation : deux téléphones, ou un téléphone et Chrome, s'entendent dans l'attente, se taisent pendant la question, et ne produisent aucun fichier audio.
+- Commandes : `dart test test/api/voix_partie_test.dart` dans `apps/server` ; `flutter test test/ui/voix_partie_test.dart` dans `apps/mobile`.
+
+**Références** : hors feuille de route v2. Partie : LUM-152. Écrit de repli : LUM-153.
+
+#### LUM-155 · Camarades : demande, acceptation, retrait, blocage
+**Dev A + Dev B · M · Priorité P2 · J7** · `jeu` `compte` `app` `serveur`
+**Dépend de** : LUM-146, LUM-150, LUM-152, LUM-147 · **Bloque** : —
+**Pourquoi P2** : devenir camarade est demandé à la fin de la partie. La partie peut se terminer sans cela. La suppression de compte (LUM-147) doit emporter ces liens, d'où la dépendance.
+
+**Contexte** : à l'écran du gagnant, chaque joueur peut proposer aux autres de devenir camarades. **Les deux doivent être d'accord.** Tant que l'autre n'a pas accepté, rien n'est affiché comme un lien établi. On peut aussi retirer un camarade, ou bloquer quelqu'un. Un blocage retire le lien s'il existait, empêche une nouvelle demande, et empêche de se retrouver dans la même salle.
+
+Le nom affiché est le prénom. Le courriel n'est pas montré. La liste des camarades fait partie des données du compte : elle est dans l'export, et elle est effacée avec le compte.
+
+**Objectif** : une liste de camarades acceptés, des invitations depuis la partie, et un blocage qui sépare vraiment les deux comptes.
+
+**Travail à faire** :
+1. Table `liens` : `compte_a`, `compte_b` (toujours rangés pour qu'une paire n'existe qu'une fois), `statut` (`demande`, `accepte`, `bloque`), `demandeur`, `cree_le`.
+2. `POST /v1/camarades` `{ compte }` crée une demande, ou accepte si l'autre a déjà demandé. Demander deux fois ne crée pas deux lignes. Se demander à soi-même renvoie `soi_meme`. Si un blocage existe dans un sens ou dans l'autre, renvoie `bloque`.
+3. `POST /v1/camarades/{compte}/accepter` et `POST /v1/camarades/{compte}/refuser`. Refuser efface la demande.
+4. `DELETE /v1/camarades/{compte}` retire un camarade accepté.
+5. `POST /v1/blocages` `{ compte }` pose `bloque`, efface un lien accepté, et annule une demande en cours. `DELETE /v1/blocages/{compte}` lève le blocage, **sans** recréer le lien : il faudra une nouvelle demande.
+6. Rejoindre une salle (LUM-151) échoue avec `bloque` si l'un des présents a bloqué l'arrivant, ou l'inverse.
+7. Invitation : depuis la liste des camarades, « Inviter » crée une salle (livre, niveau, places) et envoie le code aux camarades choisis qui sont connectés au WebSocket. S'ils ne sont pas connectés, le code les attend 24 h sur `GET /v1/invitations`, puis il expire. Accepter l'invitation rejoint la salle.
+8. Écrans : sur le bilan, « Devenir camarades » par joueur, puis « Demande envoyée » ou « Camarades ». Dans le compte, la liste, « Retirer », « Bloquer », et les demandes reçues (« Accepter », « Refuser »).
+9. Suppression du compte (LUM-147) : effacer toutes les lignes `liens` du compte, et les invitations. L'export du compte contient la liste des prénoms camarades, pas les messages, pas la voix.
+
+**Critères d'acceptation**
+- [ ] A propose à B. B n'est pas camarade tant qu'il n'a pas accepté. Après acceptation, chacun voit l'autre dans sa liste.
+- [ ] B peut refuser. A peut retirer le lien ensuite. Une demande en double ne crée pas deux lignes. Personne ne peut se demander à soi-même.
+- [ ] Bloquer retire le lien, annule la demande, et empêche de rejoindre une salle où l'autre est présent. Lever le blocage ne recrée pas le lien.
+- [ ] Une invitation mène à la salle si le code est encore valable, et expire au bout de 24 h.
+- [ ] Supprimer le compte retire les liens, les blocages et les invitations. L'export ne contient ni message de salle, ni audio.
+- [ ] Le courriel n'est affiché nulle part sur ces écrans.
+
+**Tests de validation**
+- `apps/server/test/api/camarades_test.dart` : demande, double demande, acceptation, refus, retrait, soi-même, blocage, salle refusée, levée du blocage sans recréer le lien, invitation, expiration 24 h, suppression de compte, export sans message ni audio.
+- `apps/mobile/test/ui/camarades_test.dart` : bouton sur le bilan, « Demande envoyée », liste du compte, accepter, refuser, retirer, bloquer.
+- Commandes : `dart test test/api/camarades_test.dart` dans `apps/server` ; `flutter test test/ui/camarades_test.dart` dans `apps/mobile`.
+
+**Références** : hors feuille de route v2. Compte : LUM-146. Suppression et export : LUM-147. Bilan de partie : LUM-152.
+
+---
+
 ### Ce qui n'est pas prévu, et pourquoi
 
 | Élément | Pourquoi il n'est pas prévu | Comment l'ajouter si vous changez d'avis |
@@ -3401,8 +3699,14 @@ Après le lancement, chaque mise à jour ajoute l'annotation manuelle (palier B)
 | 147 | Suppression, export, conformité | A+B | M | P0 | J5 | 146, 114 |
 | 148 | Déploiement du serveur | A | M | P0 | J5 | 141, 143, 144 |
 | 149 | Sauvegardes, surveillance, recette J5 | A+B | M | P0 | J5 | 146, 147, 148 |
+| 150 | Règles de la partie : score, temps, égalité, absence | A | M | P2 | J7 | 040, 050, 063 |
+| 151 | Salon : choix des places, code, attente | A+B | L | P2 | J7 | 150, 143, 146 |
+| 152 | Partie, scores et gagnant | A+B | L | P2 | J7 | 151, 150 |
+| 153 | Discussion écrite | A+B | M | P2 | J7 | 152 |
+| 154 | Discussion vocale | A+B | L | P2 | J7 | 152 |
+| 155 | Camarades : demande, acceptation, retrait, blocage | A+B | M | P2 | J7 | 146, 150, 152, 147 |
 
-**Total : 110 tickets** (le ticket de présentation, 99 tickets de J1 à J4, et 10 tickets pour J5). Une fois découpés les tickets de taille L, on en compte environ 135. Le jalon J6 ajoute ensuite un ticket par livre enrichi (modèle LUM-039).
+**Total : 116 tickets** (le ticket de présentation, 99 tickets de J1 à J4, 10 tickets pour J5, et 6 tickets pour J7). Une fois découpés les tickets de taille L, on en compte environ 140. Le jalon J6 ajoute ensuite un ticket par livre enrichi (modèle LUM-039). Les tickets J7 sont aussi sur GitHub : #207 à #213.
 
 ## 10. Questions encore ouvertes
 

@@ -147,7 +147,11 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     final questions = <Question>[];
     final fill = fillPatternForRow(gridRow);
     var fillCount = 0;
+    var typedCount = 0;
+    var writeCount = 0;
+    var citeCount = 0;
     const minFills = 2;
+    const minTyped = 2;
 
     for (var i = 0; i < length; i++) {
       if (i > 0) await pause?.call();
@@ -166,11 +170,17 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       if (available.isEmpty) break;
 
       final preferred = _pickWeighted(Prng(qSeed), available);
-      final tryOrder = [
+      // D'abord deux complétions tapées, puis une récitation (« Écrivez
+      // Jean 1:1 ») et une référence (« quelle est la référence de ce
+      // verset ? »). Le mélange habituel de la ligne vient ensuite.
+      final tryOrder = <PatternId>{
+        if (typedCount < minTyped) PatternId.fillBlankTyped,
+        if (typedCount >= minTyped && writeCount < 1) PatternId.writeVerse,
+        if (typedCount >= minTyped && writeCount >= 1 && citeCount < 1)
+          PatternId.citeReference,
         preferred,
-        for (final p in available.keys)
-          if (p != preferred) p,
-      ];
+        ...available.keys,
+      };
 
       Question? q;
       for (final pattern in tryOrder) {
@@ -187,6 +197,9 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       for (final id in q.supportVerseIds) {
         remaining.remove(id);
       }
+      if (q.patternId == PatternId.fillBlankTyped) typedCount++;
+      if (q.patternId == PatternId.writeVerse) writeCount++;
+      if (q.patternId == PatternId.citeReference) citeCount++;
       if (q.patternId.hasBlanks) fillCount++;
       questions.add(q);
     }
@@ -342,6 +355,8 @@ const _reviewPatterns = [
   PatternId.episode,
   PatternId.who,
   PatternId.trueFalse,
+  PatternId.writeVerse,
+  PatternId.citeReference,
 ];
 
 Question? _reviewQuestion({
@@ -488,6 +503,14 @@ bool _patternPossible(
             !(annotations[id]?.sensitiveOutOfContext ?? true) &&
             (spoken.contains(id) || mentioned.contains(id)),
       );
+    case PatternId.writeVerse:
+      return remaining.any(
+        (id) =>
+            (ctx.verseById[id]?.text.length ?? maxWriteVerseLength + 1) <=
+            maxWriteVerseLength,
+      );
+    case PatternId.citeReference:
+      return remaining.isNotEmpty;
     case PatternId.order:
       if (!book.hasTierB) return false;
       final need = _orderNeed(ctx.gridRow);
@@ -552,7 +575,15 @@ List<String> _versePoolFor({
               (spoken.contains(id) || mentioned.contains(id)))
             id,
       ];
+    case PatternId.writeVerse:
+      return [
+        for (final id in remaining)
+          if ((ctx.verseById[id]?.text.length ?? maxWriteVerseLength + 1) <=
+              maxWriteVerseLength)
+            id,
+      ];
     case PatternId.chapter:
+    case PatternId.citeReference:
     case PatternId.order:
       return List<String>.of(remaining);
   }
@@ -777,6 +808,24 @@ Question? _generateOne({
         if (q != null) return q;
       }
       return null;
+    case PatternId.writeVerse:
+      return generateWriteVerse(
+        verse: verse,
+        annotation: annotation,
+        book: book,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+      );
+    case PatternId.citeReference:
+      return generateCiteReference(
+        verse: verse,
+        annotation: annotation,
+        book: book,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+      );
     case PatternId.order:
       return null;
   }

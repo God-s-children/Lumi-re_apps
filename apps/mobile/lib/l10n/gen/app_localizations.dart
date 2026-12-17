@@ -124,6 +124,18 @@ abstract class AppLocalizations {
   /// **'Livres'**
   String get livresTitre;
 
+  /// No description provided for @catalogueCouvert.
+  ///
+  /// In fr, this message translates to:
+  /// **'Couvert'**
+  String get catalogueCouvert;
+
+  /// No description provided for @cataloguePourcentage.
+  ///
+  /// In fr, this message translates to:
+  /// **'{pourcentage} %'**
+  String cataloguePourcentage(int pourcentage);
+
   /// No description provided for @livreNiveau.
   ///
   /// In fr, this message translates to:
@@ -169,7 +181,7 @@ abstract class AppLocalizations {
   /// No description provided for @livreCommentOuvrir.
   ///
   /// In fr, this message translates to:
-  /// **'Validez {n} séries du niveau précédent pour l\'ouvrir.'**
+  /// **'{n, plural, =1{Validez 1 série du niveau précédent pour l\'ouvrir.} other{Validez {n} séries du niveau précédent pour l\'ouvrir.}}'**
   String livreCommentOuvrir(int n);
 
   /// No description provided for @livreSeriesValidees.
@@ -267,6 +279,180 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Introduction'**
   String get introTitre;
+
+  /// No description provided for @introPrincipe.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lumière vous fait parcourir la Bible, livre par livre, sous forme de questions. Aucune question n\'est inventée : chacune vient du texte de la Louis Segond 1910.'**
+  String get introPrincipe;
+
+  /// No description provided for @introRevision.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les versets ratés reviennent en révision : un jour plus tard, puis 3, 7, 14 et 30 jours.'**
+  String get introRevision;
+
+  /// No description provided for @introCompte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun compte n\'est nécessaire. Votre progression reste sur cet appareil. Exportez une sauvegarde depuis les paramètres pour ne pas la perdre.'**
+  String get introCompte;
+
+  /// No description provided for @introSuivant.
+  ///
+  /// In fr, this message translates to:
+  /// **'Suivant'**
+  String get introSuivant;
+
+  /// No description provided for @introCommencer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commencer'**
+  String get introCommencer;
+
+  /// No description provided for @parametresTaille.
+  ///
+  /// In fr, this message translates to:
+  /// **'Taille du texte'**
+  String get parametresTaille;
+
+  /// No description provided for @parametresTailleValeur.
+  ///
+  /// In fr, this message translates to:
+  /// **'{pourcentage} %'**
+  String parametresTailleValeur(int pourcentage);
+
+  /// No description provided for @parametresTheme.
+  ///
+  /// In fr, this message translates to:
+  /// **'Thème'**
+  String get parametresTheme;
+
+  /// No description provided for @parametresThemeSysteme.
+  ///
+  /// In fr, this message translates to:
+  /// **'Système'**
+  String get parametresThemeSysteme;
+
+  /// No description provided for @parametresThemeClair.
+  ///
+  /// In fr, this message translates to:
+  /// **'Clair'**
+  String get parametresThemeClair;
+
+  /// No description provided for @parametresThemeSombre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sombre'**
+  String get parametresThemeSombre;
+
+  /// No description provided for @parametresRapports.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer les rapports de plantage'**
+  String get parametresRapports;
+
+  /// No description provided for @parametresSauvegarde.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sauvegarde'**
+  String get parametresSauvegarde;
+
+  /// No description provided for @parametresExporter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Exporter la sauvegarde'**
+  String get parametresExporter;
+
+  /// No description provided for @parametresImporter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Importer une sauvegarde'**
+  String get parametresImporter;
+
+  /// No description provided for @parametresImportee.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =0{Aucune réponse nouvelle.} =1{1 réponse ajoutée.} other{{n} réponses ajoutées.}}'**
+  String parametresImportee(int n);
+
+  /// No description provided for @parametresSauvegardeRefusee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce fichier n\'est pas une sauvegarde Lumière valide.'**
+  String get parametresSauvegardeRefusee;
+
+  /// No description provided for @parametresReinitialiser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réinitialiser un livre'**
+  String get parametresReinitialiser;
+
+  /// No description provided for @parametresReinitialiserChoix.
+  ///
+  /// In fr, this message translates to:
+  /// **'Livre à réinitialiser'**
+  String get parametresReinitialiserChoix;
+
+  /// No description provided for @parametresReinitialiser1.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmer la réinitialisation'**
+  String get parametresReinitialiser1;
+
+  /// No description provided for @parametresReinitialiser2.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmer une seconde fois : la progression de ce livre sera effacée.'**
+  String get parametresReinitialiser2;
+
+  /// No description provided for @parametresReinitialise.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} a été réinitialisé.'**
+  String parametresReinitialise(String nom);
+
+  /// No description provided for @aProposSegond.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bible Louis Segond 1910, domaine public, canon de 66 livres.'**
+  String get aProposSegond;
+
+  /// No description provided for @aProposOpenBible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Références croisées : OpenBible.info, licence CC-BY.'**
+  String get aProposOpenBible;
+
+  /// No description provided for @aProposLicences.
+  ///
+  /// In fr, this message translates to:
+  /// **'Licences des bibliothèques'**
+  String get aProposLicences;
+
+  /// No description provided for @aProposVersion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Version de l\'application : {version}'**
+  String aProposVersion(String version);
+
+  /// No description provided for @aProposCorpus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Version du corpus : {version}'**
+  String aProposCorpus(String version);
+
+  /// No description provided for @aProposConfidentialite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Politique de confidentialité'**
+  String get aProposConfidentialite;
+
+  /// No description provided for @aProposConfidentialiteTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  String get aProposConfidentialiteTexte;
 
   /// No description provided for @ecranProvisoire.
   ///
@@ -477,6 +663,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Mot manquant'**
   String get questionTrouUnique;
+
+  /// No description provided for @questionSaisieVerset.
+  ///
+  /// In fr, this message translates to:
+  /// **'Texte du verset'**
+  String get questionSaisieVerset;
+
+  /// No description provided for @questionSaisieReference.
+  ///
+  /// In fr, this message translates to:
+  /// **'Référence'**
+  String get questionSaisieReference;
+
+  /// No description provided for @questionContexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Versets autour'**
+  String get questionContexte;
 
   /// No description provided for @questionMonter.
   ///
@@ -705,6 +909,126 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Niveau {n} terminé : tous ses versets sont vus.'**
   String bilanNiveauTermine(int n);
+
+  /// No description provided for @compteTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compte'**
+  String get compteTitre;
+
+  /// No description provided for @compteExplication.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L\'application reste utilisable sans compte.'**
+  String get compteExplication;
+
+  /// No description provided for @compteConnexion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se connecter avec Google'**
+  String get compteConnexion;
+
+  /// No description provided for @compteNonConfigure.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le projet Google Cloud n\'est pas encore créé. Vous pouvez continuer sans compte.'**
+  String get compteNonConfigure;
+
+  /// No description provided for @compteFusion.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n} réponses de cet appareil ont été ajoutées à votre compte.'**
+  String compteFusion(int n);
+
+  /// No description provided for @compteAutre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.'**
+  String get compteAutre;
+
+  /// No description provided for @compteEffacer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Effacer les données de cet appareil puis se connecter'**
+  String get compteEffacer;
+
+  /// No description provided for @compteDeconnexion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se déconnecter'**
+  String get compteDeconnexion;
+
+  /// No description provided for @compteGarderQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Garder la progression sur cet appareil ?'**
+  String get compteGarderQuestion;
+
+  /// No description provided for @compteGarder.
+  ///
+  /// In fr, this message translates to:
+  /// **'Garder la progression'**
+  String get compteGarder;
+
+  /// No description provided for @compteOublier.
+  ///
+  /// In fr, this message translates to:
+  /// **'Oublier la progression de cet appareil'**
+  String get compteOublier;
+
+  /// No description provided for @compteExporter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Exporter mes données'**
+  String get compteExporter;
+
+  /// No description provided for @compteSupprimer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer mon compte'**
+  String get compteSupprimer;
+
+  /// No description provided for @compteSupprimer1.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.'**
+  String get compteSupprimer1;
+
+  /// No description provided for @compteSupprimer2.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmez une seconde fois la suppression du compte.'**
+  String get compteSupprimer2;
+
+  /// No description provided for @compteIndicateurNonConnecte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Non connecté'**
+  String get compteIndicateurNonConnecte;
+
+  /// No description provided for @compteIndicateurSynchronise.
+  ///
+  /// In fr, this message translates to:
+  /// **'Synchronisé'**
+  String get compteIndicateurSynchronise;
+
+  /// No description provided for @compteIndicateurAttente.
+  ///
+  /// In fr, this message translates to:
+  /// **'En attente de connexion'**
+  String get compteIndicateurAttente;
+
+  /// No description provided for @supprimerCompteTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer un compte'**
+  String get supprimerCompteTitre;
+
+  /// No description provided for @supprimerCompteTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n\'avez plus l\'application, écrivez à l\'adresse de contact du domaine dès qu\'il est en place. Aucun domaine n\'est acheté pour l\'instant.'**
+  String get supprimerCompteTexte;
 }
 
 class _AppLocalizationsDelegate

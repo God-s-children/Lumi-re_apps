@@ -13,6 +13,7 @@
 import 'dart:io';
 
 import 'package:corpus_tools/corpus/schema.dart';
+import 'package:domain/domain.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqlite3/sqlite3.dart';
 
@@ -154,7 +155,18 @@ void main() {
       insert('chapters', c.values);
     }
     for (final v in verses) {
-      insert('verses', v.values);
+      final stockee = v['text_norm'];
+      insert('verses', [
+        v['id'],
+        v['ord'],
+        v['book_id'],
+        v['chapter'],
+        v['number'],
+        v['text'],
+        stockee is String && stockee.isNotEmpty
+            ? stockee
+            : normaliser(v['text'] as String),
+      ]);
     }
 
     out
@@ -176,7 +188,10 @@ void main() {
       insert('level_allocation', [_book, l, l, countByLevel[l] ?? 0]);
     }
     // Les noms propres présents dans ces versets.
-    final norms = [for (final v in verses) ' ${v['text_norm']} '];
+    final norms = [
+      for (final v in verses)
+        ' ${v['text_norm'] is String && (v['text_norm'] as String).isNotEmpty ? v['text_norm'] : normaliser(v['text'] as String)} ',
+    ];
     for (final n in db.select(
       'SELECT * FROM proper_names ORDER BY forme_norm',
     )) {

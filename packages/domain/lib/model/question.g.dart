@@ -152,4 +152,6 @@ const _$PatternIdEnumMap = {
   PatternId.order: 'order',
   PatternId.who: 'who',
   PatternId.trueFalse: 'true_false',
+  PatternId.writeVerse: 'write_verse',
+  PatternId.citeReference: 'cite_reference',
 };

@@ -132,7 +132,11 @@ double seriesPassThreshold(int gridRow) {
 
 /// Nombre de séries de découverte validées qui ouvre le niveau suivant
 /// (`NIVEAU_SERIES_VALIDEES`, PROG-05).
-const int passedSeriesToUnlockNextLevel = 2;
+///
+/// Une seule série validée suffit : deux séries laissaient le niveau
+/// suivant fermé après une partie complète, et la progression semblait
+/// bloquée.
+const int passedSeriesToUnlockNextLevel = 1;
 
 /// Intervalles des boîtes de Leitner 1 à 5, en jours
 /// (`LEITNER_INTERVALLES`, PROG-09).

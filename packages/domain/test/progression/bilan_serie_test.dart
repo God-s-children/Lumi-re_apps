@@ -66,7 +66,7 @@ void main() {
       expect(r.percentBefore, 0);
       expect(r.percentAfter, 25);
       expect(r.newMilestones, [10, 25]);
-      expect(r.unlockedLevels, isEmpty);
+      expect(r.unlockedLevels, [2]);
       expect(r.completedLevels, isEmpty);
     });
 
@@ -82,7 +82,7 @@ void main() {
       expect(r.percentAfter, 25);
     });
 
-    test('la deuxième série validée ouvre le niveau 2 et termine le 1', () {
+    test('la deuxième série validée termine le niveau 1', () {
       final journal = [
         ...jouee('a', correct: 8),
         ...jouee('b', correct: 9, from: 11, index: 1, day: 1),
@@ -96,7 +96,7 @@ void main() {
       expect(r.percentBefore, 25);
       expect(r.percentAfter, 50);
       expect(r.newMilestones, [50]);
-      expect(r.unlockedLevels, [2]);
+      expect(r.unlockedLevels, isEmpty);
       expect(r.completedLevels, [1]);
     });
   });
@@ -279,19 +279,17 @@ void main() {
         [for (final c in contexts) c.trigger],
         [
           EncouragementTrigger.coverageMilestone,
-          EncouragementTrigger.levelUnlocked,
           EncouragementTrigger.seriesPassed,
           EncouragementTrigger.levelCompleted,
         ],
       );
       expect(contexts[0].milestone, 50);
-      expect(contexts[1].level, 2);
-      expect(contexts[2].score, 9);
-      expect(contexts[2].total, 10);
-      expect(contexts[2].seriesIndex, 1);
-      expect(contexts[3].level, 1);
+      expect(contexts[1].score, 9);
+      expect(contexts[1].total, 10);
+      expect(contexts[1].seriesIndex, 1);
+      expect(contexts[2].level, 1);
       // Un identifiant par contexte, pour un choix déterministe.
-      expect({for (final c in contexts) c.eventId}, hasLength(4));
+      expect({for (final c in contexts) c.eventId}, hasLength(3));
     });
 
     test('série non validée : seriesFailed', () {
@@ -336,7 +334,7 @@ void main() {
         [for (final e in shown) e.trigger],
         [
           EncouragementTrigger.coverageMilestone,
-          EncouragementTrigger.levelUnlocked,
+          EncouragementTrigger.seriesPassed,
         ],
       );
     });

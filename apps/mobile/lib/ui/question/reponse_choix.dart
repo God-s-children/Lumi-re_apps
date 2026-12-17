@@ -36,7 +36,15 @@ class ReponseChoix extends StatelessWidget {
               lettre: String.fromCharCode(65 + i),
               texte: choix.label,
               choisi: selected == i,
-              juste: correctIndex == null ? null : correctIndex == i,
+              // null : pas encore corrigé. true : la bonne réponse.
+              // false : le choix tapé, qui n'est pas le bon.
+              juste: correctIndex == null
+                  ? null
+                  : correctIndex == i
+                  ? true
+                  : selected == i
+                  ? false
+                  : null,
               couleurs: couleurs,
               onPressed: onSelected == null ? null : () => onSelected!(i),
             ),
@@ -65,12 +73,31 @@ class _Bouton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final (Color fond, Color encre, Color bordure)? teinte = switch (juste) {
+      true => (
+        const Color(0xFFD7FFB8),
+        const Color(0xFF3C7A00),
+        const Color(0xFF58A700),
+      ),
+      false => (
+        const Color(0xFFFFDFE0),
+        const Color(0xFFB00020),
+        const Color(0xFFEA2B2B),
+      ),
+      null when choisi => (
+        const Color(0xFFDDF4FF),
+        const Color(0xFF1899D6),
+        const Color(0xFF84D8FF),
+      ),
+      null => null,
+    };
     final contenu = Row(
       children: [
         Text('$lettre.', style: const TextStyle(fontWeight: FontWeight.bold)),
         const SizedBox(width: 12),
         Expanded(child: Text(texte)),
         if (juste == true) const Icon(Icons.check),
+        if (juste == false) const Icon(Icons.close),
       ],
     );
     final style = ButtonStyle(
@@ -79,16 +106,29 @@ class _Bouton extends StatelessWidget {
       padding: const WidgetStatePropertyAll(
         EdgeInsets.symmetric(horizontal: 16, vertical: 12),
       ),
+      shape: const WidgetStatePropertyAll(
+        RoundedRectangleBorder(
+          borderRadius: BorderRadius.all(Radius.circular(16)),
+        ),
+      ),
+      backgroundColor: teinte == null
+          ? null
+          : WidgetStatePropertyAll(teinte.$1),
+      foregroundColor: teinte == null
+          ? null
+          : WidgetStatePropertyAll(teinte.$2),
+      side: WidgetStatePropertyAll(
+        BorderSide(
+          color: teinte?.$3 ?? couleurs.outline,
+          width: teinte == null ? 1 : 2,
+        ),
+      ),
     );
     return Semantics(
       selected: choisi,
-      child: choisi || juste == true
-          ? FilledButton.tonal(
-              onPressed: onPressed,
-              style: style,
-              child: contenu,
-            )
-          : OutlinedButton(onPressed: onPressed, style: style, child: contenu),
+      child: teinte == null
+          ? OutlinedButton(onPressed: onPressed, style: style, child: contenu)
+          : FilledButton(onPressed: onPressed, style: style, child: contenu),
     );
   }
 }

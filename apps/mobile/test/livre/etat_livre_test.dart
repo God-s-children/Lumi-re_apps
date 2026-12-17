@@ -140,7 +140,7 @@ void main() {
     expect(n.peutCommencer, isFalse);
   });
 
-  test('une série validée : score, 1 sur 2, niveau 2 encore verrouillé', () {
+  test('une série validée ouvre le niveau suivant', () {
     j.jouer('a', justes: 8);
     final e = calculer(j);
     final n = e.niveaux[0];
@@ -149,7 +149,8 @@ void main() {
     expect(n.derniere?.etat, SeriesState.passed);
     expect(n.seriesValidees, 1);
     expect(n.peutCommencer, isTrue);
-    expect(e.niveaux[1].etat, LevelState.locked);
+    expect(e.niveaux[1].etat, LevelState.open);
+    expect(e.niveaux[1].peutCommencer, isTrue);
     expect(e.pourcentage, 16); // 10 versets sur 60
   });
 

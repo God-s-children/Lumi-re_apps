@@ -78,7 +78,13 @@ class VueBilan extends StatelessWidget {
                       : theme.colorScheme.error,
                 ),
                 const SizedBox(width: 8),
-                Text(statut, style: theme.textTheme.titleMedium),
+                Flexible(
+                  child: Text(
+                    statut,
+                    style: theme.textTheme.titleMedium,
+                    textAlign: TextAlign.center,
+                  ),
+                ),
               ],
             ),
           ),
