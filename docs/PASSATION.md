@@ -1,5 +1,18 @@
 # Passation entre développeurs
 
+## 17 décembre 2026 — Djo145 (Dev B) : redesign (audit d'interface, identité, mode nuit, accueil en relief)
+
+**Fait (branche `redesign`, après `lum-095-catalogue`, PR #215)**
+- Audit d'interface, points 1 à 6 et 11 à 14 : accueil sans pages en construction, correction en vert et rouge avec coche et croix, contenu limité à 720 px et centré sur ordinateur (`LargeurLisible`), catalogue en 2 ou 3 colonnes, « Réponse attendue » gardée seulement quand elle apprend quelque chose, titre « Marc, niveau 1 ».
+- Identité (LUM-106, **décision commune à prendre**) : jour couleur papier de vieille Bible (`#FBF2E8`) et or de la tranche, nuit brun chaud jamais noir (`lib/app/theme.dart`, contrastes dans `test/app/theme_test.dart`). Versets en Literata, interface en Lumiere Sans (Andika renommée, licence OFL).
+- Mode nuit (LUM-102) : comme l'appareil, jour ou nuit, gardé dans `shared_preferences` (`lib/providers/apparence.dart`).
+- Accueil : photo fournie par Djo145 rendue en relief par `shaders/accueil.frag` (profondeur sur 16 bits dans `relief.png`), avec le vrai Psaume 119:71-120 sur les pages. Images refaites par `tool/scene_accueil/preparer_scene.py` (voir son README). « Lire la Bible » plonge dans la page puis ouvre `/bible`, qui arrive avec `lecture-bible`.
+
+**Vérifié en local** : `flutter test` complet, 287 réussis ; `flutter analyze` propre ; Chrome (390 x 844 et 1440 x 900, jour et nuit) et émulateur Android (Impeller).
+
+**Reste** : décider l'identité avec Elie224 ; renommer peut-être « Choisir un livre » (quiz) en « Jouer avec un livre » ; audit points 7 à 10 et 15 ; la flèche retour de `/livre/:id` mène à `/` au lieu de `/livres`.
+
+---
 
 ## 14 décembre 2026 — Djo145 (Dev B) : LUM-095, catalogue des livres
 
