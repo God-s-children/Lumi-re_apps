@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 17 décembre 2026 — Djo145 (Dev B) : lire la Bible en entier (sans ticket pour l'instant)
+
+**Fait (branche `lecture-bible`, après `redesign`, PR #216)**
+- `/bible` : table des 66 livres (Segond 1910), « Reprendre » sur le dernier chapitre lu (`shared_preferences`, clé `bible.derniereLecture`).
+- `/bible/:livre/:chapitre` : lecture sur papier de vieille Bible (lettrine, numéros de versets, titre du livre au chapitre 1) ; livre ou chapitre inconnu → « Page introuvable ».
+- Feuilletage en 3D jusqu'au livre choisi (`lib/ui/bible/pile_de_feuillets.dart`, `lib/bible/feuilletage.dart`) ; tranches dorées selon la place dans la Bible (`lib/bible/plan_bible.dart`). Chapitre suivant ou précédent : glissement, tranche, boutons, flèches du clavier.
+- Tout le texte vient du corpus (`CorpusRepository.chapterVerses`) ; l'interface du paquet `domain` n'est pas modifiée.
+
+**Vérifié en local** : `flutter test` complet, 337 réussis ; `flutter analyze` propre ; scénario J1 et parcours complet (accueil, plongeon, table, feuilletage jusqu'à Ruth 1) sur l'émulateur Android.
+
+**Reste** : créer le ticket si on garde la fonctionnalité ; double page sur grand écran ; recherche et accès direct à un verset ; texte sélectionnable.
+
+---
+
 ## 17 décembre 2026 — Djo145 (Dev B) : redesign (audit d'interface, identité, mode nuit, accueil en relief)
 
 **Fait (branche `redesign`, après `lum-095-catalogue`, PR #215)**
