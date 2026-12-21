@@ -1,0 +1,22 @@
+name: serveur
+description: API de synchronisation de Lumière (Shelf et PostgreSQL).
+publish_to: none
+version: 0.1.0
+
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  crypto: ^3.0.8
+  dart_jsonwebtoken: ^3.4.1
+  domain:
+    path: ../../packages/domain
+  postgres: ^3.5.9
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

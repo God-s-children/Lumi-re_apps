@@ -1,0 +1,101 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:domain/domain.dart';
+import 'package:postgres/postgres.dart';
+import 'package:serveur/api/api.dart';
+import 'package:serveur/auth/verificateur_google.dart';
+import 'package:serveur/config.dart';
+import 'package:serveur/db/magasin.dart';
+import 'package:serveur/db/migrer.dart';
+import 'package:shelf/shelf.dart';
+
+const urlLocale = 'postgres://lumiere:lumiere@localhost:54329/lumiere';
+
+Future<Connection> ouvrirPostgres() async {
+  final uri = Uri.parse(Platform.environment['DATABASE_URL'] ?? urlLocale);
+  return Connection.open(
+    Endpoint(
+      host: uri.host,
+      port: uri.hasPort ? uri.port : 5432,
+      database: uri.pathSegments.first,
+      username: Uri.decodeComponent(uri.userInfo.split(':').first),
+      password: Uri.decodeComponent(uri.userInfo.split(':').skip(1).join(':')),
+    ),
+    settings: const ConnectionSettings(sslMode: SslMode.disable),
+  );
+}
+
+Future<MagasinPostgres> magasinMigre(Connection connexion) async {
+  await migrer(connexion, Directory('migrations'));
+  final magasin = MagasinPostgres(connexion);
+  await magasin.vider();
+  return magasin;
+}
+
+ConfigServeur configTest() => const ConfigServeur(
+  databaseUrl: urlLocale,
+  googleWebClientId: 'client-web-test',
+  jwtSecret: 'secret-de-test-uniquement',
+  origineAutorisee: 'http://localhost:7357',
+  dsnSentry: '',
+  version: 'test',
+);
+
+Future<Response> appel(
+  Handler handler,
+  String methode,
+  String chemin, {
+  Object? corps,
+  Map<String, String> entetes = const {},
+}) async {
+  return handler(
+    Request(
+      methode,
+      Uri.parse('http://localhost$chemin'),
+      body: corps == null ? null : jsonEncode(corps),
+      headers: {
+        if (corps != null) 'content-type': 'application/json',
+        ...entetes,
+      },
+    ),
+  );
+}
+
+Future<Map<String, Object?>> corpsDe(Response reponse) async =>
+    Map<String, Object?>.from(jsonDecode(await reponse.readAsString()) as Map);
+
+Map<String, Object?> evenementReponse({String? id, DateTime? quand}) {
+  final evenement = JournalEvent.answer(
+    eventId: id ?? '11111111-1111-4111-8111-111111111111',
+    profileId: 'profil',
+    deviceId: 'appareil',
+    occurredAt: quand ?? DateTime.utc(2026, 12, 13),
+    corpusVersion: '0.1.3',
+    generatorVersion: '1',
+    seriesId: 'serie',
+    seriesKind: SeriesKind.discovery,
+    bookId: 'Mark',
+    level: 1,
+    fingerprint: 'fp',
+    patternId: PatternId.fillBlankChoice,
+    supportVerseIds: const ['Mark.1.1'],
+    status: AnswerStatus.correct,
+  );
+  return evenement.toJson();
+}
+
+ApiLumiere apiDeTest({
+  required MagasinPostgres magasin,
+  required VerificateurGoogle google,
+  JournalApi? journal,
+  LimiteurDebit? limiteur,
+  void Function(Object erreur)? signaler,
+}) => ApiLumiere(
+  config: configTest(),
+  magasin: magasin,
+  google: google,
+  journal: journal,
+  limiteur: limiteur,
+  signalerErreur: signaler,
+);
