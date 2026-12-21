@@ -8,8 +8,12 @@
 //   la souris.
 // - Le ciel : les nuages dérivent, le soleil respire, ses rayons bougent à
 //   peine. Une brume légère sur le lointain.
-// - L'eau scintille, les feuilles et l'herbe bougent dans le vent, des
-//   grains de pollen flottent dans la lumière (avec un flou de profondeur).
+// - Un seul vent pour toute la scène (voir rafale) : une brise qui vient de
+//   la gauche, avec des rafales lentes. Elle passe dans l'arbre, court sur
+//   le pré en faisant briller l'herbe, puis plie les herbes derrière la
+//   pierre (rendues dans Blender, voir herbes) et emporte le pollen.
+// - L'eau scintille, des grains de pollen flottent dans la lumière (avec un
+//   flou de profondeur).
 // - La nuit : la même scène à l'heure bleue, une lueur après le coucher du
 //   soleil, quelques étoiles, des lucioles ; les pages gardent la lumière
 //   d'une lampe.
@@ -21,6 +25,8 @@
 // Le fichier relief.png : la même profondeur sur 16 bits (R l'octet fort,
 // G l'octet faible), pour la marche dans la profondeur : sur 8 bits, ses
 // paliers se verraient pendant le plongeon.
+// Le fichier herbes.webp : trois rangs d'herbes l'un sous l'autre, sur fond
+// transparent (couleurs prémultipliées par Flutter).
 #version 460 core
 #include <flutter/runtime_effect.glsl>
 
@@ -39,6 +45,7 @@ uniform vec3 uFond;       // la couleur du fond de l'écran (le papier)
 uniform sampler2D uImage;
 uniform sampler2D uDonnees;
 uniform sampler2D uRelief;
+uniform sampler2D uHerbes;
 
 out vec4 fragColor;
 
@@ -132,11 +139,58 @@ vec2 projeter(vec2 s, float l, vec2 camera, float echelle, float relief) {
   return PAGE + ((s - PAGE) * ecart - camera * (l - PROFONDEUR_PAGE)) * echelle;
 }
 
+// La force du vent en q (coordonnées de l'image), de 0 à 1 : des rafales
+// larges qui traversent la scène de gauche à droite en une dizaine de
+// secondes, avec un peu de désordre dedans.
+float rafale(vec2 q, float t) {
+  float large = bruit(vec2(q.x * 2.2 - t * 0.21, q.y * 1.6 + t * 0.03));
+  float fine = bruit(vec2(q.x * 6.5 - t * 0.46, q.y * 5.0 + 11.0));
+  return smoothstep(0.15, 0.9, 0.7 * large + 0.3 * fine);
+}
+
+// Les herbes derrière la pierre : la bande de la photo qu'elles occupent,
+// et la profondeur de leur rang le plus lointain (entre le pré et la pierre).
+const float HERBES_HAUT = 300.0 / 1024.0;
+const float HERBES_BANDE = 0.5;
+const float HERBES_PROFONDEUR = 0.52;
+
+// Le bord arrière de la pierre, où les herbes prennent racine.
+float racine(float x) {
+  float d = max(x - 0.602, 0.0);
+  return x < 0.3 ? 0.532 : 0.5586 + d * (0.247 + 0.401 * d);
+}
+
+// Le rang d'herbes [rang] (0 le plus lointain) vu en p. Chaque tige plie
+// depuis sa racine, d'autant plus qu'on monte ; les rangs ne plient pas
+// ensemble : on lit la profondeur du bouquet dans leur décalage.
+vec4 herbes(vec2 p, float rang, float t) {
+  float hauteur = (racine(p.x) - p.y) / 0.2;
+  if (hauteur < -0.2 || hauteur > 1.7) return vec4(0.0);
+  hauteur = max(hauteur, 0.0);
+  float g = rafale(vec2(p.x - rang * 0.05, 0.55), t);
+  float phase = rang * 2.1;
+  float plie = 0.02 + 0.17 * g
+      + (0.02 + 0.045 * g) * sin(t * (1.2 - rang * 0.13) + p.x * 10.0 + phase)
+      + 0.010 * sin(t * 2.1 + p.x * 31.0 + phase * 1.7);
+  float monte = hauteur * sqrt(hauteur);
+  vec2 q = p;
+  q.x -= plie * monte * 0.2 / FORMAT_IMAGE;
+  // Une tige qui plie s'abaisse un peu.
+  q.y -= plie * plie * monte * 0.09;
+  float v = (q.y - HERBES_HAUT) / HERBES_BANDE;
+  if (v < 0.004 || v > 0.996 || q.x < 0.0 || q.x > 1.0) return vec4(0.0);
+  vec4 herbe = texture(uHerbes, vec2(q.x, (v + rang) / 3.0));
+  // Pliée, l'herbe montre son dos à la lumière.
+  herbe.rgb *= 0.92 + 0.3 * g * min(hauteur, 1.0);
+  return herbe;
+}
+
 // Une couche de grains (pollen le jour, lucioles la nuit) dans un plan de
 // profondeur, vue en p (coordonnées de ce plan). Renvoie l'intensité.
 float grains(vec2 p, float densite, float graine, float t, float flou, float rayon) {
   vec2 q = vec2(p.x * FORMAT_IMAGE, p.y) * densite;
-  q += vec2(t * 0.05, -t * 0.07) * (0.6 + graine * 0.1);
+  // Portés par le vent, vers la droite, en retombant à peine.
+  q += vec2(-t * 0.11, -t * 0.035) * (0.6 + graine * 0.1);
   vec2 id = floor(q);
   vec2 f = fract(q);
   float h = hasard(id + graine * 7.31);
@@ -239,11 +293,29 @@ void main() {
 
   // Ce qui bouge dans l'image elle-même.
   vec2 uc = uv;
-  // Le vent : des rafales qui traversent le pré de droite à gauche.
-  float rafale = bruit(vec2(uv.x * 3.0 + t * 0.35, uv.y * 5.0));
-  float balance = sin(t * 1.7 + uv.x * 38.0 + uv.y * 21.0) * 0.6
-      + sin(t * 2.9 + uv.y * 55.0) * 0.4;
-  uc += vent * (0.35 + 0.65 * rafale) * balance * vec2(0.0011, 0.0004);
+  float lustre = 0.0;
+  if (vent > 0.004) {
+    float g = rafale(uv, t);
+    // Les branches cèdent à la rafale et reviennent, chacune à son rythme.
+    vec2 branche = vec2(
+      0.0042 * g + 0.0016 * sin(t * 1.15 + uv.x * 13.0 + uv.y * 8.0),
+      0.0012 * g + 0.0013 * sin(t * 0.93 + uv.x * 17.0 - uv.y * 6.0)
+    );
+    // Les feuilles et les brins frémissent, sans ordre.
+    vec2 grain = uv * vec2(105.0, 70.0) + vec2(-t * 1.5, t * 0.5);
+    vec2 fremit = vec2(bruit(grain), bruit(grain + 37.0)) - 0.5;
+    uc -= vent * (branche + fremit * vec2(0.0026, 0.0022) * (0.35 + g));
+    // Dans le pré, la rafale se voit surtout à la lumière : l'herbe se
+    // couche et brille, en vagues qui se resserrent vers l'horizon.
+    float pre = smoothstep(0.355, 0.42, uv.y);
+    if (pre > 0.0) {
+      float loin = 0.16 / (uv.y - 0.27);
+      vec2 sol = vec2((uv.x - 0.5) * loin * 5.0, loin * 6.0);
+      float vague = 0.65 * bruit(sol * vec2(1.0, 1.4) + vec2(-t * 0.42, t * 0.05))
+          + 0.35 * bruit(sol * vec2(3.1, 3.7) + vec2(-t * 1.05, 5.0));
+      lustre = pre * min(vent * 2.2, 1.0) * (smoothstep(0.32, 0.78, vague) - 0.4);
+    }
+  }
   // L'eau ondule et descend le courant.
   uc += eau * vec2(
     sin(uv.y * 260.0 - t * 2.2) * 0.0007,
@@ -264,6 +336,21 @@ void main() {
 
   vec3 couleur = texture(uImage, miroir(uc)).rgb;
   couleur = mix(couleur, mix(couleur, vec3(1.0, 0.86, 0.74), 0.5), voiles * 0.22);
+  couleur *= 1.0 + lustre * vec3(0.42, 0.38, 0.2);
+
+  // Les herbes, entre le pré et la pierre (qui les cache, comme le livre).
+  float derriere = 1.0 - smoothstep(0.545, 0.59, lVu);
+  if (derriere > 0.0) {
+    for (int k = 0; k < 3; k++) {
+      float rang = float(k);
+      vec2 p = projeter(s, HERBES_PROFONDEUR + 0.02 * rang, camera, echelle, relief);
+      vec4 herbe = herbes(p, rang, t) * derriere;
+      couleur = couleur * (1.0 - herbe.a) + herbe.rgb;
+      eau *= 1.0 - herbe.a;
+      ciel *= 1.0 - herbe.a;
+      h = mix(h, HERBES_PROFONDEUR, herbe.a);
+    }
+  }
 
   // Le soleil : son halo respire, ses rayons tournent à peine.
   vec2 versSoleil = (uv - SOLEIL) * vec2(FORMAT_IMAGE, 1.0);

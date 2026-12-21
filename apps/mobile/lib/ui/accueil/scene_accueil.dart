@@ -13,8 +13,9 @@ import '../../providers/apparence.dart';
 /// La scène de l'accueil : une Bible ouverte sur une pierre, au soleil
 /// couchant, au bord d'un pré traversé par un ruisseau. Une photo à
 /// laquelle sa carte de profondeur donne du relief (`shaders/accueil.frag`) :
-/// la caméra flotte doucement, les nuages passent, l'eau scintille, l'herbe
-/// et les feuilles bougent dans le vent, du pollen flotte dans la lumière.
+/// la caméra flotte doucement, les nuages passent, l'eau scintille. Une
+/// brise passe dans l'arbre, court sur le pré et plie les herbes derrière la
+/// pierre (modélisées dans Blender) ; du pollen flotte dans la lumière.
 /// La nuit, la même scène à l'heure bleue, avec des lucioles.
 ///
 /// - Elle s'allume en deux secondes, depuis la couleur du papier.
@@ -43,6 +44,9 @@ class SceneAccueil extends ConsumerStatefulWidget {
   static const donnees = 'assets/images/accueil/donnees.png';
   static const relief = 'assets/images/accueil/relief.png';
 
+  /// Les trois rangs d'herbes derrière la pierre, que le vent plie.
+  static const herbes = 'assets/images/accueil/herbes.webp';
+
   /// Sur un écran en hauteur, la part de l'écran que prend la photo : le
   /// reste, en bas, est le papier où se posent les boutons.
   static const partImagePortrait = 0.74;
@@ -51,15 +55,22 @@ class SceneAccueil extends ConsumerStatefulWidget {
   ConsumerState<SceneAccueil> createState() => _SceneAccueilState();
 }
 
-/// Ce que le shader reçoit : le programme et les trois images, chargés une
+/// Ce que le shader reçoit : le programme et les quatre images, chargés une
 /// fois pour toute l'application.
 class _Ressources {
-  _Ressources(this.programme, this.image, this.donnees, this.relief);
+  _Ressources(
+    this.programme,
+    this.image,
+    this.donnees,
+    this.relief,
+    this.herbes,
+  );
 
   final ui.FragmentProgram programme;
   final ui.Image image;
   final ui.Image donnees;
   final ui.Image relief;
+  final ui.Image herbes;
 
   static Future<_Ressources>? _chargement;
 
@@ -71,8 +82,15 @@ class _Ressources {
       _decoder(SceneAccueil.image),
       _decoder(SceneAccueil.donnees),
       _decoder(SceneAccueil.relief),
+      _decoder(SceneAccueil.herbes),
     ]);
-    return _Ressources(programme, images[0], images[1], images[2]);
+    return _Ressources(
+      programme,
+      images[0],
+      images[1],
+      images[2],
+      images[3],
+    );
   }();
 
   static Future<ui.Image> _decoder(String chemin) async {
@@ -365,7 +383,8 @@ class _PeintreScene extends CustomPainter {
       ..setImageSampler(1, ressources.donnees, filterQuality: FilterQuality.low)
       // Interpolée (bilinéaire) sans mipmaps : le shader relit la
       // profondeur sur ses deux octets (voir `profondeur`).
-      ..setImageSampler(2, ressources.relief, filterQuality: FilterQuality.low);
+      ..setImageSampler(2, ressources.relief, filterQuality: FilterQuality.low)
+      ..setImageSampler(3, ressources.herbes, filterQuality: FilterQuality.low);
     canvas.drawRect(Offset.zero & size, Paint()..shader = shader);
   }
 
