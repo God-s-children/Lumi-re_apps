@@ -1,6 +1,7 @@
 import 'package:domain/domain.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+import '../livre/catalogue.dart';
 import '../livre/etat_livre.dart';
 import 'outils_test.dart';
 import 'couche_donnees.dart';
@@ -37,4 +38,25 @@ Future<List<RevisionProposee>> revisionsProposees(Ref ref) async {
         if (isReviewAvailable(e, maintenant))
           (livre: livre, versetsDus: dueItems(e, maintenant).length),
   ];
+}
+
+/// Le catalogue des 66 livres (LUM-095) : catégories, pourcentages et
+/// versets à revoir. Seuls les livres commencés lisent leurs faits dans le
+/// corpus. À invalider quand une série a changé le journal.
+@riverpod
+Future<List<SectionCatalogue>> catalogue(Ref ref) async {
+  final donnees = await ref.watch(coucheDonneesProvider.future);
+  final etat = await donnees.events.etat();
+  final livres = await donnees.corpus.books();
+  return construireCatalogue(
+    categories: await donnees.corpus.categories(),
+    livres: livres,
+    etat: etat,
+    faits: {
+      for (final l in livres)
+        if (etat.books.containsKey(l.id))
+          l.id: await loadBookFacts(donnees.corpus, l.id),
+    },
+    maintenant: ref.watch(horlogeProvider)(),
+  );
 }

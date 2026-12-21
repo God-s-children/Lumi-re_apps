@@ -6,6 +6,23 @@
   "accueilBienvenue": "Bienvenue dans Lumière",
   "accueilCommencer": "Choisir un livre",
   "livresTitre": "Livres",
+  "catalogueChargement": "Lecture des livres…",
+  "cataloguePourcentage": "{pourcentage} %",
+  "@cataloguePourcentage": {
+    "placeholders": { "pourcentage": { "type": "int", "example": "26" } }
+  },
+  "catalogueCouvert": "Couvert",
+  "catalogueARevoir": "{n, plural, =1{1 à revoir} other{{n} à revoir}}",
+  "@catalogueARevoir": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "catalogueLivreSemantique": "{nom} : {pourcentage} % des versets vus",
+  "@catalogueLivreSemantique": {
+    "placeholders": {
+      "nom": { "type": "String", "example": "Marc" },
+      "pourcentage": { "type": "int", "example": "26" }
+    }
+  },
   "livreNiveau": "Niveau {n}",
   "@livreNiveau": {
     "placeholders": { "n": { "type": "int", "example": "1" } }

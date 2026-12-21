@@ -155,6 +155,14 @@ void main() {
 
   Future<void> ouvrirMarc(WidgetTester tester) async {
     await toucher(tester, find.text('Choisir un livre'));
+    // Le catalogue (LUM-095) liste les 66 livres : Marc est plus bas, dans
+    // les Évangiles, et la liste ne construit que ce qui est à l'écran.
+    await attendre(tester, find.text('Pentateuque'));
+    await tester.scrollUntilVisible(
+      find.text('Marc'),
+      400,
+      scrollable: find.byType(Scrollable).first,
+    );
     await toucher(tester, find.text('Marc'));
     await attendre(tester, find.textContaining('versets vus sur'));
   }
