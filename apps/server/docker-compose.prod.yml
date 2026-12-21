@@ -1,0 +1,35 @@
+# Production (LUM-148). Les secrets sont dans /opt/lumiere/.env sur le
+# serveur, jamais dans ce fichier. PostgreSQL n'a aucun port publié.
+services:
+  caddy:
+    image: caddy:2.10.0
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      API_DOMAIN: ${API_DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    mem_limit: 128m
+  api:
+    image: ghcr.io/god-s-children/lumiere-api:${API_TAG}
+    restart: unless-stopped
+    env_file: /opt/lumiere/.env
+    depends_on:
+      - postgres
+    mem_limit: 256m
+  postgres:
+    image: postgres:16.11
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: lumiere
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    mem_limit: 512m
+volumes:
+  caddy_data:
+  pg_data:

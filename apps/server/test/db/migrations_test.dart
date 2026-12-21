@@ -1,0 +1,30 @@
+@Tags(['db'])
+library;
+
+import 'dart:io';
+
+import 'package:serveur/db/migrer.dart';
+import 'package:test/test.dart';
+
+import '../support.dart';
+
+void main() {
+  test('les migrations s\'appliquent une fois, puis plus rien', () async {
+    final connexion = await ouvrirPostgres();
+    addTearDown(connexion.close);
+    final dossier = Directory('migrations');
+    final premiere = await migrer(connexion, dossier);
+    expect(premiere, 1);
+    final seconde = await migrer(connexion, dossier);
+    expect(seconde, 0);
+    final compte = await connexion.execute(
+      'SELECT COUNT(*) AS n FROM schema_migrations',
+    );
+    expect(compte.first.toColumnMap()['n'], 1);
+    final tables = await connexion.execute(
+      "SELECT tablename FROM pg_tables WHERE schemaname = 'public'",
+    );
+    final noms = tables.map((l) => l.toColumnMap()['tablename']).toSet();
+    expect(noms, containsAll(['users', 'devices', 'refresh_tokens', 'events']));
+  });
+}
