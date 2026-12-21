@@ -34,7 +34,11 @@ Commandes :
            build/rapport_allocation.md (LUM-027)
   encouragements check
            contrôle data/encouragements/banque.yaml : clés, déclencheurs,
-           variables de la liste fermée, messages actifs relus (LUM-081)
+           variables de la liste fermée, messages actifs relus (LUM-081).
+           Si data/encouragements/grammaires.yaml existe, énumère les
+           combinaisons et exige qu'elles soient dans
+           expansions_relues.txt (LUM-082) ; sinon écrit
+           build/expansions_a_relire.txt
   sample --livre <Livre> [--n 50] [--graine 1] [--forcer]
            tire n versets du livre (tous s'il en a moins), de façon
            reproductible, et écrit docs/relectures/<Livre>.csv à remplir

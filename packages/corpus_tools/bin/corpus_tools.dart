@@ -18,6 +18,7 @@ import 'package:corpus_tools/corpus/construction.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus_tools.dart';
 import 'package:corpus_tools/encouragements/bank_file.dart';
+import 'package:corpus_tools/encouragements/grammars.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
@@ -606,5 +607,36 @@ void _encouragementsCheck() {
   stdout.writeln(
     "Banque d'encouragements : ${messages.length} message(s), $actifs "
     'actif(s) et relu(s), ${messages.length - actifs} brouillon(s). OK.',
+  );
+  // LUM-082 : les grammaires, s'il y en a. Toutes leurs combinaisons doivent
+  // avoir été relues.
+  final grammaires = File(p.join(data, 'encouragements', 'grammaires.yaml'));
+  if (!grammaires.existsSync()) return;
+  final relues = File(p.join(data, 'encouragements', 'expansions_relues.txt'));
+  final controle = controlerGrammaires(
+    yaml: grammaires.readAsStringSync(),
+    relues: relues.existsSync() ? relues.readAsStringSync() : '',
+    source: 'data/encouragements/grammaires.yaml',
+  );
+  if (controle.problems.isNotEmpty || controle.manquantes.isNotEmpty) {
+    final sortie = File(
+      p.join(racine.path, 'build', 'expansions_a_relire.txt'),
+    );
+    sortie.parent.createSync(recursive: true);
+    sortie.writeAsStringSync(expansionsARelire(controle.manquantes));
+    stderr
+      ..writeln(
+        'Grammaires : ${controle.problems.length} problème(s), '
+        '${controle.manquantes.length} combinaison(s) non relue(s).',
+      )
+      ..writeAll(controle.problems.map((e) => '  $e\n'));
+    if (controle.manquantes.isNotEmpty) {
+      stderr.writeln('  → ${p.relative(sortie.path, from: racine.path)}');
+    }
+    exitCode = 1;
+    return;
+  }
+  stdout.writeln(
+    'Grammaires : ${controle.total} combinaison(s), toutes relues. OK.',
   );
 }
