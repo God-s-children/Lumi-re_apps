@@ -249,7 +249,7 @@ void main() {
         greaterThan(50),
       );
       // Locuteurs relus (LUM-034) : en base, sauf ceux qui sont exclus du
-      // patron QUI. Péricopes encore « propose » : hors base.
+      // patron QUI.
       expect(
         nombre(
           "SELECT COUNT(*) FROM speakers s "
@@ -265,9 +265,18 @@ void main() {
           .single;
       expect(parole.values, contains('PERS:herodias'));
       expect(parole['text'], contains('La tête de Jean-Baptiste.'));
+      // Péricopes relues (LUM-036) : 90 épisodes, et les versets sensibles.
       expect(
         nombre("SELECT COUNT(*) FROM pericopes WHERE book_id = 'Mark'"),
-        0,
+        90,
+      );
+      expect(
+        nombre(
+          'SELECT COUNT(*) FROM verse_annotations a '
+          "JOIN verses v ON v.id = a.verse_id WHERE v.book_id = 'Mark' "
+          'AND a.sensitive = 1',
+        ),
+        31,
       );
       final m = db
           .select(
