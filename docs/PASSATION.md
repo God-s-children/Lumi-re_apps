@@ -1,5 +1,18 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : un vent doux sur l'accueil (sans ticket pour l'instant)
+
+**Fait (branche `accueil-vent`, depuis `main`)**
+- Un seul vent lent traverse la scène, de gauche à droite : les branches cèdent, les cimes des arbres du pré bougent, la lumière court sur l'herbe, le pollen dérive (`rafale` dans `shaders/accueil.frag`).
+- Des herbes, des graminées et des marguerites, modélisées dans Blender, bordent la pierre et plient depuis la racine (`assets/images/accueil/herbes.webp`, 233 Ko). Elles sont refaites par `tool/scene_accueil/herbes_blender.py` (voir le README du dossier).
+- Quand l'appareil demande moins d'animations, la scène reste immobile, comme avant.
+
+**Vérifié en local** : `flutter test` complet, 337 réussis ; `flutter analyze` propre ; scénario J1 et plongeon vers `/bible` sur l'émulateur Android ; Chrome en 1440 x 900, sans erreur. Coût du shader presque inchangé sur une RTX 3060 (médiane de 1,5 ms par image contre 1,35).
+
+**Reste** : mesurer la fluidité sur un vrai téléphone d'entrée de gamme.
+
+---
+
 ## 17 décembre 2026 — Djo145 (Dev B) : lire la Bible en entier (sans ticket pour l'instant)
 
 **Fait (branche `lecture-bible`, après `redesign`, PR #216)**
