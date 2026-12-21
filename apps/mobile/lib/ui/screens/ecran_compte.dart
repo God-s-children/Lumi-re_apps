@@ -150,6 +150,7 @@ class EcranCompte extends StatelessWidget {
   }
 
   Future<bool> _ouiNon(BuildContext context, String message) async {
+    final l10n = AppLocalizations.of(context);
     final reponse = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
@@ -157,11 +158,11 @@ class EcranCompte extends StatelessWidget {
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text('Annuler'),
+            child: Text(l10n.compteAnnuler),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(context, true),
-            child: const Text('Continuer'),
+            child: Text(l10n.compteContinuer),
           ),
         ],
       ),

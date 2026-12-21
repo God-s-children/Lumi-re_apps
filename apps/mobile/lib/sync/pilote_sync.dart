@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../providers/couche_donnees.dart';
+import '../providers/livre.dart';
 import '../providers/routeur.dart';
 import 'client_api.dart';
 import 'service_sync.dart';
@@ -48,6 +49,9 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
     with WidgetsBindingObserver {
   Timer? _periode;
   var _enCours = false;
+
+  /// Gardé d'un passage à l'autre : il retient le délai après un échec.
+  var _etat = EtatSync();
 
   @override
   void initState() {
@@ -94,8 +98,10 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
         {...session.synchronises},
         session.dernierSeq,
       );
-      final etat = EtatSync(compteId: session.compteId)
-        ..indicateur = session.indicateur;
+      if (_etat.compteId != session.compteId) {
+        _etat = EtatSync(compteId: session.compteId);
+      }
+      final etat = _etat..indicateur = session.indicateur;
       final client = ClientApi(
         session: () => ref.read(sessionCompteProvider),
         enregistrer: (suivante) =>
@@ -111,7 +117,17 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
           for (final recu in journal.recus)
             JournalEvent.fromJson(Map<String, dynamic>.from(recu)),
         ]);
+        if (!mounted) return;
+        // Les écrans déjà ouverts relisent la progression reçue.
+        ref
+          ..invalidate(etatDuLivreProvider)
+          ..invalidate(revisionsProposeesProvider)
+          ..invalidate(catalogueProvider);
       }
+      // Déconnecté, ou compte changé, pendant la synchronisation : son
+      // résultat n'appartient plus à la session.
+      if (!mounted) return;
+      if (ref.read(sessionCompteProvider).compteId != session.compteId) return;
       await ref
           .read(sessionCompteProvider.notifier)
           .remplacer(
@@ -168,10 +184,7 @@ class _PontJournal implements JournalSync {
   ];
 
   @override
-  void marquerSynchronises(Iterable<String> ids, int dernierSeq) {
-    synchronises.addAll(ids);
-    if (dernierSeq > dernierSeqRecu) dernierSeqRecu = dernierSeq;
-  }
+  void marquerSynchronises(Iterable<String> ids) => synchronises.addAll(ids);
 
   @override
   void ajouterRecus(List<Map<String, Object?>> nouveaux, int prochainSeq) {

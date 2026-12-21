@@ -585,6 +585,9 @@ class AppLocalizationsFr extends AppLocalizations {
       'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
 
   @override
+  String get compteAnnuler => 'Annuler';
+
+  @override
   String get compteAutre =>
       'Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.';
 
@@ -592,7 +595,18 @@ class AppLocalizationsFr extends AppLocalizations {
   String get compteConnexion => 'Se connecter avec Google';
 
   @override
+  String get compteContinuer => 'Continuer';
+
+  @override
   String get compteDeconnexion => 'Se déconnecter';
+
+  @override
+  String get compteEchecExport =>
+      'L\'export n\'a pas pu être fait. Vérifiez votre connexion, puis réessayez.';
+
+  @override
+  String get compteEchecSuppression =>
+      'Le compte n\'a pas été supprimé. Vérifiez votre connexion, puis réessayez.';
 
   @override
   String get compteEffacer =>

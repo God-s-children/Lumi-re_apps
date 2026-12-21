@@ -916,6 +916,12 @@ abstract class AppLocalizations {
   /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
   String get aProposConfidentialiteTexte;
 
+  /// No description provided for @compteAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler'**
+  String get compteAnnuler;
+
   /// No description provided for @compteAutre.
   ///
   /// In fr, this message translates to:
@@ -928,11 +934,29 @@ abstract class AppLocalizations {
   /// **'Se connecter avec Google'**
   String get compteConnexion;
 
+  /// No description provided for @compteContinuer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer'**
+  String get compteContinuer;
+
   /// No description provided for @compteDeconnexion.
   ///
   /// In fr, this message translates to:
   /// **'Se déconnecter'**
   String get compteDeconnexion;
+
+  /// No description provided for @compteEchecExport.
+  ///
+  /// In fr, this message translates to:
+  /// **'L\'export n\'a pas pu être fait. Vérifiez votre connexion, puis réessayez.'**
+  String get compteEchecExport;
+
+  /// No description provided for @compteEchecSuppression.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le compte n\'a pas été supprimé. Vérifiez votre connexion, puis réessayez.'**
+  String get compteEchecSuppression;
 
   /// No description provided for @compteEffacer.
   ///

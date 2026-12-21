@@ -71,6 +71,32 @@ class ClientApi implements ClientSync {
     return lirePage(reponse.statusCode, reponse.body);
   }
 
+  /// Toutes les données du compte, en JSON. `null` si le serveur refuse.
+  Future<List<int>?> exporterCompte() async {
+    final reponse = await _avecSession(
+      () => _http.get(Uri.parse('$base/v1/compte/export'), headers: _entetes),
+    );
+    return reponse.statusCode == 200 ? reponse.bodyBytes : null;
+  }
+
+  /// Supprime le compte. Vrai seulement si le serveur l'a confirmé.
+  Future<bool> supprimerCompte() async {
+    final reponse = await _avecSession(
+      () => _http.delete(Uri.parse('$base/v1/compte'), headers: _entetes),
+    );
+    return reponse.statusCode == 200;
+  }
+
+  /// Le jeton d'accès ne vaut que 15 minutes : après un 401, il est rafraîchi
+  /// et la requête repart une fois.
+  Future<http.Response> _avecSession(
+    Future<http.Response> Function() requete,
+  ) async {
+    final reponse = await requete();
+    if (reponse.statusCode != 401 || !await rafraichir()) return reponse;
+    return requete();
+  }
+
   @override
   Future<bool> rafraichir() async {
     final jeton = session().refreshToken;
@@ -84,6 +110,8 @@ class ClientApi implements ClientSync {
     final json = jsonDecode(reponse.body) as Map<String, dynamic>;
     final access = json['accessToken'];
     if (access is! String || access.isEmpty) return false;
+    // Déconnecté pendant la requête : ne pas remettre des jetons en place.
+    if (session().refreshToken != jeton) return false;
     final suivant = json['refreshToken'];
     await enregistrer(
       session().copyWith(

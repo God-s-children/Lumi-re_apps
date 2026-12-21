@@ -1,10 +1,12 @@
 import 'dart:convert';
+import 'dart:typed_data';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../../l10n/gen/app_localizations.dart';
 import '../../sync/client_api.dart';
 import '../../sync/session_compte.dart';
 import 'ecran_compte.dart';
@@ -37,8 +39,8 @@ class EcranCompteBranche extends ConsumerWidget {
           );
         }
       },
-      onExporter: () => _exporter(session),
-      onSupprimer: () => _supprimer(ref, session),
+      onExporter: () => _exporter(context, ref),
+      onSupprimer: () => _supprimer(context, ref),
     );
   }
 
@@ -55,18 +57,30 @@ class EcranCompteBranche extends ConsumerWidget {
     }
   }
 
-  Future<void> _exporter(SessionCompte session) async {
-    if (apiBase.isEmpty || !session.connecte) return;
-    final reponse = await http.get(
-      Uri.parse('$apiBase/v1/compte/export'),
-      headers: {'authorization': 'Bearer ${session.accessToken}'},
-    );
-    if (reponse.statusCode != 200) return;
+  ClientApi _client(WidgetRef ref) => ClientApi(
+    session: () => ref.read(sessionCompteProvider),
+    enregistrer: (suivante) =>
+        ref.read(sessionCompteProvider.notifier).remplacer(suivante),
+  );
+
+  Future<void> _exporter(BuildContext context, WidgetRef ref) async {
+    final messages = ScaffoldMessenger.of(context);
+    final echec = AppLocalizations.of(context).compteEchecExport;
+    List<int>? export;
+    try {
+      export = await _client(ref).exporterCompte();
+    } on Object {
+      // Pas de réseau : même message qu'un refus du serveur.
+    }
+    if (export == null) {
+      messages.showSnackBar(SnackBar(content: Text(echec)));
+      return;
+    }
     await SharePlus.instance.share(
       ShareParams(
         files: [
           XFile.fromData(
-            reponse.bodyBytes,
+            Uint8List.fromList(export),
             name: 'lumiere-compte.json',
             mimeType: 'application/json',
           ),
@@ -75,13 +89,22 @@ class EcranCompteBranche extends ConsumerWidget {
     );
   }
 
-  Future<void> _supprimer(WidgetRef ref, SessionCompte session) async {
-    if (apiBase.isNotEmpty && session.connecte) {
-      await http.delete(
-        Uri.parse('$apiBase/v1/compte'),
-        headers: {'authorization': 'Bearer ${session.accessToken}'},
-      );
+  /// Ne déconnecte que si le serveur a confirmé : sinon, on croirait le
+  /// compte supprimé alors qu'il existe encore.
+  Future<void> _supprimer(BuildContext context, WidgetRef ref) async {
+    final messages = ScaffoldMessenger.of(context);
+    final echec = AppLocalizations.of(context).compteEchecSuppression;
+    final notifier = ref.read(sessionCompteProvider.notifier);
+    var supprime = false;
+    try {
+      supprime = await _client(ref).supprimerCompte();
+    } on Object {
+      // Pas de réseau : le compte existe toujours.
     }
-    await ref.read(sessionCompteProvider.notifier).deconnecter();
+    if (supprime) {
+      await notifier.deconnecter();
+    } else {
+      messages.showSnackBar(SnackBar(content: Text(echec)));
+    }
   }
 }

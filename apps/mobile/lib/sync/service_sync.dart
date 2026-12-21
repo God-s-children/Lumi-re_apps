@@ -31,7 +31,11 @@ abstract class ClientSync {
 /// Journal local vu par la synchronisation (LUM-145).
 abstract class JournalSync {
   List<Map<String, Object?>> nonSynchronises();
-  void marquerSynchronises(Iterable<String> ids, int dernierSeq);
+
+  /// Marque [ids] comme envoyés, sans avancer [dernierSeqRecu] : le numéro que
+  /// renvoie le serveur compte aussi les événements des autres appareils, pas
+  /// encore reçus. Seule la réception avance ce curseur.
+  void marquerSynchronises(Iterable<String> ids);
   void ajouterRecus(List<Map<String, Object?>> evenements, int prochainSeq);
   int get dernierSeqRecu;
   int get nombre;
@@ -104,15 +108,13 @@ class ServiceSync {
 
   Future<void> _cycle() async {
     final attente = journal.nonSynchronises();
-    var seq = journal.dernierSeqRecu;
     for (var debut = 0; debut < attente.length; debut += _lot) {
       final fin = min(debut + _lot, attente.length);
       final lot = attente.sublist(debut, fin);
-      final reponse = await client.envoyer(lot);
-      seq = reponse.dernierSeq;
+      await client.envoyer(lot);
       journal.marquerSynchronises([
         for (final evenement in lot) evenement['event_id'] as String,
-      ], seq);
+      ]);
     }
     while (true) {
       final page = await client.recevoir(journal.dernierSeqRecu);
@@ -156,10 +158,7 @@ class JournalSyncMemoire implements JournalSync {
   ];
 
   @override
-  void marquerSynchronises(Iterable<String> ids, int dernierSeq) {
-    synchronises.addAll(ids);
-    if (dernierSeq > dernierSeqRecu) dernierSeqRecu = dernierSeq;
-  }
+  void marquerSynchronises(Iterable<String> ids) => synchronises.addAll(ids);
 
   @override
   void ajouterRecus(List<Map<String, Object?>> recus, int prochainSeq) {
