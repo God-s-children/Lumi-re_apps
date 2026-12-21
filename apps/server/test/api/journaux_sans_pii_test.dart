@@ -5,7 +5,7 @@ import 'package:serveur/api/api.dart';
 import 'package:serveur/auth/verificateur_google.dart';
 import 'package:test/test.dart';
 
-import '../auth/cles_test.dart';
+import '../auth/cles.dart';
 import '../support.dart';
 
 void main() {

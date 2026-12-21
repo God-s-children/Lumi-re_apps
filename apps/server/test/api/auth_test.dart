@@ -7,7 +7,7 @@ import 'package:serveur/db/magasin.dart';
 import 'package:shelf/shelf.dart';
 import 'package:test/test.dart';
 
-import '../auth/cles_test.dart';
+import '../auth/cles.dart';
 import '../support.dart';
 
 void main() {
