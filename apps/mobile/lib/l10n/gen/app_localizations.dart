@@ -813,6 +813,96 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Niveau {n} terminé : tous ses versets sont vus.'**
   String bilanNiveauTermine(int n);
+
+  /// Titre de la table des livres, comme sur la page de titre d'une Bible imprimée.
+  ///
+  /// In fr, this message translates to:
+  /// **'La Sainte Bible'**
+  String get bibleTitre;
+
+  /// No description provided for @bibleVersion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Version Louis Segond 1910'**
+  String get bibleVersion;
+
+  /// No description provided for @bibleTableTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Table des livres'**
+  String get bibleTableTitre;
+
+  /// No description provided for @bibleAncienTestament.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ancien Testament'**
+  String get bibleAncienTestament;
+
+  /// No description provided for @bibleNouveauTestament.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nouveau Testament'**
+  String get bibleNouveauTestament;
+
+  /// No description provided for @bibleChargement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouverture de la Bible…'**
+  String get bibleChargement;
+
+  /// No description provided for @bibleReprendre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Reprendre : {livre} {chapitre}'**
+  String bibleReprendre(String livre, int chapitre);
+
+  /// No description provided for @bibleLivreSemantique.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre}, {n, plural, =1{1 chapitre} other{{n} chapitres}}'**
+  String bibleLivreSemantique(String livre, int n);
+
+  /// Le livre et le chapitre, par exemple « Psaumes 23 ».
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre} {chapitre}'**
+  String bibleReference(String livre, int chapitre);
+
+  /// No description provided for @bibleChapitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chapitre {n}'**
+  String bibleChapitre(int n);
+
+  /// No description provided for @bibleChoisirChapitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir un chapitre'**
+  String get bibleChoisirChapitre;
+
+  /// No description provided for @bibleChoisirChapitreDe.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre} : les chapitres'**
+  String bibleChoisirChapitreDe(String livre);
+
+  /// No description provided for @bibleChapitreSuivant.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chapitre suivant : {reference}'**
+  String bibleChapitreSuivant(String reference);
+
+  /// No description provided for @bibleChapitrePrecedent.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chapitre précédent : {reference}'**
+  String bibleChapitrePrecedent(String reference);
+
+  /// No description provided for @bibleVerset.
+  ///
+  /// In fr, this message translates to:
+  /// **'Verset {n}'**
+  String bibleVerset(int n);
 }
 
 class _AppLocalizationsDelegate

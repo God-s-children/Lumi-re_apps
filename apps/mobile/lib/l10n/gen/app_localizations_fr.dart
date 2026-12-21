@@ -509,4 +509,71 @@ class AppLocalizationsFr extends AppLocalizations {
   String bilanNiveauTermine(int n) {
     return 'Niveau $n terminé : tous ses versets sont vus.';
   }
+
+  @override
+  String get bibleTitre => 'La Sainte Bible';
+
+  @override
+  String get bibleVersion => 'Version Louis Segond 1910';
+
+  @override
+  String get bibleTableTitre => 'Table des livres';
+
+  @override
+  String get bibleAncienTestament => 'Ancien Testament';
+
+  @override
+  String get bibleNouveauTestament => 'Nouveau Testament';
+
+  @override
+  String get bibleChargement => 'Ouverture de la Bible…';
+
+  @override
+  String bibleReprendre(String livre, int chapitre) {
+    return 'Reprendre : $livre $chapitre';
+  }
+
+  @override
+  String bibleLivreSemantique(String livre, int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n chapitres',
+      one: '1 chapitre',
+    );
+    return '$livre, $_temp0';
+  }
+
+  @override
+  String bibleReference(String livre, int chapitre) {
+    return '$livre $chapitre';
+  }
+
+  @override
+  String bibleChapitre(int n) {
+    return 'Chapitre $n';
+  }
+
+  @override
+  String get bibleChoisirChapitre => 'Choisir un chapitre';
+
+  @override
+  String bibleChoisirChapitreDe(String livre) {
+    return '$livre : les chapitres';
+  }
+
+  @override
+  String bibleChapitreSuivant(String reference) {
+    return 'Chapitre suivant : $reference';
+  }
+
+  @override
+  String bibleChapitrePrecedent(String reference) {
+    return 'Chapitre précédent : $reference';
+  }
+
+  @override
+  String bibleVerset(int n) {
+    return 'Verset $n';
+  }
 }

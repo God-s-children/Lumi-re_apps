@@ -78,6 +78,8 @@ void main() {
     '/parametres': 'Paramètres',
     '/a-propos': 'À propos',
     '/intro': 'Introduction',
+    '/bible': 'TABLE DES LIVRES',
+    '/bible/Mark/1': 'MARC 1',
   };
 
   for (final MapEntry(key: adresse, value: titre) in routes.entries) {
@@ -96,6 +98,9 @@ void main() {
     '/livre/Xyz',
     '/livre/Xyz/niveau/1/serie',
     '/livre/Xyz/revision',
+    '/bible/Xyz/1',
+    '/bible/Mark/17',
+    '/bible/Mark/x',
   ]) {
     testWidgets('$adresse affiche « Page introuvable »', (tester) async {
       await ouvrir(tester, adresse);
