@@ -2,11 +2,25 @@ import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 
-/// Chemin de la base du corpus dans les assets (LUM-008, puis LUM-094).
-const String corpusAsset = 'assets/corpus/corpus.sqlite';
+/// Chemin de la base du corpus dans les assets (LUM-008, puis LUM-094),
+/// **compressée en gzip** : 25 Mo de SQLite deviennent environ 6 Mo, sous la
+/// limite de 25 Mio par fichier de Cloudflare Pages et plus légers à
+/// télécharger. Le manifeste décrit la base **décompressée** (empreinte
+/// SHA-256 et taille) : c'est elle qu'on vérifie.
+const String corpusAsset = 'assets/corpus/corpus.sqlite.gz';
 
 /// Chemin de son manifeste (même format que `build/manifest.json`).
 const String corpusManifestAsset = 'assets/corpus/manifest.json';
+
+/// Les deux premiers octets d'un fichier gzip (RFC 1952).
+const List<int> _gzipMagic = [0x1f, 0x8b];
+
+/// [bytes] commence par la signature gzip. Un corpus reçu **déjà
+/// décompressé** (serveur qui l'a envoyé avec `Content-Encoding: gzip`, et
+/// que le navigateur a décompressé lui-même) commence par l'en-tête SQLite :
+/// il ne faut pas le décompresser une seconde fois.
+bool isGzip(Uint8List bytes) =>
+    bytes.length >= 2 && bytes[0] == _gzipMagic[0] && bytes[1] == _gzipMagic[1];
 
 /// Une version utilisable dans un nom de fichier ou de base.
 String safeCorpusVersion(String version) =>

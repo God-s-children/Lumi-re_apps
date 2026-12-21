@@ -13,6 +13,7 @@ import 'package:corpus_tools/annotation/preannotation_locuteurs.dart';
 import 'package:corpus_tools/annotation/preannotation_pericopes.dart';
 import 'package:corpus_tools/annotation/structure_usfm.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
+import 'package:corpus_tools/corpus/compression.dart';
 import 'package:corpus_tools/corpus/construction.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/corpus_tools.dart';
@@ -468,16 +469,25 @@ void _build(List<String> options) {
   final manifeste = construire('corpus.sqlite');
   File(p.join(racine.path, 'build', 'manifest.json'))
       .writeAsStringSync(manifeste.enJson());
+  final compresse = ecrireCorpusCompresse(
+    File(p.join(racine.path, 'build', 'corpus.sqlite')),
+    File(p.join(racine.path, 'build', nomCorpusCompresse)),
+  );
+  String mio(int octets) => (octets / 1024 / 1024).toStringAsFixed(1);
   stdout
     ..writeln(
       'Corpus ${manifeste.versionCorpus} : ${manifeste.livres} livres, '
       '${manifeste.versets} versets, ${manifeste.eligibles} éligibles, '
-      '${(manifeste.taille / 1024 / 1024).toStringAsFixed(1)} Mo.',
+      '${mio(manifeste.taille)} Mio (${mio(compresse)} Mio en gzip).',
     )
     ..writeln('SHA-256 : ${manifeste.sha256}')
-    ..writeln('build/corpus.sqlite et build/manifest.json écrits.');
-  if (manifeste.taille > tailleMaxCorpus) {
-    stderr.writeln('Le corpus dépasse 25 Mo.');
+    ..writeln(
+      'build/corpus.sqlite, build/$nomCorpusCompresse et build/manifest.json '
+      'écrits.',
+    );
+  // CORP-09 : la limite porte sur le fichier embarqué et servi, le gzip.
+  if (compresse > tailleMaxCorpus) {
+    stderr.writeln('Le corpus compressé dépasse 25 Mio.');
     exitCode = 1;
   }
   if (verifier) {

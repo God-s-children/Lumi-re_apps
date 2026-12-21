@@ -22,14 +22,22 @@ Uint8List installe(List<int> contenu) =>
 /// Des assets factices : un manifeste de [version] et un fichier fait de
 /// [octets]. [empreinte] remplace l'empreinte SHA-256 du manifeste (`''`
 /// pour ne pas en mettre) ; [taille] ajoute une taille au manifeste.
+/// [envoi] transforme le fichier servi (par exemple, le compresse).
 ({
   Future<String> Function(String) loadString,
   Future<ByteData> Function(String) loadBytes,
   int Function() copies,
 })
-assets(String version, List<int> octets, {String? empreinte, int? taille}) {
+assets(
+  String version,
+  List<int> octets, {
+  String? empreinte,
+  int? taille,
+  List<int> Function(Uint8List)? envoi,
+}) {
   var lectures = 0;
   final fichier = base(octets);
+  final servi = Uint8List.fromList(envoi == null ? fichier : envoi(fichier));
   return (
     loadString: (String a) async {
       expect(a, corpusManifestAsset);
@@ -43,7 +51,7 @@ assets(String version, List<int> octets, {String? empreinte, int? taille}) {
     loadBytes: (String a) async {
       expect(a, corpusAsset);
       lectures++;
-      return ByteData.sublistView(fichier);
+      return ByteData.sublistView(servi);
     },
     copies: () => lectures,
   );
@@ -190,12 +198,43 @@ void main() {
     });
   });
 
+  group('asset compressé en gzip (corpus.sqlite.gz)', () {
+    test('il est décompressé, vérifié puis installé', () async {
+      final a = assets('1.0.0', [1, 2, 3], envoi: gzip.encode);
+      final f = await installer(a);
+      expect(f.readAsBytesSync(), installe([1, 2, 3]));
+    });
+
+    test('une archive tronquée n\'est pas installée', () async {
+      final a = assets(
+        '1.0.0',
+        List.generate(5000, (i) => i * 7 % 251),
+        envoi: (f) {
+          final gz = gzip.encode(f);
+          return gz.sublist(0, gz.length ~/ 2);
+        },
+      );
+      await expectLater(installer(a), throwsA(isA<CorpusIntegrityException>()));
+      expect(fichiers().where((f) => !f.endsWith('.tmp')), isEmpty);
+    });
+
+    test('isGzip reconnaît la signature, pas un en-tête SQLite', () {
+      expect(isGzip(Uint8List.fromList(gzip.encode([1, 2]))), isTrue);
+      expect(
+        isGzip(Uint8List.fromList(utf8.encode('SQLite format 3'))),
+        isFalse,
+      );
+      expect(isGzip(Uint8List(1)), isFalse);
+    });
+  });
+
   test('l\'asset embarqué correspond à son manifeste', () {
-    final asset = File(p.join('assets', 'corpus', 'corpus.sqlite'));
+    final asset = File(p.join('assets', 'corpus', 'corpus.sqlite.gz'));
+    expect(asset.path, endsWith(p.basename(corpusAsset)));
     final manifeste = jsonDecode(
       File(p.join('assets', 'corpus', 'manifest.json')).readAsStringSync(),
     ) as Map<String, dynamic>;
-    final octets = asset.readAsBytesSync();
+    final octets = gunzipCorpus(asset.readAsBytesSync());
     expect(sha256.convert(octets).toString(), manifeste['sha256']);
     expect(octets.length, manifeste['size']);
     expect(manifeste['books'], 66);

@@ -213,7 +213,7 @@ L'intégration continue exécute les tests du domaine, les tests de référence 
 - **CORP-06 Versification.** Les écarts avec d'autres traditions sont documentés (par exemple Malachie 4 dans la Segond, 3 Jean à 15 versets). La référence affichée est celle de la Segond.
 - **CORP-07 Rapport d'intégrité.** Il vérifie la présence des 66 livres, le nombre de chapitres par livre, le nombre de versets par chapitre (comparé à une table de référence de l'édition), les versets vides, les doublons et les caractères inattendus. Le build échoue si une anomalie n'est pas justifiée.
 - **CORP-08 Versionnement.** Le corpus a un numéro de version sémantique. Le build produit `corpus.sqlite` et un `manifest.json` (version, somme de contrôle, nombres de livres, de versets et de versets éligibles, version de l'allocation).
-- **CORP-09 Taille.** `corpus.sqlite` avec ses annotations doit rester sous 25 Mo (paramètre `CORPUS_TAILLE_MAX`).
+- **CORP-09 Taille.** `corpus.sqlite` avec ses annotations doit rester sous 25 Mo (paramètre `CORPUS_TAILLE_MAX`). Depuis le 14 décembre 2026, la limite porte sur le fichier **embarqué et servi**, `corpus.sqlite.gz` (la base compressée en gzip, environ le quart de sa taille) : c'est lui que Cloudflare Pages limite à 25 Mio et qui pèse dans l'application. La base décompressée reste décrite par le manifeste (empreinte SHA-256 et taille).
 
 ---
 

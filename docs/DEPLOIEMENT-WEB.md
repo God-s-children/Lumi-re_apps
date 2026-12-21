@@ -37,7 +37,7 @@ Tant que les deux secrets ci-dessous n'existent pas, le workflow ne fait rien et
 - les en-têtes COOP et COEP sur `/` ;
 - `/livre/Mark` répond 200, en HTML, avec COEP ;
 - `main.dart.wasm` est servi en `application/wasm` ;
-- aucun fichier de plus de 25 Mio (limite de Cloudflare Pages). **À surveiller** : le corpus complet (`build/corpus.sqlite`) fait 24,85 Mio.
+- aucun fichier de plus de 25 Mio (limite de Cloudflare Pages). Le corpus est servi **compressé en gzip** (`assets/corpus/corpus.sqlite.gz`, environ 6 Mio pour 25 Mio de base) et décompressé par le navigateur (`DecompressionStream`) ; `corpus_tools build` échoue si ce fichier compressé dépasse 25 Mio. Si le serveur envoie le fichier avec `Content-Encoding: gzip`, le navigateur le décompresse lui-même : l'application le reconnaît (il commence alors par l'en-tête SQLite) et ne le décompresse pas une seconde fois.
 
 ## Vérifier en local
 

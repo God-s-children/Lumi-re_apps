@@ -5,6 +5,7 @@ import 'dart:io';
 import 'package:corpus_tools/annotation/allocation.dart';
 import 'package:corpus_tools/annotation/notoriete.dart';
 import 'package:corpus_tools/annotation/palier_a.dart';
+import 'package:corpus_tools/corpus/compression.dart';
 import 'package:corpus_tools/corpus/construction.dart';
 import 'package:corpus_tools/corpus/livres.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
@@ -230,8 +231,10 @@ void main() {
       expect(manifeste.versionAllocation, versionAllocation);
     });
 
-    test('taille sous 25 Mo', () {
-      expect(fichier.lengthSync(), lessThan(tailleMaxCorpus));
+    test('taille du corpus compressé (celui qui est embarqué) sous 25 Mio', () {
+      final compresse = compresserCorpus(fichier.readAsBytesSync());
+      expect(compresse.length, lessThan(tailleMaxCorpus));
+      expect(gzip.decode(compresse), fichier.readAsBytesSync());
     });
 
     test('palier B de Marc : mentions et événements validés', () {

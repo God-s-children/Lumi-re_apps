@@ -1,5 +1,7 @@
-// Copie build/corpus.sqlite + build/manifest.json vers
-// apps/mobile/assets/corpus/ (corpus plein, LUM-016).
+// Embarque le corpus plein (LUM-016) dans apps/mobile/assets/corpus/ :
+// build/corpus.sqlite compressé en gzip (corpus.sqlite.gz) et
+// build/manifest.json, qui décrit la base décompressée. Supprime l'ancien
+// corpus.sqlite non compressé s'il est encore là.
 //
 // Prérequis : `dart run corpus_tools build [--check]` depuis
 // packages/corpus_tools.
@@ -8,6 +10,7 @@
 //   dart run tool/embarquer_corpus.dart
 import 'dart:io';
 
+import 'package:corpus_tools/corpus/compression.dart';
 import 'package:crypto/crypto.dart';
 import 'package:path/path.dart' as p;
 
@@ -26,16 +29,17 @@ void main() {
   final destDir = Directory(
     p.join(racine.path, 'apps', 'mobile', 'assets', 'corpus'),
   )..createSync(recursive: true);
-  final destSqlite = File(p.join(destDir.path, 'corpus.sqlite'));
+  final destGz = File(p.join(destDir.path, nomCorpusCompresse));
   final destManifeste = File(p.join(destDir.path, 'manifest.json'));
-  source.copySync(destSqlite.path);
+  final taille = ecrireCorpusCompresse(source, destGz);
   manifeste.copySync(destManifeste.path);
+  final ancien = File(p.join(destDir.path, 'corpus.sqlite'));
+  if (ancien.existsSync()) ancien.deleteSync();
 
-  final octets = destSqlite.readAsBytesSync();
-  final sha = sha256.convert(octets).toString();
+  final sha = sha256.convert(source.readAsBytesSync()).toString();
   stdout.writeln(
-    'Embarqué : ${p.relative(destSqlite.path, from: racine.path)} '
-    '(${octets.length} octets, SHA-256 $sha).',
+    'Embarqué : ${p.relative(destGz.path, from: racine.path)} '
+    '($taille octets ; base de ${source.lengthSync()} octets, SHA-256 $sha).',
   );
 }
 

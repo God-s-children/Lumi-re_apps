@@ -19,6 +19,9 @@ export 'corpus_assets.dart';
 /// jamais touchée. La copie passe par un fichier temporaire renommé à la
 /// fin : un arrêt pendant la copie ne laisse pas de corpus à moitié écrit.
 ///
+/// L'asset est compressé en gzip ([corpusAsset]) : il est décompressé
+/// avant la vérification.
+///
 /// Avant la copie, les octets sont comparés à l'empreinte SHA-256 du
 /// manifeste ([checkCorpusBytes]) : un corpus altéré n'est pas installé.
 /// Le numéro de schéma attendu par Drift ([userVersion]) est inscrit dans
@@ -43,9 +46,8 @@ Future<File> installCorpus(
   // l'installation est refaite : elle ne s'ouvrirait pas en lecture seule.
   if (!target.existsSync() || _userVersion(target) != userVersion) {
     final data = await loadBytes(corpusAsset);
-    final bytes = data.buffer.asUint8List(
-      data.offsetInBytes,
-      data.lengthInBytes,
+    final bytes = gunzipCorpus(
+      data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
     );
     checkCorpusBytes(bytes, manifest);
     final temporary = File('${target.path}.tmp');
@@ -63,6 +65,17 @@ Future<File> installCorpus(
     }
   }
   return target;
+}
+
+/// Le corpus décompressé, si [bytes] est en gzip ; sinon [bytes] tel quel
+/// (un corpus non compressé reste accepté).
+Uint8List gunzipCorpus(Uint8List bytes) {
+  if (!isGzip(bytes)) return bytes;
+  try {
+    return Uint8List.fromList(gzip.decode(bytes));
+  } on FormatException catch (e) {
+    throw CorpusIntegrityException('archive gzip illisible (${e.message}).');
+  }
 }
 
 int? _userVersion(File file) {

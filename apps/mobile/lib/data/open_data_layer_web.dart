@@ -176,7 +176,8 @@ Future<Set<String>> _indexedDbNames() async {
   }
 }
 
-/// Le corpus téléchargé, **vérifié** contre l'empreinte SHA-256 de
+/// Le corpus téléchargé, décompressé ([corpusAsset] est en gzip), puis
+/// **vérifié** contre l'empreinte SHA-256 de
 /// [manifest] avant d'être remis à SQLite ([checkCorpusBytes]), puis marqué
 /// du numéro de schéma de Drift.
 ///
@@ -188,17 +189,41 @@ Future<Uint8List> _verifiedCorpus(Map<String, dynamic> manifest) async {
   final url = ui_web.assetManager.getAssetUrl(corpusAsset);
   Uint8List bytes;
   try {
-    bytes = await _download(url);
+    bytes = await _gunzip(await _download(url));
     checkCorpusBytes(bytes, manifest);
   } on CorpusIntegrityException {
-    bytes = await _download(
-      Uri.parse(url)
-          .replace(queryParameters: {'sha256': '${manifest['sha256'] ?? ''}'})
-          .toString(),
+    bytes = await _gunzip(
+      await _download(
+        Uri.parse(url)
+            .replace(queryParameters: {'sha256': '${manifest['sha256'] ?? ''}'})
+            .toString(),
+      ),
     );
     checkCorpusBytes(bytes, manifest);
   }
   return withUserVersion(bytes, CorpusDatabase.version);
+}
+
+/// [bytes] décompressé par le navigateur (`DecompressionStream`, natif et
+/// rapide), s'il est en gzip ; sinon tel quel : un serveur qui envoie le
+/// fichier avec `Content-Encoding: gzip` le fait décompresser par le
+/// navigateur avant qu'il nous arrive. Une archive abîmée donne une
+/// [CorpusIntegrityException], comme un corpus altéré : il est redemandé.
+Future<Uint8List> _gunzip(Uint8List bytes) async {
+  if (!isGzip(bytes)) return bytes;
+  try {
+    final stream = web.DecompressionStream('gzip');
+    final decompressed = web.Response(bytes.toJS).body!.pipeThrough(
+      web.ReadableWritablePair(
+        readable: stream.readable,
+        writable: stream.writable,
+      ),
+    );
+    final buffer = await web.Response(decompressed).arrayBuffer().toDart;
+    return buffer.toDart.asUint8List();
+  } on Object catch (e) {
+    throw CorpusIntegrityException('archive gzip illisible ($e).');
+  }
 }
 
 /// Télécharge [url] en suivant la progression dans
