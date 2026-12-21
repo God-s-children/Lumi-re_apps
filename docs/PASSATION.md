@@ -1,6 +1,27 @@
 # Passation entre développeurs
 
 
+## 12 décembre 2026 — Djo145 (Dev B) : PERF-01 et PERF-02 branchés dans l'application, #200 vérifiée
+
+**#200 (corpus 0.1.1 embarqué) vérifiée en local sur `f6c9295`**
+- `apps/mobile` : `flutter test` complet, 188 réussis ; `corpus_tools` : 262 réussis ; analyses propres.
+- Scénario J1 (`integration_test/j1_tranche_verticale_test.dart`) rejoué sur l'émulateur Android avec le corpus plein : réussi. Chrome (WebAssembly, COOP et COEP) : le corpus de 25 Mo se télécharge, une série de Marc va jusqu'au bilan, les 10 niveaux sont là.
+
+**Fait (branche `perf-journal-vivant`, partie de la branche de la #200)**
+- **PERF-01** : `apps/mobile/lib/data/journal_vivant.dart`. `JournalVivant` est le magasin d'événements de l'application (`DataLayer.events`) et s'appuie sur `LiveJournal` : le journal est lu et projeté une fois, puis chaque ajout met l'état à jour. L'écran du livre, l'accueil (révisions proposées) et l'ouverture d'une série lisent cet état ; plus de `all()` ni de `byBook()` pendant une série.
+  - Les encouragements montrés n'ont pas de livre, donc `UserState` ne les garde pas : `JournalVivant.encouragementsMontres()` les tient en mémoire (avant, `all()` à chaque réponse dès que la banque ne serait plus vide).
+  - Le bilan rejoue toujours le journal du livre (avec et sans la série), par l'exécuteur ; ses événements viennent de la mémoire.
+  - Les paliers sont ajoutés un par un : `LiveJournal.appendAll` relit tout le journal, à garder pour l'import et la synchronisation.
+  - `chargerEtatLivre` n'a plus besoin de l'exécuteur (plus de projection) : le paramètre est retiré.
+- **PERF-02** : une série terminée ou abandonnée est retirée du magasin juste après l'inscription de sa fin au journal. Si l'application s'arrête entre les deux, la série restée est retirée à l'ouverture suivante d'une série du même livre.
+  - `purgeFinished()` n'est **pas** appelée : dans l'application, le JSON gardé dit toujours « en cours » (c'est le journal qui porte l'état), elle ne retirerait donc rien.
+- Tests : `test/data/journal_vivant_test.dart` (une seule lecture du journal pour une série, une reprise, l'écran du livre et le bilan ; même état que le journal rejoué, y compris avec une horloge reculée ; redémarrage ; séries retirées).
+- Mesure (poste de bureau) : projection initiale de 10 000 événements en 130 ms, une fois au démarrage et sur le fil d'interface ; ensuite 10 ajouts en 1 ms.
+
+**Pour Elie224** : si le démarrage devient lent sur un gros journal, il faudrait un constructeur `LiveJournal` qui reçoit un état déjà projeté, pour projeter dans un isolat.
+
+---
+
 ## 11 décembre 2026 — Elie224 : corpus plein embarqué + palier B Marc dans le build
 
 **Fait (branche `cursor/embarquer-corpus-plein-4106`)**

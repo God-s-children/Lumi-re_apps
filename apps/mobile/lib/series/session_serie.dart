@@ -43,10 +43,7 @@ class SessionSerie {
     DateTime Function()? maintenant,
     Executeur executeur = const ExecuteurDirect(),
   }) async {
-    final etat = await executeur.executer(_etatDuLivre, (
-      journal: await donnees.events.byBook(idLivre),
-      idLivre: idLivre,
-    ));
+    final etat = await donnees.events.etatDuLivre(idLivre);
     return _ouvrir(
       donnees: donnees,
       generateur: generateur,
@@ -86,10 +83,7 @@ class SessionSerie {
     Executeur executeur = const ExecuteurDirect(),
   }) async {
     final horloge = maintenant ?? () => DateTime.now().toUtc();
-    final etat = await executeur.executer(_etatDuLivre, (
-      journal: await donnees.events.byBook(idLivre),
-      idLivre: idLivre,
-    ));
+    final etat = await donnees.events.etatDuLivre(idLivre);
     final enCours = etat.series.values
         .where((s) => s.kind == SeriesKind.review && s.isInProgress)
         .firstOrNull;
@@ -139,6 +133,7 @@ class SessionSerie {
     required SeriesRecord? enCours,
     required SeriesRequest Function(String id) demande,
   }) async {
+    await _retirerDerniereFinie(donnees, etat);
     // Une série commencée et non terminée reprend à la question suivante.
     if (enCours != null) {
       final serie = await donnees.series.load(enCours.seriesId);
@@ -194,6 +189,21 @@ class SessionSerie {
     await session._chargerLivre();
     await session._chargerVersets();
     return session;
+  }
+
+  /// Retire du magasin la dernière série finie du livre, si elle y est
+  /// encore : l'application a pu s'arrêter entre l'inscription de sa fin au
+  /// journal et sa suppression (PERF-02). Les précédentes ont été retirées
+  /// de la même façon, il suffit donc de regarder la dernière.
+  static Future<void> _retirerDerniereFinie(
+    DataLayer donnees,
+    BookState etat,
+  ) async {
+    final fin = etat.events.reversed
+        .whereType<SeriesEvent>()
+        .where((e) => e.seriesEventType != SeriesEventType.started)
+        .firstOrNull;
+    if (fin != null) await donnees.series.delete(fin.seriesId);
   }
 
   final DataLayer _donnees;
@@ -325,9 +335,8 @@ class SessionSerie {
   ) async {
     final moteur = _encouragements;
     if (moteur == null) return const [];
-    final historique = (await _donnees.events.all())
-        .whereType<EncouragementShownEvent>()
-        .toList();
+    // Lus en mémoire : le journal n'est pas relu à chaque réponse (PERF-01).
+    final historique = [...await _donnees.events.encouragementsMontres()];
     final possibles = [
       for (final c in contextes)
         if (moteur.hasMessagesFor(c.trigger) &&
@@ -388,12 +397,15 @@ class SessionSerie {
     finie = true;
     final fin = _tampon();
     await _donnees.events.append(seriesCompleted(serie, fin));
-    // Le bilan reprojette tout le journal du livre : hors du fil
-    // d'interface (LUM-093).
+    // Le journal suffit maintenant : la série n'a plus à être gardée
+    // entière (PERF-02).
+    await _donnees.series.delete(serie.id);
+    // Le bilan rejoue le journal du livre, avec et sans cette série : hors
+    // du fil d'interface (LUM-093). Les événements viennent de la mémoire.
     final rapport = await _executeur.executer(_bilan, (
       serie: serie,
       faits: await loadBookFacts(_donnees.corpus, serie.bookId),
-      journal: await _donnees.events.byBook(serie.bookId),
+      journal: (await _donnees.events.etatDuLivre(serie.bookId)).events,
     ));
     encouragementsBilan = await _encourager(
       seriesEncouragementContexts(
@@ -403,9 +415,14 @@ class SessionSerie {
         categoryName: _categorie,
       ),
     );
-    await _donnees.events.appendAll(
-      milestoneEvents(rapport, _tampon(), newEventId: _nouvelId),
-    );
+    // Un par un : un ajout en nombre ferait relire tout le journal.
+    for (final palier in milestoneEvents(
+      rapport,
+      _tampon(),
+      newEventId: _nouvelId,
+    )) {
+      await _donnees.events.append(palier);
+    }
     bilan = rapport;
   }
 
@@ -414,12 +431,9 @@ class SessionSerie {
     if (finie) return;
     finie = true;
     await _donnees.events.append(seriesAbandoned(serie, _tampon()));
+    await _donnees.series.delete(serie.id);
   }
 }
-
-/// L'état d'un livre d'après son journal (projection complète).
-BookState _etatDuLivre(({List<JournalEvent> journal, String idLivre}) a) =>
-    projectJournal(a.journal).book(a.idLivre);
 
 SeriesReport _bilan(
   ({Series serie, BookFacts faits, List<JournalEvent> journal}) a,

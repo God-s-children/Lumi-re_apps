@@ -141,32 +141,36 @@ void main() {
       },
     );
 
-    test('en imposant chaque ligne, on voit 6 des 7 patrons sur le corpus '
-        'embarqué ; « épisode » attend les péricopes de Marc (LUM-036)', () async {
-      final corpus = (await ouvrirDonnees()).corpus;
-      final vus = <PatternId>{};
-      for (var niveau = 1; niveau <= 10; niveau++) {
-        final instantane = await chargerInstantane(
-          corpus,
-          'Mark',
-          ligneDeGrille: niveau,
-        );
-        for (var i = 0; i < 6; i++) {
-          final serie = await DiscoverySeriesGenerator(instantane)
-              .buildSeries(decouverte(i, niveau: niveau));
-          vus.addAll([
-            for (final q in serie?.questions ?? const <Question>[]) q.patternId,
-          ]);
+    test(
+      'en imposant chaque ligne, on voit 6 des 7 patrons sur le corpus '
+      'embarqué ; « épisode » attend les péricopes de Marc (LUM-036)',
+      () async {
+        final corpus = (await ouvrirDonnees()).corpus;
+        final vus = <PatternId>{};
+        for (var niveau = 1; niveau <= 10; niveau++) {
+          final instantane = await chargerInstantane(
+            corpus,
+            'Mark',
+            ligneDeGrille: niveau,
+          );
+          for (var i = 0; i < 6; i++) {
+            final serie = await DiscoverySeriesGenerator(instantane)
+                .buildSeries(decouverte(i, niveau: niveau));
+            vus.addAll([
+              for (final q in serie?.questions ?? const <Question>[])
+                q.patternId,
+            ]);
+          }
         }
-      }
-      expect(vus, {
-        PatternId.fillBlankChoice,
-        PatternId.fillBlankTyped,
-        PatternId.who,
-        PatternId.chapter,
-        PatternId.order,
-        PatternId.trueFalse,
-      });
-    });
+        expect(vus, {
+          PatternId.fillBlankChoice,
+          PatternId.fillBlankTyped,
+          PatternId.who,
+          PatternId.chapter,
+          PatternId.order,
+          PatternId.trueFalse,
+        });
+      },
+    );
   });
 }

@@ -235,10 +235,7 @@ void main() {
     });
 
     test('palier B de Marc : mentions et événements validés', () {
-      expect(
-        nombre("SELECT palier_b FROM books WHERE id = 'Mark'"),
-        1,
-      );
+      expect(nombre("SELECT palier_b FROM books WHERE id = 'Mark'"), 1);
       expect(nombre('SELECT COUNT(*) FROM entities'), greaterThan(50));
       expect(
         nombre(

@@ -1,6 +1,5 @@
 import 'package:domain/domain.dart';
 
-import '../calcul/executeur.dart';
 import '../data/data_layer.dart';
 
 /// Ce que l'écran livre affiche (LUM-096) : la progression, chaque niveau
@@ -94,8 +93,19 @@ EtatLivre etatLivre({
   required BookFacts faits,
   required Iterable<JournalEvent> journal,
   required DateTime maintenant,
+}) => etatLivreDepuis(
+  projectJournal(journal).book(faits.bookId),
+  faits: faits,
+  maintenant: maintenant,
+);
+
+/// Calcule l'[EtatLivre] d'après l'[etat] déjà projeté du livre : rien
+/// n'est rejoué, le journal n'est pas relu.
+EtatLivre etatLivreDepuis(
+  BookState etat, {
+  required BookFacts faits,
+  required DateTime maintenant,
 }) {
-  final etat = projectJournal(journal).book(faits.bookId);
   final progression = bookProgress(etat, faits);
   final etats = levelStates(etat, faits);
   final dus = dueItems(etat, maintenant.toUtc()).length;
@@ -158,21 +168,14 @@ EtatNiveau _niveau(
   );
 }
 
-/// Lit le corpus et le journal de [donnees], puis calcule l'état du livre.
-///
-/// La projection du journal est faite par [executeur] (LUM-093) : hors du
-/// fil d'interface quand c'est celui de la plateforme.
+/// L'état du livre d'après le corpus et l'état en mémoire du journal de
+/// [donnees] (PERF-01) : le journal n'est ni relu ni rejoué.
 Future<EtatLivre> chargerEtatLivre(
   DataLayer donnees,
   String idLivre, {
   DateTime? maintenant,
-  Executeur executeur = const ExecuteurDirect(),
-}) async => executeur.executer(_etatLivre, (
+}) async => etatLivreDepuis(
+  await donnees.events.etatDuLivre(idLivre),
   faits: await loadBookFacts(donnees.corpus, idLivre),
-  journal: await donnees.events.byBook(idLivre),
   maintenant: maintenant ?? DateTime.now().toUtc(),
-));
-
-EtatLivre _etatLivre(
-  ({BookFacts faits, List<JournalEvent> journal, DateTime maintenant}) a,
-) => etatLivre(faits: a.faits, journal: a.journal, maintenant: a.maintenant);
+);

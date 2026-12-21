@@ -1,6 +1,8 @@
 import 'package:domain/domain.dart';
 import 'package:flutter/foundation.dart';
 
+import 'journal_vivant.dart';
+
 /// Progression du premier téléchargement du corpus sur le Web, de 0 à 1 ;
 /// `null` quand il n'y a rien à télécharger (LUM-092). L'écran de
 /// chargement l'affiche.
@@ -15,18 +17,25 @@ final ValueNotifier<double?> corpusDownloadProgress = ValueNotifier(null);
 class DataLayer {
   DataLayer({
     required this.corpus,
-    required this.events,
+    required EventStore events,
     required this.series,
     required this.storage,
     required Future<void> Function() close,
     this.persistentStorage,
     this.showStorageWarning = false,
     void Function()? markStorageWarningSeen,
-  }) : _closeDatabases = close,
+  }) : events = JournalVivant(events),
+       _closeDatabases = close,
        _onStorageWarningSeen = markStorageWarningSeen;
 
   final CorpusRepository corpus;
-  final EventStore events;
+
+  /// Le journal, avec l'état de l'utilisateur tenu à jour en mémoire
+  /// (PERF-01) : tout ajout d'événement passe par lui.
+  final JournalVivant events;
+
+  /// Les séries **en cours** seulement : une série finie ou abandonnée en
+  /// est retirée, le journal suffit ensuite (PERF-02).
   final SeriesStore series;
 
   /// Le stockage utilisé, pour le diagnostic : « SQLite natif », ou sur le

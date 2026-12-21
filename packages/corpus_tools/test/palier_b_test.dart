@@ -21,13 +21,17 @@ void main() {
   test('exemple docs/annotation/exemple : tables B remplies', () {
     final racine = trouverRacine(Directory.current);
     final data = p.join(racine.path, 'data');
-    final palier = PalierA.calculer(data).reduire(livre: 'Mark', maxChapitre: 1);
+    final palier = PalierA.calculer(data)
+        .reduire(livre: 'Mark', maxChapitre: 1);
     final tmp = Directory.systemTemp.createTempSync('palier_b');
     addTearDown(() => tmp.deleteSync(recursive: true));
     final sortie = File(p.join(tmp.path, 'corpus.sqlite'));
     construireCorpus(
       palier: palier,
-      livres: [for (final l in livresProvisoires) if (l.id == 'Mark') l],
+      livres: [
+        for (final l in livresProvisoires)
+          if (l.id == 'Mark') l,
+      ],
       versionCorpus: lireVersionCorpus(data),
       empreinte: empreinteSources(data),
       sortie: sortie,
@@ -38,7 +42,9 @@ void main() {
     final db = sqlite3.open(sortie.path, mode: OpenMode.readOnly);
     addTearDown(db.close);
     expect(
-      db.select("SELECT palier_b FROM books WHERE id = 'Mark'").single['palier_b'],
+      db
+          .select("SELECT palier_b FROM books WHERE id = 'Mark'")
+          .single['palier_b'],
       1,
     );
     expect(db.select('SELECT COUNT(*) AS n FROM entities').single['n'], 11);
@@ -51,9 +57,7 @@ void main() {
     expect(db.select('SELECT COUNT(*) AS n FROM pericopes').single['n'], 2);
     // Fin YAML exclusive → inclusive en base.
     final parole = db
-        .select(
-          "SELECT debut, fin FROM speakers WHERE verse_id = 'Mark.1.7'",
-        )
+        .select("SELECT debut, fin FROM speakers WHERE verse_id = 'Mark.1.7'")
         .single;
     expect(parole['debut'], 21);
     expect(parole['fin'], 155);
