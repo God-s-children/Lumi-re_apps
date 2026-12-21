@@ -1,6 +1,22 @@
 # Passation entre développeurs
 
 
+## 11 décembre 2026 — Elie224 : corpus plein embarqué + palier B Marc dans le build
+
+**Fait (branche `cursor/embarquer-corpus-plein-4106`)**
+- `corpus_tools build` lit désormais `data/annotations/` (palier B) : mentions / locuteurs / péricopes `valide`|`corrige`, tous les événements, `exclu_qui` omis (pas de colonne en base).
+- Marc : `palier_b = 1`, **577** mentions, **77** événements, **83** entités. Locuteurs et péricopes encore `propose` → hors base (LUM-034 / LUM-036).
+- Version corpus **0.1.1** ; `build --check` OK ; taille **24,96 Mo** (marge ~36 Kio sous 25 Mo).
+- Asset `apps/mobile/assets/corpus/` = corpus plein (plus le mini-provisoire). Outil : `dart run tool/embarquer_corpus.dart`.
+
+**Pour Djo145**
+- Rejouer le scénario J1 / LUM-094 sur le corpus plein (10 niveaux Marc, patron ORDRE possible via événements).
+- Relecture LUM-034 (locuteurs) et LUM-036 (péricopes) pour débloquer QUI / péricopes en base.
+- Cloudflare Pages : fichier à ~25 Mo pile — surveiller l’upload ; si rejet, héberger le sqlite hors Pages.
+- Brancher `LiveJournal` / `purgeFinished` dans l’UI (PERF côté domain déjà sur `main`).
+
+---
+
 ## 10 décembre 2026 — Djo145 (Dev B) : LUM-094, tranche verticale (partie application)
 
 **Fait (branche `lum-094-tranche-verticale`, partie de `lum-103-deploiement-web`)**

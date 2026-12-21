@@ -54,6 +54,7 @@ Commandes :
            pericopes.yaml (LUM-032)
   build [--check]
            construit build/corpus.sqlite et build/manifest.json avec les
-           livres de data/livres.yaml ; --check construit deux fois et
-           vérifie que le résultat est identique et sous 25 Mo (LUM-016)
+           livres de data/livres.yaml et le palier B de data/annotations/ ;
+           --check construit deux fois et vérifie que le résultat est
+           identique et sous 25 Mo (LUM-016)
 ''';

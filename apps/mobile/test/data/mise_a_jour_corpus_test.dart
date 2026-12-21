@@ -162,7 +162,7 @@ void main() {
     final n = await corpus
         .customSelect('SELECT COUNT(*) AS n FROM verses')
         .getSingle();
-    expect(n.data['n'], 149);
+    expect(n.data['n'], 31170);
     // SEC-02 : l'ouverture elle-même n'a rien écrit dans le fichier.
     await corpus.close();
     expect(sha256.convert(copie.readAsBytesSync()), avant);

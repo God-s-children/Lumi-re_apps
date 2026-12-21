@@ -25,6 +25,7 @@ void main() {
     versionCorpus: lireVersionCorpus(data),
     empreinte: empreinteSources(data),
     sortie: File(p.join(tmp.path, nom)),
+    dossierAnnotations: Directory(p.join(data, 'annotations')),
   );
 
   test('deux builds successifs donnent le même SHA-256', () {
