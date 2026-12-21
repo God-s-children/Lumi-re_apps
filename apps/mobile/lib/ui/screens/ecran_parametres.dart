@@ -1,8 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/apparence.dart';
+import '../../sync/session_compte.dart';
 import '../widgets/diagnostic_donnees.dart';
 import '../widgets/largeur_lisible.dart';
 import '../widgets/outils_de_test.dart';
@@ -71,6 +73,20 @@ class EcranParametres extends ConsumerWidget {
                   ),
                 ],
               ),
+            ),
+            const SizedBox(height: 24),
+            // Le compte est facultatif : l'application marche sans (D01).
+            ListTile(
+              leading: const Icon(Icons.account_circle_outlined),
+              title: Text(l10n.compteTitre),
+              subtitle: Text(
+                ref.watch(sessionCompteProvider).connecte
+                    ? ref.watch(sessionCompteProvider).indicateur
+                    : l10n.compteIndicateurNonConnecte,
+              ),
+              trailing: const Icon(Icons.chevron_right),
+              contentPadding: const EdgeInsets.symmetric(horizontal: 8),
+              onTap: () => context.go('/parametres/compte'),
             ),
             const DiagnosticDonnees(),
             const OutilsDeTest(),

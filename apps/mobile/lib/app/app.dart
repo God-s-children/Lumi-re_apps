@@ -7,6 +7,7 @@ import '../providers/apparence.dart';
 import '../providers/couche_donnees.dart';
 import '../providers/erreur_globale.dart';
 import '../providers/routeur.dart';
+import '../sync/pilote_sync.dart';
 import '../ui/screens/ecran_chargement.dart';
 import '../ui/screens/ecran_erreur.dart';
 import 'theme.dart';
@@ -18,34 +19,39 @@ class LumiereApp extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    return MaterialApp.router(
-      onGenerateTitle: (context) => AppLocalizations.of(context).nomApplication,
-      routerConfig: ref.watch(routeurProvider),
-      theme: themeClair,
-      darkTheme: themeSombre,
-      // Comme l'appareil, jour ou nuit : le choix des paramètres (LUM-102).
-      themeMode: ref.watch(choixThemeProvider),
-      // Les délégués de package:material_ui : ceux que génère
-      // `flutter gen-l10n` (AppLocalizations.localizationsDelegates) viennent
-      // de flutter_localizations, obsolète depuis Flutter 3.47, et ne
-      // fournissent plus les textes des widgets Material.
-      localizationsDelegates: const [
-        AppLocalizations.delegate,
-        ...GlobalMaterialLocalizations.delegates,
-      ],
-      supportedLocales: AppLocalizations.supportedLocales,
-      builder: (context, page) {
-        final erreur = ref.watch(erreurGlobaleProvider);
-        if (erreur != null) return EcranErreur(erreur: erreur);
-        // Sur le Web, le premier démarrage télécharge le corpus : écran de
-        // chargement avec une barre de progression (LUM-092).
-        if (kIsWeb) {
-          final donnees = ref.watch(coucheDonneesProvider);
-          if (donnees.hasError) return EcranErreur(erreur: donnees.error!);
-          if (!donnees.hasValue) return const EcranChargement();
-        }
-        return page!;
-      },
+    // Synchronise au démarrage, au retour au premier plan, en fin de série
+    // et toutes les cinq minutes, s'il y a un compte (LUM-145).
+    return PiloteSync(
+      child: MaterialApp.router(
+        onGenerateTitle: (context) =>
+            AppLocalizations.of(context).nomApplication,
+        routerConfig: ref.watch(routeurProvider),
+        theme: themeClair,
+        darkTheme: themeSombre,
+        // Comme l'appareil, jour ou nuit : le choix des paramètres (LUM-102).
+        themeMode: ref.watch(choixThemeProvider),
+        // Les délégués de package:material_ui : ceux que génère
+        // `flutter gen-l10n` (AppLocalizations.localizationsDelegates) viennent
+        // de flutter_localizations, obsolète depuis Flutter 3.47, et ne
+        // fournissent plus les textes des widgets Material.
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
+        ],
+        supportedLocales: AppLocalizations.supportedLocales,
+        builder: (context, page) {
+          final erreur = ref.watch(erreurGlobaleProvider);
+          if (erreur != null) return EcranErreur(erreur: erreur);
+          // Sur le Web, le premier démarrage télécharge le corpus : écran de
+          // chargement avec une barre de progression (LUM-092).
+          if (kIsWeb) {
+            final donnees = ref.watch(coucheDonneesProvider);
+            if (donnees.hasError) return EcranErreur(erreur: donnees.error!);
+            if (!donnees.hasValue) return const EcranChargement();
+          }
+          return page!;
+        },
+      ),
     );
   }
 }

@@ -54,6 +54,10 @@ dependencies:
   sqlite3: ^3.9.3
   web: ^1.1.2
   shared_preferences: ^2.5.6
+  # Synchronisation et compte (LUM-145 à 147) : appels à l'API, export du
+  # compte partagé comme fichier.
+  http: ^1.6.0
+  share_plus: ^13.3.1
 
 dev_dependencies:
   flutter_test:

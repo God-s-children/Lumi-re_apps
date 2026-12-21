@@ -8,6 +8,7 @@ import '../data/livres_provisoires.dart';
 import '../ui/screens/ecran_a_propos.dart';
 import '../ui/screens/ecran_accueil.dart';
 import '../ui/screens/ecran_bible.dart';
+import '../ui/screens/ecran_compte_branche.dart';
 import '../ui/screens/ecran_intro.dart';
 import '../ui/screens/ecran_introuvable.dart';
 import '../ui/screens/ecran_lecture_bible.dart';
@@ -15,6 +16,7 @@ import '../ui/screens/ecran_livre.dart';
 import '../ui/screens/ecran_livres.dart';
 import '../ui/screens/ecran_parametres.dart';
 import '../ui/screens/ecran_serie.dart';
+import '../ui/screens/ecran_supprimer_compte.dart';
 
 part 'routeur.g.dart';
 
@@ -118,6 +120,18 @@ GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
         GoRoute(
           path: 'parametres',
           builder: (context, state) => const EcranParametres(),
+          routes: [
+            GoRoute(
+              path: 'compte',
+              builder: (context, state) => const EcranCompteBranche(),
+            ),
+          ],
+        ),
+        // Page publique demandée par Google Play : comment supprimer son
+        // compte, même sans l'application (LUM-147).
+        GoRoute(
+          path: 'supprimer-compte',
+          builder: (context, state) => const EcranSupprimerCompte(),
         ),
         GoRoute(
           path: 'a-propos',

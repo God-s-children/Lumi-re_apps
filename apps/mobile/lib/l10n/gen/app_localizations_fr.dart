@@ -576,4 +576,74 @@ class AppLocalizationsFr extends AppLocalizations {
   String bibleVerset(int n) {
     return 'Verset $n';
   }
+
+  @override
+  String get aProposConfidentialite => 'Politique de confidentialité';
+
+  @override
+  String get aProposConfidentialiteTexte =>
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
+
+  @override
+  String get compteAutre =>
+      'Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.';
+
+  @override
+  String get compteConnexion => 'Se connecter avec Google';
+
+  @override
+  String get compteDeconnexion => 'Se déconnecter';
+
+  @override
+  String get compteEffacer =>
+      'Effacer les données de cet appareil puis se connecter';
+
+  @override
+  String get compteExplication =>
+      'Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L\'application reste utilisable sans compte.';
+
+  @override
+  String get compteExporter => 'Exporter mes données';
+
+  @override
+  String compteFusion(int n) {
+    return '$n réponses de cet appareil ont été ajoutées à votre compte.';
+  }
+
+  @override
+  String get compteGarder => 'Garder la progression';
+
+  @override
+  String get compteGarderQuestion => 'Garder la progression sur cet appareil ?';
+
+  @override
+  String get compteIndicateurNonConnecte => 'Non connecté';
+
+  @override
+  String get compteNonConfigure =>
+      'Le projet Google Cloud n\'est pas encore créé. Vous pouvez continuer sans compte.';
+
+  @override
+  String get compteOublier => 'Oublier la progression de cet appareil';
+
+  @override
+  String get compteSupprimer => 'Supprimer mon compte';
+
+  @override
+  String get compteSupprimer1 =>
+      'Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.';
+
+  @override
+  String get compteSupprimer2 =>
+      'Confirmez une seconde fois la suppression du compte.';
+
+  @override
+  String get compteTitre => 'Compte';
+
+  @override
+  String get supprimerCompteTexte =>
+      'Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n\'avez plus l\'application, écrivez à l\'adresse de contact du domaine dès qu\'il est en place. Aucun domaine n\'est acheté pour l\'instant.';
+
+  @override
+  String get supprimerCompteTitre => 'Supprimer un compte';
 }
