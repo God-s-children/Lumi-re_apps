@@ -194,6 +194,38 @@ void main() {
     );
     expect(clesInterditesPresentes(vf), isEmpty);
 
+    // « Quel chapitre ? » : aucun identifiant de verset, il contient le
+    // numéro du chapitre.
+    final chapitre = questionPublique(
+      const Question(
+        fingerprint: 'chapitre',
+        patternId: PatternId.chapter,
+        gridRow: 1,
+        prompt: 'Dans quel chapitre se trouve ce verset ?',
+        passage: [PassageSegment.text('Le texte du verset.')],
+        passageVerseId: 'Mark.5.3',
+        contextVerseIds: ['Mark.5.2'],
+        supportVerseIds: ['Mark.5.3'],
+        answerKey: AnswerKey.choice(
+          choices: [
+            Choice(parts: ['Chapitre 5']),
+            Choice(parts: ['Chapitre 7']),
+          ],
+          correctIndex: 0,
+        ),
+        seed: 1,
+        generatorVersion: '3',
+        corpusVersion: '0',
+      ),
+    );
+    expect(clesInterditesPresentes(chapitre), isEmpty);
+    expect('$chapitre', isNot(contains('Mark.5')));
+
+    // La graine, l'empreinte et les versets de l'ordre redonnent la clé.
+    for (final cle in ['seed', 'fingerprint', 'supportVerseIds']) {
+      expect(ordre, isNot(contains(cle)));
+    }
+
     // Le contrôle trouve bien une clé cachée en profondeur.
     expect(
       clesInterditesPresentes({
