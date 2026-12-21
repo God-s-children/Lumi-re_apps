@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
 import '../../livre/etat_livre.dart';
+import '../widgets/largeur_lisible.dart';
 
 /// Le contenu de l'écran livre (LUM-096, CLI-01) : la progression, la
 /// révision s'il y a assez de versets dus, puis les niveaux avec leur état
@@ -31,45 +32,47 @@ class VueLivre extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    return ListView(
-      padding: const EdgeInsets.all(16),
-      children: [
-        Text(
-          l10n.livreProgression(
-            etat.versetsVus,
-            etat.versetsEligibles,
-            etat.pourcentage,
-          ),
-          style: theme.textTheme.titleMedium,
-        ),
-        const SizedBox(height: 8),
-        ExcludeSemantics(
-          child: LinearProgressIndicator(value: etat.pourcentage / 100),
-        ),
-        const SizedBox(height: 16),
-        // La révision n'est proposée qu'à partir de 5 versets dus (PROG-09).
-        if (etat.revisionProposee) ...[
-          FilledButton.tonalIcon(
-            onPressed: onRevision,
-            icon: const Icon(Icons.history),
-            label: Text(l10n.livreRevisionDue(etat.versetsDus)),
-            style: const ButtonStyle(
-              minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+    return LargeurLisible(
+      builder: (context, marges) => ListView(
+        padding: const EdgeInsets.all(16) + marges,
+        children: [
+          Text(
+            l10n.livreProgression(
+              etat.versetsVus,
+              etat.versetsEligibles,
+              etat.pourcentage,
             ),
+            style: theme.textTheme.titleMedium,
+          ),
+          const SizedBox(height: 8),
+          ExcludeSemantics(
+            child: LinearProgressIndicator(value: etat.pourcentage / 100),
           ),
           const SizedBox(height: 16),
-        ],
-        for (final n in etat.niveaux)
-          _CarteNiveau(
-            niveau: n,
-            // Le niveau suivant existe et reste à ouvrir : on montre où en
-            // sont les séries validées.
-            suivantVerrouille: etat.niveaux.any(
-              (s) => s.niveau == n.niveau + 1 && s.etat == LevelState.locked,
+          // La révision n'est proposée qu'à partir de 5 versets dus (PROG-09).
+          if (etat.revisionProposee) ...[
+            OutlinedButton.icon(
+              onPressed: onRevision,
+              icon: const Icon(Icons.history),
+              label: Text(l10n.livreRevisionDue(etat.versetsDus)),
+              style: const ButtonStyle(
+                minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
+              ),
             ),
-            onSerie: () => onSerie(n.niveau),
-          ),
-      ],
+            const SizedBox(height: 16),
+          ],
+          for (final n in etat.niveaux)
+            _CarteNiveau(
+              niveau: n,
+              // Le niveau suivant existe et reste à ouvrir : on montre où en
+              // sont les séries validées.
+              suivantVerrouille: etat.niveaux.any(
+                (s) => s.niveau == n.niveau + 1 && s.etat == LevelState.locked,
+              ),
+              onSerie: () => onSerie(n.niveau),
+            ),
+        ],
+      ),
     );
   }
 }
@@ -102,7 +105,7 @@ class _CarteNiveau extends StatelessWidget {
         : n.peutCommencer
         ? l10n.livreNouvelleSerie
         : null;
-    final attenue = theme.colorScheme.onSurface.withValues(alpha: 0.6);
+    final attenue = theme.colorScheme.onSurfaceVariant;
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
       child: Padding(
@@ -169,7 +172,7 @@ class _CarteNiveau extends StatelessWidget {
                 child: FilledButton(
                   onPressed: onSerie,
                   style: const ButtonStyle(
-                    minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
+                    minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
                   ),
                   child: Text(action),
                 ),

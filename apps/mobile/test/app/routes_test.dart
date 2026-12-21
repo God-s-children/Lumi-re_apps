@@ -12,6 +12,7 @@ import 'package:lumiere/calcul/executeur.dart';
 import 'package:lumiere/providers/calcul.dart';
 import 'package:lumiere/providers/couche_donnees.dart';
 import 'package:lumiere/providers/livre.dart';
+import 'package:lumiere/l10n/gen/app_localizations_fr.dart';
 import 'package:lumiere/providers/routeur.dart';
 
 Future<GoRouter> ouvrir(WidgetTester tester, String adresse) async {
@@ -69,10 +70,10 @@ String adresseCourante(GoRouter routeur) =>
 
 void main() {
   const routes = {
-    '/': 'Bienvenue dans Lumière',
+    '/': 'Choisir un livre',
     '/livres': 'Livres',
     '/livre/Mark': 'Marc',
-    '/livre/Mark/niveau/1/serie': 'Série : Marc, niveau 1',
+    '/livre/Mark/niveau/1/serie': 'Marc, niveau 1',
     '/livre/Mark/revision': 'Révision : Marc',
     '/parametres': 'Paramètres',
     '/a-propos': 'À propos',
@@ -128,5 +129,37 @@ void main() {
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/');
+  });
+
+  group('audit design, point 1 : aucune page en construction ouverte depuis '
+      'l\'accueil', () {
+    testWidgets('l\'accueil ne mène ni à l\'introduction ni à « À propos »', (
+      tester,
+    ) async {
+      await ouvrir(tester, '/');
+      expect(find.text('Choisir un livre'), findsOneWidget);
+      expect(find.text('Introduction'), findsNothing);
+      expect(find.text('À propos'), findsNothing);
+      // Les paramètres ont maintenant un vrai réglage (le thème jour ou
+      // nuit) : ils sont ouverts à tous, depuis l'icône en haut à droite.
+      await tester.tap(find.byTooltip('Paramètres'));
+      await tester.pumpAndSettle();
+      expect(find.text('Nuit'), findsOneWidget);
+      expect(find.text('Cette page arrive bientôt.'), findsNothing);
+    });
+
+    testWidgets('une page pas encore faite parle à l\'utilisateur, pas au '
+        'développeur', (tester) async {
+      await ouvrir(tester, '/a-propos');
+      expect(find.text('Cette page arrive bientôt.'), findsOneWidget);
+      expect(find.textContaining('ticket'), findsNothing);
+    });
+
+    test('le bandeau du stockage ne conseille pas un export qui n\'existe '
+        'pas encore', () {
+      final texte = AppLocalizationsFr().bandeauStockage;
+      expect(texte, isNot(contains('export')));
+      expect(texte, isNot(contains('sauvegarde')));
+    });
   });
 }

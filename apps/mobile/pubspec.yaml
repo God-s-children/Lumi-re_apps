@@ -53,6 +53,7 @@ dependencies:
   path: ^1.9.1
   sqlite3: ^3.9.3
   web: ^1.1.2
+  shared_preferences: ^2.5.6
 
 dev_dependencies:
   flutter_test:
@@ -82,6 +83,35 @@ flutter:
   # remplace dans LUM-094.
   assets:
     - assets/corpus/
+    # Les licences des polices (SIL OFL 1.1), affichées avec les autres.
+    - assets/fonts/OFL-Literata.txt
+    - assets/fonts/OFL-LumiereSans.txt
+    # La scène de l'accueil : la photo adoucie et ses données (profondeur,
+    # eau et papier, vent), préparées par tool/scene_accueil.
+    - assets/images/accueil/
+
+  # La scène de l'accueil : la Bible ouverte au soleil couchant, en relief.
+  shaders:
+    - shaders/accueil.frag
+
+  # Les polices de l'identité (LUM-106), réduites aux caractères latins :
+  # Lumiere Sans (Andika de SIL, renommée comme sa licence le demande) pour
+  # l'interface, Literata pour les versets.
+  fonts:
+    - family: LumiereSans
+      fonts:
+        - asset: assets/fonts/LumiereSans-Regular.ttf
+        - asset: assets/fonts/LumiereSans-Bold.ttf
+          weight: 700
+    - family: Literata
+      fonts:
+        - asset: assets/fonts/Literata-Regular.ttf
+        - asset: assets/fonts/Literata-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Literata-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Literata-SemiBold.ttf
+          weight: 600
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

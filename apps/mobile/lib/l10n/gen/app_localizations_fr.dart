@@ -22,6 +22,16 @@ class AppLocalizationsFr extends AppLocalizations {
   String get accueilCommencer => 'Choisir un livre';
 
   @override
+  String get accueilLireBible => 'Lire la Bible';
+
+  @override
+  String get accueilVerset =>
+      'Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.';
+
+  @override
+  String get accueilVersetReference => 'Psaumes 119:105';
+
+  @override
   String get livresTitre => 'Livres';
 
   @override
@@ -134,7 +144,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String serieTitre(String nom, int n) {
-    return 'Série : $nom, niveau $n';
+    return '$nom, niveau $n';
   }
 
   @override
@@ -146,14 +156,36 @@ class AppLocalizationsFr extends AppLocalizations {
   String get parametresTitre => 'Paramètres';
 
   @override
+  String get parametresApparence => 'Apparence';
+
+  @override
+  String get parametresThemeAppareil => 'Comme l\'appareil';
+
+  @override
+  String get parametresThemeAppareilDetail =>
+      'Jour ou nuit, selon le réglage de votre téléphone ou de votre ordinateur';
+
+  @override
+  String get parametresThemeJour => 'Jour';
+
+  @override
+  String get parametresThemeJourDetail => 'Un fond clair, couleur de pierre';
+
+  @override
+  String get parametresThemeNuit => 'Nuit';
+
+  @override
+  String get parametresThemeNuitDetail =>
+      'Des couleurs sombres et douces, pour lire le soir';
+
+  @override
   String get aProposTitre => 'À propos';
 
   @override
   String get introTitre => 'Introduction';
 
   @override
-  String get ecranProvisoire =>
-      'Cet écran sera construit dans un prochain ticket.';
+  String get ecranProvisoire => 'Cette page arrive bientôt.';
 
   @override
   String get pageIntrouvableTitre => 'Page introuvable';
@@ -196,7 +228,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get bandeauStockage =>
-      'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.';
+      'Votre navigateur peut effacer vos données de Lumière s\'il manque de place.';
 
   @override
   String get bandeauStockageCompris => 'Compris';
@@ -262,6 +294,21 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get questionContinuer => 'Continuer la série';
+
+  @override
+  String questionCaseBonne(String reponse) {
+    return '$reponse : bonne réponse';
+  }
+
+  @override
+  String questionCaseVotreBonne(String reponse) {
+    return '$reponse : votre réponse, juste';
+  }
+
+  @override
+  String questionCaseVotreFausse(String reponse) {
+    return '$reponse : votre réponse, fausse';
+  }
 
   @override
   String get questionVrai => 'Vrai';

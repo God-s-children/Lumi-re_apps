@@ -7,6 +7,6 @@ void main() {
     await tester.pumpWidget(const ProviderScope(child: LumiereApp()));
     await tester.pumpAndSettle();
     expect(find.text('Lumière'), findsOneWidget);
-    expect(find.text('Bienvenue dans Lumière'), findsOneWidget);
+    expect(find.text('Choisir un livre'), findsOneWidget);
   });
 }

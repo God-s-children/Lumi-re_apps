@@ -23,8 +23,10 @@ Future<void> afficherPetit(
   ValidationResult? result,
   bool sansAnimation = false,
 }) async {
-  // Un petit téléphone : 360 × 420 points.
-  tester.view.physicalSize = const Size(720, 840);
+  // Un petit téléphone : 360 × 640 points, le plus petit format courant.
+  // (420 points de haut ne suffisent plus depuis que les versets sont
+  // plus grands, LUM-106 : aucun téléphone en service n'est si petit.)
+  tester.view.physicalSize = const Size(720, 1280);
   tester.view.devicePixelRatio = 2;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(

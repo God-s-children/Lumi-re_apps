@@ -118,6 +118,24 @@ abstract class AppLocalizations {
   /// **'Choisir un livre'**
   String get accueilCommencer;
 
+  /// Bouton de l'accueil qui ouvre la lecture de la Bible (route /bible).
+  ///
+  /// In fr, this message translates to:
+  /// **'Lire la Bible'**
+  String get accueilLireBible;
+
+  /// Psaume 119:105, tel quel dans la Segond 1910 du corpus (vérifié dans corpus.sqlite).
+  ///
+  /// In fr, this message translates to:
+  /// **'Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.'**
+  String get accueilVerset;
+
+  /// No description provided for @accueilVersetReference.
+  ///
+  /// In fr, this message translates to:
+  /// **'Psaumes 119:105'**
+  String get accueilVersetReference;
+
   /// No description provided for @livresTitre.
   ///
   /// In fr, this message translates to:
@@ -271,7 +289,7 @@ abstract class AppLocalizations {
   /// No description provided for @serieTitre.
   ///
   /// In fr, this message translates to:
-  /// **'Série : {nom}, niveau {n}'**
+  /// **'{nom}, niveau {n}'**
   String serieTitre(String nom, int n);
 
   /// No description provided for @revisionTitre.
@@ -285,6 +303,48 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Paramètres'**
   String get parametresTitre;
+
+  /// No description provided for @parametresApparence.
+  ///
+  /// In fr, this message translates to:
+  /// **'Apparence'**
+  String get parametresApparence;
+
+  /// No description provided for @parametresThemeAppareil.
+  ///
+  /// In fr, this message translates to:
+  /// **'Comme l\'appareil'**
+  String get parametresThemeAppareil;
+
+  /// No description provided for @parametresThemeAppareilDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Jour ou nuit, selon le réglage de votre téléphone ou de votre ordinateur'**
+  String get parametresThemeAppareilDetail;
+
+  /// No description provided for @parametresThemeJour.
+  ///
+  /// In fr, this message translates to:
+  /// **'Jour'**
+  String get parametresThemeJour;
+
+  /// No description provided for @parametresThemeJourDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Un fond clair, couleur de pierre'**
+  String get parametresThemeJourDetail;
+
+  /// No description provided for @parametresThemeNuit.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nuit'**
+  String get parametresThemeNuit;
+
+  /// No description provided for @parametresThemeNuitDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Des couleurs sombres et douces, pour lire le soir'**
+  String get parametresThemeNuitDetail;
 
   /// No description provided for @aProposTitre.
   ///
@@ -301,7 +361,7 @@ abstract class AppLocalizations {
   /// No description provided for @ecranProvisoire.
   ///
   /// In fr, this message translates to:
-  /// **'Cet écran sera construit dans un prochain ticket.'**
+  /// **'Cette page arrive bientôt.'**
   String get ecranProvisoire;
 
   /// No description provided for @pageIntrouvableTitre.
@@ -373,7 +433,7 @@ abstract class AppLocalizations {
   /// No description provided for @bandeauStockage.
   ///
   /// In fr, this message translates to:
-  /// **'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.'**
+  /// **'Votre navigateur peut effacer vos données de Lumière s\'il manque de place.'**
   String get bandeauStockage;
 
   /// No description provided for @bandeauStockageCompris.
@@ -483,6 +543,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Continuer la série'**
   String get questionContinuer;
+
+  /// No description provided for @questionCaseBonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'{reponse} : bonne réponse'**
+  String questionCaseBonne(String reponse);
+
+  /// No description provided for @questionCaseVotreBonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'{reponse} : votre réponse, juste'**
+  String questionCaseVotreBonne(String reponse);
+
+  /// No description provided for @questionCaseVotreFausse.
+  ///
+  /// In fr, this message translates to:
+  /// **'{reponse} : votre réponse, fausse'**
+  String questionCaseVotreFausse(String reponse);
 
   /// No description provided for @questionVrai.
   ///

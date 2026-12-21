@@ -15,6 +15,7 @@ import '../../series/session_serie.dart';
 import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
 import '../widgets/indicateur_calcul.dart';
+import '../widgets/largeur_lisible.dart';
 
 /// Série de questions d'un niveau (route `/livre/:id/niveau/:n/serie`,
 /// LUM-097), avec le retour après chaque question et le bilan de fin
@@ -230,7 +231,8 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   }
 
   Widget _fin(String texte) => Center(
-    child: Padding(
+    child: Container(
+      constraints: const BoxConstraints(maxWidth: largeurContenuMax),
       padding: const EdgeInsets.all(24),
       child: Column(
         mainAxisSize: MainAxisSize.min,

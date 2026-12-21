@@ -1,6 +1,7 @@
 import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/theme.dart';
 import '../../l10n/gen/app_localizations.dart';
 
 /// Le retour après une réponse (LUM-098, VAL-07) : le statut, la réponse
@@ -15,6 +16,7 @@ class CarteRetour extends StatelessWidget {
     required this.verses,
     required this.reference,
     this.encouragement,
+    this.answerShown = false,
     super.key,
   });
 
@@ -29,19 +31,25 @@ class CarteRetour extends StatelessWidget {
   /// Le message d'encouragement, s'il y en a un (banque relue).
   final String? encouragement;
 
+  /// Vrai quand l'écran montre déjà la bonne réponse telle quelle : la
+  /// case verte d'un choix ou d'un vrai/faux, l'ordre remis par
+  /// l'utilisateur. Après une réponse juste, « Réponse attendue » ne ferait
+  /// alors que la répéter. Après une saisie, elle reste : une faute de
+  /// frappe tolérée y montre la forme exacte.
+  final bool answerShown;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final juste = result.status == AnswerStatus.correct;
-    final couleur = juste
-        ? theme.colorScheme.onPrimaryContainer
-        : theme.colorScheme.onErrorContainer;
+    final reussite = CouleursReponse.of(context);
+    final couleur = juste ? reussite.texte : theme.colorScheme.onErrorContainer;
     final statut = juste ? l10n.questionJuste : l10n.questionFausse;
     return Card(
-      color: juste
-          ? theme.colorScheme.primaryContainer
-          : theme.colorScheme.errorContainer,
+      // Vert pour une bonne réponse, comme la case de la bonne réponse : la
+      // couleur de la marque est celle d'une réponse sélectionnée.
+      color: juste ? reussite.fond : theme.colorScheme.errorContainer,
       child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
@@ -74,7 +82,8 @@ class CarteRetour extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 8),
-            Text(l10n.questionReponseAttendue(result.expectedAnswer)),
+            if (!juste || !answerShown)
+              Text(l10n.questionReponseAttendue(result.expectedAnswer)),
             if (result.missingWords.isNotEmpty)
               Text(l10n.questionMotsManquants(result.missingWords.join(', '))),
             if (result.extraWords.isNotEmpty)
@@ -91,7 +100,14 @@ class CarteRetour extends StatelessWidget {
                           text: '${reference(v)}  ',
                           style: const TextStyle(fontWeight: FontWeight.bold),
                         ),
-                        TextSpan(text: v.text),
+                        TextSpan(
+                          text: v.text,
+                          style: const TextStyle(
+                            fontFamily: policeLecture,
+                            fontSize: 17,
+                            height: 1.5,
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -100,7 +116,8 @@ class CarteRetour extends StatelessWidget {
               const SizedBox(height: 8),
               Text(
                 message,
-                style: theme.textTheme.bodyMedium?.copyWith(
+                style: theme.textTheme.bodyLarge?.copyWith(
+                  fontFamily: policeLecture,
                   fontStyle: FontStyle.italic,
                 ),
               ),

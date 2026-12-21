@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/gen/app_localizations.dart';
+import '../providers/apparence.dart';
 import '../providers/couche_donnees.dart';
 import '../providers/erreur_globale.dart';
 import '../providers/routeur.dart';
@@ -22,6 +23,8 @@ class LumiereApp extends ConsumerWidget {
       routerConfig: ref.watch(routeurProvider),
       theme: themeClair,
       darkTheme: themeSombre,
+      // Comme l'appareil, jour ou nuit : le choix des paramètres (LUM-102).
+      themeMode: ref.watch(choixThemeProvider),
       // Les délégués de package:material_ui : ceux que génère
       // `flutter gen-l10n` (AppLocalizations.localizationsDelegates) viennent
       // de flutter_localizations, obsolète depuis Flutter 3.47, et ne

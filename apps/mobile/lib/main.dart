@@ -1,16 +1,52 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app/app.dart';
+import 'providers/apparence.dart';
 import 'providers/erreur_globale.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
   // Web : des adresses propres (/livre/Mark) plutôt que /#/livre/Mark.
   usePathUrlStrategy();
-  final conteneur = ProviderContainer();
+  enregistrerLicencesPolices();
+  // Lues avant le premier écran : le thème de nuit s'affiche d'emblée,
+  // sans passer par le jour.
+  SharedPreferences? preferences;
+  try {
+    preferences = await SharedPreferences.getInstance();
+  } on Object catch (e) {
+    // Sans préférences, les choix restent en mémoire : rien d'autre ne
+    // dépend d'elles.
+    debugPrint('Préférences indisponibles : $e');
+  }
+  final conteneur = ProviderContainer(
+    overrides: [
+      preferencesProvider.overrideWithValue(preferences),
+      mouvementContinuProvider.overrideWithValue(true),
+    ],
+  );
   installerGestionErreurs(conteneur);
   runApp(
     UncontrolledProviderScope(container: conteneur, child: const LumiereApp()),
   );
+}
+
+/// Les licences des polices (SIL OFL 1.1), avec celles des bibliothèques
+/// (`showLicensePage`, LUM-102).
+void enregistrerLicencesPolices() {
+  LicenseRegistry.addLicense(() async* {
+    for (final (police, fichier) in [
+      ('Literata', 'OFL-Literata.txt'),
+      ('Lumiere Sans (Andika)', 'OFL-LumiereSans.txt'),
+    ]) {
+      yield LicenseEntryWithLineBreaks([
+        police,
+      ], await rootBundle.loadString('assets/fonts/$fichier'));
+    }
+  });
 }

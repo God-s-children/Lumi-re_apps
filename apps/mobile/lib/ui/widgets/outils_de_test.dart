@@ -34,7 +34,7 @@ class OutilsDeTest extends ConsumerWidget {
           spacing: 8,
           runSpacing: 8,
           children: [
-            FilledButton.tonal(
+            OutlinedButton(
               onPressed: () => horloge.avancer(const Duration(days: 1)),
               child: Text(l10n.outilsTestAvancerUnJour),
             ),
