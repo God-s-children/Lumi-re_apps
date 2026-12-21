@@ -16,10 +16,11 @@ void main() {
     for (final n in ['abram', 'abraham', 'saul', 'marie', 'jerusalem']) {
       expect(lexique.isProperName(n), isTrue, reason: n);
     }
-    // Entrées a_verifier du premier jet, exclues tant qu'elles ne sont pas
-    // relues : « Heureux » (un mot courant)… et « Marthe », à valider.
+    // « Marthe » (Luc 10:38) a été confirmée à la relecture (LUM-022).
+    expect(lexique.isProperName('marthe'), isTrue);
+    // « Heureux », mot courant pris pour un nom au premier jet, a été rejeté
+    // à la relecture (LUM-022) : il n'est pas un nom propre.
     expect(lexique.isProperName('heureux'), isFalse);
-    expect(lexique.isProperName('marthe'), isFalse);
   });
 
   group('critères du ticket', () {
@@ -41,7 +42,7 @@ void main() {
     });
 
     test('« Marthe » refusée quand « Marie » est attendue', () {
-      // Deux fautes : refusée même tant que « Marthe » n'est pas relue.
+      // Deux fautes d'écart : refusée, même si « Marthe » est un nom propre.
       expect(lexique.accepts('Marthe', ['Marie']), isFalse);
       expect(lexique.accepts('Marie', ['Marthe']), isFalse);
       // Et par la règle anti-confusion une fois qu'elle le sera.
