@@ -31,10 +31,71 @@ enum WhoKind {
   /// « Qui a dit… ? » — la parole est dans l'énoncé, le verset est affiché.
   speaker,
 
-  /// « Qui est désigné ici ? » — le verset reste exact (D24) ; le nom affiché
-  /// des choix désambiguïse (ex. Jean-Baptiste vs Jean, fils de Zébédée).
+  /// « Qui est désigné par « Jean » dans ce verset ? » — le verset reste
+  /// exact (D24) ; le mot est cité dans l'énoncé, et le nom affiché des choix
+  /// désambiguïse (ex. Jean-Baptiste vs Jean, fils de Zébédée). Pas de
+  /// question quand le mot est déjà le nom de la réponse (« Jésus »).
   mention,
 }
+
+/// Jésus, Dieu (le Père) et le Saint-Esprit : jamais opposés l'un à l'autre
+/// dans une question (distracteur, affirmation fausse). Dire « faux » à
+/// « c'est Dieu qui parle » quand Jésus parle laisserait entendre que Jésus
+/// n'est pas Dieu.
+const divineEntityIds = {'PERS:jesus', 'PERS:dieu', 'PERS:saint-esprit'};
+
+/// Les groupes d'entités qu'une question n'oppose jamais : la Trinité
+/// ([divineEntityIds]), et Israël et les Juifs (« faux » à « "Juifs" désigne
+/// Israël » se discuterait).
+const nonOpposableGroups = <Set<String>>[
+  divineEntityIds,
+  {'PEUPLE:israel', 'PEUPLE:juifs'},
+];
+
+/// Vrai si [a] et [b] ne doivent pas être opposés dans une même question.
+bool notOpposable(Entity a, Entity b) => nonOpposableGroups.any(
+  (group) => group.contains(a.id) && group.contains(b.id),
+);
+
+/// Article en tête d'un nom affiché (« la Galilée », « les Juifs »,
+/// « l'Éternel »).
+final RegExp _leadingArticle = RegExp(
+  r'^(le|la|les)\s+|^l[’\x27]\s*',
+  caseSensitive: false,
+);
+
+/// Le mot cité est déjà le nom affiché de l'entité, à l'article près
+/// (« Galilée » et « la Galilée ») : rien à désambiguïser.
+bool formIsDisplayName(String form, Entity entity) {
+  String sansArticle(String s) =>
+      normaliser(s.trim().replaceFirst(_leadingArticle, ''));
+  return sansArticle(form) == sansArticle(entity.displayName);
+}
+
+/// « Qui », « Quel lieu » ou « Quel peuple », selon l'entité.
+String whoWord(Entity entity) {
+  final prefix = entity.id.split(':').first;
+  return switch (prefix) {
+    'LIEU' => 'Quel lieu',
+    'PEUPLE' => 'Quel peuple',
+    _ => 'Qui',
+  };
+}
+
+/// Une parole ou un mot du verset, prêt à être cité entre guillemets : sans
+/// la virgule, le point-virgule ou les deux-points qui le suivent dans le
+/// verset (« Ne l'en empêchez pas, » devient « Ne l'en empêchez pas »).
+String quoteForPrompt(String text) =>
+    text.trim().replaceFirst(RegExp(r'[\s,;:]+$'), '');
+
+/// La citation [quote] finit-elle une phrase (point, point d'exclamation ou
+/// d'interrogation, points de suspension) ? L'énoncé ne remet alors pas de
+/// point après le guillemet fermant.
+bool endsSentence(String quote) => RegExp(r'[.!?…]$').hasMatch(quote);
+
+/// [name] suivi de « qui » : une apposition (« Jacques, fils de Zébédée »)
+/// se ferme par une virgule.
+String nameBeforeQui(String name) => name.contains(',') ? '$name,' : name;
 
 /// Génère une question [PatternId.who], ou `null` si le cas est exclu /
 /// sans assez de distracteurs.
@@ -66,8 +127,11 @@ Question? generateWho({
 
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
-  final quoteOrForm = verse.text.substring(start, end + 1);
-  if (quoteOrForm.trim().isEmpty) return null;
+  final quoteOrForm = quoteForPrompt(verse.text.substring(start, end + 1));
+  if (quoteOrForm.isEmpty) return null;
+  if (kind == WhoKind.mention && formIsDisplayName(quoteOrForm, correct)) {
+    return null;
+  }
 
   final distractors = _pickWhoDistractors(
     correct: correct,
@@ -91,7 +155,8 @@ Question? generateWho({
 
   final prompt = switch (kind) {
     WhoKind.speaker => 'Qui a dit : « $quoteOrForm » ?',
-    WhoKind.mention => 'Qui est désigné ici ?',
+    WhoKind.mention =>
+      '${whoWord(correct)} est désigné par « $quoteOrForm » dans ce verset ?',
   };
   final passage = [PassageSegment.text(verse.text)];
   final answerKey = AnswerKey.choice(
@@ -147,6 +212,7 @@ List<Entity> _pickWhoDistractors({
       if (o.entity.id == correct.id) continue;
       if (o.entity.type != correct.type) continue;
       if (normaliser(o.entity.displayName) == correctNorm) continue;
+      if (notOpposable(o.entity, correct)) continue;
       if (!_matchesWhoProximity(
         level: level,
         occurrence: o,

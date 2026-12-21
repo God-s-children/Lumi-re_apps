@@ -755,6 +755,8 @@ Question? _generateOne({
             for (final s in ctx.speakers)
               if (s.entityId != speech.entityId) s.entityId,
           },
+          start: speech.start,
+          end: speech.end,
         );
         if (q != null) return q;
       }
@@ -773,6 +775,8 @@ Question? _generateOne({
           corpusVersion: corpusVersion,
           contextVerseIds: contextVerseIds,
           pericopes: ctx.pericopes,
+          start: mention.start,
+          end: mention.end,
         );
         if (q != null) return q;
       }

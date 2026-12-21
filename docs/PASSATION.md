@@ -1,6 +1,24 @@
 # Passation entre développeurs
 
 
+## 14 décembre 2026 — Djo145 (Dev B) : questions QUI et vrai/faux précises (LUM-047, LUM-049), générateur 3
+
+Suite de la revue des 50 questions (`docs/relecture/lum-094-50-questions.md`, section « Suite donnée »).
+
+**Fait (branche `lum-047-049-qui-vf-precis`, après `corpus-compresse`)**
+- `who.dart` : l'énoncé QUI d'une mention cite le mot : « Qui / Quel lieu / Quel peuple est désigné par « Seigneur » dans ce verset ? » (`whoWord`). Pas de question quand le mot est le nom de la réponse, à l'article près (`formIsDisplayName`).
+- `true_false.dart` : l'affirmation cite la parole (« c'est Jésus qui dit « … » ») ou le mot (« dans ce verset, « Jean » désigne Jean-Baptiste »). `generateTrueFalse` prend donc `start` et `end`, comme `generateWho`.
+- Jamais opposés dans une question : Jésus, Dieu et le Saint-Esprit ; Israël et les Juifs (`nonOpposableGroups`, `notOpposable`).
+- Typographie : virgule après une apposition (`nameBeforeQui`), citation sans la virgule finale (`quoteForPrompt`), pas de second point après une phrase finie (`endsSentence`).
+- `evenements.yaml` : « Gadaréniens » et « syro-phénicienne », les mots de la Segond (identifiants inchangés).
+- `generatorVersion` passe à **3** ; références de `test/golden/` régénérées.
+
+**Vérifié en local** : patrons et références, 65 réussis ; `dart analyze` propre ; 200 questions QUI et vrai/faux tirées sur tout Marc (corpus 0.1.2 local) et relues. Application : `flutter test`, 199 réussis (`generateur_hors_fil_test` a dépassé son délai de 30 s pendant que la suite du domaine tournait en même temps ; seul, il passe). Scénario J1 réussi sur l'émulateur Android (installation neuve, corpus compressé).
+
+**Pour Elie224** : relire le choix des groupes jamais opposés, et dire s'il en faut d'autres.
+
+---
+
 ## 14 décembre 2026 — Djo145 (Dev B) : corpus embarqué compressé (CORP-09)
 
 **Pourquoi** : le corpus 0.1.2 (Marc relu) fait 26 206 208 octets, à 8 Kio de la limite de 25 Mio par fichier de Cloudflare Pages. Le prochain livre annoté ne passait plus.

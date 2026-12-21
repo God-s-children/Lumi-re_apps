@@ -327,6 +327,8 @@ Question? _generate({
             for (final s in speakers)
               if (s.entityId != speech.entityId) s.entityId,
           },
+          start: speech.start,
+          end: speech.end,
         );
         if (q != null) return q;
       }
@@ -344,6 +346,8 @@ Question? _generate({
           seed: seed,
           corpusVersion: corpusVersion,
           pericopes: pericopes,
+          start: mention.start,
+          end: mention.end,
         );
         if (q != null) return q;
       }
