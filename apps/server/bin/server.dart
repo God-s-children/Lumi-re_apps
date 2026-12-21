@@ -29,6 +29,9 @@ Future<void> main(List<String> arguments) async {
       clePubliquePem: pem,
       audience: config.googleWebClientId,
     ),
+    // Le type seulement : le message d'une erreur PostgreSQL peut citer une
+    // valeur, comme une adresse électronique (LUM-143).
+    signalerErreur: (erreur) => stderr.writeln('ERREUR ${erreur.runtimeType}'),
   );
   final port = int.parse(Platform.environment['PORT'] ?? '8080');
   final serveur = await io.serve(api.handler, InternetAddress.anyIPv4, port);

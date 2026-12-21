@@ -12,7 +12,7 @@ void main() {
   test('ni le jeton ni le courriel n\'apparaissent dans le journal', () async {
     final connexion = await ouvrirPostgres();
     addTearDown(connexion.close);
-    final journal = JournalApi();
+    final journal = JournalMemoire();
     final handler = apiDeTest(
       magasin: await magasinMigre(connexion),
       google: VerificateurGoogle(

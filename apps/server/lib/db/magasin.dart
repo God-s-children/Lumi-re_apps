@@ -176,24 +176,50 @@ class MagasinPostgres {
     );
   }
 
-  Future<void> revoquerJeton(String id, {String? remplacePar}) async {
-    if (remplacePar == null) {
-      await _connexion.execute(
-        Sql.named(
-          'UPDATE refresh_tokens SET revoked_at = now() WHERE id = @id::uuid',
-        ),
-        parameters: {'id': id},
-      );
-      return;
-    }
+  Future<void> revoquerJeton(String id) async {
     await _connexion.execute(
       Sql.named(
-        'UPDATE refresh_tokens SET revoked_at = now(), replaced_by = @suivant::uuid '
-        'WHERE id = @id::uuid',
+        'UPDATE refresh_tokens SET revoked_at = now() WHERE id = @id::uuid',
       ),
-      parameters: {'id': id, 'suivant': remplacePar},
+      parameters: {'id': id},
     );
   }
+
+  /// Remplace le jeton [ancienId] par un nouveau, en une transaction.
+  /// `false` si l'ancien vient d'être révoqué : de deux rafraîchissements
+  /// simultanés avec le même jeton, un seul réussit (LUM-143).
+  Future<bool> tournerJeton({
+    required String ancienId,
+    required String nouvelId,
+    required String userId,
+    required String deviceId,
+    required Uint8List hash,
+    required DateTime expiresAt,
+  }) => _connexion.runTx((session) async {
+    final revoque = await session.execute(
+      Sql.named(
+        'UPDATE refresh_tokens SET revoked_at = now(), replaced_by = @suivant::uuid '
+        'WHERE id = @id::uuid AND revoked_at IS NULL',
+      ),
+      parameters: {'id': ancienId, 'suivant': nouvelId},
+    );
+    if (revoque.affectedRows == 0) return false;
+    await session.execute(
+      Sql.named(
+        'INSERT INTO refresh_tokens '
+        '(id, user_id, device_id, token_hash, expires_at) '
+        'VALUES (@id::uuid, @user::uuid, @device::uuid, @hash, @expires)',
+      ),
+      parameters: {
+        'id': nouvelId,
+        'user': userId,
+        'device': deviceId,
+        'hash': hash,
+        'expires': expiresAt,
+      },
+    );
+    return true;
+  });
 
   /// Révoque tous les jetons encore valides de l'appareil (réutilisation
   /// d'un jeton déjà révoqué, LUM-143).
