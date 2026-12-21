@@ -12,6 +12,10 @@ void main() {
   test('les migrations s\'appliquent une fois, puis plus rien', () async {
     final connexion = await ouvrirPostgres();
     addTearDown(connexion.close);
+    // Les autres tests du serveur migrent la même base : on repart d'une
+    // base vide pour ne pas dépendre de l'ordre des fichiers de test.
+    await connexion.execute('DROP SCHEMA public CASCADE');
+    await connexion.execute('CREATE SCHEMA public');
     final dossier = Directory('migrations');
     final premiere = await migrer(connexion, dossier);
     expect(premiere, 1);
