@@ -1,6 +1,6 @@
 """Prépare les trois images de la scène d'accueil (voir README.md à côté).
 
-    python -P preparer_scene.py <bible.png> <profondeur.npy> <dossier de sortie>
+    python -P preparer_scene.py <bible.png> <profondeur.npy> <dossier de sortie> <dossier des herbes>
 
 - `<bible.png>` : l'image d'origine (1536 x 1024), fournie par le
   propriétaire du projet.
@@ -118,6 +118,15 @@ ENCRE_DROITE = [(578, 525), (600, 505), (640, 479), (700, 477), (765, 481),
 # Le signet rouge, qui n'est pas du papier.
 SIGNET = [(690, 735), (720, 740), (760, 800), (830, 935), (800, 930),
           (770, 900), (700, 790)]
+
+
+# Les arbres isolés du pré : centre, ligne du sol, demi-largeur, hauteur
+# (en pixels).
+ARBRES_DU_PRE = [
+    (765, 432, 58, 106), (597, 416, 48, 60), (356, 402, 52, 108),
+    (278, 398, 42, 84), (121, 384, 36, 64), (1512, 384, 40, 78),
+    (1208, 404, 48, 52), (1300, 378, 58, 48),
+]
 
 
 def lissage(m, rayon):
@@ -505,7 +514,22 @@ def adoucir(rgb):
     return np.clip(rgb, 0, 1)
 
 
-def main(source, profondeur, sortie):
+def assembler_herbes(dossier, sortie):
+    """Les trois rangs d'herbes rendus par Blender (`herbes_blender.py`),
+    l'un sous l'autre dans `herbes.webp`, du plus lointain au plus
+    proche."""
+    rangs = [Image.open(f'{dossier}/herbes_{i}.png').convert('RGBA')
+             for i in range(3)]
+    largeur, hauteur = rangs[0].size
+    planche = Image.new('RGBA', (largeur, 3 * hauteur))
+    for i, rang in enumerate(rangs):
+        planche.paste(rang, (0, i * hauteur))
+    planche.save(f'{sortie}/herbes.webp', quality=86, alpha_quality=92,
+                 method=6)
+
+
+def main(source, profondeur, sortie, herbes):
+    assembler_herbes(herbes, sortie)
     image = Image.open(source).convert('RGB')
     assert image.size == (LARGEUR, HAUTEUR), image.size
     rgb = np.asarray(image, dtype=np.float32) / 255
@@ -572,8 +596,20 @@ def main(source, profondeur, sortie):
     # du premier plan.
     sous_crete = np.clip((y - crete[None, :] - 0.04) / 0.12, 0, 1)
     herbe = sous_crete * (0.3 + 0.4 * np.clip((y - 0.3) / 0.3, 0, 1))
-    vent = np.maximum(feuillage, herbe) * (1 - ciel) * (1 - passage) * (1 - eau)
+    # Les arbres du pré : la cime bouge, le pied tient au sol.
+    cimes = np.zeros_like(herbe)
+    for cx, sol, rx, haut in ARBRES_DU_PRE:
+        dx = (x * LARGEUR - cx) / rx
+        dy = (sol - y * HAUTEUR) / haut
+        dedans = np.clip(3 * (1 - dx * dx - (2 * dy - 1) ** 2), 0, 1)
+        cimes = np.maximum(cimes, dedans * np.clip(dy, 0, 1) * 0.75)
+    vent = np.maximum(herbe, cimes) * (1 - ciel) * (1 - passage) * (1 - eau)
     vent = lissage(vent, 2)
+    # Le feuillage déborde un peu sur le ciel : une feuille poussée par le
+    # vent n'est pas coupée au bord du masque (le ciel, lisse, le cache).
+    bord = Image.fromarray((feuillage * 255).astype(np.uint8))
+    bord = np.asarray(bord.filter(ImageFilter.MaxFilter(17)), np.float32) / 255
+    vent = np.maximum(vent, lissage(bord, 5) * (y < 0.36))
 
     donnees = np.stack([profondeur_finale, eau_papier, vent], -1)
     donnees = Image.fromarray((np.clip(donnees, 0, 1) * 255 + 0.5).astype(np.uint8))
@@ -603,4 +639,4 @@ def relief_16_bits(profondeur):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
