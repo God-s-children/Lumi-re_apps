@@ -18,6 +18,38 @@
 
 ---
 
+## 22 décembre 2026 — Elie224 (Dev A) : lieu proposé à côté d’une filiation (#246)
+
+**Fait (branche `cursor/lum-246-lieu-filiation-4106`, depuis `main`)**
+- `preannoter` baisse à 0,5 la confiance d’un `LIEU:` quand « fils de », « fille de », « père de », « mère de », « femme de », « frère de » ou « engendra » est juste avant ou juste après la forme. La mention entre alors dans `a_verifier`.
+- Genèse 12:6, Sichem la ville, garde sa confiance. Genèse 41:52 dit « le nom d’Éphraïm » : aucune de ces formules n’y touche la forme, la confiance reste 1. Genèse 50:23, « les fils d’Éphraïm », est le cas que la règle attrape.
+
+**À savoir** : la règle ne change pas l’entité proposée. Elle ne relit pas les mentions déjà `valide` ou `corrige`. Les annotations de la Genèse sont sur `main` depuis LUM-038.
+
+**Vérifié** : `dart format`, `dart analyze`, et les tests de `packages/corpus_tools`. Sur les mentions actuelles de la Genèse : 0 mention sous 0,9 avant la règle, 2 après. Les deux sont Édom en 36:9 et 36:43, encore `LIEU:edom`. Sidon en 10:15 et Séir en 36:20 et 36:21 sont des personnes, donc la règle ne les baisse plus.
+
+**Reste** : relecture humaine des mentions signalées, livre par livre, quand les annotations existent.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-038, pré-annotation de la Genèse
+
+**Fait (branche `cursor/lum-038-genese-4106`, depuis `main`)**
+- `data/annotations/Gen/` : entités et mentions proposées. Le livre reste `en_cours` : aucune mention n’est relue.
+- Règles dans `data/regles/regles_preannotation.yaml` : Abram et Abraham, Saraï et Sara, Jacob et Israël, les Lémec, les Hénoc, les deux Nachor.
+- La Segond écrit **Lémec**, pas Lamech. Le texte nomme aussi deux autres Hénoc (Genèse 25:4 et 46:9).
+- Après la relecture de Djo145 : les homonymes qu’une seule entité écrasait sont séparés. Éphraïm est le fils de Joseph. Sichem, Canaan, Mamré, Madian, Moab, Havila, Dan, Cusch et Béla distinguent la personne et le lieu. Ada, Basmath, Hadad, Jobab, Séba, Uts, Zérach, Aram, Dedan, Ana et Hetsron ont une entité par personne.
+- L’apostrophe des identifiants est un tiret : `ada-femme-d-esau`, `nachor-frere-d-abram`, et les six autres du même type.
+- Après la règle « fils de » / « engendra » : Sidon en 10:15 est le fils de Canaan, `PERS:sidon` ; la ville reste `LIEU:sidon` en 10:19 et 49:13. Séir en 36:20 et 36:21 est le Horien, `PERS:seir` ; la montagne reste `LIEU:seir`. Édom en 36:9 et 36:43 (« père d’Édom », « chefs d’Édom ») reste `LIEU:edom` tant que le choix personne, peuple ou lieu n’est pas tranché.
+
+**À savoir** : les mentions `propose` n’entrent pas dans le corpus. `palier_b` de la Genèse reste à 0 tant qu’aucune mention n’est validée. Genèse 19:18, « Seigneur » dit par Lot aux visiteurs, est proposé comme Dieu : à corriger à la relecture. En 14:13, une seule mention de Mamré : « chênes de Mamré, l’Amoréen », proposée comme la personne.
+
+**Vérifié** : `corpus_tools preannoter Gen` (2987 mentions, aucune forme sans entité, toutes à 0,9 ou plus) ; `annotations check` ; `preannotation_genese_test.dart`.
+
+**Reste** : relecture des mentions, puis locuteurs, événements, péricopes et versets sensibles, comme pour Marc.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-107, rapports de plantage
 
 **Fait (branche `lum-107-rapports-plantage`, partie de `main`)**
