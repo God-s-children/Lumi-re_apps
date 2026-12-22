@@ -18,6 +18,20 @@
 
 ---
 
+## 22 décembre 2026 — Elie224 (Dev A) : lieu proposé à côté d’une filiation (#246)
+
+**Fait (branche `cursor/lum-246-lieu-filiation-4106`, depuis `main`)**
+- `preannoter` baisse à 0,5 la confiance d’un `LIEU:` quand « fils de », « fille de », « père de », « mère de », « femme de », « frère de » ou « engendra » est juste avant ou juste après la forme. La mention entre alors dans `a_verifier`.
+- Genèse 12:6, Sichem la ville, garde sa confiance. Genèse 41:52 dit « le nom d’Éphraïm » : aucune de ces formules n’y touche la forme, la confiance reste 1. Genèse 50:23, « les fils d’Éphraïm », est le cas que la règle attrape.
+
+**À savoir** : la règle ne change pas l’entité proposée. Elle ne relit pas les mentions déjà `valide` ou `corrige`. Les annotations de la Genèse sont sur `main` depuis LUM-038.
+
+**Vérifié** : `dart format`, `dart analyze`, et les tests de `packages/corpus_tools`. Sur les mentions actuelles de la Genèse : 0 mention sous 0,9 avant la règle, 2 après. Les deux sont Édom en 36:9 et 36:43, encore `LIEU:edom`. Sidon en 10:15 et Séir en 36:20 et 36:21 sont des personnes, donc la règle ne les baisse plus.
+
+**Reste** : relecture humaine des mentions signalées, livre par livre, quand les annotations existent.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-038, pré-annotation de la Genèse
 
 **Fait (branche `cursor/lum-038-genese-4106`, depuis `main`)**
