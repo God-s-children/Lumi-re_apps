@@ -2,7 +2,7 @@
 
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
-**Fait (branche `lum-146-connexion`, au-dessus de `lum-145-synchro-fiable`)**
+**Fait (branche `lum-146-connexion`, depuis `main`)**
 - `lib/sync/connexion_compte.dart` : se connecter à partir d'un jeton Google, changer de compte, se déconnecter, supprimer le compte. L'écran Compte y est branché.
 - Première connexion : tout le journal part, celui du compte arrive, et l'écran annonce le nombre de réponses ajoutées.
 - L'appareil retient à quel compte appartient sa progression, même après une déconnexion ou un redémarrage. Un autre compte est refusé : rien n'est envoyé ni reçu. On peut annuler, ou effacer l'appareil après deux confirmations.
