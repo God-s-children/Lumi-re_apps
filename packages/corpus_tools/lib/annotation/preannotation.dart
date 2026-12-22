@@ -3,9 +3,11 @@
 /// Pour chaque forme d'un nom propre trouvée dans un verset, il propose
 /// l'entité désignée, avec une confiance. Une seule candidate : confiance 1.
 /// Plusieurs : les règles de `data/regles/regles_preannotation.yaml`
-/// départagent. Les mentions sous [seuilConfiance] sont aussi listées à part
-/// pour une relecture attentive. Toutes restent au statut `propose` jusqu'à
-/// la décision du relecteur (format de LUM-030).
+/// départagent. Un lieu proposé juste à côté de « fils de », « père de »
+/// ou « engendra » descend à [confianceLieuPresFiliation]. Les mentions
+/// sous [seuilConfiance] sont aussi listées à part pour une relecture
+/// attentive. Toutes restent au statut `propose` jusqu'à la décision du
+/// relecteur (format de LUM-030).
 ///
 /// Aucun modèle d'IA ni de ML (décision D15) : des règles explicables,
 /// corrigeables en une ligne et déterministes.
@@ -18,6 +20,40 @@ import 'package:yaml/yaml.dart';
 
 /// Confiance à partir de laquelle une mention part en relecture rapide.
 const double seuilConfiance = 0.9;
+
+/// Confiance d'un `LIEU:` proposé juste à côté d'une filiation.
+const double confianceLieuPresFiliation = 0.5;
+
+/// « fils de », « fille d’ », etc., immédiatement avant la forme.
+final RegExp _filiationAvant = RegExp(
+  r"(?:^|[^\p{L}])(?:fils|fille|père|mère|femme|frère)\s+"
+  r"d(?:e|['’])\s*$|"
+  r"(?:^|[^\p{L}])engendra\s+$",
+  caseSensitive: false,
+  unicode: true,
+);
+
+/// Même indice immédiatement après la forme, ponctuation comprise.
+final RegExp _filiationApres = RegExp(
+  r"^[\s\p{P}]*"
+  r"(?:(?:fils|fille|père|mère|femme|frère)\s+d(?:e(?:$|[^\p{L}])|['’])|"
+  r"engendra(?:$|[^\p{L}]))",
+  caseSensitive: false,
+  unicode: true,
+);
+
+/// Vrai si la [occurrence] de [forme] dans [texte] touche une filiation.
+bool _lieuPresDeFiliation(String texte, String forme, int occurrence) {
+  var n = 0;
+  for (final m in _mot.allMatches(texte)) {
+    if (m.group(0) != forme) continue;
+    n++;
+    if (n != occurrence) continue;
+    return _filiationAvant.hasMatch(texte.substring(0, m.start)) ||
+        _filiationApres.hasMatch(texte.substring(m.end));
+  }
+  return false;
+}
 
 /// Un mot : lettres, éventuellement reliées par des traits d'union.
 final RegExp _mot = RegExp(r'\p{L}+(?:-\p{L}+)*', unicode: true);
@@ -343,6 +379,19 @@ ResultatPreannotation preannoter({
           ..heritee = avant.verset;
         break;
       }
+    }
+  }
+
+  // Un lieu collé à une filiation peut être une personne : la confiance
+  // baisse pour que la mention entre dans le rapport à relire.
+  final textes = {for (final (id, texte) in versets) id: texte};
+  for (final p in propositions) {
+    if (!p.entite.startsWith('LIEU:')) continue;
+    if (p.confiance <= confianceLieuPresFiliation) continue;
+    final texte = textes[p.verset];
+    if (texte == null) continue;
+    if (_lieuPresDeFiliation(texte, p.forme, p.occurrence)) {
+      p.confiance = confianceLieuPresFiliation;
     }
   }
   return ResultatPreannotation(propositions, sansEntite);
