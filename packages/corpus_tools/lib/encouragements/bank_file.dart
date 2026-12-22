@@ -119,6 +119,27 @@ EncouragementBank parseEncouragementBank(String yaml, {String source = ''}) {
   return (messages: messages, problems: problems);
 }
 
+/// Volumes de la banque, par déclencheur, puis par palier (LUM-084).
+String encouragementVolumeReport(List<EncouragementMessage> messages) {
+  final lignes = StringBuffer('Volumes par événement :\n');
+  for (final trigger in EncouragementTrigger.values) {
+    final duDeclencheur = [
+      for (final m in messages)
+        if (m.trigger == trigger) m,
+    ];
+    lignes.writeln('  ${_snake(trigger.name)} : ${duDeclencheur.length}');
+    if (trigger == EncouragementTrigger.coverageMilestone) {
+      for (final palier in const [10, 25, 50, 75, 100]) {
+        final n = duDeclencheur
+            .where((m) => m.conditions.milestone == palier)
+            .length;
+        lignes.writeln('    palier $palier : $n');
+      }
+    }
+  }
+  return lignes.toString();
+}
+
 /// `coverageMilestone` → `coverage_milestone`.
 String _snake(String camel) =>
     camel.replaceAllMapped(RegExp('[A-Z]'), (m) => '_${m[0]!.toLowerCase()}');
