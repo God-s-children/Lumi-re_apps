@@ -22,6 +22,7 @@ Question? generateFillBlankTyped({
   required int seed,
   required String corpusVersion,
   List<String> contextVerseIds = const [],
+  List<String> contextTexts = const [],
   List<ProperName> properNames = const [],
 }) {
   if (!annotation.eligible || annotation.maskableWords.isEmpty) return null;
@@ -29,7 +30,7 @@ Question? generateFillBlankTyped({
   final severity = settings.severity ?? Severity.normal;
   final rng = Prng(seed);
 
-  final words = usableMaskableWords(verse, annotation);
+  final words = knowledgeWords(verse, annotation, contextTexts: contextTexts);
   if (words.isEmpty) return null;
 
   final count = blankCountFor(settings, words.length, rng);

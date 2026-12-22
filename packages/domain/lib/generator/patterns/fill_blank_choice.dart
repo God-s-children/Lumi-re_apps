@@ -19,6 +19,7 @@ class DistractorCandidate {
     required this.ordinal,
     required this.form,
     required this.category,
+    this.leftWord = '',
   });
 
   final String verseId;
@@ -28,6 +29,9 @@ class DistractorCandidate {
   final int ordinal;
   final String form;
   final MaskableCategory category;
+
+  /// Mot à gauche de cette occurrence, voir [leftWordBefore] (#229).
+  final String leftWord;
 
   String get normalized => normaliser(form);
 }
@@ -43,13 +47,14 @@ Question? generateFillBlankChoice({
   required String corpusVersion,
   required List<DistractorCandidate> bookCandidates,
   List<String> contextVerseIds = const [],
+  List<String> contextTexts = const [],
   List<Pericope> pericopes = const [],
 }) {
   if (!annotation.eligible || annotation.maskableWords.isEmpty) return null;
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
 
-  final words = usableMaskableWords(verse, annotation);
+  final words = knowledgeWords(verse, annotation, contextTexts: contextTexts);
   if (words.isEmpty) return null;
 
   final blankCount = blankCountFor(settings, words.length, rng);
@@ -134,6 +139,7 @@ _ChoiceSet? _buildChoices({
       bookCandidates: bookCandidates,
       pericopes: pericopes,
       forbidden: forbidden,
+      need: need,
     );
     if (pool.isEmpty) return null;
     final shuffled = rng.shuffle(pool);
@@ -151,6 +157,7 @@ _ChoiceSet? _buildChoices({
     ];
     // Au moins un trou différent de la bonne réponse.
     if (_sameParts(parts, correctParts)) continue;
+    if (_repeatsWord(parts, correctParts)) continue;
     final key = normaliser(parts.join(' … '));
     if (seen.contains(key)) continue;
     // Homonyme d'affichage (GEN-06) : déjà évité via forbidden / pool.
@@ -159,7 +166,14 @@ _ChoiceSet? _buildChoices({
   }
   if (wrong.length < need) {
     // Relâchement : compléter avec d'autres formes du pool élargi.
-    final loose = _loosePool(bookCandidates, blanks.first.category, forbidden);
+    final loose = _loosePool(
+      bookCandidates,
+      blanks.first.category,
+      forbidden,
+      left: leftWordBefore(verse.text, blanks.first.start),
+      correct: correctParts.first,
+      need: need,
+    );
     if (loose.isEmpty) return null;
     while (wrong.length < need) {
       final parts = [
@@ -167,6 +181,7 @@ _ChoiceSet? _buildChoices({
           loose[rng.nextInt(loose.length)],
       ];
       if (_sameParts(parts, correctParts)) continue;
+      if (_repeatsWord(parts, correctParts) && guard++ < 400) continue;
       final key = normaliser(parts.join(' … '));
       if (seen.contains(key)) {
         if (guard++ > 400) return null;
@@ -187,6 +202,16 @@ _ChoiceSet? _buildChoices({
   return _ChoiceSet(shuffled, correctIndex);
 }
 
+/// Un leurre à plusieurs trous ne répète pas un mot (#229), sauf si la
+/// bonne réponse le fait aussi.
+bool _repeatsWord(List<String> parts, List<String> correct) {
+  if (parts.length < 2) return false;
+  final distinct = {for (final p in parts) normaliser(p)};
+  final distinctCorrect = {for (final p in correct) normaliser(p)};
+  return distinct.length < parts.length &&
+      distinctCorrect.length == correct.length;
+}
+
 bool _sameParts(List<String> a, List<String> b) {
   if (a.length != b.length) return false;
   for (var i = 0; i < a.length; i++) {
@@ -203,17 +228,25 @@ List<String> _distractorsFor({
   required List<DistractorCandidate> bookCandidates,
   required List<Pericope> pericopes,
   required Set<String> forbidden,
+  int need = 1,
 }) {
   final category = blank.category;
   final verseOrd = _ordinalOf(verse.id, bookCandidates) ?? 0;
+  final left = leftWordBefore(verse.text, blank.start);
   final levels = [
     proximity,
     // Relâchement progressif si le livre est trop petit (section 4.3).
     ...DistractorProximity.values.where((p) => p.index < proximity.index),
   ];
 
+  // #229 : à chaque niveau de proximité, on préfère les leurres vus après
+  // le même mot à gauche, puis ceux qui s'accordent avec lui (élision,
+  // pluriel). Faute de mieux seulement, n'importe quel leurre du niveau.
+  List<String>? loose;
   for (final level in levels) {
     final out = <String>[];
+    final sameLeft = <String>[];
+    final compatible = <String>[];
     final seen = <String>{};
     for (final c in bookCandidates) {
       if (c.category != category) continue;
@@ -221,6 +254,7 @@ List<String> _distractorsFor({
       if (forbidden.contains(c.form) || forbidden.contains(c.normalized)) {
         continue;
       }
+      if (estFormeExclue(c.form)) continue;
       if (!_matchesProximity(
         level: level,
         candidate: c,
@@ -234,27 +268,41 @@ List<String> _distractorsFor({
       final key = normaliser(c.form);
       if (!seen.add(key)) continue;
       out.add(c.form);
+      if (compatibleAvecGauche(left, c.form, correct)) {
+        compatible.add(c.form);
+        if (left.isNotEmpty && c.leftWord == left) sameLeft.add(c.form);
+      }
     }
-    if (out.isNotEmpty) return out;
+    if (sameLeft.length >= need) return sameLeft;
+    if (compatible.length >= need) return compatible;
+    if (out.isNotEmpty) loose ??= out;
   }
-  return const [];
+  return loose ?? const [];
 }
 
 List<String> _loosePool(
   List<DistractorCandidate> bookCandidates,
   MaskableCategory category,
-  Set<String> forbidden,
-) {
+  Set<String> forbidden, {
+  required String left,
+  required String correct,
+  required int need,
+}) {
   final seen = <String>{};
   final out = <String>[];
+  final compatible = <String>[];
   for (final c in bookCandidates) {
     if (c.category != category) continue;
     if (forbidden.contains(c.form) || forbidden.contains(c.normalized)) {
       continue;
     }
-    if (seen.add(normaliser(c.form))) out.add(c.form);
+    if (estFormeExclue(c.form)) continue;
+    if (seen.add(normaliser(c.form))) {
+      out.add(c.form);
+      if (compatibleAvecGauche(left, c.form, correct)) compatible.add(c.form);
+    }
   }
-  return out;
+  return compatible.length >= need ? compatible : out;
 }
 
 bool _matchesProximity({

@@ -644,6 +644,13 @@ List<String> _contextIds({
   return out;
 }
 
+/// Textes des versets de contexte affichés, pour ne pas masquer un mot
+/// qu'ils montrent (#229).
+List<String> _contextTexts(List<String> ids, _GenCtx ctx) => [
+  for (final id in ids)
+    if (ctx.verseById[id] != null) ctx.verseById[id]!.text,
+];
+
 Question? _generateOne({
   required PatternId pattern,
   required Verse verse,
@@ -666,6 +673,7 @@ Question? _generateOne({
         corpusVersion: corpusVersion,
         bookCandidates: ctx.bookCandidates,
         contextVerseIds: contextVerseIds,
+        contextTexts: _contextTexts(contextVerseIds, ctx),
         pericopes: ctx.pericopes,
       );
     case PatternId.fillBlankTyped:
@@ -676,6 +684,7 @@ Question? _generateOne({
         seed: seed,
         corpusVersion: corpusVersion,
         contextVerseIds: contextVerseIds,
+        contextTexts: _contextTexts(contextVerseIds, ctx),
       );
     case PatternId.chapter:
       return generateChapter(

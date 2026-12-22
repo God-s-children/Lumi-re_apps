@@ -3,6 +3,7 @@ library;
 
 import '../../model/corpus.dart';
 import '../../model/question.dart';
+import '../../text/normaliser.dart';
 import '../grid.dart';
 import '../prng.dart';
 
@@ -11,6 +12,196 @@ List<MaskableWord> usableMaskableWords(Verse verse, VerseAnnotation ann) => [
   for (final w in ann.maskableWords)
     if (formOf(verse, w).trim().isNotEmpty) w,
 ];
+
+/// Mots qu'on devine sans connaître le verset (#229) : interjections,
+/// auxiliaires, verbes et adverbes très fréquents. Formes normalisées.
+///
+/// Un trou sur « Dieu a ____ croître » se résout par la grammaire seule ;
+/// on ne masque donc jamais ces mots, et on ne les propose pas non plus
+/// comme leurres.
+const Set<String> motsBanals = {
+  // Interjections et présentatifs.
+  'o', 'ah', 'oh', 'he', 'helas', 'voici', 'voila',
+  // être, avoir.
+  'est', 'sont', 'etait', 'etaient', 'fut', 'furent', 'sera', 'seront',
+  'serait', 'soit', 'soient', 'etre', 'ete', 'ai', 'as', 'a', 'avons',
+  'avez', 'ont', 'avait', 'avaient', 'eut', 'eurent', 'aura', 'auront',
+  'aurait', 'avoir', 'eu',
+  // faire, dire, aller, venir, voir, donner, prendre, mettre, parler.
+  'fait', 'fais', 'faites', 'font', 'faire', 'fit', 'firent', 'fera',
+  'feront', 'ferai', 'faisait', 'faisaient', 'dit', 'dis', 'disait',
+  'disaient', 'dirent', 'dire', 'dira', 'disant', 'dites', 'va', 'vont',
+  'alla', 'allerent', 'aller', 'allez', 'allons', 'ira', 'iront', 'vint',
+  'vinrent', 'viens', 'vient', 'venez', 'venu', 'venus', 'venir', 'viendra',
+  'vit', 'virent', 'voir', 'voit', 'voyez', 'voyant', 'vu', 'donna', 'donne',
+  'donnez', 'donner', 'donnera', 'donnerai', 'prit', 'prirent', 'prendre',
+  'prenez', 'pris', 'mit', 'mirent', 'mettre', 'mis', 'repondit',
+  'repondirent', 'parla', 'parlerent', 'parle',
+  // Adverbes et quantifieurs.
+  'ainsi', 'alors', 'aussi', 'encore', 'tous', 'tout', 'toute', 'toutes',
+  'rien', 'bien', 'tres', 'plus', 'moins', 'pourquoi', 'maintenant',
+  'comment',
+};
+
+/// Vrai si la forme ne doit jamais être un trou ni un leurre (#229) :
+/// mot banal, ou forme tronquée par une élision (`Quoiqu`, `aujourd`).
+bool estFormeExclue(String form) {
+  final n = normaliser(form);
+  return n.isEmpty ||
+      motsBanals.contains(n) ||
+      n.endsWith('qu') ||
+      n == 'aujourd';
+}
+
+/// Vrai si le mot est suivi d'une apostrophe dans le texte (`jusqu’`).
+bool estElide(String text, MaskableWord w) {
+  final next = w.end + 1;
+  if (next >= text.length) return false;
+  return text[next] == '\u2019' || text[next] == "'";
+}
+
+/// Mots « de savoir » (#229) : masquables, non banals, non élidés, et
+/// absents du reste du verset et des versets de contexte affichés.
+///
+/// Un mot visible ailleurs à l'écran donne la réponse : on ne le masque
+/// pas. Le pluriel et le singulier comptent comme la même forme.
+List<MaskableWord> knowledgeWords(
+  Verse verse,
+  VerseAnnotation ann, {
+  List<String> contextTexts = const [],
+}) {
+  final verseNorm = ' ${normaliser(verse.text)} ';
+  final contextNorm = ' ${contextTexts.map(normaliser).join(' ')} ';
+  return [
+    for (final w in usableMaskableWords(verse, ann))
+      if (!estFormeExclue(formOf(verse, w)) &&
+          !estElide(verse.text, w) &&
+          !_visibleAilleurs(
+            normaliser(formOf(verse, w)),
+            verseNorm,
+            contextNorm,
+          ))
+        w,
+  ];
+}
+
+bool _visibleAilleurs(String n, String verseNorm, String contextNorm) {
+  for (final v in _variantes(n)) {
+    if (_occurrences(verseNorm, ' $v ') > (v == n ? 1 : 0)) return true;
+    if (contextNorm.contains(' $v ')) return true;
+  }
+  return false;
+}
+
+List<String> _variantes(String n) => [
+  n,
+  '${n}s',
+  if (n.length > 3 && (n.endsWith('s') || n.endsWith('x')))
+    n.substring(0, n.length - 1),
+];
+
+int _occurrences(String hay, String needle) {
+  var count = 0;
+  var i = hay.indexOf(needle);
+  while (i >= 0) {
+    count++;
+    i = hay.indexOf(needle, i + 1);
+  }
+  return count;
+}
+
+/// Mot à gauche d'une position, normalisé ; suivi de `'` s'il est élidé
+/// (`l’` donne `l'`, `de ` donne `de`). Vide en début de verset.
+String leftWordBefore(String text, int start) {
+  var i = start - 1;
+  var elided = false;
+  if (i >= 0 && (text[i] == '\u2019' || text[i] == "'")) {
+    elided = true;
+    i--;
+  } else {
+    while (i >= 0 && text[i] == ' ') {
+      i--;
+    }
+  }
+  final end = i + 1;
+  while (i >= 0 && _lettre.hasMatch(text[i])) {
+    i--;
+  }
+  final word = normaliser(text.substring(i + 1, end));
+  if (word.isEmpty) return '';
+  return elided ? "$word'" : word;
+}
+
+final RegExp _lettre = RegExp(r'\p{L}', unicode: true);
+
+const Set<String> _elidables = {
+  'le',
+  'la',
+  'de',
+  'que',
+  'je',
+  'me',
+  'te',
+  'se',
+  'ne',
+  'ce',
+};
+
+const Set<String> _determinants = {
+  'les',
+  'des',
+  'ces',
+  'mes',
+  'tes',
+  'ses',
+  'nos',
+  'vos',
+  'leurs',
+  'aux',
+  'plusieurs',
+  'quelques',
+  'le',
+  'la',
+  "l'",
+  'un',
+  'une',
+  'du',
+  'au',
+  'ce',
+  'cet',
+  'cette',
+  'mon',
+  'ton',
+  'son',
+  'ma',
+  'ta',
+  'sa',
+  'notre',
+  'votre',
+  'leur',
+};
+
+/// Vrai si [candidate] peut suivre [left] aussi bien que [correct] (#229) :
+/// élision (`l’` + voyelle ou h, `le` + consonne) et, après un
+/// déterminant, même marque du pluriel que la bonne réponse.
+bool compatibleAvecGauche(String left, String candidate, String correct) {
+  final c = normaliser(candidate);
+  if (c.isEmpty) return false;
+  final voyelle = 'aeiouy'.contains(c[0]);
+  if (left.endsWith("'")) {
+    if (!voyelle && c[0] != 'h') return false;
+  } else if (_elidables.contains(left) && voyelle) {
+    return false;
+  }
+  if (_determinants.contains(left) &&
+      _pluriel(c) != _pluriel(normaliser(correct))) {
+    return false;
+  }
+  return true;
+}
+
+bool _pluriel(String n) =>
+    n.endsWith('s') || n.endsWith('x') || n.endsWith('z');
 
 int blankCountFor(GridRowSettings settings, int available, Prng rng) {
   final max = settings.maxBlanks < available ? settings.maxBlanks : available;
