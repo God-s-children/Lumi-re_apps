@@ -124,11 +124,15 @@ void main() {
   for (final (taille, echelle) in [
     (const Size(360, 640), 1.0),
     (const Size(360, 640), 1.6),
+    // Le plafond de « Très grande » (LUM-102).
+    (const Size(320, 568), 2.0),
+    (const Size(360, 640), 2.0),
     (const Size(390, 844), 1.6),
     (const Size(1440, 900), 1.6),
     // Un téléphone couché.
     (const Size(844, 390), 1.0),
     (const Size(844, 390), 1.6),
+    (const Size(844, 390), 2.0),
   ]) {
     for (final theme in [ThemeMode.light, ThemeMode.dark]) {
       testWidgets(

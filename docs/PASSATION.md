@@ -8,7 +8,7 @@
 - Paramètres : taille du texte (s'ajoute au réglage de l'appareil, jusqu'au double), recommencer un livre après deux confirmations (PROG-12), « Signaler un problème ».
 - Repris de `sauvegarde-local-13-decembre`, adapté aux préférences et au style de `main`.
 
-**À savoir** : la version affichée (`versionApplication`) est écrite dans le code ; un test échoue si elle diffère de `pubspec.yaml`.
+**À savoir** : la version affichée (`versionApplication`) est écrite dans le code ; un test échoue si elle diffère de `pubspec.yaml`. Une installation déjà en place verra l'introduction une fois, après la mise à jour. La CI rouge de cette PR venait du formatage de `scene_accueil.dart`, arrivé avec #230 et corrigé par #233.
 
 **Vérifié** : suite de l'application et analyse ; Chrome et émulateur Android ; scénario J1.
 
