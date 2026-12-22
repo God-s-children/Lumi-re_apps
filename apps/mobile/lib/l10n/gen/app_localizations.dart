@@ -903,6 +903,150 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Verset {n}'**
   String bibleVerset(int n);
+
+  /// No description provided for @aProposConfidentialite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Politique de confidentialité'**
+  String get aProposConfidentialite;
+
+  /// No description provided for @aProposConfidentialiteTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  String get aProposConfidentialiteTexte;
+
+  /// No description provided for @compteAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler'**
+  String get compteAnnuler;
+
+  /// No description provided for @compteAutre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.'**
+  String get compteAutre;
+
+  /// No description provided for @compteConnexion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se connecter avec Google'**
+  String get compteConnexion;
+
+  /// No description provided for @compteContinuer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer'**
+  String get compteContinuer;
+
+  /// No description provided for @compteDeconnexion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se déconnecter'**
+  String get compteDeconnexion;
+
+  /// No description provided for @compteEchecExport.
+  ///
+  /// In fr, this message translates to:
+  /// **'L\'export n\'a pas pu être fait. Vérifiez votre connexion, puis réessayez.'**
+  String get compteEchecExport;
+
+  /// No description provided for @compteEchecSuppression.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le compte n\'a pas été supprimé. Vérifiez votre connexion, puis réessayez.'**
+  String get compteEchecSuppression;
+
+  /// No description provided for @compteEffacer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Effacer les données de cet appareil puis se connecter'**
+  String get compteEffacer;
+
+  /// No description provided for @compteExplication.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L\'application reste utilisable sans compte.'**
+  String get compteExplication;
+
+  /// No description provided for @compteExporter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Exporter mes données'**
+  String get compteExporter;
+
+  /// No description provided for @compteFusion.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n} réponses de cet appareil ont été ajoutées à votre compte.'**
+  String compteFusion(int n);
+
+  /// No description provided for @compteGarder.
+  ///
+  /// In fr, this message translates to:
+  /// **'Garder la progression'**
+  String get compteGarder;
+
+  /// No description provided for @compteGarderQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Garder la progression sur cet appareil ?'**
+  String get compteGarderQuestion;
+
+  /// No description provided for @compteIndicateurNonConnecte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Non connecté'**
+  String get compteIndicateurNonConnecte;
+
+  /// No description provided for @compteNonConfigure.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le projet Google Cloud n\'est pas encore créé. Vous pouvez continuer sans compte.'**
+  String get compteNonConfigure;
+
+  /// No description provided for @compteOublier.
+  ///
+  /// In fr, this message translates to:
+  /// **'Oublier la progression de cet appareil'**
+  String get compteOublier;
+
+  /// No description provided for @compteSupprimer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer mon compte'**
+  String get compteSupprimer;
+
+  /// No description provided for @compteSupprimer1.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.'**
+  String get compteSupprimer1;
+
+  /// No description provided for @compteSupprimer2.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmez une seconde fois la suppression du compte.'**
+  String get compteSupprimer2;
+
+  /// No description provided for @compteTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compte'**
+  String get compteTitre;
+
+  /// No description provided for @supprimerCompteTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n\'avez plus l\'application, écrivez à l\'adresse de contact du domaine dès qu\'il est en place. Aucun domaine n\'est acheté pour l\'instant.'**
+  String get supprimerCompteTexte;
+
+  /// No description provided for @supprimerCompteTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer un compte'**
+  String get supprimerCompteTitre;
 }
 
 class _AppLocalizationsDelegate

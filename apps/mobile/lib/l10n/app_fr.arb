@@ -333,5 +333,36 @@
   "bibleVerset": "Verset {n}",
   "@bibleVerset": {
     "placeholders": { "n": { "type": "int", "example": "1" } }
-  }
+  },
+  "aProposConfidentialite": "Politique de confidentialité",
+  "aProposConfidentialiteTexte": "Lumière s'utilise sans compte : la progression reste sur l'appareil. Si vous choisissez une connexion Google, le serveur enregistre l'adresse électronique, l'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l'Union européenne. Conservation jusqu'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l'écran Compte. Les rapports de plantage, s'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.",
+  "compteAnnuler": "Annuler",
+  "compteAutre": "Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.",
+  "compteConnexion": "Se connecter avec Google",
+  "compteContinuer": "Continuer",
+  "compteDeconnexion": "Se déconnecter",
+  "compteEchecExport": "L'export n'a pas pu être fait. Vérifiez votre connexion, puis réessayez.",
+  "compteEchecSuppression": "Le compte n'a pas été supprimé. Vérifiez votre connexion, puis réessayez.",
+  "compteEffacer": "Effacer les données de cet appareil puis se connecter",
+  "compteExplication": "Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L'application reste utilisable sans compte.",
+  "compteExporter": "Exporter mes données",
+  "compteFusion": "{n} réponses de cet appareil ont été ajoutées à votre compte.",
+  "@compteFusion": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "compteGarder": "Garder la progression",
+  "compteGarderQuestion": "Garder la progression sur cet appareil ?",
+  "compteIndicateurNonConnecte": "Non connecté",
+  "compteNonConfigure": "Le projet Google Cloud n'est pas encore créé. Vous pouvez continuer sans compte.",
+  "compteOublier": "Oublier la progression de cet appareil",
+  "compteSupprimer": "Supprimer mon compte",
+  "compteSupprimer1": "Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.",
+  "compteSupprimer2": "Confirmez une seconde fois la suppression du compte.",
+  "compteTitre": "Compte",
+  "supprimerCompteTexte": "Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n'avez plus l'application, écrivez à l'adresse de contact du domaine dès qu'il est en place. Aucun domaine n'est acheté pour l'instant.",
+  "supprimerCompteTitre": "Supprimer un compte"
 }
