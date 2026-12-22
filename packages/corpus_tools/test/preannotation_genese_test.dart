@@ -84,6 +84,17 @@ void main() {
     expect(mention('Gen.12.5', 'Canaan').entite, 'LIEU:canaan');
   });
 
+  test('l’apostrophe reste un tiret dans l’identifiant', () {
+    expect(mention('Gen.11.26', 'Nachor').entite, 'PERS:nachor-frere-d-abram');
+    expect(mention('Gen.36.2', 'Ada').entite, 'PERS:ada-femme-d-esau');
+    expect(mention('Gen.26.34', 'Basmath').entite, 'PERS:basmath-fille-d-elon');
+    expect(mention('Gen.36.3', 'Basmath').entite, 'PERS:basmath-fille-d-ismael');
+    expect(mention('Gen.25.15', 'Hadad').entite, 'PERS:hadad-fils-d-ismael');
+    expect(mention('Gen.36.35', 'Hadad').entite, 'PERS:hadad-roi-d-edom');
+    expect(mention('Gen.36.33', 'Jobab').entite, 'PERS:jobab-roi-d-edom');
+    expect(mention('Gen.10.23', 'Uts').entite, 'PERS:uts-fils-d-aram');
+  });
+
   test('Dan, Cusch et Béla ne gardent pas une seule entité', () {
     expect(mention('Gen.14.14', 'Dan').entite, 'LIEU:dan');
     expect(mention('Gen.30.6', 'Dan').entite, 'PERS:dan');
