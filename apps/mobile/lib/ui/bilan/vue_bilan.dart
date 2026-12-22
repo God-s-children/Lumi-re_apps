@@ -68,6 +68,7 @@ class VueBilan extends StatelessWidget {
           Semantics(
             container: true,
             header: true,
+            liveRegion: true,
             label: statut,
             child: ExcludeSemantics(
               child: Row(

@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/livre.dart';
 import '../catalogue/vue_catalogue.dart';
+import '../widgets/titre_barre.dart';
 
 /// Catalogue des livres (route `/livres`, LUM-095) : les 66 livres par
 /// catégorie, avec leur progression. Les pourcentages suivent le journal :
@@ -17,7 +18,7 @@ class EcranLivres extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final catalogue = ref.watch(catalogueProvider);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.livresTitre)),
+      appBar: barreTitre(context, l10n.livresTitre),
       body: switch (catalogue) {
         AsyncData(:final value) => VueCatalogue(
           sections: value,

@@ -1,5 +1,23 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-101, accessibilité
+
+**Fait (branche `lum-101-accessibilite`, partie de `lum-102-introduction-a-propos`)**
+- `test/ui/accessibilite_test.dart` passe chaque écran et les 7 patrons de question, jour et nuit : cibles de 48 dp, libellés, contraste AA ; puis à 200 %, rien ne déborde ni n'est coupé (avec les vraies polices).
+- Lecteur d'écran : la réponse choisie s'annonce, le trou se dit « Mot manquant », « 3/7 » se dit « Question 3 sur 7 », chaque flèche de la remise en ordre nomme son élément et la nouvelle place s'annonce.
+- Ordre de lecture corrigé dans les cartes : le verdict avant la réponse attendue, le nom du niveau avant son détail.
+- Après « Valider », le curseur de TalkBack va au verdict ; à la question suivante, à la position dans la série. Avant, il repartait en haut de l'écran.
+- À 200 % : les étiquettes du catalogue passent sous le nom du livre, les titres passent sur deux lignes (`barreTitre` ; ils ne se resserrent que si cela ne suffit pas), « Abandonner » devient une croix.
+- « 1 versets vus » corrigé en « 1 verset vu ».
+
+- Après relecture : le verdict et la position ne sont plus une zone annoncée (`liveRegion`) que sur le Web. Sur Android, le curseur y est placé, et ils auraient pu être dits deux fois.
+
+**Vérifié** : suite de l'application et analyse ; J1 sur l'émulateur ; système Android à 200 % ; avec TalkBack et ses gestes, sur l'émulateur : parcours d'une question, choix, validation, verdict, question suivante. Le journal de TalkBack montre que « Juste ! » et « Question 2 sur 10 » sont dits une seule fois.
+
+**Reste** : écouter TalkBack sur un vrai téléphone, sur une série entière ; un lecteur d'écran sur le Web (NVDA ou VoiceOver). Le placement du curseur (`FocusSemanticEvent`) n'existe que sur Android et iOS.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-102, introduction, paramètres et « À propos »
 
 **Fait (branche `lum-102-introduction-a-propos`, depuis `main` après #230 et #231)**

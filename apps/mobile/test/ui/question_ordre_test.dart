@@ -11,11 +11,13 @@ void main() {
   final q = questionDu(PatternId.order);
   final cle = q.answerKey as OrderingAnswerKey;
 
+  Finder fleche(IconData icone) => find.widgetWithIcon(IconButton, icone);
+
   /// Les libellés dans l'ordre affiché à l'écran.
   List<String> affiches(WidgetTester tester) {
     final titres = tester
         .widgetList<ListTile>(find.byType(ListTile))
-        .map((t) => (t.title! as Text).data!)
+        .map((t) => ((t.title! as Semantics).child! as Text).data!)
         .toList();
     return titres;
   }
@@ -30,7 +32,7 @@ void main() {
       final libelle = cle.items[cle.correctOrder[cible]];
       var position = affiches(tester).indexOf(libelle);
       while (position > cible) {
-        await tester.tap(find.byTooltip('Monter').at(position));
+        await tester.tap(fleche(Icons.arrow_upward).at(position));
         await tester.pumpAndSettle();
         position--;
       }
@@ -42,11 +44,9 @@ void main() {
 
   testWidgets('les boutons des extrémités sont inactifs', (tester) async {
     await afficher(tester, q);
-    IconButton bouton(Finder f) => tester.widget<IconButton>(
-      find.ancestor(of: f, matching: find.byType(IconButton)),
-    );
-    expect(bouton(find.byTooltip('Monter').first).onPressed, isNull);
-    expect(bouton(find.byTooltip('Descendre').last).onPressed, isNull);
+    IconButton bouton(Finder f) => tester.widget<IconButton>(f);
+    expect(bouton(fleche(Icons.arrow_upward).first).onPressed, isNull);
+    expect(bouton(fleche(Icons.arrow_downward).last).onPressed, isNull);
   });
 
   testWidgets('clavier : Entrée sur « Descendre » du premier élément', (

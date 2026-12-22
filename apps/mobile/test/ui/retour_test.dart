@@ -42,7 +42,7 @@ void main() {
       expect(find.text('Ce n\'est pas la bonne réponse.'), findsOneWidget);
     });
 
-    testWidgets('annoncé aux lecteurs d\'écran, dès qu\'il apparaît', (
+    testWidgets('un titre pour le lecteur d\'écran, lu une seule fois', (
       tester,
     ) async {
       final semantics = tester.ensureSemantics();
@@ -50,7 +50,9 @@ void main() {
       final noeud = tester.getSemantics(
         find.bySemanticsLabel('Ce n\'est pas la bonne réponse.'),
       );
-      expect(noeud.flagsCollection.isLiveRegion, isTrue);
+      // Le curseur y est placé (lecteur_ecran_test.dart) : l'annoncer en
+      // plus le ferait lire deux fois. Seul le Web l'annonce.
+      expect(noeud.flagsCollection.isLiveRegion, isFalse);
       expect(noeud.flagsCollection.isHeader, isTrue);
       semantics.dispose();
     });
