@@ -214,14 +214,31 @@ class ApiLumiere {
       return _erreur(413, 'lot', '500 événements au plus.');
     }
     final valides = <Map<String, Object?>>[];
+    final idsRefuses = <String>[];
+    String? premierProbleme;
     for (final element in brut) {
       if (element is! Map) {
-        return _erreur(400, 'evenement', 'Événement illisible.');
+        premierProbleme ??= 'Événement illisible.';
+        continue;
       }
       final map = Map<String, Object?>.from(element);
       final probleme = _validerEvenement(map);
-      if (probleme != null) return _erreur(400, 'evenement', probleme);
+      if (probleme != null) {
+        premierProbleme ??= probleme;
+        final id = map['event_id'];
+        if (id is String && _uuid(id) && !idsRefuses.contains(id)) {
+          idsRefuses.add(id);
+        }
+        continue;
+      }
       valides.add(map);
+    }
+    if (premierProbleme != null) {
+      return _json(400, {
+        'erreur': 'evenement',
+        'message': premierProbleme,
+        'idsRefuses': idsRefuses,
+      });
     }
     final resultat = await magasin.insererEvenements(
       userId: jeton.userId,
