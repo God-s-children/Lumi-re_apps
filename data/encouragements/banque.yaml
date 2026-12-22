@@ -21,18 +21,159 @@
 # `corpus_tools build` échoue s'il a un problème et n'intègre que les
 # messages actifs.
 #
-# Les messages ci-dessous sont les exemples de la section 4.6 des tickets :
-# des brouillons inactifs, en attente de la rédaction (LUM-084) et de la
-# relecture (LUM-085).
+# LUM-084 : brouillons rédigés, encore inactifs. La relecture (LUM-085)
+# renseigne reviewed_by et reviewed_on, puis active. Une réponse n'est
+# que juste ou fausse (D24) : il n'y a pas de déclencheur pour une
+# réponse partielle.
 
 - id: question_correct_01
   trigger: question_correct
   text: "Juste ! Vous connaissez bien ce passage."
   active: false
 
+- id: question_correct_02
+  trigger: question_correct
+  text: "Bonne réponse. Le verset est bien en place."
+  active: false
+
+- id: question_correct_03
+  trigger: question_correct
+  text: "C'est exact. Vous pouvez passer à la suite."
+  active: false
+
+- id: question_correct_04
+  trigger: question_correct
+  text: "Oui, c'est bien cela. Continuez ainsi."
+  active: false
+
+- id: question_correct_05
+  trigger: question_correct
+  text: "Réponse juste. Ce passage vous est familier."
+  active: false
+
+- id: question_correct_06
+  trigger: question_correct
+  text: "Exact. La lecture de ce verset a porté."
+  active: false
+
+- id: question_correct_07
+  trigger: question_correct
+  text: "C'est la bonne réponse. Gardez ce rythme."
+  active: false
+
+- id: question_correct_08
+  trigger: question_correct
+  text: "Juste. Vous avez retrouvé le texte."
+  active: false
+
+- id: question_correct_09
+  trigger: question_correct
+  text: "Bien répondu. Cette réponse correspond au texte."
+  active: false
+
+- id: question_correct_10
+  trigger: question_correct
+  text: "Oui. Cette réponse correspond au texte."
+  active: false
+
+- id: question_correct_11
+  trigger: question_correct
+  text: "C'est juste. Vous avancez dans la série."
+  active: false
+
+- id: question_correct_12
+  trigger: question_correct
+  text: "Réponse exacte. Vous pouvez continuer."
+  active: false
+
+- id: question_correct_13
+  trigger: question_correct
+  text: "Oui, le texte dit bien cela."
+  active: false
+
+- id: question_correct_14
+  trigger: question_correct
+  text: "Juste. Ce verset est maintenant vu."
+  active: false
+
+- id: question_correct_15
+  trigger: question_correct
+  text: "Bonne réponse. Ce passage est maintenant vu."
+  active: false
+
 - id: question_incorrect_01
   trigger: question_incorrect
-  text: "Ce n'est pas grave : ce verset reviendra dans vos révisions."
+  text: "Ce verset reviendra dans vos révisions."
+  active: false
+
+- id: question_incorrect_02
+  trigger: question_incorrect
+  text: "Pas cette fois. Le verset reviendra en révision."
+  active: false
+
+- id: question_incorrect_03
+  trigger: question_incorrect
+  text: "La réponse attendue est ci-dessus. Relisez-la."
+  active: false
+
+- id: question_incorrect_04
+  trigger: question_incorrect
+  text: "Ce n'est pas la bonne réponse. Le verset reviendra."
+  active: false
+
+- id: question_incorrect_05
+  trigger: question_incorrect
+  text: "Relisez le verset ci-dessus."
+  active: false
+
+- id: question_incorrect_06
+  trigger: question_incorrect
+  text: "Cette réponse ne correspond pas au texte."
+  active: false
+
+- id: question_incorrect_07
+  trigger: question_incorrect
+  text: "Le verset est affiché ci-dessus. Lisez-le."
+  active: false
+
+- id: question_incorrect_08
+  trigger: question_incorrect
+  text: "Pas encore. Ce verset reviendra en révision."
+  active: false
+
+- id: question_incorrect_09
+  trigger: question_incorrect
+  text: "La correction est sous vos yeux. Continuez ensuite."
+  active: false
+
+- id: question_incorrect_10
+  trigger: question_incorrect
+  text: "Réponse différente du texte. Le verset reviendra."
+  active: false
+
+- id: question_incorrect_11
+  trigger: question_incorrect
+  text: "Ce passage reviendra. Lisez le verset ci-dessus."
+  active: false
+
+- id: question_incorrect_12
+  trigger: question_incorrect
+  text: "La bonne réponse est indiquée ci-dessus."
+  active: false
+
+- id: question_incorrect_13
+  trigger: question_incorrect
+  text: "Pas cette fois. Vous pourrez revoir ce verset."
+  active: false
+
+- id: question_incorrect_14
+  trigger: question_incorrect
+  text: "Le texte attendu est ci-dessus."
+  active: false
+
+- id: question_incorrect_15
+  trigger: question_incorrect
+  text: "Ce verset reviendra en révision."
   active: false
 
 - id: series_passed_01
@@ -40,9 +181,156 @@
   text: "Série validée avec {score}/{total}. Vous avancez bien dans {livre.formeNominale} !"
   active: false
 
+- id: series_passed_02
+  trigger: series_passed
+  text: "Série validée : {score}/{total}. La suite {livre.formeGenitive} vous attend."
+  active: false
+
+- id: series_passed_03
+  trigger: series_passed
+  text: "{score}/{total}. Vous avez validé cette série."
+  active: false
+
+- id: series_passed_04
+  trigger: series_passed
+  text: "Belle série. {score} réponses justes sur {total}."
+  active: false
+
+- id: series_passed_05
+  trigger: series_passed
+  text: "Série validée. Vous poursuivez l'étude {livre.formeGenitive}."
+  active: false
+
+- id: series_passed_06
+  trigger: series_passed
+  text: "Vous avez validé la série, avec {score}/{total}."
+  active: false
+
+- id: series_passed_07
+  trigger: series_passed
+  text: "{score}/{total} : la série est validée. Vous pouvez continuer."
+  active: false
+
+- id: series_passed_08
+  trigger: series_passed
+  text: "Série validée. Le chemin dans {livre.formeNominale} se précise."
+  active: false
+
+- id: series_passed_09
+  trigger: series_passed
+  text: "Vous avancez : série validée avec {score}/{total}."
+  active: false
+
+- id: series_passed_10
+  trigger: series_passed
+  text: "Série validée. Les versets manqués, s'il y en a, reviendront en révision."
+  active: false
+
+- id: series_passed_11
+  trigger: series_passed
+  conditions: { score_min: 0.9, score_max: 0.99 }
+  text: "Série presque sans faute : {score}/{total}. Vous tenez le texte."
+  active: false
+
+- id: series_passed_12
+  trigger: series_passed
+  text: "La série est validée. Vous avez donné {score} réponses justes sur {total}."
+  active: false
+
+- id: series_passed_13
+  trigger: series_passed
+  text: "Série validée dans {livre.formeNominale}."
+  active: false
+
+- id: series_passed_14
+  trigger: series_passed
+  text: "{score}/{total}. Cette série est derrière vous."
+  active: false
+
+- id: series_passed_15
+  trigger: series_passed
+  text: "Série validée. Vous pouvez ouvrir la suite quand vous le souhaitez."
+  active: false
+
+- id: series_passed_16
+  trigger: series_passed
+  conditions: { score_min: 1.0 }
+  text: "Série sans faute : {score}/{total}. Vous tenez le texte."
+  active: false
+
 - id: series_failed_01
   trigger: series_failed
   text: "{score}/{total} cette fois. Les versets manqués vous attendent en révision."
+  active: false
+
+- id: series_failed_02
+  trigger: series_failed
+  text: "Série non validée : {score}/{total}. Les versets manqués reviendront."
+  active: false
+
+- id: series_failed_03
+  trigger: series_failed
+  text: "{score}/{total}. La révision vous permettra de revoir ces versets."
+  active: false
+
+- id: series_failed_04
+  trigger: series_failed
+  text: "Cette série n'est pas validée. Les versets manqués restent en révision."
+  active: false
+
+- id: series_failed_05
+  trigger: series_failed
+  text: "{score}/{total} cette fois. Vous pourrez reprendre ces versets."
+  active: false
+
+- id: series_failed_06
+  trigger: series_failed
+  text: "Série non validée. La révision reprend les versets manqués."
+  active: false
+
+- id: series_failed_07
+  trigger: series_failed
+  text: "{score}/{total}. Les versets manqués vous attendent, sans urgence."
+  active: false
+
+- id: series_failed_08
+  trigger: series_failed
+  text: "Pas encore le seuil. Les versets manqués reviendront en révision."
+  active: false
+
+- id: series_failed_09
+  trigger: series_failed
+  text: "Série non validée avec {score}/{total}. Vous pouvez revoir le livre."
+  active: false
+
+- id: series_failed_10
+  trigger: series_failed
+  text: "{score}/{total}. La prochaine révision reprendra ces versets."
+  active: false
+
+- id: series_failed_11
+  trigger: series_failed
+  text: "Cette fois, la série n'est pas validée. Les versets manqués reviendront demain."
+  active: false
+
+- id: series_failed_12
+  trigger: series_failed
+  text: "{score}/{total}. Les versets manqués restent notés pour plus tard."
+  active: false
+
+- id: series_failed_13
+  trigger: series_failed
+  text: "Série non validée. Vous pourrez reprendre {livre.formeNominale} ensuite."
+  active: false
+
+- id: series_failed_14
+  trigger: series_failed
+  text: "{score}/{total} cette fois. Les versets manqués reviendront demain."
+  active: false
+
+- id: series_failed_15
+  trigger: series_failed
+  text: "La série n'atteint pas le seuil. Les versets manqués reviendront."
   active: false
 
 - id: level_unlocked_01
@@ -50,14 +338,114 @@
   text: "Le niveau {niveau} est ouvert : les questions deviennent plus précises."
   active: false
 
+- id: level_unlocked_02
+  trigger: level_unlocked
+  text: "Niveau {niveau} ouvert. Les questions portent sur d'autres versets."
+  active: false
+
+- id: level_unlocked_03
+  trigger: level_unlocked
+  text: "Le niveau {niveau} est ouvert dans {livre.formeNominale}."
+  active: false
+
+- id: level_unlocked_04
+  trigger: level_unlocked
+  text: "Vous pouvez commencer le niveau {niveau}."
+  active: false
+
+- id: level_unlocked_05
+  trigger: level_unlocked
+  text: "Niveau {niveau} ouvert. La suite du livre vous attend."
+  active: false
+
 - id: level_completed_01
   trigger: level_completed
   text: "Vous avez parcouru tous les versets de ce niveau."
   active: false
 
+- id: level_completed_02
+  trigger: level_completed
+  text: "Niveau {niveau} terminé. Tous ses versets ont été vus."
+  active: false
+
+- id: level_completed_03
+  trigger: level_completed
+  text: "Ce niveau est terminé dans {livre.formeNominale}."
+  active: false
+
+- id: level_completed_04
+  trigger: level_completed
+  text: "Vous avez vu tous les versets du niveau {niveau}."
+  active: false
+
+- id: level_completed_05
+  trigger: level_completed
+  text: "Niveau terminé. Les versets vus restent en révision si besoin."
+  active: false
+
 - id: coverage_milestone_01
   trigger: coverage_milestone
   text: "Vous avez étudié {pourcentage} % {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_10_01
+  trigger: coverage_milestone
+  conditions: { milestone: 10 }
+  text: "Vous avez étudié {pourcentage} % {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_10_02
+  trigger: coverage_milestone
+  conditions: { milestone: 10 }
+  text: "Le début {livre.formeGenitive} est fait : {pourcentage} %."
+  active: false
+
+- id: coverage_milestone_10_03
+  trigger: coverage_milestone
+  conditions: { milestone: 10 }
+  text: "Premier palier franchi {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_10_04
+  trigger: coverage_milestone
+  conditions: { milestone: 10 }
+  text: "Vous avez commencé {livre.formeNominale} : {pourcentage} %."
+  active: false
+
+- id: coverage_milestone_10_05
+  trigger: coverage_milestone
+  conditions: { milestone: 10 }
+  text: "{pourcentage} % {livre.formeGenitive}. Le livre est ouvert."
+  active: false
+
+- id: coverage_milestone_25_01
+  trigger: coverage_milestone
+  conditions: { milestone: 25 }
+  text: "Vous avez étudié {pourcentage} % {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_25_02
+  trigger: coverage_milestone
+  conditions: { milestone: 25 }
+  text: "Un quart {livre.formeGenitive} est derrière vous."
+  active: false
+
+- id: coverage_milestone_25_03
+  trigger: coverage_milestone
+  conditions: { milestone: 25 }
+  text: "Un quart du chemin {livre.formeGenitive} est franchi."
+  active: false
+
+- id: coverage_milestone_25_04
+  trigger: coverage_milestone
+  conditions: { milestone: 25 }
+  text: "{pourcentage} % {livre.formeGenitive}. Vous poursuivez la lecture."
+  active: false
+
+- id: coverage_milestone_25_05
+  trigger: coverage_milestone
+  conditions: { milestone: 25 }
+  text: "Vous avez étudié un quart {livre.formeGenitive}."
   active: false
 
 - id: coverage_milestone_50_01
@@ -66,13 +454,139 @@
   text: "La moitié {livre.formeGenitive} est derrière vous : vous avez étudié {pourcentage} % du livre."
   active: false
 
+- id: coverage_milestone_50_02
+  trigger: coverage_milestone
+  conditions: { milestone: 50 }
+  text: "Vous avez étudié la moitié {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_50_03
+  trigger: coverage_milestone
+  conditions: { milestone: 50 }
+  text: "La moitié du chemin {livre.formeGenitive} est franchie."
+  active: false
+
+- id: coverage_milestone_50_04
+  trigger: coverage_milestone
+  conditions: { milestone: 50 }
+  text: "La moitié du livre est vue : {pourcentage} % {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_50_05
+  trigger: coverage_milestone
+  conditions: { milestone: 50 }
+  text: "{pourcentage} % {livre.formeGenitive}. La suite reste ouverte."
+  active: false
+
+- id: coverage_milestone_75_01
+  trigger: coverage_milestone
+  conditions: { milestone: 75 }
+  text: "Vous avez étudié {pourcentage} % {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_75_02
+  trigger: coverage_milestone
+  conditions: { milestone: 75 }
+  text: "Les trois quarts {livre.formeGenitive} sont derrière vous."
+  active: false
+
+- id: coverage_milestone_75_03
+  trigger: coverage_milestone
+  conditions: { milestone: 75 }
+  text: "Les trois quarts du chemin {livre.formeGenitive} sont franchis."
+  active: false
+
+- id: coverage_milestone_75_04
+  trigger: coverage_milestone
+  conditions: { milestone: 75 }
+  text: "{pourcentage} % {livre.formeGenitive}. La fin du livre approche."
+  active: false
+
+- id: coverage_milestone_75_05
+  trigger: coverage_milestone
+  conditions: { milestone: 75 }
+  text: "Vous avez étudié les trois quarts {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_100_01
+  trigger: coverage_milestone
+  conditions: { milestone: 100 }
+  text: "Vous avez étudié tous les versets {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_100_02
+  trigger: coverage_milestone
+  conditions: { milestone: 100 }
+  text: "Tous les versets {livre.formeGenitive} ont été vus."
+  active: false
+
+- id: coverage_milestone_100_03
+  trigger: coverage_milestone
+  conditions: { milestone: 100 }
+  text: "Le livre est parcouru : {pourcentage} % {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_100_04
+  trigger: coverage_milestone
+  conditions: { milestone: 100 }
+  text: "Vous avez vu l'ensemble {livre.formeGenitive}."
+  active: false
+
+- id: coverage_milestone_100_05
+  trigger: coverage_milestone
+  conditions: { milestone: 100 }
+  text: "Étude terminée pour {livre.formeNominale}. Les révisions restent possibles."
+  active: false
+
 - id: review_completed_01
   trigger: review_completed
   text: "Révision terminée : chaque verset revu se grave un peu plus."
   active: false
 
+- id: review_completed_02
+  trigger: review_completed
+  text: "Révision terminée. Les versets revus reviendront plus tard."
+  active: false
+
+- id: review_completed_03
+  trigger: review_completed
+  text: "Vous avez terminé cette révision."
+  active: false
+
+- id: review_completed_04
+  trigger: review_completed
+  text: "Révision terminée dans {livre.formeNominale}."
+  active: false
+
+- id: review_completed_05
+  trigger: review_completed
+  text: "Les versets de cette révision ont été revus."
+  active: false
+
 - id: return_after_absence_01
   trigger: return_after_absence
   conditions: { revisions_min: 2 }
-  text: "Heureux de vous revoir ! {revisionsDues} versets vous attendent en révision."
+  text: "Heureux de vous revoir ! Versets à réviser : {revisionsDues}."
+  active: false
+
+- id: return_after_absence_02
+  trigger: return_after_absence
+  conditions: { revisions_min: 1 }
+  text: "Bon retour dans Lumière. La révision vous attend."
+  active: false
+
+- id: return_after_absence_03
+  trigger: return_after_absence
+  text: "Heureux de vous revoir. Vous pouvez reprendre où vous en étiez."
+  active: false
+
+- id: return_after_absence_04
+  trigger: return_after_absence
+  text: "Bon retour. Le livre vous attend, à votre rythme."
+  active: false
+
+- id: return_after_absence_05
+  trigger: return_after_absence
+  conditions: { revisions_min: 2 }
+  text: "Bon retour. Versets à réviser : {revisionsDues}."
   active: false

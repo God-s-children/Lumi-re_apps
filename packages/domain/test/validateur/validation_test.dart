@@ -162,6 +162,51 @@ void main() {
       );
       expect(r.status, AnswerStatus.incorrect);
     });
+
+    test('« Saul » refusé quand « Saül » est attendu, et inversement', () {
+      for (final s in Severity.values) {
+        expect(
+          tape(
+            question([
+              ['Saül'],
+            ], s: s),
+            ['Saul'],
+          ).status,
+          AnswerStatus.incorrect,
+          reason: s.name,
+        );
+        expect(
+          tape(
+            question([
+              ['Saul'],
+            ], s: s),
+            ['Saül'],
+          ).status,
+          AnswerStatus.incorrect,
+          reason: s.name,
+        );
+        expect(
+          tape(
+            question([
+              ['Saül'],
+            ], s: s),
+            ['Saül'],
+          ).status,
+          AnswerStatus.correct,
+          reason: s.name,
+        );
+        expect(
+          tape(
+            question([
+              ['Jérusalem'],
+            ], s: s),
+            ['Jerusalem'],
+          ).status,
+          AnswerStatus.correct,
+          reason: s.name,
+        );
+      }
+    });
   });
 
   group('fautes de frappe et formes', () {
