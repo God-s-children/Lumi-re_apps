@@ -409,6 +409,10 @@ class _VueQuestionState extends State<VueQuestion> {
         },
       ),
       OrderingAnswerKey(:final items) => ReponseOrdre(
+        // À chaque question son état : l'élément déplacé dans l'une ne doit
+        // pas s'annoncer dans la suivante, même si les éléments sont les
+        // mêmes.
+        key: ValueKey(widget.question.fingerprint),
         items: items,
         order: _ordre,
         onChanged: _repondu
