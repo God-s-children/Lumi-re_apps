@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 
 import 'service_sync.dart';
@@ -55,20 +56,38 @@ PageRecue lirePage(int statut, String corps) {
   );
 }
 
-/// Client HTTP de l'application (LUM-145). Le jeton de rafraîchissement
-/// voyage dans le corps, comme sur Android, et reste dans la session locale.
+/// Une session que le serveur vient d'ouvrir (LUM-146).
+class SessionOuverte {
+  const SessionOuverte({
+    required this.compteId,
+    required this.accessToken,
+    this.refreshToken = '',
+  });
+
+  final String compteId;
+  final String accessToken;
+
+  /// Vide sur le Web, où il est dans un cookie.
+  final String refreshToken;
+}
+
+/// Client HTTP de l'application (LUM-145). Sur Android, le jeton de
+/// rafraîchissement voyage dans le corps et reste dans la session locale. Sur
+/// le Web ([parCookie]), le navigateur le garde et le joint lui-même.
 class ClientApi implements ClientSync {
   ClientApi({
     required this.session,
     required this.enregistrer,
     http.Client? httpClient,
     this.base = apiBase,
+    this.parCookie = kIsWeb,
   }) : _http = httpClient ?? http.Client();
 
   final SessionCompte Function() session;
   final Future<void> Function(SessionCompte suivante) enregistrer;
   final http.Client _http;
   final String base;
+  final bool parCookie;
 
   Map<String, String> get _entetes => {
     'authorization': 'Bearer ${session().accessToken}',
@@ -92,6 +111,43 @@ class ClientApi implements ClientSync {
       headers: _entetes,
     );
     return lirePage(reponse.statusCode, reponse.body);
+  }
+
+  /// Ouvre une session avec le jeton d'identité de Google. Lève une erreur si
+  /// le serveur ne répond pas ou refuse.
+  Future<SessionOuverte> ouvrirSession(
+    String idToken, {
+    required String plateforme,
+  }) async {
+    final reponse = await _http.post(
+      Uri.parse('$base/v1/auth/google'),
+      headers: {'content-type': 'application/json'},
+      body: jsonEncode({'idToken': idToken, 'plateforme': plateforme}),
+    );
+    if (reponse.statusCode != 200) {
+      throw StateError('connexion ${reponse.statusCode}');
+    }
+    final json = jsonDecode(reponse.body) as Map<String, dynamic>;
+    return SessionOuverte(
+      compteId: json['userId'] as String,
+      accessToken: json['accessToken'] as String,
+      refreshToken: json['refreshToken'] as String? ?? '',
+    );
+  }
+
+  /// Révoque [refreshToken] sur le serveur. Hors ligne, tant pis : l'appareil
+  /// l'a déjà oublié.
+  Future<void> fermerSession(String refreshToken) async {
+    if (base.isEmpty || (refreshToken.isEmpty && !parCookie)) return;
+    try {
+      await _http.post(
+        Uri.parse('$base/v1/auth/deconnexion'),
+        headers: {'content-type': 'application/json'},
+        body: jsonEncode({'refreshToken': refreshToken}),
+      );
+    } on Object {
+      // Rien à faire de plus.
+    }
   }
 
   /// Toutes les données du compte, en JSON. `null` si le serveur refuse.
@@ -131,16 +187,19 @@ class ClientApi implements ClientSync {
   );
 
   Future<bool> _rafraichir() async {
+    final compte = session().compteId;
     final jeton = session().refreshToken;
-    if (base.isEmpty) return false;
-    if (jeton.isEmpty) return _finirSession();
+    if (base.isEmpty || compte == null) return false;
+    if (jeton.isEmpty && !parCookie) return _finirSession();
     final reponse = await _http.post(
       Uri.parse('$base/v1/auth/rafraichir'),
       headers: {'content-type': 'application/json'},
       body: jsonEncode({'refreshToken': jeton}),
     );
     // Déconnecté pendant la requête : ne rien remettre en place.
-    if (session().refreshToken != jeton) return false;
+    if (session().compteId != compte || session().refreshToken != jeton) {
+      return false;
+    }
     if (reponse.statusCode == 401) return _finirSession();
     if (reponse.statusCode != 200) {
       throw StateError('rafraîchissement ${reponse.statusCode}');

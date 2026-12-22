@@ -1,5 +1,26 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
+
+**Fait (branche `lum-146-connexion`, depuis `main`)**
+- `lib/sync/connexion_compte.dart` : se connecter à partir d'un jeton Google, changer de compte, se déconnecter, supprimer le compte. L'écran Compte y est branché.
+- Première connexion : tout le journal part, celui du compte arrive, et l'écran annonce le nombre de réponses ajoutées.
+- L'appareil retient à quel compte appartient sa progression, même après une déconnexion ou un redémarrage. Un autre compte est refusé : rien n'est envoyé ni reçu. On peut annuler, ou effacer l'appareil après deux confirmations.
+- « Oublier la progression » vide maintenant vraiment le journal, les séries et la place dans la Bible. Avant, l'application tente un dernier envoi et prévient s'il reste des réponses qui seraient perdues.
+- Compte supprimé : la progression reste sur l'appareil et pourra partir vers un nouveau compte.
+- Web : les requêtes joignent le cookie de rafraîchissement ; sans lui, la session aurait fini au bout de 15 minutes.
+- `lib/sync/synchroniseur.dart` : le passage de synchronisation, sorti du pilote. Un seul à la fois ; ce qui arrive après une déconnexion n'est pas écrit.
+
+**À savoir**
+- Le journal reste en ajout seul (D2) : `DataLayer.effacerProgression` vide tout l'appareil, et aucun événement ne peut être modifié ou retiré seul.
+- Un compte supprimé puis recréé avec la même adresse Google est un autre compte pour le serveur. Un second appareil, resté lié à l'ancien, sera donc refusé tant qu'il n'est pas effacé : exporter une sauvegarde avant.
+
+**Vérifié** : `test/sync/compte_parcours_test.dart` (parcours contre une API en mémoire et, dans la CI, contre la vraie API avec PostgreSQL), `test/ui/compte_branche_test.dart`, suite de l'application, analyse.
+
+**Reste** : la fenêtre de Google elle-même (`jetonGoogleProvider`), qui attend le projet Google Cloud (LUM-140), puis un essai sur Android et dans un navigateur ; le lien vers la politique de confidentialité, une fois celle-ci publiée. Le bouton dit d'ici là que la connexion n'est pas prête.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-152, partie, scores et gagnant
 
 **Fait (branche `cursor/lum-152-partie-4106`, depuis `main`)**

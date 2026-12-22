@@ -52,4 +52,10 @@ class DerniereLecture extends _$DerniereLecture {
         .read(preferencesProvider)
         ?.setString(cle, '${lieu.idLivre}/${lieu.chapitre}');
   }
+
+  /// La progression de l'appareil est effacée (LUM-146).
+  Future<void> oublier() async {
+    state = null;
+    await ref.read(preferencesProvider)?.remove(cle);
+  }
 }

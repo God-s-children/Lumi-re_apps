@@ -3,13 +3,9 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../providers/couche_donnees.dart';
-import '../providers/livre.dart';
 import '../providers/routeur.dart';
-import 'client_api.dart';
-import 'journal_a_envoyer.dart';
-import 'service_sync.dart';
 import 'session_compte.dart';
+import 'synchroniseur.dart';
 
 /// Vrai pendant qu'une question est à l'écran : la synchronisation attend
 /// (LUM-145).
@@ -48,10 +44,6 @@ class PiloteSync extends ConsumerStatefulWidget {
 class _PiloteSyncState extends ConsumerState<PiloteSync>
     with WidgetsBindingObserver {
   Timer? _periode;
-  var _enCours = false;
-
-  /// Gardé d'un passage à l'autre : il retient le délai après un échec.
-  var _etat = EtatSync();
 
   @override
   void initState() {
@@ -81,68 +73,12 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
   }
 
   Future<void> maintenant() async {
-    // Sans adresse d'API (tests, versions sans serveur), rien à faire.
-    if (_enCours || !mounted || apiBase.isEmpty) return;
-    final session = ref.read(sessionCompteProvider);
-    if (!session.connecte) return;
-    if (_surUneQuestion() && ref.read(questionEnCoursProvider)) return;
-    if (!_surUneQuestion() && ref.read(questionEnCoursProvider)) {
+    if (!mounted || !ref.read(sessionCompteProvider).connecte) return;
+    if (ref.read(questionEnCoursProvider)) {
+      if (_surUneQuestion()) return;
       ref.read(questionEnCoursProvider.notifier).definir(false);
     }
-    _enCours = true;
-    try {
-      final donnees = await ref.read(coucheDonneesProvider.future);
-      final locaux = await donnees.events.all();
-      final journal = JournalAEnvoyer(
-        locaux: locaux,
-        synchronises: {...session.synchronises},
-        refuses: {...session.refuses},
-        dernierSeqRecu: session.dernierSeq,
-      );
-      if (_etat.compteId != session.compteId) {
-        _etat = EtatSync(compteId: session.compteId);
-      }
-      final etat = _etat..indicateur = session.indicateur;
-      final client = ClientApi(
-        session: () => ref.read(sessionCompteProvider),
-        enregistrer: (suivante) =>
-            ref.read(sessionCompteProvider.notifier).remplacer(suivante),
-      );
-      final service = ServiceSync(client: client, journal: journal, etat: etat);
-      final indicateur = await service.synchroniser(
-        reseau: true,
-        questionEnCours: false,
-      );
-      if (journal.recus.isNotEmpty) {
-        await donnees.events.appendAll(journal.recus);
-        if (!mounted) return;
-        // Les écrans déjà ouverts relisent la progression reçue.
-        ref
-          ..invalidate(etatDuLivreProvider)
-          ..invalidate(revisionsProposeesProvider)
-          ..invalidate(catalogueProvider);
-      }
-      // Déconnecté, ou compte changé, pendant la synchronisation : son
-      // résultat n'appartient plus à la session.
-      if (!mounted) return;
-      if (ref.read(sessionCompteProvider).compteId != session.compteId) return;
-      await ref
-          .read(sessionCompteProvider.notifier)
-          .remplacer(
-            ref
-                .read(sessionCompteProvider)
-                .copyWith(
-                  dernierSeq: journal.seqAGarder,
-                  synchronises: journal.synchronises,
-                  refuses: journal.refuses,
-                  indicateur: indicateur,
-                ),
-          );
-    } on Object {
-      // Pas de réseau, ou base pas prête : on réessaiera au prochain passage.
-    } finally {
-      _enCours = false;
-    }
+    await ref.read(synchroniseurProvider).passer();
   }
 
   bool _surUneQuestion() {

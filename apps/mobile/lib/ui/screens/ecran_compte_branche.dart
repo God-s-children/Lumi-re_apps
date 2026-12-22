@@ -1,21 +1,17 @@
-import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../l10n/gen/app_localizations.dart';
-import '../../sync/client_api.dart';
+import '../../sync/connexion_compte.dart';
 import '../../sync/session_compte.dart';
+import '../../sync/synchroniseur.dart';
 import 'ecran_compte.dart';
 
-/// Le client Google n'est pas dans cette version : il s'ajoute au déploiement,
-/// avec `--dart-define=GOOGLE_WEB_CLIENT_ID=…`.
-const clientGoogle = String.fromEnvironment('GOOGLE_WEB_CLIENT_ID');
-
-/// Écran Compte branché sur la session locale et, s'il y a un compte, sur l'API.
+/// Écran Compte branché sur la session locale et, s'il y a un compte, sur
+/// l'API (LUM-146).
 class EcranCompteBranche extends ConsumerWidget {
   const EcranCompteBranche({super.key});
 
@@ -27,50 +23,74 @@ class EcranCompteBranche extends ConsumerWidget {
       autreCompte: session.autreCompte,
       reponsesAjoutees: session.reponsesAjoutees,
       indicateur: session.indicateur,
-      connexionConfiguree: clientGoogle.isNotEmpty,
-      onConnexion: () {},
-      onDeconnexion: (garder) async {
-        await _revoquer(session);
-        final notifier = ref.read(sessionCompteProvider.notifier);
-        await notifier.deconnecter();
-        if (!garder) {
-          await notifier.remplacer(
-            ref
-                .read(sessionCompteProvider)
-                .copyWith(synchronises: {}, refuses: {}),
-          );
-        }
-      },
+      occupe: ref.watch(connexionCompteProvider),
+      connexionConfiguree: ref.watch(jetonGoogleProvider) != null,
+      onConnexion: () => _connecter(context, ref),
+      onEffacerPuisConnecter: () => _effacerPuisConnecter(context, ref),
+      onAbandonner: () =>
+          ref.read(connexionCompteProvider.notifier).abandonner(),
+      onDeconnexion: (garder) => _deconnecter(context, ref, garder: garder),
       onExporter: () => _exporter(context, ref),
       onSupprimer: () => _supprimer(context, ref),
     );
   }
 
-  Future<void> _revoquer(SessionCompte session) async {
-    if (apiBase.isEmpty || session.refreshToken.isEmpty) return;
-    try {
-      await http.post(
-        Uri.parse('$apiBase/v1/auth/deconnexion'),
-        headers: {'content-type': 'application/json'},
-        body: jsonEncode({'refreshToken': session.refreshToken}),
-      );
-    } on Object {
-      // Hors ligne : la session locale est quand même oubliée.
+  Future<void> _connecter(BuildContext context, WidgetRef ref) async {
+    final messages = ScaffoldMessenger.of(context);
+    final echec = AppLocalizations.of(context).compteEchecConnexion;
+    final issue = await ref.read(connexionCompteProvider.notifier).connecter();
+    if (issue == IssueConnexion.echec) {
+      messages.showSnackBar(SnackBar(content: Text(echec)));
     }
   }
 
-  ClientApi _client(WidgetRef ref) => ClientApi(
-    session: () => ref.read(sessionCompteProvider),
-    enregistrer: (suivante) =>
-        ref.read(sessionCompteProvider.notifier).remplacer(suivante),
-  );
+  Future<void> _effacerPuisConnecter(
+    BuildContext context,
+    WidgetRef ref,
+  ) async {
+    final messages = ScaffoldMessenger.of(context);
+    final echec = AppLocalizations.of(context).compteEchecEffacement;
+    try {
+      await ref.read(connexionCompteProvider.notifier).effacerPuisConnecter();
+    } on Object {
+      messages.showSnackBar(SnackBar(content: Text(echec)));
+    }
+  }
+
+  Future<void> _deconnecter(
+    BuildContext context,
+    WidgetRef ref, {
+    required bool garder,
+  }) async {
+    final messages = ScaffoldMessenger.of(context);
+    final l10n = AppLocalizations.of(context);
+    final connexion = ref.read(connexionCompteProvider.notifier);
+    try {
+      if (!garder) {
+        final perdues = await connexion.reponsesNonEnvoyees();
+        if (perdues == null || !context.mounted) return;
+        if (perdues > 0 &&
+            !await EcranCompte.confirmer(
+              context,
+              l10n.compteNonEnvoyees(perdues),
+            )) {
+          return;
+        }
+      }
+      await connexion.deconnecter(garder: garder);
+    } on Object {
+      messages.showSnackBar(
+        SnackBar(content: Text(l10n.compteEchecEffacement)),
+      );
+    }
+  }
 
   Future<void> _exporter(BuildContext context, WidgetRef ref) async {
     final messages = ScaffoldMessenger.of(context);
     final echec = AppLocalizations.of(context).compteEchecExport;
     List<int>? export;
     try {
-      export = await _client(ref).exporterCompte();
+      export = await ref.read(clientApiProvider).exporterCompte();
     } on Object {
       // Pas de réseau : même message qu'un refus du serveur.
     }
@@ -96,16 +116,14 @@ class EcranCompteBranche extends ConsumerWidget {
   Future<void> _supprimer(BuildContext context, WidgetRef ref) async {
     final messages = ScaffoldMessenger.of(context);
     final echec = AppLocalizations.of(context).compteEchecSuppression;
-    final notifier = ref.read(sessionCompteProvider.notifier);
+    final connexion = ref.read(connexionCompteProvider.notifier);
     var supprime = false;
     try {
-      supprime = await _client(ref).supprimerCompte();
+      supprime = await connexion.supprimer();
     } on Object {
       // Pas de réseau : le compte existe toujours.
     }
-    if (supprime) {
-      await notifier.deconnecter();
-    } else {
+    if (!supprime) {
       messages.showSnackBar(SnackBar(content: Text(echec)));
     }
   }

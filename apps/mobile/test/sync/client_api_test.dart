@@ -116,6 +116,32 @@ void main() {
     );
   });
 
+  // Sur le Web, le jeton est dans un cookie : l'application n'en a aucun.
+  test('jeton dans un cookie : la session se rafraîchit et se ferme', () async {
+    var session = const SessionCompte(compteId: 'compte', accessToken: 'vieux');
+    final appels = <String>[];
+    ClientApi client({required bool parCookie}) => ClientApi(
+      session: () => session,
+      enregistrer: (suivante) async => session = suivante,
+      httpClient: MockClient((requete) async {
+        appels.add(requete.url.path);
+        return http.Response('{"accessToken":"neuf"}', 200);
+      }),
+      base: 'https://api.exemple',
+      parCookie: parCookie,
+    );
+    expect(await client(parCookie: true).rafraichir(), isTrue);
+    expect(session.accessToken, 'neuf');
+    await client(parCookie: true).fermerSession('');
+    expect(appels, ['/v1/auth/rafraichir', '/v1/auth/deconnexion']);
+
+    // Ailleurs, sans jeton, il n'y a rien à demander au serveur.
+    await client(parCookie: false).fermerSession('');
+    expect(await client(parCookie: false).rafraichir(), isFalse);
+    expect(appels, hasLength(2));
+    expect(session.accessToken, isEmpty);
+  });
+
   group('rafraîchissement du jeton', () {
     late SessionCompte session;
     setUp(

@@ -1276,6 +1276,30 @@ abstract class AppLocalizations {
   /// **'Le compte n\'a pas été supprimé. Vérifiez votre connexion, puis réessayez.'**
   String get compteEchecSuppression;
 
+  /// No description provided for @compteEchecConnexion.
+  ///
+  /// In fr, this message translates to:
+  /// **'La connexion n\'a pas abouti. Vérifiez votre réseau, puis réessayez.'**
+  String get compteEchecConnexion;
+
+  /// No description provided for @compteEchecEffacement.
+  ///
+  /// In fr, this message translates to:
+  /// **'La progression de cet appareil n\'a pas pu être effacée.'**
+  String get compteEchecEffacement;
+
+  /// No description provided for @compteEffacerConfirmation.
+  ///
+  /// In fr, this message translates to:
+  /// **'Toute la progression de cet appareil sera effacée, sans retour possible.'**
+  String get compteEffacerConfirmation;
+
+  /// No description provided for @compteNonEnvoyees.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{1 réponse de cet appareil n\'est pas encore sur votre compte. Elle sera perdue.} other{{n} réponses de cet appareil ne sont pas encore sur votre compte. Elles seront perdues.}}'**
+  String compteNonEnvoyees(int n);
+
   /// No description provided for @compteEffacer.
   ///
   /// In fr, this message translates to:
@@ -1297,7 +1321,7 @@ abstract class AppLocalizations {
   /// No description provided for @compteFusion.
   ///
   /// In fr, this message translates to:
-  /// **'{n} réponses de cet appareil ont été ajoutées à votre compte.'**
+  /// **'{n, plural, =1{1 réponse de cet appareil a été ajoutée} other{{n} réponses de cet appareil ont été ajoutées}} à votre compte.'**
   String compteFusion(int n);
 
   /// No description provided for @compteGarder.

@@ -813,6 +813,30 @@ class AppLocalizationsFr extends AppLocalizations {
       'Le compte n\'a pas été supprimé. Vérifiez votre connexion, puis réessayez.';
 
   @override
+  String get compteEchecConnexion =>
+      'La connexion n\'a pas abouti. Vérifiez votre réseau, puis réessayez.';
+
+  @override
+  String get compteEchecEffacement =>
+      'La progression de cet appareil n\'a pas pu être effacée.';
+
+  @override
+  String get compteEffacerConfirmation =>
+      'Toute la progression de cet appareil sera effacée, sans retour possible.';
+
+  @override
+  String compteNonEnvoyees(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other:
+          '$n réponses de cet appareil ne sont pas encore sur votre compte. Elles seront perdues.',
+      one: '1 réponse de cet appareil n\'est pas encore sur votre compte. Elle sera perdue.',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get compteEffacer =>
       'Effacer les données de cet appareil puis se connecter';
 
@@ -825,7 +849,13 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String compteFusion(int n) {
-    return '$n réponses de cet appareil ont été ajoutées à votre compte.';
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n réponses de cet appareil ont été ajoutées',
+      one: '1 réponse de cet appareil a été ajoutée',
+    );
+    return '$_temp0 à votre compte.';
   }
 
   @override
