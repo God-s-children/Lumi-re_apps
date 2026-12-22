@@ -68,12 +68,15 @@ jobs:
             # « production » : seul un tag v* y publie.
             echo "branche=production" >> "$GITHUB_OUTPUT"
             echo "diagnostic=false" >> "$GITHUB_OUTPUT"
+            echo "environnement=prod" >> "$GITHUB_OUTPUT"
           elif [ -n "$NUMERO" ]; then
             echo "branche=pr-$NUMERO" >> "$GITHUB_OUTPUT"
             echo "diagnostic=true" >> "$GITHUB_OUTPUT"
+            echo "environnement=dev" >> "$GITHUB_OUTPUT"
           else
             echo "branche=main" >> "$GITHUB_OUTPUT"
             echo "diagnostic=true" >> "$GITHUB_OUTPUT"
+            echo "environnement=beta" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: actions/checkout@v5
@@ -96,12 +99,16 @@ jobs:
       #   bloque rien.
       # LUMIERE_DIAGNOSTIC : sur les aperçus, l'écran Paramètres indique le
       #   stockage choisi par Drift (OPFS attendu).
+      # SENTRY_DSN : absent, l'application n'envoie aucun rapport de plantage
+      #   (LUM-107, docs/runbooks/rapports_plantage.md).
       - name: Construire le site
         if: steps.secrets.outputs.presents == 'oui'
         working-directory: apps/mobile
         run: >-
           flutter build web --release --wasm --no-web-resources-cdn
           --dart-define=LUMIERE_DIAGNOSTIC=${{ steps.cible.outputs.diagnostic }}
+          --dart-define=SENTRY_DSN=${{ secrets.SENTRY_DSN }}
+          --dart-define=SENTRY_ENVIRONMENT=${{ steps.cible.outputs.environnement }}
 
       - name: Fichiers de Cloudflare dans le dossier publié
         if: steps.secrets.outputs.presents == 'oui'
