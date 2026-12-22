@@ -428,7 +428,7 @@ class MagasinPostgres {
 
   Future<void> vider() async {
     await _connexion.execute(
-      'TRUNCATE salle_creations, salle_joueurs, salles, refresh_tokens, events, devices, users RESTART IDENTITY CASCADE',
+      'TRUNCATE salle_reponses, partie_questions, salle_creations, salle_joueurs, salles, refresh_tokens, events, devices, users RESTART IDENTITY CASCADE',
     );
   }
 
@@ -484,8 +484,8 @@ class MagasinPostgres {
       );
       await session.execute(
         Sql.named(
-          'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le) '
-          'VALUES (@salle::uuid, @compte::uuid, @nom, @quand)',
+          'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le, vu_le) '
+          'VALUES (@salle::uuid, @compte::uuid, @nom, @quand, @quand)',
         ),
         parameters: {
           'salle': id,
@@ -504,7 +504,8 @@ class MagasinPostgres {
     });
   }
 
-  Future<Salle?> salleParCode(String code) => _salleParCode(_connexion, code);
+  Future<Salle?> salleParCode(String code, {Session? session}) =>
+      _salleParCode(session ?? _connexion, code);
 
   /// Verrouille la salle le temps de [action], pour que deux arrivées
   /// simultanées ne prennent pas la même dernière place.
@@ -527,7 +528,8 @@ class MagasinPostgres {
     final lignes = await session.execute(
       Sql.named(
         'SELECT id, code, hote_id, livre, niveau, places, statut, graine, '
-        'creee_le, expire_le FROM salles WHERE code = @code '
+        'creee_le, expire_le, question_index, question_ouverte_le, phase '
+        'FROM salles WHERE code = @code '
         "AND statut IN ('attente', 'enCours', 'annulee', 'terminee') "
         'ORDER BY creee_le DESC LIMIT 1${verrou ? ' FOR UPDATE' : ''}',
       ),
@@ -543,7 +545,7 @@ class MagasinPostgres {
   }) async {
     final lignes = await (session ?? _connexion).execute(
       Sql.named(
-        'SELECT compte_id, nom_affiche, absent FROM salle_joueurs '
+        'SELECT compte_id, nom_affiche, absent, vu_le, score, parti FROM salle_joueurs '
         'WHERE salle_id = @id::uuid ORDER BY rejoint_le',
       ),
       parameters: {'id': salleId},
@@ -554,6 +556,11 @@ class MagasinPostgres {
           compteId: '${ligne.toColumnMap()['compte_id']}',
           nom: ligne.toColumnMap()['nom_affiche'] as String,
           absent: ligne.toColumnMap()['absent'] == true,
+          vuLe: ligne.toColumnMap()['vu_le'] == null
+              ? null
+              : _date(ligne.toColumnMap()['vu_le']),
+          score: _entier(ligne.toColumnMap()['score'] ?? 0),
+          parti: ligne.toColumnMap()['parti'] == true,
         ),
     ];
   }
@@ -582,8 +589,8 @@ class MagasinPostgres {
   }) async {
     await (session ?? _connexion).execute(
       Sql.named(
-        'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le) '
-        'VALUES (@salle::uuid, @compte::uuid, @nom, @quand) '
+        'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le, vu_le) '
+        'VALUES (@salle::uuid, @compte::uuid, @nom, @quand, @quand) '
         'ON CONFLICT DO NOTHING',
       ),
       parameters: {
@@ -631,6 +638,205 @@ class MagasinPostgres {
     );
   }
 
+  Future<void> enregistrerQuestions(
+    String salleId,
+    List<Map<String, Object?>> questions, {
+    Session? session,
+  }) async {
+    final db = session ?? _connexion;
+    for (var i = 0; i < questions.length; i++) {
+      await db.execute(
+        Sql.named(
+          'INSERT INTO partie_questions (salle_id, index, question) '
+          'VALUES (@salle::uuid, @index, @question::jsonb)',
+        ),
+        parameters: {
+          'salle': salleId,
+          'index': i,
+          'question': jsonEncode(questions[i]),
+        },
+      );
+    }
+  }
+
+  Future<List<Map<String, Object?>>> questionsDe(
+    String salleId, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
+      Sql.named(
+        'SELECT question FROM partie_questions '
+        'WHERE salle_id = @salle::uuid ORDER BY index',
+      ),
+      parameters: {'salle': salleId},
+    );
+    return [
+      for (final ligne in lignes) _objetJson(ligne.toColumnMap()['question']),
+    ];
+  }
+
+  Future<void> ouvrirQuestion(
+    String salleId, {
+    required int index,
+    required DateTime quand,
+    required String phase,
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salles SET question_index = @index, question_ouverte_le = @quand, '
+        'phase = @phase WHERE id = @id::uuid',
+      ),
+      parameters: {
+        'index': index,
+        'quand': quand.toUtc(),
+        'phase': phase,
+        'id': salleId,
+      },
+    );
+  }
+
+  Future<bool> enregistrerReponse({
+    required String salleId,
+    required int index,
+    required String compteId,
+    required Map<String, Object?>? reponse,
+    required int points,
+    required bool juste,
+    Session? session,
+  }) async {
+    final resultat = await (session ?? _connexion).execute(
+      Sql.named(
+        'INSERT INTO salle_reponses '
+        '(salle_id, question_index, compte_id, reponse, points, juste) '
+        'VALUES (@salle::uuid, @index, @compte::uuid, @reponse::jsonb, @points, @juste) '
+        'ON CONFLICT DO NOTHING',
+      ),
+      parameters: {
+        'salle': salleId,
+        'index': index,
+        'compte': compteId,
+        'reponse': reponse == null ? null : jsonEncode(reponse),
+        'points': points,
+        'juste': juste,
+      },
+    );
+    return resultat.affectedRows > 0;
+  }
+
+  Future<List<ReponseSalle>> reponsesDe(
+    String salleId,
+    int index, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
+      Sql.named(
+        'SELECT compte_id, points, juste FROM salle_reponses '
+        'WHERE salle_id = @salle::uuid AND question_index = @index',
+      ),
+      parameters: {'salle': salleId, 'index': index},
+    );
+    return [
+      for (final ligne in lignes)
+        ReponseSalle(
+          compteId: '${ligne.toColumnMap()['compte_id']}',
+          points: _entier(ligne.toColumnMap()['points']),
+          juste: ligne.toColumnMap()['juste'] == true,
+        ),
+    ];
+  }
+
+  Future<void> ajouterScore(
+    String salleId,
+    String compteId,
+    int points, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET score = score + @points '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId, 'points': points},
+    );
+  }
+
+  Future<void> marquerVu(
+    String salleId,
+    String compteId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid '
+        'AND parti = false AND absent = false',
+      ),
+      parameters: {
+        'salle': salleId,
+        'compte': compteId,
+        'quand': quand.toUtc(),
+      },
+    );
+  }
+
+  /// Remet présent un joueur revenu avant le délai d'absence.
+  Future<void> marquerRevenu(
+    String salleId,
+    String compteId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid '
+        'AND parti = false',
+      ),
+      parameters: {
+        'salle': salleId,
+        'compte': compteId,
+        'quand': quand.toUtc(),
+      },
+    );
+  }
+
+  Future<void> marquerAbsent(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET absent = true '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+  }
+
+  Future<void> marquerParti(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET parti = true, absent = true '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+  }
+
+  Future<List<String>> codesEnCours() async {
+    final lignes = await _connexion.execute(
+      "SELECT code FROM salles WHERE statut = 'enCours'",
+    );
+    return [for (final ligne in lignes) ligne.toColumnMap()['code'] as String];
+  }
+
   Salle _salle(Map<String, dynamic> ligne) => Salle(
     id: '${ligne['id']}',
     code: ligne['code'] as String,
@@ -642,6 +848,13 @@ class MagasinPostgres {
     graine: _entier(ligne['graine']),
     creeeLe: _date(ligne['creee_le']),
     expireLe: _date(ligne['expire_le']),
+    questionIndex: ligne['question_index'] == null
+        ? null
+        : _entier(ligne['question_index']),
+    questionOuverteLe: ligne['question_ouverte_le'] == null
+        ? null
+        : _date(ligne['question_ouverte_le']),
+    phase: ligne['phase'] as String?,
   );
 }
 
@@ -658,6 +871,9 @@ class Salle {
     required this.graine,
     required this.creeeLe,
     required this.expireLe,
+    this.questionIndex,
+    this.questionOuverteLe,
+    this.phase,
   });
 
   final String id;
@@ -670,6 +886,9 @@ class Salle {
   final int graine;
   final DateTime creeeLe;
   final DateTime expireLe;
+  final int? questionIndex;
+  final DateTime? questionOuverteLe;
+  final String? phase;
 
   Salle avec({int? places, String? statut}) => Salle(
     id: id,
@@ -682,6 +901,9 @@ class Salle {
     graine: graine,
     creeeLe: creeeLe,
     expireLe: expireLe,
+    questionIndex: questionIndex,
+    questionOuverteLe: questionOuverteLe,
+    phase: phase,
   );
 }
 
@@ -691,11 +913,33 @@ class JoueurSalle {
     required this.compteId,
     required this.nom,
     required this.absent,
+    this.vuLe,
+    this.score = 0,
+    this.parti = false,
   });
 
   final String compteId;
   final String nom;
   final bool absent;
+  final DateTime? vuLe;
+  final int score;
+  final bool parti;
+
+  /// Encore dans la partie : ni parti, ni absent depuis 60 s.
+  bool get present => !parti && !absent;
+}
+
+/// Une réponse déjà enregistrée pour une question de partie.
+class ReponseSalle {
+  const ReponseSalle({
+    required this.compteId,
+    required this.points,
+    required this.juste,
+  });
+
+  final String compteId;
+  final int points;
+  final bool juste;
 }
 
 Map<String, Object?> _objetJson(Object? valeur) {
