@@ -6,8 +6,10 @@ import '../l10n/gen/app_localizations.dart';
 import '../providers/apparence.dart';
 import '../providers/couche_donnees.dart';
 import '../providers/erreur_globale.dart';
+import '../providers/onglet.dart';
 import '../providers/routeur.dart';
 import '../sync/pilote_sync.dart';
+import '../ui/screens/ecran_autre_onglet.dart';
 import '../ui/screens/ecran_chargement.dart';
 import '../ui/screens/ecran_erreur.dart';
 import 'theme.dart';
@@ -42,7 +44,9 @@ class LumiereApp extends ConsumerWidget {
         builder: (context, page) {
           final erreur = ref.watch(erreurGlobaleProvider);
           final Widget contenu;
-          if (erreur != null) {
+          if (ref.watch(ongletActifProvider) == false) {
+            contenu = const EcranAutreOnglet();
+          } else if (erreur != null) {
             contenu = EcranErreur(erreur: erreur);
           } else {
             contenu = _selonDonnees(ref, page!);
@@ -65,7 +69,9 @@ class LumiereApp extends ConsumerWidget {
     if (!kIsWeb) return page;
     final donnees = ref.watch(coucheDonneesProvider);
     if (donnees.hasError) return EcranErreur(erreur: donnees.error!);
-    if (!donnees.hasValue) return const EcranChargement();
+    // `isLoading` : après un passage par un autre onglet, l'ancienne couche,
+    // déjà fermée, reste visible le temps que la nouvelle s'ouvre.
+    if (!donnees.hasValue || donnees.isLoading) return const EcranChargement();
     return page;
   }
 }

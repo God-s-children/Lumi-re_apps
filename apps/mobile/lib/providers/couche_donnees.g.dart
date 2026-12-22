@@ -10,12 +10,18 @@ part of 'couche_donnees.dart';
 // ignore_for_file: type=lint, type=warning
 /// La couche de données (LUM-091, LUM-092), ouverte une fois au premier
 /// usage et gardée pour toute la durée de l'application.
+///
+/// Sur le Web, elle attend que cet onglet soit l'onglet actif, et se ferme
+/// s'il ne l'est plus (LUM-113).
 
 @ProviderFor(coucheDonnees)
 final coucheDonneesProvider = CoucheDonneesProvider._();
 
 /// La couche de données (LUM-091, LUM-092), ouverte une fois au premier
 /// usage et gardée pour toute la durée de l'application.
+///
+/// Sur le Web, elle attend que cet onglet soit l'onglet actif, et se ferme
+/// s'il ne l'est plus (LUM-113).
 
 final class CoucheDonneesProvider
     extends
@@ -27,6 +33,9 @@ final class CoucheDonneesProvider
     with $FutureModifier<DataLayer>, $FutureProvider<DataLayer> {
   /// La couche de données (LUM-091, LUM-092), ouverte une fois au premier
   /// usage et gardée pour toute la durée de l'application.
+  ///
+  /// Sur le Web, elle attend que cet onglet soit l'onglet actif, et se ferme
+  /// s'il ne l'est plus (LUM-113).
   CoucheDonneesProvider._()
     : super(
         from: null,
@@ -52,4 +61,4 @@ final class CoucheDonneesProvider
   }
 }
 
-String _$coucheDonneesHash() => r'82de50d181afbbead6613603c6d24ff4567cd4a2';
+String _$coucheDonneesHash() => r'da5aa028efea237d8d6a32bba4178e156d6812e5';
