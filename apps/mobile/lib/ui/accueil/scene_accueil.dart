@@ -84,13 +84,7 @@ class _Ressources {
       _decoder(SceneAccueil.relief),
       _decoder(SceneAccueil.herbes),
     ]);
-    return _Ressources(
-      programme,
-      images[0],
-      images[1],
-      images[2],
-      images[3],
-    );
+    return _Ressources(programme, images[0], images[1], images[2], images[3]);
   }();
 
   static Future<ui.Image> _decoder(String chemin) async {
