@@ -1425,6 +1425,156 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Supprimer un compte'**
   String get supprimerCompteTitre;
+
+  /// No description provided for @jouerEnsemble.
+  ///
+  /// In fr, this message translates to:
+  /// **'Jouer ensemble'**
+  String get jouerEnsemble;
+
+  /// No description provided for @jouerSansCompte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Connectez-vous pour jouer avec d\'autres personnes'**
+  String get jouerSansCompte;
+
+  /// No description provided for @jouerVersCompte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aller au compte'**
+  String get jouerVersCompte;
+
+  /// No description provided for @jouerCreer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créer une partie'**
+  String get jouerCreer;
+
+  /// No description provided for @jouerRejoindre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rejoindre'**
+  String get jouerRejoindre;
+
+  /// No description provided for @jouerLivre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Livre'**
+  String get jouerLivre;
+
+  /// No description provided for @jouerNiveau.
+  ///
+  /// In fr, this message translates to:
+  /// **'Niveau'**
+  String get jouerNiveau;
+
+  /// No description provided for @jouerPlaces.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nombre de joueurs'**
+  String get jouerPlaces;
+
+  /// No description provided for @jouerCreerBouton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créer la partie'**
+  String get jouerCreerBouton;
+
+  /// No description provided for @jouerCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Code'**
+  String get jouerCode;
+
+  /// No description provided for @jouerCopier.
+  ///
+  /// In fr, this message translates to:
+  /// **'Copier le code'**
+  String get jouerCopier;
+
+  /// No description provided for @jouerPresents.
+  ///
+  /// In fr, this message translates to:
+  /// **'Présents'**
+  String get jouerPresents;
+
+  /// No description provided for @jouerAttendus.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =0{La salle est complète.} =1{Encore 1 joueur.} other{Encore {n} joueurs.}}'**
+  String jouerAttendus(int n);
+
+  /// No description provided for @jouerAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler'**
+  String get jouerAnnuler;
+
+  /// No description provided for @jouerQuitter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Quitter'**
+  String get jouerQuitter;
+
+  /// No description provided for @jouerCommencer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commencer à ce nombre'**
+  String get jouerCommencer;
+
+  /// No description provided for @jouerAnnulee.
+  ///
+  /// In fr, this message translates to:
+  /// **'La partie a été annulée'**
+  String get jouerAnnulee;
+
+  /// No description provided for @jouerCodeChamp.
+  ///
+  /// In fr, this message translates to:
+  /// **'Code de la partie'**
+  String get jouerCodeChamp;
+
+  /// No description provided for @jouerCodeInconnu.
+  ///
+  /// In fr, this message translates to:
+  /// **'Code inconnu'**
+  String get jouerCodeInconnu;
+
+  /// No description provided for @jouerSallePleine.
+  ///
+  /// In fr, this message translates to:
+  /// **'La salle est pleine'**
+  String get jouerSallePleine;
+
+  /// No description provided for @jouerSalleExpiree.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce code a expiré'**
+  String get jouerSalleExpiree;
+
+  /// No description provided for @jouerSalleAnnulee.
+  ///
+  /// In fr, this message translates to:
+  /// **'La partie a été annulée'**
+  String get jouerSalleAnnulee;
+
+  /// No description provided for @jouerLivreInsuffisant.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce livre n\'a pas assez de versets pour ce niveau'**
+  String get jouerLivreInsuffisant;
+
+  /// No description provided for @jouerErreur.
+  ///
+  /// In fr, this message translates to:
+  /// **'La partie n\'a pas pu s\'ouvrir. Réessayez.'**
+  String get jouerErreur;
+
+  /// No description provided for @jouerListeFigee.
+  ///
+  /// In fr, this message translates to:
+  /// **'La liste des présents ne se met plus à jour.'**
+  String get jouerListeFigee;
 }
 
 class _AppLocalizationsDelegate

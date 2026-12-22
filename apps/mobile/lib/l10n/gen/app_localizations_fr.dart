@@ -909,4 +909,90 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get supprimerCompteTitre => 'Supprimer un compte';
+
+  @override
+  String get jouerEnsemble => 'Jouer ensemble';
+
+  @override
+  String get jouerSansCompte =>
+      'Connectez-vous pour jouer avec d\'autres personnes';
+
+  @override
+  String get jouerVersCompte => 'Aller au compte';
+
+  @override
+  String get jouerCreer => 'Créer une partie';
+
+  @override
+  String get jouerRejoindre => 'Rejoindre';
+
+  @override
+  String get jouerLivre => 'Livre';
+
+  @override
+  String get jouerNiveau => 'Niveau';
+
+  @override
+  String get jouerPlaces => 'Nombre de joueurs';
+
+  @override
+  String get jouerCreerBouton => 'Créer la partie';
+
+  @override
+  String get jouerCode => 'Code';
+
+  @override
+  String get jouerCopier => 'Copier le code';
+
+  @override
+  String get jouerPresents => 'Présents';
+
+  @override
+  String jouerAttendus(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Encore $n joueurs.',
+      one: 'Encore 1 joueur.',
+      zero: 'La salle est complète.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get jouerAnnuler => 'Annuler';
+
+  @override
+  String get jouerQuitter => 'Quitter';
+
+  @override
+  String get jouerCommencer => 'Commencer à ce nombre';
+
+  @override
+  String get jouerAnnulee => 'La partie a été annulée';
+
+  @override
+  String get jouerCodeChamp => 'Code de la partie';
+
+  @override
+  String get jouerCodeInconnu => 'Code inconnu';
+
+  @override
+  String get jouerSallePleine => 'La salle est pleine';
+
+  @override
+  String get jouerSalleExpiree => 'Ce code a expiré';
+
+  @override
+  String get jouerSalleAnnulee => 'La partie a été annulée';
+
+  @override
+  String get jouerLivreInsuffisant =>
+      'Ce livre n\'a pas assez de versets pour ce niveau';
+
+  @override
+  String get jouerErreur => 'La partie n\'a pas pu s\'ouvrir. Réessayez.';
+
+  @override
+  String get jouerListeFigee => 'La liste des présents ne se met plus à jour.';
 }
