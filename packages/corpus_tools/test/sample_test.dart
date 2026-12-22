@@ -137,4 +137,95 @@ void main() {
       }
     });
   });
+
+  group('rapport', () {
+    test('le CSV relu fait l’aller-retour, BOM compris', () {
+      final relu = echantillonEnCsv(const [
+        (
+          id: 'Mark.4.39',
+          texte: 'Il se réveilla ; « Silence ! » dit-il.',
+          eligible: true,
+          motif: null,
+          masquables: ['réveilla', 'Silence'],
+        ),
+      ]).replaceFirst(';;\n', ';oui;\n');
+      final lignes = lireEchantillonCsv(relu);
+      expect(lignes, hasLength(1));
+      expect(lignes.single.id, 'Mark.4.39');
+      expect(lignes.single.ok, 'oui');
+    });
+
+    test('le taux compte les non parmi les lignes relues', () {
+      final rapport = rapportEchantillonLivre('Mark', const [
+        (
+          id: 'Mark.1.1',
+          texte: 'a',
+          eligible: 'oui',
+          motif: '',
+          masquables: 'a',
+          ok: 'oui',
+          commentaire: '',
+        ),
+        (
+          id: 'Mark.1.2',
+          texte: 'b',
+          eligible: 'oui',
+          motif: '',
+          masquables: 'b',
+          ok: 'non',
+          commentaire: 'liste',
+        ),
+        (
+          id: 'Mark.1.3',
+          texte: 'c',
+          eligible: 'non',
+          motif: 'trop_court',
+          masquables: '',
+          ok: '',
+          commentaire: '',
+        ),
+      ]);
+      expect(rapport.versets, 3);
+      expect(rapport.relus, 2);
+      expect(rapport.oui, 1);
+      expect(rapport.non, 1);
+      expect(rapport.tauxErreur, 0.5);
+      expect(rapport.auDessusDuSeuil, isFalse);
+    });
+
+    test('un livre entièrement relu au-dessus de 5 % dépasse le seuil', () {
+      final lignes = [
+        for (var i = 0; i < 20; i++)
+          (
+            id: 'Mark.1.$i',
+            texte: 't',
+            eligible: 'oui',
+            motif: '',
+            masquables: 't',
+            ok: i == 0 || i == 1 ? 'non' : 'oui',
+            commentaire: '',
+          ),
+      ];
+      final rapport = rapportEchantillonLivre('Mark', lignes);
+      expect(rapport.tauxErreur, 0.1);
+      expect(rapport.auDessusDuSeuil, isTrue);
+    });
+
+    test('un avis inconnu est refusé', () {
+      expect(
+        () => rapportEchantillonLivre('Mark', const [
+          (
+            id: 'Mark.1.1',
+            texte: 'a',
+            eligible: 'oui',
+            motif: '',
+            masquables: 'a',
+            ok: 'peut-être',
+            commentaire: '',
+          ),
+        ]),
+        throwsFormatException,
+      );
+    });
+  });
 }

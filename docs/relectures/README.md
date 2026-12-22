@@ -22,12 +22,15 @@ Un fichier par livre, `<code OSIS>.csv`, produit par :
 
 ```
 cd packages/corpus_tools
-fvm dart run corpus_tools sample --livre Mark --n 50 --graine 1
+dart run corpus_tools sample --graine 2026
+dart run corpus_tools sample --livre Mark --n 50 --graine 2026
+dart run corpus_tools sample-report
 ```
 
-- **Tirage** : n versets au hasard (tous les versets si le livre en a moins), dans l'ordre du livre. Même livre, même n et même graine donnent toujours le même échantillon : notez la graine utilisée dans la pull request.
+- **Tirage** : n versets au hasard (tous les versets si le livre en a moins), dans l'ordre du livre. Même livre, même n et même graine donnent toujours le même échantillon : notez la graine utilisée dans la pull request. Sans `--livre`, les 66 livres sont tirés.
 - **Format** : UTF-8 avec BOM, colonnes séparées par des points-virgules ; le fichier s'ouvre directement dans Excel ou LibreOffice.
-- **Pas d'écrasement** : la commande refuse de remplacer un fichier qui existe déjà (il a peut-être été relu). Pour tirer un nouvel échantillon après une correction des règles, ajoutez `--forcer` et changez de graine.
+- **Pas d'écrasement** : avec `--livre`, la commande refuse de remplacer un fichier qui existe déjà (il a peut-être été relu). Sans `--livre`, un CSV déjà présent est sauté. Pour tirer un nouvel échantillon après une correction des règles, ajoutez `--forcer` et changez de graine.
+- **Rapport** : `sample-report` lit les CSV `<code OSIS>.csv` et ignore les autres fichiers du dossier. Il compte, par livre, les versets, les lignes relues, les `oui`, les `non` et le taux d'erreur (`non` / lignes relues). Un livre entièrement relu dont le taux dépasse 5 % fait échouer la commande.
 
 ## Colonnes
 
