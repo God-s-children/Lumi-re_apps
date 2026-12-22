@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-031c, taux d’acceptation sur Marc
+
+**Fait (branche `cursor/lum-031c-mesure-marc-4106`, depuis `main`)**
+- Le pré-annotateur, relancé sur Marc, propose 577 mentions. Comparées à `data/annotations/Mark/mentions.yaml` : 572 ont la même entité, 5 diffèrent. Taux d’acceptation sans correction : 572/577, soit 99 %.
+- Les 5 écarts sont les `Seigneur` déjà corrigés : le pré-annotateur propose `PERS:jesus`, la relecture a retenu `PERS:dieu` (Marc 1:3, 5:19, 11:9, 12:11, 13:20).
+- Le chiffre est dans `docs/annotation/mesures.md` et verrouillé par `preannotation_test.dart`.
+
+**À savoir** : la mesure suit la première relecture d’Elie224. `livre.yaml` a encore `relecture_mentions.seconde: null`. Si la seconde relecture change une entité, le test et le tableau sont à mettre à jour. Les temps passés par type d’annotation n’ont pas été chronométrés : LUM-037 reste incomplet sur ce point.
+
+**Vérifié** : les 273 tests de `packages/corpus_tools`, dont la comparaison des 577 mentions.
+
+**Reste** : seconde relecture des mentions de Marc (Djo145).
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : corpus de test du validateur (LUM-064)
 
 **Fait (branche `cursor/lum-064-validateur-4106`, depuis `main`)**
