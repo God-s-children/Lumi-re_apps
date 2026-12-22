@@ -457,5 +457,31 @@
   "sauvegardeEchecExport": "La sauvegarde n'a pas pu être créée. Réessayez.",
   "sauvegardeEchecImport": "Le fichier n'a pas pu être importé. Réessayez.",
   "supprimerCompteTexte": "Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n'avez plus l'application, écrivez à l'adresse de contact du domaine dès qu'il est en place. Aucun domaine n'est acheté pour l'instant.",
-  "supprimerCompteTitre": "Supprimer un compte"
+  "supprimerCompteTitre": "Supprimer un compte",
+  "jouerEnsemble": "Jouer ensemble",
+  "jouerSansCompte": "Connectez-vous pour jouer avec d'autres personnes",
+  "jouerVersCompte": "Aller au compte",
+  "jouerCreer": "Créer une partie",
+  "jouerRejoindre": "Rejoindre",
+  "jouerLivre": "Livre",
+  "jouerNiveau": "Niveau",
+  "jouerPlaces": "Nombre de joueurs",
+  "jouerCreerBouton": "Créer la partie",
+  "jouerCode": "Code",
+  "jouerCopier": "Copier le code",
+  "jouerPresents": "Présents",
+  "jouerAttendus": "{n, plural, =0{La salle est complète.} =1{Encore 1 joueur.} other{Encore {n} joueurs.}}",
+  "@jouerAttendus": {
+    "placeholders": { "n": { "type": "int", "example": "2" } }
+  },
+  "jouerAnnuler": "Annuler",
+  "jouerCommencer": "Commencer à ce nombre",
+  "jouerAnnulee": "La partie a été annulée",
+  "jouerCodeChamp": "Code de la partie",
+  "jouerCodeInconnu": "Code inconnu",
+  "jouerSallePleine": "La salle est pleine",
+  "jouerSalleExpiree": "Ce code a expiré",
+  "jouerSalleAnnulee": "La partie a été annulée",
+  "jouerLivreInsuffisant": "Ce livre n'a pas assez de versets pour ce niveau",
+  "jouerErreur": "La partie n'a pas pu s'ouvrir. Réessayez."
 }

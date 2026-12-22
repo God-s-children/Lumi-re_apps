@@ -9,11 +9,15 @@ class Utilisateur {
     required this.id,
     required this.googleSub,
     required this.email,
+    this.nomAffiche = 'Joueur',
   });
 
   final String id;
   final String googleSub;
   final String email;
+
+  /// Prénom montré aux autres joueurs. Jamais le courriel.
+  final String nomAffiche;
 }
 
 /// Un appareil relié à un compte.
@@ -96,25 +100,54 @@ class MagasinPostgres {
     required String id,
     required String googleSub,
     required String email,
+    String nomAffiche = 'Joueur',
   }) async {
     await _connexion.execute(
       Sql.named(
-        'INSERT INTO users (id, google_sub, email) '
-        'VALUES (@id::uuid, @sub, @email) '
+        'INSERT INTO users (id, google_sub, email, given_name) '
+        'VALUES (@id::uuid, @sub, @email, @nom) '
         'ON CONFLICT (google_sub) DO NOTHING',
       ),
-      parameters: {'id': id, 'sub': googleSub, 'email': email},
+      parameters: {
+        'id': id,
+        'sub': googleSub,
+        'email': email,
+        'nom': nomAffiche,
+      },
     );
+    if (nomAffiche.isNotEmpty && nomAffiche != 'Joueur') {
+      await _connexion.execute(
+        Sql.named('UPDATE users SET given_name = @nom WHERE google_sub = @sub'),
+        parameters: {'nom': nomAffiche, 'sub': googleSub},
+      );
+    }
     final ligne = (await _connexion.execute(
       Sql.named(
-        'SELECT id, google_sub, email FROM users WHERE google_sub = @sub',
+        'SELECT id, google_sub, email, given_name FROM users WHERE google_sub = @sub',
       ),
       parameters: {'sub': googleSub},
     )).first.toColumnMap();
+    return _utilisateur(ligne);
+  }
+
+  Future<Utilisateur?> utilisateurParId(String id) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT id, google_sub, email, given_name FROM users WHERE id = @id::uuid',
+      ),
+      parameters: {'id': id},
+    );
+    if (lignes.isEmpty) return null;
+    return _utilisateur(lignes.first.toColumnMap());
+  }
+
+  Utilisateur _utilisateur(Map<String, dynamic> ligne) {
+    final nom = '${ligne['given_name'] ?? ''}'.trim();
     return Utilisateur(
       id: '${ligne['id']}',
       googleSub: ligne['google_sub'] as String,
       email: ligne['email'] as String,
+      nomAffiche: nom.isEmpty ? 'Joueur' : nom,
     );
   }
 
@@ -395,9 +428,222 @@ class MagasinPostgres {
 
   Future<void> vider() async {
     await _connexion.execute(
-      'TRUNCATE refresh_tokens, events, devices, users RESTART IDENTITY CASCADE',
+      'TRUNCATE salle_creations, salle_joueurs, salles, refresh_tokens, events, devices, users RESTART IDENTITY CASCADE',
     );
   }
+
+  Future<int> creationsDepuis(String userId, DateTime depuis) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT COUNT(*) AS n FROM salle_creations '
+        'WHERE compte_id = @id::uuid AND creee_le >= @depuis',
+      ),
+      parameters: {'id': userId, 'depuis': depuis.toUtc()},
+    );
+    return _entier(lignes.first.toColumnMap()['n']);
+  }
+
+  Future<Set<String>> codesOuverts() async {
+    final lignes = await _connexion.execute(
+      "SELECT code FROM salles WHERE statut IN ('attente', 'enCours')",
+    );
+    return {for (final ligne in lignes) ligne.toColumnMap()['code'] as String};
+  }
+
+  Future<void> creerSalle({
+    required String id,
+    required String code,
+    required String hoteId,
+    required String nomHote,
+    required String livre,
+    required int niveau,
+    required int places,
+    required int graine,
+    required DateTime creeeLe,
+    required DateTime expireLe,
+  }) async {
+    await _connexion.runTx((session) async {
+      await session.execute(
+        Sql.named(
+          'INSERT INTO salles '
+          '(id, code, hote_id, livre, niveau, places, statut, graine, creee_le, expire_le) '
+          'VALUES (@id::uuid, @code, @hote::uuid, @livre, @niveau, @places, '
+          "'attente', @graine, @creee, @expire)",
+        ),
+        parameters: {
+          'id': id,
+          'code': code,
+          'hote': hoteId,
+          'livre': livre,
+          'niveau': niveau,
+          'places': places,
+          'graine': graine,
+          'creee': creeeLe.toUtc(),
+          'expire': expireLe.toUtc(),
+        },
+      );
+      await session.execute(
+        Sql.named(
+          'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le) '
+          'VALUES (@salle::uuid, @compte::uuid, @nom, @quand)',
+        ),
+        parameters: {
+          'salle': id,
+          'compte': hoteId,
+          'nom': nomHote,
+          'quand': creeeLe.toUtc(),
+        },
+      );
+      await session.execute(
+        Sql.named(
+          'INSERT INTO salle_creations (compte_id, creee_le) '
+          'VALUES (@compte::uuid, @quand)',
+        ),
+        parameters: {'compte': hoteId, 'quand': creeeLe.toUtc()},
+      );
+    });
+  }
+
+  Future<Salle?> salleParCode(String code) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT id, code, hote_id, livre, niveau, places, statut, graine, '
+        'creee_le, expire_le FROM salles WHERE code = @code '
+        "AND statut IN ('attente', 'enCours', 'annulee', 'terminee') "
+        'ORDER BY creee_le DESC LIMIT 1',
+      ),
+      parameters: {'code': code},
+    );
+    if (lignes.isEmpty) return null;
+    return _salle(lignes.first.toColumnMap());
+  }
+
+  Future<List<JoueurSalle>> joueursDe(String salleId) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT compte_id, nom_affiche, absent FROM salle_joueurs '
+        'WHERE salle_id = @id::uuid ORDER BY rejoint_le',
+      ),
+      parameters: {'id': salleId},
+    );
+    return [
+      for (final ligne in lignes)
+        JoueurSalle(
+          compteId: '${ligne.toColumnMap()['compte_id']}',
+          nom: ligne.toColumnMap()['nom_affiche'] as String,
+          absent: ligne.toColumnMap()['absent'] == true,
+        ),
+    ];
+  }
+
+  Future<bool> estMembre(String salleId, String compteId) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT 1 FROM salle_joueurs '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+    return lignes.isNotEmpty;
+  }
+
+  Future<void> ajouterJoueur({
+    required String salleId,
+    required String compteId,
+    required String nom,
+    required DateTime quand,
+  }) async {
+    await _connexion.execute(
+      Sql.named(
+        'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le) '
+        'VALUES (@salle::uuid, @compte::uuid, @nom, @quand) '
+        'ON CONFLICT DO NOTHING',
+      ),
+      parameters: {
+        'salle': salleId,
+        'compte': compteId,
+        'nom': nom,
+        'quand': quand.toUtc(),
+      },
+    );
+  }
+
+  Future<void> retirerJoueur(String salleId, String compteId) async {
+    await _connexion.execute(
+      Sql.named(
+        'DELETE FROM salle_joueurs '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+  }
+
+  Future<void> changerStatut(String salleId, String statut) async {
+    await _connexion.execute(
+      Sql.named('UPDATE salles SET statut = @statut WHERE id = @id::uuid'),
+      parameters: {'statut': statut, 'id': salleId},
+    );
+  }
+
+  Future<void> changerPlaces(String salleId, int places) async {
+    await _connexion.execute(
+      Sql.named('UPDATE salles SET places = @places WHERE id = @id::uuid'),
+      parameters: {'places': places, 'id': salleId},
+    );
+  }
+
+  Salle _salle(Map<String, dynamic> ligne) => Salle(
+    id: '${ligne['id']}',
+    code: ligne['code'] as String,
+    hoteId: '${ligne['hote_id']}',
+    livre: ligne['livre'] as String,
+    niveau: _entier(ligne['niveau']),
+    places: _entier(ligne['places']),
+    statut: ligne['statut'] as String,
+    graine: _entier(ligne['graine']),
+    creeeLe: _date(ligne['creee_le']),
+    expireLe: _date(ligne['expire_le']),
+  );
+}
+
+/// Une salle de partie.
+class Salle {
+  const Salle({
+    required this.id,
+    required this.code,
+    required this.hoteId,
+    required this.livre,
+    required this.niveau,
+    required this.places,
+    required this.statut,
+    required this.graine,
+    required this.creeeLe,
+    required this.expireLe,
+  });
+
+  final String id;
+  final String code;
+  final String hoteId;
+  final String livre;
+  final int niveau;
+  final int places;
+  final String statut;
+  final int graine;
+  final DateTime creeeLe;
+  final DateTime expireLe;
+}
+
+/// Un joueur présent dans une salle.
+class JoueurSalle {
+  const JoueurSalle({
+    required this.compteId,
+    required this.nom,
+    required this.absent,
+  });
+
+  final String compteId;
+  final String nom;
+  final bool absent;
 }
 
 Map<String, Object?> _objetJson(Object? valeur) {

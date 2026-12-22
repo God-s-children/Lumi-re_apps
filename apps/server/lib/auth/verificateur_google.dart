@@ -2,10 +2,17 @@ import 'package:dart_jsonwebtoken/dart_jsonwebtoken.dart';
 
 /// Identité lue dans un ID token Google (LUM-140).
 class IdentiteGoogle {
-  const IdentiteGoogle({required this.sub, required this.email});
+  const IdentiteGoogle({
+    required this.sub,
+    required this.email,
+    this.givenName,
+    this.name,
+  });
 
   final String sub;
   final String email;
+  final String? givenName;
+  final String? name;
 }
 
 /// Vérifie la signature RS256, l'émetteur, l'audience et l'expiration.
@@ -56,7 +63,14 @@ class VerificateurGoogle {
     if (verifie != true && verifie != 'true') {
       throw JWTException('adresse non vérifiée');
     }
-    return IdentiteGoogle(sub: sub, email: email);
+    final given = jwt.payload['given_name'];
+    final nom = jwt.payload['name'];
+    return IdentiteGoogle(
+      sub: sub,
+      email: email,
+      givenName: given is String ? given : null,
+      name: nom is String ? nom : null,
+    );
   }
 }
 
@@ -66,6 +80,7 @@ String idTokenDeTest({
   required String audience,
   required String sub,
   required String email,
+  String? givenName,
   String issuer = 'accounts.google.com',
   Duration validite = const Duration(minutes: 5),
   DateTime? maintenant,
@@ -76,6 +91,7 @@ String idTokenDeTest({
     'sub': sub,
     'email': email,
     'email_verified': emailVerifie,
+    'given_name': ?givenName,
     'aud': audience,
     'iss': issuer,
     'exp': emis.add(validite).millisecondsSinceEpoch ~/ 1000,

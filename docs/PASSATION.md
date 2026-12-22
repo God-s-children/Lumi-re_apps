@@ -1,5 +1,22 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-151, salon de partie
+
+**Fait (branche `cursor/lum-151-salon-4106`, depuis `main`)**
+- Migration `002_parties.sql` : prénom Google sur le compte, tables `salles`, `salle_joueurs` et `salle_creations`.
+- API : créer une salle (2, 3 ou 4 places), rejoindre, quitter, baisser les places, lire l'état, WebSocket `/v1/parties/{code}`. Le code a 6 caractères de l'alphabet sans 0, O, 1 ni I. Une salle non démarrée expire après 30 minutes. 10 créations par heure et par compte.
+- `data/capacite_parties.json` dit quels niveaux ont assez de versets pour 10 questions. Sinon la création répond `livre_insuffisant` et n'écrit rien.
+- Le nom montré est le prénom Google, ou « Joueur ». Le courriel n'est ni dans les réponses ni dans le journal : le code est remplacé par `*` dans le journal.
+- Écrans : « Jouer ensemble » depuis la liste des livres, création, attente, rejoindre. Sans compte, le texte demande de se connecter et le lien mène au compte.
+
+**À savoir** : quand le dernier joueur attendu arrive, ou quand l'hôte baisse les places jusqu'aux présents, la salle passe `enCours`. Le déroulement de la partie est LUM-152. Le WebSocket du navigateur reçoit le jeton dans l'adresse, parce qu'il ne peut pas envoyer l'en-tête `Authorization`.
+
+**Vérifié** : `apps/server/test/api/parties_salon_test.dart` et `apps/mobile/test/ui/salon_partie_test.dart`.
+
+**Reste** : LUM-152, la partie elle-même. Relancer `dart run tool/capacite_parties.dart` dans `apps/server` si le corpus change.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-029, échantillons du palier A
 
 **Fait (branche `cursor/lum-029-echantillon-4106`, depuis `main`)**
