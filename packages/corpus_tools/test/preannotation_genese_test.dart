@@ -98,6 +98,16 @@ void main() {
     expect(mention('Gen.10.23', 'Uts').entite, 'PERS:uts-fils-d-aram');
   });
 
+  test('Sidon et Séir distinguent la personne et le lieu', () {
+    expect(mention('Gen.10.15', 'Sidon').entite, 'PERS:sidon');
+    expect(mention('Gen.10.19', 'Sidon').entite, 'LIEU:sidon');
+    expect(mention('Gen.49.13', 'Sidon').entite, 'LIEU:sidon');
+    expect(mention('Gen.36.20', 'Séir').entite, 'PERS:seir');
+    expect(mention('Gen.36.21', 'Séir').entite, 'PERS:seir');
+    expect(mention('Gen.36.8', 'Séir').entite, 'LIEU:seir');
+    expect(mention('Gen.14.6', 'Séir').entite, 'LIEU:seir');
+  });
+
   test('Dan, Cusch et Béla ne gardent pas une seule entité', () {
     expect(mention('Gen.14.14', 'Dan').entite, 'LIEU:dan');
     expect(mention('Gen.30.6', 'Dan').entite, 'PERS:dan');

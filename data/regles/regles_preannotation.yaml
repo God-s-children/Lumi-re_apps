@@ -152,6 +152,14 @@
 - {livre: Gen, forme: Sichem, entite: LIEU:sichem, poids: 100, precede_de: "près de "}
 - {livre: Gen, forme: Sichem, entite: LIEU:sichem, poids: 100, mots: [paître, troupeau]}
 
+# Sidon : la ville, ou le premier-né de Canaan (10:15).
+- {livre: Gen, forme: Sidon, entite: PERS:sidon, poids: 100, precede_de: "engendra "}
+- {livre: Gen, forme: Sidon, entite: LIEU:sidon, poids: 10, toujours: true}
+
+# Séir : la montagne, ou le Horien dont le texte nomme les fils (36:20-21).
+- {livre: Gen, forme: Séir, entite: PERS:seir, poids: 100, precede_de: "fils de "}
+- {livre: Gen, forme: Séir, entite: LIEU:seir, poids: 10, toujours: true}
+
 # Canaan : le fils de Cham, ou le pays.
 - {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 100, precede_de: "père de "}
 - {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 100, precede_de: "Maudit soit "}

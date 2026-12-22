@@ -2336,8 +2336,14 @@
   type: lieu
   nom_affiche: "Sidon"
   formes: ["Sidon"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:sidon]
+  description: "Ville de Sidon."
+- id: PERS:sidon
+  type: personne
+  nom_affiche: "Sidon, fils de Canaan"
+  formes: ["Sidon"]
+  homonymes: [LIEU:sidon]
+  description: "Premier-né de Canaan (Genèse 10:15)."
 - id: PERS:simeon
   type: personne
   nom_affiche: "Siméon"
@@ -2390,8 +2396,14 @@
   type: lieu
   nom_affiche: "Séir"
   formes: ["Séir"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:seir]
+  description: "Montagne et pays de Séir."
+- id: PERS:seir
+  type: personne
+  nom_affiche: "Séir, le Horien"
+  formes: ["Séir"]
+  homonymes: [LIEU:seir]
+  description: "Séir le Horien, père des fils nommés en Genèse 36:20-21."
 - id: PERS:serach
   type: personne
   nom_affiche: "Sérach"
