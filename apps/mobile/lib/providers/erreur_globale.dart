@@ -45,3 +45,24 @@ void installerGestionErreurs(ProviderContainer conteneur) {
     return true;
   };
 }
+
+/// Lance l'application. Sur le Web, dans une zone qui rattrape les erreurs
+/// des tâches asynchrones (LUM-113) : le moteur Web garde
+/// `PlatformDispatcher.onError` sans jamais l'appeler. Sans cette zone, une
+/// réponse qui ne s'enregistre pas ne le disait à personne.
+///
+/// [corps] doit tout contenir, de `ensureInitialized` à `runApp` : Flutter
+/// demande la même zone pour les deux.
+void lancerAvecGarde(Future<void> Function() corps, {bool web = kIsWeb}) {
+  if (!web) {
+    unawaited(corps());
+    return;
+  }
+  runZonedGuarded(() => unawaited(corps()), (erreur, pile) {
+    final relais = PlatformDispatcher.instance.onError;
+    // Une erreur avant `installerGestionErreurs` : rien à afficher encore.
+    if (relais == null || !relais(erreur, pile)) {
+      debugPrint('Erreur au démarrage : $erreur\n$pile');
+    }
+  });
+}
