@@ -1,0 +1,310 @@
+# Corpus de cas du validateur (LUM-064, VAL-08).
+#
+# Chaque cas : réponse attendue, saisie, sévérité, statut attendu,
+# catégorie. Les statuts suivent la table 4.4 de Lumiere-Tickets.
+#
+# Aucune saisie réelle de J1 n’a été conservée : le journal de
+# l’application n’exporte pas les réponses tapées. Les cas viennent
+# des règles et des exemples des tickets LUM-062 et LUM-063.
+
+- {attendu: "Jérusalem", saisie: "Jerusalem", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "Jerusalem", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "Jerusalem", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "jérusalem", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "jérusalem", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "jérusalem", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Éternel", saisie: "Eternel", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Éternel", saisie: "Eternel", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Éternel", saisie: "Eternel", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Éternel", saisie: "eternel", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Éternel", saisie: "eternel", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Éternel", saisie: "eternel", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Moïse", saisie: "Moise", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Moïse", saisie: "Moise", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Moïse", saisie: "Moise", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Ésaïe", saisie: "Esaie", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Ésaïe", saisie: "Esaie", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Ésaïe", saisie: "Esaie", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Israël", saisie: "Israel", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Israël", saisie: "Israel", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Israël", saisie: "Israel", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "désert", saisie: "desert", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "désert", saisie: "desert", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "désert", saisie: "desert", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "lumière", saisie: "lumiere", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "lumière", saisie: "lumiere", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "lumière", saisie: "lumiere", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "miséricorde", saisie: "misericorde", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "miséricorde", saisie: "misericorde", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "miséricorde", saisie: "misericorde", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "l’Éternel", saisie: "L'eternel", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "l’Éternel", saisie: "L'eternel", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "l’Éternel", saisie: "L'eternel", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "l’Éternel", saisie: "Éternel", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "l’Éternel", saisie: "Éternel", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "l’Éternel", saisie: "Éternel", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "commencement", saisie: "Commencement", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "commencement", saisie: "Commencement", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "commencement", saisie: "Commencement", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Abraham", saisie: "abraham", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Abraham", saisie: "abraham", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Abraham", saisie: "abraham", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Bénédiction", saisie: "benediction", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Bénédiction", saisie: "benediction", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Bénédiction", saisie: "benediction", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "mer", saisie: "mer", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "mer", saisie: "mer", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "mer", saisie: "mer", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "vent", saisie: "vent", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "vent", saisie: "vent", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "vent", saisie: "vent", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "calme", saisie: "calme", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "calme", saisie: "calme", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "calme", saisie: "calme", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "parole", saisie: "parole", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "parole", saisie: "parole", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "parole", saisie: "parole", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "maison", saisie: "maison", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "maison", saisie: "maison", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "maison", saisie: "maison", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "berger", saisie: "berger", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "berger", saisie: "berger", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "berger", saisie: "berger", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "chemin", saisie: "chemin", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "chemin", saisie: "chemin", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "chemin", saisie: "chemin", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "commencement", saisie: "commencement", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "commencement", saisie: "commencement", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "commencement", saisie: "commencement", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "miséricorde", saisie: "miséricorde", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "miséricorde", saisie: "miséricorde", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "miséricorde", saisie: "miséricorde", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Abraham", saisie: "Abraham", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Abraham", saisie: "Abraham", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Abraham", saisie: "Abraham", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "Jérusalem", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "Jérusalem", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "Jérusalem", saisie: "Jérusalem", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "grand calme", saisie: "grand calme", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "grand calme", saisie: "grand calme", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "grand calme", saisie: "grand calme", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut point", severite: lenient, statut: juste, categorie: "accent"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut point", severite: normal, statut: juste, categorie: "accent"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut point", severite: strict, statut: juste, categorie: "accent"}
+- {attendu: "mer", saisie: "mes", severite: lenient, statut: faux, categorie: "faute de frappe"}
+- {attendu: "vent", saisie: "vant", severite: lenient, statut: faux, categorie: "faute de frappe"}
+- {attendu: "roi", saisie: "rai", severite: lenient, statut: faux, categorie: "faute de frappe"}
+- {attendu: "mer", saisie: "mes", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "vent", saisie: "vant", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "roi", saisie: "rai", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "mer", saisie: "mes", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "vent", saisie: "vant", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "roi", saisie: "rai", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "calme", saisie: "clame", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "calme", saisie: "clame", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "calme", saisie: "clame", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "parole", saisie: "parolee", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "parole", saisie: "parolee", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "parole", saisie: "parolee", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "maison", saisie: "maisson", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "maison", saisie: "maisson", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "maison", saisie: "maisson", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "berger", saisie: "beger", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "berger", saisie: "beger", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "berger", saisie: "beger", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "chemin", saisie: "chemni", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "chemin", saisie: "chemni", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "chemin", saisie: "chemni", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "desert", saisie: "dessert", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "desert", saisie: "dessert", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "desert", saisie: "dessert", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "calme", saisie: "palmee", severite: lenient, statut: faux, categorie: "faute de frappe"}
+- {attendu: "maison", saisie: "mesonx", severite: lenient, statut: faux, categorie: "faute de frappe"}
+- {attendu: "calme", saisie: "palmee", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "maison", saisie: "mesonx", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "calme", saisie: "palmee", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "maison", saisie: "mesonx", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "commencement", saisie: "comencement", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "commencement", saisie: "comencement", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "commencement", saisie: "comencement", severite: strict, statut: juste, categorie: "faute de frappe"}
+- {attendu: "commencement", saisie: "comencment", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "commencement", saisie: "comencment", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "commencement", saisie: "comencment", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "misericorde", saisie: "misericord", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "misericorde", saisie: "misercord", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "benediction", saisie: "benedicton", severite: strict, statut: juste, categorie: "faute de frappe"}
+- {attendu: "benediction", saisie: "benedicion", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Jérusalem", saisie: "Jérusalme", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Jérusalem", saisie: "Jérusalme", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Jérusalem", saisie: "Jérusalme", severite: strict, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Abraham", saisie: "Abrahma", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Abraham", saisie: "Abrahma", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Abraham", saisie: "Abrahma", severite: strict, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Moïse", saisie: "Moise", severite: lenient, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Moïse", saisie: "Moise", severite: normal, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Moïse", saisie: "Moise", severite: strict, statut: juste, categorie: "faute de frappe"}
+- {attendu: "Jérusalem", saisie: "Jrusalme", severite: lenient, statut: faux, categorie: "faute de frappe"}
+- {attendu: "Jérusalem", saisie: "Jrusalme", severite: normal, statut: faux, categorie: "faute de frappe"}
+- {attendu: "Jérusalem", saisie: "Jrusalme", severite: strict, statut: faux, categorie: "faute de frappe"}
+- {attendu: "Abraham", saisie: "Abram", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Abraham", saisie: "Abram", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Abraham", saisie: "Abram", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Abram", saisie: "Abraham", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Abram", saisie: "Abraham", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Abram", saisie: "Abraham", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Saül", saisie: "Saul", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Saül", saisie: "Saul", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Saül", saisie: "Saul", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Saul", saisie: "Saül", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Saul", saisie: "Saül", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Saul", saisie: "Saül", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Marie", saisie: "Marthe", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Marie", saisie: "Marthe", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Marie", saisie: "Marthe", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Marthe", saisie: "Marie", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Marthe", saisie: "Marie", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Marthe", saisie: "Marie", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Jacob", saisie: "Jacques", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Jacob", saisie: "Jacques", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Jacob", saisie: "Jacques", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Isaac", saisie: "Ismaël", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Isaac", saisie: "Ismaël", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Isaac", saisie: "Ismaël", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Pierre", saisie: "André", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Pierre", saisie: "André", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Pierre", saisie: "André", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Juda", saisie: "Joseph", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Juda", saisie: "Joseph", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Juda", saisie: "Joseph", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Rachel", saisie: "Léa", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Rachel", saisie: "Léa", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Rachel", saisie: "Léa", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Sara", saisie: "Saraï", severite: lenient, statut: faux, categorie: "homonyme"}
+- {attendu: "Sara", saisie: "Saraï", severite: normal, statut: faux, categorie: "homonyme"}
+- {attendu: "Sara", saisie: "Saraï", severite: strict, statut: faux, categorie: "homonyme"}
+- {attendu: "Abraham", saisie: "Abraham", severite: normal, statut: juste, categorie: "homonyme"}
+- {attendu: "Abram", saisie: "Abram", severite: normal, statut: juste, categorie: "homonyme"}
+- {attendu: "Saül", saisie: "Saül", severite: normal, statut: juste, categorie: "homonyme"}
+- {attendu: "Saul", saisie: "Saul", severite: normal, statut: juste, categorie: "homonyme"}
+- {attendu: "Marie", saisie: "Marie", severite: normal, statut: juste, categorie: "homonyme"}
+- {attendu: "Marthe", saisie: "Marthe", severite: normal, statut: juste, categorie: "homonyme"}
+- {attendu: "il ne mourut point", saisie: "il mourut", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il mourut", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il mourut", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "il mourut", saisie: "il ne mourut pas", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "il mourut", saisie: "il ne mourut pas", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "il mourut", saisie: "il ne mourut pas", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut pas", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut pas", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut pas", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "tu ne tueras point", saisie: "tu tueras", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "tu ne tueras point", saisie: "tu tueras", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "tu ne tueras point", saisie: "tu tueras", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "tu tueras", saisie: "tu ne tueras point", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "tu tueras", saisie: "tu ne tueras point", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "tu tueras", saisie: "tu ne tueras point", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "je ne sais pas", saisie: "je sais", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "je ne sais pas", saisie: "je sais", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "je ne sais pas", saisie: "je sais", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "je sais", saisie: "je ne sais pas", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "je sais", saisie: "je ne sais pas", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "je sais", saisie: "je ne sais pas", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "il n’y a point", saisie: "il y a", severite: lenient, statut: faux, categorie: "négation"}
+- {attendu: "il n’y a point", saisie: "il y a", severite: normal, statut: faux, categorie: "négation"}
+- {attendu: "il n’y a point", saisie: "il y a", severite: strict, statut: faux, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut point", severite: lenient, statut: juste, categorie: "négation"}
+- {attendu: "tu ne tueras point", saisie: "Tu ne tueras point", severite: lenient, statut: juste, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut point", severite: normal, statut: juste, categorie: "négation"}
+- {attendu: "tu ne tueras point", saisie: "Tu ne tueras point", severite: normal, statut: juste, categorie: "négation"}
+- {attendu: "il ne mourut point", saisie: "il ne mourut point", severite: strict, statut: juste, categorie: "négation"}
+- {attendu: "tu ne tueras point", saisie: "Tu ne tueras point", severite: strict, statut: juste, categorie: "négation"}
+- {attendu: "grand calme", saisie: "calme grand", severite: lenient, statut: juste, categorie: "ordre"}
+- {attendu: "grand calme", saisie: "calme grand", severite: normal, statut: faux, categorie: "ordre"}
+- {attendu: "grand calme", saisie: "calme grand", severite: strict, statut: faux, categorie: "ordre"}
+- {attendu: "grand calme", saisie: "grand calme", severite: lenient, statut: juste, categorie: "ordre"}
+- {attendu: "grand calme", saisie: "grand calme", severite: normal, statut: juste, categorie: "ordre"}
+- {attendu: "grand calme", saisie: "grand calme", severite: strict, statut: juste, categorie: "ordre"}
+- {attendu: "pain et vin", saisie: "vin et pain", severite: lenient, statut: juste, categorie: "ordre"}
+- {attendu: "pain et vin", saisie: "vin et pain", severite: normal, statut: faux, categorie: "ordre"}
+- {attendu: "pain et vin", saisie: "vin et pain", severite: strict, statut: faux, categorie: "ordre"}
+- {attendu: "pain et vin", saisie: "pain et vin", severite: lenient, statut: juste, categorie: "ordre"}
+- {attendu: "pain et vin", saisie: "pain et vin", severite: normal, statut: juste, categorie: "ordre"}
+- {attendu: "pain et vin", saisie: "pain et vin", severite: strict, statut: juste, categorie: "ordre"}
+- {attendu: "ciel et terre", saisie: "terre et ciel", severite: lenient, statut: juste, categorie: "ordre"}
+- {attendu: "ciel et terre", saisie: "terre et ciel", severite: normal, statut: faux, categorie: "ordre"}
+- {attendu: "ciel et terre", saisie: "terre et ciel", severite: strict, statut: faux, categorie: "ordre"}
+- {attendu: "ciel et terre", saisie: "ciel et terre", severite: lenient, statut: juste, categorie: "ordre"}
+- {attendu: "ciel et terre", saisie: "ciel et terre", severite: normal, statut: juste, categorie: "ordre"}
+- {attendu: "ciel et terre", saisie: "ciel et terre", severite: strict, statut: juste, categorie: "ordre"}
+- {attendu: "calme", saisie: "tranquille", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "calme", saisie: "tranquille", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "calme", saisie: "tranquille", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "commencement", saisie: "début", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "commencement", saisie: "début", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "commencement", saisie: "début", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "maison", saisie: "demeure", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "maison", saisie: "demeure", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "maison", saisie: "demeure", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "berger", saisie: "pasteur", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "berger", saisie: "pasteur", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "berger", saisie: "pasteur", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "chemin", saisie: "route", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "chemin", saisie: "route", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "chemin", saisie: "route", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "parole", saisie: "mot", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "parole", saisie: "mot", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "parole", saisie: "mot", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "lumière", saisie: "clarté", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "lumière", saisie: "clarté", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "lumière", saisie: "clarté", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "désert", saisie: "solitude", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "désert", saisie: "solitude", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "désert", saisie: "solitude", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "grand calme", saisie: "silence complet", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "grand calme", saisie: "silence complet", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "grand calme", saisie: "silence complet", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "il mourut", saisie: "il décéda", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "il mourut", saisie: "il décéda", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "il mourut", saisie: "il décéda", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "roi", saisie: "souverain", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "roi", saisie: "souverain", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "roi", saisie: "souverain", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "nuit", saisie: "soir", severite: lenient, statut: faux, categorie: "paraphrase"}
+- {attendu: "nuit", saisie: "soir", severite: normal, statut: faux, categorie: "paraphrase"}
+- {attendu: "nuit", saisie: "soir", severite: strict, statut: faux, categorie: "paraphrase"}
+- {attendu: "calme", saisie: "", severite: lenient, statut: faux, categorie: "réponse vide"}
+- {attendu: "calme", saisie: "   ", severite: lenient, statut: faux, categorie: "réponse vide"}
+- {attendu: "Abraham", saisie: "", severite: lenient, statut: faux, categorie: "réponse vide"}
+- {attendu: "grand calme", saisie: "", severite: lenient, statut: faux, categorie: "réponse vide"}
+- {attendu: "calme", saisie: "", severite: normal, statut: faux, categorie: "réponse vide"}
+- {attendu: "calme", saisie: "   ", severite: normal, statut: faux, categorie: "réponse vide"}
+- {attendu: "Abraham", saisie: "", severite: normal, statut: faux, categorie: "réponse vide"}
+- {attendu: "grand calme", saisie: "", severite: normal, statut: faux, categorie: "réponse vide"}
+- {attendu: "calme", saisie: "", severite: strict, statut: faux, categorie: "réponse vide"}
+- {attendu: "calme", saisie: "   ", severite: strict, statut: faux, categorie: "réponse vide"}
+- {attendu: "Abraham", saisie: "", severite: strict, statut: faux, categorie: "réponse vide"}
+- {attendu: "grand calme", saisie: "", severite: strict, statut: faux, categorie: "réponse vide"}
+- {attendu: "calme", saisie: "calme profond", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "calme", saisie: "calme profond", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "calme", saisie: "calme profond", severite: strict, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "Jésus", saisie: "Jésus et Pierre", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "Jésus", saisie: "Jésus et Pierre", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "Jésus", saisie: "Jésus et Pierre", severite: strict, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "Abraham", saisie: "Abraham et Isaac", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "Abraham", saisie: "Abraham et Isaac", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "Abraham", saisie: "Abraham et Isaac", severite: strict, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "mer", saisie: "la mer Rouge", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "mer", saisie: "la mer Rouge", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "mer", saisie: "la mer Rouge", severite: strict, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "vent", saisie: "un grand vent", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "vent", saisie: "un grand vent", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "vent", saisie: "un grand vent", severite: strict, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "maison", saisie: "maison de mon père", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "maison", saisie: "maison de mon père", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "maison", saisie: "maison de mon père", severite: strict, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "commencement", saisie: "commencement du monde entier", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "commencement", saisie: "commencement du monde entier", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "commencement", saisie: "commencement du monde entier", severite: strict, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "berger", saisie: "berger fidèle", severite: lenient, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "berger", saisie: "berger fidèle", severite: normal, statut: faux, categorie: "réponse trop longue"}
+- {attendu: "berger", saisie: "berger fidèle", severite: strict, statut: faux, categorie: "réponse trop longue"}
