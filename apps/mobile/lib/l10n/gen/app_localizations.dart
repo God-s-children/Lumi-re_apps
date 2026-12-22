@@ -187,7 +187,7 @@ abstract class AppLocalizations {
   /// No description provided for @livreProgression.
   ///
   /// In fr, this message translates to:
-  /// **'{vus} versets vus sur {total} ({pourcentage} %)'**
+  /// **'{vus, plural, =0{0 verset vu} =1{1 verset vu} other{{vus} versets vus}} sur {total} ({pourcentage} %)'**
   String livreProgression(int vus, int total, int pourcentage);
 
   /// No description provided for @livreEtatVerrouille.

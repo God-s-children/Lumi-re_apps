@@ -35,7 +35,7 @@
     "placeholders": { "n": { "type": "int", "example": "1" } }
   },
   "livreChargement": "Lecture de votre progression…",
-  "livreProgression": "{vus} versets vus sur {total} ({pourcentage} %)",
+  "livreProgression": "{vus, plural, =0{0 verset vu} =1{1 verset vu} other{{vus} versets vus}} sur {total} ({pourcentage} %)",
   "@livreProgression": {
     "placeholders": {
       "vus": { "type": "int" },

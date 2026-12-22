@@ -169,7 +169,7 @@ void main() {
       scrollable: find.byType(Scrollable).first,
     );
     await toucher(tester, find.text('Marc'));
-    await attendre(tester, find.textContaining('versets vus sur'));
+    await attendre(tester, find.textContaining(RegExp(r'versets? vus? sur')));
   }
 
   testWidgets('J1 : Marc, une série avec 6 réponses fausses, reprise après '
@@ -181,7 +181,7 @@ void main() {
     // 1. Choisir Marc, niveau 1.
     await ouvrirMarc(tester);
     expect(
-      find.textContaining(RegExp(r'^0 versets vus sur')),
+      find.textContaining(RegExp(r'^0 verset vu sur')),
       findsOneWidget,
       reason: 'ce test demande une installation neuve (journal vide)',
     );
@@ -235,7 +235,7 @@ void main() {
       tester,
       find.textContaining('Dernière série : $justes/$total'),
     );
-    expect(find.textContaining(RegExp(r'^0 versets vus sur')), findsNothing);
+    expect(find.textContaining(RegExp(r'^0 verset vu sur')), findsNothing);
     // Les versets manqués ne sont dus que demain : pas encore de révision.
     expect(find.textContaining('à revoir'), findsNothing);
 

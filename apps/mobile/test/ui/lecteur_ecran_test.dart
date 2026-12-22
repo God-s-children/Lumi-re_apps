@@ -6,6 +6,9 @@ import 'package:domain/domain.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/l10n/gen/app_localizations.dart';
+import 'package:lumiere/livre/etat_livre.dart';
+import 'package:lumiere/ui/livre/vue_livre.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'question_support.dart';
@@ -59,6 +62,114 @@ void main() {
     await tester.pumpAndSettle();
     final place2 = find.bySemanticsLabel('Place 2 sur $n : ${items[0]}');
     expect(tester.getSemantics(place2).flagsCollection.isLiveRegion, isTrue);
+    semantique.dispose();
+  });
+
+  /// Les textes, dans l'ordre où le lecteur d'écran les parcourt.
+  List<String> lus(WidgetTester tester) => [
+    for (final n in tester.semantics.simulatedAccessibilityTraversal()) n.label,
+  ];
+
+  testWidgets('la correction se lit dans l\'ordre : le verdict, puis la '
+      'réponse attendue', (tester) async {
+    final semantique = tester.ensureSemantics();
+    final q = questionDu(PatternId.fillBlankChoice);
+    await afficher(
+      tester,
+      q,
+      result: ValidationResult(
+        status: AnswerStatus.incorrect,
+        expectedAnswer: 'foi',
+        referenceVerseIds: q.supportVerseIds,
+      ),
+    );
+    final ordre = lus(tester);
+    final verdict = ordre.indexOf('Ce n\'est pas la bonne réponse.');
+    expect(verdict, isNonNegative);
+    expect(ordre[verdict + 1], 'Réponse attendue : foi');
+    expect(ordre.last, 'Question suivante');
+    semantique.dispose();
+  });
+
+  testWidgets('un niveau se lit dans l\'ordre : son nom, puis comment '
+      'l\'ouvrir', (tester) async {
+    final semantique = tester.ensureSemantics();
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
+        ],
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: Scaffold(
+          body: VueLivre(
+            etat: const EtatLivre(
+              idLivre: 'Mark',
+              versetsVus: 0,
+              versetsEligibles: 650,
+              pourcentage: 0,
+              versetsDus: 0,
+              revisionProposee: false,
+              niveaux: [
+                EtatNiveau(
+                  niveau: 2,
+                  etat: LevelState.locked,
+                  seriesValidees: 0,
+                ),
+              ],
+            ),
+            onSerie: (_) {},
+            onRevision: () {},
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    final ordre = lus(tester);
+    final nom = ordre.indexWhere((t) => t.startsWith('Niveau 2'));
+    expect(nom, isNonNegative);
+    expect(ordre[nom + 1], startsWith('Validez 2 séries'));
+    semantique.dispose();
+  });
+
+  testWidgets('le curseur du lecteur d\'écran va au verdict, puis à la '
+      'question suivante', (tester) async {
+    final semantique = tester.ensureSemantics();
+    final messages = tester.binding.defaultBinaryMessenger;
+    final cibles = <int>[];
+    messages.setMockDecodedMessageHandler<Object?>(
+      SystemChannels.accessibility,
+      (message) async {
+        if (message case {'type': 'focus', 'nodeId': final int id}) {
+          cibles.add(id);
+        }
+        return null;
+      },
+    );
+    addTearDown(
+      () => messages.setMockDecodedMessageHandler<Object?>(
+        SystemChannels.accessibility,
+        null,
+      ),
+    );
+    int noeud(String lu) => tester.getSemantics(find.bySemanticsLabel(lu)).id;
+
+    final q = questionDu(PatternId.fillBlankChoice);
+    await afficher(tester, q);
+    expect(cibles, isEmpty);
+    await afficher(
+      tester,
+      q,
+      result: ValidationResult(
+        status: AnswerStatus.correct,
+        expectedAnswer: 'foi',
+        referenceVerseIds: q.supportVerseIds,
+      ),
+    );
+    expect(cibles, [noeud('Juste !')]);
+    await afficher(tester, questionDu(PatternId.chapter));
+    expect(cibles.last, noeud('Question 3 sur 7'));
+    expect(cibles, hasLength(2));
     semantique.dispose();
   });
 

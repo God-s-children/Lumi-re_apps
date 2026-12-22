@@ -71,7 +71,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String livreProgression(int vus, int total, int pourcentage) {
-    return '$vus versets vus sur $total ($pourcentage %)';
+    String _temp0 = intl.Intl.pluralLogic(
+      vus,
+      locale: localeName,
+      other: '$vus versets vus',
+      one: '1 verset vu',
+      zero: '0 verset vu',
+    );
+    return '$_temp0 sur $total ($pourcentage %)';
   }
 
   @override
