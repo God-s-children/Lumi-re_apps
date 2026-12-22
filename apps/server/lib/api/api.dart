@@ -1,15 +1,25 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show stdout;
 
 import 'package:dart_jsonwebtoken/dart_jsonwebtoken.dart';
 import 'package:domain/domain.dart';
+
+import 'dart:math';
+
+import 'package:postgres/postgres.dart';
 import 'package:shelf/shelf.dart';
 import 'package:shelf_router/shelf_router.dart';
+import 'package:shelf_web_socket/shelf_web_socket.dart';
+import 'package:web_socket_channel/web_socket_channel.dart';
 
 import '../auth/jetons.dart';
 import '../auth/verificateur_google.dart';
 import '../config.dart';
 import '../db/magasin.dart';
+import '../partie/capacite.dart';
+import '../partie/prenom.dart';
+import '../partie/salon.dart';
 
 /// Journal du serveur. Il ne reçoit jamais le corps des requêtes, les
 /// jetons ni les adresses électroniques (LUM-143).
@@ -60,16 +70,26 @@ class ApiLumiere {
     required this.google,
     JournalApi? journal,
     LimiteurDebit? limiteur,
+    CapaciteParties? capacite,
+    SalonDirect? salon,
+    DateTime Function()? maintenant,
     this.signalerErreur,
   }) : journal = journal ?? const JournalConsole(),
-       limiteur = limiteur ?? LimiteurDebit();
+       limiteur = limiteur ?? LimiteurDebit(),
+       capacite = capacite ?? CapaciteParties.depuisDisque(),
+       salon = salon ?? SalonDirect(),
+       maintenant = maintenant ?? DateTime.now;
 
   final ConfigServeur config;
   final MagasinPostgres magasin;
   final VerificateurGoogle google;
   final JournalApi journal;
   final LimiteurDebit limiteur;
+  final CapaciteParties capacite;
+  final SalonDirect salon;
+  final DateTime Function() maintenant;
   final void Function(Object erreur)? signalerErreur;
+  final Random _tirage = Random.secure();
 
   static const _tailleMax = 1024 * 1024;
 
@@ -82,14 +102,25 @@ class ApiLumiere {
       ..post('/v1/evenements', _envoyer)
       ..get('/v1/evenements', _recevoir)
       ..delete('/v1/compte', _supprimer)
-      ..get('/v1/compte/export', _exporter);
+      ..get('/v1/compte/export', _exporter)
+      ..post('/v1/parties', _creerPartie)
+      ..get('/v1/parties/<code>', _lirePartie)
+      ..post('/v1/parties/<code>/rejoindre', _rejoindre)
+      ..post('/v1/parties/<code>/quitter', _quitter)
+      ..post('/v1/parties/<code>/places', _places);
 
     final pipeline = Pipeline()
         .addMiddleware(_journaliser())
         .addMiddleware(_cors())
         .addMiddleware(_erreurs())
         .addHandler(routeur.call);
-    return pipeline;
+    // Le WebSocket détourne la requête : il reste hors des middlewares qui
+    // attendent une réponse HTTP ordinaire.
+    return (requete) {
+      final direct = _websocket(requete);
+      if (direct != null) return direct;
+      return pipeline(requete);
+    };
   }
 
   Future<Response> _sante(Request requete) async {
@@ -125,6 +156,10 @@ class ApiLumiere {
       id: uuidV4(),
       googleSub: identite.sub,
       email: identite.email,
+      nomAffiche: prenomAffiche(
+        givenName: identite.givenName,
+        name: identite.name,
+      ),
     );
     final appareil = await magasin.creerAppareil(
       id: uuidV4(),
@@ -304,6 +339,375 @@ class ApiLumiere {
     return _json(200, export);
   }
 
+  Future<Response> _creerPartie(Request requete) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    final jeton = session as JetonAcces;
+    if (!_debitUtilisateur(jeton)) {
+      return _erreur(429, 'debit', 'Trop de requêtes.');
+    }
+    final corps = await _corps(requete);
+    if (corps is Response) return corps;
+    final carte = corps as Map<String, Object?>;
+    final livre = carte['livre'];
+    final niveau = carte['niveau'];
+    final places = carte['places'];
+    if (livre is! String || livre.isEmpty || niveau is! int || places is! int) {
+      return _erreur(400, 'requete', 'livre, niveau et places sont requis.');
+    }
+    if (!placesAcceptees(places)) {
+      return _erreur(400, 'places', 'Choisissez 2, 3 ou 4 places.');
+    }
+    if (niveau < 1 || niveau > 10) {
+      return _erreur(400, 'niveau', 'Le niveau va de 1 à 10.');
+    }
+    if (!capacite.suffisant(livre, niveau)) {
+      return _erreur(
+        400,
+        'livre_insuffisant',
+        'Ce livre n\'a pas assez de versets pour ce niveau.',
+      );
+    }
+    final maintenantUtc = maintenant().toUtc();
+    final deja = await magasin.creationsDepuis(
+      jeton.userId,
+      maintenantUtc.subtract(const Duration(hours: 1)),
+    );
+    if (deja >= 10) {
+      return _erreur(429, 'debit', 'Trop de salles créées.');
+    }
+    final utilisateur = await magasin.utilisateurParId(jeton.userId);
+    if (utilisateur == null) {
+      return _erreur(401, 'auth', 'Compte introuvable.');
+    }
+    final code = await _codeLibre();
+    final expire = maintenantUtc.add(dureeCode);
+    await magasin.creerSalle(
+      id: uuidV4(),
+      code: code,
+      hoteId: jeton.userId,
+      nomHote: utilisateur.nomAffiche,
+      livre: livre,
+      niveau: niveau,
+      places: places,
+      graine: _tirage.nextInt(0x7fffffff),
+      creeeLe: maintenantUtc,
+      expireLe: expire,
+    );
+    return _json(200, {
+      'code': code,
+      'places': places,
+      'expireLe': expire.toIso8601String(),
+    });
+  }
+
+  Future<Response> _lirePartie(Request requete, String code) async {
+    final salle = await _salleMembre(requete, code);
+    if (salle is Response) return salle;
+    return _json(200, await _etat(salle as Salle));
+  }
+
+  Future<Response> _rejoindre(Request requete, String code) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    final jeton = session as JetonAcces;
+    if (!_debitUtilisateur(jeton)) {
+      return _erreur(429, 'debit', 'Trop de requêtes.');
+    }
+    final normalise = normaliserCode(code);
+    final utilisateur = await magasin.utilisateurParId(jeton.userId);
+    if (utilisateur == null) {
+      return _erreur(401, 'auth', 'Compte introuvable.');
+    }
+    Map<String, Object?>? etat;
+    final resultat = await magasin.avecSalleVerrouillee(normalise, (
+      tx,
+      ouverte,
+    ) async {
+      final refus = _refusSalle(ouverte);
+      if (refus != null) return refus;
+      if (await magasin.estMembre(ouverte.id, jeton.userId, session: tx)) {
+        return _json(200, await _etat(ouverte, session: tx));
+      }
+      if (ouverte.statut != 'attente') {
+        return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
+      }
+      final joueurs = await magasin.joueursDe(ouverte.id, session: tx);
+      if (joueurs.length >= ouverte.places) {
+        return _erreur(409, 'salle_pleine', 'La salle est pleine.');
+      }
+      await magasin.ajouterJoueur(
+        salleId: ouverte.id,
+        compteId: jeton.userId,
+        nom: utilisateur.nomAffiche,
+        quand: maintenant().toUtc(),
+        session: tx,
+      );
+      final apres = await magasin.joueursDe(ouverte.id, session: tx);
+      final commencee = apres.length >= ouverte.places;
+      if (commencee) {
+        await magasin.changerStatut(ouverte.id, 'enCours', session: tx);
+      }
+      etat = await _etat(
+        commencee ? ouverte.avec(statut: 'enCours') : ouverte,
+        session: tx,
+      );
+      return _json(200, etat!);
+    });
+    if (resultat == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
+    }
+    if (etat != null) {
+      salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
+    }
+    return resultat;
+  }
+
+  Future<Response> _quitter(Request requete, String code) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    final jeton = session as JetonAcces;
+    final normalise = normaliserCode(code);
+    var annulee = false;
+    Map<String, Object?>? etat;
+    final resultat = await magasin.avecSalleVerrouillee(normalise, (
+      tx,
+      salle,
+    ) async {
+      if (!await magasin.estMembre(salle.id, jeton.userId, session: tx)) {
+        return _erreur(403, 'interdit', 'Vous n\'êtes pas dans cette salle.');
+      }
+      if (salle.statut == 'attente' && salle.hoteId == jeton.userId) {
+        await magasin.changerStatut(salle.id, 'annulee', session: tx);
+        annulee = true;
+        return _json(200, {'statut': 'annulee'});
+      }
+      if (salle.statut != 'attente') {
+        return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
+      }
+      await magasin.retirerJoueur(salle.id, jeton.userId, session: tx);
+      etat = await _etat(salle, session: tx);
+      return _json(200, etat!);
+    });
+    if (resultat == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
+    }
+    if (annulee) {
+      salon.diffuser(normalise, {
+        'type': 'annulee',
+        'message': 'La partie a été annulée',
+      });
+    } else if (etat != null) {
+      salon.fermerCompte(normalise, jeton.userId);
+      salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
+    }
+    return resultat;
+  }
+
+  Future<Response> _places(Request requete, String code) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    final jeton = session as JetonAcces;
+    final corps = await _corps(requete);
+    if (corps is Response) return corps;
+    final places = (corps as Map<String, Object?>)['places'];
+    if (places is! int) {
+      return _erreur(400, 'requete', 'places est requis.');
+    }
+    final normalise = normaliserCode(code);
+    Map<String, Object?>? etat;
+    final resultat = await magasin.avecSalleVerrouillee(normalise, (
+      tx,
+      ouverte,
+    ) async {
+      final refus = _refusSalle(ouverte);
+      if (refus != null) return refus;
+      if (ouverte.hoteId != jeton.userId) {
+        return _erreur(403, 'hote', 'Seul l\'hôte peut changer les places.');
+      }
+      if (ouverte.statut != 'attente') {
+        return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
+      }
+      final joueurs = await magasin.joueursDe(ouverte.id, session: tx);
+      if (!placesAcceptees(places) ||
+          places > ouverte.places ||
+          places < joueurs.length) {
+        return _erreur(
+          400,
+          'places',
+          'Le nombre de places ne peut que baisser, sans passer sous les présents ni sous 2.',
+        );
+      }
+      await magasin.changerPlaces(ouverte.id, places, session: tx);
+      final commencee = joueurs.length >= places;
+      if (commencee) {
+        await magasin.changerStatut(ouverte.id, 'enCours', session: tx);
+      }
+      etat = await _etat(
+        ouverte.avec(
+          places: places,
+          statut: commencee ? 'enCours' : ouverte.statut,
+        ),
+        session: tx,
+      );
+      return _json(200, etat!);
+    });
+    if (resultat == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
+    }
+    if (etat != null) {
+      salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
+    }
+    return resultat;
+  }
+
+  Future<Object> _salleMembre(Request requete, String code) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    final jeton = session as JetonAcces;
+    final salle = await magasin.salleParCode(normaliserCode(code));
+    if (salle == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
+    }
+    if (!await magasin.estMembre(salle.id, jeton.userId)) {
+      return _erreur(403, 'interdit', 'Vous n\'êtes pas dans cette salle.');
+    }
+    return salle;
+  }
+
+  Response? _refusSalle(Salle? salle) {
+    if (salle == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
+    }
+    if (salle.statut == 'annulee') {
+      return _erreur(409, 'annulee', 'La partie a été annulée.');
+    }
+    if (salle.statut == 'attente' &&
+        !maintenant().toUtc().isBefore(salle.expireLe)) {
+      return _erreur(410, 'expiree', 'Ce code a expiré.');
+    }
+    return null;
+  }
+
+  Future<Map<String, Object?>> _etat(Salle salle, {Session? session}) async {
+    final joueurs = await magasin.joueursDe(salle.id, session: session);
+    return {
+      'code': salle.code,
+      'livre': salle.livre,
+      'niveau': salle.niveau,
+      'places': salle.places,
+      'statut': salle.statut,
+      'hoteId': salle.hoteId,
+      'expireLe': salle.expireLe.toIso8601String(),
+      'presents': [
+        for (final joueur in joueurs)
+          {'compteId': joueur.compteId, 'nom': joueur.nom},
+      ],
+      'attendus': salle.places - joueurs.length,
+    };
+  }
+
+  Future<String> _codeLibre() async {
+    final pris = await magasin.codesOuverts();
+    for (var essai = 0; essai < 20; essai++) {
+      final code = codeDepuisTirage(_tirage.nextInt(0x7fffffff), pris);
+      if (!pris.contains(code)) return code;
+    }
+    throw StateError('Aucun code disponible.');
+  }
+
+  Future<Response>? _websocket(Request requete) {
+    final morceaux = requete.url.path
+        .split('/')
+        .where((morceau) => morceau.isNotEmpty)
+        .toList();
+    if (requete.method != 'GET' ||
+        morceaux.length != 3 ||
+        morceaux[0] != 'v1' ||
+        morceaux[1] != 'parties' ||
+        requete.headers['upgrade']?.toLowerCase() != 'websocket') {
+      return null;
+    }
+    final code = normaliserCode(morceaux[2]);
+    return _ouvrirWebsocket(requete, code);
+  }
+
+  Future<Response> _ouvrirWebsocket(Request requete, String code) async {
+    final deja = _jetonWebsocket(requete);
+    final handler = webSocketHandler((canal, _) {
+      _brancherWebsocket(canal, code, deja);
+    });
+    return await handler(requete);
+  }
+
+  void _brancherWebsocket(
+    WebSocketChannel canal,
+    String code,
+    JetonAcces? deja,
+  ) {
+    var entre = false;
+    final attente = deja == null
+        ? Timer(const Duration(seconds: 5), () {
+            if (!entre) canal.sink.close();
+          })
+        : null;
+    Future<void> entrer(JetonAcces jeton) async {
+      if (entre) return;
+      entre = true;
+      attente?.cancel();
+      try {
+        final salle = await magasin.salleParCode(code);
+        if (salle == null || !await magasin.estMembre(salle.id, jeton.userId)) {
+          canal.sink.close();
+          return;
+        }
+        salon.ajouter(code, jeton.userId, canal);
+        final etat = await _etat(salle);
+        canal.sink.add(jsonEncode({'type': 'salle', 'salle': etat}));
+      } on Object catch (erreur) {
+        signalerErreur?.call(erreur);
+        journal.ecrire('GET v1/parties/* 500');
+        salon.retirer(code, canal);
+        canal.sink.close();
+      }
+    }
+
+    if (deja != null) unawaited(entrer(deja));
+    canal.stream.listen(
+      (brut) {
+        if (deja != null || entre) return;
+        final jeton = _jetonMessage(brut);
+        if (jeton == null) {
+          canal.sink.close();
+          return;
+        }
+        unawaited(entrer(jeton));
+      },
+      onDone: () => salon.retirer(code, canal),
+      onError: (_) => salon.retirer(code, canal),
+    );
+  }
+
+  JetonAcces? _jetonMessage(Object? brut) {
+    try {
+      final message = jsonDecode('$brut');
+      if (message is! Map || message['type'] != 'auth') return null;
+      final acces = message['acces'];
+      if (acces is! String || acces.isEmpty) return null;
+      return lireAcces(acces, config.jwtSecret);
+    } on Object {
+      return null;
+    }
+  }
+
+  JetonAcces? _jetonWebsocket(Request requete) {
+    final entete = requete.headers['authorization'];
+    if (entete != null && entete.startsWith('Bearer ')) {
+      return lireAcces(entete.substring(7), config.jwtSecret);
+    }
+    return null;
+  }
+
   Future<Response> _remettreJetons({
     required Utilisateur utilisateur,
     required Appareil appareil,
@@ -436,7 +840,7 @@ class ApiLumiere {
     return (requete) async {
       final reponse = await interne(requete);
       journal.ecrire(
-        '${requete.method} ${requete.url.path} ${reponse.statusCode}',
+        '${requete.method} ${_cheminJournal(requete.url.path)} ${reponse.statusCode}',
       );
       return reponse;
     };
@@ -468,7 +872,9 @@ class ApiLumiere {
         return await interne(requete);
       } on Object catch (erreur) {
         signalerErreur?.call(erreur);
-        journal.ecrire('${requete.method} ${requete.url.path} 500');
+        journal.ecrire(
+          '${requete.method} ${_cheminJournal(requete.url.path)} 500',
+        );
         return _erreur(500, 'interne', 'Erreur interne.');
       }
     };
@@ -487,6 +893,9 @@ class ApiLumiere {
   Response _erreur(int statut, String code, String message) =>
       _json(statut, {'erreur': code, 'message': message});
 }
+
+String _cheminJournal(String chemin) =>
+    chemin.replaceFirst(RegExp(r'v1/parties/[^/]+'), 'v1/parties/*');
 
 bool _uuid(String valeur) => RegExp(
   r'^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$',

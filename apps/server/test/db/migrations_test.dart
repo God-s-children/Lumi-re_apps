@@ -18,17 +18,27 @@ void main() {
     await connexion.execute('CREATE SCHEMA public');
     final dossier = Directory('migrations');
     final premiere = await migrer(connexion, dossier);
-    expect(premiere, 1);
+    expect(premiere, 2);
     final seconde = await migrer(connexion, dossier);
     expect(seconde, 0);
     final compte = await connexion.execute(
       'SELECT COUNT(*) AS n FROM schema_migrations',
     );
-    expect(compte.first.toColumnMap()['n'], 1);
+    expect(compte.first.toColumnMap()['n'], 2);
     final tables = await connexion.execute(
       "SELECT tablename FROM pg_tables WHERE schemaname = 'public'",
     );
     final noms = tables.map((l) => l.toColumnMap()['tablename']).toSet();
-    expect(noms, containsAll(['users', 'devices', 'refresh_tokens', 'events']));
+    expect(
+      noms,
+      containsAll([
+        'users',
+        'devices',
+        'refresh_tokens',
+        'events',
+        'salles',
+        'salle_joueurs',
+      ]),
+    );
   });
 }
