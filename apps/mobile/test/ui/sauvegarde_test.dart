@@ -66,13 +66,14 @@ void main() {
             ),
           ),
         ],
-        child: const MaterialApp(
-          localizationsDelegates: [
+        child: MaterialApp(
+          localizationsDelegates: const [
             AppLocalizations.delegate,
             ...GlobalMaterialLocalizations.delegates,
           ],
           supportedLocales: AppLocalizations.supportedLocales,
-          home: Scaffold(body: SectionSauvegarde()),
+          // Dans une liste, comme dans les paramètres.
+          home: Scaffold(body: ListView(children: const [SectionSauvegarde()])),
         ),
       ),
     );
@@ -135,5 +136,16 @@ void main() {
     fichiers.enPanne = false;
     await toucher(tester, 'Exporter ma progression');
     expect(fichiers.donne, isNotNull);
+  });
+
+  testWidgets('au lecteur d\'écran, le titre est un nœud à part', (
+    tester,
+  ) async {
+    final semantique = tester.ensureSemantics();
+    await monter(tester);
+    final titre = tester.getSemantics(find.text('Sauvegarde'));
+    expect(titre.label, 'Sauvegarde');
+    expect(titre.childrenCount, 0);
+    semantique.dispose();
   });
 }

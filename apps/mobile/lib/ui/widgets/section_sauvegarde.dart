@@ -79,7 +79,9 @@ class _SectionSauvegardeState extends ConsumerState<SectionSauvegarde> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        // Son propre nœud : sinon le titre englobe toute la section.
         Semantics(
+          container: true,
           header: true,
           child: Text(
             l10n.sauvegardeTitre,
