@@ -12,6 +12,13 @@ import '../widgets/titre_barre.dart';
 /// ensemble).
 const String versionApplication = '1.0.0';
 
+/// Le numéro de construction (après le « + » du même fichier, ou celui de
+/// `--build-number`), pour les rapports de plantage (LUM-107).
+const String buildApplication = String.fromEnvironment(
+  'FLUTTER_BUILD_NUMBER',
+  defaultValue: '1',
+);
+
 /// La version du corpus installé.
 final versionCorpusProvider = FutureProvider<String>((ref) async {
   final donnees = await ref.watch(coucheDonneesProvider.future);

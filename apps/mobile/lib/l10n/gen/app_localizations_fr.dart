@@ -252,6 +252,13 @@ class AppLocalizationsFr extends AppLocalizations {
       'Ouvre un courriel, que vous relisez avant de l\'envoyer';
 
   @override
+  String get parametresRapports => 'Envoyer les rapports de plantage';
+
+  @override
+  String get parametresRapportsDetail =>
+      'Aide à corriger les pannes. Ni vos réponses, ni votre compte n\'y figurent';
+
+  @override
   String get parametresAProposDetail =>
       'Sources du texte, licences, confidentialité';
 
@@ -582,6 +589,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get outilsTestLigneAucune => 'Celle du niveau';
 
   @override
+  String get outilsTestProvoquerErreur => 'Provoquer une erreur';
+
+  @override
   String get calculEnCours => 'Calcul en cours';
 
   @override
@@ -776,7 +786,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aProposConfidentialiteTexte =>
-      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
 
   @override
   String get compteAnnuler => 'Annuler';
