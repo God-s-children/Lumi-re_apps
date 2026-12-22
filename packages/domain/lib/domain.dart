@@ -31,6 +31,7 @@ export 'validator/lexicons.dart';
 export 'validator/proper_names.dart';
 export 'validator/typed_input.dart';
 export 'generator/generator.dart';
+export 'partie/partie.dart';
 
 /// Version du paquet `domain`.
 
