@@ -228,7 +228,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get bandeauStockage =>
-      'Votre navigateur peut effacer vos données de Lumière s\'il manque de place.';
+      'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.';
 
   @override
   String get bandeauStockageCompris => 'Compris';
@@ -653,6 +653,51 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get compteTitre => 'Compte';
+
+  @override
+  String get sauvegardeTitre => 'Sauvegarde';
+
+  @override
+  String get sauvegardeExporter => 'Exporter ma progression';
+
+  @override
+  String get sauvegardeExporterDetail =>
+      'Garder toutes vos réponses dans un fichier';
+
+  @override
+  String get sauvegardeImporter => 'Importer une sauvegarde';
+
+  @override
+  String get sauvegardeImporterDetail =>
+      'Ajouter les réponses d\'un fichier, sans rien effacer ici';
+
+  @override
+  String sauvegardeImportee(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n réponses ajoutées.',
+      one: '1 réponse ajoutée.',
+      zero: 'Rien de nouveau : ces réponses étaient déjà là.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get sauvegardeIllisible =>
+      'Ce fichier n\'est pas une sauvegarde de Lumière, ou il est abîmé. Rien n\'a changé.';
+
+  @override
+  String get sauvegardeVersionInconnue =>
+      'Cette sauvegarde vient d\'une autre version de Lumière. Mettez l\'application à jour, puis réessayez.';
+
+  @override
+  String get sauvegardeEchecExport =>
+      'La sauvegarde n\'a pas pu être créée. Réessayez.';
+
+  @override
+  String get sauvegardeEchecImport =>
+      'Le fichier n\'a pas pu être importé. Réessayez.';
 
   @override
   String get supprimerCompteTexte =>

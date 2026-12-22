@@ -433,7 +433,7 @@ abstract class AppLocalizations {
   /// No description provided for @bandeauStockage.
   ///
   /// In fr, this message translates to:
-  /// **'Votre navigateur peut effacer vos données de Lumière s\'il manque de place.'**
+  /// **'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.'**
   String get bandeauStockage;
 
   /// No description provided for @bandeauStockageCompris.
@@ -1035,6 +1035,66 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Compte'**
   String get compteTitre;
+
+  /// No description provided for @sauvegardeTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sauvegarde'**
+  String get sauvegardeTitre;
+
+  /// No description provided for @sauvegardeExporter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Exporter ma progression'**
+  String get sauvegardeExporter;
+
+  /// No description provided for @sauvegardeExporterDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Garder toutes vos réponses dans un fichier'**
+  String get sauvegardeExporterDetail;
+
+  /// No description provided for @sauvegardeImporter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Importer une sauvegarde'**
+  String get sauvegardeImporter;
+
+  /// No description provided for @sauvegardeImporterDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter les réponses d\'un fichier, sans rien effacer ici'**
+  String get sauvegardeImporterDetail;
+
+  /// No description provided for @sauvegardeImportee.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =0{Rien de nouveau : ces réponses étaient déjà là.} =1{1 réponse ajoutée.} other{{n} réponses ajoutées.}}'**
+  String sauvegardeImportee(int n);
+
+  /// No description provided for @sauvegardeIllisible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce fichier n\'est pas une sauvegarde de Lumière, ou il est abîmé. Rien n\'a changé.'**
+  String get sauvegardeIllisible;
+
+  /// No description provided for @sauvegardeVersionInconnue.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cette sauvegarde vient d\'une autre version de Lumière. Mettez l\'application à jour, puis réessayez.'**
+  String get sauvegardeVersionInconnue;
+
+  /// No description provided for @sauvegardeEchecExport.
+  ///
+  /// In fr, this message translates to:
+  /// **'La sauvegarde n\'a pas pu être créée. Réessayez.'**
+  String get sauvegardeEchecExport;
+
+  /// No description provided for @sauvegardeEchecImport.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le fichier n\'a pas pu être importé. Réessayez.'**
+  String get sauvegardeEchecImport;
 
   /// No description provided for @supprimerCompteTexte.
   ///

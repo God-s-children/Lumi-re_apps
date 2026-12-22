@@ -123,7 +123,7 @@
   "erreurCourrielImpossible": "Aucune application de courriel n'a pu être ouverte.",
   "chargementCorpus": "Préparation des versets…",
   "chargementCorpusDetail": "Lumière télécharge les versets une seule fois : ensuite, l'application démarre directement.",
-  "bandeauStockage": "Votre navigateur peut effacer vos données de Lumière s'il manque de place.",
+  "bandeauStockage": "Votre navigateur peut effacer vos données de Lumière s'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.",
   "bandeauStockageCompris": "Compris",
   "diagnosticTitre": "Diagnostic (développement)",
   "diagnosticStockage": "Stockage : {nom}",
@@ -363,6 +363,19 @@
   "compteSupprimer1": "Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.",
   "compteSupprimer2": "Confirmez une seconde fois la suppression du compte.",
   "compteTitre": "Compte",
+  "sauvegardeTitre": "Sauvegarde",
+  "sauvegardeExporter": "Exporter ma progression",
+  "sauvegardeExporterDetail": "Garder toutes vos réponses dans un fichier",
+  "sauvegardeImporter": "Importer une sauvegarde",
+  "sauvegardeImporterDetail": "Ajouter les réponses d'un fichier, sans rien effacer ici",
+  "sauvegardeImportee": "{n, plural, =0{Rien de nouveau : ces réponses étaient déjà là.} =1{1 réponse ajoutée.} other{{n} réponses ajoutées.}}",
+  "@sauvegardeImportee": {
+    "placeholders": { "n": { "type": "int", "example": "312" } }
+  },
+  "sauvegardeIllisible": "Ce fichier n'est pas une sauvegarde de Lumière, ou il est abîmé. Rien n'a changé.",
+  "sauvegardeVersionInconnue": "Cette sauvegarde vient d'une autre version de Lumière. Mettez l'application à jour, puis réessayez.",
+  "sauvegardeEchecExport": "La sauvegarde n'a pas pu être créée. Réessayez.",
+  "sauvegardeEchecImport": "Le fichier n'a pas pu être importé. Réessayez.",
   "supprimerCompteTexte": "Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n'avez plus l'application, écrivez à l'adresse de contact du domaine dès qu'il est en place. Aucun domaine n'est acheté pour l'instant.",
   "supprimerCompteTitre": "Supprimer un compte"
 }
