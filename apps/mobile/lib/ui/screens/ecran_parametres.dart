@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../crash/rapports_plantage.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/apparence.dart';
 import '../../sync/session_compte.dart';
@@ -135,6 +136,19 @@ class EcranParametres extends ConsumerWidget {
                 'Lumière $versionApplication ($plateforme)',
               ),
             ),
+            // Sans adresse d'envoi, rien ne part : le réglage n'aurait
+            // aucun effet.
+            if (ref.watch(adresseRapportsProvider).isNotEmpty)
+              SwitchListTile(
+                secondary: const Icon(Icons.bug_report_outlined),
+                title: Text(l10n.parametresRapports),
+                subtitle: Text(l10n.parametresRapportsDetail),
+                contentPadding: const EdgeInsets.symmetric(horizontal: 8),
+                value: ref.watch(envoiRapportsProvider),
+                onChanged: (envoyer) => ref
+                    .read(envoiRapportsProvider.notifier)
+                    .choisir(envoyer: envoyer),
+              ),
             ListTile(
               leading: const Icon(Icons.info_outline),
               title: Text(l10n.aProposTitre),
