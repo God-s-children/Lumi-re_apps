@@ -72,7 +72,10 @@ void main() {
     final ligne = File('pubspec.yaml')
         .readAsLinesSync()
         .firstWhere((l) => l.startsWith('version:'));
-    expect(ligne.split(':').last.trim().split('+').first, versionApplication);
+    expect(
+      ligne.split(':').last.trim(),
+      '$versionApplication+$buildApplication',
+    );
   });
 
   testWidgets('les licences des bibliothèques s\'ouvrent', (tester) async {

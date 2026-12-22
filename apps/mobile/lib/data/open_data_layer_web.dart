@@ -191,7 +191,7 @@ Future<Uint8List> _verifiedCorpus(Map<String, dynamic> manifest) async {
   Uint8List bytes;
   try {
     bytes = await _gunzip(await _download(url));
-    checkCorpusBytes(bytes, manifest);
+    await _check(bytes, manifest);
   } on CorpusIntegrityException {
     bytes = await _gunzip(
       await _download(
@@ -200,9 +200,28 @@ Future<Uint8List> _verifiedCorpus(Map<String, dynamic> manifest) async {
             .toString(),
       ),
     );
-    checkCorpusBytes(bytes, manifest);
+    await _check(bytes, manifest);
   }
-  return withUserVersion(bytes, CorpusDatabase.version);
+  setUserVersion(bytes, CorpusDatabase.version);
+  return bytes;
+}
+
+/// [checkCorpusBytes], avec l'empreinte calculée par le navigateur
+/// (`crypto.subtle`), hors du fil de l'interface. En Dart, 25 Mo figeaient
+/// l'écran plusieurs secondes sur un téléphone (LUM-112). `crypto.subtle`
+/// n'existe qu'en HTTPS (ou en local) : sinon, le calcul se fait en Dart.
+Future<void> _check(Uint8List bytes, Map<String, dynamic> manifest) async {
+  String? actual;
+  if (web.window.isSecureContext) {
+    final digest = await web.window.crypto.subtle
+        .digest('SHA-256'.toJS, bytes.toJS)
+        .toDart;
+    actual = [
+      for (final b in (digest! as JSArrayBuffer).toDart.asUint8List())
+        b.toRadixString(16).padLeft(2, '0'),
+    ].join();
+  }
+  checkCorpusBytes(bytes, manifest, actualSha256: actual);
 }
 
 /// [bytes] décompressé par le navigateur (`DecompressionStream`, natif et
