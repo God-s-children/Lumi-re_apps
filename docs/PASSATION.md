@@ -1,5 +1,22 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
+
+**Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**
+- Web, deux onglets : un seul est actif, l'autre propose « Continuer ici » et reprend seul quand le premier se ferme (`lib/data/onglet_web.dart`, `lib/providers/onglet.dart`). La couche de données ne s'ouvre que dans l'onglet actif.
+- Web, stockage effacé : un message dédié et « Recharger la page ».
+- Web, erreurs asynchrones : elles n'affichaient rien, car le moteur Web n'appelle pas `PlatformDispatcher.onError`. `main` passe maintenant par `lancerAvecGarde`.
+- `docs/qualite/robustesse.md` : les tests par cas, la liste manuelle et les anomalies. `integration_test/robustesse_test.dart` : arrêt brutal et horloge sur Android.
+
+**À savoir** : dans un test qui ouvre l'application, remplacer `ouvrirDonneesProvider` (ou `coucheDonneesProvider`) par une couche en mémoire ; la vraie base n'aboutit pas sous l'horloge simulée. Sur le Web, une erreur asynchrone jusqu'ici muette remplace désormais la page : rattraper celles qui sont sans gravité.
+
+**Vérifié** : 400 tests et analyse ; Chrome (deux onglets, réseau coupé, stockage effacé) ; émulateur Android (mode avion, application tuée, horloge et fuseau), `robustesse_test.dart` et J1.
+
+**Reste** : Firefox, Safari et un vrai téléphone ; recharger la page sans réseau ne marche pas (pas de service worker).
+
+---
+
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-102, introduction, paramètres et « À propos »
 
 **Fait (branche `lum-102-introduction-a-propos`, depuis `main` après #230 et #231)**
