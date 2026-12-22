@@ -54,6 +54,8 @@ Future<void> main(List<String> arguments) async {
       _allocation();
     case 'sample':
       _sample(arguments.sublist(1));
+    case 'sample-report':
+      _sampleReport();
     case 'questions-sample':
       await _questionsSample(arguments.sublist(1));
     case 'questions-report':
@@ -511,16 +513,17 @@ void _build(List<String> options) {
   }
 }
 
-/// `sample --livre X [--n 50] [--graine 1] [--forcer]` : tire un
-/// échantillon reproductible du livre X et écrit
-/// `docs/relectures/<X>.csv` pour la relecture du palier A (LUM-028).
-/// Refuse d'écraser un fichier existant (déjà relu, peut-être) sans
-/// `--forcer`.
+/// `sample [--livre X] [--n 50] [--graine 1] [--forcer]` : tire un
+/// échantillon reproductible et écrit `docs/relectures/<X>.csv` pour la
+/// relecture du palier A (LUM-028, LUM-029). Sans `--livre`, tire les 66
+/// livres. Avec `--livre`, refuse d'écraser un fichier existant sans
+/// `--forcer`. Sans `--livre`, saute les fichiers déjà présents.
 void _sample(List<String> options) {
   String? livre;
   var n = 50;
   var graine = 1;
   var forcer = false;
+  var invalide = false;
   for (var i = 0; i < options.length; i++) {
     final valeur = i + 1 < options.length ? options[i + 1] : null;
     switch (options[i]) {
@@ -536,45 +539,104 @@ void _sample(List<String> options) {
       case '--forcer':
         forcer = true;
       default:
-        livre = null;
+        invalide = true;
         i = options.length;
     }
   }
-  if (livre == null || n < 1 || !codesLivres.any((l) => l.osis == livre)) {
+  if (invalide ||
+      n < 1 ||
+      (livre != null && !codesLivres.any((l) => l.osis == livre))) {
     stderr.writeln(
-      'Usage : sample --livre <code OSIS> [--n 50] [--graine 1] [--forcer]',
+      'Usage : sample [--livre <code OSIS>] [--n 50] [--graine 1] [--forcer]',
     );
     exitCode = 64;
     return;
   }
   final racine = trouverRacine(Directory.current);
   final data = p.join(racine.path, 'data');
-  final sortie = File(p.join(racine.path, 'docs', 'relectures', '$livre.csv'));
-  if (sortie.existsSync() && !forcer) {
-    stderr.writeln(
-      '${p.relative(sortie.path, from: racine.path)} existe déjà '
-      '(peut-être déjà relu) : ajoutez --forcer pour le remplacer.',
+  final livres = livre == null
+      ? [for (final l in codesLivres) l.osis]
+      : [livre];
+  // Même texte (NFC) et mêmes lexiques que le corpus (LUM-016).
+  final lexiques = LexiquesPalierA.lire(data);
+  for (final id in livres) {
+    final sortie = File(p.join(racine.path, 'docs', 'relectures', '$id.csv'));
+    if (sortie.existsSync() && !forcer) {
+      if (livre != null) {
+        stderr.writeln(
+          '${p.relative(sortie.path, from: racine.path)} existe déjà '
+          '(peut-être déjà relu) : ajoutez --forcer pour le remplacer.',
+        );
+        exitCode = 1;
+        return;
+      }
+      stdout.writeln(
+        '${p.relative(sortie.path, from: racine.path)} existe déjà, ignoré.',
+      );
+      continue;
+    }
+    final versets = textesVersets(data, livre: id);
+    final statuts = statutsEligibilite(data, versets, lexiques);
+    final calcul = lexiques.masquables(versets);
+    final lignes = lignesRelecture(
+      tirerEchantillon(versets, n, graine),
+      statuts,
+      calcul,
     );
+    sortie
+      ..createSync(recursive: true)
+      ..writeAsStringSync(echantillonEnCsv(lignes));
+    stdout.writeln(
+      '$id : ${lignes.length} versets sur ${versets.length} '
+      '(graine $graine) : ${p.relative(sortie.path, from: racine.path)}',
+    );
+  }
+}
+
+/// `sample-report` : taux d'erreur des CSV de `docs/relectures/<Livre>.csv`.
+void _sampleReport() {
+  final racine = trouverRacine(Directory.current);
+  final dossier = Directory(p.join(racine.path, 'docs', 'relectures'));
+  if (!dossier.existsSync()) {
+    stderr.writeln('docs/relectures/ est absent.');
     exitCode = 1;
     return;
   }
-  // Même texte (NFC) et mêmes lexiques que le corpus (LUM-016).
-  final versets = textesVersets(data, livre: livre);
-  final lexiques = LexiquesPalierA.lire(data);
-  final statuts = statutsEligibilite(data, versets, lexiques);
-  final calcul = lexiques.masquables(versets);
-  final lignes = lignesRelecture(
-    tirerEchantillon(versets, n, graine),
-    statuts,
-    calcul,
-  );
-  sortie
-    ..createSync(recursive: true)
-    ..writeAsStringSync(echantillonEnCsv(lignes));
-  stdout.writeln(
-    '${lignes.length} versets sur ${versets.length} '
-    '(graine $graine) : ${p.relative(sortie.path, from: racine.path)}',
-  );
+  final connus = {for (final l in codesLivres) l.osis};
+  final fichiers = dossier.listSync().whereType<File>().where((f) {
+    final nom = p.basenameWithoutExtension(f.path);
+    return f.path.endsWith('.csv') && connus.contains(nom);
+  }).toList()..sort((a, b) => a.path.compareTo(b.path));
+  if (fichiers.isEmpty) {
+    stderr.writeln('Aucun CSV de livre dans docs/relectures/.');
+    exitCode = 1;
+    return;
+  }
+  try {
+    final lignes = <LigneRapportEchantillon>[
+      for (final fichier in fichiers)
+        rapportEchantillonLivre(
+          p.basenameWithoutExtension(fichier.path),
+          lireEchantillonCsv(fichier.readAsStringSync()),
+        ),
+    ];
+    stdout.write(RapportEchantillon(lignes).texte());
+    final depasses = [
+      for (final l in lignes)
+        if (l.auDessusDuSeuil) l.livre,
+    ];
+    if (depasses.isNotEmpty) {
+      stderr.writeln(
+        'Taux d\'erreur au-dessus de 5 % : ${depasses.join(', ')}. '
+        'Corriger la règle (LUM-023 ou LUM-024), puis tirer un nouvel '
+        'échantillon.',
+      );
+      exitCode = 1;
+    }
+  } on FormatException catch (e) {
+    stderr.writeln(e.message);
+    exitCode = 1;
+  }
 }
 
 class _SqliteReader implements SqlReader {

@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-029, échantillons du palier A
+
+**Fait (branche `cursor/lum-029-echantillon-4106`, depuis `main`)**
+- `corpus_tools sample` sans `--livre` tire 50 versets (ou tous, si le livre en a moins) pour chacun des 66 livres et écrit `docs/relectures/<Livre>.csv`. Un CSV déjà présent est sauté.
+- `corpus_tools sample-report` calcule, par livre, les lignes relues et le taux d'erreur. Au-dessus de 5 % sur un livre entièrement relu, la commande échoue.
+- Les 66 CSV sont versionnés, graine 2026, la même que `Mark.csv` déjà présent. Les colonnes `ok ?` et `commentaire` sont vides.
+
+**À savoir** : le taux se calcule sur les lignes relues. Un livre incomplet n'est pas déclaré au-dessus du seuil.
+
+**Vérifié** : `packages/corpus_tools/test/sample_test.dart`, puis le tirage des 66 livres et `sample-report`.
+
+**Reste** : la relecture humaine. Remplir `ok ?` (`oui` ou `non`) et, si `non`, le commentaire. Si un livre dépasse 5 %, corriger la règle LUM-023 ou LUM-024, reconstruire, puis tirer un nouvel échantillon avec une autre graine.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-110, échantillon de questions
 
 **Fait (branche `cursor/lum-110-questions-4106`, depuis `main`)**
