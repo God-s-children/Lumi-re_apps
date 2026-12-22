@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-144, identifiants refusés dans le 400
+
+**Fait (branche `cursor/lum-144-400-ids-4106`, depuis `main`)**
+- `POST /v1/evenements` : un lot qui contient un événement invalide reste refusé en entier, et rien n’est enregistré. La réponse `400` ajoute `idsRefuses`, les `event_id` UUID présents sur les événements refusés, dans l’ordre du lot.
+- Un élément qui n’est pas un objet, ou un `event_id` absent ou invalide, est refusé sans identifiant. Le `413` d’un lot de plus de 500 événements ne change pas.
+
+**À savoir** : le client sur `main` traite encore tout `400` comme un échec d’envoi. Lire `idsRefuses` est le travail de LUM-145.
+
+**Vérifié** : `apps/server/test/api/evenements_test.dart`.
+
+**Reste** : brancher le client sur `idsRefuses`, pour qu’il retire ces événements et renvoie le reste sans découper le lot.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**
