@@ -964,6 +964,12 @@ abstract class AppLocalizations {
   /// **'Vous avez vu tous les versets de ce niveau.'**
   String get serieEpuisee;
 
+  /// No description provided for @serieVerrouillee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce niveau est encore verrouillé. Validez {n} séries du niveau précédent pour l\'ouvrir.'**
+  String serieVerrouillee(int n);
+
   /// No description provided for @serieTerminee.
   ///
   /// In fr, this message translates to:

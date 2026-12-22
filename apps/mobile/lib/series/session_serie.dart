@@ -31,7 +31,8 @@ class SessionSerie {
 
   /// Ouvre la série de découverte de [niveau] : reprend celle qui est en
   /// cours (PROG-10), ou en génère une nouvelle. Renvoie `null` si le niveau
-  /// est épuisé (GEN-04).
+  /// est épuisé (GEN-04), ou encore verrouillé : l'écran du livre ne propose
+  /// pas un tel niveau, mais son adresse peut être tapée ou gardée.
   static Future<SessionSerie?> ouvrir({
     required DataLayer donnees,
     required SeriesGenerator generateur,
@@ -44,6 +45,14 @@ class SessionSerie {
     Executeur executeur = const ExecuteurDirect(),
   }) async {
     final etat = await donnees.events.etatDuLivre(idLivre);
+    final enCours = discoverySeriesInProgress(etat, niveau);
+    // Le niveau 1 est toujours ouvert : rien à lire pour lui.
+    if (enCours == null && niveau > 1) {
+      final faits = await loadBookFacts(donnees.corpus, idLivre);
+      if (!bookProgress(etat, faits).unlockedLevels.contains(niveau)) {
+        return null;
+      }
+    }
     return _ouvrir(
       donnees: donnees,
       generateur: generateur,
@@ -53,7 +62,7 @@ class SessionSerie {
       maintenant: maintenant ?? () => DateTime.now().toUtc(),
       executeur: executeur,
       etat: etat,
-      enCours: discoverySeriesInProgress(etat, niveau),
+      enCours: enCours,
       demande: (id) => SeriesRequest(
         seriesId: id,
         profileId: profilLocal,

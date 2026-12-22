@@ -289,6 +289,10 @@
   "@calculEnCours": {"description": "Annoncé aux lecteurs d'écran pendant la construction d'une série ou d'un bilan."},
   "serieChargement": "Préparation de la série…",
   "serieEpuisee": "Vous avez vu tous les versets de ce niveau.",
+  "serieVerrouillee": "Ce niveau est encore verrouillé. Validez {n} séries du niveau précédent pour l'ouvrir.",
+  "@serieVerrouillee": {
+    "placeholders": { "n": { "type": "int" } }
+  },
   "serieTerminee": "Série terminée : {score}/{total}.",
   "@serieTerminee": {
     "placeholders": { "score": { "type": "int" }, "total": { "type": "int" } }

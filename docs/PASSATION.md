@@ -1,5 +1,15 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : un niveau verrouillé ne s'ouvre plus par son adresse (LUM-096)
+
+**Fait (branche `lum-096-niveau-verrouille`, partie de `main`)**
+- `/livre/Mark/niveau/5/serie` ouvrait une série même quand le niveau 5 était verrouillé. L'écran dit maintenant comment ouvrir le niveau, et rien n'est inscrit au journal.
+- Une série déjà commencée se reprend toujours, même si son niveau est verrouillé de nouveau après un changement de corpus.
+
+**Vérifié** : `test/series/niveau_verrouille_test.dart`, sur le mini-corpus (Marc 1 à 4).
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : corpus 0.2.1, révision, Leitner, serveur
 
 **Fait (branche `cursor/elie224-bugs-4106`, depuis `main`)**
