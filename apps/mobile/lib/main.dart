@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app/app.dart';
+import 'crash/rapports_plantage.dart';
 import 'providers/apparence.dart';
 import 'providers/erreur_globale.dart';
 
@@ -27,12 +28,14 @@ Future<void> _demarrer() async {
     debugPrint('Préférences indisponibles : $e');
   }
   final conteneur = ProviderContainer(
+    observers: [SurveillanceDonnees()],
     overrides: [
       preferencesProvider.overrideWithValue(preferences),
       mouvementContinuProvider.overrideWithValue(true),
     ],
   );
   installerGestionErreurs(conteneur);
+  conteneur.read(rapportsPlantageProvider).demarrer();
   runApp(
     UncontrolledProviderScope(container: conteneur, child: const LumiereApp()),
   );

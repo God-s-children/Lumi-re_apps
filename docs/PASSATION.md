@@ -14,6 +14,24 @@
 
 ---
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-107, rapports de plantage
+
+**Fait (branche `lum-107-rapports-plantage`, partie de `main`)**
+- `lib/crash/` : les erreurs non rattrapées partent à Sentry, Android et Web. Le rapport est **recopié champ par champ** (`filtre_rapports.dart`) : type de l'erreur, trace, version, système, navigateur. Jamais le message de l'erreur, qui peut citer une réponse.
+- Interrupteur « Envoyer les rapports de plantage » dans les paramètres, activé par défaut, relu à chaque envoi. Dix rapports au plus par ouverture.
+- « Provoquer une erreur », dans les outils de test.
+- **Sans `SENTRY_DSN` à la compilation, rien ne démarre** et l'interrupteur n'apparaît pas : c'est le cas aujourd'hui.
+
+- Web : une erreur immédiate, sur un bouton touché **avec un lecteur d'écran**, n'affichait ni la page d'erreur ni rien d'autre. Corrigé dans `installerGestionErreurs`.
+
+**À relire, Elie224** : le paquet est `sentry` et non `sentry_flutter` comme dans le ticket ; les raisons et ce qu'on perd sont dans `docs/decisions/Q01-rapports-de-plantage.md`.
+
+**À savoir** : la permission `INTERNET` manquait à la version Android publiée ; le compte et la synchronisation n'y auraient pas marché non plus.
+
+**Reste, avec un compte Sentry** (`docs/runbooks/rapports_plantage.md`) : le secret `SENTRY_DSN`, la règle d'alerte, l'envoi des *source maps* et des symboles, et les trois rapports à vérifier sur Android et sur le Web. LUM-105 passera les deux `--dart-define` dans `release.yml` ; LUM-114 déclare Sentry dans la politique complète.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-084, banque d'encouragements
 
 **Fait (branche `cursor/lum-084-encouragements-4106`, depuis `main`)**
