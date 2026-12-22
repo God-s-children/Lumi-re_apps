@@ -1,8 +1,10 @@
 # Entités de la Genèse (LUM-038).
 #
 # Abram et Abraham, Saraï et Sara, Jacob et Israël désignent la même
-# personne. Les homonymes Hénoc, Lémec et Nachor sont des personnes
-# distinctes, départagées par data/regles/regles_preannotation.yaml.
+# personne. Les homonymes (Hénoc, Lémec, Nachor, et ceux que le texte
+# distingue : Éphraïm n’est pas un lieu dans la Genèse, Sichem, Canaan,
+# Mamré, Ada, Béla, etc.) sont départagés par
+# data/regles/regles_preannotation.yaml.
 # La Segond écrit Lémec, là où le ticket parle des deux Lamech.
 # Joseph et Lévi ne reprennent pas les identifiants de Marc : ce ne sont
 # pas Joseph d’Arimathée ni Lévi, fils d’Alphée.
@@ -116,12 +118,18 @@
   formes: ["Accad"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: PERS:ada
+- id: PERS:ada-femme-de-lemec
   type: personne
-  nom_affiche: "Ada"
+  nom_affiche: "Ada, femme de Lémec"
   formes: ["Ada"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:ada-femme-desau]
+  description: "Femme de Lémec, mère de Jabal (Genèse 4)."
+- id: PERS:ada-femme-desau
+  type: personne
+  nom_affiche: "Ada, femme d’Ésaü"
+  formes: ["Ada"]
+  homonymes: [PERS:ada-femme-de-lemec]
+  description: "Femme d’Ésaü, mère d’Éliphaz (Genèse 36). Le texte la dit fille d’Élon."
 - id: PERS:adam
   type: personne
   nom_affiche: "Adam"
@@ -230,12 +238,18 @@
   formes: ["Amraphel"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:ana
+- id: PERS:ana-fils-de-seir
   type: personne
-  nom_affiche: "Ana"
+  nom_affiche: "Ana, fils de Séir"
   formes: ["Ana"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:ana-fils-de-tsibeon]
+  description: "Fils de Séir, parmi les Horiens (Genèse 36:20, 36:29)."
+- id: PERS:ana-fils-de-tsibeon
+  type: personne
+  nom_affiche: "Ana, fils de Tsibeon"
+  formes: ["Ana"]
+  homonymes: [PERS:ana-fils-de-seir]
+  description: "Fils de Tsibeon, père d’Oholibama (Genèse 36:2, 36:24-25)."
 - id: PEUPLE:anamim
   type: peuple
   nom_affiche: "Anamim"
@@ -248,12 +262,18 @@
   formes: ["Aner"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:aram
+- id: PERS:aram-fils-de-sem
   type: personne
-  nom_affiche: "Aram"
+  nom_affiche: "Aram, fils de Sem"
   formes: ["Aram"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:aram-fils-de-kemuel]
+  description: "Fils de Sem (Genèse 10:22-23)."
+- id: PERS:aram-fils-de-kemuel
+  type: personne
+  nom_affiche: "Aram, fils de Kemuel"
+  formes: ["Aram"]
+  homonymes: [PERS:aram-fils-de-sem]
+  description: "Fils de Kemuel, dans la descendance de Nachor (Genèse 22:21)."
 - id: PEUPLE:arameen
   type: peuple
   nom_affiche: "Araméen"
@@ -392,12 +412,18 @@
   formes: ["Bared"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: PERS:basmath
+- id: PERS:basmath-fille-delon
   type: personne
-  nom_affiche: "Basmath"
+  nom_affiche: "Basmath, fille d’Élon"
   formes: ["Basmath"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:basmath-fille-dismael]
+  description: "Femme d’Ésaü, fille d’Élon le Héthien (Genèse 26:34)."
+- id: PERS:basmath-fille-dismael
+  type: personne
+  nom_affiche: "Basmath, fille d’Ismaël"
+  formes: ["Basmath"]
+  homonymes: [PERS:basmath-fille-delon]
+  description: "Femme d’Ésaü, fille d’Ismaël, mère de Réuel (Genèse 36)."
 - id: PERS:bedad
   type: personne
   nom_affiche: "Bedad"
@@ -488,12 +514,24 @@
   formes: ["Béker"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:bela
-  type: personne
+- id: LIEU:bela
+  type: lieu
   nom_affiche: "Béla"
   formes: ["Béla"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:bela-fils-de-beor, PERS:bela-fils-de-benjamin]
+  description: "Ville aussi appelée Tsoar (Genèse 14:2, 14:8)."
+- id: PERS:bela-fils-de-beor
+  type: personne
+  nom_affiche: "Béla, fils de Béor"
+  formes: ["Béla"]
+  homonymes: [LIEU:bela, PERS:bela-fils-de-benjamin]
+  description: "Roi d’Édom (Genèse 36:32-33)."
+- id: PERS:bela-fils-de-benjamin
+  type: personne
+  nom_affiche: "Béla, fils de Benjamin"
+  formes: ["Béla"]
+  homonymes: [LIEU:bela, PERS:bela-fils-de-beor]
+  description: "Fils de Benjamin (Genèse 46:21)."
 - id: PERS:bera
   type: personne
   nom_affiche: "Béra"
@@ -522,8 +560,14 @@
   type: lieu
   nom_affiche: "Canaan"
   formes: ["Canaan"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:canaan]
+  description: "Pays de Canaan."
+- id: PERS:canaan
+  type: personne
+  nom_affiche: "Canaan, fils de Cham"
+  formes: ["Canaan"]
+  homonymes: [LIEU:canaan]
+  description: "Fils de Cham (Genèse 9:18-27, 10:6, 10:15)."
 - id: PEUPLE:cananeenne
   type: peuple
   nom_affiche: "Cananéenne"
@@ -588,8 +632,14 @@
   type: personne
   nom_affiche: "Cusch"
   formes: ["Cusch"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [LIEU:cusch]
+  description: "Fils de Cham (Genèse 10:6-8)."
+- id: LIEU:cusch
+  type: lieu
+  nom_affiche: "Cusch"
+  formes: ["Cusch"]
+  homonymes: [PERS:cusch]
+  description: "Pays entouré par le Guihon (Genèse 2:13)."
 - id: LIEU:czib
   type: lieu
   nom_affiche: "Czib"
@@ -606,14 +656,26 @@
   type: personne
   nom_affiche: "Dan"
   formes: ["Dan"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
-- id: PERS:dedan
+  homonymes: [LIEU:dan]
+  description: "Fils de Jacob et de Bilha."
+- id: LIEU:dan
+  type: lieu
+  nom_affiche: "Dan"
+  formes: ["Dan"]
+  homonymes: [PERS:dan]
+  description: "Ville jusqu’où Abram poursuit les rois (Genèse 14:14)."
+- id: PERS:dedan-fils-de-raema
   type: personne
-  nom_affiche: "Dedan"
+  nom_affiche: "Dedan, fils de Raema"
   formes: ["Dedan"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:dedan-fils-de-jokschan]
+  description: "Fils de Raema (Genèse 10:7)."
+- id: PERS:dedan-fils-de-jokschan
+  type: personne
+  nom_affiche: "Dedan, fils de Jokschan"
+  formes: ["Dedan"]
+  homonymes: [PERS:dedan-fils-de-raema]
+  description: "Fils de Jokschan (Genèse 25:3)."
 - id: PERS:dikla
   type: personne
   nom_affiche: "Dikla"
@@ -710,12 +772,12 @@
   formes: ["Eschban"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:eschcol
-  type: lieu
+- id: PERS:eschcol
+  type: personne
   nom_affiche: "Eschcol"
   formes: ["Eschcol"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Allié d’Abram, frère de Mamré et d’Aner (Genèse 14:13, 14:24)."
 - id: PERS:etsbon
   type: personne
   nom_affiche: "Etsbon"
@@ -830,12 +892,18 @@
   formes: ["Guéter"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:hadad
+- id: PERS:hadad-fils-dismael
   type: personne
-  nom_affiche: "Hadad"
+  nom_affiche: "Hadad, fils d’Ismaël"
   formes: ["Hadad"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:hadad-roi-dedom]
+  description: "Fils d’Ismaël (Genèse 25:15)."
+- id: PERS:hadad-roi-dedom
+  type: personne
+  nom_affiche: "Hadad, roi d’Édom"
+  formes: ["Hadad"]
+  homonymes: [PERS:hadad-fils-dismael]
+  description: "Fils de Bedad, roi d’Édom (Genèse 36:35-36)."
 - id: PERS:hadar
   type: personne
   nom_affiche: "Hadar"
@@ -900,8 +968,20 @@
   type: lieu
   nom_affiche: "Havila"
   formes: ["Havila"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:havila-fils-de-cusch, PERS:havila-fils-de-jokthan]
+  description: "Pays de Havila (Genèse 2:11, 25:18)."
+- id: PERS:havila-fils-de-cusch
+  type: personne
+  nom_affiche: "Havila, fils de Cusch"
+  formes: ["Havila"]
+  homonymes: [LIEU:havila, PERS:havila-fils-de-jokthan]
+  description: "Fils de Cusch (Genèse 10:7)."
+- id: PERS:havila-fils-de-jokthan
+  type: personne
+  nom_affiche: "Havila, fils de Jokthan"
+  formes: ["Havila"]
+  homonymes: [LIEU:havila, PERS:havila-fils-de-cusch]
+  description: "Fils de Jokthan (Genèse 10:29)."
 - id: PERS:hazo
   type: personne
   nom_affiche: "Hazo"
@@ -920,12 +1000,18 @@
   formes: ["Heth"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:hetsron
+- id: PERS:hetsron-fils-de-ruben
   type: personne
-  nom_affiche: "Hetsron"
+  nom_affiche: "Hetsron, fils de Ruben"
   formes: ["Hetsron"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:hetsron-fils-de-perets]
+  description: "Fils de Ruben (Genèse 46:9)."
+- id: PERS:hetsron-fils-de-perets
+  type: personne
+  nom_affiche: "Hetsron, fils de Pérets"
+  formes: ["Hetsron"]
+  homonymes: [PERS:hetsron-fils-de-ruben]
+  description: "Fils de Pérets (Genèse 46:12)."
 - id: LIEU:hiddekel
   type: lieu
   nom_affiche: "Hiddékel"
@@ -1202,12 +1288,18 @@
   formes: ["Job"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:jobab
+- id: PERS:jobab-fils-de-jokthan
   type: personne
-  nom_affiche: "Jobab"
+  nom_affiche: "Jobab, fils de Jokthan"
   formes: ["Jobab"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:jobab-roi-dedom]
+  description: "Fils de Jokthan (Genèse 10:29)."
+- id: PERS:jobab-roi-dedom
+  type: personne
+  nom_affiche: "Jobab, roi d’Édom"
+  formes: ["Jobab"]
+  homonymes: [PERS:jobab-fils-de-jokthan]
+  description: "Fils de Zérach, de Botsra, roi d’Édom (Genèse 36:33-34)."
 - id: PERS:jokschan
   type: personne
   nom_affiche: "Jokschan"
@@ -1464,8 +1556,14 @@
   type: lieu
   nom_affiche: "Madian"
   formes: ["Madian"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:madian]
+  description: "Pays de Madian (Genèse 36:35)."
+- id: PERS:madian
+  type: personne
+  nom_affiche: "Madian, fils de Ketura"
+  formes: ["Madian"]
+  homonymes: [LIEU:madian]
+  description: "Fils d’Abraham et de Ketura (Genèse 25:2, 25:4)."
 - id: PERS:magdiel
   type: personne
   nom_affiche: "Magdiel"
@@ -1512,8 +1610,14 @@
   type: lieu
   nom_affiche: "Mamré"
   formes: ["Mamré"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:mamre]
+  description: "Lieu près d’Hébron, aussi nommé par ses chênes."
+- id: PERS:mamre
+  type: personne
+  nom_affiche: "Mamré, l’Amoréen"
+  formes: ["Mamré"]
+  homonymes: [LIEU:mamre]
+  description: "Allié d’Abram, frère d’Eschcol et d’Aner (Genèse 14:13, 14:24)."
 - id: PERS:manahath
   type: personne
   nom_affiche: "Manahath"
@@ -1644,8 +1748,14 @@
   type: lieu
   nom_affiche: "Moab"
   formes: ["Moab"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:moab]
+  description: "Pays de Moab (Genèse 36:35)."
+- id: PERS:moab
+  type: personne
+  nom_affiche: "Moab, fils de Lot"
+  formes: ["Moab"]
+  homonymes: [LIEU:moab]
+  description: "Fils de la fille aînée de Lot, père des Moabites (Genèse 19:37)."
 - id: PEUPLE:moabites
   type: peuple
   nom_affiche: "Moabites"
@@ -2208,8 +2318,14 @@
   type: lieu
   nom_affiche: "Sichem"
   formes: ["Sichem"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:sichem]
+  description: "Ville de Sichem."
+- id: PERS:sichem
+  type: personne
+  nom_affiche: "Sichem, fils de Hamor"
+  formes: ["Sichem"]
+  homonymes: [LIEU:sichem]
+  description: "Fils de Hamor (Genèse 33:19 et chapitre 34)."
 - id: LIEU:siddim
   type: lieu
   nom_affiche: "Siddim"
@@ -2252,12 +2368,24 @@
   formes: ["Succoth"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: LIEU:seba
-  type: lieu
-  nom_affiche: "Séba"
+- id: PERS:seba-fils-de-raema
+  type: personne
+  nom_affiche: "Séba, fils de Raema"
   formes: ["Séba"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:seba-fils-de-jokthan, PERS:seba-fils-de-jokschan]
+  description: "Fils de Raema (Genèse 10:7)."
+- id: PERS:seba-fils-de-jokthan
+  type: personne
+  nom_affiche: "Séba, fils de Jokthan"
+  formes: ["Séba"]
+  homonymes: [PERS:seba-fils-de-raema, PERS:seba-fils-de-jokschan]
+  description: "Fils de Jokthan (Genèse 10:28)."
+- id: PERS:seba-fils-de-jokschan
+  type: personne
+  nom_affiche: "Séba, fils de Jokschan"
+  formes: ["Séba"]
+  homonymes: [PERS:seba-fils-de-raema, PERS:seba-fils-de-jokthan]
+  description: "Fils de Jokschan (Genèse 25:3)."
 - id: LIEU:seir
   type: lieu
   nom_affiche: "Séir"
@@ -2426,12 +2554,24 @@
   formes: ["Ur"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: LIEU:uts
-  type: lieu
-  nom_affiche: "Uts"
+- id: PERS:uts-fils-daram
+  type: personne
+  nom_affiche: "Uts, fils d’Aram"
   formes: ["Uts"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:uts-fils-de-nachor, PERS:uts-fils-de-dischan]
+  description: "Fils d’Aram (Genèse 10:23)."
+- id: PERS:uts-fils-de-nachor
+  type: personne
+  nom_affiche: "Uts, fils de Nachor"
+  formes: ["Uts"]
+  homonymes: [PERS:uts-fils-daram, PERS:uts-fils-de-dischan]
+  description: "Premier-né de Nachor (Genèse 22:21)."
+- id: PERS:uts-fils-de-dischan
+  type: personne
+  nom_affiche: "Uts, fils de Dischan"
+  formes: ["Uts"]
+  homonymes: [PERS:uts-fils-daram, PERS:uts-fils-de-nachor]
+  description: "Fils de Dischan (Genèse 36:28)."
 - id: PERS:uzal
   type: personne
   nom_affiche: "Uzal"
@@ -2474,12 +2614,24 @@
   formes: ["Zuzim"]
   homonymes: []
   description: "Peuple nommé dans la Genèse."
-- id: PERS:zerach
+- id: PERS:zerach-fils-de-reuel
   type: personne
-  nom_affiche: "Zérach"
+  nom_affiche: "Zérach, fils de Réuel"
   formes: ["Zérach"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:zerach-de-botsra, PERS:zerach-fils-de-juda]
+  description: "Fils de Réuel, descendant d’Ésaü (Genèse 36:13, 36:17)."
+- id: PERS:zerach-de-botsra
+  type: personne
+  nom_affiche: "Zérach, de Botsra"
+  formes: ["Zérach"]
+  homonymes: [PERS:zerach-fils-de-reuel, PERS:zerach-fils-de-juda]
+  description: "Père de Jobab, roi d’Édom (Genèse 36:33)."
+- id: PERS:zerach-fils-de-juda
+  type: personne
+  nom_affiche: "Zérach, fils de Juda"
+  formes: ["Zérach"]
+  homonymes: [PERS:zerach-fils-de-reuel, PERS:zerach-de-botsra]
+  description: "Fils de Juda et de Tamar (Genèse 38:30)."
 - id: LIEU:ebal
   type: lieu
   nom_affiche: "Ébal"
@@ -2594,12 +2746,12 @@
   formes: ["Éphrata"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: LIEU:ephraim
-  type: lieu
+- id: PERS:ephraim
+  type: personne
   nom_affiche: "Éphraïm"
   formes: ["Éphraïm"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils de Joseph. Dans la Genèse, Éphraïm désigne cette personne, pas un lieu."
 - id: PERS:ephron
   type: personne
   nom_affiche: "Éphron"

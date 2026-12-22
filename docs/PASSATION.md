@@ -6,10 +6,11 @@
 - `data/annotations/Gen/` : entités et mentions proposées. Le livre reste `en_cours` : aucune mention n’est relue.
 - Règles dans `data/regles/regles_preannotation.yaml` : Abram et Abraham, Saraï et Sara, Jacob et Israël, les Lémec, les Hénoc, les deux Nachor.
 - La Segond écrit **Lémec**, pas Lamech. Le texte nomme aussi deux autres Hénoc (Genèse 25:4 et 46:9).
+- Après la relecture de Djo145 : les homonymes qu’une seule entité écrasait sont séparés. Éphraïm est le fils de Joseph. Sichem, Canaan, Mamré, Madian, Moab, Havila, Dan, Cusch et Béla distinguent la personne et le lieu. Ada, Basmath, Hadad, Jobab, Séba, Uts, Zérach, Aram, Dedan, Ana et Hetsron ont une entité par personne.
 
-**À savoir** : les mentions `propose` n’entrent pas dans le corpus. `palier_b` de la Genèse reste à 0 tant qu’aucune mention n’est validée. Genèse 19:18, « Seigneur » dit par Lot aux visiteurs, est proposé comme Dieu : à corriger à la relecture.
+**À savoir** : les mentions `propose` n’entrent pas dans le corpus. `palier_b` de la Genèse reste à 0 tant qu’aucune mention n’est validée. Genèse 19:18, « Seigneur » dit par Lot aux visiteurs, est proposé comme Dieu : à corriger à la relecture. En 14:13, une seule mention de Mamré : « chênes de Mamré, l’Amoréen », proposée comme la personne.
 
-**Vérifié** : `corpus_tools preannoter Gen` (2987 mentions, aucune forme sans entité) ; `annotations check` ; `preannotation_genese_test.dart`.
+**Vérifié** : `corpus_tools preannoter Gen` (2987 mentions, aucune forme sans entité, toutes à 0,9 ou plus) ; `annotations check` ; `preannotation_genese_test.dart`.
 
 **Reste** : relecture des mentions, puis locuteurs, événements, péricopes et versets sensibles, comme pour Marc.
 

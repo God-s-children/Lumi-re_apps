@@ -135,3 +135,96 @@
 - {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "tribus d’"}
 - {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "en "}
 - {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "dans "}
+
+# ---------- Genèse : autres homonymes, personne ou lieu ----------
+# Une seule candidate donnait une confiance de 1,0 à la mauvaise lecture.
+# Les règles ci-dessous départagent les formes que le texte de la Genèse
+# emploie pour plus d’une entité.
+
+# Sichem : la ville, ou le fils de Hamor.
+- {livre: Gen, forme: Sichem, entite: PERS:sichem, poids: 100, mots: [Hamor, Dina]}
+- {livre: Gen, forme: Sichem, entite: PERS:sichem, poids: 100, precede_de: "père de "}
+- {livre: Gen, forme: Sichem, entite: PERS:sichem, poids: 100, suivi_de: ", fils de Hamor"}
+- {livre: Gen, forme: Sichem, entite: PERS:sichem, poids: 100, suivi_de: ", son fils"}
+- {livre: Gen, forme: Sichem, entite: LIEU:sichem, poids: 100, mots: [lieu, térébinthe, Moré]}
+- {livre: Gen, forme: Sichem, entite: LIEU:sichem, poids: 100, precede_de: "ville de "}
+- {livre: Gen, forme: Sichem, entite: LIEU:sichem, poids: 100, precede_de: "lieu nommé "}
+- {livre: Gen, forme: Sichem, entite: LIEU:sichem, poids: 100, precede_de: "près de "}
+- {livre: Gen, forme: Sichem, entite: LIEU:sichem, poids: 100, mots: [paître, troupeau]}
+
+# Canaan : le fils de Cham, ou le pays.
+- {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 100, precede_de: "père de "}
+- {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 100, precede_de: "Maudit soit "}
+- {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 100, precede_de: "que "}
+- {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 100, suivi_de: " soit"}
+- {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 100, suivi_de: " engendra"}
+- {livre: Gen, forme: Canaan, entite: PERS:canaan, poids: 40, mots: [Cham, Sidon, Heth, Mitsraïm, Puth]}
+- {livre: Gen, forme: Canaan, entite: LIEU:canaan, poids: 100, precede_de: "pays de "}
+- {livre: Gen, forme: Canaan, entite: LIEU:canaan, poids: 100, precede_de: "filles de "}
+- {livre: Gen, forme: Canaan, entite: LIEU:canaan, poids: 40, mots: [pays]}
+
+# Mamré : le lieu, ou l’allié d’Abram. En 14:13, une seule mention :
+# « chênes de Mamré, l’Amoréen ».
+- {livre: Gen, forme: Mamré, entite: PERS:mamre, poids: 100, suivi_de: ", l’Amoréen"}
+- {livre: Gen, forme: Mamré, entite: PERS:mamre, poids: 100, mots: [Aner, Eschcol, alliance]}
+- {livre: Gen, forme: Mamré, entite: LIEU:mamre, poids: 10, mots: [chênes, Hébron, Macpéla, Kirjath-Arba]}
+- {livre: Gen, forme: Mamré, entite: LIEU:mamre, poids: 3, toujours: true}
+
+# Madian et Moab : le fils, ou le pays.
+- {livre: Gen, forme: Madian, entite: PERS:madian, poids: 100, mots: [Ketura, Zimran, Jokschan, Medan, Épha, Abida, Eldaa]}
+- {livre: Gen, forme: Madian, entite: LIEU:madian, poids: 100, mots: [Moab, frappa, champs]}
+- {livre: Gen, forme: Moab, entite: PERS:moab, poids: 100, mots: [Moabites]}
+- {livre: Gen, forme: Moab, entite: LIEU:moab, poids: 100, mots: [champs, Madian]}
+
+# Havila : le pays, ou deux fils.
+- {livre: Gen, forme: Havila, entite: LIEU:havila, poids: 100, mots: [pays, Pischon, Schur]}
+- {livre: Gen, forme: Havila, entite: PERS:havila-fils-de-cusch, poids: 100, mots: [Cusch, Saba, Sabta]}
+- {livre: Gen, forme: Havila, entite: PERS:havila-fils-de-jokthan, poids: 100, mots: [Jokthan, Ophir, Jobab]}
+
+# Dan : le fils de Jacob, ou la ville de Genèse 14:14.
+- {livre: Gen, forme: Dan, entite: LIEU:dan, poids: 100, precede_de: "jusqu’à "}
+- {livre: Gen, forme: Dan, entite: PERS:dan, poids: 10, toujours: true}
+
+# Cusch : le fils de Cham, ou le pays de Genèse 2:13.
+- {livre: Gen, forme: Cusch, entite: LIEU:cusch, poids: 100, precede_de: "pays de "}
+- {livre: Gen, forme: Cusch, entite: PERS:cusch, poids: 100, mots: [Cham, Nimrod, Mitsraïm, Saba]}
+
+# Béla : la ville, le roi d’Édom, le fils de Benjamin.
+- {livre: Gen, forme: Béla, entite: LIEU:bela, poids: 100, precede_de: "roi de "}
+- {livre: Gen, forme: Béla, entite: LIEU:bela, poids: 100, suivi_de: ", qui est Tsoar"}
+- {livre: Gen, forme: Béla, entite: PERS:bela-fils-de-beor, poids: 100, fenetre: 1, mots: [Béor, Dinhaba, Édom]}
+- {livre: Gen, forme: Béla, entite: PERS:bela-fils-de-benjamin, poids: 100, mots: [Benjamin, Béker]}
+
+# Ada, Basmath, Hadad, Jobab.
+- {livre: Gen, forme: Ada, entite: PERS:ada-femme-de-lemec, poids: 100, mots: [Lémec, Tsilla, Jabal]}
+- {livre: Gen, forme: Ada, entite: PERS:ada-femme-desau, poids: 100, fenetre: 1, mots: [Ésaü, Éliphaz]}
+- {livre: Gen, forme: Basmath, entite: PERS:basmath-fille-delon, poids: 100, mots: [Élon, Judith, Beéri]}
+- {livre: Gen, forme: Basmath, entite: PERS:basmath-fille-dismael, poids: 100, fenetre: 1, mots: [Ismaël, Nebajoth, Réuel]}
+- {livre: Gen, forme: Hadad, entite: PERS:hadad-fils-dismael, poids: 100, mots: [Théma, Jethur, Naphisch, Kedma]}
+- {livre: Gen, forme: Hadad, entite: PERS:hadad-roi-dedom, poids: 100, fenetre: 1, mots: [Bedad, Avith, Huscham]}
+- {livre: Gen, forme: Jobab, entite: PERS:jobab-fils-de-jokthan, poids: 100, mots: [Jokthan, Ophir, Havila]}
+- {livre: Gen, forme: Jobab, entite: PERS:jobab-roi-dedom, poids: 100, fenetre: 1, mots: [Botsra, Béla, Huscham]}
+
+# Séba, Uts : trois personnes chacun, aucun lieu dans la Genèse.
+- {livre: Gen, forme: Séba, entite: PERS:seba-fils-de-raema, poids: 100, mots: [Raema]}
+- {livre: Gen, forme: Séba, entite: PERS:seba-fils-de-jokthan, poids: 100, fenetre: 1, mots: [Obal, Abimaël, Jokthan]}
+- {livre: Gen, forme: Séba, entite: PERS:seba-fils-de-jokschan, poids: 100, mots: [Jokschan]}
+- {livre: Gen, forme: Uts, entite: PERS:uts-fils-daram, poids: 100, mots: [Hul, Guéter, Masch]}
+- {livre: Gen, forme: Uts, entite: PERS:uts-fils-de-nachor, poids: 100, mots: [Buz, Kemuel]}
+- {livre: Gen, forme: Uts, entite: PERS:uts-fils-de-nachor, poids: 40, fenetre: 1, mots: [Nachor]}
+- {livre: Gen, forme: Uts, entite: PERS:uts-fils-de-dischan, poids: 100, mots: [Dischan, Aran]}
+
+# Zérach, Aram, Dedan, Ana, Hetsron.
+- {livre: Gen, forme: Zérach, entite: PERS:zerach-fils-de-reuel, poids: 100, mots: [Réuel, Nahath, Schamma, Mizza]}
+- {livre: Gen, forme: Zérach, entite: PERS:zerach-de-botsra, poids: 100, mots: [Botsra, Jobab]}
+- {livre: Gen, forme: Zérach, entite: PERS:zerach-fils-de-juda, poids: 100, mots: [cramoisi, Juda, Tamar]}
+- {livre: Gen, forme: Aram, entite: PERS:aram-fils-de-sem, poids: 100, mots: [Sem, Élam, Assur, Hul]}
+- {livre: Gen, forme: Aram, entite: PERS:aram-fils-de-kemuel, poids: 100, mots: [Kemuel, Buz]}
+- {livre: Gen, forme: Dedan, entite: PERS:dedan-fils-de-raema, poids: 100, mots: [Raema]}
+- {livre: Gen, forme: Dedan, entite: PERS:dedan-fils-de-jokschan, poids: 100, mots: [Jokschan, Aschurim, Letuschim, Leummim]}
+- {livre: Gen, forme: Ana, entite: PERS:ana-fils-de-tsibeon, poids: 100, mots: [Oholibama, Ajja, Dischon]}
+- {livre: Gen, forme: Ana, entite: PERS:ana-fils-de-tsibeon, poids: 100, precede_de: "Ajja et "}
+- {livre: Gen, forme: Ana, entite: PERS:ana-fils-de-seir, poids: 100, precede_de: "Tsibeon, "}
+- {livre: Gen, forme: Ana, entite: PERS:ana-fils-de-seir, poids: 100, mots: [Séir, chefs, Horiens]}
+- {livre: Gen, forme: Hetsron, entite: PERS:hetsron-fils-de-ruben, poids: 100, mots: [Ruben, Pallu, Carmi]}
+- {livre: Gen, forme: Hetsron, entite: PERS:hetsron-fils-de-perets, poids: 100, mots: [Pérets, Hamul, Juda]}

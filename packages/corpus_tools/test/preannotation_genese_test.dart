@@ -76,6 +76,24 @@ void main() {
     expect(mention('Gen.49.16', 'Israël').entite, 'PEUPLE:israel');
   });
 
+  test('Éphraïm, Sichem et Canaan distinguent la personne et le lieu', () {
+    expect(mention('Gen.41.52', 'Éphraïm').entite, 'PERS:ephraim');
+    expect(mention('Gen.33.19', 'Sichem').entite, 'PERS:sichem');
+    expect(mention('Gen.12.6', 'Sichem').entite, 'LIEU:sichem');
+    expect(mention('Gen.9.18', 'Canaan').entite, 'PERS:canaan');
+    expect(mention('Gen.12.5', 'Canaan').entite, 'LIEU:canaan');
+  });
+
+  test('Dan, Cusch et Béla ne gardent pas une seule entité', () {
+    expect(mention('Gen.14.14', 'Dan').entite, 'LIEU:dan');
+    expect(mention('Gen.30.6', 'Dan').entite, 'PERS:dan');
+    expect(mention('Gen.2.13', 'Cusch').entite, 'LIEU:cusch');
+    expect(mention('Gen.10.6', 'Cusch').entite, 'PERS:cusch');
+    expect(mention('Gen.14.2', 'Béla').entite, 'LIEU:bela');
+    expect(mention('Gen.36.32', 'Béla').entite, 'PERS:bela-fils-de-beor');
+    expect(mention('Gen.46.21', 'Béla').entite, 'PERS:bela-fils-de-benjamin');
+  });
+
   test(
     'la sortie passe le contrôle des annotations, livre encore en cours',
     () {
