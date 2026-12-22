@@ -1,15 +1,20 @@
 import 'dart:async';
 import 'dart:convert';
 
+import 'package:domain/domain.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 
+import '../../data/livres_provisoires.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../../partie/question_partie.dart';
+import '../../providers/couche_donnees.dart';
 import '../../sync/client_api.dart';
 import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
+import 'ecran_partie.dart';
 import 'ecran_salon.dart';
 
 /// Salon branché sur la session et l'API (LUM-151).
@@ -169,12 +174,18 @@ class EcranAttenteBranche extends ConsumerStatefulWidget {
 
 class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   Map<String, Object?>? _salle;
+  Map<String, Object?>? _jeu;
+  Map<String, Verse> _versets = {};
   var _annulee = false;
+  var _seul = false;
+  var _envoyee = false;
+  int? _indexEnvoye;
   String? _erreur;
   var _ferme = false;
   var _reprise = false;
   StreamSubscription<Object?>? _direct;
   WebSocketChannel? _canal;
+  Timer? _presence;
 
   @override
   void initState() {
@@ -193,13 +204,20 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     try {
       final salle = await client.lire(widget.code);
       if (!mounted || _ferme) return;
+      final jeu = salle['jeu'];
       setState(() {
         _salle = salle;
         _annulee = salle['statut'] == 'annulee';
         _erreur = null;
+        _reprise = false;
+        if (jeu is Map) _appliquerJeu(Map<String, Object?>.from(jeu));
       });
       if (_annulee) return;
+      await _chargerVersets();
       await _ecouter(client);
+      _presence ??= Timer.periodic(const Duration(seconds: 20), (_) {
+        _canal?.sink.add(jsonEncode({'type': 'vu'}));
+      });
     } on ErreurSalon catch (erreur) {
       if (!mounted || _ferme) return;
       setState(() {
@@ -224,6 +242,20 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           setState(() => _annulee = true);
           return;
         }
+        if (message['type'] == 'seul') {
+          setState(() => _seul = true);
+          return;
+        }
+        if (message['type'] == 'question' ||
+            message['type'] == 'cloture' ||
+            message['type'] == 'bilan') {
+          setState(() {
+            _appliquerJeu(Map<String, Object?>.from(message));
+            _erreur = null;
+          });
+          unawaited(_chargerVersets());
+          return;
+        }
         final salle = message['salle'];
         if (salle is Map) {
           setState(() {
@@ -245,9 +277,37 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     _ouvrir();
   }
 
+  void _appliquerJeu(Map<String, Object?> jeu) {
+    final index = (jeu['index'] as num?)?.toInt();
+    if (jeu['type'] == 'question' && index != _indexEnvoye) {
+      _envoyee = false;
+    }
+    _jeu = jeu;
+  }
+
+  Future<void> _chargerVersets() async {
+    final question = questionDuJeu(_jeu);
+    if (question == null) return;
+    try {
+      final donnees = await ref.read(coucheDonneesProvider.future);
+      final ids = {
+        ...question.contextVerseIds,
+        ?question.passageVerseId,
+      }.toList();
+      final versets = await donnees.corpus.verses(ids);
+      if (!mounted || _ferme) return;
+      setState(() {
+        _versets = {for (final verset in versets) verset.id: verset};
+      });
+    } on Object {
+      // La question reste jouable même si le verset local manque.
+    }
+  }
+
   @override
   void dispose() {
     _ferme = true;
+    _presence?.cancel();
     _direct?.cancel();
     _canal?.sink.close();
     super.dispose();
@@ -268,6 +328,16 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     }
     if (salle == null && !_annulee && _erreur == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    }
+    final jeu = _jeu;
+    final enPartie =
+        _seul ||
+        (_annulee && jeu != null) ||
+        salle?['statut'] == 'enCours' ||
+        salle?['statut'] == 'terminee' ||
+        jeu != null;
+    if (enPartie) {
+      return _partie(context, session, jeu);
     }
     final presents = [
       for (final joueur in (salle?['presents'] as List? ?? const []))
@@ -299,7 +369,9 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
         try {
           final presents = (salle?['presents'] as List?)?.length ?? 0;
           final maj = await _client().places(widget.code, presents);
-          if (mounted) setState(() => _salle = maj);
+          if (!mounted) return;
+          setState(() => _salle = maj);
+          if (maj['statut'] == 'enCours') await _ouvrir();
         } on ErreurSalon catch (erreur) {
           if (!mounted) return;
           setState(() => _erreur = erreur.message);
@@ -308,6 +380,93 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           setState(() => _erreur = l10n.jouerErreur);
         }
       },
+    );
+  }
+
+  Widget _partie(
+    BuildContext context,
+    SessionCompte session,
+    Map<String, Object?>? jeu,
+  ) {
+    final salle = _salle;
+    final phase = _annulee
+        ? PhasePartie.annulee
+        : _seul
+        ? PhasePartie.seul
+        : phaseDepuisJeu(jeu, envoyee: _envoyee);
+    final correction = jeu?['correction'];
+    final versetsCorrection = correction is Map
+        ? versetsDeCorrection((correction['versets'] as List?) ?? const [])
+        : const <String, Verse>{};
+    final references = correction is Map
+        ? [
+            for (final id in (correction['references'] as List? ?? const []))
+              '$id',
+          ]
+        : const <String>[];
+    final resultats = [
+      for (final ligne in (jeu?['resultats'] as List? ?? const []))
+        if (ligne is Map) Map<String, Object?>.from(ligne),
+    ];
+    final moi = resultats
+        .where((ligne) => ligne['compteId'] == session.compteId)
+        .firstOrNull;
+    final scoresJeu = jeu?['jeu'];
+    final scores = [
+      for (final ligne
+          in ((scoresJeu is Map ? scoresJeu['scores'] : null) as List? ??
+              const []))
+        if (ligne is Map) Map<String, Object?>.from(ligne),
+    ];
+    final livre = '${salle?['livre'] ?? 'Mark'}';
+    return EcranPartie(
+      phase: phase,
+      nomLivre: nomsCourtsProvisoires[livre] ?? livre,
+      question: questionDuJeu(jeu),
+      position: ((jeu?['index'] as num?)?.toInt() ?? 0) + 1,
+      versets: _versets,
+      scores: scores,
+      juste: moi?['juste'] == true,
+      reponseAttendue: correction is Map
+          ? '${correction['reponseAttendue'] ?? ''}'
+          : null,
+      versetsCorrection: versetsCorrection,
+      references: references,
+      resultats: resultats,
+      bilan: jeu?['bilan'] is Map
+          ? Map<String, Object?>.from(jeu!['bilan'] as Map)
+          : null,
+      onValider: (reponse) async {
+        final index = (jeu?['index'] as num?)?.toInt() ?? 0;
+        try {
+          final recu = await _client().repondre(
+            code: widget.code,
+            index: index,
+            reponse: Map<String, Object?>.from(reponse.toJson()),
+          );
+          if (!mounted) return;
+          setState(() {
+            _envoyee = true;
+            _indexEnvoye = index;
+            final suivant = recu['jeu'];
+            if (suivant is Map) {
+              _appliquerJeu(Map<String, Object?>.from(suivant));
+            }
+          });
+          await _chargerVersets();
+        } on ErreurSalon {
+          rethrow;
+        }
+      },
+      onQuitter: () async {
+        try {
+          await _client().quitter(widget.code);
+        } on Object {
+          // On quitte l'écran même si le serveur a déjà clos la salle.
+        }
+        if (context.mounted) context.go('/jouer');
+      },
+      onLivres: () => context.go('/livres'),
     );
   }
 }

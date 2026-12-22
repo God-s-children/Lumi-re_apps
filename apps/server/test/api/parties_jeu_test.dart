@@ -237,23 +237,46 @@ void main() {
     final anne = await connecter('a6', 'Anne');
     final paul = await connecter('p6', 'Paul');
     final code = await sallePleine([anne, paul]);
-    final encore = await appel(
-      handler,
-      'POST',
-      '/v1/parties/$code/reponse',
-      corps: {'index': 0, 'reponse': juste(0)},
-      entetes: auth(paul),
-    );
-    expect(encore.statusCode, 200);
-
-    maintenant = maintenant.add(const Duration(seconds: 60));
-    await lire(anne, code);
-    final tard = await appel(
+    maintenant = maintenant.add(const Duration(seconds: 10));
+    final tot = await appel(
       handler,
       'POST',
       '/v1/parties/$code/reponse',
       corps: {'index': 0, 'reponse': juste(0)},
       entetes: auth(anne),
+    );
+    expect(tot.statusCode, 200, reason: await tot.readAsString());
+
+    await magasin.vider();
+    maintenant = DateTime.utc(2026, 12, 22, 12);
+    handler = apiDeTest(
+      magasin: magasin,
+      google: VerificateurGoogle(
+        clePubliquePem: clePubliqueTest,
+        audience: 'client-web-test',
+      ),
+      maintenant: () => maintenant,
+    ).handler;
+    final anne2 = await connecter('a6b', 'Anne');
+    final paul2 = await connecter('p6b', 'Paul');
+    final autre = await sallePleine([anne2, paul2]);
+    final encore = await appel(
+      handler,
+      'POST',
+      '/v1/parties/$autre/reponse',
+      corps: {'index': 0, 'reponse': juste(0)},
+      entetes: auth(paul2),
+    );
+    expect(encore.statusCode, 200);
+
+    maintenant = maintenant.add(const Duration(seconds: 60));
+    await lire(anne2, autre);
+    final tard = await appel(
+      handler,
+      'POST',
+      '/v1/parties/$autre/reponse',
+      corps: {'index': 0, 'reponse': juste(0)},
+      entetes: auth(anne2),
     );
     expect(tard.statusCode, 409);
     expect((await corpsDe(tard))['erreur'], 'absent');

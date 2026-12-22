@@ -1,5 +1,22 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-152, partie, scores et gagnant
+
+**Fait (branche `cursor/lum-152-partie-4106`, depuis `cursor/lum-151-salon-4106`)**
+- Migration `003_partie.sql` : questions de la salle, réponses, score, présence (`vu_le`, `absent`, `parti`), phase de la question.
+- Au passage `enCours`, le serveur tire 10 questions et les garde avec leur clé. Les joueurs reçoivent `QuestionPublique`, le temps imparti et les scores. `POST /v1/parties/{code}/reponse` corrige avec le validateur, compte 0 ou 1, ignore une seconde réponse, refuse un absent.
+- La question se clôt quand chaque présent a répondu, ou quand le temps est écoulé. Alors seulement partent la réponse attendue, les versets, juste ou raté, et le score. Après la dixième clôture, la salle passe `terminee` et le classement est envoyé.
+- Un silence de 60 s marque l'absence. Un retour avant 60 s reprend la question en cours. La correction n'écrit rien dans le journal du livre.
+- Écran : la question du jeu seul, « Réponse envoyée » sans la clé, le bandeau à la clôture, le rang et le score sur 10, « Retour aux livres ». Seul ou salle annulée : le texte le dit et propose de quitter.
+
+**À savoir** : le serveur lit `corpus.sqlite` ou l'archive `corpus.sqlite.gz`. Sans corpus, une salle ne peut pas démarrer. L'écran envoie un message toutes les 20 s pour rester présent.
+
+**Vérifié** : `apps/server/test/api/parties_jeu_test.dart` et `apps/mobile/test/ui/partie_test.dart`.
+
+**Reste** : le scénario téléphone + navigateur, dès que l'API est déployée et que `API_BASE` est renseigné. LUM-153, LUM-154 et LUM-155 suivent. Le ticket reste ouvert.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-151, salon de partie
 
 **Fait (branche `cursor/lum-151-salon-4106`, depuis `main`)**
