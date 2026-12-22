@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:domain/config/parametres.dart';
 import 'package:domain/domain.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -17,6 +20,7 @@ import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
 import '../widgets/indicateur_calcul.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/raccourcis_clavier.dart';
 import '../widgets/titre_barre.dart';
 
 /// Série de questions d'un niveau (route `/livre/:id/niveau/:n/serie`,
@@ -58,6 +62,11 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   /// Révision qui n'a pas pu s'ouvrir alors que des versets sont dus : le
   /// générateur n'a pas de question nouvelle à poser sur eux (GEN-09).
   bool _revisionSansQuestion = false;
+
+  /// Vrai pendant le passage à la question suivante : un second appui,
+  /// facile au clavier, en sauterait une. (Une réponse envoyée deux fois est
+  /// arrêtée plus tôt, par [VueQuestion].)
+  bool _enPassage = false;
 
   @override
   void initState() {
@@ -140,11 +149,30 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   }
 
   Future<void> _suivante() async {
-    await _session!.suivante();
+    if (_enPassage) return;
+    _enPassage = true;
+    try {
+      await _session!.suivante();
+    } finally {
+      _enPassage = false;
+    }
     if (mounted) {
       setState(() {});
       _journalChange();
     }
+  }
+
+  /// Échap (LUM-104) : quitte la série, après confirmation si elle est en
+  /// cours, ou revient au livre si elle est finie.
+  bool _touche(KeyDownEvent touche) {
+    if (touche.logicalKey != LogicalKeyboardKey.escape) return false;
+    final session = _session;
+    if (session != null && !session.finie) {
+      unawaited(_abandonner());
+    } else {
+      context.go('/livre/${widget.idLivre}');
+    }
+    return true;
   }
 
   Future<void> _abandonner() async {
@@ -179,74 +207,79 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final session = _session;
     final enJeu = session != null && !session.finie;
     final croix = MediaQuery.textScalerOf(context).scale(16) > 20;
-    return Scaffold(
-      appBar: barreTitre(
-        context,
-        widget.niveau == null
-            ? l10n.revisionTitre(widget.nomLivre)
-            : l10n.serieTitre(widget.nomLivre, widget.niveau!),
-        placeActions: !enJeu
-            ? 0
-            : croix
-            ? 48
-            : 140,
-        bottom: const IndicateurCalcul(),
-        actions: [
-          // Texte agrandi : une croix, pour laisser sa place au titre.
-          if (enJeu && croix)
-            IconButton(
-              onPressed: _abandonner,
-              tooltip: l10n.questionAbandonner,
-              icon: const Icon(Icons.close),
-            )
-          else if (enJeu)
-            TextButton(
-              onPressed: _abandonner,
-              child: Text(l10n.questionAbandonner),
-            ),
-        ],
-      ),
-      body: FutureBuilder<SessionSerie?>(
-        future: _ouverture,
-        builder: (context, etat) {
-          if (etat.hasError) throw etat.error!;
-          if (etat.connectionState != ConnectionState.done) {
-            return Center(child: Text(l10n.serieChargement));
-          }
-          final s = etat.data;
-          if (s == null) {
-            return _fin(
-              widget.niveau != null
-                  ? l10n.serieEpuisee
-                  : _revisionSansQuestion
-                  ? l10n.revisionSansQuestion
-                  : l10n.revisionIndisponible(reviewMinDueItems),
-            );
-          }
-          if (s.bilan case final bilan?) {
-            return VueBilan(
-              report: bilan,
+    return RaccourcisClavier(
+      onTouche: _touche,
+      child: Scaffold(
+        appBar: barreTitre(
+          context,
+          widget.niveau == null
+              ? l10n.revisionTitre(widget.nomLivre)
+              : l10n.serieTitre(widget.nomLivre, widget.niveau!),
+          placeActions: !enJeu
+              ? 0
+              : croix
+              ? 48
+              : 140,
+          bottom: const IndicateurCalcul(),
+          actions: [
+            // Texte agrandi : une croix, pour laisser sa place au titre.
+            if (enJeu && croix)
+              IconButton(
+                onPressed: _abandonner,
+                tooltip: l10n.questionAbandonner,
+                icon: const Icon(Icons.close),
+              )
+            else if (enJeu)
+              TextButton(
+                onPressed: _abandonner,
+                child: Text(l10n.questionAbandonner),
+              ),
+          ],
+        ),
+        body: FutureBuilder<SessionSerie?>(
+          future: _ouverture,
+          builder: (context, etat) {
+            if (etat.hasError) throw etat.error!;
+            if (etat.connectionState != ConnectionState.done) {
+              return Center(child: Text(l10n.serieChargement));
+            }
+            final s = etat.data;
+            if (s == null) {
+              return _fin(
+                widget.niveau != null
+                    ? l10n.serieEpuisee
+                    : _revisionSansQuestion
+                    ? l10n.revisionSansQuestion
+                    : l10n.revisionIndisponible(reviewMinDueItems),
+              );
+            }
+            if (s.bilan case final bilan?) {
+              return VueBilan(
+                report: bilan,
+                bookName: widget.nomLivre,
+                messages: s.encouragementsBilan,
+                onBack: () => context.go('/livre/${widget.idLivre}'),
+              );
+            }
+            if (s.finie || s.toutesRepondues) {
+              return _fin(
+                l10n.serieTerminee(s.justes, s.serie.questions.length),
+              );
+            }
+            return VueQuestion(
+              question: s.question,
+              position: s.index + 1,
+              total: s.serie.questions.length,
+              verses: s.versets,
               bookName: widget.nomLivre,
-              messages: s.encouragementsBilan,
-              onBack: () => context.go('/livre/${widget.idLivre}'),
+              result: s.resultat,
+              encouragement: s.encouragement?.text,
+              isLast: s.derniere,
+              onValidate: _valider,
+              onNext: _suivante,
             );
-          }
-          if (s.finie || s.toutesRepondues) {
-            return _fin(l10n.serieTerminee(s.justes, s.serie.questions.length));
-          }
-          return VueQuestion(
-            question: s.question,
-            position: s.index + 1,
-            total: s.serie.questions.length,
-            verses: s.versets,
-            bookName: widget.nomLivre,
-            result: s.resultat,
-            encouragement: s.encouragement?.text,
-            isLast: s.derniere,
-            onValidate: _valider,
-            onNext: _suivante,
-          );
-        },
+          },
+        ),
       ),
     );
   }

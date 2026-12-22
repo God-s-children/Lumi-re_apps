@@ -3,11 +3,13 @@ import 'dart:async';
 import 'package:domain/domain.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/semantics.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/theme.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/raccourcis_clavier.dart';
 import 'carte_retour.dart';
 import 'reponse_choix.dart';
 import 'reponse_ordre.dart';
@@ -50,7 +52,9 @@ class VueQuestion extends StatefulWidget {
   final String bookName;
 
   /// Appelé quand l'utilisateur valide sa réponse.
-  final ValueChanged<UserAnswer> onValidate;
+  /// Enregistre la réponse. Si cela échoue, la question peut être validée
+  /// de nouveau.
+  final FutureOr<void> Function(UserAnswer reponse) onValidate;
 
   /// Le résultat, une fois la réponse validée ; `null` avant.
   final ValidationResult? result;
@@ -73,6 +77,13 @@ class _VueQuestionState extends State<VueQuestion> {
   bool? _vraiFaux;
   late List<TextEditingController> _saisies;
   late List<int> _ordre;
+
+  /// Vrai dès que la réponse est envoyée : plus rien ne la change ni ne
+  /// l'envoie deux fois, même avant l'arrivée du résultat.
+  bool _envoyee = false;
+
+  /// Vrai dès que l'ordre proposé a été modifié.
+  bool _ordreTouche = false;
 
   final ScrollController _defilement = ScrollController();
 
@@ -146,6 +157,8 @@ class _VueQuestionState extends State<VueQuestion> {
     final key = widget.question.answerKey;
     _choix = null;
     _vraiFaux = null;
+    _ordreTouche = false;
+    _envoyee = false;
     // Chaque frappe met à jour l'état du bouton « Valider ».
     _saisies = [
       if (key is TypingAnswerKey)
@@ -190,7 +203,63 @@ class _VueQuestionState extends State<VueQuestion> {
 
   void _valider() {
     final r = _reponse;
-    if (r != null && !_repondu) widget.onValidate(r);
+    if (r != null) unawaited(_envoyer(r));
+  }
+
+  void _repondreVraiFaux(bool valeur) {
+    if (_repondu || _envoyee) return;
+    setState(() => _vraiFaux = valeur);
+    unawaited(_envoyer(UserAnswer.trueFalse(value: valeur)));
+  }
+
+  Future<void> _envoyer(UserAnswer reponse) async {
+    if (_repondu || _envoyee) return;
+    _envoyee = true;
+    final question = widget.question.fingerprint;
+    try {
+      await widget.onValidate(reponse);
+    } on Object {
+      // Rien n'a été enregistré : la question peut être validée de nouveau.
+      // L'erreur, elle, suit son chemin jusqu'à l'écran d'erreur.
+      if (mounted && widget.question.fingerprint == question) {
+        setState(() {
+          _envoyee = false;
+          _vraiFaux = null;
+        });
+      }
+      rethrow;
+    }
+  }
+
+  /// Au clavier (LUM-104) : 1 à 5 désigne une réponse, Entrée valide.
+  bool _touche(KeyDownEvent touche) {
+    // Après la réponse, « Question suivante » a le focus : Entrée y va seule.
+    if (_repondu || _envoyee) return false;
+    final focus = FocusManager.instance.primaryFocus;
+    if (estEntree(touche)) {
+      // Un bouton ou un champ a le focus : Entrée agit d'abord sur lui.
+      if (focus != null && focus is! FocusScopeNode) return false;
+      // Un ordre jamais modifié ne part pas tout seul : ce serait une
+      // Entrée de trop après « Question suivante ».
+      final ordre = widget.question.answerKey is OrderingAnswerKey;
+      if (_reponse == null || (ordre && !_ordreTouche)) return false;
+      _valider();
+      return true;
+    }
+    final rang = rangDeReponse(touche);
+    if (rang == null) return false;
+    switch (widget.question.answerKey) {
+      case ChoiceAnswerKey(:final choices) when rang < choices.length:
+        // Sans cela, Entrée choisirait de nouveau le bouton atteint par Tab.
+        if (focus is! FocusScopeNode) focus?.unfocus();
+        setState(() => _choix = rang);
+        return true;
+      case TrueFalseAnswerKey() when rang < 2:
+        _repondreVraiFaux(rang == 0);
+        return true;
+      default:
+        return false;
+    }
   }
 
   String _reference(Verse v) =>
@@ -205,59 +274,62 @@ class _VueQuestionState extends State<VueQuestion> {
 
     // Une colonne entière plutôt qu'une liste paresseuse : le retour existe
     // dès la réponse, même hors de l'écran, et peut y être amené.
-    return LargeurLisible(
-      builder: (context, marges) => SingleChildScrollView(
-        controller: _defilement,
-        padding: const EdgeInsets.all(16) + marges,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            // Lu à chaque nouvelle question : sinon, rien ne dirait au
-            // lecteur d'écran que l'écran a changé. Sur Android, le curseur
-            // y est placé (`_lireDepuis`), ce qui suffit à le faire lire ;
-            // le Web ne connaît pas cet événement, il faut l'annoncer.
-            Semantics(
-              key: _position,
-              container: true,
-              liveRegion: kIsWeb,
-              child: Text(
-                l10n.questionProgression(widget.position, widget.total),
-                semanticsLabel: l10n.questionProgressionLue(
-                  widget.position,
-                  widget.total,
+    return RaccourcisClavier(
+      onTouche: _touche,
+      child: LargeurLisible(
+        builder: (context, marges) => SingleChildScrollView(
+          controller: _defilement,
+          padding: const EdgeInsets.all(16) + marges,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              // Lu à chaque nouvelle question : sinon, rien ne dirait au
+              // lecteur d'écran que l'écran a changé. Sur Android, le curseur
+              // y est placé (`_lireDepuis`), ce qui suffit à le faire lire ;
+              // le Web ne connaît pas cet événement, il faut l'annoncer.
+              Semantics(
+                key: _position,
+                container: true,
+                liveRegion: kIsWeb,
+                child: Text(
+                  l10n.questionProgression(widget.position, widget.total),
+                  semanticsLabel: l10n.questionProgressionLue(
+                    widget.position,
+                    widget.total,
+                  ),
+                  style: theme.textTheme.labelLarge,
                 ),
-                style: theme.textTheme.labelLarge,
               ),
-            ),
-            ExcludeSemantics(
-              child: LinearProgressIndicator(
-                value: widget.position / widget.total,
-              ),
-            ),
-            const SizedBox(height: 16),
-            Semantics(
-              container: true,
-              header: true,
-              child: Text(q.prompt, style: theme.textTheme.titleMedium),
-            ),
-            const SizedBox(height: 12),
-            ..._passage(),
-            const SizedBox(height: 16),
-            _modeDeReponse(),
-            const SizedBox(height: 16),
-            if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
-              FilledButton(
-                onPressed: _reponse == null ? null : _valider,
-                style: const ButtonStyle(
-                  minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
+              ExcludeSemantics(
+                child: LinearProgressIndicator(
+                  value: widget.position / widget.total,
                 ),
-                child: Text(l10n.questionValider),
               ),
-            if (_repondu) ...[
-              SizedBox(key: _debutRetour),
-              ..._retour(widget.result!),
+              const SizedBox(height: 16),
+              Semantics(
+                container: true,
+                header: true,
+                child: Text(q.prompt, style: theme.textTheme.titleMedium),
+              ),
+              const SizedBox(height: 12),
+              ..._passage(),
+              const SizedBox(height: 16),
+              _modeDeReponse(),
+              const SizedBox(height: 16),
+              if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
+                FilledButton(
+                  onPressed: _reponse == null ? null : _valider,
+                  style: const ButtonStyle(
+                    minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
+                  ),
+                  child: Text(l10n.questionValider),
+                ),
+              if (_repondu) ...[
+                SizedBox(key: _debutRetour),
+                ..._retour(widget.result!),
+              ],
             ],
-          ],
+          ),
         ),
       ),
     );
@@ -343,17 +415,17 @@ class _VueQuestionState extends State<VueQuestion> {
         key: ValueKey(widget.question.fingerprint),
         items: items,
         order: _ordre,
-        onChanged: _repondu ? null : (o) => setState(() => _ordre = o),
+        onChanged: _repondu
+            ? null
+            : (o) => setState(() {
+                _ordre = o;
+                _ordreTouche = true;
+              }),
       ),
       TrueFalseAnswerKey(:final isTrue) => ReponseVraiFaux(
         choisie: _vraiFaux,
         bonne: _repondu ? isTrue : null,
-        onAnswer: _repondu
-            ? null
-            : (v) {
-                setState(() => _vraiFaux = v);
-                widget.onValidate(UserAnswer.trueFalse(value: v));
-              },
+        onAnswer: _repondu ? null : _repondreVraiFaux,
       ),
     };
   }
@@ -373,6 +445,10 @@ class _VueQuestionState extends State<VueQuestion> {
       ),
       const SizedBox(height: 12),
       FilledButton(
+        // Un bouton neuf à chaque question. Sans clé, Flutter reprend celui
+        // de « Valider », qui ne prend le focus tout seul qu'une fois : dès
+        // la deuxième question, Entrée ne continuait plus.
+        key: ValueKey('suite-${widget.question.fingerprint}'),
         onPressed: widget.onNext,
         autofocus: true,
         style: const ButtonStyle(
