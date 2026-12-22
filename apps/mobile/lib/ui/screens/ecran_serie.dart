@@ -58,6 +58,9 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   /// générateur n'a pas de question nouvelle à poser sur eux (GEN-09).
   bool _revisionSansQuestion = false;
 
+  /// Niveau encore verrouillé, demandé par son adresse.
+  bool _verrouille = false;
+
   @override
   void initState() {
     super.initState();
@@ -94,19 +97,23 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
           );
     // Pas de révision : parce qu'il n'y a pas assez de versets dus, ou parce
     // qu'il n'y a plus de question nouvelle ? Le message doit dire vrai.
+    // Et pas de découverte : niveau épuisé, ou encore verrouillé ?
+    final livre = session == null
+        ? await chargerEtatLivre(donnees, widget.idLivre, maintenant: horloge())
+        : null;
     final sansQuestion =
-        session == null &&
-        niveau == null &&
-        (await chargerEtatLivre(
-          donnees,
-          widget.idLivre,
-          maintenant: horloge(),
-        )).revisionProposee;
+        livre != null && niveau == null && livre.revisionProposee;
+    final verrouille =
+        livre != null &&
+        livre.niveaux.any(
+          (n) => n.niveau == niveau && n.etat == LevelState.locked,
+        );
     // La barre du haut (bouton « Abandonner ») dépend aussi de la session.
     if (mounted) {
       setState(() {
         _session = session;
         _revisionSansQuestion = sansQuestion;
+        _verrouille = verrouille;
       });
       _journalChange();
     }
@@ -203,7 +210,9 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
           final s = etat.data;
           if (s == null) {
             return _fin(
-              widget.niveau != null
+              _verrouille
+                  ? l10n.serieVerrouillee(passedSeriesToUnlockNextLevel)
+                  : widget.niveau != null
                   ? l10n.serieEpuisee
                   : _revisionSansQuestion
                   ? l10n.revisionSansQuestion

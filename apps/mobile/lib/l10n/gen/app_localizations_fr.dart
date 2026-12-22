@@ -547,6 +547,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get serieEpuisee => 'Vous avez vu tous les versets de ce niveau.';
 
   @override
+  String serieVerrouillee(int n) {
+    return 'Ce niveau est encore verrouillé. Validez $n séries du niveau précédent pour l\'ouvrir.';
+  }
+
+  @override
   String serieTerminee(int score, int total) {
     return 'Série terminée : $score/$total.';
   }
