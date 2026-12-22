@@ -52,6 +52,15 @@ class ClientSalon {
   Future<Map<String, Object?>> places(String code, int places) =>
       _poster('/v1/parties/$code/places', {'places': places});
 
+  Future<Map<String, Object?>> repondre({
+    required String code,
+    required int index,
+    required Map<String, Object?> reponse,
+  }) => _poster('/v1/parties/$code/reponse', {
+    'index': index,
+    'reponse': reponse,
+  });
+
   Future<Map<String, Object?>> lire(String code) async {
     final reponse = await _avecSession(
       () => _http.get(Uri.parse('$base/v1/parties/$code'), headers: _entetes),

@@ -10,6 +10,8 @@ import 'package:serveur/config.dart';
 import 'package:serveur/db/magasin.dart';
 import 'package:serveur/db/migrer.dart';
 import 'package:serveur/db/point.dart';
+import 'package:serveur/partie/corpus_partie.dart';
+import 'package:domain/domain.dart';
 
 /// Démarre l'API. Les secrets viennent de l'environnement (LUM-143).
 Future<void> main(List<String> arguments) async {
@@ -30,9 +32,21 @@ Future<void> main(List<String> arguments) async {
   // cache JWKS de production soit branché (LUM-140). Sans elle, le
   // vérificateur refuse tout jeton.
   final pem = Platform.environment['GOOGLE_CERTS_PEM'] ?? '';
+  final corpus = await CorpusPartie.ouvrir();
+  if (corpus == null) {
+    stderr.writeln(
+      'Corpus introuvable : les parties ne pourront pas commencer.',
+    );
+  }
+  final lexique = corpus == null
+      ? ProperNameLexicon(const [])
+      : await corpus.lexique();
   final api = ApiLumiere(
     config: config,
     magasin: MagasinPostgres(connexion),
+    tirer: corpus?.serie,
+    versets: corpus?.versets,
+    validateur: LexicalAnswerValidator(lexique),
     google: VerificateurGoogle(
       clePubliquePem: pem,
       audience: config.googleWebClientId,
@@ -46,6 +60,7 @@ Future<void> main(List<String> arguments) async {
       }
     },
   );
+  api.jeu.demarrerVeille();
   final port = int.parse(Platform.environment['PORT'] ?? '8080');
   final serveur = await io.serve(api.handler, InternetAddress.anyIPv4, port);
   stdout.writeln('Lumière API sur le port ${serveur.port}');

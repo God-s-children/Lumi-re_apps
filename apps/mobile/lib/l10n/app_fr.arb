@@ -488,5 +488,26 @@
   "jouerSalleAnnulee": "La partie a été annulée",
   "jouerLivreInsuffisant": "Ce livre n'a pas assez de versets pour ce niveau",
   "jouerErreur": "La partie n'a pas pu s'ouvrir. Réessayez.",
-  "jouerListeFigee": "La liste des présents ne se met plus à jour."
+  "jouerListeFigee": "La liste des présents ne se met plus à jour.",
+  "partieReponseEnvoyee": "Réponse envoyée",
+  "partieScore": "{nom} : {score}",
+  "@partieScore": {
+    "placeholders": {
+      "nom": { "type": "String" },
+      "score": { "type": "int" }
+    }
+  },
+  "partieJuste": "juste",
+  "partieRate": "raté",
+  "partieRang": "{rang}. {nom} — {score} / 10",
+  "@partieRang": {
+    "placeholders": {
+      "rang": { "type": "int" },
+      "nom": { "type": "String" },
+      "score": { "type": "int" }
+    }
+  },
+  "partieRetourLivres": "Retour aux livres",
+  "partieSeul": "Vous êtes seul. La partie s'arrête.",
+  "partieQuitter": "Quitter"
 }

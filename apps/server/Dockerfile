@@ -19,6 +19,7 @@ RUN apt-get update \
 COPY --from=compilation /serveur /serveur
 COPY apps/server/migrations /migrations
 COPY apps/server/data /data
+COPY apps/mobile/assets/corpus/corpus.sqlite.gz /data/corpus.sqlite.gz
 WORKDIR /
 EXPOSE 8080
 USER nobody
