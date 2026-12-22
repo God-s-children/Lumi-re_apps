@@ -63,10 +63,10 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   /// générateur n'a pas de question nouvelle à poser sur eux (GEN-09).
   bool _revisionSansQuestion = false;
 
-  /// Vrai pendant qu'une réponse ou un passage à la suite s'inscrit : un
-  /// second appui, facile au clavier, compterait une réponse de plus ou
-  /// sauterait une question.
-  bool _occupe = false;
+  /// Vrai pendant le passage à la question suivante : un second appui,
+  /// facile au clavier, en sauterait une. (Une réponse envoyée deux fois est
+  /// arrêtée plus tôt, par [VueQuestion].)
+  bool _enPassage = false;
 
   @override
   void initState() {
@@ -140,18 +140,21 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
       ..invalidate(catalogueProvider);
   }
 
-  Future<void> _valider(UserAnswer reponse) =>
-      _uneFois(() => _session!.valider(reponse));
+  Future<void> _valider(UserAnswer reponse) async {
+    await _session!.valider(reponse);
+    if (mounted) {
+      setState(() {});
+      _journalChange();
+    }
+  }
 
-  Future<void> _suivante() => _uneFois(() => _session!.suivante());
-
-  Future<void> _uneFois(Future<void> Function() action) async {
-    if (_occupe) return;
-    _occupe = true;
+  Future<void> _suivante() async {
+    if (_enPassage) return;
+    _enPassage = true;
     try {
-      await action();
+      await _session!.suivante();
     } finally {
-      _occupe = false;
+      _enPassage = false;
     }
     if (mounted) {
       setState(() {});
