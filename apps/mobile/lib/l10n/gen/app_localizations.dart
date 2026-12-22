@@ -466,6 +466,18 @@ abstract class AppLocalizations {
   /// **'Ouvre un courriel, que vous relisez avant de l\'envoyer'**
   String get parametresSignalerDetail;
 
+  /// No description provided for @parametresRapports.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer les rapports de plantage'**
+  String get parametresRapports;
+
+  /// No description provided for @parametresRapportsDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aide à corriger les pannes. Ni vos réponses, ni votre compte n\'y figurent'**
+  String get parametresRapportsDetail;
+
   /// No description provided for @parametresAProposDetail.
   ///
   /// In fr, this message translates to:
@@ -976,6 +988,12 @@ abstract class AppLocalizations {
   /// **'Celle du niveau'**
   String get outilsTestLigneAucune;
 
+  /// No description provided for @outilsTestProvoquerErreur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Provoquer une erreur'**
+  String get outilsTestProvoquerErreur;
+
   /// Annoncé aux lecteurs d'écran pendant la construction d'une série ou d'un bilan.
   ///
   /// In fr, this message translates to:
@@ -1213,7 +1231,7 @@ abstract class AppLocalizations {
   /// No description provided for @aProposConfidentialiteTexte.
   ///
   /// In fr, this message translates to:
-  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
   String get aProposConfidentialiteTexte;
 
   /// No description provided for @compteAnnuler.
