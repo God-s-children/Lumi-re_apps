@@ -44,6 +44,39 @@
 
 ---
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-112, poids et démarrage
+
+**Fait (branche `lum-112-poids-et-demarrage`, partie de `lum-104-clavier-et-site`)**
+- Site : une page d'attente s'affiche tout de suite, puis l'introduction pendant que le corpus se télécharge. Sur une 4G simulée, l'introduction arrive en 8 s au lieu de 25, et la première question en 29 s au lieu de 47.
+- Site : la somme de contrôle du corpus est calculée par le navigateur ; la page ne se fige plus 6 s.
+- **Paquet `domain`, à relire par Elie** : `SqlCorpusRepository.levelAnnotations` lit les versets du livre d'abord (`CROSS JOIN`). SQLite parcourait toute la Bible à chaque niveau. Mêmes réponses sur les 398 niveaux du corpus 0.2.0, treize fois plus vite. Un test vérifie le plan de la requête.
+- Mesures et objectif Web dans `docs/qualite/performances.md`.
+
+**À décider à deux** : l'application installée pèse environ 55 Mo sur Android, le ticket en demande moins de 50.
+
+**Reste** : démarrage et mémoire sur le POCO X5 5G (commandes dans `performances.md`).
+
+---
+
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-104, clavier, onglet et icône du site
+
+**Fait (branche `lum-104-clavier-et-site`, partie de `lum-101-accessibilite`)**
+- Au clavier : 1 à 5 (ou A à E, les lettres affichées) choisit une réponse, 1 et 2 répondent Vrai et Faux, Entrée valide puis continue, Échap propose d'abandonner la série ou revient au livre (`lib/ui/widgets/raccourcis_clavier.dart`). Les chiffres se lisent à la place de la touche : ils marchent sans Majuscule sur un clavier français.
+- Remise en ordre : Entrée ne valide qu'un ordre déjà modifié, pour qu'un appui de trop après « Question suivante » ne compte pas une réponse.
+- Corrigé : deux appuis rapides sur « Question suivante » sautaient une question, et deux sur « Valider » pouvaient inscrire deux réponses.
+- Corrigé : Entrée ne continuait qu'après la première question. Flutter reprenait le bouton « Valider » pour « Question suivante », et il ne prenait le focus qu'une fois.
+- Après relecture : si une réponse ne s'enregistre pas, la question peut être validée de nouveau, et la réponse ne s'inscrit jamais deux fois (`SessionSerie.valider`).
+- Site : titre « Lumière », page en français, description, couleurs de fond du thème pendant le chargement, icônes (un livre ouvert) à la place de celles de Flutter. `test/web/page_test.dart` les vérifie.
+- La largeur de 720 px et les colonnes du catalogue étaient déjà faites (`test/ui/responsive_test.dart`).
+
+**À savoir** : Vrai et Faux répondent tout de suite au clavier, comme au toucher ; un mauvais chiffre ne se rattrape donc pas, alors qu'un choix se change avant « Valider ». L'icône est une proposition ; l'identité de l'application, avec l'icône Android, se décide à deux dans LUM-106.
+
+**Vérifié** : suite de l'application (523 tests), analyse et formatage ; Chrome en 1440 x 900, deux séries jouées au clavier jusqu'au bilan ; scénario J1 sur l'émulateur Android. Ces essais réunissaient aussi le corpus 0.2.0 (#235). J1 a échoué une fois, au tout premier essai après le démarrage de l'émulateur, puis réussi six fois de suite. Le journal de cet échec n'a pas été gardé : cause inconnue, à surveiller.
+
+**Reste** : Safari sur un vrai iPhone (clavier, zoom au focus).
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-101, accessibilité
 
 **Fait (branche `lum-101-accessibilite`, partie de `lum-102-introduction-a-propos`)**
@@ -53,7 +86,6 @@
 - Après « Valider », le curseur de TalkBack va au verdict ; à la question suivante, à la position dans la série. Avant, il repartait en haut de l'écran.
 - À 200 % : les étiquettes du catalogue passent sous le nom du livre, les titres passent sur deux lignes (`barreTitre` ; ils ne se resserrent que si cela ne suffit pas), « Abandonner » devient une croix.
 - « 1 versets vus » corrigé en « 1 verset vu ».
-
 - Après relecture : le verdict et la position ne sont plus une zone annoncée (`liveRegion`) que sur le Web. Sur Android, le curseur y est placé, et ils auraient pu être dits deux fois.
 
 **Vérifié** : suite de l'application et analyse ; J1 sur l'émulateur ; système Android à 200 % ; avec TalkBack et ses gestes, sur l'émulateur : parcours d'une question, choix, validation, verdict, question suivante. Le journal de TalkBack montre que « Juste ! » et « Question 2 sur 10 » sont dits une seule fois.

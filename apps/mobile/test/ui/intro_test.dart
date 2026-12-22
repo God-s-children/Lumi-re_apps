@@ -1,4 +1,6 @@
 // LUM-102 : l'introduction s'affiche au premier lancement seulement.
+import 'dart:async';
+
 import 'package:domain/config/parametres.dart';
 import 'package:domain/testing/testing.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -56,10 +58,81 @@ void main() {
     await tester.pumpAndSettle();
   }
 
+  /// Comme sur le Web : les pages attendent [donnees].
+  Future<void> lancerSurLeWeb(
+    WidgetTester tester,
+    SharedPreferences prefs,
+    Future<DataLayer> donnees, {
+    String adresse = '/',
+  }) async {
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          preferencesProvider.overrideWithValue(prefs),
+          attendreDonneesProvider.overrideWithValue(true),
+          routeurProvider.overrideWith(
+            (ref) => creerRouteur(
+              adresseInitiale: adresse,
+              introAVoir: () => !ref.read(introVueProvider),
+            ),
+          ),
+          coucheDonneesProvider.overrideWith((ref) => donnees),
+        ],
+        child: const LumiereApp(),
+      ),
+    );
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+  }
+
   Future<void> toucher(WidgetTester tester, String texte) async {
     await tester.tap(find.text(texte));
     await tester.pumpAndSettle();
   }
+
+  group('Web, pendant le téléchargement du corpus (LUM-112)', () {
+    const chargement = 'Préparation des versets…';
+
+    testWidgets('l\'introduction se lit, puis l\'accueil attend les données', (
+      tester,
+    ) async {
+      final donnees = Completer<DataLayer>();
+      await lancerSurLeWeb(tester, await preferences({}), donnees.future);
+      expect(find.text(page1), findsOneWidget);
+      expect(find.text(chargement), findsNothing);
+
+      await tester.tap(find.text('Passer'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(find.text(chargement), findsOneWidget);
+      expect(find.text(accueil), findsNothing);
+
+      donnees.complete(
+        DataLayer(
+          corpus: InMemoryCorpus.markSample(),
+          events: InMemoryEventStore(),
+          series: InMemorySeriesStore(),
+          storage: 'mémoire',
+          close: () async {},
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(accueil), findsOneWidget);
+    });
+
+    testWidgets('introduction déjà vue, ou lien direct : l\'attente', (
+      tester,
+    ) async {
+      final jamais = Completer<DataLayer>().future;
+      final vue = await preferences({IntroVue.cle: true});
+      await lancerSurLeWeb(tester, vue, jamais);
+      expect(find.text(chargement), findsOneWidget);
+      await tester.pumpWidget(const SizedBox());
+      final neuve = await preferences({});
+      await lancerSurLeWeb(tester, neuve, jamais, adresse: '/livre/Mark');
+      expect(find.text(chargement), findsOneWidget);
+    });
+  });
 
   testWidgets('au premier lancement, trois pages, puis l\'accueil', (
     tester,

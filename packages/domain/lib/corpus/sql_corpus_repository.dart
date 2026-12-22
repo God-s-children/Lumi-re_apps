@@ -130,8 +130,12 @@ class SqlCorpusRepository implements CorpusRepository {
     String bookId,
     int level,
   ) async => [
+    // `CROSS JOIN` fixe l'ordre de lecture de SQLite : les versets du livre
+    // d'abord. Laissé libre, il partait de tous les versets de ce niveau
+    // dans la Bible, et cela pour chaque niveau du livre (LUM-112).
     for (final r in await _db.select(
-      'SELECT a.* FROM verse_annotations a JOIN verses v ON v.id = a.verse_id '
+      'SELECT a.* FROM verses v '
+      'CROSS JOIN verse_annotations a ON a.verse_id = v.id '
       'WHERE v.book_id = ? AND a.level = ? AND a.eligible = 1 ORDER BY v.ord',
       [bookId, level],
     ))
