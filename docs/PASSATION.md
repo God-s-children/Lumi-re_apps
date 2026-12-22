@@ -2,7 +2,7 @@
 
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-152, partie, scores et gagnant
 
-**Fait (branche `cursor/lum-152-partie-4106`, depuis `cursor/lum-151-salon-4106`)**
+**Fait (branche `cursor/lum-152-partie-4106`, depuis `main`)**
 - Migration `003_partie.sql` : questions de la salle, réponses, score, présence (`vu_le`, `absent`, `parti`), phase de la question.
 - Au passage `enCours`, le serveur tire 10 questions et les garde avec leur clé. Les joueurs reçoivent `QuestionPublique`, le temps imparti et les scores. `POST /v1/parties/{code}/reponse` corrige avec le validateur, compte 0 ou 1, ignore une seconde réponse, refuse un absent.
 - La question se clôt quand chaque présent a répondu, ou quand le temps est écoulé. Alors seulement partent la réponse attendue, les versets, juste ou raté, et le score. Après la dixième clôture, la salle passe `terminee` et le classement est envoyé.
@@ -14,6 +14,24 @@
 **Vérifié** : `apps/server/test/api/parties_jeu_test.dart` et `apps/mobile/test/ui/partie_test.dart`.
 
 **Reste** : le scénario téléphone + navigateur, dès que l'API est déployée et que `API_BASE` est renseigné. LUM-153, LUM-154 et LUM-155 suivent. Le ticket reste ouvert.
+
+---
+
+## 22 décembre 2026 — Djo145 (Dev B) : synchronisation plus fiable (LUM-145)
+
+**Fait (branche `lum-145-synchro-fiable`, partie de `main`)**
+- Jetons : la synchronisation et l'écran Compte partagent le même rafraîchissement. Deux demandes en même temps avec le même jeton faisaient révoquer la session par le serveur.
+- Session refusée (401) : l'application se dit « Non connecté », mais garde le compte, la file d'envoi et sa place dans la réception. Serveur en panne : la session reste ouverte et l'essai suivant attend son délai.
+- Un événement refusé pour son contenu (400 ou 413) ne bloque plus les autres. L'application retire ceux que le serveur nomme dans `idsRefuses` (#250) ; s'il n'en nomme aucun, elle coupe le lot en deux jusqu'à isoler le mauvais, avec 60 refus au plus par passage. L'événement reste à envoyer et repart à la prochaine ouverture.
+- Un événement reçu d'une version plus récente de l'application ne bloque plus la réception. Il est redemandé à chaque passage, donc enregistré une fois l'application à jour (`lib/sync/journal_a_envoyer.dart`).
+
+**À savoir** : le découpage reste utile pour un `event_id` qui n'est pas un UUID (sauvegarde importée) et pour un corps trop gros (413) : le serveur ne nomme alors personne.
+
+- Test de bout en bout : `apps/mobile/test/sync/sync_bout_en_bout_test.dart` fait converger deux appareils simulés contre la vraie API (`apps/server/test/serveur_essai.dart`) et PostgreSQL. La CI le lance avec les tests du serveur ; sans `API_ESSAI`, il est passé.
+
+**Vérifié** : `test/sync`, bout en bout, suite de l'application et analyse.
+
+**Reste** : essayer sur de vrais appareils, une fois la connexion Google configurée (LUM-140).
 
 ---
 

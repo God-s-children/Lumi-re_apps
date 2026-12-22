@@ -3,6 +3,16 @@ import 'dart:math';
 /// Un envoi refusé parce que le jeton d'accès n'est plus valable.
 class SyncNonAutorise implements Exception {}
 
+/// Un lot refusé pour son contenu (400 ou 413) : le renvoyer tel quel ne
+/// servirait à rien.
+class SyncLotRefuse implements Exception {
+  SyncLotRefuse([this.ids = const []]);
+
+  /// Les événements que le serveur a nommés. Vide s'il n'a pas pu : un
+  /// `event_id` qui n'est pas un UUID, ou un lot trop gros.
+  final List<String> ids;
+}
+
 class ReponseEnvoi {
   const ReponseEnvoi({required this.dernierSeq, this.idsEnConflit = const []});
 
@@ -28,6 +38,10 @@ class PageRecue {
 abstract class ClientSync {
   Future<ReponseEnvoi> envoyer(List<Map<String, Object?>> evenements);
   Future<PageRecue> recevoir(int depuis);
+
+  /// Renouvelle le jeton d'accès. Faux si le serveur a refusé : la session
+  /// est finie. Une panne (réseau, serveur) lève une erreur : la session
+  /// vaut toujours, on réessaiera.
   Future<bool> rafraichir();
 }
 
@@ -56,6 +70,12 @@ class EtatSync {
   DateTime? prochainEssai;
   DateTime? dernierSucces;
   String indicateur = 'Non connecté';
+
+  /// Événements que le serveur ne veut pas maintenant (une date trop en
+  /// avance, un type qu'il ne connaît pas encore). Ils restent à envoyer,
+  /// mais ne sont plus proposés avant la prochaine ouverture : cette liste
+  /// n'est pas enregistrée.
+  final Set<String> reportes = {};
 }
 
 /// Envoie le journal local et reçoit celui du compte (LUM-145).
@@ -73,6 +93,11 @@ class ServiceSync {
   final DateTime Function() _maintenant;
 
   static const _lot = 500;
+
+  /// Envois au plus par passage quand il faut découper un lot refusé. Au
+  /// delà, on reprend au passage suivant, sans dépasser le débit permis par
+  /// le serveur (600 requêtes par heure).
+  static const _decoupesMax = 60;
 
   Future<String> synchroniser({
     required bool reseau,
@@ -96,12 +121,11 @@ class ServiceSync {
       await _cycle();
       _reussi();
     } on SyncNonAutorise {
-      final renouvele = await client.rafraichir();
-      if (!renouvele) {
-        etat.indicateur = 'Non connecté';
-        return etat.indicateur;
-      }
       try {
+        if (!await client.rafraichir()) {
+          etat.indicateur = 'Non connecté';
+          return etat.indicateur;
+        }
         await _cycle();
         _reussi();
       } on Object {
@@ -114,11 +138,41 @@ class ServiceSync {
   }
 
   Future<void> _cycle() async {
-    final attente = journal.nonSynchronises();
-    for (var debut = 0; debut < attente.length; debut += _lot) {
-      final fin = min(debut + _lot, attente.length);
-      final lot = attente.sublist(debut, fin);
-      final reponse = await client.envoyer(lot);
+    final attente = [
+      for (final evenement in journal.nonSynchronises())
+        if (!etat.reportes.contains(evenement['event_id'])) evenement,
+    ];
+    // Un seul événement refusé fait refuser tout son lot (LUM-144) : on
+    // retire ceux que le serveur nomme. S'il n'en nomme aucun, on coupe le
+    // lot en deux jusqu'à isoler le mauvais. Les autres partent.
+    final lots = [
+      for (var debut = 0; debut < attente.length; debut += _lot)
+        attente.sublist(debut, min(debut + _lot, attente.length)),
+    ];
+    var decoupes = 0;
+    while (lots.isNotEmpty) {
+      final lot = lots.removeAt(0);
+      final ReponseEnvoi reponse;
+      try {
+        reponse = await client.envoyer(lot);
+      } on SyncLotRefuse catch (refus) {
+        final nommes = refus.ids.toSet();
+        final reste = [
+          for (final evenement in lot)
+            if (!nommes.contains(evenement['event_id'])) evenement,
+        ];
+        if (reste.length < lot.length) {
+          etat.reportes.addAll(nommes);
+          if (reste.isNotEmpty) lots.insert(0, reste);
+        } else if (lot.length == 1) {
+          etat.reportes.add(lot.single['event_id']! as String);
+        } else {
+          final milieu = lot.length ~/ 2;
+          lots.insertAll(0, [lot.sublist(0, milieu), lot.sublist(milieu)]);
+        }
+        if (++decoupes >= _decoupesMax) rethrow;
+        continue;
+      }
       final refuses = reponse.idsEnConflit.toSet();
       journal.marquerSynchronises([
         for (final evenement in lot)
