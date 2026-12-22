@@ -91,6 +91,7 @@ ApiLumiere apiDeTest({
   JournalApi? journal,
   LimiteurDebit? limiteur,
   void Function(Object erreur)? signaler,
+  DateTime Function()? maintenant,
 }) => ApiLumiere(
   config: configTest(),
   magasin: magasin,
@@ -98,4 +99,5 @@ ApiLumiere apiDeTest({
   journal: journal,
   limiteur: limiteur,
   signalerErreur: signaler,
+  maintenant: maintenant,
 );

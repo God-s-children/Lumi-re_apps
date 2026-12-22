@@ -15,6 +15,7 @@ import '../ui/screens/ecran_introuvable.dart';
 import '../ui/screens/ecran_lecture_bible.dart';
 import '../ui/screens/ecran_livre.dart';
 import '../ui/screens/ecran_livres.dart';
+import '../ui/screens/ecran_salon_branche.dart';
 import '../ui/screens/ecran_parametres.dart';
 import '../ui/screens/ecran_serie.dart';
 import '../ui/screens/ecran_supprimer_compte.dart';
@@ -49,6 +50,25 @@ GoRouter creerRouteur({
         GoRoute(
           path: 'livres',
           builder: (context, state) => const EcranLivres(),
+        ),
+        GoRoute(
+          path: 'jouer',
+          builder: (context, state) => const EcranJouerBranche(),
+          routes: [
+            GoRoute(
+              path: 'creer',
+              builder: (context, state) => const EcranCreerBranche(),
+            ),
+            GoRoute(
+              path: 'rejoindre',
+              builder: (context, state) => const EcranRejoindreBranche(),
+            ),
+            GoRoute(
+              path: ':code',
+              builder: (context, state) =>
+                  EcranAttenteBranche(code: state.pathParameters['code']!),
+            ),
+          ],
         ),
         GoRoute(
           path: 'livre/:id',

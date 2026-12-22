@@ -1,0 +1,121 @@
+import 'dart:convert';
+
+import 'package:http/http.dart' as http;
+import 'package:web_socket_channel/web_socket_channel.dart';
+
+import 'client_api.dart';
+import 'session_compte.dart';
+
+/// Erreur lisible d'un salon (LUM-151).
+class ErreurSalon implements Exception {
+  ErreurSalon(this.code, this.message);
+
+  final String code;
+  final String message;
+}
+
+/// Appels du salon. Le courriel n'entre jamais dans ces échanges.
+class ClientSalon {
+  ClientSalon({
+    required this.session,
+    this.enregistrer,
+    http.Client? httpClient,
+    this.base = apiBase,
+  }) : _http = httpClient ?? http.Client();
+
+  final SessionCompte Function() session;
+  final Future<void> Function(SessionCompte suivante)? enregistrer;
+  final http.Client _http;
+  final String base;
+
+  Map<String, String> get _entetes => {
+    'authorization': 'Bearer ${session().accessToken}',
+    'content-type': 'application/json',
+  };
+
+  Future<Map<String, Object?>> creer({
+    required String livre,
+    required int niveau,
+    required int places,
+  }) => _poster('/v1/parties', {
+    'livre': livre,
+    'niveau': niveau,
+    'places': places,
+  });
+
+  Future<Map<String, Object?>> rejoindre(String code) =>
+      _poster('/v1/parties/$code/rejoindre', const {});
+
+  Future<Map<String, Object?>> quitter(String code) =>
+      _poster('/v1/parties/$code/quitter', const {});
+
+  Future<Map<String, Object?>> places(String code, int places) =>
+      _poster('/v1/parties/$code/places', {'places': places});
+
+  Future<Map<String, Object?>> lire(String code) async {
+    final reponse = await _avecSession(
+      () => _http.get(Uri.parse('$base/v1/parties/$code'), headers: _entetes),
+    );
+    return _lire(reponse);
+  }
+
+  /// Présences en direct. Le navigateur ne peut pas poser l'en-tête
+  /// Authorization : le jeton part dans le premier message.
+  WebSocketChannel direct(String code) {
+    final racine = base.replaceFirst(RegExp(r'^http'), 'ws');
+    final canal = WebSocketChannel.connect(
+      Uri.parse('$racine/v1/parties/$code'),
+    );
+    canal.sink.add(
+      jsonEncode({'type': 'auth', 'acces': session().accessToken}),
+    );
+    return canal;
+  }
+
+  Future<Map<String, Object?>> _poster(
+    String chemin,
+    Map<String, Object?> corps,
+  ) async {
+    final reponse = await _avecSession(
+      () => _http.post(
+        Uri.parse('$base$chemin'),
+        headers: _entetes,
+        body: jsonEncode(corps),
+      ),
+    );
+    return _lire(reponse);
+  }
+
+  Future<http.Response> _avecSession(
+    Future<http.Response> Function() requete,
+  ) async {
+    final reponse = await requete();
+    if (reponse.statusCode != 401 || !await rafraichir()) return reponse;
+    return requete();
+  }
+
+  Future<bool> rafraichir() async {
+    final garder = enregistrer;
+    if (garder == null) return false;
+    return ClientApi(
+      session: session,
+      enregistrer: garder,
+      httpClient: _http,
+      base: base,
+    ).rafraichir();
+  }
+
+  Map<String, Object?> _lire(http.Response reponse) {
+    final json = jsonDecode(reponse.body);
+    final carte = json is Map
+        ? Map<String, Object?>.from(json)
+        : <String, Object?>{};
+    if (reponse.statusCode != 200) {
+      throw ErreurSalon(
+        '${carte['erreur'] ?? 'erreur'}',
+        '${carte['message'] ?? ''}',
+      );
+    }
+    return carte;
+  }
+}

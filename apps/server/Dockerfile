@@ -18,6 +18,7 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/*
 COPY --from=compilation /serveur /serveur
 COPY apps/server/migrations /migrations
+COPY apps/server/data /data
 WORKDIR /
 EXPOSE 8080
 USER nobody

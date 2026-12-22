@@ -20,9 +20,25 @@ class EcranLivres extends ConsumerWidget {
     return Scaffold(
       appBar: barreTitre(context, l10n.livresTitre),
       body: switch (catalogue) {
-        AsyncData(:final value) => VueCatalogue(
-          sections: value,
-          onLivre: (id) => context.go('/livre/$id'),
+        AsyncData(:final value) => Column(
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton(
+                  onPressed: () => context.go('/jouer'),
+                  child: Text(l10n.jouerEnsemble),
+                ),
+              ),
+            ),
+            Expanded(
+              child: VueCatalogue(
+                sections: value,
+                onLivre: (id) => context.go('/livre/$id'),
+              ),
+            ),
+          ],
         ),
         // L'erreur remonte à l'écran d'erreur global (LUM-090).
         AsyncError(:final error, :final stackTrace) =>
