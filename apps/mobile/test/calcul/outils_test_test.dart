@@ -142,8 +142,8 @@ void main() {
     );
 
     test(
-      'en imposant chaque ligne, on voit 6 des 7 patrons sur le corpus '
-      'embarqué ; « épisode » attend les péricopes de Marc (LUM-036)',
+      'en imposant chaque ligne, on voit les 7 patrons sur le corpus '
+      'embarqué (péricopes de Marc relues, LUM-036, corpus 0.2.0)',
       () async {
         final corpus = (await ouvrirDonnees()).corpus;
         final vus = <PatternId>{};
@@ -167,6 +167,7 @@ void main() {
           PatternId.fillBlankTyped,
           PatternId.who,
           PatternId.chapter,
+          PatternId.episode,
           PatternId.order,
           PatternId.trueFalse,
         });
