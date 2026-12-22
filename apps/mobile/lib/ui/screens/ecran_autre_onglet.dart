@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/onglet.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/titre_barre.dart';
 
 /// Sur le Web, quand Lumière est déjà ouverte dans un autre onglet
 /// (LUM-113). Fermer l'autre onglet suffit aussi : celui-ci reprend seul.
@@ -14,7 +15,7 @@ class EcranAutreOnglet extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.nomApplication)),
+      appBar: barreTitre(context, l10n.nomApplication),
       body: LargeurLisible(
         largeurMax: 480,
         builder: (context, marges) => ListView(
