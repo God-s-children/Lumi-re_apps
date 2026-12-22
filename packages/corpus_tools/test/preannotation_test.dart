@@ -2,6 +2,7 @@
 import 'dart:io';
 
 import 'package:corpus_tools/annotation/annotations.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
 import 'package:corpus_tools/annotation/preannotation.dart';
 import 'package:corpus_tools/books/osis_codes.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
@@ -178,6 +179,108 @@ void main() {
         '- {verset: Mark.1.1, forme: "Jean", occurrence: 2, '
             'entite: PERS:jean-apotre, statut: corrige, confiance: 0.5}',
       ]);
+    });
+  });
+
+  group('lieu près d’une filiation (#246)', () {
+    final racine = trouverRacine(Directory.current);
+    final versetsGen = {
+      for (final v in textesVersets(p.join(racine.path, 'data'), livre: 'Gen'))
+        v.$1: v.$2,
+    };
+
+    test('Gen.41.52 : le nom d’Éphraïm ne touche aucune filiation', () {
+      final texte = versetsGen['Gen.41.52']!;
+      expect(texte, contains('nom d’Éphraïm'));
+      final r = preannoter(
+        versets: [('Gen.41.52', texte)],
+        entites: const [
+          ('LIEU:ephraim', ['Éphraïm']),
+        ],
+        formesLexique: const {},
+        regles: const [],
+      );
+      final m = r.propositions.single;
+      expect(m.entite, 'LIEU:ephraim');
+      expect(m.confiance, 1.0);
+      expect(m.aVerifier, isFalse);
+    });
+
+    test('Gen.12.6 : Sichem la ville garde sa confiance', () {
+      final texte = versetsGen['Gen.12.6']!;
+      final r = preannoter(
+        versets: [('Gen.12.6', texte)],
+        entites: const [
+          ('LIEU:sichem', ['Sichem']),
+        ],
+        formesLexique: const {},
+        regles: const [],
+      );
+      final m = r.propositions.single;
+      expect(m.entite, 'LIEU:sichem');
+      expect(m.confiance, 1.0);
+      expect(m.aVerifier, isFalse);
+    });
+
+    test('Gen.50.23 : un lieu juste après « fils d’ » passe à 0,5', () {
+      final texte = versetsGen['Gen.50.23']!;
+      final r = preannoter(
+        versets: [('Gen.50.23', texte)],
+        entites: const [
+          ('LIEU:ephraim', ['Éphraïm']),
+        ],
+        formesLexique: const {},
+        regles: const [],
+      );
+      final m = r.propositions.single;
+      expect(m.entite, 'LIEU:ephraim');
+      expect(m.confiance, 0.5);
+      expect(m.aVerifier, isTrue);
+      final csv = aVerifierEnCsv(r.propositions, {'Gen.50.23': texte});
+      expect(csv, contains('Gen.50.23,Éphraïm,1,LIEU:ephraim,0.5,'));
+    });
+
+    test('« fils de » plus loin dans le verset ne baisse pas le lieu', () {
+      final r = preannoter(
+        versets: const [
+          (
+            'Gen.12.6',
+            'Jacob, fils de Isaac, alla jusqu’au lieu nommé Sichem.',
+          ),
+        ],
+        entites: const [
+          ('LIEU:sichem', ['Sichem']),
+        ],
+        formesLexique: const {},
+        regles: const [],
+      );
+      expect(r.propositions.single.confiance, 1.0);
+    });
+
+    test('une personne à côté de « fils de » garde sa confiance', () {
+      final r = preannoter(
+        versets: const [('Gen.50.23', 'les fils d’Éphraïm')],
+        entites: const [
+          ('PERS:ephraim', ['Éphraïm']),
+        ],
+        formesLexique: const {},
+        regles: const [],
+      );
+      expect(r.propositions.single.entite, 'PERS:ephraim');
+      expect(r.propositions.single.confiance, 1.0);
+    });
+
+    test('« engendra » juste avant le lieu baisse la confiance', () {
+      final r = preannoter(
+        versets: const [('Gen.10.1', 'Cusch engendra Séba.')],
+        entites: const [
+          ('LIEU:seba', ['Séba']),
+        ],
+        formesLexique: const {},
+        regles: const [],
+      );
+      expect(r.propositions.single.confiance, 0.5);
+      expect(r.propositions.single.aVerifier, isTrue);
     });
   });
 

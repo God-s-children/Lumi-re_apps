@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : lieu proposé à côté d’une filiation (#246)
+
+**Fait (branche `cursor/lum-246-lieu-filiation-4106`, depuis `main`)**
+- `preannoter` baisse à 0,5 la confiance d’un `LIEU:` quand « fils de », « fille de », « père de », « mère de », « femme de », « frère de » ou « engendra » est juste avant ou juste après la forme. La mention entre alors dans `a_verifier`.
+- Genèse 12:6, Sichem la ville, garde sa confiance. Genèse 41:52 dit « le nom d’Éphraïm » : aucune de ces formules n’y touche la forme, la confiance reste 1. Genèse 50:23, « les fils d’Éphraïm », est le cas que la règle attrape.
+
+**À savoir** : la règle ne change pas l’entité proposée. Elle ne relit pas les mentions déjà `valide` ou `corrige`. Les annotations de la Genèse ne sont pas sur `main` ; le décompte avant/après est dans la PR, mesuré sur les fichiers de la branche `cursor/lum-038-genese-4106`.
+
+**Vérifié** : `dart format`, `dart analyze`, et les 278 tests de `packages/corpus_tools`. Sur les annotations de la Genèse (branche LUM-038) : 0 mention à relire avant, 5 après.
+
+**Reste** : relecture humaine des mentions signalées, livre par livre, quand les annotations existent.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**
