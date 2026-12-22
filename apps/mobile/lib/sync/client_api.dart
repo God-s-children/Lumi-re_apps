@@ -9,10 +9,12 @@ import 'session_compte.dart';
 /// `--dart-define=API_BASE=https://api.exemple`
 const apiBase = String.fromEnvironment('API_BASE');
 
-/// Lit la réponse d'un envoi. 401 devient [SyncNonAutorise].
+/// Lit la réponse d'un envoi. 401 devient [SyncNonAutorise], 400 et 413
+/// (un événement refusé, un corps trop gros) [SyncLotRefuse].
 /// 409 : le lot a été examiné ; [ReponseEnvoi.idsEnConflit] nomme les refusés.
 ReponseEnvoi lireEnvoi(int statut, String corps) {
   if (statut == 401) throw SyncNonAutorise();
+  if (statut == 400 || statut == 413) throw SyncLotRefuse();
   if (statut != 200 && statut != 409) throw StateError('envoi $statut');
   final json = jsonDecode(corps) as Map<String, dynamic>;
   if (statut == 409) {
@@ -106,21 +108,36 @@ class ClientApi implements ClientSync {
     return requete();
   }
 
+  /// Le rafraîchissement en cours, commun à tous les clients. Le jeton ne
+  /// sert qu'une fois : deux demandes avec le même (la synchronisation et
+  /// l'écran Compte), et le serveur, croyant à un vol, révoque la session.
+  static Future<bool>? _renouvellement;
+
   @override
-  Future<bool> rafraichir() async {
+  Future<bool> rafraichir() => _renouvellement ??= _rafraichir().whenComplete(
+    () => _renouvellement = null,
+  );
+
+  Future<bool> _rafraichir() async {
     final jeton = session().refreshToken;
-    if (jeton.isEmpty || base.isEmpty) return false;
+    if (base.isEmpty) return false;
+    if (jeton.isEmpty) return _finirSession();
     final reponse = await _http.post(
       Uri.parse('$base/v1/auth/rafraichir'),
       headers: {'content-type': 'application/json'},
       body: jsonEncode({'refreshToken': jeton}),
     );
-    if (reponse.statusCode != 200) return false;
+    // Déconnecté pendant la requête : ne rien remettre en place.
+    if (session().refreshToken != jeton) return false;
+    if (reponse.statusCode == 401) return _finirSession();
+    if (reponse.statusCode != 200) {
+      throw StateError('rafraîchissement ${reponse.statusCode}');
+    }
     final json = jsonDecode(reponse.body) as Map<String, dynamic>;
     final access = json['accessToken'];
-    if (access is! String || access.isEmpty) return false;
-    // Déconnecté pendant la requête : ne pas remettre des jetons en place.
-    if (session().refreshToken != jeton) return false;
+    if (access is! String || access.isEmpty) {
+      throw StateError('rafraîchissement sans jeton');
+    }
     final suivant = json['refreshToken'];
     await enregistrer(
       session().copyWith(
@@ -131,5 +148,18 @@ class ClientApi implements ClientSync {
       ),
     );
     return true;
+  }
+
+  /// Jeton expiré ou révoqué : on est déconnecté. Le compte et la file
+  /// d'envoi restent, pour reprendre à la prochaine connexion (LUM-145).
+  Future<bool> _finirSession() async {
+    await enregistrer(
+      session().copyWith(
+        accessToken: '',
+        refreshToken: '',
+        indicateur: 'Non connecté',
+      ),
+    );
+    return false;
   }
 }

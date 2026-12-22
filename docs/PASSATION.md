@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : synchronisation plus fiable (LUM-145)
+
+**Fait (branche `lum-145-synchro-fiable`, partie de `main`)**
+- Jetons : la synchronisation et l'écran Compte partagent le même rafraîchissement. Deux demandes en même temps avec le même jeton faisaient révoquer la session par le serveur.
+- Session refusée (401) : l'application se dit « Non connecté », mais garde le compte, la file d'envoi et sa place dans la réception. Serveur en panne : la session reste ouverte et l'essai suivant attend son délai.
+- Un événement refusé pour son contenu (400 ou 413) ne bloque plus les autres : le lot est coupé en deux jusqu'à l'isoler, avec 60 refus au plus par passage. L'événement reste à envoyer et repart à la prochaine ouverture.
+- Un événement reçu d'une version plus récente de l'application ne bloque plus la réception. Il est redemandé à chaque passage, donc enregistré une fois l'application à jour (`lib/sync/journal_a_envoyer.dart`).
+
+**À savoir** : le serveur refuse tout le lot (400) pour un seul événement invalide, sans dire lequel. S'il renvoyait les identifiants refusés, comme pour le 409, le découpage ne servirait plus.
+
+**Vérifié** : `test/sync`, suite de l'application et analyse. Pas d'essai contre un vrai serveur : la connexion Google n'est pas encore configurée (LUM-140).
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**

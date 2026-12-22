@@ -134,6 +134,55 @@ void main() {
     expect(client.lots, hasLength(1));
   });
 
+  test('serveur en panne pendant le rafraîchissement : on attend, on n\'est '
+      'pas déconnecté', () async {
+    journal.ajouterLocal(evenement(1));
+    client
+      ..refuserUneFois = true
+      ..rafraichirEnPanne = true;
+    expect(await service.synchroniser(reseau: true), 'En attente de connexion');
+    expect(service.etat.prochainEssai, isNotNull);
+    expect(journal.nonSynchronises(), hasLength(1));
+  });
+
+  test('un seul événement refusé (400) ne bloque pas les autres', () async {
+    for (var i = 0; i < 600; i++) {
+      journal.ajouterLocal(evenement(i));
+    }
+    final mauvais = evenement(123)['event_id']! as String;
+    client.inacceptables = {mauvais};
+    expect(await service.synchroniser(reseau: true), 'Synchronisé');
+    expect(journal.synchronises, hasLength(599));
+    // Il reste à envoyer, mais n'est plus proposé avant la réouverture.
+    expect(journal.nonSynchronises().single['event_id'], mauvais);
+    final envois = client.essais;
+    expect(envois, lessThan(25));
+    await service.synchroniser(reseau: true);
+    expect(client.essais, envois);
+
+    final rouverte = ServiceSync(
+      client: client..inacceptables = {},
+      journal: journal,
+      etat: EtatSync(compteId: 'compte'),
+      maintenant: () => maintenant,
+    );
+    await rouverte.synchroniser(reseau: true);
+    expect(journal.nonSynchronises(), isEmpty);
+  });
+
+  test('un serveur qui refuse tout ne reçoit pas des centaines d\'envois, et '
+      'le passage suivant reprend où on en était', () async {
+    for (var i = 0; i < 500; i++) {
+      journal.ajouterLocal(evenement(i));
+    }
+    client.inacceptables = {
+      for (var i = 0; i < 500; i++) evenement(i)['event_id']! as String,
+    };
+    expect(await service.synchroniser(reseau: true), 'En attente de connexion');
+    expect(client.essais, lessThanOrEqualTo(60));
+    expect(service.etat.reportes, isNotEmpty);
+  });
+
   test('rien ne part pendant une question', () async {
     journal.ajouterLocal(evenement(1));
     await service.synchroniser(reseau: true, questionEnCours: true);
@@ -155,6 +204,9 @@ class _FauxClient implements ClientSync {
   var couperEnvoi = false;
   var idsEnConflit = <String>{};
   var refuserUneFois = false;
+  var inacceptables = <String>{};
+  var essais = 0;
+  var rafraichirEnPanne = false;
   var rafraichirReussit = true;
   var rafraichissements = 0;
   var _seq = 0;
@@ -166,6 +218,10 @@ class _FauxClient implements ClientSync {
       throw SyncNonAutorise();
     }
     if (couperEnvoi) throw StateError('réseau coupé');
+    essais++;
+    if (evenements.any((e) => inacceptables.contains(e['event_id']))) {
+      throw SyncLotRefuse();
+    }
     lots.add(evenements);
     _seq += evenements.length;
     return ReponseEnvoi(
@@ -193,6 +249,7 @@ class _FauxClient implements ClientSync {
   @override
   Future<bool> rafraichir() async {
     rafraichissements++;
+    if (rafraichirEnPanne) throw StateError('serveur en panne');
     return rafraichirReussit;
   }
 }

@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:domain/domain.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -8,6 +7,7 @@ import '../providers/couche_donnees.dart';
 import '../providers/livre.dart';
 import '../providers/routeur.dart';
 import 'client_api.dart';
+import 'journal_a_envoyer.dart';
 import 'service_sync.dart';
 import 'session_compte.dart';
 
@@ -93,11 +93,11 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
     try {
       final donnees = await ref.read(coucheDonneesProvider.future);
       final locaux = await donnees.events.all();
-      final journal = _PontJournal(
-        [for (final e in locaux) Map<String, Object?>.from(e.toJson())],
-        {...session.synchronises},
-        {...session.refuses},
-        session.dernierSeq,
+      final journal = JournalAEnvoyer(
+        locaux: locaux,
+        synchronises: {...session.synchronises},
+        refuses: {...session.refuses},
+        dernierSeqRecu: session.dernierSeq,
       );
       if (_etat.compteId != session.compteId) {
         _etat = EtatSync(compteId: session.compteId);
@@ -114,10 +114,7 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
         questionEnCours: false,
       );
       if (journal.recus.isNotEmpty) {
-        await donnees.events.appendAll([
-          for (final recu in journal.recus)
-            JournalEvent.fromJson(Map<String, dynamic>.from(recu)),
-        ]);
+        await donnees.events.appendAll(journal.recus);
         if (!mounted) return;
         // Les écrans déjà ouverts relisent la progression reçue.
         ref
@@ -135,7 +132,7 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
             ref
                 .read(sessionCompteProvider)
                 .copyWith(
-                  dernierSeq: journal.dernierSeqRecu,
+                  dernierSeq: journal.seqAGarder,
                   synchronises: journal.synchronises,
                   refuses: journal.refuses,
                   indicateur: indicateur,
@@ -163,53 +160,5 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
       if (avant != apres) maintenant();
     });
     return widget.child;
-  }
-}
-
-class _PontJournal implements JournalSync {
-  _PontJournal(
-    this.evenements,
-    this.synchronises,
-    this.refuses,
-    this.dernierSeqRecu,
-  );
-
-  final List<Map<String, Object?>> evenements;
-  final Set<String> synchronises;
-  final Set<String> refuses;
-  final List<Map<String, Object?>> recus = [];
-
-  @override
-  int dernierSeqRecu;
-
-  @override
-  int get nombre => evenements.length;
-
-  @override
-  List<Map<String, Object?>> nonSynchronises() => [
-    for (final evenement in evenements)
-      if (!synchronises.contains(evenement['event_id']) &&
-          !refuses.contains(evenement['event_id']))
-        evenement,
-  ];
-
-  @override
-  void marquerSynchronises(Iterable<String> ids) => synchronises.addAll(ids);
-
-  @override
-  void ecarterRefuses(Iterable<String> ids) => refuses.addAll(ids);
-
-  @override
-  void ajouterRecus(List<Map<String, Object?>> nouveaux, int prochainSeq) {
-    final connus = {for (final e in evenements) e['event_id'] as String};
-    for (final recu in nouveaux) {
-      final id = recu['event_id'] as String;
-      synchronises.add(id);
-      if (connus.add(id)) {
-        evenements.add(recu);
-        recus.add(recu);
-      }
-    }
-    dernierSeqRecu = prochainSeq;
   }
 }
