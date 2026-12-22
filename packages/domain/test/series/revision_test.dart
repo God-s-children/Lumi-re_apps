@@ -103,6 +103,36 @@ void main() {
     );
   });
 
+  test('ligne 1 : pas de TROU_LIBRE en révision', () async {
+    final dus = [for (var i = 0; i < 8; i++) _due(verseIds[i])];
+    final series = (await gen.buildSeries(req(dus: dus)))!;
+    expect(series.questions, isNotEmpty);
+    for (final q in series.questions) {
+      expect(
+        q.patternId,
+        isNot(PatternId.fillBlankTyped),
+        reason: q.patternId.name,
+      );
+      expect(q.gridRow, 1);
+    }
+  });
+
+  test('ligne 5 : TROU_LIBRE reste possible en révision', () async {
+    final corpus5 = discoveryCorpus(gridRow: 5, verseCount: 30, hasTierB: true);
+    final gen5 = DiscoverySeriesGenerator(corpus5);
+    final ids = [
+      for (final a in await corpus5.levelAnnotations('Demo', 1)) a.verseId,
+    ];
+    final dus = [for (var i = 0; i < 8; i++) _due(ids[i])];
+    final vus = <PatternId>{};
+    for (var index = 0; index < 12; index++) {
+      final series = await gen5.buildSeries(req(dus: dus, index: index));
+      if (series == null) continue;
+      vus.addAll(series.questions.map((q) => q.patternId));
+    }
+    expect(vus, contains(PatternId.fillBlankTyped));
+  });
+
   test('un verset support par question (pas de doublon de due)', () async {
     final dus = [for (var i = 0; i < 8; i++) _due(verseIds[i])];
     final series = (await gen.buildSeries(req(dus: dus)))!;

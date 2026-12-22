@@ -201,5 +201,57 @@ void main() {
     );
     expect(tourne.statusCode, 200);
     expect(tourne.headers['set-cookie'], contains('HttpOnly'));
+
+    final sortie = await appel(
+      handler,
+      'POST',
+      '/v1/auth/deconnexion',
+      entetes: {'cookie': 'refresh=$valeur'},
+    );
+    expect(sortie.statusCode, 200);
+    expect(sortie.headers['set-cookie'], contains('Max-Age=0'));
   });
+
+  test('un jeton Google sans adresse vérifiée est refusé', () async {
+    final jeton = idTokenDeTest(
+      clePriveePem: clePriveeTest,
+      audience: 'client-web-test',
+      sub: 'sub-non-verifie',
+      email: 'non@example.com',
+      emailVerifie: false,
+    );
+    final reponse = await appel(
+      handler,
+      'POST',
+      '/v1/auth/google',
+      corps: {'idToken': jeton, 'plateforme': 'android'},
+    );
+    expect(reponse.statusCode, 401);
+  });
+
+  test(
+    'deux premières connexions simultanées du même compte réussissent',
+    () async {
+      final jeton = idTokenDeTest(
+        clePriveePem: clePriveeTest,
+        audience: 'client-web-test',
+        sub: 'sub-course',
+        email: 'course@example.com',
+      );
+      final reponses = await Future.wait([
+        for (var i = 0; i < 2; i++)
+          appel(
+            handler,
+            'POST',
+            '/v1/auth/google',
+            corps: {'idToken': jeton, 'plateforme': 'android'},
+          ),
+      ]);
+      expect([for (final r in reponses) r.statusCode], [200, 200]);
+      final ids = [
+        for (final r in reponses) (await corpsDe(r))['userId'] as String,
+      ];
+      expect(ids.toSet(), hasLength(1));
+    },
+  );
 }

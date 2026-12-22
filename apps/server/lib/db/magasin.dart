@@ -93,28 +93,25 @@ class MagasinPostgres {
     required String googleSub,
     required String email,
   }) async {
-    final existant = await _connexion.execute(
+    await _connexion.execute(
+      Sql.named(
+        'INSERT INTO users (id, google_sub, email) '
+        'VALUES (@id::uuid, @sub, @email) '
+        'ON CONFLICT (google_sub) DO NOTHING',
+      ),
+      parameters: {'id': id, 'sub': googleSub, 'email': email},
+    );
+    final ligne = (await _connexion.execute(
       Sql.named(
         'SELECT id, google_sub, email FROM users WHERE google_sub = @sub',
       ),
       parameters: {'sub': googleSub},
+    )).first.toColumnMap();
+    return Utilisateur(
+      id: '${ligne['id']}',
+      googleSub: ligne['google_sub'] as String,
+      email: ligne['email'] as String,
     );
-    if (existant.isNotEmpty) {
-      final ligne = existant.first.toColumnMap();
-      return Utilisateur(
-        id: '${ligne['id']}',
-        googleSub: ligne['google_sub'] as String,
-        email: ligne['email'] as String,
-      );
-    }
-    await _connexion.execute(
-      Sql.named(
-        'INSERT INTO users (id, google_sub, email) '
-        'VALUES (@id::uuid, @sub, @email)',
-      ),
-      parameters: {'id': id, 'sub': googleSub, 'email': email},
-    );
-    return Utilisateur(id: id, googleSub: googleSub, email: email);
   }
 
   Future<Appareil> creerAppareil({

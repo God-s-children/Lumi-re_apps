@@ -184,6 +184,8 @@ class ApiLumiere {
   }
 
   Future<Response> _deconnexion(Request requete) async {
+    if (!_debitIp(requete)) return _erreur(429, 'debit', 'Trop de requêtes.');
+    final web = _cookie(requete) != null;
     final present = await _jetonRafraichissement(requete);
     if (present is Response) return present;
     final enregistre = await magasin.jetonParHash(
@@ -192,7 +194,9 @@ class ApiLumiere {
     if (enregistre != null && !enregistre.revoque) {
       await magasin.revoquerJeton(enregistre.id);
     }
-    return _json(200, {'ok': true});
+    return _json(200, {
+      'ok': true,
+    }, entetes: web ? {'set-cookie': _cookieExpire()} : const {});
   }
 
   Future<Response> _envoyer(Request requete) async {
@@ -211,8 +215,9 @@ class ApiLumiere {
     }
     final valides = <Map<String, Object?>>[];
     for (final element in brut) {
-      if (element is! Map)
+      if (element is! Map) {
         return _erreur(400, 'evenement', 'Événement illisible.');
+      }
       final map = Map<String, Object?>.from(element);
       final probleme = _validerEvenement(map);
       if (probleme != null) return _erreur(400, 'evenement', probleme);
@@ -226,6 +231,14 @@ class ApiLumiere {
       signalerErreur?.call(
         StateError('event_id déjà attribué à un autre utilisateur'),
       );
+      return _json(409, {
+        'erreur': 'conflit',
+        'message': 'Un événement appartient déjà à un autre compte.',
+        'acceptes': resultat.acceptes,
+        'ignores': resultat.ignores,
+        'dernierSeq': resultat.dernierSeq,
+        'conflits': resultat.conflits,
+      });
     }
     return _json(200, {
       'acceptes': resultat.acceptes,
@@ -357,6 +370,9 @@ class ApiLumiere {
 
   String _cookieRefresh(String jeton) =>
       'refresh=$jeton; HttpOnly; Secure; SameSite=Strict; Path=/v1/auth; Max-Age=5184000';
+
+  String _cookieExpire() =>
+      'refresh=; HttpOnly; Secure; SameSite=Strict; Path=/v1/auth; Max-Age=0';
 
   Future<Object> _corps(Request requete) async {
     final annonce = requete.headers['content-length'];

@@ -7,6 +7,9 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   verifier:
     name: Formatage, analyse et tests
@@ -118,6 +121,10 @@ jobs:
 
       - name: Dépendances (espace de travail)
         run: flutter pub get
+
+      - name: Analyse du serveur
+        working-directory: apps/server
+        run: dart analyze --fatal-infos
 
       - name: Tests du serveur
         working-directory: apps/server

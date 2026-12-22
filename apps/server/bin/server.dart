@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:postgres/postgres.dart';
+import 'package:sentry/sentry.dart';
 import 'package:shelf/shelf_io.dart' as io;
 
 import 'package:serveur/api/api.dart';
@@ -8,12 +9,19 @@ import 'package:serveur/auth/verificateur_google.dart';
 import 'package:serveur/config.dart';
 import 'package:serveur/db/magasin.dart';
 import 'package:serveur/db/migrer.dart';
+import 'package:serveur/db/point.dart';
 
 /// Démarre l'API. Les secrets viennent de l'environnement (LUM-143).
 Future<void> main(List<String> arguments) async {
   final config = ConfigServeur.depuisEnvironnement(Platform.environment);
+  if (config.dsnSentry.isNotEmpty) {
+    await Sentry.init((options) {
+      options.dsn = config.dsnSentry;
+      options.sendDefaultPii = false;
+    });
+  }
   final connexion = await Connection.open(
-    _point(config.databaseUrl),
+    pointDepuisUrl(config.databaseUrl),
     settings: const ConnectionSettings(sslMode: SslMode.disable),
   );
   final dossier = Directory('migrations');
@@ -31,20 +39,14 @@ Future<void> main(List<String> arguments) async {
     ),
     // Le type seulement : le message d'une erreur PostgreSQL peut citer une
     // valeur, comme une adresse électronique (LUM-143).
-    signalerErreur: (erreur) => stderr.writeln('ERREUR ${erreur.runtimeType}'),
+    signalerErreur: (erreur) {
+      stderr.writeln('ERREUR ${erreur.runtimeType}');
+      if (config.dsnSentry.isNotEmpty) {
+        Sentry.captureException(erreur);
+      }
+    },
   );
   final port = int.parse(Platform.environment['PORT'] ?? '8080');
   final serveur = await io.serve(api.handler, InternetAddress.anyIPv4, port);
   stdout.writeln('Lumière API sur le port ${serveur.port}');
-}
-
-Endpoint _point(String url) {
-  final uri = Uri.parse(url);
-  return Endpoint(
-    host: uri.host,
-    port: uri.port == 0 ? 5432 : uri.port,
-    database: uri.pathSegments.isEmpty ? 'lumiere' : uri.pathSegments.first,
-    username: uri.userInfo.split(':').first,
-    password: uri.userInfo.split(':').skip(1).join(':'),
-  );
 }

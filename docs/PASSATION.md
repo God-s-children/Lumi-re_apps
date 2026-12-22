@@ -1,5 +1,22 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : corpus 0.2.1, révision, Leitner, serveur
+
+**Fait (branche `cursor/elie224-bugs-4106`, depuis `main`)**
+- `proper_names` : clé `(forme_norm, canonique)`. Saul et Saül restent deux lignes. Corpus `0.2.1` reconstruit et embarqué.
+- Révision : les patrons suivent la ligne de grille du verset. Lignes 1 à 3 : pas de TROU_LIBRE. Générateur version `4`.
+- ORDRE au niveau 10 de Marc : le patron reste indisponible s'il n'y a pas assez d'événements dans le budget (LUM-048). Les versets des autres niveaux ne sont pas empruntés.
+- Projection : Leitner et `seen` seulement si la réponse est acceptée (série encore ouverte, empreinte nouvelle).
+- Serveur LUM-143 / LUM-144 : conflit `event_id` → 409 et Sentry si `SENTRY_DSN` est défini ; `DATABASE_URL` décodée ; première connexion Google en `INSERT … ON CONFLICT` ; déconnexion Web expire le cookie et passe par la limite IP ; `email_verified` exigé ; CI serveur avec `dart analyze`.
+
+**À savoir** : Djo145, le client qui traite tout statut autre que 200 comme un échec d'envoi verra désormais un conflit comme un échec, ce qui empêche de marquer le lot synchronisé. Le validateur YAML voyait déjà Saul et Saül ; c'est la table du corpus qui les fusionnait.
+
+**Vérifié** : tests domain, corpus_tools et serveur.
+
+**Reste** : bugs application / sync de Dev B (double validation, niveaux verrouillés par URL, jetons, sauvegarde).
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-102, introduction, paramètres et « À propos »
 
 **Fait (branche `lum-102-introduction-a-propos`, depuis `main` après #230 et #231)**

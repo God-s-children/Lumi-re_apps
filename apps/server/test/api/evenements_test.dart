@@ -157,15 +157,15 @@ void main() {
       corps: lot,
       entetes: {'authorization': 'Bearer $alice'},
     );
-    final conflit = await corpsDe(
-      await appel(
-        handler,
-        'POST',
-        '/v1/evenements',
-        corps: lot,
-        entetes: {'authorization': 'Bearer $bob'},
-      ),
+    final reponse = await appel(
+      handler,
+      'POST',
+      '/v1/evenements',
+      corps: lot,
+      entetes: {'authorization': 'Bearer $bob'},
     );
+    expect(reponse.statusCode, 409);
+    final conflit = await corpsDe(reponse);
     expect(conflit['conflits'], 1);
     expect(conflit['acceptes'], 0);
     expect(signales, isNotEmpty);
