@@ -43,6 +43,13 @@ Commandes :
            tire n versets du livre (tous s'il en a moins), de façon
            reproductible, et écrit docs/relectures/<Livre>.csv à remplir
            par les relecteurs (LUM-028)
+  questions-sample [--livre <Livre>] [--graine 1] [--forcer]
+           tire 30 questions par patron pour un livre de palier B, et 10
+           questions pour un livre de palier A ; écrit
+           docs/relectures/questions/<Livre>.csv (LUM-110)
+  questions-report
+           taux de relecture des CSV de docs/relectures/questions/,
+           par livre et par patron (LUM-110)
   preannoter <Livre>
            propose une entité pour chaque mention de nom propre du livre
            (code OSIS, par exemple Mark) : écrit data/annotations/<Livre>/
