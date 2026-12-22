@@ -245,5 +245,80 @@ void main() {
       entetes: {'authorization': 'Bearer $jeton'},
     );
     expect(reponse.statusCode, 400);
+    final refus = await corpsDe(reponse);
+    expect(refus['idsRefuses'], ['11111111-1111-4111-8111-111111111111']);
+  });
+
+  test(
+    'un lot avec un événement invalide n\'enregistre rien et nomme les refusés',
+    () async {
+      final jeton = await acces('alice');
+      final entetes = {'authorization': 'Bearer $jeton'};
+      final tropTard = DateTime.now().toUtc().add(const Duration(days: 3));
+      final reponse = await appel(
+        handler,
+        'POST',
+        '/v1/evenements',
+        corps: {
+          'evenements': [
+            evenementReponse(id: identifiant(1)),
+            evenementReponse(id: identifiant(2), quand: tropTard),
+            evenementReponse(id: identifiant(3), quand: tropTard),
+          ],
+        },
+        entetes: entetes,
+      );
+      expect(reponse.statusCode, 400);
+      final refus = await corpsDe(reponse);
+      expect(refus['erreur'], 'evenement');
+      expect(refus['idsRefuses'], [identifiant(2), identifiant(3)]);
+      final page = await corpsDe(
+        await appel(
+          handler,
+          'GET',
+          '/v1/evenements?depuis=0',
+          entetes: entetes,
+        ),
+      );
+      expect(page['evenements'], isEmpty);
+    },
+  );
+
+  test(
+    'un événement sans event_id lisible est refusé sans identifiant',
+    () async {
+      final jeton = await acces('alice');
+      final sansId = evenementReponse(id: identifiant(4))..remove('event_id');
+      final reponse = await appel(
+        handler,
+        'POST',
+        '/v1/evenements',
+        corps: {
+          'evenements': ['pas un objet', sansId],
+        },
+        entetes: {'authorization': 'Bearer $jeton'},
+      );
+      expect(reponse.statusCode, 400);
+      final refus = await corpsDe(reponse);
+      expect(refus['message'], 'Événement illisible.');
+      expect(refus['idsRefuses'], isEmpty);
+    },
+  );
+
+  test('un event_id invalide est refusé sans être nommé', () async {
+    final jeton = await acces('alice');
+    final invalide = evenementReponse(id: identifiant(5))
+      ..['event_id'] = 'pas-un-uuid';
+    final reponse = await appel(
+      handler,
+      'POST',
+      '/v1/evenements',
+      corps: {
+        'evenements': [invalide],
+      },
+      entetes: {'authorization': 'Bearer $jeton'},
+    );
+    expect(reponse.statusCode, 400);
+    expect((await corpsDe(reponse))['idsRefuses'], isEmpty);
   });
 }
