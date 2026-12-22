@@ -1,0 +1,90 @@
+// LUM-038 : règles de pré-annotation propres à la Genèse.
+import 'dart:io';
+
+import 'package:corpus_tools/annotation/annotations.dart';
+import 'package:corpus_tools/annotation/palier_a.dart';
+import 'package:corpus_tools/annotation/preannotation.dart';
+import 'package:corpus_tools/integrity/integrite.dart';
+import 'package:corpus_tools/lexiques/lexique.dart';
+import 'package:corpus_tools/lexiques/noms_propres_lexique.dart';
+import 'package:path/path.dart' as p;
+import 'package:test/test.dart';
+
+void main() {
+  final racine = trouverRacine(Directory.current);
+  final versets = textesVersets(p.join(racine.path, 'data'), livre: 'Gen');
+  final lexiques = p.join(racine.path, 'data', 'lexiques');
+  final formesLexique = {
+    ...LexiqueNomsPropres.lire(File(p.join(lexiques, 'noms_propres.yaml')))
+        .formes,
+    ...File(p.join(lexiques, 'titres_divins.txt'))
+        .readAsLinesSync()
+        .where((l) => l.trim().isNotEmpty),
+  };
+  final motsVides = lireLexique(File(p.join(lexiques, 'mots_vides.txt')));
+  final dossier = Directory(p.join(racine.path, 'data', 'annotations', 'Gen'));
+  final resultat = preannoter(
+    versets: versets,
+    entites: lireFormesEntites(File(p.join(dossier.path, 'entites.yaml'))),
+    formesLexique: formesLexique,
+    regles: lireRegles(
+      File(p.join(racine.path, 'data', 'regles', 'regles_preannotation.yaml')),
+      livre: 'Gen',
+    ),
+    motsVides: motsVides,
+  );
+
+  Proposition mention(String verset, String forme, [int occurrence = 1]) =>
+      resultat.propositions.firstWhere(
+        (m) =>
+            m.verset == verset &&
+            m.forme == forme &&
+            m.occurrence == occurrence,
+      );
+
+  test('toutes les formes de la Genèse ont une entité', () {
+    expect(resultat.sansEntite, isEmpty);
+    expect(resultat.propositions.length, greaterThan(2000));
+  });
+
+  test('Abram et Abraham pointent vers la même entité', () {
+    expect(mention('Gen.12.1', 'Abram').entite, 'PERS:abraham');
+    expect(mention('Gen.17.5', 'Abraham').entite, 'PERS:abraham');
+  });
+
+  test('Saraï et Sara pointent vers la même entité', () {
+    expect(mention('Gen.17.15', 'Saraï').entite, 'PERS:sara');
+    expect(mention('Gen.17.15', 'Sara').entite, 'PERS:sara');
+  });
+
+  test('les deux Lémec pointent vers deux entités distinctes', () {
+    // La Segond 1910 écrit Lémec, là où le ticket parle des deux Lamech.
+    final cain = mention('Gen.4.18', 'Lémec');
+    final seth = mention('Gen.5.25', 'Lémec');
+    expect(cain.entite, 'PERS:lemec-cain');
+    expect(seth.entite, 'PERS:lemec-seth');
+    expect(cain.entite, isNot(seth.entite));
+  });
+
+  test('les Hénoc de Genèse 4 et 5 sont distincts', () {
+    expect(mention('Gen.4.17', 'Hénoc').entite, 'PERS:henoc-cain');
+    expect(mention('Gen.5.24', 'Hénoc').entite, 'PERS:henoc-jered');
+  });
+
+  test('Jacob et Israël désignent le patriarche, le peuple reste à part', () {
+    expect(mention('Gen.32.28', 'Israël').entite, 'PERS:jacob');
+    expect(mention('Gen.49.16', 'Israël').entite, 'PEUPLE:israel');
+  });
+
+  test(
+    'la sortie passe le contrôle des annotations, livre encore en cours',
+    () {
+      expect(
+        verifierAnnotationsLivre(dossier, versets).map((e) => '$e'),
+        isEmpty,
+      );
+      final livre = File(p.join(dossier.path, 'livre.yaml')).readAsStringSync();
+      expect(livre, contains('statut: en_cours'));
+    },
+  );
+}

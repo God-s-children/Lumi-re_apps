@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-038, pré-annotation de la Genèse
+
+**Fait (branche `cursor/lum-038-genese-4106`, depuis `main`)**
+- `data/annotations/Gen/` : entités et mentions proposées. Le livre reste `en_cours` : aucune mention n’est relue.
+- Règles dans `data/regles/regles_preannotation.yaml` : Abram et Abraham, Saraï et Sara, Jacob et Israël, les Lémec, les Hénoc, les deux Nachor.
+- La Segond écrit **Lémec**, pas Lamech. Le texte nomme aussi deux autres Hénoc (Genèse 25:4 et 46:9).
+
+**À savoir** : les mentions `propose` n’entrent pas dans le corpus. `palier_b` de la Genèse reste à 0 tant qu’aucune mention n’est validée. Genèse 19:18, « Seigneur » dit par Lot aux visiteurs, est proposé comme Dieu : à corriger à la relecture.
+
+**Vérifié** : `corpus_tools preannoter Gen` (2987 mentions, aucune forme sans entité) ; `annotations check` ; `preannotation_genese_test.dart`.
+
+**Reste** : relecture des mentions, puis locuteurs, événements, péricopes et versets sensibles, comme pour Marc.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**

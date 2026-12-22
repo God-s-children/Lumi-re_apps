@@ -89,3 +89,49 @@
 - {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, precede_de: "à mon "}
 - {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, precede_de: "appelle "}
 - {livre: Mark, forme: Seigneur, entite: PERS:jesus, poids: 100, precede_de: "Oui, "}
+
+# ---------- Genèse : Hénoc (quatre personnes) ----------
+# Le ticket LUM-038 cite les deux Hénoc de Genèse 4 et 5. Le texte en nomme
+# deux autres : un fils de Madian (25:4) et un fils de Ruben (46:9).
+- {livre: Gen, forme: Hénoc, entite: PERS:henoc-cain, poids: 100, fenetre: 1,
+   mots: [Caïn, Irad, Mehujaël, Metuschaël]}
+- {livre: Gen, forme: Hénoc, entite: PERS:henoc-jered, poids: 100, fenetre: 1,
+   mots: [Jéred, Metuschélah]}
+- {livre: Gen, forme: Hénoc, entite: PERS:henoc-jered, poids: 40, mots: [Dieu]}
+- {livre: Gen, forme: Hénoc, entite: PERS:henoc-madian, poids: 100,
+   mots: [Madian, Ketura, Épha, Abida, Eldaa]}
+- {livre: Gen, forme: Hénoc, entite: PERS:henoc-ruben, poids: 100,
+   mots: [Ruben, Pallu, Carmi]}
+
+# ---------- Genèse : Lémec (la Segond n’écrit pas Lamech) ----------
+- {livre: Gen, forme: Lémec, entite: PERS:lemec-cain, poids: 100, fenetre: 1,
+   mots: [Metuschaël, Ada, Tsilla, Caïn]}
+- {livre: Gen, forme: Lémec, entite: PERS:lemec-seth, poids: 100, fenetre: 1,
+   mots: [Metuschélah, Noé]}
+
+# ---------- Genèse : Nachor, grand-père ou frère d’Abram ----------
+- {livre: Gen, forme: Nachor, entite: PERS:nachor-fils-de-serug, poids: 100, fenetre: 1,
+   mots: [Serug]}
+- {livre: Gen, forme: Nachor, entite: PERS:nachor-fils-de-serug, poids: 100,
+   suivi_de: ", âgé de vingt-neuf ans"}
+- {livre: Gen, forme: Nachor, entite: PERS:nachor-fils-de-serug, poids: 100,
+   suivi_de: " vécut, après la naissance de Térach"}
+- {livre: Gen, forme: Nachor, entite: PERS:nachor-frere-dabram, poids: 100,
+   suivi_de: " et Haran"}
+- {livre: Gen, forme: Nachor, entite: PERS:nachor-frere-dabram, poids: 100,
+   mots: [Milca, Abraham, Laban]}
+- {livre: Gen, forme: Nachor, entite: PERS:nachor-frere-dabram, poids: 100,
+   precede_de: "frère d’"}
+- {livre: Gen, forme: Nachor, entite: PERS:nachor-frere-dabram, poids: 100,
+   precede_de: "ville de "}
+
+# ---------- Genèse : Israël, Jacob ou le peuple ----------
+# « fils d’Israël » désigne les fils de Jacob. « enfants d’Israël » et
+# « tribus d’Israël » désignent le peuple.
+- {livre: Gen, forme: Israël, entite: PERS:jacob, poids: 10, toujours: true}
+- {livre: Gen, forme: Israël, entite: PERS:jacob, poids: 100, precede_de: "fils d’"}
+- {livre: Gen, forme: Israël, entite: PERS:jacob, poids: 40, mots: [Joseph, Jacob]}
+- {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "enfants d’"}
+- {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "tribus d’"}
+- {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "en "}
+- {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "dans "}
