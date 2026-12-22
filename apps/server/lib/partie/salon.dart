@@ -4,25 +4,48 @@ import 'package:web_socket_channel/web_socket_channel.dart';
 
 /// Présences branchées sur une salle. Un message part à chaque changement.
 class SalonDirect {
-  final Map<String, Set<WebSocketChannel>> _canaux = {};
+  final Map<String, List<_Presence>> _canaux = {};
 
-  void ajouter(String code, WebSocketChannel canal) {
-    _canaux.putIfAbsent(code, () => {}).add(canal);
+  void ajouter(String code, String compteId, WebSocketChannel canal) {
+    _canaux.putIfAbsent(code, () => []).add(_Presence(compteId, canal));
   }
 
   void retirer(String code, WebSocketChannel canal) {
     final presents = _canaux[code];
     if (presents == null) return;
-    presents.remove(canal);
+    presents.removeWhere((presence) => identical(presence.canal, canal));
     if (presents.isEmpty) _canaux.remove(code);
+  }
+
+  /// Ferme les canaux d'un joueur qui quitte, pour qu'il ne reçoive plus
+  /// la liste des présents.
+  void fermerCompte(String code, String compteId) {
+    final presents = _canaux[code];
+    if (presents == null) return;
+    final partis = [
+      for (final presence in presents)
+        if (presence.compteId == compteId) presence,
+    ];
+    presents.removeWhere((presence) => presence.compteId == compteId);
+    if (presents.isEmpty) _canaux.remove(code);
+    for (final presence in partis) {
+      presence.canal.sink.close();
+    }
   }
 
   void diffuser(String code, Map<String, Object?> message) {
     final texte = jsonEncode(message);
     final presents = _canaux[code];
     if (presents == null) return;
-    for (final canal in [...presents]) {
-      canal.sink.add(texte);
+    for (final presence in [...presents]) {
+      presence.canal.sink.add(texte);
     }
   }
+}
+
+class _Presence {
+  _Presence(this.compteId, this.canal);
+
+  final String compteId;
+  final WebSocketChannel canal;
 }

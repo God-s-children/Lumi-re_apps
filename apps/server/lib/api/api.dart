@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show stdout;
 
@@ -6,9 +7,11 @@ import 'package:domain/domain.dart';
 
 import 'dart:math';
 
+import 'package:postgres/postgres.dart';
 import 'package:shelf/shelf.dart';
 import 'package:shelf_router/shelf_router.dart';
 import 'package:shelf_web_socket/shelf_web_socket.dart';
+import 'package:web_socket_channel/web_socket_channel.dart';
 
 import '../auth/jetons.dart';
 import '../auth/verificateur_google.dart';
@@ -412,38 +415,52 @@ class ApiLumiere {
       return _erreur(429, 'debit', 'Trop de requêtes.');
     }
     final normalise = normaliserCode(code);
-    final salle = await magasin.salleParCode(normalise);
-    final refus = _refusSalle(salle);
-    if (refus != null) return refus;
-    final ouverte = salle!;
-    if (await magasin.estMembre(ouverte.id, jeton.userId)) {
-      return _json(200, await _etat(ouverte));
-    }
-    if (ouverte.statut != 'attente') {
-      return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
-    }
-    final joueurs = await magasin.joueursDe(ouverte.id);
-    if (joueurs.length >= ouverte.places) {
-      return _erreur(409, 'salle_pleine', 'La salle est pleine.');
-    }
     final utilisateur = await magasin.utilisateurParId(jeton.userId);
     if (utilisateur == null) {
       return _erreur(401, 'auth', 'Compte introuvable.');
     }
-    await magasin.ajouterJoueur(
-      salleId: ouverte.id,
-      compteId: jeton.userId,
-      nom: utilisateur.nomAffiche,
-      quand: maintenant().toUtc(),
-    );
-    final apres = await magasin.joueursDe(ouverte.id);
-    if (apres.length >= ouverte.places) {
-      await magasin.changerStatut(ouverte.id, 'enCours');
+    Map<String, Object?>? etat;
+    final resultat = await magasin.avecSalleVerrouillee(normalise, (
+      tx,
+      ouverte,
+    ) async {
+      final refus = _refusSalle(ouverte);
+      if (refus != null) return refus;
+      if (await magasin.estMembre(ouverte.id, jeton.userId, session: tx)) {
+        return _json(200, await _etat(ouverte, session: tx));
+      }
+      if (ouverte.statut != 'attente') {
+        return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
+      }
+      final joueurs = await magasin.joueursDe(ouverte.id, session: tx);
+      if (joueurs.length >= ouverte.places) {
+        return _erreur(409, 'salle_pleine', 'La salle est pleine.');
+      }
+      await magasin.ajouterJoueur(
+        salleId: ouverte.id,
+        compteId: jeton.userId,
+        nom: utilisateur.nomAffiche,
+        quand: maintenant().toUtc(),
+        session: tx,
+      );
+      final apres = await magasin.joueursDe(ouverte.id, session: tx);
+      final commencee = apres.length >= ouverte.places;
+      if (commencee) {
+        await magasin.changerStatut(ouverte.id, 'enCours', session: tx);
+      }
+      etat = await _etat(
+        commencee ? ouverte.avec(statut: 'enCours') : ouverte,
+        session: tx,
+      );
+      return _json(200, etat!);
+    });
+    if (resultat == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
     }
-    final aJour = (await magasin.salleParCode(normalise))!;
-    final etat = await _etat(aJour);
-    salon.diffuser(normalise, {'type': 'salle', 'salle': etat});
-    return _json(200, etat);
+    if (etat != null) {
+      salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
+    }
+    return resultat;
   }
 
   Future<Response> _quitter(Request requete, String code) async {
@@ -451,28 +468,40 @@ class ApiLumiere {
     if (session is Response) return session;
     final jeton = session as JetonAcces;
     final normalise = normaliserCode(code);
-    final salle = await magasin.salleParCode(normalise);
-    if (salle == null) {
+    var annulee = false;
+    Map<String, Object?>? etat;
+    final resultat = await magasin.avecSalleVerrouillee(normalise, (
+      tx,
+      salle,
+    ) async {
+      if (!await magasin.estMembre(salle.id, jeton.userId, session: tx)) {
+        return _erreur(403, 'interdit', 'Vous n\'êtes pas dans cette salle.');
+      }
+      if (salle.statut == 'attente' && salle.hoteId == jeton.userId) {
+        await magasin.changerStatut(salle.id, 'annulee', session: tx);
+        annulee = true;
+        return _json(200, {'statut': 'annulee'});
+      }
+      if (salle.statut != 'attente') {
+        return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
+      }
+      await magasin.retirerJoueur(salle.id, jeton.userId, session: tx);
+      etat = await _etat(salle, session: tx);
+      return _json(200, etat!);
+    });
+    if (resultat == null) {
       return _erreur(404, 'code_inconnu', 'Code inconnu.');
     }
-    if (!await magasin.estMembre(salle.id, jeton.userId)) {
-      return _erreur(403, 'interdit', 'Vous n\'êtes pas dans cette salle.');
-    }
-    if (salle.statut == 'attente' && salle.hoteId == jeton.userId) {
-      await magasin.changerStatut(salle.id, 'annulee');
+    if (annulee) {
       salon.diffuser(normalise, {
         'type': 'annulee',
         'message': 'La partie a été annulée',
       });
-      return _json(200, {'statut': 'annulee'});
+    } else if (etat != null) {
+      salon.fermerCompte(normalise, jeton.userId);
+      salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
     }
-    if (salle.statut != 'attente') {
-      return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
-    }
-    await magasin.retirerJoueur(salle.id, jeton.userId);
-    final aJour = (await magasin.salleParCode(normalise))!;
-    salon.diffuser(normalise, {'type': 'salle', 'salle': await _etat(aJour)});
-    return _json(200, await _etat(aJour));
+    return resultat;
   }
 
   Future<Response> _places(Request requete, String code) async {
@@ -486,34 +515,50 @@ class ApiLumiere {
       return _erreur(400, 'requete', 'places est requis.');
     }
     final normalise = normaliserCode(code);
-    final salle = await magasin.salleParCode(normalise);
-    final refus = _refusSalle(salle);
-    if (refus != null) return refus;
-    final ouverte = salle!;
-    if (ouverte.hoteId != jeton.userId) {
-      return _erreur(403, 'hote', 'Seul l\'hôte peut changer les places.');
-    }
-    if (ouverte.statut != 'attente') {
-      return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
-    }
-    final joueurs = await magasin.joueursDe(ouverte.id);
-    if (!placesAcceptees(places) ||
-        places > ouverte.places ||
-        places < joueurs.length) {
-      return _erreur(
-        400,
-        'places',
-        'Le nombre de places ne peut que baisser, sans passer sous les présents ni sous 2.',
+    Map<String, Object?>? etat;
+    final resultat = await magasin.avecSalleVerrouillee(normalise, (
+      tx,
+      ouverte,
+    ) async {
+      final refus = _refusSalle(ouverte);
+      if (refus != null) return refus;
+      if (ouverte.hoteId != jeton.userId) {
+        return _erreur(403, 'hote', 'Seul l\'hôte peut changer les places.');
+      }
+      if (ouverte.statut != 'attente') {
+        return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
+      }
+      final joueurs = await magasin.joueursDe(ouverte.id, session: tx);
+      if (!placesAcceptees(places) ||
+          places > ouverte.places ||
+          places < joueurs.length) {
+        return _erreur(
+          400,
+          'places',
+          'Le nombre de places ne peut que baisser, sans passer sous les présents ni sous 2.',
+        );
+      }
+      await magasin.changerPlaces(ouverte.id, places, session: tx);
+      final commencee = joueurs.length >= places;
+      if (commencee) {
+        await magasin.changerStatut(ouverte.id, 'enCours', session: tx);
+      }
+      etat = await _etat(
+        ouverte.avec(
+          places: places,
+          statut: commencee ? 'enCours' : ouverte.statut,
+        ),
+        session: tx,
       );
+      return _json(200, etat!);
+    });
+    if (resultat == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
     }
-    await magasin.changerPlaces(ouverte.id, places);
-    if (joueurs.length >= places) {
-      await magasin.changerStatut(ouverte.id, 'enCours');
+    if (etat != null) {
+      salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
     }
-    final aJour = (await magasin.salleParCode(normalise))!;
-    final etat = await _etat(aJour);
-    salon.diffuser(normalise, {'type': 'salle', 'salle': etat});
-    return _json(200, etat);
+    return resultat;
   }
 
   Future<Object> _salleMembre(Request requete, String code) async {
@@ -544,8 +589,8 @@ class ApiLumiere {
     return null;
   }
 
-  Future<Map<String, Object?>> _etat(Salle salle) async {
-    final joueurs = await magasin.joueursDe(salle.id);
+  Future<Map<String, Object?>> _etat(Salle salle, {Session? session}) async {
+    final joueurs = await magasin.joueursDe(salle.id, session: session);
     return {
       'code': salle.code,
       'livre': salle.livre,
@@ -588,26 +633,71 @@ class ApiLumiere {
   }
 
   Future<Response> _ouvrirWebsocket(Request requete, String code) async {
-    final jeton = _jetonWebsocket(requete);
-    if (jeton == null) {
-      return _erreur(401, 'auth', 'Jeton d\'accès requis.');
-    }
-    final salle = await magasin.salleParCode(code);
-    if (salle == null || !await magasin.estMembre(salle.id, jeton.userId)) {
-      return _erreur(403, 'interdit', 'Vous n\'êtes pas dans cette salle.');
-    }
+    final deja = _jetonWebsocket(requete);
     final handler = webSocketHandler((canal, _) {
-      salon.ajouter(code, canal);
-      _etat(salle).then((etat) {
-        canal.sink.add(jsonEncode({'type': 'salle', 'salle': etat}));
-      });
-      canal.stream.listen(
-        (_) {},
-        onDone: () => salon.retirer(code, canal),
-        onError: (_) => salon.retirer(code, canal),
-      );
+      _brancherWebsocket(canal, code, deja);
     });
-    return handler(requete);
+    return await handler(requete);
+  }
+
+  void _brancherWebsocket(
+    WebSocketChannel canal,
+    String code,
+    JetonAcces? deja,
+  ) {
+    var entre = false;
+    final attente = deja == null
+        ? Timer(const Duration(seconds: 5), () {
+            if (!entre) canal.sink.close();
+          })
+        : null;
+    Future<void> entrer(JetonAcces jeton) async {
+      if (entre) return;
+      entre = true;
+      attente?.cancel();
+      try {
+        final salle = await magasin.salleParCode(code);
+        if (salle == null || !await magasin.estMembre(salle.id, jeton.userId)) {
+          canal.sink.close();
+          return;
+        }
+        salon.ajouter(code, jeton.userId, canal);
+        final etat = await _etat(salle);
+        canal.sink.add(jsonEncode({'type': 'salle', 'salle': etat}));
+      } on Object catch (erreur) {
+        signalerErreur?.call(erreur);
+        journal.ecrire('GET v1/parties/* 500');
+        salon.retirer(code, canal);
+        canal.sink.close();
+      }
+    }
+
+    if (deja != null) unawaited(entrer(deja));
+    canal.stream.listen(
+      (brut) {
+        if (deja != null || entre) return;
+        final jeton = _jetonMessage(brut);
+        if (jeton == null) {
+          canal.sink.close();
+          return;
+        }
+        unawaited(entrer(jeton));
+      },
+      onDone: () => salon.retirer(code, canal),
+      onError: (_) => salon.retirer(code, canal),
+    );
+  }
+
+  JetonAcces? _jetonMessage(Object? brut) {
+    try {
+      final message = jsonDecode('$brut');
+      if (message is! Map || message['type'] != 'auth') return null;
+      final acces = message['acces'];
+      if (acces is! String || acces.isEmpty) return null;
+      return lireAcces(acces, config.jwtSecret);
+    } on Object {
+      return null;
+    }
   }
 
   JetonAcces? _jetonWebsocket(Request requete) {
@@ -615,9 +705,7 @@ class ApiLumiere {
     if (entete != null && entete.startsWith('Bearer ')) {
       return lireAcces(entete.substring(7), config.jwtSecret);
     }
-    final acces = requete.url.queryParameters['acces'];
-    if (acces == null || acces.isEmpty) return null;
-    return lireAcces(acces, config.jwtSecret);
+    return null;
   }
 
   Future<Response> _remettreJetons({

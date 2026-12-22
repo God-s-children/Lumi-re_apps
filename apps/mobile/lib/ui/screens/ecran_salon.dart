@@ -54,10 +54,16 @@ class EcranJouerEnsemble extends StatelessWidget {
 
 /// Choix du livre, du niveau et des places.
 class EcranCreerPartie extends StatefulWidget {
-  const EcranCreerPartie({required this.onCreer, this.erreur, super.key});
+  const EcranCreerPartie({
+    required this.onCreer,
+    this.erreur,
+    this.occupe = false,
+    super.key,
+  });
 
   final void Function(String livre, int niveau, int places) onCreer;
   final String? erreur;
+  final bool occupe;
 
   @override
   State<EcranCreerPartie> createState() => _EcranCreerPartieState();
@@ -121,7 +127,9 @@ class _EcranCreerPartieState extends State<EcranCreerPartie> {
             ],
             const SizedBox(height: 16),
             FilledButton(
-              onPressed: () => widget.onCreer(_livre, _niveau, _places),
+              onPressed: widget.occupe
+                  ? null
+                  : () => widget.onCreer(_livre, _niveau, _places),
               child: Text(l10n.jouerCreerBouton),
             ),
           ],
@@ -136,11 +144,13 @@ class EcranRejoindrePartie extends StatefulWidget {
   const EcranRejoindrePartie({
     required this.onRejoindre,
     this.erreur,
+    this.occupe = false,
     super.key,
   });
 
   final void Function(String code) onRejoindre;
   final String? erreur;
+  final bool occupe;
 
   @override
   State<EcranRejoindrePartie> createState() => _EcranRejoindrePartieState();
@@ -179,7 +189,9 @@ class _EcranRejoindrePartieState extends State<EcranRejoindrePartie> {
             if (widget.erreur != null) Text(widget.erreur!),
             const SizedBox(height: 16),
             FilledButton(
-              onPressed: () => widget.onRejoindre(_code.text),
+              onPressed: widget.occupe
+                  ? null
+                  : () => widget.onRejoindre(_code.text),
               child: Text(l10n.jouerRejoindre),
             ),
           ],
@@ -200,6 +212,8 @@ class EcranAttentePartie extends StatelessWidget {
     required this.onAnnuler,
     required this.onCommencer,
     this.annulee = false,
+    this.ouverte = true,
+    this.erreur,
     super.key,
   });
 
@@ -208,6 +222,8 @@ class EcranAttentePartie extends StatelessWidget {
   final int attendus;
   final bool hote;
   final bool annulee;
+  final bool ouverte;
+  final String? erreur;
   final VoidCallback onCopier;
   final VoidCallback onAnnuler;
   final VoidCallback onCommencer;
@@ -236,13 +252,17 @@ class EcranAttentePartie extends StatelessWidget {
               for (final nom in presents) Text(nom),
               const SizedBox(height: 8),
               Text(l10n.jouerAttendus(attendus < 0 ? 0 : attendus)),
-              if (hote) ...[
+              if (erreur != null) ...[
+                const SizedBox(height: 12),
+                Text(erreur!),
+              ],
+              if (ouverte) ...[
                 const SizedBox(height: 16),
                 OutlinedButton(
                   onPressed: onAnnuler,
-                  child: Text(l10n.jouerAnnuler),
+                  child: Text(hote ? l10n.jouerAnnuler : l10n.jouerQuitter),
                 ),
-                if (presents.length >= 2 && attendus > 0)
+                if (hote && presents.length >= 2 && attendus > 0)
                   FilledButton(
                     onPressed: onCommencer,
                     child: Text(l10n.jouerCommencer),

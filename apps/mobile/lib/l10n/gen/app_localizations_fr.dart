@@ -953,6 +953,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get jouerAnnuler => 'Annuler';
 
   @override
+  String get jouerQuitter => 'Quitter';
+
+  @override
   String get jouerCommencer => 'Commencer à ce nombre';
 
   @override
@@ -979,4 +982,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get jouerErreur => 'La partie n\'a pas pu s\'ouvrir. Réessayez.';
+
+  @override
+  String get jouerListeFigee => 'La liste des présents ne se met plus à jour.';
 }

@@ -7,9 +7,10 @@
 - API : créer une salle (2, 3 ou 4 places), rejoindre, quitter, baisser les places, lire l'état, WebSocket `/v1/parties/{code}`. Le code a 6 caractères de l'alphabet sans 0, O, 1 ni I. Une salle non démarrée expire après 30 minutes. 10 créations par heure et par compte.
 - `data/capacite_parties.json` dit quels niveaux ont assez de versets pour 10 questions. Sinon la création répond `livre_insuffisant` et n'écrit rien.
 - Le nom montré est le prénom Google, ou « Joueur ». Le courriel n'est ni dans les réponses ni dans le journal : le code est remplacé par `*` dans le journal.
-- Écrans : « Jouer ensemble » depuis la liste des livres, création, attente, rejoindre. Sans compte, y compris par l'adresse directe, le texte demande de se connecter et le lien mène au compte.
+- Écrans : « Jouer ensemble » depuis la liste des livres, création, attente, rejoindre. Sans compte, y compris par l'adresse directe, le texte demande de se connecter et le lien mène au compte. Un invité peut quitter tant que la salle attend. Une erreur de lecture n'affiche pas « partie annulée ».
+- Rejoindre, quitter et baisser les places verrouillent la salle. Deux arrivées simultanées ne prennent pas la même dernière place. Le jeton du WebSocket part dans le premier message, pas dans l'adresse. Un départ ferme le canal de ce joueur. Un 401 rafraîchit le jeton d'accès.
 
-**À savoir** : quand le dernier joueur attendu arrive, ou quand l'hôte baisse les places jusqu'aux présents, la salle passe `enCours`. Le déroulement de la partie est LUM-152. Le WebSocket du navigateur reçoit le jeton dans l'adresse, parce qu'il ne peut pas envoyer l'en-tête `Authorization`.
+**À savoir** : quand le dernier joueur attendu arrive, ou quand l'hôte baisse les places jusqu'aux présents, la salle passe `enCours`. Le déroulement de la partie est LUM-152.
 
 **Vérifié** : `apps/server/test/api/parties_salon_test.dart` et `apps/mobile/test/ui/salon_partie_test.dart`.
 

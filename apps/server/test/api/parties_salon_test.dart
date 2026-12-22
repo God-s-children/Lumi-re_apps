@@ -344,4 +344,52 @@ void main() {
     expect((messages[1]['salle'] as Map)['presents'], hasLength(2));
     expect('$messages', isNot(contains('example.com')));
   });
+
+  test('deux arrivées simultanées ne dépassent pas les places', () async {
+    final hote = await connecter('h9', 'Anne');
+    final paul = await connecter('p9', 'Paul');
+    final lea = await connecter('l9', 'Léa');
+    final code = (await creer(hote, places: 2))['code'] as String;
+    final reponses = await Future.wait([
+      appel(
+        handler,
+        'POST',
+        '/v1/parties/$code/rejoindre',
+        entetes: auth(paul),
+      ),
+      appel(handler, 'POST', '/v1/parties/$code/rejoindre', entetes: auth(lea)),
+    ]);
+    final codes = reponses.map((reponse) => reponse.statusCode).toList()
+      ..sort();
+    expect(codes, [200, 409]);
+    final salle = await appel(
+      handler,
+      'GET',
+      '/v1/parties/$code',
+      entetes: auth(hote),
+    );
+    expect((await corpsDe(salle))['presents'], hasLength(2));
+  });
+
+  test('le direct accepte le jeton dans le premier message', () async {
+    final hote = await connecter('h10', 'Anne');
+    final code = (await creer(hote))['code'] as String;
+    final serveur = await io.serve(handler, InternetAddress.loopbackIPv4, 0);
+    addTearDown(() => serveur.close(force: true));
+    final socket = await WebSocket.connect(
+      'ws://127.0.0.1:${serveur.port}/v1/parties/$code',
+    );
+    addTearDown(socket.close);
+    final messages = <Map<String, Object?>>[];
+    final abonnement = socket.listen((brut) {
+      messages.add(
+        Map<String, Object?>.from(jsonDecode(brut as String) as Map),
+      );
+    });
+    addTearDown(abonnement.cancel);
+    socket.add(jsonEncode({'type': 'auth', 'acces': hote['accessToken']}));
+    await attendre(() => messages.isNotEmpty);
+    expect(messages.first['type'], 'salle');
+    expect('$messages', isNot(contains(hote['accessToken'])));
+  });
 }

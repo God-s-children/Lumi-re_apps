@@ -1492,6 +1492,12 @@ abstract class AppLocalizations {
   /// **'Annuler'**
   String get jouerAnnuler;
 
+  /// No description provided for @jouerQuitter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Quitter'**
+  String get jouerQuitter;
+
   /// No description provided for @jouerCommencer.
   ///
   /// In fr, this message translates to:
@@ -1545,6 +1551,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'La partie n\'a pas pu s\'ouvrir. Réessayez.'**
   String get jouerErreur;
+
+  /// No description provided for @jouerListeFigee.
+  ///
+  /// In fr, this message translates to:
+  /// **'La liste des présents ne se met plus à jour.'**
+  String get jouerListeFigee;
 }
 
 class _AppLocalizationsDelegate

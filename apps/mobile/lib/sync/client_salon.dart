@@ -18,11 +18,13 @@ class ErreurSalon implements Exception {
 class ClientSalon {
   ClientSalon({
     required this.session,
+    this.enregistrer,
     http.Client? httpClient,
     this.base = apiBase,
   }) : _http = httpClient ?? http.Client();
 
   final SessionCompte Function() session;
+  final Future<void> Function(SessionCompte suivante)? enregistrer;
   final http.Client _http;
   final String base;
 
@@ -51,33 +53,56 @@ class ClientSalon {
       _poster('/v1/parties/$code/places', {'places': places});
 
   Future<Map<String, Object?>> lire(String code) async {
-    final reponse = await _http.get(
-      Uri.parse('$base/v1/parties/$code'),
-      headers: _entetes,
+    final reponse = await _avecSession(
+      () => _http.get(Uri.parse('$base/v1/parties/$code'), headers: _entetes),
     );
     return _lire(reponse);
   }
 
-  /// Présences en direct. Le jeton passe dans l'adresse, faute d'en-tête
-  /// sur le WebSocket du navigateur.
+  /// Présences en direct. Le navigateur ne peut pas poser l'en-tête
+  /// Authorization : le jeton part dans le premier message.
   WebSocketChannel direct(String code) {
     final racine = base.replaceFirst(RegExp(r'^http'), 'ws');
-    final jeton = Uri.encodeQueryComponent(session().accessToken);
-    return WebSocketChannel.connect(
-      Uri.parse('$racine/v1/parties/$code?acces=$jeton'),
+    final canal = WebSocketChannel.connect(
+      Uri.parse('$racine/v1/parties/$code'),
     );
+    canal.sink.add(
+      jsonEncode({'type': 'auth', 'acces': session().accessToken}),
+    );
+    return canal;
   }
 
   Future<Map<String, Object?>> _poster(
     String chemin,
     Map<String, Object?> corps,
   ) async {
-    final reponse = await _http.post(
-      Uri.parse('$base$chemin'),
-      headers: _entetes,
-      body: jsonEncode(corps),
+    final reponse = await _avecSession(
+      () => _http.post(
+        Uri.parse('$base$chemin'),
+        headers: _entetes,
+        body: jsonEncode(corps),
+      ),
     );
     return _lire(reponse);
+  }
+
+  Future<http.Response> _avecSession(
+    Future<http.Response> Function() requete,
+  ) async {
+    final reponse = await requete();
+    if (reponse.statusCode != 401 || !await rafraichir()) return reponse;
+    return requete();
+  }
+
+  Future<bool> rafraichir() async {
+    final garder = enregistrer;
+    if (garder == null) return false;
+    return ClientApi(
+      session: session,
+      enregistrer: garder,
+      httpClient: _http,
+      base: base,
+    ).rafraichir();
   }
 
   Map<String, Object?> _lire(http.Response reponse) {

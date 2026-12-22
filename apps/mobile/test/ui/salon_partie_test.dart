@@ -71,6 +71,16 @@ void main() {
     expect(places, 4);
   });
 
+  testWidgets('un second toucher ne crée pas une autre salle', (tester) async {
+    var appels = 0;
+    await monter(
+      tester,
+      EcranCreerPartie(occupe: true, onCreer: (_, _, _) => appels++),
+    );
+    await tester.tap(find.text('Créer la partie'));
+    expect(appels, 0);
+  });
+
   testWidgets('l\'attente montre le code et les présents', (tester) async {
     await monter(
       tester,
@@ -119,6 +129,26 @@ void main() {
       ),
     );
     expect(find.text('La partie a été annulée'), findsOneWidget);
+
+    await monter(
+      tester,
+      EcranAttentePartie(
+        code: 'AB23CD',
+        presents: const ['Anne'],
+        attendus: 1,
+        hote: false,
+        erreur: 'La partie n\'a pas pu s\'ouvrir. Réessayez.',
+        onCopier: () {},
+        onAnnuler: () {},
+        onCommencer: () {},
+      ),
+    );
+    expect(find.text('La partie a été annulée'), findsNothing);
+    expect(find.text('Quitter'), findsOneWidget);
+    expect(
+      find.text('La partie n\'a pas pu s\'ouvrir. Réessayez.'),
+      findsOneWidget,
+    );
   });
 
   testWidgets('pas de débordement à 360×640', (tester) async {

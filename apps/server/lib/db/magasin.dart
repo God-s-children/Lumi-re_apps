@@ -504,13 +504,32 @@ class MagasinPostgres {
     });
   }
 
-  Future<Salle?> salleParCode(String code) async {
-    final lignes = await _connexion.execute(
+  Future<Salle?> salleParCode(String code) => _salleParCode(_connexion, code);
+
+  /// Verrouille la salle le temps de [action], pour que deux arrivées
+  /// simultanées ne prennent pas la même dernière place.
+  Future<T?> avecSalleVerrouillee<T>(
+    String code,
+    Future<T> Function(Session session, Salle salle) action,
+  ) {
+    return _connexion.runTx((session) async {
+      final salle = await _salleParCode(session, code, verrou: true);
+      if (salle == null) return null;
+      return action(session, salle);
+    });
+  }
+
+  Future<Salle?> _salleParCode(
+    Session session,
+    String code, {
+    bool verrou = false,
+  }) async {
+    final lignes = await session.execute(
       Sql.named(
         'SELECT id, code, hote_id, livre, niveau, places, statut, graine, '
         'creee_le, expire_le FROM salles WHERE code = @code '
         "AND statut IN ('attente', 'enCours', 'annulee', 'terminee') "
-        'ORDER BY creee_le DESC LIMIT 1',
+        'ORDER BY creee_le DESC LIMIT 1${verrou ? ' FOR UPDATE' : ''}',
       ),
       parameters: {'code': code},
     );
@@ -518,8 +537,11 @@ class MagasinPostgres {
     return _salle(lignes.first.toColumnMap());
   }
 
-  Future<List<JoueurSalle>> joueursDe(String salleId) async {
-    final lignes = await _connexion.execute(
+  Future<List<JoueurSalle>> joueursDe(
+    String salleId, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
       Sql.named(
         'SELECT compte_id, nom_affiche, absent FROM salle_joueurs '
         'WHERE salle_id = @id::uuid ORDER BY rejoint_le',
@@ -536,8 +558,12 @@ class MagasinPostgres {
     ];
   }
 
-  Future<bool> estMembre(String salleId, String compteId) async {
-    final lignes = await _connexion.execute(
+  Future<bool> estMembre(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
       Sql.named(
         'SELECT 1 FROM salle_joueurs '
         'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
@@ -552,8 +578,9 @@ class MagasinPostgres {
     required String compteId,
     required String nom,
     required DateTime quand,
+    Session? session,
   }) async {
-    await _connexion.execute(
+    await (session ?? _connexion).execute(
       Sql.named(
         'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le) '
         'VALUES (@salle::uuid, @compte::uuid, @nom, @quand) '
@@ -568,8 +595,12 @@ class MagasinPostgres {
     );
   }
 
-  Future<void> retirerJoueur(String salleId, String compteId) async {
-    await _connexion.execute(
+  Future<void> retirerJoueur(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
       Sql.named(
         'DELETE FROM salle_joueurs '
         'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
@@ -578,15 +609,23 @@ class MagasinPostgres {
     );
   }
 
-  Future<void> changerStatut(String salleId, String statut) async {
-    await _connexion.execute(
+  Future<void> changerStatut(
+    String salleId,
+    String statut, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
       Sql.named('UPDATE salles SET statut = @statut WHERE id = @id::uuid'),
       parameters: {'statut': statut, 'id': salleId},
     );
   }
 
-  Future<void> changerPlaces(String salleId, int places) async {
-    await _connexion.execute(
+  Future<void> changerPlaces(
+    String salleId,
+    int places, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
       Sql.named('UPDATE salles SET places = @places WHERE id = @id::uuid'),
       parameters: {'places': places, 'id': salleId},
     );
@@ -631,6 +670,19 @@ class Salle {
   final int graine;
   final DateTime creeeLe;
   final DateTime expireLe;
+
+  Salle avec({int? places, String? statut}) => Salle(
+    id: id,
+    code: code,
+    hoteId: hoteId,
+    livre: livre,
+    niveau: niveau,
+    places: places ?? this.places,
+    statut: statut ?? this.statut,
+    graine: graine,
+    creeeLe: creeeLe,
+    expireLe: expireLe,
+  );
 }
 
 /// Un joueur présent dans une salle.
