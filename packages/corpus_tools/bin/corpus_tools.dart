@@ -22,12 +22,14 @@ import 'package:corpus_tools/encouragements/grammars.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
+import 'package:corpus_tools/relecture/questions.dart';
 import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:domain/domain.dart';
 import 'package:path/path.dart' as p;
+import 'package:sqlite3/sqlite3.dart';
 import 'package:yaml/yaml.dart';
 
-void main(List<String> arguments) {
+Future<void> main(List<String> arguments) async {
   final commande = arguments.isEmpty ? '' : arguments.first;
   switch (commande) {
     case 'check':
@@ -52,6 +54,10 @@ void main(List<String> arguments) {
       _allocation();
     case 'sample':
       _sample(arguments.sublist(1));
+    case 'questions-sample':
+      await _questionsSample(arguments.sublist(1));
+    case 'questions-report':
+      _questionsReport();
     case 'build':
       _build(arguments.sublist(1));
     case 'encouragements' when arguments.length > 1 && arguments[1] == 'check':
@@ -569,6 +575,132 @@ void _sample(List<String> options) {
     '${lignes.length} versets sur ${versets.length} '
     '(graine $graine) : ${p.relative(sortie.path, from: racine.path)}',
   );
+}
+
+class _SqliteReader implements SqlReader {
+  _SqliteReader(this.db);
+
+  final Database db;
+
+  @override
+  Future<List<Map<String, Object?>>> select(
+    String sql, [
+    List<Object?> arguments = const [],
+  ]) async => [for (final row in db.select(sql, arguments)) Map.of(row)];
+}
+
+/// `questions-sample [--livre Mark] [--graine 1] [--forcer]`.
+Future<void> _questionsSample(List<String> options) async {
+  String? livre;
+  var graine = 1;
+  var forcer = false;
+  for (var i = 0; i < options.length; i++) {
+    final valeur = i + 1 < options.length ? options[i + 1] : null;
+    switch (options[i]) {
+      case '--livre' when valeur != null:
+        livre = valeur;
+        i++;
+      case '--graine' when valeur != null && int.tryParse(valeur) != null:
+        graine = int.parse(valeur);
+        i++;
+      case '--forcer':
+        forcer = true;
+      default:
+        stderr.writeln(
+          'Usage : questions-sample [--livre <code OSIS>] [--graine 1] [--forcer]',
+        );
+        exitCode = 64;
+        return;
+    }
+  }
+  if (livre != null && !codesLivres.any((l) => l.osis == livre)) {
+    stderr.writeln('Livre inconnu : $livre');
+    exitCode = 64;
+    return;
+  }
+  final racine = trouverRacine(Directory.current);
+  final fichier = File(p.join(racine.path, 'build', 'corpus.sqlite'));
+  if (!fichier.existsSync()) {
+    stderr.writeln(
+      'build/corpus.sqlite absent : lancez d’abord corpus_tools build.',
+    );
+    exitCode = 1;
+    return;
+  }
+  final db = sqlite3.open(fichier.path, mode: OpenMode.readOnly);
+  final corpus = SqlCorpusRepository(_SqliteReader(db), checksum: 'corpus');
+  try {
+    final livres = livre == null
+        ? [for (final b in await corpus.books()) b.id]
+        : [livre];
+    var incomplet = false;
+    for (final id in livres) {
+      final sortie = File(
+        p.join(racine.path, 'docs', 'relectures', 'questions', '$id.csv'),
+      );
+      if (sortie.existsSync() && !forcer) {
+        stderr.writeln(
+          '${p.relative(sortie.path, from: racine.path)} existe déjà '
+          '(peut-être déjà relu) : ajoutez --forcer pour le remplacer.',
+        );
+        exitCode = 1;
+        return;
+      }
+      final echantillon = await tirerQuestions(corpus, id, graine: graine);
+      sortie
+        ..createSync(recursive: true)
+        ..writeAsStringSync(
+          questionsEnCsv([
+            for (final q in echantillon.questions) ligneQuestion(id, q),
+          ]),
+        );
+      stdout.writeln(
+        '$id : ${echantillon.questions.length} questions '
+        '(graine $graine) → ${p.relative(sortie.path, from: racine.path)}',
+      );
+      if (!echantillon.complet) {
+        incomplet = true;
+        stderr.writeln('  quota incomplet : ${echantillon.manquants}');
+      }
+    }
+    if (incomplet) exitCode = 1;
+  } finally {
+    db.close();
+  }
+}
+
+void _questionsReport() {
+  final racine = trouverRacine(Directory.current);
+  final dossier = Directory(
+    p.join(racine.path, 'docs', 'relectures', 'questions'),
+  );
+  if (!dossier.existsSync()) {
+    stderr.writeln('docs/relectures/questions/ est absent.');
+    exitCode = 1;
+    return;
+  }
+  final fichiers =
+      dossier
+          .listSync()
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.csv'))
+          .toList()
+        ..sort((a, b) => a.path.compareTo(b.path));
+  if (fichiers.isEmpty) {
+    stderr.writeln('Aucun CSV dans docs/relectures/questions/.');
+    exitCode = 1;
+    return;
+  }
+  try {
+    final lignes = <LigneQuestion>[
+      for (final fichier in fichiers)
+        ...lireQuestionsCsv(fichier.readAsStringSync()),
+    ];
+    stdout.write(rapportQuestions(lignes).texte());
+  } on FormatException catch (e) {
+    stderr.writeln(e.message);
+    exitCode = 1;
+  }
 }
 
 /// La banque d'encouragements (LUM-081), ou `null` si elle a des problèmes

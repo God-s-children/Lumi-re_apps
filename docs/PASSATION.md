@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-110, échantillon de questions
+
+**Fait (branche `cursor/lum-110-questions-4106`, depuis `main`)**
+- `corpus_tools questions-sample` écrit `docs/relectures/questions/<Livre>.csv` : 30 questions par patron pour Marc (palier B), 10 questions pour chacun des 65 autres livres. Graine 1. 860 questions.
+- `corpus_tools questions-report` calcule les taux par livre et par patron. Les colonnes `classement` et `commentaire` sont vides.
+
+**À savoir** : sur Marc, le générateur de séries ne produit pas 30 questions ORDRE distinctes. Le complément tire alors ORDRE sur les événements de tout le livre, avec les mêmes règles de patron.
+
+**Vérifié** : `packages/corpus_tools/test/questions_relecture_test.dart`, puis le tirage des 66 livres.
+
+**Reste** : la relecture humaine. Classer chaque question `ok`, `mineure` ou `bloquante`. Une erreur bloquante se corrige à sa cause. Le ticket demande moins de 2 % d'erreurs bloquantes après correction.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**
