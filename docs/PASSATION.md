@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : corpus de test du validateur (LUM-064)
+
+**Fait (branche `cursor/lum-064-validateur-4106`, depuis `main`)**
+- `packages/domain/test/fixtures/validateur_cas.yaml` : 301 cas (réponse attendue, saisie, sévérité, statut, catégorie). Les huit catégories du ticket y sont.
+- `packages/domain/test/validateur/corpus_cas_test.dart` : rapport par catégorie. 0 acceptation à tort en homonyme et en négation. 0 refus à tort sur 136 réponses justes.
+- Le corpus a montré un trou : le validateur acceptait « Saul » pour « Saül », parce que les deux mots ont la même forme sans accents. Une correspondance exacte sur un nom propre passe maintenant par le lexique. « Jerusalem » reste accepté pour « Jérusalem ».
+
+**À savoir** : aucune saisie réelle de J1 n’a été conservée. Le journal n’exporte pas les réponses tapées. Les cas viennent des règles de la table 4.4 et des exemples de LUM-062 et LUM-063. `packages/domain/tool/gen_validateur_cas.dart` régénère le fichier ; les statuts attendus y sont écrits d’après la table, pas d’après le validateur.
+
+**Vérifié** : `flutter analyze` ; `dart test -x compatibilite` dans `packages/domain` (429 réussis) ; `dart test -t compatibilite` sur la VM.
+
+**Reste** : recueillir de vraies saisies de J1 et les ajouter au corpus.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-029, échantillons du palier A
 
 **Fait (branche `cursor/lum-029-echantillon-4106`, depuis `main`)**

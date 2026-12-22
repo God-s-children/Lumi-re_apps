@@ -129,7 +129,7 @@ class LexicalAnswerValidator implements AnswerValidator {
     for (final e in expectedWords) {
       int? found;
       for (final i in free) {
-        if (typedWords[i].normalized == e.normalized) {
+        if (_memeMot(typedWords[i], e)) {
           found = i;
           break;
         }
@@ -180,6 +180,14 @@ class LexicalAnswerValidator implements AnswerValidator {
       return properNames.accepts(typed.display, [expected.display]);
     }
     return isWithinTolerance(typed.normalized, expected.normalized, severity);
+  }
+
+  /// Correspondance exacte après normalisation. Un nom propre passe quand
+  /// même par le lexique : Saul et Saül ont la même forme sans accents.
+  bool _memeMot(InputWord typed, InputWord expected) {
+    if (typed.normalized != expected.normalized) return false;
+    if (!properNames.isProperName(expected.normalized)) return true;
+    return properNames.accepts(typed.display, [expected.display]);
   }
 }
 
