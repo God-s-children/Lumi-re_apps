@@ -9,7 +9,9 @@ import 'app/app.dart';
 import 'providers/apparence.dart';
 import 'providers/erreur_globale.dart';
 
-Future<void> main() async {
+void main() => lancerAvecGarde(_demarrer);
+
+Future<void> _demarrer() async {
   WidgetsFlutterBinding.ensureInitialized();
   // Web : des adresses propres (/livre/Mark) plutôt que /#/livre/Mark.
   usePathUrlStrategy();

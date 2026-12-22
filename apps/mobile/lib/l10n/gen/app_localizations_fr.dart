@@ -379,6 +379,23 @@ class AppLocalizationsFr extends AppLocalizations {
       'Lumière télécharge les versets une seule fois : ensuite, l\'application démarre directement.';
 
   @override
+  String get autreOngletTitre => 'Lumière est ouverte dans un autre onglet';
+
+  @override
+  String get autreOngletTexte =>
+      'Pour que vos réponses ne se mélangent pas, Lumière ne s\'utilise que dans un onglet à la fois. Vous pouvez fermer l\'autre, ou continuer ici : vous retrouverez votre progression.';
+
+  @override
+  String get autreOngletContinuer => 'Continuer ici';
+
+  @override
+  String get erreurStockageTexte =>
+      'Votre navigateur ne donne plus accès aux données de Lumière. Elles ont peut-être été effacées. Rechargez la page ; si votre progression n\'est plus là et que vous avez exporté une sauvegarde, vous pourrez l\'importer depuis les paramètres.';
+
+  @override
+  String get erreurRecharger => 'Recharger la page';
+
+  @override
   String get bandeauStockage =>
       'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.';
 

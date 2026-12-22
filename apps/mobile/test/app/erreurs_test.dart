@@ -1,4 +1,6 @@
 // LUM-090 : gestion d'erreurs globale et bouton « Signaler ».
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -63,6 +65,27 @@ void main() {
       expect(conteneur.read(erreurGlobaleProvider), isNull);
     },
   );
+
+  test('sur le Web, une erreur asynchrone non rattrapée affiche l\'écran '
+      'd\'erreur (LUM-113)', () async {
+    final avant = FlutterError.onError;
+    final relaisAvant = PlatformDispatcher.instance.onError;
+    addTearDown(() {
+      FlutterError.onError = avant;
+      PlatformDispatcher.instance.onError = relaisAvant;
+    });
+    final conteneur = ProviderContainer();
+    addTearDown(conteneur.dispose);
+    final erreur = StateError('réponse non enregistrée');
+
+    lancerAvecGarde(web: true, () async {
+      installerGestionErreurs(conteneur);
+      // Comme un bouton dont l'action échoue : personne ne l'attend.
+      unawaited(Future<void>.delayed(Duration.zero, () => throw erreur));
+    });
+    await Future<void>.delayed(const Duration(milliseconds: 20));
+    expect(conteneur.read(erreurGlobaleProvider), same(erreur));
+  });
 
   test('le lien « Signaler » code les espaces en %20, pas en +', () {
     final lien = lienSignalement(sujet: 'un problème', corps: 'a b\nc');

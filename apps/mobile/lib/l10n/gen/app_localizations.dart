@@ -670,6 +670,36 @@ abstract class AppLocalizations {
   /// **'Lumière télécharge les versets une seule fois : ensuite, l\'application démarre directement.'**
   String get chargementCorpusDetail;
 
+  /// No description provided for @autreOngletTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lumière est ouverte dans un autre onglet'**
+  String get autreOngletTitre;
+
+  /// No description provided for @autreOngletTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pour que vos réponses ne se mélangent pas, Lumière ne s\'utilise que dans un onglet à la fois. Vous pouvez fermer l\'autre, ou continuer ici : vous retrouverez votre progression.'**
+  String get autreOngletTexte;
+
+  /// No description provided for @autreOngletContinuer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer ici'**
+  String get autreOngletContinuer;
+
+  /// No description provided for @erreurStockageTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre navigateur ne donne plus accès aux données de Lumière. Elles ont peut-être été effacées. Rechargez la page ; si votre progression n\'est plus là et que vous avez exporté une sauvegarde, vous pourrez l\'importer depuis les paramètres.'**
+  String get erreurStockageTexte;
+
+  /// No description provided for @erreurRecharger.
+  ///
+  /// In fr, this message translates to:
+  /// **'Recharger la page'**
+  String get erreurRecharger;
+
   /// No description provided for @bandeauStockage.
   ///
   /// In fr, this message translates to:
