@@ -62,6 +62,7 @@ Future<DataLayer> openDataLayer() async {
     ),
     events: DriftEventStore(userDb),
     series: DriftSeriesStore(userDb),
+    eraseProgress: userDb.eraseProgress,
     storage: user.chosenImplementation.name,
     persistentStorage: persistent,
     showStorageWarning: persistent == false && !alreadySeen,

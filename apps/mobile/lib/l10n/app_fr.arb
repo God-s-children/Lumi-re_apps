@@ -423,10 +423,21 @@
   "compteDeconnexion": "Se déconnecter",
   "compteEchecExport": "L'export n'a pas pu être fait. Vérifiez votre connexion, puis réessayez.",
   "compteEchecSuppression": "Le compte n'a pas été supprimé. Vérifiez votre connexion, puis réessayez.",
+  "compteEchecConnexion": "La connexion n'a pas abouti. Vérifiez votre réseau, puis réessayez.",
+  "compteEchecEffacement": "La progression de cet appareil n'a pas pu être effacée.",
+  "compteEffacerConfirmation": "Toute la progression de cet appareil sera effacée, sans retour possible.",
+  "compteNonEnvoyees": "{n, plural, =1{1 réponse de cet appareil n'est pas encore sur votre compte. Elle sera perdue.} other{{n} réponses de cet appareil ne sont pas encore sur votre compte. Elles seront perdues.}}",
+  "@compteNonEnvoyees": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "compteEffacer": "Effacer les données de cet appareil puis se connecter",
   "compteExplication": "Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L'application reste utilisable sans compte.",
   "compteExporter": "Exporter mes données",
-  "compteFusion": "{n} réponses de cet appareil ont été ajoutées à votre compte.",
+  "compteFusion": "{n, plural, =1{1 réponse de cet appareil a été ajoutée} other{{n} réponses de cet appareil ont été ajoutées}} à votre compte.",
   "@compteFusion": {
     "placeholders": {
       "n": {

@@ -43,6 +43,7 @@ Future<DataLayer> openDataLayer({
     ),
     events: DriftEventStore(userDb),
     series: DriftSeriesStore(userDb),
+    eraseProgress: userDb.eraseProgress,
     storage: 'SQLite natif',
     persistentStorage: true,
     close: () async {
