@@ -52,7 +52,9 @@ class VueQuestion extends StatefulWidget {
   final String bookName;
 
   /// Appelé quand l'utilisateur valide sa réponse.
-  final ValueChanged<UserAnswer> onValidate;
+  /// Enregistre la réponse. Si cela échoue, la question peut être validée
+  /// de nouveau.
+  final FutureOr<void> Function(UserAnswer reponse) onValidate;
 
   /// Le résultat, une fois la réponse validée ; `null` avant.
   final ValidationResult? result;
@@ -201,19 +203,32 @@ class _VueQuestionState extends State<VueQuestion> {
 
   void _valider() {
     final r = _reponse;
-    if (r != null) _envoyer(r);
+    if (r != null) unawaited(_envoyer(r));
   }
 
   void _repondreVraiFaux(bool valeur) {
     if (_repondu || _envoyee) return;
     setState(() => _vraiFaux = valeur);
-    _envoyer(UserAnswer.trueFalse(value: valeur));
+    unawaited(_envoyer(UserAnswer.trueFalse(value: valeur)));
   }
 
-  void _envoyer(UserAnswer reponse) {
+  Future<void> _envoyer(UserAnswer reponse) async {
     if (_repondu || _envoyee) return;
     _envoyee = true;
-    widget.onValidate(reponse);
+    final question = widget.question.fingerprint;
+    try {
+      await widget.onValidate(reponse);
+    } on Object {
+      // Rien n'a été enregistré : la question peut être validée de nouveau.
+      // L'erreur, elle, suit son chemin jusqu'à l'écran d'erreur.
+      if (mounted && widget.question.fingerprint == question) {
+        setState(() {
+          _envoyee = false;
+          _vraiFaux = null;
+        });
+      }
+      rethrow;
+    }
   }
 
   /// Au clavier (LUM-104) : 1 à 5 désigne une réponse, Entrée valide.

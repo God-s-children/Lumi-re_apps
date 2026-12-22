@@ -1,8 +1,11 @@
 // LUM-104 : répondre au clavier, sans la souris ni la touche Tab. 1 à 5
 // (ou A à E) choisit, Entrée valide puis continue, Échap ferme.
+import 'dart:async';
+
 import 'package:domain/domain.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/l10n/gen/app_localizations.dart';
 import 'package:lumiere/ui/bilan/vue_bilan.dart';
 import 'package:lumiere/ui/question/vue_question.dart';
 import 'package:material_ui/material_ui.dart';
@@ -84,6 +87,43 @@ void main() {
       await tester.sendKeyEvent(LogicalKeyboardKey.enter);
       await tester.sendKeyEvent(LogicalKeyboardKey.enter);
       expect(validees, hasLength(1));
+    });
+
+    testWidgets('réponse non enregistrée : l\'erreur se dit, et valider de '
+        'nouveau reste possible', (tester) async {
+      var essais = 0;
+      await tester.pumpWidget(
+        MaterialApp(
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            ...GlobalMaterialLocalizations.delegates,
+          ],
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: Scaffold(
+            body: VueQuestion(
+              question: choix,
+              position: 1,
+              total: 7,
+              verses: versetsMarc,
+              bookName: 'Marc',
+              onValidate: (_) async {
+                essais++;
+                if (essais == 1) throw StateError('journal indisponible');
+              },
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await touche(tester, LogicalKeyboardKey.digit3);
+      final erreurs = <Object>[];
+      await runZonedGuarded(() async {
+        await touche(tester, LogicalKeyboardKey.enter);
+      }, (e, _) => erreurs.add(e));
+      expect([...erreurs, ?tester.takeException()], [isStateError]);
+      expect(essais, 1);
+      await touche(tester, LogicalKeyboardKey.enter);
+      expect(essais, 2);
     });
 
     testWidgets('après la réponse, les chiffres ne changent plus rien', (

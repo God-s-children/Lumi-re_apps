@@ -309,6 +309,9 @@ class SessionSerie {
     );
     final juste = r.status == AnswerStatus.correct;
     if (juste) justes++;
+    // Dès que la réponse est au journal, et avant l'encouragement : si lui
+    // échoue, valider de nouveau ne l'inscrit pas une deuxième fois.
+    resultat = r;
     encouragement = (await _encourager([
       EncouragementContext(
         trigger: juste
@@ -323,7 +326,6 @@ class SessionSerie {
         seriesIndex: serie.index,
       ),
     ])).firstOrNull;
-    resultat = r;
     return r;
   }
 

@@ -7,10 +7,11 @@
 - Remise en ordre : Entrée ne valide qu'un ordre déjà modifié, pour qu'un appui de trop après « Question suivante » ne compte pas une réponse.
 - Corrigé : deux appuis rapides sur « Question suivante » sautaient une question, et deux sur « Valider » pouvaient inscrire deux réponses.
 - Corrigé : Entrée ne continuait qu'après la première question. Flutter reprenait le bouton « Valider » pour « Question suivante », et il ne prenait le focus qu'une fois.
+- Après relecture : si une réponse ne s'enregistre pas, la question peut être validée de nouveau, et la réponse ne s'inscrit jamais deux fois (`SessionSerie.valider`).
 - Site : titre « Lumière », page en français, description, couleurs de fond du thème pendant le chargement, icônes (un livre ouvert) à la place de celles de Flutter. `test/web/page_test.dart` les vérifie.
 - La largeur de 720 px et les colonnes du catalogue étaient déjà faites (`test/ui/responsive_test.dart`).
 
-**À savoir** : l'icône est une proposition ; l'identité de l'application, avec l'icône Android, se décide à deux dans LUM-106.
+**À savoir** : Vrai et Faux répondent tout de suite au clavier, comme au toucher ; un mauvais chiffre ne se rattrape donc pas, alors qu'un choix se change avant « Valider ». L'icône est une proposition ; l'identité de l'application, avec l'icône Android, se décide à deux dans LUM-106.
 
 **Vérifié** : suite de l'application (523 tests), analyse et formatage ; Chrome en 1440 x 900, deux séries jouées au clavier jusqu'au bilan ; scénario J1 sur l'émulateur Android. Ces essais réunissaient aussi le corpus 0.2.0 (#235). J1 a échoué une fois, au tout premier essai après le démarrage de l'émulateur, puis réussi six fois de suite. Le journal de cet échec n'a pas été gardé : cause inconnue, à surveiller.
 
@@ -27,7 +28,6 @@
 - Après « Valider », le curseur de TalkBack va au verdict ; à la question suivante, à la position dans la série. Avant, il repartait en haut de l'écran.
 - À 200 % : les étiquettes du catalogue passent sous le nom du livre, les titres passent sur deux lignes (`barreTitre` ; ils ne se resserrent que si cela ne suffit pas), « Abandonner » devient une croix.
 - « 1 versets vus » corrigé en « 1 verset vu ».
-
 - Après relecture : le verdict et la position ne sont plus une zone annoncée (`liveRegion`) que sur le Web. Sur Android, le curseur y est placé, et ils auraient pu être dits deux fois.
 
 **Vérifié** : suite de l'application et analyse ; J1 sur l'émulateur ; système Android à 200 % ; avec TalkBack et ses gestes, sur l'émulateur : parcours d'une question, choix, validation, verdict, question suivante. Le journal de TalkBack montre que « Juste ! » et « Question 2 sur 10 » sont dits une seule fois.
