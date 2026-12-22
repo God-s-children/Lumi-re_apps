@@ -40,7 +40,7 @@ class EcranCompte extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(l10n.compteTitre)),
+      appBar: barreTitre(context, l10n.compteTitre),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

@@ -18,7 +18,7 @@ class EcranLivres extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final catalogue = ref.watch(catalogueProvider);
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(l10n.livresTitre)),
+      appBar: barreTitre(context, l10n.livresTitre),
       body: switch (catalogue) {
         AsyncData(:final value) => VueCatalogue(
           sections: value,

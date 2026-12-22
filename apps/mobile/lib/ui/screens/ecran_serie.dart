@@ -206,19 +206,24 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final l10n = AppLocalizations.of(context);
     final session = _session;
     final enJeu = session != null && !session.finie;
+    final croix = MediaQuery.textScalerOf(context).scale(16) > 20;
     return RaccourcisClavier(
       onTouche: _touche,
       child: Scaffold(
-        appBar: AppBar(
-          title: TitreBarre(
-            widget.niveau == null
-                ? l10n.revisionTitre(widget.nomLivre)
-                : l10n.serieTitre(widget.nomLivre, widget.niveau!),
-          ),
+        appBar: barreTitre(
+          context,
+          widget.niveau == null
+              ? l10n.revisionTitre(widget.nomLivre)
+              : l10n.serieTitre(widget.nomLivre, widget.niveau!),
+          placeActions: !enJeu
+              ? 0
+              : croix
+              ? 48
+              : 140,
           bottom: const IndicateurCalcul(),
           actions: [
             // Texte agrandi : une croix, pour laisser sa place au titre.
-            if (enJeu && MediaQuery.textScalerOf(context).scale(16) > 20)
+            if (enJeu && croix)
               IconButton(
                 onPressed: _abandonner,
                 tooltip: l10n.questionAbandonner,

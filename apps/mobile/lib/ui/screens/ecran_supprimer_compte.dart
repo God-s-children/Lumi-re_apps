@@ -11,7 +11,7 @@ class EcranSupprimerCompte extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(l10n.supprimerCompteTitre)),
+      appBar: barreTitre(context, l10n.supprimerCompteTitre),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

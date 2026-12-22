@@ -10,9 +10,9 @@ import '../widgets/largeur_lisible.dart';
 import '../widgets/outils_de_test.dart';
 import '../widgets/recommencer_livre.dart';
 import '../widgets/section_sauvegarde.dart';
+import '../widgets/titre_barre.dart';
 import 'ecran_a_propos.dart';
 import 'ecran_erreur.dart';
-import '../widgets/titre_barre.dart';
 
 /// Paramètres (route `/parametres`, LUM-102). Le thème et la taille du
 /// texte, la sauvegarde (LUM-100), recommencer un livre, le compte,
@@ -39,7 +39,7 @@ class EcranParametres extends ConsumerWidget {
       contentPadding: const EdgeInsets.symmetric(horizontal: 8),
     );
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(l10n.parametresTitre)),
+      appBar: barreTitre(context, l10n.parametresTitre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,

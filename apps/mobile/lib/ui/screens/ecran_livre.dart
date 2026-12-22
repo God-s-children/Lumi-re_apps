@@ -24,7 +24,7 @@ class EcranLivre extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final etat = ref.watch(etatDuLivreProvider(idLivre));
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(nomLivre)),
+      appBar: barreTitre(context, nomLivre),
       body: switch (etat) {
         AsyncData(:final value) => VueLivre(
           etat: value,
