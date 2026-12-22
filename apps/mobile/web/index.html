@@ -50,10 +50,56 @@
   <meta name="theme-color" content="#2B2622" media="(prefers-color-scheme: dark)">
   <style>
     body { background: #FBF2E8; }
-    @media (prefers-color-scheme: dark) { body { background: #2B2622; } }
+    /* L'attente avant la première image de Flutter (LUM-112) : son moteur
+       pèse 3 Mo, soit plusieurs secondes d'écran vide sur un téléphone.
+       Aucun fichier à charger ici, et la police du système. */
+    #attente {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 24px;
+      text-align: center;
+      font-family: Georgia, "Noto Serif", serif;
+      color: #38312B;
+      background: #FBF2E8;
+    }
+    #attente p { margin: 0; }
+    #attente .nom { font-size: 32px; }
+    #attente .etat { font-size: 17px; line-height: 1.5; color: #655A4F; }
+    @media (prefers-color-scheme: dark) {
+      body, #attente { background: #2B2622; }
+      #attente { color: #ECE3D7; }
+      #attente .etat { color: #B9AC9C; }
+    }
   </style>
 </head>
 <body>
+  <div id="attente" role="status">
+    <p class="nom">Lumière</p>
+    <p class="etat">Ouverture en cours…</p>
+  </div>
+  <noscript>
+    <p>Lumière a besoin de JavaScript pour fonctionner.</p>
+  </noscript>
+  <script>
+    // Flutter annonce sa première image : l'attente laisse sa place.
+    window.addEventListener('flutter-first-frame', function () {
+      var attente = document.getElementById('attente');
+      if (attente) attente.remove();
+    }, { once: true });
+    // Rien ne vient (réseau coupé, navigateur trop ancien) : le dire.
+    setTimeout(function () {
+      var etat = document.querySelector('#attente .etat');
+      if (etat) {
+        etat.textContent = "C'est plus long que prévu. Vérifiez votre " +
+          'connexion, puis rechargez la page.';
+      }
+    }, 45000);
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader

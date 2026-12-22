@@ -29,6 +29,19 @@ void main() {
     expect(page, isNot(contains('Flutter project')));
   });
 
+  test('un texte s\'affiche avant Flutter, et lui laisse sa place '
+      '(LUM-112)', () {
+    final corps = page.substring(page.indexOf('<body>'));
+    expect(corps, contains('id="attente"'));
+    expect(corps, contains('Ouverture en cours…'));
+    expect(corps, contains("addEventListener('flutter-first-frame'"));
+    // Avant le script de Flutter : visible dès que la page arrive.
+    expect(
+      corps.indexOf('id="attente"'),
+      lessThan(corps.indexOf('src="flutter_bootstrap.js"')),
+    );
+  });
+
   test('le manifeste aussi, et ses icônes ont la taille annoncée', () {
     expect(manifeste['name'], 'Lumière');
     expect(manifeste['short_name'], 'Lumière');
