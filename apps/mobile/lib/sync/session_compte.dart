@@ -12,6 +12,7 @@ class SessionCompte {
     this.refreshToken = '',
     this.dernierSeq = 0,
     this.synchronises = const {},
+    this.refuses = const {},
     this.indicateur = 'Non connecté',
     this.autreCompte = false,
     this.reponsesAjoutees,
@@ -22,6 +23,9 @@ class SessionCompte {
   final String refreshToken;
   final int dernierSeq;
   final Set<String> synchronises;
+
+  /// Événements refusés par le serveur (409) : gardés en local, hors file d'envoi.
+  final Set<String> refuses;
   final String indicateur;
   final bool autreCompte;
   final int? reponsesAjoutees;
@@ -36,6 +40,7 @@ class SessionCompte {
     String? refreshToken,
     int? dernierSeq,
     Set<String>? synchronises,
+    Set<String>? refuses,
     String? indicateur,
     bool? autreCompte,
     int? reponsesAjoutees,
@@ -47,6 +52,7 @@ class SessionCompte {
     refreshToken: refreshToken ?? this.refreshToken,
     dernierSeq: dernierSeq ?? this.dernierSeq,
     synchronises: synchronises ?? this.synchronises,
+    refuses: refuses ?? this.refuses,
     indicateur: indicateur ?? this.indicateur,
     autreCompte: autreCompte ?? this.autreCompte,
     reponsesAjoutees: oubliFusion
@@ -61,6 +67,7 @@ class SessionCompteNotifier extends Notifier<SessionCompte> {
   static const _refresh = 'sync_refresh';
   static const _seq = 'sync_seq';
   static const _ids = 'sync_ids';
+  static const _refuses = 'sync_refuses';
   static const _indicateur = 'sync_indicateur';
 
   /// Les préférences lues au démarrage dans `main` (`null` dans les tests :
@@ -77,6 +84,7 @@ class SessionCompteNotifier extends Notifier<SessionCompte> {
       refreshToken: prefs.getString(_refresh) ?? '',
       dernierSeq: prefs.getInt(_seq) ?? 0,
       synchronises: {...?prefs.getStringList(_ids)},
+      refuses: {...?prefs.getStringList(_refuses)},
       indicateur: prefs.getString(_indicateur) ?? 'Non connecté',
     );
   }
@@ -95,6 +103,7 @@ class SessionCompteNotifier extends Notifier<SessionCompte> {
       await prefs.setString(_refresh, suivante.refreshToken);
       await prefs.setInt(_seq, suivante.dernierSeq);
       await prefs.setStringList(_ids, suivante.synchronises.toList());
+      await prefs.setStringList(_refuses, suivante.refuses.toList());
       await prefs.setString(_indicateur, suivante.indicateur);
     } on Object {
       // Préférences indisponibles : l'état en mémoire suffit.
@@ -109,6 +118,7 @@ class SessionCompteNotifier extends Notifier<SessionCompte> {
       indicateur: 'Non connecté',
       autreCompte: false,
       oubliFusion: true,
+      refuses: {},
     ),
   );
 }

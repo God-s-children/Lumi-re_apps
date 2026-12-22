@@ -48,6 +48,12 @@ void main() {
     );
   }
 
+  test('lignes 1 à 3 : TROU_LIBRE indisponible', () async {
+    expect(await gen('Mark.4.39', 1, 1), isNull);
+    expect(await gen('Mark.4.39', 2, 1), isNull);
+    expect(await gen('Mark.4.39', 3, 1), isNull);
+  });
+
   test('déterminisme : même graine → même question', () async {
     final a = (await gen('Mark.4.39', 4, 42))!;
     final b = (await gen('Mark.4.39', 4, 42))!;

@@ -52,7 +52,8 @@ CREATE TABLE verse_annotations (
 CREATE TABLE level_allocation (book_id TEXT NOT NULL REFERENCES books(id), level INTEGER NOT NULL,
                                grid_row INTEGER NOT NULL, nb_versets INTEGER NOT NULL,
                                PRIMARY KEY(book_id, level));
-CREATE TABLE proper_names (forme_norm TEXT PRIMARY KEY, canonique TEXT NOT NULL, type TEXT NOT NULL);
+CREATE TABLE proper_names (forme_norm TEXT NOT NULL, canonique TEXT NOT NULL, type TEXT NOT NULL,
+                          PRIMARY KEY (forme_norm, canonique));
 
 -- Palier B (Marc et Genèse au lancement, autres livres au jalon J6)
 CREATE TABLE entities (id TEXT PRIMARY KEY, type TEXT NOT NULL,   -- 'PERS:jean-baptiste'
@@ -428,6 +429,8 @@ INSERT INTO proper_names VALUES ('on', 'On', 'lieu');
 INSERT INTO proper_names VALUES ('philippe', 'Philippe', 'personne');
 INSERT INTO proper_names VALUES ('pierre', 'Pierre', 'personne');
 INSERT INTO proper_names VALUES ('satan', 'Satan', 'autre');
+INSERT INTO proper_names VALUES ('saul', 'Saul', 'personne');
+INSERT INTO proper_names VALUES ('saul', 'Saül', 'personne');
 INSERT INTO proper_names VALUES ('sidon', 'Sidon', 'lieu');
 INSERT INTO proper_names VALUES ('simon', 'Simon', 'personne');
 INSERT INTO proper_names VALUES ('thaddee', 'Thaddée', 'personne');

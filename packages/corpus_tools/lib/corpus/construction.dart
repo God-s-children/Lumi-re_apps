@@ -241,9 +241,10 @@ Manifeste construireCorpus({
       }
     }
 
-    // Noms propres : la première forme normalisée rencontrée l'emporte (les
-    // variantes d'accent d'un même nom se normalisent pareil).
+    // Noms propres : deux canoniques distincts peuvent partager la même
+    // forme normalisée (Saul et Saül). La clé est (forme_norm, canonique).
     for (final nom in palier.lexiques.nomsPropres.noms) {
+      if (nom.aVerifier) continue;
       for (final forme in nom.formes) {
         db.execute('INSERT OR IGNORE INTO proper_names VALUES (?, ?, ?)', [
           normaliser(forme),
