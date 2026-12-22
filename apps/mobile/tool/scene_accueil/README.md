@@ -1,6 +1,6 @@
 # La scène de l'accueil
 
-L'accueil montre une Bible ouverte sur une pierre, au soleil couchant, en relief et vivante (`lib/ui/accueil/scene_accueil.dart`, `shaders/accueil.frag`). Ce dossier prépare ses trois images, rangées dans `assets/images/accueil/`.
+L'accueil montre une Bible ouverte sur une pierre, au soleil couchant, en relief et vivante (`lib/ui/accueil/scene_accueil.dart`, `shaders/accueil.frag`). Ce dossier prépare ses quatre images, rangées dans `assets/images/accueil/`.
 
 ## Provenance
 
@@ -12,10 +12,12 @@ L'accueil montre une Bible ouverte sur une pierre, au soleil couchant, en relief
 | Fichier | Contenu |
 | --- | --- |
 | `scene.jpg` | L'image, adoucie : un peu moins saturée (surtout les oranges les plus vifs du ciel), hautes lumières moins dures. Sur les pages, l'image d'origine imite des lettres (aucun vrai texte biblique) : elles sont remplacées par le vrai texte du **Psaume 119:71–120** de la Segond 1910 (voir plus bas). JPEG qualité 88, taille d'origine : sur un ordinateur, elle couvre l'écran, et la page de droite doit rester nette quand la caméra s'en approche. |
-| `donnees.png` | 768 x 512, opaque. **R** : la profondeur finale (0 le ciel, 1 la pierre au premier plan). **G** : 0,5 partout, l'eau du ruisseau vers 0, le papier des pages vers 1. **B** : la force du vent (feuillage de l'arbre, herbe). Le ciel se déduit de R. |
+| `donnees.png` | 768 x 512, opaque. **R** : la profondeur finale (0 le ciel, 1 la pierre au premier plan). **G** : 0,5 partout, l'eau du ruisseau vers 0, le papier des pages vers 1. **B** : la force du vent (feuillage de l'arbre, cimes des arbres du pré, herbe ; le pied des arbres reste fixe). Le ciel se déduit de R. |
 | `relief.png` | 768 x 512, opaque. La même profondeur finale, sur 16 bits : **R** l'octet fort, **G** l'octet faible, **B** nul. Le shader s'en sert pour la marche dans la profondeur (la parallaxe et le plongeon). |
 
-Pas de canal alpha dans ces deux images : le décodeur prémultiplierait les autres canaux par lui.
+| `herbes.webp` | Trois rangs d'herbes, de graminées et de marguerites, l'un sous l'autre, sur fond transparent (1536 x 512 par rang : la bande de la photo entre les lignes 300 et 812). Le shader les plie dans le vent, depuis la racine, entre le pré et la pierre. |
+
+Pas de canal alpha dans `donnees.png` et `relief.png` : le décodeur prémultiplierait les autres canaux par lui. Dans `herbes.webp`, cette prémultiplication est voulue.
 
 ### Pourquoi 16 bits pour la profondeur
 
@@ -45,10 +47,17 @@ L'étape `imprimer_psaume` :
 3. **La pose sur la page.** Pour chaque page, la première et la dernière ligne de texte ont été suivies pas à pas sur les fausses lignes de la photo (à chaque pas, l'inclinaison qui rend les lignes les plus nettes). Une perspective (homographie) sur leurs quatre bouts donne la fuite (les lignes du haut, plus loin, plus serrées) ; un carreau de Coons y ajoute la courbure (les lignes montent depuis la reliure, s'arrondissent, puis redescendent vers la tranche). Chaque pixel de la photo retrouve son point de la page à plat (méthode de Newton), avec 4 x 4 échantillons par pixel contre le crénelage.
 4. **L'encre,** brun très sombre, se multiplie au papier, un peu moins noire là où le soleil éblouit, à peine floue, comme sur la photo.
 
+### Les herbes et le vent
+
+Les herbes sont modélisées et rendues par `herbes_blender.py` dans **Blender** (gratuit), à contre-jour comme la photo. Elles n'imitent aucun modèle téléchargé : tout est construit par le script.
+
+Un seul vent traverse la scène, de gauche à droite (la fonction `rafale` du shader) : une brise lente qui fait céder les branches, plier les herbes, courir la lumière sur le pré et dériver le pollen.
+
 ## Refaire les images
 
-Avec Python, numpy et Pillow, l'image d'origine et la profondeur du modèle (`.npy`) ; le script lit le corpus et les polices dans `assets/`, et refait les trois images à l'identique :
+Avec Python, numpy et Pillow, l'image d'origine et la profondeur du modèle (`.npy`) et les herbes rendues par Blender (`herbes_0.png` à `herbes_2.png`) ; le script lit le corpus et les polices dans `assets/`, et refait les images :
 
 ```sh
-python -P tool/scene_accueil/preparer_scene.py bible.png profondeur.npy assets/images/accueil
+blender -b --factory-startup --python-exit-code 1 -P tool/scene_accueil/herbes_blender.py -- dossier_herbes
+python -P tool/scene_accueil/preparer_scene.py bible.png profondeur.npy assets/images/accueil dossier_herbes
 ```
