@@ -10,7 +10,11 @@
 
 **À savoir** : le découpage reste utile pour un `event_id` qui n'est pas un UUID (sauvegarde importée) et pour un corps trop gros (413) : le serveur ne nomme alors personne.
 
-**Vérifié** : `test/sync`, suite de l'application et analyse. Pas d'essai contre un vrai serveur : la connexion Google n'est pas encore configurée (LUM-140).
+- Test de bout en bout : `apps/mobile/test/sync/sync_bout_en_bout_test.dart` fait converger deux appareils simulés contre la vraie API (`apps/server/test/serveur_essai.dart`) et PostgreSQL. La CI le lance avec les tests du serveur ; sans `API_ESSAI`, il est passé.
+
+**Vérifié** : `test/sync`, bout en bout, suite de l'application et analyse.
+
+**Reste** : essayer sur de vrais appareils, une fois la connexion Google configurée (LUM-140).
 
 ---
 

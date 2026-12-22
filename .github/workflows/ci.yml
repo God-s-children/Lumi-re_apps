@@ -131,3 +131,13 @@ jobs:
         env:
           DATABASE_URL: postgres://lumiere:lumiere@localhost:54329/lumiere
         run: dart test -j 1
+
+      # LUM-145 : le code de synchronisation de l'application, contre l'API.
+      - name: Synchronisation de bout en bout
+        env:
+          DATABASE_URL: postgres://lumiere:lumiere@localhost:54329/lumiere
+          API_ESSAI: http://127.0.0.1:8099
+        run: |
+          (cd apps/server && dart run test/serveur_essai.dart) &
+          curl -sf --retry 30 --retry-delay 2 --retry-connrefused "$API_ESSAI/v1/sante"
+          cd apps/mobile && flutter test --no-pub test/sync/sync_bout_en_bout_test.dart
