@@ -15,6 +15,79 @@
 
 ---
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-031c, taux d’acceptation sur Marc
+
+**Fait (branche `cursor/lum-031c-mesure-marc-4106`, depuis `main`)**
+- Le pré-annotateur, relancé sur Marc, propose 577 mentions. Comparées à `data/annotations/Mark/mentions.yaml` : 572 ont la même entité, 5 diffèrent. Taux d’acceptation sans correction : 572/577, soit 99 %.
+- Les 5 écarts sont les `Seigneur` déjà corrigés : le pré-annotateur propose `PERS:jesus`, la relecture a retenu `PERS:dieu` (Marc 1:3, 5:19, 11:9, 12:11, 13:20).
+- Le chiffre est dans `docs/annotation/mesures.md` et verrouillé par `preannotation_test.dart`.
+
+**À savoir** : la mesure suit la première relecture d’Elie224. `livre.yaml` a encore `relecture_mentions.seconde: null`. Si la seconde relecture change une entité, le test et le tableau sont à mettre à jour. Les temps passés par type d’annotation n’ont pas été chronométrés : LUM-037 reste incomplet sur ce point.
+
+**Vérifié** : les 273 tests de `packages/corpus_tools`, dont la comparaison des 577 mentions.
+
+**Reste** : seconde relecture des mentions de Marc (Djo145).
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : corpus de test du validateur (LUM-064)
+
+**Fait (branche `cursor/lum-064-validateur-4106`, depuis `main`)**
+- `packages/domain/test/fixtures/validateur_cas.yaml` : 301 cas (réponse attendue, saisie, sévérité, statut, catégorie). Les huit catégories du ticket y sont.
+- `packages/domain/test/validateur/corpus_cas_test.dart` : rapport par catégorie. 0 acceptation à tort en homonyme et en négation. 0 refus à tort sur 136 réponses justes.
+- Le corpus a montré un trou : le validateur acceptait « Saul » pour « Saül », parce que les deux mots ont la même forme sans accents. Une correspondance exacte sur un nom propre passe maintenant par le lexique. « Jerusalem » reste accepté pour « Jérusalem ».
+
+**À savoir** : aucune saisie réelle de J1 n’a été conservée. Le journal n’exporte pas les réponses tapées. Les cas viennent des règles de la table 4.4 et des exemples de LUM-062 et LUM-063. `packages/domain/tool/gen_validateur_cas.dart` régénère le fichier ; les statuts attendus y sont écrits d’après la table, pas d’après le validateur.
+
+**Vérifié** : `flutter analyze` ; `dart test -x compatibilite` dans `packages/domain` (429 réussis) ; `dart test -t compatibilite` sur la VM.
+
+**Reste** : recueillir de vraies saisies de J1 et les ajouter au corpus.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-029, échantillons du palier A
+
+**Fait (branche `cursor/lum-029-echantillon-4106`, depuis `main`)**
+- `corpus_tools sample` sans `--livre` tire 50 versets (ou tous, si le livre en a moins) pour chacun des 66 livres et écrit `docs/relectures/<Livre>.csv`. Un CSV déjà présent est sauté.
+- `corpus_tools sample-report` calcule, par livre, les lignes relues et le taux d'erreur. Au-dessus de 5 % sur un livre entièrement relu, la commande échoue.
+- Les 66 CSV sont versionnés, graine 2026, la même que `Mark.csv` déjà présent. Les colonnes `ok ?` et `commentaire` sont vides.
+
+**À savoir** : le taux se calcule sur les lignes relues. Un livre incomplet n'est pas déclaré au-dessus du seuil.
+
+**Vérifié** : `packages/corpus_tools/test/sample_test.dart`, puis le tirage des 66 livres et `sample-report`.
+
+**Reste** : la relecture humaine. Remplir `ok ?` (`oui` ou `non`) et, si `non`, le commentaire. Si un livre dépasse 5 %, corriger la règle LUM-023 ou LUM-024, reconstruire, puis tirer un nouvel échantillon avec une autre graine.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-110, échantillon de questions
+
+**Fait (branche `cursor/lum-110-questions-4106`, depuis `main`)**
+- `corpus_tools questions-sample` écrit `docs/relectures/questions/<Livre>.csv` : 30 questions par patron pour Marc (palier B), 10 questions pour chacun des 65 autres livres. Graine 1. 860 questions.
+- `corpus_tools questions-report` calcule les taux par livre et par patron. Les colonnes `classement` et `commentaire` sont vides.
+
+**À savoir** : sur Marc, le générateur de séries ne produit pas 30 questions ORDRE distinctes. Le complément tire alors ORDRE sur les événements de tout le livre, avec les mêmes règles de patron.
+
+**Vérifié** : `packages/corpus_tools/test/questions_relecture_test.dart`, puis le tirage des 66 livres.
+
+**Reste** : la relecture humaine. Classer chaque question `ok`, `mineure` ou `bloquante`. Une erreur bloquante se corrige à sa cause. Le ticket demande moins de 2 % d'erreurs bloquantes après correction.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-144, identifiants refusés dans le 400
+
+**Fait (branche `cursor/lum-144-400-ids-4106`, depuis `main`)**
+- `POST /v1/evenements` : un lot qui contient un événement invalide reste refusé en entier, et rien n’est enregistré. La réponse `400` ajoute `idsRefuses`, les `event_id` UUID présents sur les événements refusés, dans l’ordre du lot.
+- Un élément qui n’est pas un objet, ou un `event_id` absent ou invalide, est refusé sans identifiant. Le `413` d’un lot de plus de 500 événements ne change pas.
+
+**À savoir** : le client sur `main` traite encore tout `400` comme un échec d’envoi. Lire `idsRefuses` est le travail de LUM-145.
+
+**Vérifié** : `apps/server/test/api/evenements_test.dart`.
+
+**Reste** : brancher le client sur `idsRefuses`, pour qu’il retire ces événements et renvoie le reste sans découper le lot.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**
