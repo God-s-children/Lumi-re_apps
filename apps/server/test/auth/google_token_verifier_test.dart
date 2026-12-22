@@ -55,6 +55,17 @@ void main() {
     );
   });
 
+  test('une adresse non vérifiée est refusée', () {
+    final brut = idTokenDeTest(
+      clePriveePem: clePriveeTest,
+      audience: audience,
+      sub: 'google-sub-1',
+      email: 'personne@example.com',
+      emailVerifie: false,
+    );
+    expect(() => verificateur.verifier(brut), throwsA(isA<JWTException>()));
+  });
+
   test('une signature altérée est refusée', () {
     expect(
       () => verificateur.verifier(jeton(alt: 'signature-fausse')),

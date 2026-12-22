@@ -8,6 +8,7 @@ import 'package:serveur/auth/verificateur_google.dart';
 import 'package:serveur/config.dart';
 import 'package:serveur/db/magasin.dart';
 import 'package:serveur/db/migrer.dart';
+import 'package:serveur/db/point.dart';
 import 'package:shelf/shelf.dart';
 
 const urlLocale = 'postgres://lumiere:lumiere@localhost:54329/lumiere';
@@ -20,13 +21,7 @@ Future<Connection> ouvrirPostgres() async {
     throw StateError('Les tests effacent la base : ${uri.host} est refusé.');
   }
   return Connection.open(
-    Endpoint(
-      host: uri.host,
-      port: uri.hasPort ? uri.port : 5432,
-      database: uri.pathSegments.first,
-      username: Uri.decodeComponent(uri.userInfo.split(':').first),
-      password: Uri.decodeComponent(uri.userInfo.split(':').skip(1).join(':')),
-    ),
+    pointDepuisUrl(uri.toString()),
     settings: const ConnectionSettings(sslMode: SslMode.disable),
   );
 }

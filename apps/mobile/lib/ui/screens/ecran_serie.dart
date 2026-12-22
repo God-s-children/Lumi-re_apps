@@ -17,6 +17,7 @@ import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
 import '../widgets/indicateur_calcul.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/titre_barre.dart';
 
 /// Série de questions d'un niveau (route `/livre/:id/niveau/:n/serie`,
 /// LUM-097), avec le retour après chaque question et le bilan de fin
@@ -184,16 +185,28 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final l10n = AppLocalizations.of(context);
     final session = _session;
     final enJeu = session != null && !session.finie;
+    final croix = MediaQuery.textScalerOf(context).scale(16) > 20;
     return Scaffold(
-      appBar: AppBar(
-        title: Text(
-          widget.niveau == null
-              ? l10n.revisionTitre(widget.nomLivre)
-              : l10n.serieTitre(widget.nomLivre, widget.niveau!),
-        ),
+      appBar: barreTitre(
+        context,
+        widget.niveau == null
+            ? l10n.revisionTitre(widget.nomLivre)
+            : l10n.serieTitre(widget.nomLivre, widget.niveau!),
+        placeActions: !enJeu
+            ? 0
+            : croix
+            ? 48
+            : 140,
         bottom: const IndicateurCalcul(),
         actions: [
-          if (enJeu)
+          // Texte agrandi : une croix, pour laisser sa place au titre.
+          if (enJeu && croix)
+            IconButton(
+              onPressed: _abandonner,
+              tooltip: l10n.questionAbandonner,
+              icon: const Icon(Icons.close),
+            )
+          else if (enJeu)
             TextButton(
               onPressed: _abandonner,
               child: Text(l10n.questionAbandonner),

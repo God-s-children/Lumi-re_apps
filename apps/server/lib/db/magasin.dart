@@ -55,12 +55,16 @@ class ResultatEnvoi {
     required this.ignores,
     required this.dernierSeq,
     required this.conflits,
+    this.idsEnConflit = const [],
   });
 
   final int acceptes;
   final int ignores;
   final int dernierSeq;
   final int conflits;
+
+  /// `event_id` du lot déjà pris par un autre compte.
+  final List<String> idsEnConflit;
 }
 
 /// Une page d'événements, dans l'ordre de `server_seq`.
@@ -93,28 +97,25 @@ class MagasinPostgres {
     required String googleSub,
     required String email,
   }) async {
-    final existant = await _connexion.execute(
+    await _connexion.execute(
+      Sql.named(
+        'INSERT INTO users (id, google_sub, email) '
+        'VALUES (@id::uuid, @sub, @email) '
+        'ON CONFLICT (google_sub) DO NOTHING',
+      ),
+      parameters: {'id': id, 'sub': googleSub, 'email': email},
+    );
+    final ligne = (await _connexion.execute(
       Sql.named(
         'SELECT id, google_sub, email FROM users WHERE google_sub = @sub',
       ),
       parameters: {'sub': googleSub},
+    )).first.toColumnMap();
+    return Utilisateur(
+      id: '${ligne['id']}',
+      googleSub: ligne['google_sub'] as String,
+      email: ligne['email'] as String,
     );
-    if (existant.isNotEmpty) {
-      final ligne = existant.first.toColumnMap();
-      return Utilisateur(
-        id: '${ligne['id']}',
-        googleSub: ligne['google_sub'] as String,
-        email: ligne['email'] as String,
-      );
-    }
-    await _connexion.execute(
-      Sql.named(
-        'INSERT INTO users (id, google_sub, email) '
-        'VALUES (@id::uuid, @sub, @email)',
-      ),
-      parameters: {'id': id, 'sub': googleSub, 'email': email},
-    );
-    return Utilisateur(id: id, googleSub: googleSub, email: email);
   }
 
   Future<Appareil> creerAppareil({
@@ -250,7 +251,7 @@ class MagasinPostgres {
   }) async {
     var acceptes = 0;
     var ignores = 0;
-    var conflits = 0;
+    final idsEnConflit = <String>[];
     await _connexion.runTx((session) async {
       for (final evenement in evenements) {
         final id = evenement['event_id'] as String;
@@ -263,7 +264,7 @@ class MagasinPostgres {
           if (proprietaire == userId) {
             ignores++;
           } else {
-            conflits++;
+            idsEnConflit.add(id);
           }
           continue;
         }
@@ -295,7 +296,8 @@ class MagasinPostgres {
       acceptes: acceptes,
       ignores: ignores,
       dernierSeq: _entier(dernier.first.toColumnMap()['n']),
-      conflits: conflits,
+      conflits: idsEnConflit.length,
+      idsEnConflit: idsEnConflit,
     );
   }
 

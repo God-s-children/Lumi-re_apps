@@ -5,7 +5,7 @@ import '../../l10n/gen/app_localizations.dart';
 /// 097c : une liste à remettre dans l'ordre, par glisser-déposer **et** avec
 /// des boutons ↑ et ↓ (CLI-06 : utilisable sans glisser-déposer, au clavier
 /// et avec un lecteur d'écran).
-class ReponseOrdre extends StatelessWidget {
+class ReponseOrdre extends StatefulWidget {
   const ReponseOrdre({
     required this.items,
     required this.order,
@@ -22,16 +22,43 @@ class ReponseOrdre extends StatelessWidget {
   /// `null` une fois la réponse validée.
   final ValueChanged<List<int>>? onChanged;
 
+  @override
+  State<ReponseOrdre> createState() => _ReponseOrdreState();
+}
+
+class _ReponseOrdreState extends State<ReponseOrdre> {
+  /// Le dernier élément déplacé : le lecteur d'écran annonce sa nouvelle
+  /// place.
+  int? _deplace;
+
   void _deplacer(int de, int vers) {
-    final nouvel = [...order];
+    final nouvel = [...widget.order];
     final x = nouvel.removeAt(de);
     nouvel.insert(vers, x);
-    onChanged!(nouvel);
+    setState(() => _deplace = x);
+    widget.onChanged!(nouvel);
   }
+
+  /// Un bouton pour déplacer un élément. L'infobulle reste courte ; le
+  /// lecteur d'écran, lui, dit quel élément bouge.
+  Widget _fleche(
+    IconData icone, {
+    required String infobulle,
+    required String lu,
+    required VoidCallback? onPressed,
+  }) => Tooltip(
+    message: infobulle,
+    excludeFromSemantics: true,
+    child: IconButton(
+      icon: Icon(icone, semanticLabel: lu),
+      onPressed: onPressed,
+    ),
+  );
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final ReponseOrdre(:items, :order, :onChanged) = widget;
     final actif = onChanged != null;
     return ReorderableListView(
       shrinkWrap: true,
@@ -46,21 +73,33 @@ class ReponseOrdre extends StatelessWidget {
             key: ValueKey(i),
             child: ListTile(
               minTileHeight: 56,
-              leading: Text('${position + 1}.'),
-              title: Text(items[i]),
+              leading: ExcludeSemantics(child: Text('${position + 1}.')),
+              title: Semantics(
+                liveRegion: i == _deplace,
+                child: Text(
+                  items[i],
+                  semanticsLabel: l10n.questionPlace(
+                    position + 1,
+                    order.length,
+                    items[i],
+                  ),
+                ),
+              ),
               trailing: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  IconButton(
-                    tooltip: l10n.questionMonter,
-                    icon: const Icon(Icons.arrow_upward),
+                  _fleche(
+                    Icons.arrow_upward,
+                    infobulle: l10n.questionMonter,
+                    lu: l10n.questionMonterElement(items[i]),
                     onPressed: actif && position > 0
                         ? () => _deplacer(position, position - 1)
                         : null,
                   ),
-                  IconButton(
-                    tooltip: l10n.questionDescendre,
-                    icon: const Icon(Icons.arrow_downward),
+                  _fleche(
+                    Icons.arrow_downward,
+                    infobulle: l10n.questionDescendre,
+                    lu: l10n.questionDescendreElement(items[i]),
                     onPressed: actif && position < order.length - 1
                         ? () => _deplacer(position, position + 1)
                         : null,

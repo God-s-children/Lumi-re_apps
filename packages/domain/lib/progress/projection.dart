@@ -79,20 +79,22 @@ BookState stepBook(BookState state, JournalEvent event) => switch (event) {
   // quel niveau ; jamais les versets de contexte ni les distracteurs, qui
   // ne figurent pas dans l'événement.
   AnswerEvent(:final supportVerseIds) =>
-    _recordAnswer(applyLeitner(state, event), event).copyWith(
-      seen: {
-        ...state.seen,
-        for (final id in supportVerseIds)
-          if (!state.seen.containsKey(id))
-            id: SeenVerse(
-              profileId: event.profileId,
-              bookId: state.bookId,
-              verseId: id,
-              firstSeenAt: event.occurredAt,
-              firstSeenLevel: event.level,
-            ),
-      },
-    ),
+    !_reponseAcceptee(state, event)
+        ? state
+        : _recordAnswer(applyLeitner(state, event), event).copyWith(
+            seen: {
+              ...state.seen,
+              for (final id in supportVerseIds)
+                if (!state.seen.containsKey(id))
+                  id: SeenVerse(
+                    profileId: event.profileId,
+                    bookId: state.bookId,
+                    verseId: id,
+                    firstSeenAt: event.occurredAt,
+                    firstSeenLevel: event.level,
+                  ),
+            },
+          ),
   MilestoneEvent(:final threshold) => state.copyWith(
     shownMilestones: {...state.shownMilestones, threshold},
   ),
@@ -121,6 +123,20 @@ BookState _recordSeries(BookState state, SeriesEvent e) {
       ),
     },
   );
+}
+
+/// Une réponse n'est prise en compte que dans une série encore ouverte, et
+/// seulement la première fois pour une empreinte (LUM-072).
+bool _reponseAcceptee(BookState state, AnswerEvent e) {
+  final record =
+      state.series[e.seriesId] ??
+      SeriesRecord(
+        seriesId: e.seriesId,
+        kind: e.seriesKind,
+        level: e.level,
+        index: 0,
+      );
+  return record.isInProgress && !record.answers.containsKey(e.fingerprint);
 }
 
 /// Une réponse dans sa série : seule la première réponse à une question

@@ -62,6 +62,24 @@ void main() {
     expect(item.dueAt, at(26));
   });
 
+  test('une réponse après la fin de série ne touche ni Leitner ni seen', () {
+    final journal = [
+      j.series(SeriesEventType.started, when: at(0), seriesId: 's1'),
+      j.answer(['Mark.1.1'], when: at(0, 1), seriesId: 's1', correct: false),
+      j.series(
+        SeriesEventType.completed,
+        when: at(0, 2),
+        seriesId: 's1',
+        questionCount: 1,
+      ),
+      j.answer(['Mark.1.2'], when: at(0, 3), seriesId: 's1', correct: false),
+    ];
+    final etat = projectJournal(journal).book('Mark');
+    expect(etat.seen.keys, {'Mark.1.1'});
+    expect(etat.revision.keys, {'Mark.1.1'});
+    expect(etat.series['s1']!.answers, hasLength(1));
+  });
+
   test('une réponse juste en découverte n\'entre pas en révision', () {
     final etat = projectJournal([
       j.answer(['Mark.1.1'], when: at(0)),

@@ -142,7 +142,7 @@ void main() {
     );
 
     test('en imposant chaque ligne, on voit les 7 patrons sur le corpus '
-        'embarqué (péricopes de Marc relues, LUM-036, corpus 0.2.0)', () async {
+        'embarqué (péricopes de Marc relues, LUM-036, corpus 0.2.1)', () async {
       final corpus = (await ouvrirDonnees()).corpus;
       final vus = <PatternId>{};
       for (var niveau = 1; niveau <= 10; niveau++) {
