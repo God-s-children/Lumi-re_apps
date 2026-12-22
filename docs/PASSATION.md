@@ -3,7 +3,8 @@
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-084, banque d'encouragements
 
 **Fait (branche `cursor/lum-084-encouragements-4106`, depuis `main`)**
-- `data/encouragements/banque.yaml` : 15 messages pour une question juste, 15 pour une question fausse, 15 pour une série validée, 15 pour une série non validée ; 5 par palier de couverture (10, 25, 50, 75, 100) ; 5 pour le niveau ouvert, le niveau terminé, la révision terminée et le retour après une absence. Tous restent des brouillons inactifs.
+- `data/encouragements/banque.yaml` : 15 messages pour une question juste, 15 pour une question fausse, 16 pour une série validée, 15 pour une série non validée ; 5 par palier de couverture (10, 25, 50, 75, 100) ; 5 pour le niveau ouvert, le niveau terminé, la révision terminée et le retour après une absence. Tous restent des brouillons inactifs.
+- Après la relecture de Djo145 : « ci-dessus » sous la correction, formes du livre avec leur article, palier écrit sans `{pourcentage}`, sans-faute séparé du presque sans faute, révision annoncée pour le lendemain.
 - `corpus_tools encouragements check --stats` affiche les volumes par événement.
 
 **À savoir** : une réponse est juste ou fausse (D24). Il n'y a pas de déclencheur pour une question partielle : ces réponses suivent `question_incorrect`. Aucun message n'est relu, donc l'application n'en affiche toujours aucun (PR-3).

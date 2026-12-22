@@ -93,7 +93,7 @@ void main() {
         banque.messages.where((m) => m.trigger == trigger).length;
     expect(n(EncouragementTrigger.questionCorrect), greaterThanOrEqualTo(15));
     expect(n(EncouragementTrigger.questionIncorrect), greaterThanOrEqualTo(15));
-    expect(n(EncouragementTrigger.seriesPassed), greaterThanOrEqualTo(15));
+    expect(n(EncouragementTrigger.seriesPassed), greaterThanOrEqualTo(16));
     expect(n(EncouragementTrigger.seriesFailed), greaterThanOrEqualTo(15));
     for (final palier in [10, 25, 50, 75, 100]) {
       expect(
