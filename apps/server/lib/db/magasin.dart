@@ -55,12 +55,16 @@ class ResultatEnvoi {
     required this.ignores,
     required this.dernierSeq,
     required this.conflits,
+    this.idsEnConflit = const [],
   });
 
   final int acceptes;
   final int ignores;
   final int dernierSeq;
   final int conflits;
+
+  /// `event_id` du lot déjà pris par un autre compte.
+  final List<String> idsEnConflit;
 }
 
 /// Une page d'événements, dans l'ordre de `server_seq`.
@@ -247,7 +251,7 @@ class MagasinPostgres {
   }) async {
     var acceptes = 0;
     var ignores = 0;
-    var conflits = 0;
+    final idsEnConflit = <String>[];
     await _connexion.runTx((session) async {
       for (final evenement in evenements) {
         final id = evenement['event_id'] as String;
@@ -260,7 +264,7 @@ class MagasinPostgres {
           if (proprietaire == userId) {
             ignores++;
           } else {
-            conflits++;
+            idsEnConflit.add(id);
           }
           continue;
         }
@@ -292,7 +296,8 @@ class MagasinPostgres {
       acceptes: acceptes,
       ignores: ignores,
       dernierSeq: _entier(dernier.first.toColumnMap()['n']),
-      conflits: conflits,
+      conflits: idsEnConflit.length,
+      idsEnConflit: idsEnConflit,
     );
   }
 

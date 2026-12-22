@@ -238,6 +238,7 @@ class ApiLumiere {
         'ignores': resultat.ignores,
         'dernierSeq': resultat.dernierSeq,
         'conflits': resultat.conflits,
+        'idsEnConflit': resultat.idsEnConflit,
       });
     }
     return _json(200, {

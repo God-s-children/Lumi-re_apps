@@ -10,6 +10,25 @@ void main() {
     expect(() => lireEnvoi(401, ''), throwsA(isA<SyncNonAutorise>()));
   });
 
+  test(
+    'un 409 rend les identifiants refusés, sans le prendre pour une panne',
+    () {
+      final reponse = lireEnvoi(
+        409,
+        '{"dernierSeq":4,"idsEnConflit":["a"],"acceptes":1}',
+      );
+      expect(reponse.dernierSeq, 4);
+      expect(reponse.idsEnConflit, ['a']);
+    },
+  );
+
+  test('un 409 sans liste d\'identifiants reste un échec d\'envoi', () {
+    expect(
+      () => lireEnvoi(409, '{"dernierSeq":4,"conflits":1}'),
+      throwsA(isA<StateError>()),
+    );
+  });
+
   test('une page d\'événements est lue', () {
     final page = lirePage(
       200,
