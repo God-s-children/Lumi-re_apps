@@ -8,6 +8,8 @@
 - « Provoquer une erreur », dans les outils de test.
 - **Sans `SENTRY_DSN` à la compilation, rien ne démarre** et l'interrupteur n'apparaît pas : c'est le cas aujourd'hui.
 
+- Web : une erreur immédiate, sur un bouton touché **avec un lecteur d'écran**, n'affichait ni la page d'erreur ni rien d'autre. Corrigé dans `installerGestionErreurs`.
+
 **À relire, Elie224** : le paquet est `sentry` et non `sentry_flutter` comme dans le ticket ; les raisons et ce qu'on perd sont dans `docs/decisions/Q01-rapports-de-plantage.md`.
 
 **À savoir** : la permission `INTERNET` manquait à la version Android publiée ; le compte et la synchronisation n'y auraient pas marché non plus.

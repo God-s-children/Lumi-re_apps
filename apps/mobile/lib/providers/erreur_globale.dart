@@ -26,7 +26,7 @@ class ErreurGlobale extends _$ErreurGlobale {
 ///
 /// Chacune part aussi en rapport de plantage, si la personne le permet
 /// (LUM-107).
-void installerGestionErreurs(ProviderContainer conteneur) {
+void installerGestionErreurs(ProviderContainer conteneur, {bool web = kIsWeb}) {
   // Différé : une erreur levée pendant la construction d'un widget ne doit
   // pas modifier un fournisseur pendant cette même construction.
   void signaler(Object erreur, StackTrace? pile) => scheduleMicrotask(() {
@@ -48,6 +48,17 @@ void installerGestionErreurs(ProviderContainer conteneur) {
     signaler(erreur, pile);
     return true;
   };
+
+  // Sur le Web, un bouton touché avec un lecteur d'écran passe par ici, et
+  // le moteur l'appelle sans garde s'il est déjà dans notre zone : l'erreur
+  // d'un tel bouton partait dans la console, sans page ni rapport (LUM-107).
+  final repartiteur = PlatformDispatcher.instance;
+  final action = repartiteur.onSemanticsActionEvent;
+  if (web && action != null) {
+    repartiteur.onSemanticsActionEvent = Zone.current.bindUnaryCallbackGuarded(
+      action,
+    );
+  }
 }
 
 /// Lance l'application. Sur le Web, dans une zone qui rattrape les erreurs

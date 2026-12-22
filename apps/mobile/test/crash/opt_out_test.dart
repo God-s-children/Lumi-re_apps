@@ -1,5 +1,4 @@
 // LUM-107 : l'interrupteur des rapports de plantage, respecté aussitôt.
-import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
