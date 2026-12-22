@@ -35,6 +35,17 @@ void main() {
     expect(() => lireEnvoi(503, ''), throwsA(isA<StateError>()));
   });
 
+  test('un 400 donne les événements que le serveur nomme', () {
+    Matcher refuse(List<String> ids) =>
+        throwsA(isA<SyncLotRefuse>().having((e) => e.ids, 'ids', ids));
+    expect(
+      () => lireEnvoi(400, '{"erreur":"evenement","idsRefuses":["a","b"]}'),
+      refuse(['a', 'b']),
+    );
+    expect(() => lireEnvoi(400, '{"idsRefuses":[]}'), refuse([]));
+    expect(() => lireEnvoi(413, '<html>'), refuse([]));
+  });
+
   test('une page d\'événements est lue', () {
     final page = lirePage(
       200,

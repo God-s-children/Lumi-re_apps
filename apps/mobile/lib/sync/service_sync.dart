@@ -5,7 +5,13 @@ class SyncNonAutorise implements Exception {}
 
 /// Un lot refusé pour son contenu (400 ou 413) : le renvoyer tel quel ne
 /// servirait à rien.
-class SyncLotRefuse implements Exception {}
+class SyncLotRefuse implements Exception {
+  SyncLotRefuse([this.ids = const []]);
+
+  /// Les événements que le serveur a nommés. Vide s'il n'a pas pu : un
+  /// `event_id` qui n'est pas un UUID, ou un lot trop gros.
+  final List<String> ids;
+}
 
 class ReponseEnvoi {
   const ReponseEnvoi({required this.dernierSeq, this.idsEnConflit = const []});
@@ -137,7 +143,8 @@ class ServiceSync {
         if (!etat.reportes.contains(evenement['event_id'])) evenement,
     ];
     // Un seul événement refusé fait refuser tout son lot (LUM-144) : on
-    // coupe le lot en deux jusqu'à l'isoler, et les autres partent.
+    // retire ceux que le serveur nomme. S'il n'en nomme aucun, on coupe le
+    // lot en deux jusqu'à isoler le mauvais. Les autres partent.
     final lots = [
       for (var debut = 0; debut < attente.length; debut += _lot)
         attente.sublist(debut, min(debut + _lot, attente.length)),
@@ -148,8 +155,16 @@ class ServiceSync {
       final ReponseEnvoi reponse;
       try {
         reponse = await client.envoyer(lot);
-      } on SyncLotRefuse {
-        if (lot.length == 1) {
+      } on SyncLotRefuse catch (refus) {
+        final nommes = refus.ids.toSet();
+        final reste = [
+          for (final evenement in lot)
+            if (!nommes.contains(evenement['event_id'])) evenement,
+        ];
+        if (reste.length < lot.length) {
+          etat.reportes.addAll(nommes);
+          if (reste.isNotEmpty) lots.insert(0, reste);
+        } else if (lot.length == 1) {
           etat.reportes.add(lot.single['event_id']! as String);
         } else {
           final milieu = lot.length ~/ 2;

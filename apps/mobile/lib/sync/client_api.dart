@@ -10,11 +10,12 @@ import 'session_compte.dart';
 const apiBase = String.fromEnvironment('API_BASE');
 
 /// Lit la réponse d'un envoi. 401 devient [SyncNonAutorise], 400 et 413
-/// (un événement refusé, un corps trop gros) [SyncLotRefuse].
+/// (un événement refusé, un corps trop gros) [SyncLotRefuse], avec les
+/// identifiants que le serveur nomme dans `idsRefuses`.
 /// 409 : le lot a été examiné ; [ReponseEnvoi.idsEnConflit] nomme les refusés.
 ReponseEnvoi lireEnvoi(int statut, String corps) {
   if (statut == 401) throw SyncNonAutorise();
-  if (statut == 400 || statut == 413) throw SyncLotRefuse();
+  if (statut == 400 || statut == 413) throw SyncLotRefuse(_idsRefuses(corps));
   if (statut != 200 && statut != 409) throw StateError('envoi $statut');
   final json = jsonDecode(corps) as Map<String, dynamic>;
   if (statut == 409) {
@@ -26,6 +27,17 @@ ReponseEnvoi lireEnvoi(int statut, String corps) {
     );
   }
   return ReponseEnvoi(dernierSeq: json['dernierSeq'] as int);
+}
+
+/// Un corps illisible (la page d'un relais, un vieux serveur) ne nomme rien.
+List<String> _idsRefuses(String corps) {
+  try {
+    final json = jsonDecode(corps);
+    final ids = json is Map ? json['idsRefuses'] : null;
+    return [if (ids is List) ...ids.whereType<String>()];
+  } on FormatException {
+    return const [];
+  }
 }
 
 /// Lit une page reçue.

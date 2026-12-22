@@ -5,10 +5,10 @@
 **Fait (branche `lum-145-synchro-fiable`, partie de `main`)**
 - Jetons : la synchronisation et l'écran Compte partagent le même rafraîchissement. Deux demandes en même temps avec le même jeton faisaient révoquer la session par le serveur.
 - Session refusée (401) : l'application se dit « Non connecté », mais garde le compte, la file d'envoi et sa place dans la réception. Serveur en panne : la session reste ouverte et l'essai suivant attend son délai.
-- Un événement refusé pour son contenu (400 ou 413) ne bloque plus les autres : le lot est coupé en deux jusqu'à l'isoler, avec 60 refus au plus par passage. L'événement reste à envoyer et repart à la prochaine ouverture.
+- Un événement refusé pour son contenu (400 ou 413) ne bloque plus les autres. L'application retire ceux que le serveur nomme dans `idsRefuses` (#250) ; s'il n'en nomme aucun, elle coupe le lot en deux jusqu'à isoler le mauvais, avec 60 refus au plus par passage. L'événement reste à envoyer et repart à la prochaine ouverture.
 - Un événement reçu d'une version plus récente de l'application ne bloque plus la réception. Il est redemandé à chaque passage, donc enregistré une fois l'application à jour (`lib/sync/journal_a_envoyer.dart`).
 
-**À savoir** : le serveur refuse tout le lot (400) pour un seul événement invalide, sans dire lequel. S'il renvoyait les identifiants refusés, comme pour le 409, le découpage ne servirait plus.
+**À savoir** : le découpage reste utile pour un `event_id` qui n'est pas un UUID (sauvegarde importée) et pour un corps trop gros (413) : le serveur ne nomme alors personne.
 
 **Vérifié** : `test/sync`, suite de l'application et analyse. Pas d'essai contre un vrai serveur : la connexion Google n'est pas encore configurée (LUM-140).
 
