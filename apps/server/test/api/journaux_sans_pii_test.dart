@@ -5,14 +5,14 @@ import 'package:serveur/api/api.dart';
 import 'package:serveur/auth/verificateur_google.dart';
 import 'package:test/test.dart';
 
-import '../auth/cles_test.dart';
+import '../auth/cles.dart';
 import '../support.dart';
 
 void main() {
   test('ni le jeton ni le courriel n\'apparaissent dans le journal', () async {
     final connexion = await ouvrirPostgres();
     addTearDown(connexion.close);
-    final journal = JournalApi();
+    final journal = JournalMemoire();
     final handler = apiDeTest(
       magasin: await magasinMigre(connexion),
       google: VerificateurGoogle(

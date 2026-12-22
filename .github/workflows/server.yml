@@ -15,7 +15,7 @@ jobs:
         run: |
           docker compose -f apps/server/docker-compose.dev.yml up -d --wait
           dart pub get
-          dart test apps/server -j 1
+          (cd apps/server && dart test -j 1)
       - uses: docker/setup-buildx-action@v3
       - uses: docker/login-action@v3
         with:

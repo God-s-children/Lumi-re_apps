@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io' show stdout;
 
 import 'package:dart_jsonwebtoken/dart_jsonwebtoken.dart';
 import 'package:domain/domain.dart';
@@ -12,9 +13,23 @@ import '../db/magasin.dart';
 
 /// Journal du serveur. Il ne reçoit jamais le corps des requêtes, les
 /// jetons ni les adresses électroniques (LUM-143).
-class JournalApi {
+abstract interface class JournalApi {
+  void ecrire(String ligne);
+}
+
+/// Sur la sortie standard, que Docker conserve.
+class JournalConsole implements JournalApi {
+  const JournalConsole();
+
+  @override
+  void ecrire(String ligne) => stdout.writeln(ligne);
+}
+
+/// En mémoire, pour les tests seulement : il grandit à chaque requête.
+class JournalMemoire implements JournalApi {
   final List<String> lignes = [];
 
+  @override
   void ecrire(String ligne) => lignes.add(ligne);
 }
 
@@ -46,7 +61,7 @@ class ApiLumiere {
     JournalApi? journal,
     LimiteurDebit? limiteur,
     this.signalerErreur,
-  }) : journal = journal ?? JournalApi(),
+  }) : journal = journal ?? const JournalConsole(),
        limiteur = limiteur ?? LimiteurDebit();
 
   final ConfigServeur config;
@@ -131,27 +146,22 @@ class ApiLumiere {
       hacherJeton(present as String),
     );
     if (enregistre == null) return _erreur(401, 'jeton', 'Jeton inconnu.');
-    if (enregistre.revoque) {
-      await magasin.revoquerChaine(enregistre.deviceId);
-      return _erreur(
-        401,
-        'reutilisation',
-        'Jeton déjà utilisé. Session révoquée.',
-      );
-    }
+    if (enregistre.revoque) return _reutilisation(enregistre.deviceId);
     if (enregistre.expiresAt.isBefore(DateTime.now().toUtc())) {
       return _erreur(401, 'expire', 'Jeton expiré.');
     }
     final suivant = uuidV4();
     final clair = jetonAleatoire();
-    await magasin.enregistrerRafraichissement(
-      id: suivant,
+    final tourne = await magasin.tournerJeton(
+      ancienId: enregistre.id,
+      nouvelId: suivant,
       userId: enregistre.userId,
       deviceId: enregistre.deviceId,
       hash: hacherJeton(clair),
       expiresAt: DateTime.now().toUtc().add(const Duration(days: 60)),
     );
-    await magasin.revoquerJeton(enregistre.id, remplacePar: suivant);
+    // Un autre rafraîchissement a utilisé ce jeton entre-temps.
+    if (!tourne) return _reutilisation(enregistre.deviceId);
     final acces = emettreAcces(
       userId: enregistre.userId,
       deviceId: enregistre.deviceId,
@@ -162,6 +172,15 @@ class ApiLumiere {
       'accessToken': acces,
       if (!web) 'refreshToken': clair,
     }, entetes: web ? {'set-cookie': _cookieRefresh(clair)} : const {});
+  }
+
+  Future<Response> _reutilisation(String deviceId) async {
+    await magasin.revoquerChaine(deviceId);
+    return _erreur(
+      401,
+      'reutilisation',
+      'Jeton déjà utilisé. Session révoquée.',
+    );
   }
 
   Future<Response> _deconnexion(Request requete) async {
@@ -344,12 +363,15 @@ class ApiLumiere {
     if (annonce != null && (int.tryParse(annonce) ?? 0) > _tailleMax) {
       return _erreur(413, 'taille', 'Corps trop volumineux.');
     }
-    final octets = await requete.read().fold<List<int>>(
-      [],
-      (total, bloc) => total..addAll(bloc),
-    );
-    if (octets.length > _tailleMax)
-      return _erreur(413, 'taille', 'Corps trop volumineux.');
+    // Sans content-length (envoi par morceaux), la limite s'applique pendant
+    // la lecture : le corps n'est jamais gardé en entier s'il est trop gros.
+    final octets = <int>[];
+    await for (final bloc in requete.read()) {
+      if (octets.length + bloc.length > _tailleMax) {
+        return _erreur(413, 'taille', 'Corps trop volumineux.');
+      }
+      octets.addAll(bloc);
+    }
     if (octets.isEmpty) return <String, Object?>{};
     try {
       final decode = jsonDecode(utf8.decode(octets));

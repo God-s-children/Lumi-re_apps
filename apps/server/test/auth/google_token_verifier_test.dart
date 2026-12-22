@@ -2,7 +2,7 @@ import 'package:dart_jsonwebtoken/dart_jsonwebtoken.dart';
 import 'package:serveur/auth/verificateur_google.dart';
 import 'package:test/test.dart';
 
-import 'cles_test.dart';
+import 'cles.dart';
 
 void main() {
   const audience = 'client-web-test';

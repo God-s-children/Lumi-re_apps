@@ -86,3 +86,41 @@ jobs:
       - name: Tests de l'application
         working-directory: apps/mobile
         run: flutter test
+
+  serveur:
+    name: Tests du serveur (PostgreSQL)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # LUM-142 : les tests marqués db tournent contre un vrai PostgreSQL,
+    # même version que docker-compose.dev.yml.
+    services:
+      postgres:
+        image: postgres:16.11
+        env:
+          POSTGRES_USER: lumiere
+          POSTGRES_PASSWORD: lumiere
+          POSTGRES_DB: lumiere
+        ports:
+          - 54329:5432
+        options: >-
+          --health-cmd "pg_isready -U lumiere -d lumiere"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Installer Flutter (version de .fvmrc)
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version-file: .fvmrc
+          cache: true
+
+      - name: Dépendances (espace de travail)
+        run: flutter pub get
+
+      - name: Tests du serveur
+        working-directory: apps/server
+        env:
+          DATABASE_URL: postgres://lumiere:lumiere@localhost:54329/lumiere
+        run: dart test -j 1

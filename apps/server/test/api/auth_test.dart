@@ -7,7 +7,7 @@ import 'package:serveur/db/magasin.dart';
 import 'package:shelf/shelf.dart';
 import 'package:test/test.dart';
 
-import '../auth/cles_test.dart';
+import '../auth/cles.dart';
 import '../support.dart';
 
 void main() {
@@ -115,6 +115,42 @@ void main() {
       corps: {'refreshToken': suivant},
     );
     expect(apres.statusCode, 401);
+  });
+
+  test('deux rafraîchissements simultanés : un seul réussit', () async {
+    final refresh = (await connecter())['refreshToken'] as String;
+    final reponses = await Future.wait([
+      for (var i = 0; i < 2; i++)
+        Future(
+          () => appel(
+            handler,
+            'POST',
+            '/v1/auth/rafraichir',
+            corps: {'refreshToken': refresh},
+          ),
+        ),
+    ]);
+    expect([for (final r in reponses) r.statusCode]..sort(), [200, 401]);
+  });
+
+  test('un corps trop gros sans content-length est refusé en route', () async {
+    var blocsLus = 0;
+    Stream<List<int>> corps() async* {
+      for (var i = 0; i < 100; i++) {
+        blocsLus++;
+        yield List.filled(64 * 1024, 32);
+      }
+    }
+
+    final reponse = await handler(
+      Request(
+        'POST',
+        Uri.parse('http://localhost/v1/auth/google'),
+        body: corps(),
+      ),
+    );
+    expect(reponse.statusCode, 413);
+    expect(blocsLus, lessThan(20));
   });
 
   test('un jeton d\'accès expiré est refusé', () async {

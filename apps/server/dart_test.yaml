@@ -1,0 +1,6 @@
+tags:
+  db:
+    description: >-
+      Tests qui ont besoin d'un vrai PostgreSQL (LUM-142). En local :
+      docker compose -f docker-compose.dev.yml up -d --wait, puis lancer
+      dart test depuis apps/server. En CI : service postgres de ci.yml.

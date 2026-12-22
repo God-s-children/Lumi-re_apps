@@ -14,6 +14,11 @@ const urlLocale = 'postgres://lumiere:lumiere@localhost:54329/lumiere';
 
 Future<Connection> ouvrirPostgres() async {
   final uri = Uri.parse(Platform.environment['DATABASE_URL'] ?? urlLocale);
+  // Les tests vident la base et suppriment son schéma. DATABASE_URL est aussi
+  // le nom de la variable de production : on refuse tout ce qui n'est pas local.
+  if (uri.host != 'localhost' && uri.host != '127.0.0.1') {
+    throw StateError('Les tests effacent la base : ${uri.host} est refusé.');
+  }
   return Connection.open(
     Endpoint(
       host: uri.host,
