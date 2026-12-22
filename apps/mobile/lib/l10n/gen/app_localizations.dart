@@ -826,6 +826,12 @@ abstract class AppLocalizations {
   /// **'Mot manquant'**
   String get questionTrouUnique;
 
+  /// Ce que dit le lecteur d'écran à la place de « 3/12 ».
+  ///
+  /// In fr, this message translates to:
+  /// **'Question {n} sur {total}'**
+  String questionProgressionLue(int n, int total);
+
   /// No description provided for @questionMonter.
   ///
   /// In fr, this message translates to:
@@ -837,6 +843,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Descendre'**
   String get questionDescendre;
+
+  /// No description provided for @questionMonterElement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Monter : {element}'**
+  String questionMonterElement(String element);
+
+  /// No description provided for @questionDescendreElement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Descendre : {element}'**
+  String questionDescendreElement(String element);
+
+  /// Un élément à remettre dans l'ordre, pour le lecteur d'écran.
+  ///
+  /// In fr, this message translates to:
+  /// **'Place {n} sur {total} : {element}'**
+  String questionPlace(int n, int total, String element);
 
   /// No description provided for @questionJuste.
   ///

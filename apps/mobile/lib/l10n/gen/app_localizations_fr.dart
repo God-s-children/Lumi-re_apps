@@ -470,10 +470,30 @@ class AppLocalizationsFr extends AppLocalizations {
   String get questionTrouUnique => 'Mot manquant';
 
   @override
+  String questionProgressionLue(int n, int total) {
+    return 'Question $n sur $total';
+  }
+
+  @override
   String get questionMonter => 'Monter';
 
   @override
   String get questionDescendre => 'Descendre';
+
+  @override
+  String questionMonterElement(String element) {
+    return 'Monter : $element';
+  }
+
+  @override
+  String questionDescendreElement(String element) {
+    return 'Descendre : $element';
+  }
+
+  @override
+  String questionPlace(int n, int total, String element) {
+    return 'Place $n sur $total : $element';
+  }
 
   @override
   String get questionJuste => 'Juste !';

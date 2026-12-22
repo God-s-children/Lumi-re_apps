@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
+import '../widgets/titre_barre.dart';
 
 /// Écran Compte (LUM-146, LUM-147). Les actions sont fournies par l'appelant
 /// pour que chaque parcours se teste sans serveur.
@@ -39,7 +40,7 @@ class EcranCompte extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.compteTitre)),
+      appBar: AppBar(title: TitreBarre(l10n.compteTitre)),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

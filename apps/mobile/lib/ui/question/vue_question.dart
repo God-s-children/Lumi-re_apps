@@ -183,13 +183,31 @@ class _VueQuestionState extends State<VueQuestion> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              l10n.questionProgression(widget.position, widget.total),
-              style: theme.textTheme.labelLarge,
+            // Annoncé à chaque nouvelle question : sinon, rien ne dirait au
+            // lecteur d'écran que l'écran a changé.
+            Semantics(
+              container: true,
+              liveRegion: true,
+              child: Text(
+                l10n.questionProgression(widget.position, widget.total),
+                semanticsLabel: l10n.questionProgressionLue(
+                  widget.position,
+                  widget.total,
+                ),
+                style: theme.textTheme.labelLarge,
+              ),
             ),
-            LinearProgressIndicator(value: widget.position / widget.total),
+            ExcludeSemantics(
+              child: LinearProgressIndicator(
+                value: widget.position / widget.total,
+              ),
+            ),
             const SizedBox(height: 16),
-            Text(q.prompt, style: theme.textTheme.titleMedium),
+            Semantics(
+              container: true,
+              header: true,
+              child: Text(q.prompt, style: theme.textTheme.titleMedium),
+            ),
             const SizedBox(height: 12),
             ..._passage(),
             const SizedBox(height: 16),
@@ -237,6 +255,7 @@ class _VueQuestionState extends State<VueQuestion> {
   }
 
   Widget _versetAvecTrous() {
+    final l10n = AppLocalizations.of(context);
     final q = widget.question;
     final plusieurs = q.blankCount > 1;
     final trou = TextStyle(
@@ -252,6 +271,10 @@ class _VueQuestionState extends State<VueQuestion> {
               TextSegment(:final text) => TextSpan(text: text),
               BlankSegment(:final blankIndex) => TextSpan(
                 text: plusieurs ? ' ____ (${blankIndex + 1}) ' : ' ____ ',
+                // Le tiret bas ne se lit pas : on dit qu'il manque un mot.
+                semanticsLabel: plusieurs
+                    ? ' (${l10n.questionTrou(blankIndex + 1)}) '
+                    : ' (${l10n.questionTrouUnique}) ',
                 style: trou,
               ),
             },

@@ -7,6 +7,7 @@ import '../../l10n/gen/app_localizations.dart';
 import '../../providers/erreur_globale.dart';
 import '../../providers/routeur.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/titre_barre.dart';
 
 /// Destinataire du courriel « Signaler ».
 ///
@@ -58,7 +59,7 @@ class EcranErreur extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.erreurTitre)),
+      appBar: AppBar(title: TitreBarre(l10n.erreurTitre)),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,
