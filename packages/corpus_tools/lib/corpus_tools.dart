@@ -32,9 +32,10 @@ Commandes :
            répartit les versets éligibles de chaque livre en niveaux, du
            plus facile au plus difficile ; résumé dans
            build/rapport_allocation.md (LUM-027)
-  encouragements check
+  encouragements check [--stats]
            contrôle data/encouragements/banque.yaml : clés, déclencheurs,
            variables de la liste fermée, messages actifs relus (LUM-081).
+           --stats affiche le nombre de messages par événement (LUM-084).
            Si data/encouragements/grammaires.yaml existe, énumère les
            combinaisons et exige qu'elles soient dans
            expansions_relues.txt (LUM-082) ; sinon écrit

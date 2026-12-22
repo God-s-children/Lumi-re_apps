@@ -55,7 +55,7 @@ void main(List<String> arguments) {
     case 'build':
       _build(arguments.sublist(1));
     case 'encouragements' when arguments.length > 1 && arguments[1] == 'check':
-      _encouragementsCheck();
+      _encouragementsCheck(arguments.sublist(2));
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -590,7 +590,7 @@ List<EncouragementMessage>? _banqueEncouragements(String data) {
   return banque.messages;
 }
 
-void _encouragementsCheck() {
+void _encouragementsCheck(List<String> options) {
   final racine = trouverRacine(Directory.current);
   final data = p.join(racine.path, 'data');
   if (!File(p.join(data, 'encouragements', 'banque.yaml')).existsSync()) {
@@ -608,6 +608,9 @@ void _encouragementsCheck() {
     "Banque d'encouragements : ${messages.length} message(s), $actifs "
     'actif(s) et relu(s), ${messages.length - actifs} brouillon(s). OK.',
   );
+  if (options.contains('--stats')) {
+    stdout.write(encouragementVolumeReport(messages));
+  }
   // LUM-082 : les grammaires, s'il y en a. Toutes leurs combinaisons doivent
   // avoir été relues.
   final grammaires = File(p.join(data, 'encouragements', 'grammaires.yaml'));

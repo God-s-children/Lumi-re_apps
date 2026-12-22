@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-084, banque d'encouragements
+
+**Fait (branche `cursor/lum-084-encouragements-4106`, depuis `main`)**
+- `data/encouragements/banque.yaml` : 15 messages pour une question juste, 15 pour une question fausse, 15 pour une série validée, 15 pour une série non validée ; 5 par palier de couverture (10, 25, 50, 75, 100) ; 5 pour le niveau ouvert, le niveau terminé, la révision terminée et le retour après une absence. Tous restent des brouillons inactifs.
+- `corpus_tools encouragements check --stats` affiche les volumes par événement.
+
+**À savoir** : une réponse est juste ou fausse (D24). Il n'y a pas de déclencheur pour une question partielle : ces réponses suivent `question_incorrect`. Aucun message n'est relu, donc l'application n'en affiche toujours aucun (PR-3).
+
+**Vérifié** : `corpus_tools encouragements check --stats` ; longueurs du guide éditorial, variables remplacées par leur valeur la plus longue.
+
+**Reste** : LUM-085, relecture par quelqu'un d'autre que l'auteur, puis activation.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**
