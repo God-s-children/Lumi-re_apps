@@ -21,6 +21,14 @@ BankEncouragementEngine banqueComplete() => BankEncouragementEngine.published([
     ),
 ]);
 
+/// Un journal qui refuse d'inscrire les encouragements.
+class _SansEncouragement extends InMemoryEventStore {
+  @override
+  Future<bool> append(JournalEvent event) => event is EncouragementShownEvent
+      ? throw StateError('journal indisponible')
+      : super.append(event);
+}
+
 void main() {
   late InMemoryEventStore journal;
   late InMemoryCorpus corpus;
@@ -81,6 +89,24 @@ void main() {
       // Le message de la question suivante repart de zéro.
       await s.suivante();
       expect(s.encouragement, isNull);
+    });
+
+    test('encouragement refusé par le journal : valider de nouveau '
+        'n\'inscrit pas deux fois la réponse', () async {
+      journal = _SansEncouragement();
+      donnees = DataLayer(
+        corpus: corpus,
+        events: journal,
+        series: InMemorySeriesStore(),
+        storage: 'mémoire',
+        close: () async {},
+      );
+      final s = await ouvrir(banque: banqueComplete());
+      final reponse = bonneReponse(s.question);
+      await expectLater(s.valider(reponse), throwsStateError);
+      expect((await s.valider(reponse)).status, AnswerStatus.correct);
+      expect((await journal.all()).whereType<AnswerEvent>(), hasLength(1));
+      expect(s.justes, 1);
     });
 
     test('réponse fausse : le message des réponses fausses', () async {
