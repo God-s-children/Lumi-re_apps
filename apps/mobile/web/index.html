@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -18,7 +18,7 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="Quiz sur la Bible, livre par livre, et lecture de la Bible (Louis Segond 1910).">
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -35,14 +35,23 @@
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="lumiere">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <meta name="apple-mobile-web-app-title" content="Lumière">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>lumiere</title>
+  <title>Lumière</title>
   <link rel="manifest" href="manifest.json">
+
+  <!-- Les fonds de lib/app/theme.dart, jour et nuit : pas d'éclair blanc
+       pendant le chargement. -->
+  <meta name="theme-color" content="#FBF2E8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2B2622" media="(prefers-color-scheme: dark)">
+  <style>
+    body { background: #FBF2E8; }
+    @media (prefers-color-scheme: dark) { body { background: #2B2622; } }
+  </style>
 </head>
 <body>
   <!--
