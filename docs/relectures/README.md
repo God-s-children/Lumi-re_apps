@@ -47,3 +47,26 @@ dart run corpus_tools sample-report
 ## Règle de relecture (LUM-029)
 
 Si plus de 5 % des versets d'un livre sont `non`, on corrige **la règle** (LUM-023 ou LUM-024), pas le verset, puis on tire un nouvel échantillon. Les fichiers relus restent versionnés ici.
+
+## Questions générées (LUM-110)
+
+Un fichier par livre dans `questions/`, produit par :
+
+```
+cd packages/corpus_tools
+dart run corpus_tools build
+dart run corpus_tools questions-sample --graine 1
+```
+
+- **Palier B** (Marc, sur le corpus actuel) : 30 questions par patron.
+- **Palier A** : 10 questions par livre.
+- **Tirage** : séries de découverte du vrai générateur, puis complément par le même patron si un quota manque. Même graine, même échantillon. Pour ORDRE, si le budget d'un niveau ne donne pas 30 questions distinctes, le complément tire sur les événements de tout le livre.
+- **Format** : UTF-8 avec BOM, séparateur `;`.
+- **Pas d'écrasement** : la commande refuse de remplacer un CSV existant. `--forcer` le remplace.
+
+| Colonne | Contenu |
+| --- | --- |
+| `classement` | **À remplir** : `ok`, `mineure` ou `bloquante` |
+| `commentaire` | **À remplir** si le classement n'est pas `ok` |
+
+`dart run corpus_tools questions-report` calcule, par livre et par patron, le nombre de questions, de lignes relues et le taux d'erreurs bloquantes. Une erreur bloquante se corrige à sa cause (règle, annotation, lexique), jamais en retouchant la question. Le seuil du ticket est moins de 2 % d'erreurs bloquantes après correction.
