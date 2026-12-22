@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
@@ -31,13 +30,6 @@ class _ReponseOrdreState extends State<ReponseOrdre> {
   /// Le dernier élément déplacé : le lecteur d'écran annonce sa nouvelle
   /// place.
   int? _deplace;
-
-  @override
-  void didUpdateWidget(ReponseOrdre old) {
-    super.didUpdateWidget(old);
-    // Une autre question : rien n'y a encore été déplacé.
-    if (!listEquals(old.items, widget.items)) _deplace = null;
-  }
 
   void _deplacer(int de, int vers) {
     final nouvel = [...widget.order];
