@@ -39,6 +39,15 @@ class _EcranCreerBrancheState extends ConsumerState<EcranCreerBranche> {
 
   @override
   Widget build(BuildContext context) {
+    final session = ref.watch(sessionCompteProvider);
+    if (!session.connecte || apiBase.isEmpty) {
+      return EcranJouerEnsemble(
+        connecte: false,
+        onCompte: () => context.go('/parametres/compte'),
+        onCreer: () {},
+        onRejoindre: () {},
+      );
+    }
     final l10n = AppLocalizations.of(context);
     return EcranCreerPartie(
       erreur: _erreur,
@@ -81,6 +90,15 @@ class _EcranRejoindreBrancheState extends ConsumerState<EcranRejoindreBranche> {
 
   @override
   Widget build(BuildContext context) {
+    final session = ref.watch(sessionCompteProvider);
+    if (!session.connecte || apiBase.isEmpty) {
+      return EcranJouerEnsemble(
+        connecte: false,
+        onCompte: () => context.go('/parametres/compte'),
+        onCreer: () {},
+        onRejoindre: () {},
+      );
+    }
     final l10n = AppLocalizations.of(context);
     return EcranRejoindrePartie(
       erreur: _erreur,
@@ -167,6 +185,14 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   Widget build(BuildContext context) {
     final salle = _salle;
     final session = ref.watch(sessionCompteProvider);
+    if (!session.connecte || apiBase.isEmpty) {
+      return EcranJouerEnsemble(
+        connecte: false,
+        onCompte: () => context.go('/parametres/compte'),
+        onCreer: () {},
+        onRejoindre: () {},
+      );
+    }
     if (salle == null && !_annulee) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
