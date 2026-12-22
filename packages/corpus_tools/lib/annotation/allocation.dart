@@ -26,7 +26,10 @@ import 'package:domain/config/parametres.dart';
 /// Version de l'algorithme d'allocation, à écrire dans le manifeste
 /// (LUM-016). À incrémenter à chaque changement qui déplace des versets
 /// d'un niveau à l'autre (règle, paramètre ou données).
-const int versionAllocation = 1;
+///
+/// 2 : corpus 0.2.0, lexique relu (LUM-022) : 1 279 versets changent de
+/// niveau dans 38 livres, et Néhémie passe de 9 à 8 niveaux.
+const int versionAllocation = 2;
 
 /// Nombre maximal de niveaux d'un livre (ANN-ALLOC-1).
 const int nbNiveauxMax = 10;
