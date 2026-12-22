@@ -487,7 +487,7 @@ abstract class AppLocalizations {
   /// No description provided for @reinitChoix.
   ///
   /// In fr, this message translates to:
-  /// **'Quel livre recommencer ?'**
+  /// **'Quel livre recommencer ?'**
   String get reinitChoix;
 
   /// No description provided for @reinitAucun.
@@ -499,7 +499,7 @@ abstract class AppLocalizations {
   /// No description provided for @reinitQuestion.
   ///
   /// In fr, this message translates to:
-  /// **'Recommencer {livre} ?'**
+  /// **'Recommencer {livre} ?'**
   String reinitQuestion(String livre);
 
   /// No description provided for @reinitExplication.
@@ -523,7 +523,7 @@ abstract class AppLocalizations {
   /// No description provided for @reinitSeconde.
   ///
   /// In fr, this message translates to:
-  /// **'Effacer {livre} pour de bon ?'**
+  /// **'Effacer {livre} pour de bon ?'**
   String reinitSeconde(String livre);
 
   /// No description provided for @reinitSecondeExplication.

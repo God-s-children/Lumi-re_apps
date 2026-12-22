@@ -32,6 +32,10 @@ class EcranAPropos extends ConsumerWidget {
     final textes = Theme.of(context).textTheme;
     final corpus = ref.watch(versionCorpusProvider).value;
 
+    // Le libellé des liens s'aligne sur le texte.
+    const aligne = ButtonStyle(
+      padding: WidgetStatePropertyAll(EdgeInsets.symmetric(vertical: 8)),
+    );
     Widget titre(String texte) => Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Semantics(
@@ -42,6 +46,7 @@ class EcranAPropos extends ConsumerWidget {
     Widget source(String site, String adresse) => Align(
       alignment: AlignmentDirectional.centerStart,
       child: TextButton(
+        style: aligne,
         onPressed: () =>
             launchUrl(Uri.parse(adresse), mode: LaunchMode.externalApplication),
         child: Text(l10n.aProposVoirSource(site)),
@@ -71,6 +76,7 @@ class EcranAPropos extends ConsumerWidget {
             Align(
               alignment: AlignmentDirectional.centerStart,
               child: TextButton(
+                style: aligne,
                 onPressed: () => showLicensePage(
                   context: context,
                   applicationName: l10n.nomApplication,

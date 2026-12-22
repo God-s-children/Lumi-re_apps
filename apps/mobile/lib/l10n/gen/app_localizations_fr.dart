@@ -255,14 +255,14 @@ class AppLocalizationsFr extends AppLocalizations {
   String get reinitDetail => 'Efface votre progression dans ce livre';
 
   @override
-  String get reinitChoix => 'Quel livre recommencer ?';
+  String get reinitChoix => 'Quel livre recommencer ?';
 
   @override
   String get reinitAucun => 'Vous n\'avez encore commencé aucun livre.';
 
   @override
   String reinitQuestion(String livre) {
-    return 'Recommencer $livre ?';
+    return 'Recommencer $livre ?';
   }
 
   @override
@@ -277,7 +277,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String reinitSeconde(String livre) {
-    return 'Effacer $livre pour de bon ?';
+    return 'Effacer $livre pour de bon ?';
   }
 
   @override

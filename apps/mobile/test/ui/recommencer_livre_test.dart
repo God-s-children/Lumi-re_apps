@@ -73,9 +73,9 @@ void main() {
     await monter(tester);
     await toucher(tester, 'Recommencer un livre');
     await toucher(tester, 'Marc');
-    expect(find.text('Recommencer Marc ?'), findsOneWidget);
+    expect(find.text('Recommencer Marc\u00a0?'), findsOneWidget);
     await toucher(tester, 'Continuer');
-    expect(find.text('Effacer Marc pour de bon ?'), findsOneWidget);
+    expect(find.text('Effacer Marc pour de bon\u00a0?'), findsOneWidget);
     expect(await journal.all(), hasLength(1));
     await toucher(tester, 'Effacer');
     expect(find.text('Marc repart de zéro.'), findsOneWidget);
