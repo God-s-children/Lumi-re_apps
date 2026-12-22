@@ -31,3 +31,10 @@ Au-delà de dix rapports par ouverture, l'application n'envoie plus rien : la re
 ## Ce que contient un rapport
 
 `apps/mobile/lib/crash/filtre_rapports.dart` est la liste complète. Tout champ absent de ce fichier ne part pas. Pour en ajouter un, l'ajouter là, compléter `test/crash/sentry_filter_test.dart` et relire la politique de confidentialité.
+
+## Relire une pile du site
+
+Le site publié n'a pas de noms de fonctions : la pile donne des positions dans `main.dart.wasm`. Deux façons de la relire :
+
+- reconstruire le même commit avec `flutter build web --release --wasm --source-maps`, puis chercher la position dans `main.dart.wasm.map` ; envoyer ce fichier à Sentry depuis le déploiement reste à faire (LUM-107, point 5), une fois le compte créé ;
+- pour un essai, ajouter `--no-strip-wasm` : les noms sont alors dans la pile. Ce n'est pas l'option publiée, car elle ajoute 0,5 Mo au premier téléchargement (mesuré le 22 décembre 2026).
