@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-100, exporter et importer sa progression
+
+**Fait (branche `lum-100-sauvegarde`, depuis `main` après #224 à #227)**
+- Paramètres, section « Sauvegarde » : « Exporter ma progression » donne `lumiere-sauvegarde-AAAA-MM-JJ.json.gz` (feuille de partage sur Android, téléchargement sur le Web) ; « Importer une sauvegarde » fait l'union avec le journal et dit combien de réponses sont ajoutées.
+- Un fichier abîmé ou étranger, ou d'une version inconnue, est refusé avec son propre message, sans rien écrire (`lib/sauvegarde/sauvegarde.dart`).
+- Le bandeau du stockage Web conseille de nouveau l'export.
+- Repris de `sauvegarde-local-13-decembre`, avec trois changements : seules les réponses sont comptées, le Web télécharge au lieu de partager, le refus d'une version inconnue est testé.
+- Dépendances ajoutées : `archive` et `file_picker`.
+
+**Vérifié** : suite de l'application et analyse. Aller-retour Web → Android : mêmes événements, Marc à 1 % et 3 versets à revoir des deux côtés ; le fichier exporté par Android contient les mêmes événements.
+
+**Reste** : essai sur un vrai téléphone ; les séries en cours ne sont pas dans la sauvegarde, seulement les réponses et l'historique.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : un vent doux sur l'accueil (sans ticket pour l'instant)
 
 **Fait (branche `accueil-vent`, depuis `main`)**

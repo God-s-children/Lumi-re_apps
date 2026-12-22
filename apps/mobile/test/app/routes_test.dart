@@ -160,11 +160,14 @@ void main() {
       expect(find.textContaining('ticket'), findsNothing);
     });
 
-    test('le bandeau du stockage ne conseille pas un export qui n\'existe '
-        'pas encore', () {
-      final texte = AppLocalizationsFr().bandeauStockage;
-      expect(texte, isNot(contains('export')));
-      expect(texte, isNot(contains('sauvegarde')));
+    testWidgets('le bandeau du stockage conseille un export, et les '
+        'paramètres le proposent', (tester) async {
+      expect(
+        AppLocalizationsFr().bandeauStockage,
+        contains('exporter une sauvegarde depuis les paramètres'),
+      );
+      await ouvrir(tester, '/parametres');
+      expect(find.text('Exporter ma progression'), findsOneWidget);
     });
   });
 }

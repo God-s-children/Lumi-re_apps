@@ -58,6 +58,10 @@ dependencies:
   # compte partagé comme fichier.
   http: ^1.6.0
   share_plus: ^13.3.1
+  # Sauvegarde dans un fichier (LUM-100) : gzip sur Android comme sur le Web,
+  # choix du fichier à importer, téléchargement sur le Web.
+  archive: ^4.7.1
+  file_picker: ^13.6.3
 
 dev_dependencies:
   flutter_test:

@@ -8,9 +8,10 @@ import '../../sync/session_compte.dart';
 import '../widgets/diagnostic_donnees.dart';
 import '../widgets/largeur_lisible.dart';
 import '../widgets/outils_de_test.dart';
+import '../widgets/section_sauvegarde.dart';
 
-/// Paramètres (route `/parametres`, LUM-102). Pour l'instant : le thème,
-/// comme l'appareil, jour ou nuit. Le diagnostic des données et les outils
+/// Paramètres (route `/parametres`, LUM-102). Pour l'instant : le thème
+/// (comme l'appareil, jour ou nuit) et la sauvegarde (LUM-100). Le diagnostic des données et les outils
 /// de test n'apparaissent que dans les versions de test.
 class EcranParametres extends ConsumerWidget {
   const EcranParametres({super.key});
@@ -74,6 +75,8 @@ class EcranParametres extends ConsumerWidget {
                 ],
               ),
             ),
+            const SizedBox(height: 24),
+            const SectionSauvegarde(),
             const SizedBox(height: 24),
             // Le compte est facultatif : l'application marche sans (D01).
             ListTile(
