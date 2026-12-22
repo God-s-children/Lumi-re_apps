@@ -1,5 +1,23 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : synchronisation plus fiable (LUM-145)
+
+**Fait (branche `lum-145-synchro-fiable`, partie de `main`)**
+- Jetons : la synchronisation et l'écran Compte partagent le même rafraîchissement. Deux demandes en même temps avec le même jeton faisaient révoquer la session par le serveur.
+- Session refusée (401) : l'application se dit « Non connecté », mais garde le compte, la file d'envoi et sa place dans la réception. Serveur en panne : la session reste ouverte et l'essai suivant attend son délai.
+- Un événement refusé pour son contenu (400 ou 413) ne bloque plus les autres. L'application retire ceux que le serveur nomme dans `idsRefuses` (#250) ; s'il n'en nomme aucun, elle coupe le lot en deux jusqu'à isoler le mauvais, avec 60 refus au plus par passage. L'événement reste à envoyer et repart à la prochaine ouverture.
+- Un événement reçu d'une version plus récente de l'application ne bloque plus la réception. Il est redemandé à chaque passage, donc enregistré une fois l'application à jour (`lib/sync/journal_a_envoyer.dart`).
+
+**À savoir** : le découpage reste utile pour un `event_id` qui n'est pas un UUID (sauvegarde importée) et pour un corps trop gros (413) : le serveur ne nomme alors personne.
+
+- Test de bout en bout : `apps/mobile/test/sync/sync_bout_en_bout_test.dart` fait converger deux appareils simulés contre la vraie API (`apps/server/test/serveur_essai.dart`) et PostgreSQL. La CI le lance avec les tests du serveur ; sans `API_ESSAI`, il est passé.
+
+**Vérifié** : `test/sync`, bout en bout, suite de l'application et analyse.
+
+**Reste** : essayer sur de vrais appareils, une fois la connexion Google configurée (LUM-140).
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-151, salon de partie
 
 **Fait (branche `cursor/lum-151-salon-4106`, depuis `main`)**

@@ -29,6 +29,23 @@ void main() {
     );
   });
 
+  test('un lot refusé pour son contenu (400, 413) n\'est pas une panne', () {
+    expect(() => lireEnvoi(400, ''), throwsA(isA<SyncLotRefuse>()));
+    expect(() => lireEnvoi(413, ''), throwsA(isA<SyncLotRefuse>()));
+    expect(() => lireEnvoi(503, ''), throwsA(isA<StateError>()));
+  });
+
+  test('un 400 donne les événements que le serveur nomme', () {
+    Matcher refuse(List<String> ids) =>
+        throwsA(isA<SyncLotRefuse>().having((e) => e.ids, 'ids', ids));
+    expect(
+      () => lireEnvoi(400, '{"erreur":"evenement","idsRefuses":["a","b"]}'),
+      refuse(['a', 'b']),
+    );
+    expect(() => lireEnvoi(400, '{"idsRefuses":[]}'), refuse([]));
+    expect(() => lireEnvoi(413, '<html>'), refuse([]));
+  });
+
   test('une page d\'événements est lue', () {
     final page = lirePage(
       200,
@@ -97,5 +114,66 @@ void main() {
         expect(session.refreshToken, isEmpty);
       },
     );
+  });
+
+  group('rafraîchissement du jeton', () {
+    late SessionCompte session;
+    setUp(
+      () => session = const SessionCompte(
+        compteId: 'compte',
+        accessToken: 'expire',
+        refreshToken: 'r1',
+        dernierSeq: 7,
+        synchronises: {'a'},
+        indicateur: 'Synchronisé',
+      ),
+    );
+
+    ClientApi client(Future<http.Response> Function(http.Request) serveur) =>
+        ClientApi(
+          session: () => session,
+          enregistrer: (suivante) async => session = suivante,
+          httpClient: MockClient(serveur),
+          base: 'https://api.exemple',
+        );
+
+    test('refusé par le serveur : déconnecté, sans rien oublier', () async {
+      final api = client((_) async => http.Response('{}', 401));
+      expect(await api.rafraichir(), isFalse);
+      expect(session.connecte, isFalse);
+      expect(session.indicateur, 'Non connecté');
+      expect(session.compteId, 'compte');
+      expect(session.dernierSeq, 7);
+      expect(session.synchronises, {'a'});
+    });
+
+    test('serveur en panne : la session reste ouverte', () async {
+      final api = client((_) async => http.Response('', 503));
+      await expectLater(api.rafraichir(), throwsStateError);
+      expect(session.connecte, isTrue);
+      expect(session.refreshToken, 'r1');
+    });
+
+    test('deux demandes en même temps, même de deux clients : un seul appel, '
+        'car le serveur révoque un jeton présenté deux fois', () async {
+      var appels = 0;
+      Future<http.Response> serveur(http.Request requete) async {
+        appels++;
+        await Future<void>.delayed(const Duration(milliseconds: 5));
+        return http.Response('{"accessToken":"neuf","refreshToken":"r2"}', 200);
+      }
+
+      expect(
+        await Future.wait([
+          client(serveur).rafraichir(),
+          client(serveur).rafraichir(),
+        ]),
+        [true, true],
+      );
+      expect(appels, 1);
+      expect(session.refreshToken, 'r2');
+      expect(await client(serveur).rafraichir(), isTrue);
+      expect(appels, 2, reason: 'une fois fini, on peut recommencer');
+    });
   });
 }
