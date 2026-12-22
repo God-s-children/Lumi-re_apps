@@ -1599,6 +1599,54 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'La liste des présents ne se met plus à jour.'**
   String get jouerListeFigee;
+
+  /// No description provided for @partieReponseEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réponse envoyée'**
+  String get partieReponseEnvoyee;
+
+  /// No description provided for @partieScore.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} : {score}'**
+  String partieScore(String nom, int score);
+
+  /// No description provided for @partieJuste.
+  ///
+  /// In fr, this message translates to:
+  /// **'juste'**
+  String get partieJuste;
+
+  /// No description provided for @partieRate.
+  ///
+  /// In fr, this message translates to:
+  /// **'raté'**
+  String get partieRate;
+
+  /// No description provided for @partieRang.
+  ///
+  /// In fr, this message translates to:
+  /// **'{rang}. {nom} — {score} / 10'**
+  String partieRang(int rang, String nom, int score);
+
+  /// No description provided for @partieRetourLivres.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retour aux livres'**
+  String get partieRetourLivres;
+
+  /// No description provided for @partieSeul.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous êtes seul. La partie s\'arrête.'**
+  String get partieSeul;
+
+  /// No description provided for @partieQuitter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Quitter'**
+  String get partieQuitter;
 }
 
 class _AppLocalizationsDelegate

@@ -1025,4 +1025,32 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get jouerListeFigee => 'La liste des présents ne se met plus à jour.';
+
+  @override
+  String get partieReponseEnvoyee => 'Réponse envoyée';
+
+  @override
+  String partieScore(String nom, int score) {
+    return '$nom : $score';
+  }
+
+  @override
+  String get partieJuste => 'juste';
+
+  @override
+  String get partieRate => 'raté';
+
+  @override
+  String partieRang(int rang, String nom, int score) {
+    return '$rang. $nom — $score / 10';
+  }
+
+  @override
+  String get partieRetourLivres => 'Retour aux livres';
+
+  @override
+  String get partieSeul => 'Vous êtes seul. La partie s\'arrête.';
+
+  @override
+  String get partieQuitter => 'Quitter';
 }

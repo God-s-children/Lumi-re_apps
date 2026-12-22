@@ -1,0 +1,213 @@
+import 'package:domain/domain.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/l10n/gen/app_localizations.dart';
+import 'package:lumiere/ui/screens/ecran_partie.dart';
+import 'package:material_ui/material_ui.dart';
+
+void main() {
+  final question = Question(
+    fingerprint: 'partie-0',
+    patternId: PatternId.fillBlankChoice,
+    gridRow: 1,
+    prompt: 'Complétez le verset.',
+    passage: const [
+      PassageSegment.text('Au commencement Dieu créa '),
+      PassageSegment.blank(0),
+    ],
+    passageVerseId: 'Gen.1.1',
+    supportVerseIds: const [],
+    answerKey: const AnswerKey.choice(
+      choices: [
+        Choice(parts: ['les cieux']),
+        Choice(parts: ['la mer']),
+      ],
+      correctIndex: 0,
+    ),
+    seed: 0,
+    generatorVersion: '1',
+    corpusVersion: '1',
+  );
+
+  const verset = Verse(
+    id: 'Gen.1.1',
+    bookId: 'Gen',
+    chapter: 1,
+    number: 1,
+    text: 'Au commencement Dieu créa les cieux et la terre.',
+    normalizedText: 'au commencement dieu crea les cieux et la terre',
+  );
+
+  Future<void> monter(WidgetTester tester, Widget ecran) async {
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
+        ],
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: ecran,
+      ),
+    );
+    await tester.pump();
+  }
+
+  testWidgets('Valider envoie la réponse et reste gris sans choix', (
+    tester,
+  ) async {
+    UserAnswer? envoyee;
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.question,
+        nomLivre: 'Genèse',
+        question: question,
+        versets: const {'Gen.1.1': verset},
+        onValider: (reponse) async => envoyee = reponse,
+        onQuitter: () {},
+        onLivres: () {},
+      ),
+    );
+    final bouton = tester.widget<FilledButton>(
+      find.widgetWithText(FilledButton, 'Valider'),
+    );
+    expect(bouton.onPressed, isNull);
+    await tester.tap(find.text('la mer'));
+    await tester.pump();
+    await tester.tap(find.text('Valider'));
+    await tester.pump();
+    expect(envoyee, isA<ChoiceUserAnswer>());
+    expect((envoyee! as ChoiceUserAnswer).choiceIndex, 1);
+  });
+
+  testWidgets('après l\'envoi, la bonne réponse n\'apparaît pas', (
+    tester,
+  ) async {
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.envoyee,
+        nomLivre: 'Genèse',
+        scores: const [
+          {'nom': 'Anne', 'score': 0},
+          {'nom': 'Paul', 'score': 1},
+        ],
+        onQuitter: () {},
+        onLivres: () {},
+      ),
+    );
+    expect(find.text('Réponse envoyée'), findsOneWidget);
+    expect(find.text('Paul : 1'), findsOneWidget);
+    expect(find.text('Juste !'), findsNothing);
+    expect(find.textContaining('Réponse attendue'), findsNothing);
+    expect(find.text('les cieux'), findsNothing);
+  });
+
+  testWidgets('bandeau vert pour une réponse juste', (tester) async {
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.cloture,
+        nomLivre: 'Genèse',
+        juste: true,
+        reponseAttendue: 'les cieux',
+        versetsCorrection: const {'Gen.1.1': verset},
+        references: const ['Gen.1.1'],
+        resultats: const [
+          {'nom': 'Anne', 'juste': true, 'score': 1},
+          {'nom': 'Paul', 'juste': false, 'score': 0},
+        ],
+        onQuitter: () {},
+        onLivres: () {},
+      ),
+    );
+    expect(find.text('Juste !'), findsOneWidget);
+    expect(find.textContaining('les cieux'), findsWidgets);
+    expect(find.textContaining('Genèse 1:1'), findsOneWidget);
+    expect(find.textContaining('Paul : raté'), findsOneWidget);
+  });
+
+  testWidgets('bandeau rouge pour une réponse fausse', (tester) async {
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.cloture,
+        nomLivre: 'Genèse',
+        juste: false,
+        reponseAttendue: 'les cieux',
+        versetsCorrection: const {'Gen.1.1': verset},
+        references: const ['Gen.1.1'],
+        resultats: const [
+          {'nom': 'Anne', 'juste': false, 'score': 0},
+        ],
+        onQuitter: () {},
+        onLivres: () {},
+      ),
+    );
+    expect(find.text('Ce n\'est pas la bonne réponse.'), findsOneWidget);
+    expect(find.textContaining('Réponse attendue : les cieux'), findsOneWidget);
+  });
+
+  testWidgets('le classement nomme le gagnant', (tester) async {
+    var livres = 0;
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.bilan,
+        nomLivre: 'Genèse',
+        bilan: const {
+          'phrase': 'Gagnant : Anne',
+          'lignes': [
+            {'rang': 1, 'nom': 'Anne', 'score': 8},
+            {'rang': 2, 'nom': 'Paul', 'score': 5},
+          ],
+        },
+        onQuitter: () {},
+        onLivres: () => livres++,
+      ),
+    );
+    expect(find.text('Gagnant : Anne'), findsOneWidget);
+    expect(find.text('1. Anne — 8 / 10'), findsOneWidget);
+    expect(find.text('2. Paul — 5 / 10'), findsOneWidget);
+    await tester.tap(find.text('Retour aux livres'));
+    expect(livres, 1);
+  });
+
+  testWidgets('une égalité est annoncée', (tester) async {
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.bilan,
+        nomLivre: 'Genèse',
+        bilan: const {
+          'phrase': 'Égalité : Anne, Paul',
+          'lignes': [
+            {'rang': 1, 'nom': 'Anne', 'score': 7},
+            {'rang': 1, 'nom': 'Paul', 'score': 7},
+          ],
+        },
+        onQuitter: () {},
+        onLivres: () {},
+      ),
+    );
+    expect(find.text('Égalité : Anne, Paul'), findsOneWidget);
+  });
+
+  testWidgets('le départ des autres propose de quitter', (tester) async {
+    var quitte = 0;
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.seul,
+        nomLivre: 'Genèse',
+        onQuitter: () => quitte++,
+        onLivres: () {},
+      ),
+    );
+    expect(find.text('Vous êtes seul. La partie s\'arrête.'), findsOneWidget);
+    await tester.tap(find.text('Quitter'));
+    expect(quitte, 1);
+  });
+}

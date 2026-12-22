@@ -2,6 +2,8 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:domain/domain.dart';
+import 'package:domain/testing/fake_series_generator.dart';
+import 'package:serveur/partie/jeu.dart';
 import 'package:postgres/postgres.dart';
 import 'package:serveur/api/api.dart';
 import 'package:serveur/auth/verificateur_google.dart';
@@ -92,6 +94,8 @@ ApiLumiere apiDeTest({
   LimiteurDebit? limiteur,
   void Function(Object erreur)? signaler,
   DateTime Function()? maintenant,
+  TirerSerie? tirer,
+  Duration pauseCloture = Duration.zero,
 }) => ApiLumiere(
   config: configTest(),
   magasin: magasin,
@@ -100,4 +104,18 @@ ApiLumiere apiDeTest({
   limiteur: limiteur,
   signalerErreur: signaler,
   maintenant: maintenant,
+  tirer: tirer ?? serieDeTest,
+  pauseCloture: pauseCloture,
 );
+
+/// Dix questions stables, pour que le salon puisse passer `enCours`.
+Future<List<Question>?> serieDeTest({
+  required String livre,
+  required int niveau,
+  required int graine,
+}) async {
+  final modeles = FakeSeriesGenerator.sampleQuestions();
+  return [
+    for (var i = 0; i < questionsParPartie; i++) modeles[i % modeles.length],
+  ];
+}

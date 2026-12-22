@@ -18,6 +18,7 @@ import '../auth/verificateur_google.dart';
 import '../config.dart';
 import '../db/magasin.dart';
 import '../partie/capacite.dart';
+import '../partie/jeu.dart';
 import '../partie/prenom.dart';
 import '../partie/salon.dart';
 
@@ -65,20 +66,64 @@ class LimiteurDebit {
 /// L'API `/v1` (LUM-143, LUM-144, LUM-147).
 class ApiLumiere {
   ApiLumiere({
-    required this.config,
-    required this.magasin,
-    required this.google,
+    required ConfigServeur config,
+    required MagasinPostgres magasin,
+    required VerificateurGoogle google,
     JournalApi? journal,
     LimiteurDebit? limiteur,
     CapaciteParties? capacite,
     SalonDirect? salon,
     DateTime Function()? maintenant,
-    this.signalerErreur,
-  }) : journal = journal ?? const JournalConsole(),
-       limiteur = limiteur ?? LimiteurDebit(),
-       capacite = capacite ?? CapaciteParties.depuisDisque(),
-       salon = salon ?? SalonDirect(),
-       maintenant = maintenant ?? DateTime.now;
+    TirerSerie? tirer,
+    VersetsDe? versets,
+    AnswerValidator? validateur,
+    Duration pauseCloture = const Duration(seconds: 3),
+    void Function(Object erreur)? signalerErreur,
+  }) : this._(
+         config: config,
+         magasin: magasin,
+         google: google,
+         journal: journal ?? const JournalConsole(),
+         limiteur: limiteur ?? LimiteurDebit(),
+         capacite: capacite ?? CapaciteParties.depuisDisque(),
+         salon: salon ?? SalonDirect(),
+         maintenant: maintenant ?? DateTime.now,
+         tirer: tirer,
+         versets: versets,
+         validateur: validateur,
+         pauseCloture: pauseCloture,
+         signalerErreur: signalerErreur,
+       );
+
+  ApiLumiere._({
+    required this.config,
+    required this.magasin,
+    required this.google,
+    required this.journal,
+    required this.limiteur,
+    required this.capacite,
+    required this.salon,
+    required this.maintenant,
+    required TirerSerie? tirer,
+    required VersetsDe? versets,
+    required AnswerValidator? validateur,
+    required Duration pauseCloture,
+    required this.signalerErreur,
+  }) : jeu = JeuPartie(
+         magasin: magasin,
+         salon: salon,
+         tirer:
+             tirer ??
+             (({
+               required String livre,
+               required int niveau,
+               required int graine,
+             }) async => null),
+         versets: versets,
+         validateur: validateur,
+         maintenant: maintenant,
+         pauseCloture: pauseCloture,
+       );
 
   final ConfigServeur config;
   final MagasinPostgres magasin;
@@ -88,6 +133,7 @@ class ApiLumiere {
   final CapaciteParties capacite;
   final SalonDirect salon;
   final DateTime Function() maintenant;
+  final JeuPartie jeu;
   final void Function(Object erreur)? signalerErreur;
   final Random _tirage = Random.secure();
 
@@ -107,7 +153,8 @@ class ApiLumiere {
       ..get('/v1/parties/<code>', _lirePartie)
       ..post('/v1/parties/<code>/rejoindre', _rejoindre)
       ..post('/v1/parties/<code>/quitter', _quitter)
-      ..post('/v1/parties/<code>/places', _places);
+      ..post('/v1/parties/<code>/places', _places)
+      ..post('/v1/parties/<code>/reponse', _reponse);
 
     final pipeline = Pipeline()
         .addMiddleware(_journaliser())
@@ -404,7 +451,11 @@ class ApiLumiere {
   Future<Response> _lirePartie(Request requete, String code) async {
     final salle = await _salleMembre(requete, code);
     if (salle is Response) return salle;
-    return _json(200, await _etat(salle as Salle));
+    final actuelle = salle as Salle;
+    final etat = await _etat(actuelle);
+    final jeuCourant = await jeu.messageCourant(actuelle.code);
+    if (jeuCourant != null) etat['jeu'] = jeuCourant;
+    return _json(200, etat);
   }
 
   Future<Response> _rejoindre(Request requete, String code) async {
@@ -445,6 +496,14 @@ class ApiLumiere {
       );
       final apres = await magasin.joueursDe(ouverte.id, session: tx);
       final commencee = apres.length >= ouverte.places;
+      if (commencee && !await jeu.preparer(tx, ouverte)) {
+        await magasin.retirerJoueur(ouverte.id, jeton.userId, session: tx);
+        return _erreur(
+          503,
+          'serie',
+          'La série de la partie n\'a pas pu être tirée.',
+        );
+      }
       if (commencee) {
         await magasin.changerStatut(ouverte.id, 'enCours', session: tx);
       }
@@ -459,6 +518,7 @@ class ApiLumiere {
     }
     if (etat != null) {
       salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
+      if (etat!['statut'] == 'enCours') await jeu.annoncerDebut(normalise);
     }
     return resultat;
   }
@@ -482,6 +542,9 @@ class ApiLumiere {
         annulee = true;
         return _json(200, {'statut': 'annulee'});
       }
+      if (salle.statut == 'enCours') {
+        return _json(200, {'statut': 'enCours', 'parti': true});
+      }
       if (salle.statut != 'attente') {
         return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
       }
@@ -497,6 +560,9 @@ class ApiLumiere {
         'type': 'annulee',
         'message': 'La partie a été annulée',
       });
+    } else if (resultat.statusCode == 200 && etat == null) {
+      await jeu.quitter(normalise, jeton.userId);
+      salon.fermerCompte(normalise, jeton.userId);
     } else if (etat != null) {
       salon.fermerCompte(normalise, jeton.userId);
       salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
@@ -538,8 +604,15 @@ class ApiLumiere {
           'Le nombre de places ne peut que baisser, sans passer sous les présents ni sous 2.',
         );
       }
-      await magasin.changerPlaces(ouverte.id, places, session: tx);
       final commencee = joueurs.length >= places;
+      if (commencee && !await jeu.preparer(tx, ouverte)) {
+        return _erreur(
+          503,
+          'serie',
+          'La série de la partie n\'a pas pu être tirée.',
+        );
+      }
+      await magasin.changerPlaces(ouverte.id, places, session: tx);
       if (commencee) {
         await magasin.changerStatut(ouverte.id, 'enCours', session: tx);
       }
@@ -557,8 +630,51 @@ class ApiLumiere {
     }
     if (etat != null) {
       salon.diffuser(normalise, {'type': 'salle', 'salle': etat!});
+      if (etat!['statut'] == 'enCours') await jeu.annoncerDebut(normalise);
     }
     return resultat;
+  }
+
+  Future<Response> _reponse(Request requete, String code) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    final jeton = session as JetonAcces;
+    final corps = await _corps(requete);
+    if (corps is Response) return corps;
+    final carte = corps as Map<String, Object?>;
+    final index = carte['index'];
+    final reponse = carte['reponse'];
+    if (index is! int || reponse is! Map) {
+      return _erreur(400, 'requete', 'index et reponse sont requis.');
+    }
+    final normalise = normaliserCode(code);
+    final salle = await magasin.salleParCode(normalise);
+    if (salle == null) {
+      return _erreur(404, 'code_inconnu', 'Code inconnu.');
+    }
+    if (!await magasin.estMembre(salle.id, jeton.userId)) {
+      return _erreur(403, 'interdit', 'Vous n\'êtes pas dans cette salle.');
+    }
+    final refus = await jeu.repondre(
+      code: normalise,
+      compteId: jeton.userId,
+      index: index,
+      reponse: Map<String, Object?>.from(reponse),
+    );
+    if (refus == 'absent') {
+      return _erreur(409, 'absent', 'Vous êtes absent de cette partie.');
+    }
+    if (refus == 'reponse') {
+      return _erreur(400, 'reponse', 'Réponse illisible.');
+    }
+    if (refus != null) {
+      return _erreur(409, 'close', 'Cette question est close.');
+    }
+    final actuelle = await magasin.salleParCode(normalise);
+    return _json(200, {
+      'ok': true,
+      if (actuelle != null) 'jeu': await jeu.messageCourant(actuelle.code),
+    });
   }
 
   Future<Object> _salleMembre(Request requete, String code) async {
@@ -646,6 +762,7 @@ class ApiLumiere {
     JetonAcces? deja,
   ) {
     var entre = false;
+    String? compte = deja?.userId;
     final attente = deja == null
         ? Timer(const Duration(seconds: 5), () {
             if (!entre) canal.sink.close();
@@ -662,8 +779,11 @@ class ApiLumiere {
           return;
         }
         salon.ajouter(code, jeton.userId, canal);
+        await jeu.revenir(code, jeton.userId);
         final etat = await _etat(salle);
         canal.sink.add(jsonEncode({'type': 'salle', 'salle': etat}));
+        final courant = await jeu.messageCourant(code);
+        if (courant != null) canal.sink.add(jsonEncode(courant));
       } on Object catch (erreur) {
         signalerErreur?.call(erreur);
         journal.ecrire('GET v1/parties/* 500');
@@ -675,12 +795,18 @@ class ApiLumiere {
     if (deja != null) unawaited(entrer(deja));
     canal.stream.listen(
       (brut) {
-        if (deja != null || entre) return;
+        if (entre) {
+          final id = compte;
+          if (id != null) unawaited(jeu.vu(code, id));
+          return;
+        }
+        if (deja != null) return;
         final jeton = _jetonMessage(brut);
         if (jeton == null) {
           canal.sink.close();
           return;
         }
+        compte = jeton.userId;
         unawaited(entrer(jeton));
       },
       onDone: () => salon.retirer(code, canal),
