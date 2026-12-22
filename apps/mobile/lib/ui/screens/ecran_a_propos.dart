@@ -55,7 +55,7 @@ class EcranAPropos extends ConsumerWidget {
     );
 
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(l10n.aProposTitre)),
+      appBar: barreTitre(context, l10n.aProposTitre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,

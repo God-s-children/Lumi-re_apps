@@ -9,6 +9,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
 import 'package:lumiere/livre/etat_livre.dart';
 import 'package:lumiere/ui/livre/vue_livre.dart';
+import 'package:lumiere/ui/question/reponse_ordre.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'question_support.dart';
@@ -20,8 +21,9 @@ void main() {
     final position = tester.getSemantics(
       find.bySemanticsLabel('Question 3 sur 7'),
     );
-    // Annoncée quand la question change.
-    expect(position.flagsCollection.isLiveRegion, isTrue);
+    // Sur Android, le curseur y est placé : l'annoncer en plus la ferait
+    // lire deux fois. Seul le Web l'annonce.
+    expect(position.flagsCollection.isLiveRegion, isFalse);
     expect(find.bySemanticsLabel(RegExp(r'\(Mot manquant\)')), findsOneWidget);
     expect(find.bySemanticsLabel(RegExp('____')), findsNothing);
     semantique.dispose();
@@ -62,6 +64,42 @@ void main() {
     await tester.pumpAndSettle();
     final place2 = find.bySemanticsLabel('Place 2 sur $n : ${items[0]}');
     expect(tester.getSemantics(place2).flagsCollection.isLiveRegion, isTrue);
+    semantique.dispose();
+  });
+
+  testWidgets('question d\'ordre suivante : rien n\'y est annoncé comme '
+      'déplacé', (tester) async {
+    final semantique = tester.ensureSemantics();
+    Future<void> montrer(List<String> items) => tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
+        ],
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: Scaffold(
+          body: ReponseOrdre(
+            items: items,
+            order: const [0, 1, 2],
+            onChanged: (_) {},
+          ),
+        ),
+      ),
+    );
+    bool annonce(String lu) => tester
+        .getSemantics(find.bySemanticsLabel(lu))
+        .flagsCollection
+        .isLiveRegion;
+
+    await montrer(['a', 'b', 'c']);
+    await tester.tap(find.bySemanticsLabel('Descendre : a'));
+    await tester.pumpAndSettle();
+    expect(annonce('Place 1 sur 3 : a'), isTrue);
+    // La même liste, redessinée : l'annonce reste.
+    await montrer(['a', 'b', 'c']);
+    expect(annonce('Place 1 sur 3 : a'), isTrue);
+    await montrer(['d', 'e', 'f']);
+    expect(annonce('Place 1 sur 3 : d'), isFalse);
     semantique.dispose();
   });
 

@@ -1,4 +1,5 @@
 import 'package:domain/domain.dart';
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/theme.dart';
@@ -62,11 +63,12 @@ class CarteRetour extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Annoncé dès qu'il apparaît.
+            // Annoncé dès qu'il apparaît sur le Web ; sur Android, le curseur y
+            // est placé (`VueQuestion._lireDepuis`), et il serait lu deux fois.
             Semantics(
               key: verdictKey,
               container: true,
-              liveRegion: true,
+              liveRegion: kIsWeb,
               header: true,
               label: statut,
               child: ExcludeSemantics(

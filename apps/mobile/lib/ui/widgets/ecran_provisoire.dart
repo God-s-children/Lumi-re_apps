@@ -31,7 +31,7 @@ class EcranProvisoire extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(titre)),
+      appBar: barreTitre(context, titre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,

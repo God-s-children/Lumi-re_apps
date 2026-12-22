@@ -23,6 +23,7 @@ import 'package:lumiere/ui/bilan/vue_bilan.dart';
 import 'package:lumiere/ui/catalogue/vue_catalogue.dart';
 import 'package:lumiere/ui/livre/vue_livre.dart';
 import 'package:lumiere/ui/question/vue_question.dart';
+import 'package:lumiere/ui/widgets/titre_barre.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -293,5 +294,71 @@ void main() {
         semantique.dispose();
       });
     }
+
+    /// Le titre de la barre du haut, sur [largeur] points, agrandi [echelle]
+    /// fois.
+    Future<RenderParagraph> titre(
+      WidgetTester tester,
+      String texte, {
+      double echelle = 2,
+      double largeur = 360,
+    }) async {
+      tester.view.physicalSize = Size(largeur, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: themeClair,
+          builder: (context, page) => MediaQuery(
+            data: MediaQuery.of(context)
+                .copyWith(textScaler: TextScaler.linear(echelle)),
+            child: page!,
+          ),
+          home: Builder(
+            builder: (context) => Scaffold(appBar: barreTitre(context, texte)),
+          ),
+        ),
+      );
+      expect(tester.takeException(), isNull);
+      final p = tester.renderObject<RenderParagraph>(find.text(texte));
+      expect(p.didExceedMaxLines, isFalse);
+      // Le titre tient dans la barre.
+      expect(
+        tester.getSize(find.byType(AppBar)).height,
+        greaterThanOrEqualTo(p.size.height),
+      );
+      return p;
+    }
+
+    for (final texte in [
+      'Marc',
+      'Paramètres',
+      'Marc, niveau 1',
+      'Un problème est survenu',
+    ]) {
+      testWidgets('le titre « $texte » s\'agrandit vraiment à 200 %', (
+        tester,
+      ) async {
+        final p = await titre(tester, texte);
+        expect(p.textScaler.scale(1), 2);
+      });
+    }
+
+    testWidgets('un titre trop long se resserre, sans mot coupé ni texte '
+        'perdu', (tester) async {
+      final p = await titre(tester, '1 Thessaloniciens, niveau 1');
+      expect(p.textScaler.scale(1), inExclusiveRange(1.3, 2));
+      expect(
+        p.getMinIntrinsicWidth(double.infinity),
+        lessThanOrEqualTo(p.size.width),
+      );
+    });
+
+    testWidgets('à la taille normale, la barre garde sa hauteur', (
+      tester,
+    ) async {
+      await titre(tester, 'Paramètres', echelle: 1);
+      expect(tester.getSize(find.byType(AppBar)).height, kToolbarHeight);
+    });
   });
 }

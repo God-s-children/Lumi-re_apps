@@ -59,7 +59,7 @@ class EcranErreur extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: TitreBarre(l10n.erreurTitre)),
+      appBar: barreTitre(context, l10n.erreurTitre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,

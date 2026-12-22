@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:domain/domain.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/semantics.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -211,12 +212,14 @@ class _VueQuestionState extends State<VueQuestion> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            // Annoncé à chaque nouvelle question : sinon, rien ne dirait au
-            // lecteur d'écran que l'écran a changé.
+            // Lu à chaque nouvelle question : sinon, rien ne dirait au
+            // lecteur d'écran que l'écran a changé. Sur Android, le curseur
+            // y est placé (`_lireDepuis`), ce qui suffit à le faire lire ;
+            // le Web ne connaît pas cet événement, il faut l'annoncer.
             Semantics(
               key: _position,
               container: true,
-              liveRegion: true,
+              liveRegion: kIsWeb,
               child: Text(
                 l10n.questionProgression(widget.position, widget.total),
                 semanticsLabel: l10n.questionProgressionLue(
