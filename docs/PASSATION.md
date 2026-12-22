@@ -18,6 +18,51 @@
 
 ---
 
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-084, banque d'encouragements
+
+**Fait (branche `cursor/lum-084-encouragements-4106`, depuis `main`)**
+- `data/encouragements/banque.yaml` : 15 messages pour une question juste, 15 pour une question fausse, 16 pour une série validée, 15 pour une série non validée ; 5 par palier de couverture (10, 25, 50, 75, 100) ; 5 pour le niveau ouvert, le niveau terminé, la révision terminée et le retour après une absence. Tous restent des brouillons inactifs.
+- Après la relecture de Djo145 : « ci-dessus » sous la correction, formes du livre avec leur article, palier écrit sans `{pourcentage}`, sans-faute séparé du presque sans faute, révision annoncée pour le lendemain.
+- `corpus_tools encouragements check --stats` affiche les volumes par événement.
+
+**À savoir** : une réponse est juste ou fausse (D24). Il n'y a pas de déclencheur pour une question partielle : ces réponses suivent `question_incorrect`. Aucun message n'est relu, donc l'application n'en affiche toujours aucun (PR-3).
+
+**Vérifié** : `corpus_tools encouragements check --stats` ; longueurs du guide éditorial, variables remplacées par leur valeur la plus longue.
+
+**Reste** : LUM-085, relecture par quelqu'un d'autre que l'auteur, puis activation.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-031c, taux d’acceptation sur Marc
+
+**Fait (branche `cursor/lum-031c-mesure-marc-4106`, depuis `main`)**
+- Le pré-annotateur, relancé sur Marc, propose 577 mentions. Comparées à `data/annotations/Mark/mentions.yaml` : 572 ont la même entité, 5 diffèrent. Taux d’acceptation sans correction : 572/577, soit 99 %.
+- Les 5 écarts sont les `Seigneur` déjà corrigés : le pré-annotateur propose `PERS:jesus`, la relecture a retenu `PERS:dieu` (Marc 1:3, 5:19, 11:9, 12:11, 13:20).
+- Le chiffre est dans `docs/annotation/mesures.md` et verrouillé par `preannotation_test.dart`.
+
+**À savoir** : la mesure suit la première relecture d’Elie224. `livre.yaml` a encore `relecture_mentions.seconde: null`. Si la seconde relecture change une entité, le test et le tableau sont à mettre à jour. Les temps passés par type d’annotation n’ont pas été chronométrés : LUM-037 reste incomplet sur ce point.
+
+**Vérifié** : les 273 tests de `packages/corpus_tools`, dont la comparaison des 577 mentions.
+
+**Reste** : seconde relecture des mentions de Marc (Djo145).
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : corpus de test du validateur (LUM-064)
+
+**Fait (branche `cursor/lum-064-validateur-4106`, depuis `main`)**
+- `packages/domain/test/fixtures/validateur_cas.yaml` : 301 cas (réponse attendue, saisie, sévérité, statut, catégorie). Les huit catégories du ticket y sont.
+- `packages/domain/test/validateur/corpus_cas_test.dart` : rapport par catégorie. 0 acceptation à tort en homonyme et en négation. 0 refus à tort sur 136 réponses justes.
+- Le corpus a montré un trou : le validateur acceptait « Saul » pour « Saül », parce que les deux mots ont la même forme sans accents. Une correspondance exacte sur un nom propre passe maintenant par le lexique. « Jerusalem » reste accepté pour « Jérusalem ».
+
+**À savoir** : aucune saisie réelle de J1 n’a été conservée. Le journal n’exporte pas les réponses tapées. Les cas viennent des règles de la table 4.4 et des exemples de LUM-062 et LUM-063. `packages/domain/tool/gen_validateur_cas.dart` régénère le fichier ; les statuts attendus y sont écrits d’après la table, pas d’après le validateur.
+
+**Vérifié** : `flutter analyze` ; `dart test -x compatibilite` dans `packages/domain` (429 réussis) ; `dart test -t compatibilite` sur la VM.
+
+**Reste** : recueillir de vraies saisies de J1 et les ajouter au corpus.
+
+---
+
 ## 22 décembre 2026 — Elie224 (Dev A) : LUM-029, échantillons du palier A
 
 **Fait (branche `cursor/lum-029-echantillon-4106`, depuis `main`)**
