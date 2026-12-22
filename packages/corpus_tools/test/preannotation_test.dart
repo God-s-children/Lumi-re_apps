@@ -380,6 +380,38 @@ void main() {
       );
     });
 
+    test('LUM-031c : propositions acceptées sans correction', () {
+      final relues = <String, YamlMap>{
+        for (final e in loadYaml(
+          File(p.join(dossier.path, 'mentions.yaml')).readAsStringSync(),
+        ) as YamlList)
+          if (e is YamlMap)
+            '${e['verset']}|${e['forme']}|${e['occurrence']}': e,
+      };
+      var acceptees = 0;
+      final ecarts = <String>[];
+      for (final prop in resultat.propositions) {
+        final cle = '${prop.verset}|${prop.forme}|${prop.occurrence}';
+        final relue = relues[cle];
+        expect(relue, isNotNull, reason: cle);
+        if (relue!['entite'] == prop.entite) {
+          acceptees++;
+        } else {
+          ecarts.add('$cle ${prop.entite} → ${relue['entite']}');
+        }
+      }
+      expect(resultat.propositions, hasLength(577));
+      expect(relues, hasLength(577));
+      expect(acceptees, 572);
+      expect(ecarts, [
+        'Mark.1.3|Seigneur|1 PERS:jesus → PERS:dieu',
+        'Mark.5.19|Seigneur|1 PERS:jesus → PERS:dieu',
+        'Mark.11.9|Seigneur|1 PERS:jesus → PERS:dieu',
+        'Mark.12.11|Seigneur|1 PERS:jesus → PERS:dieu',
+        'Mark.13.20|Seigneur|1 PERS:jesus → PERS:dieu',
+      ]);
+    });
+
     test('la sortie passe le contrôle des annotations (LUM-030)', () {
       final copie = Directory.systemTemp.createTempSync('marc');
       addTearDown(() => copie.deleteSync(recursive: true));
