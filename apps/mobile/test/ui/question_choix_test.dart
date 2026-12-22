@@ -1,6 +1,7 @@
 // LUM-097a : choix A, B, C, D, au toucher et au clavier.
 import 'package:domain/domain.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'question_support.dart';
 
@@ -12,7 +13,15 @@ void main() {
     expect(find.text('3/7'), findsOneWidget);
     expect(find.text('A.'), findsOneWidget);
     expect(find.text('D.'), findsOneWidget);
-    expect(find.textContaining('____', findRichText: true), findsOneWidget);
+    // À l'écran, un trou ; pour le lecteur d'écran, « Mot manquant ».
+    expect(
+      find.byWidgetPredicate(
+        (w) =>
+            w is RichText &&
+            w.text.toPlainText(includeSemanticsLabels: false).contains('____'),
+      ),
+      findsOneWidget,
+    );
     // La référence reste cachée tant qu'on n'a pas répondu.
     expect(referenceVisible(tester), isFalse);
   });

@@ -1,4 +1,8 @@
+import 'dart:async';
+
 import 'package:domain/domain.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/semantics.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/theme.dart';
@@ -75,6 +79,11 @@ class _VueQuestionState extends State<VueQuestion> {
   /// Repère le début du retour, pour l'amener à l'écran après la réponse.
   final GlobalKey _debutRetour = GlobalKey();
 
+  /// Où placer le curseur du lecteur d'écran : le verdict après la réponse,
+  /// la position dans la série à la question suivante.
+  final GlobalKey _verdict = GlobalKey();
+  final GlobalKey _position = GlobalKey();
+
   @override
   void initState() {
     super.initState();
@@ -92,25 +101,45 @@ class _VueQuestionState extends State<VueQuestion> {
       // n'a pas le droit de se redessiner à ce moment-là.
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted && _defilement.hasClients) _defilement.jumpTo(0);
+        _lireDepuis(_position);
       });
     } else if (old.result == null && widget.result != null) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _montrerRetour());
+      WidgetsBinding.instance.addPostFrameCallback(
+        (_) => unawaited(_montrerRetour()),
+      );
     }
   }
 
   /// Après la réponse, amène le retour et le bouton « Question suivante » à
   /// l'écran : sur une question longue, ils sont sous le bas de l'écran, et
   /// rien ne dirait qu'il faut faire défiler pour continuer.
-  void _montrerRetour() {
+  Future<void> _montrerRetour() async {
     final repere = _debutRetour.currentContext;
     if (!mounted || repere == null) return;
-    Scrollable.ensureVisible(
+    await Scrollable.ensureVisible(
       repere,
       duration: MediaQuery.disableAnimationsOf(context)
           ? Duration.zero
           : const Duration(milliseconds: 250),
       curve: Curves.easeOut,
     );
+    _lireDepuis(_verdict);
+  }
+
+  /// Place le curseur du lecteur d'écran (LUM-101) sur [repere]. Le bouton
+  /// touché vient de disparaître : sans cela, TalkBack repart du haut de
+  /// l'écran, à une dizaine de gestes du verdict.
+  void _lireDepuis(GlobalKey repere) {
+    if (!SemanticsBinding.instance.semanticsEnabled) return;
+    // À l'image suivante : l'écran transmis au lecteur d'écran est à jour.
+    WidgetsBinding.instance
+      ..addPostFrameCallback((_) {
+        if (!mounted) return;
+        repere.currentContext?.findRenderObject()?.sendSemanticsEvent(
+          const FocusSemanticEvent(),
+        );
+      })
+      ..scheduleFrame();
   }
 
   void _preparer() {
@@ -183,13 +212,34 @@ class _VueQuestionState extends State<VueQuestion> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              l10n.questionProgression(widget.position, widget.total),
-              style: theme.textTheme.labelLarge,
+            // Lu à chaque nouvelle question : sinon, rien ne dirait au
+            // lecteur d'écran que l'écran a changé. Sur Android, le curseur
+            // y est placé (`_lireDepuis`), ce qui suffit à le faire lire ;
+            // le Web ne connaît pas cet événement, il faut l'annoncer.
+            Semantics(
+              key: _position,
+              container: true,
+              liveRegion: kIsWeb,
+              child: Text(
+                l10n.questionProgression(widget.position, widget.total),
+                semanticsLabel: l10n.questionProgressionLue(
+                  widget.position,
+                  widget.total,
+                ),
+                style: theme.textTheme.labelLarge,
+              ),
             ),
-            LinearProgressIndicator(value: widget.position / widget.total),
+            ExcludeSemantics(
+              child: LinearProgressIndicator(
+                value: widget.position / widget.total,
+              ),
+            ),
             const SizedBox(height: 16),
-            Text(q.prompt, style: theme.textTheme.titleMedium),
+            Semantics(
+              container: true,
+              header: true,
+              child: Text(q.prompt, style: theme.textTheme.titleMedium),
+            ),
             const SizedBox(height: 12),
             ..._passage(),
             const SizedBox(height: 16),
@@ -237,6 +287,7 @@ class _VueQuestionState extends State<VueQuestion> {
   }
 
   Widget _versetAvecTrous() {
+    final l10n = AppLocalizations.of(context);
     final q = widget.question;
     final plusieurs = q.blankCount > 1;
     final trou = TextStyle(
@@ -252,6 +303,10 @@ class _VueQuestionState extends State<VueQuestion> {
               TextSegment(:final text) => TextSpan(text: text),
               BlankSegment(:final blankIndex) => TextSpan(
                 text: plusieurs ? ' ____ (${blankIndex + 1}) ' : ' ____ ',
+                // Le tiret bas ne se lit pas : on dit qu'il manque un mot.
+                semanticsLabel: plusieurs
+                    ? ' (${l10n.questionTrou(blankIndex + 1)}) '
+                    : ' (${l10n.questionTrouUnique}) ',
                 style: trou,
               ),
             },
@@ -282,6 +337,10 @@ class _VueQuestionState extends State<VueQuestion> {
         },
       ),
       OrderingAnswerKey(:final items) => ReponseOrdre(
+        // À chaque question son état : l'élément déplacé dans l'une ne doit
+        // pas s'annoncer dans la suivante, même si les éléments sont les
+        // mêmes.
+        key: ValueKey(widget.question.fingerprint),
         items: items,
         order: _ordre,
         onChanged: _repondu ? null : (o) => setState(() => _ordre = o),
@@ -305,6 +364,7 @@ class _VueQuestionState extends State<VueQuestion> {
     final l10n = AppLocalizations.of(context);
     return [
       CarteRetour(
+        verdictKey: _verdict,
         result: r,
         verses: widget.verses,
         reference: _reference,
