@@ -423,6 +423,10 @@ class _VueQuestionState extends State<VueQuestion> {
       ),
       const SizedBox(height: 12),
       FilledButton(
+        // Un bouton neuf à chaque question. Sans clé, Flutter reprend celui
+        // de « Valider », qui ne prend le focus tout seul qu'une fois : dès
+        // la deuxième question, Entrée ne continuait plus.
+        key: ValueKey('suite-${widget.question.fingerprint}'),
         onPressed: widget.onNext,
         autofocus: true,
         style: const ButtonStyle(

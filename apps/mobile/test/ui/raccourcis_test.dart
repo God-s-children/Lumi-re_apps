@@ -3,6 +3,7 @@
 import 'package:domain/domain.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/ui/bilan/vue_bilan.dart';
 import 'package:lumiere/ui/question/vue_question.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -126,16 +127,37 @@ void main() {
   });
 
   group('dans une série', () {
-    testWidgets('au clavier seul : répondre, puis question suivante', (
+    testWidgets('au clavier seul, de la première question au bilan', (
       tester,
     ) async {
       await ouvrir(tester, '/livre/Mark/revision', manques: 5);
-      expect(find.text('1/5'), findsOneWidget);
-      await touche(tester, LogicalKeyboardKey.digit1);
-      await touche(tester, LogicalKeyboardKey.enter);
-      expect(find.text('Question suivante'), findsOneWidget);
-      await touche(tester, LogicalKeyboardKey.enter);
-      expect(find.text('2/5'), findsOneWidget);
+      for (var n = 1; n <= 5; n++) {
+        expect(find.text('$n/5'), findsOneWidget);
+        final vue = tester.widget<VueQuestion>(find.byType(VueQuestion));
+        switch (vue.question.answerKey) {
+          case ChoiceAnswerKey():
+            await touche(tester, LogicalKeyboardKey.digit1);
+            await touche(tester, LogicalKeyboardKey.enter);
+          case TrueFalseAnswerKey():
+            await touche(tester, LogicalKeyboardKey.digit1);
+          case TypingAnswerKey():
+            // Le champ a déjà le focus.
+            tester.testTextInput.enterText('mot');
+            await tester.testTextInput.receiveAction(TextInputAction.done);
+            await tester.pumpAndSettle();
+          case OrderingAnswerKey():
+            await tester.tap(find.byIcon(Icons.arrow_downward).first);
+            await tester.pumpAndSettle();
+            await touche(tester, LogicalKeyboardKey.enter);
+        }
+        expect(
+          find.text(n == 5 ? 'Voir le bilan' : 'Question suivante'),
+          findsOneWidget,
+          reason: 'question $n : ${vue.question.patternId}',
+        );
+        await touche(tester, LogicalKeyboardKey.enter);
+      }
+      expect(find.byType(VueBilan), findsOneWidget);
     });
 
     testWidgets('deux appuis sur « Question suivante » : on n\'avance que '

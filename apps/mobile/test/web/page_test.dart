@@ -33,7 +33,8 @@ void main() {
     expect(manifeste['name'], 'Lumière');
     expect(manifeste['short_name'], 'Lumière');
     expect(manifeste['description'], isNot(contains('Flutter')));
-    for (final icone in (manifeste['icons'] as List).cast<Map>()) {
+    for (final icone
+        in (manifeste['icons'] as List).cast<Map<String, dynamic>>()) {
       final (l, h) = taillePng('web/${icone['src']}');
       expect('${l}x$h', icone['sizes'], reason: '${icone['src']}');
     }
