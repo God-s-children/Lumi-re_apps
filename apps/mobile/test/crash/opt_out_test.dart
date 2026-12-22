@@ -126,6 +126,18 @@ void main() {
     expect(envoi.enveloppes, hasLength(RapportsPlantage.maximumParOuverture));
   });
 
+  test('la limite vaut aussi pour ce que Sentry capte lui-même', () async {
+    final envoi = FauxEnvoi();
+    final conteneur = conteneurAvec(envoi, await preferences({}));
+    await conteneur
+        .read(rapportsPlantageProvider)
+        .envoyer(StateError('première'), StackTrace.current);
+    for (var i = 0; i < 30; i++) {
+      await Sentry.captureException(StateError('$i'));
+    }
+    expect(envoi.enveloppes, hasLength(RapportsPlantage.maximumParOuverture));
+  });
+
   test('les erreurs non rattrapées partent, les silencieuses non', () async {
     final avant = FlutterError.onError;
     final relaisAvant = PlatformDispatcher.instance.onError;

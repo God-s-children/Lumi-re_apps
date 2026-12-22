@@ -7,8 +7,9 @@ L'application envoie à Sentry les erreurs que personne n'a rattrapées. Sans ad
 1. Créer un compte sur sentry.io, offre gratuite « Developer », avec une adresse que les deux développeurs lisent. Choisir la région de données **Union européenne** : ce choix ne se change plus ensuite.
 2. Créer un projet « lumiere-flutter ».
 3. Dans les réglages de sécurité et de confidentialité du projet, activer **Prevent Storing of IP Addresses**. L'application n'envoie pas l'adresse IP, mais Sentry la voit à la connexion, comme tout serveur : ce réglage l'empêche de la garder.
-4. Copier l'adresse du projet (« DSN ») dans les secrets du dépôt GitHub, sous le nom `SENTRY_DSN`. Elle ne s'écrit jamais dans le code.
-5. Créer une règle d'alerte : un courriel pour toute nouvelle erreur des environnements `beta` et `prod`.
+4. Vérifier que la politique de confidentialité publiée (LUM-114) dit ce qui part, où, et comment l'éteindre : l'envoi est activé par défaut. **Ne pas passer à l'étape suivante avant.**
+5. Copier l'adresse du projet (« DSN ») dans les secrets du dépôt GitHub, sous le nom `SENTRY_DSN`. Elle ne s'écrit jamais dans le code.
+6. Créer une règle d'alerte : un courriel pour toute nouvelle erreur des environnements `beta` et `prod`.
 
 ## Environnements
 

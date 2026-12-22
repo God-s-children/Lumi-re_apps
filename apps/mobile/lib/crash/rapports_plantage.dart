@@ -91,8 +91,13 @@ class RapportsPlantage {
       ..maxBreadcrumbs = 0
       ..enablePrintBreadcrumbs = false
       // Dernier passage avant l'envoi : le choix est relu ici, pour qu'il
-      // vaille aussi pour un rapport déjà en préparation.
-      ..beforeSend = (rapport, _) => permis() ? filtrerRapport(rapport) : null;
+      // vaille aussi pour un rapport déjà en préparation. On compte ici, et
+      // non dans [envoyer], car Sentry écoute aussi les erreurs de l'isolat.
+      ..beforeSend = (rapport, _) {
+        if (!permis() || _envoyes >= maximumParOuverture) return null;
+        _envoyes++;
+        return filtrerRapport(rapport);
+      };
     if (transport case final t?) o.transport = t;
   });
 
@@ -103,7 +108,6 @@ class RapportsPlantage {
     if (demarrage == null) return;
     try {
       if (!permis() || _envoyes >= maximumParOuverture) return;
-      _envoyes++;
       await demarrage;
       await Sentry.captureException(
         ThrowableMechanism(Mechanism(type: 'lumiere', handled: false), erreur),
