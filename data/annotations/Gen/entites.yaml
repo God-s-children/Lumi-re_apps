@@ -1,0 +1,2838 @@
+# Entités de la Genèse (LUM-038).
+#
+# Abram et Abraham, Saraï et Sara, Jacob et Israël désignent la même
+# personne. Les homonymes (Hénoc, Lémec, Nachor, et ceux que le texte
+# distingue : Éphraïm n’est pas un lieu dans la Genèse, Sichem, Canaan,
+# Mamré, Ada, Béla, etc.) sont départagés par
+# data/regles/regles_preannotation.yaml.
+# La Segond écrit Lémec, là où le ticket parle des deux Lamech.
+# Joseph et Lévi ne reprennent pas les identifiants de Marc : ce ne sont
+# pas Joseph d’Arimathée ni Lévi, fils d’Alphée.
+# Saul (fils de Siméon) et Saül (roi d’Édom) restent deux entités.
+
+- id: PERS:dieu
+  type: personne
+  nom_affiche: "Dieu"
+  formes: ["Dieu", "Éternel", "Seigneur", "Tout-Puissant", "Très-Haut"]
+  homonymes: []
+  description: "Dieu, appelé aussi l’Éternel dans la Genèse."
+- id: AUTRE:fils
+  type: autre
+  nom_affiche: "Fils"
+  formes: ["Fils"]
+  homonymes: []
+  description: "En-tête des listes « Fils de… » (Genèse 35 et 46), pas un titre de Jésus."
+- id: PERS:henoc-cain
+  type: personne
+  nom_affiche: "Hénoc, fils de Caïn"
+  formes: ["Hénoc"]
+  homonymes: [PERS:henoc-jered, PERS:henoc-madian, PERS:henoc-ruben]
+  description: "Fils de Caïn ; la ville bâtie par Caïn porte son nom (Genèse 4)."
+- id: PERS:henoc-jered
+  type: personne
+  nom_affiche: "Hénoc, fils de Jéred"
+  formes: ["Hénoc"]
+  homonymes: [PERS:henoc-cain, PERS:henoc-madian, PERS:henoc-ruben]
+  description: "Fils de Jéred, père de Metuschélah ; il marcha avec Dieu (Genèse 5)."
+- id: PERS:henoc-madian
+  type: personne
+  nom_affiche: "Hénoc, fils de Madian"
+  formes: ["Hénoc"]
+  homonymes: [PERS:henoc-cain, PERS:henoc-jered, PERS:henoc-ruben]
+  description: "Fils de Madian, parmi les fils de Ketura (Genèse 25:4)."
+- id: PERS:henoc-ruben
+  type: personne
+  nom_affiche: "Hénoc, fils de Ruben"
+  formes: ["Hénoc"]
+  homonymes: [PERS:henoc-cain, PERS:henoc-jered, PERS:henoc-madian]
+  description: "Fils de Ruben (Genèse 46:9)."
+- id: PERS:lemec-cain
+  type: personne
+  nom_affiche: "Lémec, descendant de Caïn"
+  formes: ["Lémec"]
+  homonymes: [PERS:lemec-seth]
+  description: "Descendant de Caïn, mari d’Ada et de Tsilla (Genèse 4). La Segond écrit Lémec, non Lamech."
+- id: PERS:lemec-seth
+  type: personne
+  nom_affiche: "Lémec, père de Noé"
+  formes: ["Lémec"]
+  homonymes: [PERS:lemec-cain]
+  description: "Fils de Metuschélah, père de Noé (Genèse 5). La Segond écrit Lémec, non Lamech."
+- id: PERS:nachor-fils-de-serug
+  type: personne
+  nom_affiche: "Nachor, fils de Serug"
+  formes: ["Nachor"]
+  homonymes: [PERS:nachor-frere-d-abram]
+  description: "Fils de Serug, père de Térach (Genèse 11:22-25)."
+- id: PERS:nachor-frere-d-abram
+  type: personne
+  nom_affiche: "Nachor, frère d’Abram"
+  formes: ["Nachor"]
+  homonymes: [PERS:nachor-fils-de-serug]
+  description: "Fils de Térach, frère d’Abram, mari de Milca."
+- id: PERS:abel
+  type: personne
+  nom_affiche: "Abel"
+  formes: ["Abel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:abel-mitsraim
+  type: lieu
+  nom_affiche: "Abel-Mitsraïm"
+  formes: ["Abel-Mitsraïm"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:abida
+  type: personne
+  nom_affiche: "Abida"
+  formes: ["Abida"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:abimael
+  type: personne
+  nom_affiche: "Abimaël"
+  formes: ["Abimaël"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:abimelec
+  type: personne
+  nom_affiche: "Abimélec"
+  formes: ["Abimélec"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:abraham
+  type: personne
+  nom_affiche: "Abraham"
+  formes: ["Abraham", "Abram"]
+  homonymes: []
+  description: "Le patriarche, d’abord appelé Abram."
+- id: PERS:acbor
+  type: personne
+  nom_affiche: "Acbor"
+  formes: ["Acbor"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:accad
+  type: lieu
+  nom_affiche: "Accad"
+  formes: ["Accad"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:ada-femme-de-lemec
+  type: personne
+  nom_affiche: "Ada, femme de Lémec"
+  formes: ["Ada"]
+  homonymes: [PERS:ada-femme-d-esau]
+  description: "Femme de Lémec, mère de Jabal (Genèse 4)."
+- id: PERS:ada-femme-d-esau
+  type: personne
+  nom_affiche: "Ada, femme d’Ésaü"
+  formes: ["Ada"]
+  homonymes: [PERS:ada-femme-de-lemec]
+  description: "Femme d’Ésaü, mère d’Éliphaz (Genèse 36). Le texte la dit fille d’Élon."
+- id: PERS:adam
+  type: personne
+  nom_affiche: "Adam"
+  formes: ["Adam"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:adbeel
+  type: personne
+  nom_affiche: "Adbeel"
+  formes: ["Adbeel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:adma
+  type: lieu
+  nom_affiche: "Adma"
+  formes: ["Adma"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:adullam
+  type: lieu
+  nom_affiche: "Adullam"
+  formes: ["Adullam"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:adullamite
+  type: peuple
+  nom_affiche: "Adullamite"
+  formes: ["Adullamite"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:agar
+  type: personne
+  nom_affiche: "Agar"
+  formes: ["Agar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:ahuzath
+  type: personne
+  nom_affiche: "Ahuzath"
+  formes: ["Ahuzath"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ai
+  type: lieu
+  nom_affiche: "Aï"
+  formes: ["Aï"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:ajja
+  type: personne
+  nom_affiche: "Ajja"
+  formes: ["Ajja"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:akan
+  type: personne
+  nom_affiche: "Akan"
+  formes: ["Akan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:almodad
+  type: personne
+  nom_affiche: "Almodad"
+  formes: ["Almodad"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:alva
+  type: personne
+  nom_affiche: "Alva"
+  formes: ["Alva"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:alvan
+  type: personne
+  nom_affiche: "Alvan"
+  formes: ["Alvan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:amalek
+  type: peuple
+  nom_affiche: "Amalek"
+  formes: ["Amalek"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:amalecites
+  type: peuple
+  nom_affiche: "Amalécites"
+  formes: ["Amalécites", "Amalécite"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:ammonites
+  type: peuple
+  nom_affiche: "Ammonites"
+  formes: ["Ammonites", "Ammonite"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:amoreens
+  type: peuple
+  nom_affiche: "Amoréens"
+  formes: ["Amoréens", "Amoréen"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:amraphel
+  type: personne
+  nom_affiche: "Amraphel"
+  formes: ["Amraphel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:ana-fils-de-seir
+  type: personne
+  nom_affiche: "Ana, fils de Séir"
+  formes: ["Ana"]
+  homonymes: [PERS:ana-fils-de-tsibeon]
+  description: "Fils de Séir, parmi les Horiens (Genèse 36:20, 36:29)."
+- id: PERS:ana-fils-de-tsibeon
+  type: personne
+  nom_affiche: "Ana, fils de Tsibeon"
+  formes: ["Ana"]
+  homonymes: [PERS:ana-fils-de-seir]
+  description: "Fils de Tsibeon, père d’Oholibama (Genèse 36:2, 36:24-25)."
+- id: PEUPLE:anamim
+  type: peuple
+  nom_affiche: "Anamim"
+  formes: ["Anamim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:aner
+  type: personne
+  nom_affiche: "Aner"
+  formes: ["Aner"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:aram-fils-de-sem
+  type: personne
+  nom_affiche: "Aram, fils de Sem"
+  formes: ["Aram"]
+  homonymes: [PERS:aram-fils-de-kemuel]
+  description: "Fils de Sem (Genèse 10:22-23)."
+- id: PERS:aram-fils-de-kemuel
+  type: personne
+  nom_affiche: "Aram, fils de Kemuel"
+  formes: ["Aram"]
+  homonymes: [PERS:aram-fils-de-sem]
+  description: "Fils de Kemuel, dans la descendance de Nachor (Genèse 22:21)."
+- id: PEUPLE:arameen
+  type: peuple
+  nom_affiche: "Araméen"
+  formes: ["Araméen"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:aran
+  type: personne
+  nom_affiche: "Aran"
+  formes: ["Aran"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ararat
+  type: lieu
+  nom_affiche: "Ararat"
+  formes: ["Ararat"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:ard
+  type: personne
+  nom_affiche: "Ard"
+  formes: ["Ard"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:areeli
+  type: personne
+  nom_affiche: "Areéli"
+  formes: ["Areéli"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:arjoc
+  type: personne
+  nom_affiche: "Arjoc"
+  formes: ["Arjoc"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:arodi
+  type: personne
+  nom_affiche: "Arodi"
+  formes: ["Arodi"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:arpacschad
+  type: personne
+  nom_affiche: "Arpacschad"
+  formes: ["Arpacschad"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:arvadiens
+  type: peuple
+  nom_affiche: "Arvadiens"
+  formes: ["Arvadiens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:aschbel
+  type: personne
+  nom_affiche: "Aschbel"
+  formes: ["Aschbel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:aschkenaz
+  type: personne
+  nom_affiche: "Aschkenaz"
+  formes: ["Aschkenaz"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:aschteroth-karnaim
+  type: lieu
+  nom_affiche: "Aschteroth-Karnaïm"
+  formes: ["Aschteroth-Karnaïm"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:aschurim
+  type: peuple
+  nom_affiche: "Aschurim"
+  formes: ["Aschurim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:aser
+  type: personne
+  nom_affiche: "Aser"
+  formes: ["Aser"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:asnath
+  type: personne
+  nom_affiche: "Asnath"
+  formes: ["Asnath"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:assur
+  type: personne
+  nom_affiche: "Assur"
+  formes: ["Assur"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:assyrie
+  type: lieu
+  nom_affiche: "Assyrie"
+  formes: ["Assyrie"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:athad
+  type: lieu
+  nom_affiche: "Athad"
+  formes: ["Athad"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: AUTRE:atta-el-roi
+  type: autre
+  nom_affiche: "Atta-El-roï"
+  formes: ["Atta-El-roï"]
+  homonymes: []
+  description: "Nom nommé dans la Genèse."
+- id: LIEU:avith
+  type: lieu
+  nom_affiche: "Avith"
+  formes: ["Avith"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:baal-hanan
+  type: personne
+  nom_affiche: "Baal-Hanan"
+  formes: ["Baal-Hanan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:babel
+  type: lieu
+  nom_affiche: "Babel"
+  formes: ["Babel"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:bared
+  type: lieu
+  nom_affiche: "Bared"
+  formes: ["Bared"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:basmath-fille-d-elon
+  type: personne
+  nom_affiche: "Basmath, fille d’Élon"
+  formes: ["Basmath"]
+  homonymes: [PERS:basmath-fille-d-ismael]
+  description: "Femme d’Ésaü, fille d’Élon le Héthien (Genèse 26:34)."
+- id: PERS:basmath-fille-d-ismael
+  type: personne
+  nom_affiche: "Basmath, fille d’Ismaël"
+  formes: ["Basmath"]
+  homonymes: [PERS:basmath-fille-d-elon]
+  description: "Femme d’Ésaü, fille d’Ismaël, mère de Réuel (Genèse 36)."
+- id: PERS:bedad
+  type: personne
+  nom_affiche: "Bedad"
+  formes: ["Bedad"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:beer-scheba
+  type: lieu
+  nom_affiche: "Beer-Schéba"
+  formes: ["Beer-Schéba"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:ben-ammi
+  type: personne
+  nom_affiche: "Ben-Ammi"
+  formes: ["Ben-Ammi"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:ben-oni
+  type: personne
+  nom_affiche: "Ben-Oni"
+  formes: ["Ben-Oni"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:benjamin
+  type: personne
+  nom_affiche: "Benjamin"
+  formes: ["Benjamin"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:beria
+  type: personne
+  nom_affiche: "Beria"
+  formes: ["Beria"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:bethlehem
+  type: lieu
+  nom_affiche: "Bethléhem"
+  formes: ["Bethléhem"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:bethuel
+  type: personne
+  nom_affiche: "Bethuel"
+  formes: ["Bethuel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:beeri
+  type: personne
+  nom_affiche: "Beéri"
+  formes: ["Beéri"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:bilha
+  type: personne
+  nom_affiche: "Bilha"
+  formes: ["Bilha"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:bilhan
+  type: personne
+  nom_affiche: "Bilhan"
+  formes: ["Bilhan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:birscha
+  type: personne
+  nom_affiche: "Birscha"
+  formes: ["Birscha"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:botsra
+  type: lieu
+  nom_affiche: "Botsra"
+  formes: ["Botsra"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:buz
+  type: personne
+  nom_affiche: "Buz"
+  formes: ["Buz"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:beker
+  type: personne
+  nom_affiche: "Béker"
+  formes: ["Béker"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:bela
+  type: lieu
+  nom_affiche: "Béla"
+  formes: ["Béla"]
+  homonymes: [PERS:bela-fils-de-beor, PERS:bela-fils-de-benjamin]
+  description: "Ville aussi appelée Tsoar (Genèse 14:2, 14:8)."
+- id: PERS:bela-fils-de-beor
+  type: personne
+  nom_affiche: "Béla, fils de Béor"
+  formes: ["Béla"]
+  homonymes: [LIEU:bela, PERS:bela-fils-de-benjamin]
+  description: "Roi d’Édom (Genèse 36:32-33)."
+- id: PERS:bela-fils-de-benjamin
+  type: personne
+  nom_affiche: "Béla, fils de Benjamin"
+  formes: ["Béla"]
+  homonymes: [LIEU:bela, PERS:bela-fils-de-beor]
+  description: "Fils de Benjamin (Genèse 46:21)."
+- id: PERS:bera
+  type: personne
+  nom_affiche: "Béra"
+  formes: ["Béra"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:bethel
+  type: lieu
+  nom_affiche: "Béthel"
+  formes: ["Béthel"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:calach
+  type: lieu
+  nom_affiche: "Calach"
+  formes: ["Calach"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:calne
+  type: lieu
+  nom_affiche: "Calné"
+  formes: ["Calné"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:canaan
+  type: lieu
+  nom_affiche: "Canaan"
+  formes: ["Canaan"]
+  homonymes: [PERS:canaan]
+  description: "Pays de Canaan."
+- id: PERS:canaan
+  type: personne
+  nom_affiche: "Canaan, fils de Cham"
+  formes: ["Canaan"]
+  homonymes: [LIEU:canaan]
+  description: "Fils de Cham (Genèse 9:18-27, 10:6, 10:15)."
+- id: PEUPLE:cananeenne
+  type: peuple
+  nom_affiche: "Cananéenne"
+  formes: ["Cananéenne"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:cananeens
+  type: peuple
+  nom_affiche: "Cananéens"
+  formes: ["Cananéens", "Cananéen"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:caphtorim
+  type: peuple
+  nom_affiche: "Caphtorim"
+  formes: ["Caphtorim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:carmi
+  type: personne
+  nom_affiche: "Carmi"
+  formes: ["Carmi"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:casluhim
+  type: peuple
+  nom_affiche: "Casluhim"
+  formes: ["Casluhim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:cain
+  type: personne
+  nom_affiche: "Caïn"
+  formes: ["Caïn"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:chaldee
+  type: lieu
+  nom_affiche: "Chaldée"
+  formes: ["Chaldée"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:cham
+  type: personne
+  nom_affiche: "Cham"
+  formes: ["Cham"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:charan
+  type: lieu
+  nom_affiche: "Charan"
+  formes: ["Charan"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:choba
+  type: lieu
+  nom_affiche: "Choba"
+  formes: ["Choba"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:cusch
+  type: personne
+  nom_affiche: "Cusch"
+  formes: ["Cusch"]
+  homonymes: [LIEU:cusch]
+  description: "Fils de Cham (Genèse 10:6-8)."
+- id: LIEU:cusch
+  type: lieu
+  nom_affiche: "Cusch"
+  formes: ["Cusch"]
+  homonymes: [PERS:cusch]
+  description: "Pays entouré par le Guihon (Genèse 2:13)."
+- id: LIEU:czib
+  type: lieu
+  nom_affiche: "Czib"
+  formes: ["Czib"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:damas
+  type: lieu
+  nom_affiche: "Damas"
+  formes: ["Damas"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:dan
+  type: personne
+  nom_affiche: "Dan"
+  formes: ["Dan"]
+  homonymes: [LIEU:dan]
+  description: "Fils de Jacob et de Bilha."
+- id: LIEU:dan
+  type: lieu
+  nom_affiche: "Dan"
+  formes: ["Dan"]
+  homonymes: [PERS:dan]
+  description: "Ville jusqu’où Abram poursuit les rois (Genèse 14:14)."
+- id: PERS:dedan-fils-de-raema
+  type: personne
+  nom_affiche: "Dedan, fils de Raema"
+  formes: ["Dedan"]
+  homonymes: [PERS:dedan-fils-de-jokschan]
+  description: "Fils de Raema (Genèse 10:7)."
+- id: PERS:dedan-fils-de-jokschan
+  type: personne
+  nom_affiche: "Dedan, fils de Jokschan"
+  formes: ["Dedan"]
+  homonymes: [PERS:dedan-fils-de-raema]
+  description: "Fils de Jokschan (Genèse 25:3)."
+- id: PERS:dikla
+  type: personne
+  nom_affiche: "Dikla"
+  formes: ["Dikla"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:dina
+  type: personne
+  nom_affiche: "Dina"
+  formes: ["Dina"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:dinhaba
+  type: lieu
+  nom_affiche: "Dinhaba"
+  formes: ["Dinhaba"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:dischan
+  type: personne
+  nom_affiche: "Dischan"
+  formes: ["Dischan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:dischon
+  type: personne
+  nom_affiche: "Dischon"
+  formes: ["Dischon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:dodanim
+  type: peuple
+  nom_affiche: "Dodanim"
+  formes: ["Dodanim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:dothan
+  type: lieu
+  nom_affiche: "Dothan"
+  formes: ["Dothan"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:duma
+  type: personne
+  nom_affiche: "Duma"
+  formes: ["Duma"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:debora
+  type: personne
+  nom_affiche: "Débora"
+  formes: ["Débora"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:el-bethel
+  type: lieu
+  nom_affiche: "El-Béthel"
+  formes: ["El-Béthel"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:el-elohe-israel
+  type: lieu
+  nom_affiche: "El-Élohé-Israël"
+  formes: ["El-Élohé-Israël"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:eldaa
+  type: personne
+  nom_affiche: "Eldaa"
+  formes: ["Eldaa"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ellasar
+  type: lieu
+  nom_affiche: "Ellasar"
+  formes: ["Ellasar"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:en-mischpath
+  type: lieu
+  nom_affiche: "En-Mischpath"
+  formes: ["En-Mischpath"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:er
+  type: personne
+  nom_affiche: "Er"
+  formes: ["Er"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:eschban
+  type: personne
+  nom_affiche: "Eschban"
+  formes: ["Eschban"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:eschcol
+  type: personne
+  nom_affiche: "Eschcol"
+  formes: ["Eschcol"]
+  homonymes: []
+  description: "Allié d’Abram, frère de Mamré et d’Aner (Genèse 14:13, 14:24)."
+- id: PERS:etsbon
+  type: personne
+  nom_affiche: "Etsbon"
+  formes: ["Etsbon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:euphrate
+  type: lieu
+  nom_affiche: "Euphrate"
+  formes: ["Euphrate"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:gad
+  type: personne
+  nom_affiche: "Gad"
+  formes: ["Gad"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:gaetham
+  type: personne
+  nom_affiche: "Gaetham"
+  formes: ["Gaetham"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:gaham
+  type: personne
+  nom_affiche: "Gaham"
+  formes: ["Gaham"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:galaad
+  type: lieu
+  nom_affiche: "Galaad"
+  formes: ["Galaad"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:galed
+  type: lieu
+  nom_affiche: "Galed"
+  formes: ["Galed"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:gaza
+  type: lieu
+  nom_affiche: "Gaza"
+  formes: ["Gaza"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:gojim
+  type: lieu
+  nom_affiche: "Gojim"
+  formes: ["Gojim"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:gomer
+  type: personne
+  nom_affiche: "Gomer"
+  formes: ["Gomer"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:gomorrhe
+  type: lieu
+  nom_affiche: "Gomorrhe"
+  formes: ["Gomorrhe"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:gosen
+  type: lieu
+  nom_affiche: "Gosen"
+  formes: ["Gosen"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:guerschon
+  type: personne
+  nom_affiche: "Guerschon"
+  formes: ["Guerschon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:guihon
+  type: lieu
+  nom_affiche: "Guihon"
+  formes: ["Guihon"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:guirgasiens
+  type: peuple
+  nom_affiche: "Guirgasiens"
+  formes: ["Guirgasiens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:guni
+  type: personne
+  nom_affiche: "Guni"
+  formes: ["Guni"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:guera
+  type: personne
+  nom_affiche: "Guéra"
+  formes: ["Guéra"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:guerar
+  type: lieu
+  nom_affiche: "Guérar"
+  formes: ["Guérar"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:gueter
+  type: personne
+  nom_affiche: "Guéter"
+  formes: ["Guéter"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:hadad-fils-d-ismael
+  type: personne
+  nom_affiche: "Hadad, fils d’Ismaël"
+  formes: ["Hadad"]
+  homonymes: [PERS:hadad-roi-d-edom]
+  description: "Fils d’Ismaël (Genèse 25:15)."
+- id: PERS:hadad-roi-d-edom
+  type: personne
+  nom_affiche: "Hadad, roi d’Édom"
+  formes: ["Hadad"]
+  homonymes: [PERS:hadad-fils-d-ismael]
+  description: "Fils de Bedad, roi d’Édom (Genèse 36:35-36)."
+- id: PERS:hadar
+  type: personne
+  nom_affiche: "Hadar"
+  formes: ["Hadar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:hadoram
+  type: personne
+  nom_affiche: "Hadoram"
+  formes: ["Hadoram"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:haggi
+  type: personne
+  nom_affiche: "Haggi"
+  formes: ["Haggi"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ham
+  type: lieu
+  nom_affiche: "Ham"
+  formes: ["Ham"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:hamathiens
+  type: peuple
+  nom_affiche: "Hamathiens"
+  formes: ["Hamathiens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:hamor
+  type: personne
+  nom_affiche: "Hamor"
+  formes: ["Hamor"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:hamul
+  type: personne
+  nom_affiche: "Hamul"
+  formes: ["Hamul"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:haran
+  type: personne
+  nom_affiche: "Haran"
+  formes: ["Haran"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:hatsarmaveth
+  type: personne
+  nom_affiche: "Hatsarmaveth"
+  formes: ["Hatsarmaveth"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:hatsatson-thamar
+  type: lieu
+  nom_affiche: "Hatsatson-Thamar"
+  formes: ["Hatsatson-Thamar"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:havila
+  type: lieu
+  nom_affiche: "Havila"
+  formes: ["Havila"]
+  homonymes: [PERS:havila-fils-de-cusch, PERS:havila-fils-de-jokthan]
+  description: "Pays de Havila (Genèse 2:11, 25:18)."
+- id: PERS:havila-fils-de-cusch
+  type: personne
+  nom_affiche: "Havila, fils de Cusch"
+  formes: ["Havila"]
+  homonymes: [LIEU:havila, PERS:havila-fils-de-jokthan]
+  description: "Fils de Cusch (Genèse 10:7)."
+- id: PERS:havila-fils-de-jokthan
+  type: personne
+  nom_affiche: "Havila, fils de Jokthan"
+  formes: ["Havila"]
+  homonymes: [LIEU:havila, PERS:havila-fils-de-cusch]
+  description: "Fils de Jokthan (Genèse 10:29)."
+- id: PERS:hazo
+  type: personne
+  nom_affiche: "Hazo"
+  formes: ["Hazo"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:hemdan
+  type: personne
+  nom_affiche: "Hemdan"
+  formes: ["Hemdan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:heth
+  type: personne
+  nom_affiche: "Heth"
+  formes: ["Heth"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:hetsron-fils-de-ruben
+  type: personne
+  nom_affiche: "Hetsron, fils de Ruben"
+  formes: ["Hetsron"]
+  homonymes: [PERS:hetsron-fils-de-perets]
+  description: "Fils de Ruben (Genèse 46:9)."
+- id: PERS:hetsron-fils-de-perets
+  type: personne
+  nom_affiche: "Hetsron, fils de Pérets"
+  formes: ["Hetsron"]
+  homonymes: [PERS:hetsron-fils-de-ruben]
+  description: "Fils de Pérets (Genèse 46:12)."
+- id: LIEU:hiddekel
+  type: lieu
+  nom_affiche: "Hiddékel"
+  formes: ["Hiddékel"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:hir
+  type: lieu
+  nom_affiche: "Hir"
+  formes: ["Hir"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:hira
+  type: personne
+  nom_affiche: "Hira"
+  formes: ["Hira"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:hori
+  type: personne
+  nom_affiche: "Hori"
+  formes: ["Hori"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:horiens
+  type: peuple
+  nom_affiche: "Horiens"
+  formes: ["Horiens", "Horien"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:hul
+  type: personne
+  nom_affiche: "Hul"
+  formes: ["Hul"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:huppim
+  type: personne
+  nom_affiche: "Huppim"
+  formes: ["Huppim"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:huscham
+  type: personne
+  nom_affiche: "Huscham"
+  formes: ["Huscham"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:huschim
+  type: personne
+  nom_affiche: "Huschim"
+  formes: ["Huschim"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:heber
+  type: personne
+  nom_affiche: "Héber"
+  formes: ["Héber"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:hebreux
+  type: peuple
+  nom_affiche: "Hébreux"
+  formes: ["Hébreux"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:hebron
+  type: lieu
+  nom_affiche: "Hébron"
+  formes: ["Hébron"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:hemam
+  type: personne
+  nom_affiche: "Hémam"
+  formes: ["Hémam"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:hethiens
+  type: peuple
+  nom_affiche: "Héthiens"
+  formes: ["Héthiens", "Héthien"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:heviens
+  type: peuple
+  nom_affiche: "Héviens"
+  formes: ["Héviens", "Hévien"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:irad
+  type: personne
+  nom_affiche: "Irad"
+  formes: ["Irad"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:iram
+  type: personne
+  nom_affiche: "Iram"
+  formes: ["Iram"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:isaac
+  type: personne
+  nom_affiche: "Isaac"
+  formes: ["Isaac"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:ismaelites
+  type: peuple
+  nom_affiche: "Ismaélites"
+  formes: ["Ismaélites", "Ismaélite"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:ismael
+  type: personne
+  nom_affiche: "Ismaël"
+  formes: ["Ismaël"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:israel
+  type: peuple
+  nom_affiche: "Israël"
+  formes: ["Israël"]
+  homonymes: [PERS:jacob]
+  description: "Le peuple issu de Jacob. Le pré-annotateur départage ce nom de Jacob lui-même."
+- id: PERS:issacar
+  type: personne
+  nom_affiche: "Issacar"
+  formes: ["Issacar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jabal
+  type: personne
+  nom_affiche: "Jabal"
+  formes: ["Jabal"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:jabbok
+  type: lieu
+  nom_affiche: "Jabbok"
+  formes: ["Jabbok"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:jacob
+  type: personne
+  nom_affiche: "Jacob"
+  formes: ["Jacob", "Israël"]
+  homonymes: [PEUPLE:israel]
+  description: "Le patriarche, fils d’Isaac, aussi appelé Israël."
+- id: PERS:jaelam
+  type: personne
+  nom_affiche: "Jaelam"
+  formes: ["Jaelam"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jahleel
+  type: personne
+  nom_affiche: "Jahleel"
+  formes: ["Jahleel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jakin
+  type: personne
+  nom_affiche: "Jakin"
+  formes: ["Jakin"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jamin
+  type: personne
+  nom_affiche: "Jamin"
+  formes: ["Jamin"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:japhet
+  type: personne
+  nom_affiche: "Japhet"
+  formes: ["Japhet"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jathtseel
+  type: personne
+  nom_affiche: "Jathtseel"
+  formes: ["Jathtseel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:javan
+  type: personne
+  nom_affiche: "Javan"
+  formes: ["Javan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:jegar-sahadutha
+  type: lieu
+  nom_affiche: "Jegar-Sahadutha"
+  formes: ["Jegar-Sahadutha"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:jehova-jire
+  type: lieu
+  nom_affiche: "Jehova-Jiré"
+  formes: ["Jehova-Jiré"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:jemuel
+  type: personne
+  nom_affiche: "Jemuel"
+  formes: ["Jemuel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jetheth
+  type: personne
+  nom_affiche: "Jetheth"
+  formes: ["Jetheth"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jethur
+  type: personne
+  nom_affiche: "Jethur"
+  formes: ["Jethur"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jetser
+  type: personne
+  nom_affiche: "Jetser"
+  formes: ["Jetser"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jidlaph
+  type: personne
+  nom_affiche: "Jidlaph"
+  formes: ["Jidlaph"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jimna
+  type: personne
+  nom_affiche: "Jimna"
+  formes: ["Jimna"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jisca
+  type: personne
+  nom_affiche: "Jisca"
+  formes: ["Jisca"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jischbak
+  type: personne
+  nom_affiche: "Jischbak"
+  formes: ["Jischbak"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jischva
+  type: personne
+  nom_affiche: "Jischva"
+  formes: ["Jischva"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jischvi
+  type: personne
+  nom_affiche: "Jischvi"
+  formes: ["Jischvi"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jithran
+  type: personne
+  nom_affiche: "Jithran"
+  formes: ["Jithran"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:job
+  type: personne
+  nom_affiche: "Job"
+  formes: ["Job"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jobab-fils-de-jokthan
+  type: personne
+  nom_affiche: "Jobab, fils de Jokthan"
+  formes: ["Jobab"]
+  homonymes: [PERS:jobab-roi-d-edom]
+  description: "Fils de Jokthan (Genèse 10:29)."
+- id: PERS:jobab-roi-d-edom
+  type: personne
+  nom_affiche: "Jobab, roi d’Édom"
+  formes: ["Jobab"]
+  homonymes: [PERS:jobab-fils-de-jokthan]
+  description: "Fils de Zérach, de Botsra, roi d’Édom (Genèse 36:33-34)."
+- id: PERS:jokschan
+  type: personne
+  nom_affiche: "Jokschan"
+  formes: ["Jokschan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jokthan
+  type: personne
+  nom_affiche: "Jokthan"
+  formes: ["Jokthan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:joseph
+  type: personne
+  nom_affiche: "Joseph"
+  formes: ["Joseph"]
+  homonymes: []
+  description: "Fils de Jacob et de Rachel."
+- id: LIEU:jourdain
+  type: lieu
+  nom_affiche: "Jourdain"
+  formes: ["Jourdain"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:jubal
+  type: personne
+  nom_affiche: "Jubal"
+  formes: ["Jubal"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:juda
+  type: personne
+  nom_affiche: "Juda"
+  formes: ["Juda"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa."
+- id: PERS:judith
+  type: personne
+  nom_affiche: "Judith"
+  formes: ["Judith"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:jebusiens
+  type: peuple
+  nom_affiche: "Jébusiens"
+  formes: ["Jébusiens", "Jébusien"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:jerach
+  type: personne
+  nom_affiche: "Jérach"
+  formes: ["Jérach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:jered
+  type: personne
+  nom_affiche: "Jéred"
+  formes: ["Jéred"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:kadmoniens
+  type: peuple
+  nom_affiche: "Kadmoniens"
+  formes: ["Kadmoniens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:kades
+  type: lieu
+  nom_affiche: "Kadès"
+  formes: ["Kadès"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:karen
+  type: personne
+  nom_affiche: "Karen"
+  formes: ["Karen"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:kedma
+  type: personne
+  nom_affiche: "Kedma"
+  formes: ["Kedma"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:kedorlaomer
+  type: personne
+  nom_affiche: "Kedorlaomer"
+  formes: ["Kedorlaomer"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:kehath
+  type: personne
+  nom_affiche: "Kehath"
+  formes: ["Kehath"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:kemuel
+  type: personne
+  nom_affiche: "Kemuel"
+  formes: ["Kemuel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:kenaz
+  type: personne
+  nom_affiche: "Kenaz"
+  formes: ["Kenaz"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:ketura
+  type: personne
+  nom_affiche: "Ketura"
+  formes: ["Ketura"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:kirjath-arba
+  type: lieu
+  nom_affiche: "Kirjath-Arba"
+  formes: ["Kirjath-Arba"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:kittim
+  type: lieu
+  nom_affiche: "Kittim"
+  formes: ["Kittim"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:kore
+  type: personne
+  nom_affiche: "Koré"
+  formes: ["Koré"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:kedar
+  type: personne
+  nom_affiche: "Kédar"
+  formes: ["Kédar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:kenan
+  type: personne
+  nom_affiche: "Kénan"
+  formes: ["Kénan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:keniens
+  type: peuple
+  nom_affiche: "Kéniens"
+  formes: ["Kéniens", "Kénien"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:kesed
+  type: personne
+  nom_affiche: "Késed"
+  formes: ["Késed"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:laban
+  type: personne
+  nom_affiche: "Laban"
+  formes: ["Laban"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:lachai-roi
+  type: lieu
+  nom_affiche: "Lachaï-roï"
+  formes: ["Lachaï-roï"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:lehabim
+  type: peuple
+  nom_affiche: "Lehabim"
+  formes: ["Lehabim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:letuschim
+  type: peuple
+  nom_affiche: "Letuschim"
+  formes: ["Letuschim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:leummim
+  type: peuple
+  nom_affiche: "Leummim"
+  formes: ["Leummim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:lot
+  type: personne
+  nom_affiche: "Lot"
+  formes: ["Lot"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:lothan
+  type: personne
+  nom_affiche: "Lothan"
+  formes: ["Lothan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:lud
+  type: personne
+  nom_affiche: "Lud"
+  formes: ["Lud"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:ludim
+  type: peuple
+  nom_affiche: "Ludim"
+  formes: ["Ludim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:luz
+  type: lieu
+  nom_affiche: "Luz"
+  formes: ["Luz"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:lea
+  type: personne
+  nom_affiche: "Léa"
+  formes: ["Léa"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:lescha
+  type: lieu
+  nom_affiche: "Léscha"
+  formes: ["Léscha"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:levi-fils-de-jacob
+  type: personne
+  nom_affiche: "Lévi"
+  formes: ["Lévi"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa."
+- id: PERS:maaca
+  type: personne
+  nom_affiche: "Maaca"
+  formes: ["Maaca"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:macpela
+  type: lieu
+  nom_affiche: "Macpéla"
+  formes: ["Macpéla"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:madai
+  type: personne
+  nom_affiche: "Madaï"
+  formes: ["Madaï"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:madian
+  type: lieu
+  nom_affiche: "Madian"
+  formes: ["Madian"]
+  homonymes: [PERS:madian]
+  description: "Pays de Madian (Genèse 36:35)."
+- id: PERS:madian
+  type: personne
+  nom_affiche: "Madian, fils de Ketura"
+  formes: ["Madian"]
+  homonymes: [LIEU:madian]
+  description: "Fils d’Abraham et de Ketura (Genèse 25:2, 25:4)."
+- id: PERS:magdiel
+  type: personne
+  nom_affiche: "Magdiel"
+  formes: ["Magdiel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:magog
+  type: lieu
+  nom_affiche: "Magog"
+  formes: ["Magog"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:mahalaleel
+  type: personne
+  nom_affiche: "Mahalaleel"
+  formes: ["Mahalaleel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mahalath
+  type: personne
+  nom_affiche: "Mahalath"
+  formes: ["Mahalath"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:mahanaim
+  type: lieu
+  nom_affiche: "Mahanaïm"
+  formes: ["Mahanaïm"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:makir
+  type: personne
+  nom_affiche: "Makir"
+  formes: ["Makir"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:malkiel
+  type: personne
+  nom_affiche: "Malkiel"
+  formes: ["Malkiel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:mamre
+  type: lieu
+  nom_affiche: "Mamré"
+  formes: ["Mamré"]
+  homonymes: [PERS:mamre]
+  description: "Lieu près d’Hébron, aussi nommé par ses chênes."
+- id: PERS:mamre
+  type: personne
+  nom_affiche: "Mamré, l’Amoréen"
+  formes: ["Mamré"]
+  homonymes: [LIEU:mamre]
+  description: "Allié d’Abram, frère d’Eschcol et d’Aner (Genèse 14:13, 14:24)."
+- id: PERS:manahath
+  type: personne
+  nom_affiche: "Manahath"
+  formes: ["Manahath"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:manasse
+  type: personne
+  nom_affiche: "Manassé"
+  formes: ["Manassé"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:masch
+  type: personne
+  nom_affiche: "Masch"
+  formes: ["Masch"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:masreka
+  type: lieu
+  nom_affiche: "Masréka"
+  formes: ["Masréka"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:massa
+  type: personne
+  nom_affiche: "Massa"
+  formes: ["Massa"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mathred
+  type: personne
+  nom_affiche: "Mathred"
+  formes: ["Mathred"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:medan
+  type: personne
+  nom_affiche: "Medan"
+  formes: ["Medan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mehujael
+  type: personne
+  nom_affiche: "Mehujaël"
+  formes: ["Mehujaël"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mehethabeel
+  type: personne
+  nom_affiche: "Mehéthabeel"
+  formes: ["Mehéthabeel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:melchisedek
+  type: personne
+  nom_affiche: "Melchisédek"
+  formes: ["Melchisédek"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:merari
+  type: personne
+  nom_affiche: "Merari"
+  formes: ["Merari"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:metuschael
+  type: personne
+  nom_affiche: "Metuschaël"
+  formes: ["Metuschaël"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:metuschelah
+  type: personne
+  nom_affiche: "Metuschélah"
+  formes: ["Metuschélah"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mibsam
+  type: personne
+  nom_affiche: "Mibsam"
+  formes: ["Mibsam"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mibtsar
+  type: personne
+  nom_affiche: "Mibtsar"
+  formes: ["Mibtsar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:migdal-eder
+  type: lieu
+  nom_affiche: "Migdal-Éder"
+  formes: ["Migdal-Éder"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:milca
+  type: personne
+  nom_affiche: "Milca"
+  formes: ["Milca"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mischma
+  type: personne
+  nom_affiche: "Mischma"
+  formes: ["Mischma"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:mitspa
+  type: lieu
+  nom_affiche: "Mitspa"
+  formes: ["Mitspa"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:mitsraim
+  type: personne
+  nom_affiche: "Mitsraïm"
+  formes: ["Mitsraïm"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:mizza
+  type: personne
+  nom_affiche: "Mizza"
+  formes: ["Mizza"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:moab
+  type: lieu
+  nom_affiche: "Moab"
+  formes: ["Moab"]
+  homonymes: [PERS:moab]
+  description: "Pays de Moab (Genèse 36:35)."
+- id: PERS:moab
+  type: personne
+  nom_affiche: "Moab, fils de Lot"
+  formes: ["Moab"]
+  homonymes: [LIEU:moab]
+  description: "Fils de la fille aînée de Lot, père des Moabites (Genèse 19:37)."
+- id: PEUPLE:moabites
+  type: peuple
+  nom_affiche: "Moabites"
+  formes: ["Moabites", "Moabite"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:morija
+  type: lieu
+  nom_affiche: "Morija"
+  formes: ["Morija"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:more
+  type: lieu
+  nom_affiche: "Moré"
+  formes: ["Moré"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:muppim
+  type: personne
+  nom_affiche: "Muppim"
+  formes: ["Muppim"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:mescha
+  type: lieu
+  nom_affiche: "Méscha"
+  formes: ["Méscha"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:meschec
+  type: personne
+  nom_affiche: "Méschec"
+  formes: ["Méschec"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:mesopotamie
+  type: lieu
+  nom_affiche: "Mésopotamie"
+  formes: ["Mésopotamie"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:mezahab
+  type: personne
+  nom_affiche: "Mézahab"
+  formes: ["Mézahab"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:naama
+  type: personne
+  nom_affiche: "Naama"
+  formes: ["Naama"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:naaman
+  type: personne
+  nom_affiche: "Naaman"
+  formes: ["Naaman"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:nahath
+  type: personne
+  nom_affiche: "Nahath"
+  formes: ["Nahath"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:naphisch
+  type: personne
+  nom_affiche: "Naphisch"
+  formes: ["Naphisch"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:naphtuhim
+  type: peuple
+  nom_affiche: "Naphtuhim"
+  formes: ["Naphtuhim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:nebajoth
+  type: personne
+  nom_affiche: "Nebajoth"
+  formes: ["Nebajoth"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:nephthali
+  type: personne
+  nom_affiche: "Nephthali"
+  formes: ["Nephthali"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:nimrod
+  type: lieu
+  nom_affiche: "Nimrod"
+  formes: ["Nimrod"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:ninive
+  type: lieu
+  nom_affiche: "Ninive"
+  formes: ["Ninive"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:nod
+  type: lieu
+  nom_affiche: "Nod"
+  formes: ["Nod"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:noe
+  type: personne
+  nom_affiche: "Noé"
+  formes: ["Noé"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:obal
+  type: personne
+  nom_affiche: "Obal"
+  formes: ["Obal"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:ohad
+  type: personne
+  nom_affiche: "Ohad"
+  formes: ["Ohad"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:oholibama
+  type: personne
+  nom_affiche: "Oholibama"
+  formes: ["Oholibama"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:omar
+  type: personne
+  nom_affiche: "Omar"
+  formes: ["Omar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:on
+  type: lieu
+  nom_affiche: "On"
+  formes: ["On"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:onam
+  type: personne
+  nom_affiche: "Onam"
+  formes: ["Onam"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:onan
+  type: personne
+  nom_affiche: "Onan"
+  formes: ["Onan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ophir
+  type: lieu
+  nom_affiche: "Ophir"
+  formes: ["Ophir"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:paddan
+  type: lieu
+  nom_affiche: "Paddan"
+  formes: ["Paddan"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:paddan-aram
+  type: lieu
+  nom_affiche: "Paddan-Aram"
+  formes: ["Paddan-Aram"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:pallu
+  type: personne
+  nom_affiche: "Pallu"
+  formes: ["Pallu"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:paran
+  type: lieu
+  nom_affiche: "Paran"
+  formes: ["Paran"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:patrusim
+  type: peuple
+  nom_affiche: "Patrusim"
+  formes: ["Patrusim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:pau
+  type: lieu
+  nom_affiche: "Pau"
+  formes: ["Pau"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:peniel
+  type: lieu
+  nom_affiche: "Peniel"
+  formes: ["Peniel"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:pharaon
+  type: personne
+  nom_affiche: "Pharaon"
+  formes: ["Pharaon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:philistins
+  type: peuple
+  nom_affiche: "Philistins"
+  formes: ["Philistins"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:pheresiens
+  type: peuple
+  nom_affiche: "Phérésiens"
+  formes: ["Phérésiens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:phereziens
+  type: peuple
+  nom_affiche: "Phéréziens"
+  formes: ["Phéréziens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:picol
+  type: personne
+  nom_affiche: "Picol"
+  formes: ["Picol"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:pildasch
+  type: personne
+  nom_affiche: "Pildasch"
+  formes: ["Pildasch"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:pinon
+  type: personne
+  nom_affiche: "Pinon"
+  formes: ["Pinon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:pischon
+  type: lieu
+  nom_affiche: "Pischon"
+  formes: ["Pischon"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:poti-phera
+  type: personne
+  nom_affiche: "Poti-Phéra"
+  formes: ["Poti-Phéra"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:potiphar
+  type: personne
+  nom_affiche: "Potiphar"
+  formes: ["Potiphar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:puth
+  type: personne
+  nom_affiche: "Puth"
+  formes: ["Puth"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:puva
+  type: personne
+  nom_affiche: "Puva"
+  formes: ["Puva"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:peleg
+  type: personne
+  nom_affiche: "Péleg"
+  formes: ["Péleg"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:perets
+  type: personne
+  nom_affiche: "Pérets"
+  formes: ["Pérets"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:rachel
+  type: personne
+  nom_affiche: "Rachel"
+  formes: ["Rachel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:raema
+  type: personne
+  nom_affiche: "Raema"
+  formes: ["Raema"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ramses
+  type: lieu
+  nom_affiche: "Ramsès"
+  formes: ["Ramsès"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:rebecca
+  type: personne
+  nom_affiche: "Rebecca"
+  formes: ["Rebecca", "Rébecca"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:rehoboth
+  type: lieu
+  nom_affiche: "Rehoboth"
+  formes: ["Rehoboth"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:rehu
+  type: personne
+  nom_affiche: "Rehu"
+  formes: ["Rehu"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:rephaim
+  type: lieu
+  nom_affiche: "Rephaïm"
+  formes: ["Rephaïm"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:riphat
+  type: personne
+  nom_affiche: "Riphat"
+  formes: ["Riphat"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:rosch
+  type: personne
+  nom_affiche: "Rosch"
+  formes: ["Rosch"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:ruben
+  type: personne
+  nom_affiche: "Ruben"
+  formes: ["Ruben"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:resen
+  type: lieu
+  nom_affiche: "Résen"
+  formes: ["Résen"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:reuel
+  type: personne
+  nom_affiche: "Réuel"
+  formes: ["Réuel", "Reuel"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:reuma
+  type: personne
+  nom_affiche: "Réuma"
+  formes: ["Réuma"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:saba
+  type: personne
+  nom_affiche: "Saba"
+  formes: ["Saba"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:sabta
+  type: personne
+  nom_affiche: "Sabta"
+  formes: ["Sabta"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:sabteca
+  type: personne
+  nom_affiche: "Sabteca"
+  formes: ["Sabteca"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:salem
+  type: lieu
+  nom_affiche: "Salem"
+  formes: ["Salem"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:salee
+  type: lieu
+  nom_affiche: "Salée"
+  formes: ["Salée"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:samla
+  type: personne
+  nom_affiche: "Samla"
+  formes: ["Samla"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:sara
+  type: personne
+  nom_affiche: "Sara"
+  formes: ["Sara", "Saraï"]
+  homonymes: []
+  description: "Femme d’Abraham, d’abord appelée Saraï."
+- id: PERS:saul
+  type: personne
+  nom_affiche: "Saul"
+  formes: ["Saul"]
+  homonymes: []
+  description: "Fils de Siméon (Genèse 46:10)."
+- id: PERS:saul-rehoboth
+  type: personne
+  nom_affiche: "Saül"
+  formes: ["Saül"]
+  homonymes: []
+  description: "Roi d’Édom, de Rehoboth sur le fleuve (Genèse 36:37-38)."
+- id: PERS:schamma
+  type: personne
+  nom_affiche: "Schamma"
+  formes: ["Schamma"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:schave
+  type: lieu
+  nom_affiche: "Schavé"
+  formes: ["Schavé"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:schave-kirjathaim
+  type: lieu
+  nom_affiche: "Schavé-Kirjathaïm"
+  formes: ["Schavé-Kirjathaïm"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:schepho
+  type: personne
+  nom_affiche: "Schepho"
+  formes: ["Schepho"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:schiba
+  type: lieu
+  nom_affiche: "Schiba"
+  formes: ["Schiba"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:schillem
+  type: personne
+  nom_affiche: "Schillem"
+  formes: ["Schillem"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: AUTRE:schilo
+  type: autre
+  nom_affiche: "Schilo"
+  formes: ["Schilo"]
+  homonymes: []
+  description: "Nom nommé dans la Genèse."
+- id: PERS:schimron
+  type: personne
+  nom_affiche: "Schimron"
+  formes: ["Schimron"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:schineab
+  type: personne
+  nom_affiche: "Schineab"
+  formes: ["Schineab"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:schinear
+  type: lieu
+  nom_affiche: "Schinear"
+  formes: ["Schinear"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:schobal
+  type: personne
+  nom_affiche: "Schobal"
+  formes: ["Schobal"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:schua
+  type: personne
+  nom_affiche: "Schua"
+  formes: ["Schua"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:schuach
+  type: personne
+  nom_affiche: "Schuach"
+  formes: ["Schuach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:schuni
+  type: personne
+  nom_affiche: "Schuni"
+  formes: ["Schuni"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:schur
+  type: lieu
+  nom_affiche: "Schur"
+  formes: ["Schur"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:schela
+  type: personne
+  nom_affiche: "Schéla"
+  formes: ["Schéla"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:schelach
+  type: personne
+  nom_affiche: "Schélach"
+  formes: ["Schélach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:scheleph
+  type: personne
+  nom_affiche: "Schéleph"
+  formes: ["Schéleph"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:schemeeber
+  type: personne
+  nom_affiche: "Schémeéber"
+  formes: ["Schémeéber"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:sem
+  type: personne
+  nom_affiche: "Sem"
+  formes: ["Sem"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:sephar
+  type: lieu
+  nom_affiche: "Sephar"
+  formes: ["Sephar"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:serug
+  type: personne
+  nom_affiche: "Serug"
+  formes: ["Serug"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:seth
+  type: personne
+  nom_affiche: "Seth"
+  formes: ["Seth"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:sichem
+  type: lieu
+  nom_affiche: "Sichem"
+  formes: ["Sichem"]
+  homonymes: [PERS:sichem]
+  description: "Ville de Sichem."
+- id: PERS:sichem
+  type: personne
+  nom_affiche: "Sichem, fils de Hamor"
+  formes: ["Sichem"]
+  homonymes: [LIEU:sichem]
+  description: "Fils de Hamor (Genèse 33:19 et chapitre 34)."
+- id: LIEU:siddim
+  type: lieu
+  nom_affiche: "Siddim"
+  formes: ["Siddim"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:sidon
+  type: lieu
+  nom_affiche: "Sidon"
+  formes: ["Sidon"]
+  homonymes: [PERS:sidon]
+  description: "Ville de Sidon."
+- id: PERS:sidon
+  type: personne
+  nom_affiche: "Sidon, fils de Canaan"
+  formes: ["Sidon"]
+  homonymes: [LIEU:sidon]
+  description: "Premier-né de Canaan (Genèse 10:15)."
+- id: PERS:simeon
+  type: personne
+  nom_affiche: "Siméon"
+  formes: ["Siméon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:siniens
+  type: peuple
+  nom_affiche: "Siniens"
+  formes: ["Siniens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:sitna
+  type: lieu
+  nom_affiche: "Sitna"
+  formes: ["Sitna"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:sodome
+  type: lieu
+  nom_affiche: "Sodome"
+  formes: ["Sodome"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:succoth
+  type: lieu
+  nom_affiche: "Succoth"
+  formes: ["Succoth"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:seba-fils-de-raema
+  type: personne
+  nom_affiche: "Séba, fils de Raema"
+  formes: ["Séba"]
+  homonymes: [PERS:seba-fils-de-jokthan, PERS:seba-fils-de-jokschan]
+  description: "Fils de Raema (Genèse 10:7)."
+- id: PERS:seba-fils-de-jokthan
+  type: personne
+  nom_affiche: "Séba, fils de Jokthan"
+  formes: ["Séba"]
+  homonymes: [PERS:seba-fils-de-raema, PERS:seba-fils-de-jokschan]
+  description: "Fils de Jokthan (Genèse 10:28)."
+- id: PERS:seba-fils-de-jokschan
+  type: personne
+  nom_affiche: "Séba, fils de Jokschan"
+  formes: ["Séba"]
+  homonymes: [PERS:seba-fils-de-raema, PERS:seba-fils-de-jokthan]
+  description: "Fils de Jokschan (Genèse 25:3)."
+- id: LIEU:seir
+  type: lieu
+  nom_affiche: "Séir"
+  formes: ["Séir"]
+  homonymes: [PERS:seir]
+  description: "Montagne et pays de Séir."
+- id: PERS:seir
+  type: personne
+  nom_affiche: "Séir, le Horien"
+  formes: ["Séir"]
+  homonymes: [LIEU:seir]
+  description: "Séir le Horien, père des fils nommés en Genèse 36:20-21."
+- id: PERS:serach
+  type: personne
+  nom_affiche: "Sérach"
+  formes: ["Sérach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:sered
+  type: personne
+  nom_affiche: "Séred"
+  formes: ["Séred"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tahasch
+  type: personne
+  nom_affiche: "Tahasch"
+  formes: ["Tahasch"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tamar
+  type: personne
+  nom_affiche: "Tamar"
+  formes: ["Tamar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:tarsis
+  type: lieu
+  nom_affiche: "Tarsis"
+  formes: ["Tarsis"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:thimna
+  type: personne
+  nom_affiche: "Thimna"
+  formes: ["Thimna"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:thola
+  type: personne
+  nom_affiche: "Thola"
+  formes: ["Thola"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:thebach
+  type: personne
+  nom_affiche: "Thébach"
+  formes: ["Thébach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:thema
+  type: lieu
+  nom_affiche: "Théma"
+  formes: ["Théma"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:theman
+  type: lieu
+  nom_affiche: "Théman"
+  formes: ["Théman"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:themanites
+  type: peuple
+  nom_affiche: "Thémanites"
+  formes: ["Thémanites"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:tideal
+  type: personne
+  nom_affiche: "Tideal"
+  formes: ["Tideal"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tiras
+  type: personne
+  nom_affiche: "Tiras"
+  formes: ["Tiras"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:togarma
+  type: personne
+  nom_affiche: "Togarma"
+  formes: ["Togarma"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tsaphnath-paeneach
+  type: personne
+  nom_affiche: "Tsaphnath-Paenéach"
+  formes: ["Tsaphnath-Paenéach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:tseboim
+  type: lieu
+  nom_affiche: "Tseboïm"
+  formes: ["Tseboïm"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:tsemariens
+  type: peuple
+  nom_affiche: "Tsemariens"
+  formes: ["Tsemariens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:tsepho
+  type: personne
+  nom_affiche: "Tsepho"
+  formes: ["Tsepho"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tsibeon
+  type: personne
+  nom_affiche: "Tsibeon"
+  formes: ["Tsibeon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tsilla
+  type: personne
+  nom_affiche: "Tsilla"
+  formes: ["Tsilla"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tsiphjon
+  type: personne
+  nom_affiche: "Tsiphjon"
+  formes: ["Tsiphjon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:tsoar
+  type: lieu
+  nom_affiche: "Tsoar"
+  formes: ["Tsoar"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:tsochar
+  type: personne
+  nom_affiche: "Tsochar"
+  formes: ["Tsochar"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tubal
+  type: personne
+  nom_affiche: "Tubal"
+  formes: ["Tubal"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:tubal-cain
+  type: personne
+  nom_affiche: "Tubal-Caïn"
+  formes: ["Tubal-Caïn"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:terach
+  type: personne
+  nom_affiche: "Térach"
+  formes: ["Térach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ur
+  type: lieu
+  nom_affiche: "Ur"
+  formes: ["Ur"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:uts-fils-d-aram
+  type: personne
+  nom_affiche: "Uts, fils d’Aram"
+  formes: ["Uts"]
+  homonymes: [PERS:uts-fils-de-nachor, PERS:uts-fils-de-dischan]
+  description: "Fils d’Aram (Genèse 10:23)."
+- id: PERS:uts-fils-de-nachor
+  type: personne
+  nom_affiche: "Uts, fils de Nachor"
+  formes: ["Uts"]
+  homonymes: [PERS:uts-fils-d-aram, PERS:uts-fils-de-dischan]
+  description: "Premier-né de Nachor (Genèse 22:21)."
+- id: PERS:uts-fils-de-dischan
+  type: personne
+  nom_affiche: "Uts, fils de Dischan"
+  formes: ["Uts"]
+  homonymes: [PERS:uts-fils-d-aram, PERS:uts-fils-de-nachor]
+  description: "Fils de Dischan (Genèse 36:28)."
+- id: PERS:uzal
+  type: personne
+  nom_affiche: "Uzal"
+  formes: ["Uzal"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:zaavan
+  type: personne
+  nom_affiche: "Zaavan"
+  formes: ["Zaavan"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:zabulon
+  type: personne
+  nom_affiche: "Zabulon"
+  formes: ["Zabulon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:zarach
+  type: personne
+  nom_affiche: "Zarach"
+  formes: ["Zarach"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:zilpa
+  type: personne
+  nom_affiche: "Zilpa"
+  formes: ["Zilpa"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:zimran
+  type: personne
+  nom_affiche: "Zimran"
+  formes: ["Zimran"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:zuzim
+  type: peuple
+  nom_affiche: "Zuzim"
+  formes: ["Zuzim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:zerach-fils-de-reuel
+  type: personne
+  nom_affiche: "Zérach, fils de Réuel"
+  formes: ["Zérach"]
+  homonymes: [PERS:zerach-de-botsra, PERS:zerach-fils-de-juda]
+  description: "Fils de Réuel, descendant d’Ésaü (Genèse 36:13, 36:17)."
+- id: PERS:zerach-de-botsra
+  type: personne
+  nom_affiche: "Zérach, de Botsra"
+  formes: ["Zérach"]
+  homonymes: [PERS:zerach-fils-de-reuel, PERS:zerach-fils-de-juda]
+  description: "Père de Jobab, roi d’Édom (Genèse 36:33)."
+- id: PERS:zerach-fils-de-juda
+  type: personne
+  nom_affiche: "Zérach, fils de Juda"
+  formes: ["Zérach"]
+  homonymes: [PERS:zerach-fils-de-reuel, PERS:zerach-de-botsra]
+  description: "Fils de Juda et de Tamar (Genèse 38:30)."
+- id: LIEU:ebal
+  type: lieu
+  nom_affiche: "Ébal"
+  formes: ["Ébal"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:eden
+  type: lieu
+  nom_affiche: "Éden"
+  formes: ["Éden"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:edom
+  type: lieu
+  nom_affiche: "Édom"
+  formes: ["Édom"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:egypte
+  type: lieu
+  nom_affiche: "Égypte"
+  formes: ["Égypte", "Egypte"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:egyptien
+  type: peuple
+  nom_affiche: "Égyptien"
+  formes: ["Égyptien"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:egyptienne
+  type: peuple
+  nom_affiche: "Égyptienne"
+  formes: ["Égyptienne", "Égyptiennes"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:egyptiens
+  type: peuple
+  nom_affiche: "Égyptiens"
+  formes: ["Égyptiens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:ehi
+  type: personne
+  nom_affiche: "Éhi"
+  formes: ["Éhi"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:ela
+  type: personne
+  nom_affiche: "Éla"
+  formes: ["Éla"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:elam
+  type: personne
+  nom_affiche: "Élam"
+  formes: ["Élam"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:eliphaz
+  type: personne
+  nom_affiche: "Éliphaz"
+  formes: ["Éliphaz"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:elischa
+  type: personne
+  nom_affiche: "Élischa"
+  formes: ["Élischa"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:eliezer
+  type: personne
+  nom_affiche: "Éliézer"
+  formes: ["Éliézer"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:elon
+  type: personne
+  nom_affiche: "Élon"
+  formes: ["Élon"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:emim
+  type: peuple
+  nom_affiche: "Émim"
+  formes: ["Émim"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: LIEU:enaim
+  type: lieu
+  nom_affiche: "Énaïm"
+  formes: ["Énaïm"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:enosch
+  type: personne
+  nom_affiche: "Énosch"
+  formes: ["Énosch"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:epher
+  type: personne
+  nom_affiche: "Épher"
+  formes: ["Épher"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:ephrata
+  type: lieu
+  nom_affiche: "Éphrata"
+  formes: ["Éphrata"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:ephraim
+  type: personne
+  nom_affiche: "Éphraïm"
+  formes: ["Éphraïm"]
+  homonymes: []
+  description: "Fils de Joseph. Dans la Genèse, Éphraïm désigne cette personne, pas un lieu."
+- id: PERS:ephron
+  type: personne
+  nom_affiche: "Éphron"
+  formes: ["Éphron"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:erec
+  type: lieu
+  nom_affiche: "Érec"
+  formes: ["Érec"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:eri
+  type: personne
+  nom_affiche: "Éri"
+  formes: ["Éri"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:esau
+  type: personne
+  nom_affiche: "Ésaü"
+  formes: ["Ésaü"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:esek
+  type: lieu
+  nom_affiche: "Ések"
+  formes: ["Ések"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:etser
+  type: personne
+  nom_affiche: "Étser"
+  formes: ["Étser"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PERS:eve
+  type: personne
+  nom_affiche: "Ève"
+  formes: ["Eve", "Ève"]
+  homonymes: []
+  description: "Femme d’Adam. La forme Ève apparaît dans la Genèse."
+- id: PERS:beor
+  type: personne
+  nom_affiche: "Béor"
+  formes: ["Beor", "Béor"]
+  homonymes: []
+  description: "Père de Béla, roi d’Édom (Genèse 36:32)."
+- id: PEUPLE:kenizien
+  type: peuple
+  nom_affiche: "Kéniziens"
+  formes: ["Kenizien", "Keniziens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PEUPLE:madianite
+  type: peuple
+  nom_affiche: "Madianites"
+  formes: ["Madianite", "Madianites"]
+  homonymes: []
+  description: "Peuple de Madian."
+- id: PEUPLE:arkien
+  type: peuple
+  nom_affiche: "Arkiens"
+  formes: ["Arkien", "Arkiens"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:jeusch
+  type: personne
+  nom_affiche: "Jéusch"
+  formes: ["Jeusch", "Jéusch"]
+  homonymes: []
+  description: "Fils d’Ésaü."
