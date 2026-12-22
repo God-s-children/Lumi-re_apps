@@ -88,7 +88,10 @@ void main() {
     expect(mention('Gen.11.26', 'Nachor').entite, 'PERS:nachor-frere-d-abram');
     expect(mention('Gen.36.2', 'Ada').entite, 'PERS:ada-femme-d-esau');
     expect(mention('Gen.26.34', 'Basmath').entite, 'PERS:basmath-fille-d-elon');
-    expect(mention('Gen.36.3', 'Basmath').entite, 'PERS:basmath-fille-d-ismael');
+    expect(
+      mention('Gen.36.3', 'Basmath').entite,
+      'PERS:basmath-fille-d-ismael',
+    );
     expect(mention('Gen.25.15', 'Hadad').entite, 'PERS:hadad-fils-d-ismael');
     expect(mention('Gen.36.35', 'Hadad').entite, 'PERS:hadad-roi-d-edom');
     expect(mention('Gen.36.33', 'Jobab').entite, 'PERS:jobab-roi-d-edom');
