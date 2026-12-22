@@ -108,17 +108,17 @@ class _LigneLivre extends StatelessWidget {
     final theme = Theme.of(context);
     return ListTile(
       onTap: onTap,
-      title: Row(
+      // Le nom à gauche, les étiquettes à droite ; dessous quand la place
+      // manque (texte agrandi, nom long).
+      title: Wrap(
+        alignment: WrapAlignment.spaceBetween,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 8,
         children: [
-          Expanded(
-            child: Semantics(
-              label: l10n.catalogueLivreSemantique(
-                livre.nom,
-                livre.pourcentage,
-              ),
-              excludeSemantics: true,
-              child: Text(livre.nom),
-            ),
+          Semantics(
+            label: l10n.catalogueLivreSemantique(livre.nom, livre.pourcentage),
+            excludeSemantics: true,
+            child: Text(livre.nom),
           ),
           if (livre.couvert)
             Chip(
@@ -126,14 +126,12 @@ class _LigneLivre extends StatelessWidget {
               label: Text(l10n.catalogueCouvert),
               visualDensity: VisualDensity.compact,
             ),
-          if (livre.versetsDus > 0) ...[
-            const SizedBox(width: 8),
+          if (livre.versetsDus > 0)
             Chip(
               avatar: const Icon(Icons.history, size: 18),
               label: Text(l10n.catalogueARevoir(livre.versetsDus)),
               visualDensity: VisualDensity.compact,
             ),
-          ],
         ],
       ),
       subtitle: Padding(

@@ -1,4 +1,5 @@
 import 'package:domain/domain.dart';
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/theme.dart';
@@ -17,6 +18,7 @@ class CarteRetour extends StatelessWidget {
     required this.reference,
     this.encouragement,
     this.answerShown = false,
+    this.verdictKey,
     super.key,
   });
 
@@ -38,6 +40,9 @@ class CarteRetour extends StatelessWidget {
   /// frappe tolérée y montre la forme exacte.
   final bool answerShown;
 
+  /// Repère le verdict, pour y placer le curseur du lecteur d'écran.
+  final Key? verdictKey;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -47,6 +52,9 @@ class CarteRetour extends StatelessWidget {
     final couleur = juste ? reussite.texte : theme.colorScheme.onErrorContainer;
     final statut = juste ? l10n.questionJuste : l10n.questionFausse;
     return Card(
+      // Chaque texte à part : fusionnés par la carte, ils se liraient avant
+      // « Juste ! » ou « Ce n'est pas la bonne réponse. ».
+      semanticContainer: false,
       // Vert pour une bonne réponse, comme la case de la bonne réponse : la
       // couleur de la marque est celle d'une réponse sélectionnée.
       color: juste ? reussite.fond : theme.colorScheme.errorContainer,
@@ -55,10 +63,12 @@ class CarteRetour extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Annoncé dès qu'il apparaît.
+            // Annoncé dès qu'il apparaît sur le Web ; sur Android, le curseur y
+            // est placé (`VueQuestion._lireDepuis`), et il serait lu deux fois.
             Semantics(
+              key: verdictKey,
               container: true,
-              liveRegion: true,
+              liveRegion: kIsWeb,
               header: true,
               label: statut,
               child: ExcludeSemantics(

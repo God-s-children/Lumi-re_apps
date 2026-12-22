@@ -96,6 +96,7 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
       final journal = _PontJournal(
         [for (final e in locaux) Map<String, Object?>.from(e.toJson())],
         {...session.synchronises},
+        {...session.refuses},
         session.dernierSeq,
       );
       if (_etat.compteId != session.compteId) {
@@ -136,6 +137,7 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
                 .copyWith(
                   dernierSeq: journal.dernierSeqRecu,
                   synchronises: journal.synchronises,
+                  refuses: journal.refuses,
                   indicateur: indicateur,
                 ),
           );
@@ -165,10 +167,16 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
 }
 
 class _PontJournal implements JournalSync {
-  _PontJournal(this.evenements, this.synchronises, this.dernierSeqRecu);
+  _PontJournal(
+    this.evenements,
+    this.synchronises,
+    this.refuses,
+    this.dernierSeqRecu,
+  );
 
   final List<Map<String, Object?>> evenements;
   final Set<String> synchronises;
+  final Set<String> refuses;
   final List<Map<String, Object?>> recus = [];
 
   @override
@@ -180,11 +188,16 @@ class _PontJournal implements JournalSync {
   @override
   List<Map<String, Object?>> nonSynchronises() => [
     for (final evenement in evenements)
-      if (!synchronises.contains(evenement['event_id'])) evenement,
+      if (!synchronises.contains(evenement['event_id']) &&
+          !refuses.contains(evenement['event_id']))
+        evenement,
   ];
 
   @override
   void marquerSynchronises(Iterable<String> ids) => synchronises.addAll(ids);
+
+  @override
+  void ecarterRefuses(Iterable<String> ids) => refuses.addAll(ids);
 
   @override
   void ajouterRecus(List<Map<String, Object?>> nouveaux, int prochainSeq) {

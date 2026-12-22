@@ -71,7 +71,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String livreProgression(int vus, int total, int pourcentage) {
-    return '$vus versets vus sur $total ($pourcentage %)';
+    String _temp0 = intl.Intl.pluralLogic(
+      vus,
+      locale: localeName,
+      other: '$vus versets vus',
+      one: '1 verset vu',
+      zero: '0 verset vu',
+    );
+    return '$_temp0 sur $total ($pourcentage %)';
   }
 
   @override
@@ -487,10 +494,30 @@ class AppLocalizationsFr extends AppLocalizations {
   String get questionTrouUnique => 'Mot manquant';
 
   @override
+  String questionProgressionLue(int n, int total) {
+    return 'Question $n sur $total';
+  }
+
+  @override
   String get questionMonter => 'Monter';
 
   @override
   String get questionDescendre => 'Descendre';
+
+  @override
+  String questionMonterElement(String element) {
+    return 'Monter : $element';
+  }
+
+  @override
+  String questionDescendreElement(String element) {
+    return 'Descendre : $element';
+  }
+
+  @override
+  String questionPlace(int n, int total, String element) {
+    return 'Place $n sur $total : $element';
+  }
 
   @override
   String get questionJuste => 'Juste !';
@@ -562,6 +589,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get serieEpuisee => 'Vous avez vu tous les versets de ce niveau.';
+
+  @override
+  String serieVerrouillee(int n) {
+    return 'Ce niveau est encore verrouillé. Validez $n séries du niveau précédent pour l\'ouvrir.';
+  }
 
   @override
   String serieTerminee(int score, int total) {

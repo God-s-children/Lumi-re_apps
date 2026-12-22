@@ -10,10 +10,19 @@ import 'session_compte.dart';
 const apiBase = String.fromEnvironment('API_BASE');
 
 /// Lit la réponse d'un envoi. 401 devient [SyncNonAutorise].
+/// 409 : le lot a été examiné ; [ReponseEnvoi.idsEnConflit] nomme les refusés.
 ReponseEnvoi lireEnvoi(int statut, String corps) {
   if (statut == 401) throw SyncNonAutorise();
-  if (statut != 200) throw StateError('envoi $statut');
+  if (statut != 200 && statut != 409) throw StateError('envoi $statut');
   final json = jsonDecode(corps) as Map<String, dynamic>;
+  if (statut == 409) {
+    final brut = json['idsEnConflit'];
+    if (brut is! List || brut.isEmpty) throw StateError('envoi 409');
+    return ReponseEnvoi(
+      dernierSeq: json['dernierSeq'] as int,
+      idsEnConflit: [for (final id in brut) id as String],
+    );
+  }
   return ReponseEnvoi(dernierSeq: json['dernierSeq'] as int);
 }
 

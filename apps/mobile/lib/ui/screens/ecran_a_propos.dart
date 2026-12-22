@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/couche_donnees.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/titre_barre.dart';
 
 /// Version affichée : celle de `pubspec.yaml`, sans le numéro de
 /// construction (`test/ui/a_propos_test.dart` vérifie qu'elles vont
@@ -54,7 +55,7 @@ class EcranAPropos extends ConsumerWidget {
     );
 
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.aProposTitre)),
+      appBar: barreTitre(context, l10n.aProposTitre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,

@@ -52,6 +52,10 @@ class VerificateurGoogle {
     if (sub is! String || sub.isEmpty || email is! String || email.isEmpty) {
       throw JWTException('jeton incomplet');
     }
+    final verifie = jwt.payload['email_verified'];
+    if (verifie != true && verifie != 'true') {
+      throw JWTException('adresse non vérifiée');
+    }
     return IdentiteGoogle(sub: sub, email: email);
   }
 }
@@ -65,11 +69,13 @@ String idTokenDeTest({
   String issuer = 'accounts.google.com',
   Duration validite = const Duration(minutes: 5),
   DateTime? maintenant,
+  bool emailVerifie = true,
 }) {
   final emis = maintenant ?? DateTime.now().toUtc();
   final jwt = JWT({
     'sub': sub,
     'email': email,
+    'email_verified': emailVerifie,
     'aud': audience,
     'iss': issuer,
     'exp': emis.add(validite).millisecondsSinceEpoch ~/ 1000,

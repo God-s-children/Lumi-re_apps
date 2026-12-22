@@ -157,6 +157,16 @@ void main() {
       expect(nombre('SELECT COUNT(*) FROM proper_names'), greaterThan(3000));
     });
 
+    test('Saul et Saül restent deux noms distincts', () {
+      final lignes = db.select(
+        "SELECT canonique FROM proper_names WHERE forme_norm = 'saul' "
+        'ORDER BY canonique',
+      );
+      expect([
+        for (final l in lignes) l['canonique'],
+      ], containsAll(['Saul', 'Saül']));
+    });
+
     test('Marc entièrement présent', () {
       final marc = palier.versets.where((v) => v.id.startsWith('Mark.'));
       expect(

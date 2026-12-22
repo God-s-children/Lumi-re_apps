@@ -35,7 +35,7 @@
     "placeholders": { "n": { "type": "int", "example": "1" } }
   },
   "livreChargement": "Lecture de votre progression…",
-  "livreProgression": "{vus} versets vus sur {total} ({pourcentage} %)",
+  "livreProgression": "{vus, plural, =0{0 verset vu} =1{1 verset vu} other{{vus} versets vus}} sur {total} ({pourcentage} %)",
   "@livreProgression": {
     "placeholders": {
       "vus": { "type": "int" },
@@ -234,8 +234,30 @@
     "placeholders": { "n": { "type": "int" } }
   },
   "questionTrouUnique": "Mot manquant",
+  "questionProgressionLue": "Question {n} sur {total}",
+  "@questionProgressionLue": {
+    "description": "Ce que dit le lecteur d'écran à la place de « 3/12 ».",
+    "placeholders": { "n": { "type": "int" }, "total": { "type": "int" } }
+  },
   "questionMonter": "Monter",
   "questionDescendre": "Descendre",
+  "questionMonterElement": "Monter : {element}",
+  "@questionMonterElement": {
+    "placeholders": { "element": { "type": "String" } }
+  },
+  "questionDescendreElement": "Descendre : {element}",
+  "@questionDescendreElement": {
+    "placeholders": { "element": { "type": "String" } }
+  },
+  "questionPlace": "Place {n} sur {total} : {element}",
+  "@questionPlace": {
+    "description": "Un élément à remettre dans l'ordre, pour le lecteur d'écran.",
+    "placeholders": {
+      "n": { "type": "int" },
+      "total": { "type": "int" },
+      "element": { "type": "String" }
+    }
+  },
   "questionJuste": "Juste !",
   "questionFausse": "Ce n'est pas la bonne réponse.",
   "questionReponseAttendue": "Réponse attendue : {reponse}",
@@ -272,6 +294,10 @@
   "@calculEnCours": {"description": "Annoncé aux lecteurs d'écran pendant la construction d'une série ou d'un bilan."},
   "serieChargement": "Préparation de la série…",
   "serieEpuisee": "Vous avez vu tous les versets de ce niveau.",
+  "serieVerrouillee": "Ce niveau est encore verrouillé. Validez {n} séries du niveau précédent pour l'ouvrir.",
+  "@serieVerrouillee": {
+    "placeholders": { "n": { "type": "int" } }
+  },
   "serieTerminee": "Série terminée : {score}/{total}.",
   "@serieTerminee": {
     "placeholders": { "score": { "type": "int" }, "total": { "type": "int" } }

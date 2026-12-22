@@ -187,7 +187,7 @@ abstract class AppLocalizations {
   /// No description provided for @livreProgression.
   ///
   /// In fr, this message translates to:
-  /// **'{vus} versets vus sur {total} ({pourcentage} %)'**
+  /// **'{vus, plural, =0{0 verset vu} =1{1 verset vu} other{{vus} versets vus}} sur {total} ({pourcentage} %)'**
   String livreProgression(int vus, int total, int pourcentage);
 
   /// No description provided for @livreEtatVerrouille.
@@ -856,6 +856,12 @@ abstract class AppLocalizations {
   /// **'Mot manquant'**
   String get questionTrouUnique;
 
+  /// Ce que dit le lecteur d'écran à la place de « 3/12 ».
+  ///
+  /// In fr, this message translates to:
+  /// **'Question {n} sur {total}'**
+  String questionProgressionLue(int n, int total);
+
   /// No description provided for @questionMonter.
   ///
   /// In fr, this message translates to:
@@ -867,6 +873,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Descendre'**
   String get questionDescendre;
+
+  /// No description provided for @questionMonterElement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Monter : {element}'**
+  String questionMonterElement(String element);
+
+  /// No description provided for @questionDescendreElement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Descendre : {element}'**
+  String questionDescendreElement(String element);
+
+  /// Un élément à remettre dans l'ordre, pour le lecteur d'écran.
+  ///
+  /// In fr, this message translates to:
+  /// **'Place {n} sur {total} : {element}'**
+  String questionPlace(int n, int total, String element);
 
   /// No description provided for @questionJuste.
   ///
@@ -969,6 +993,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Vous avez vu tous les versets de ce niveau.'**
   String get serieEpuisee;
+
+  /// No description provided for @serieVerrouillee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce niveau est encore verrouillé. Validez {n} séries du niveau précédent pour l\'ouvrir.'**
+  String serieVerrouillee(int n);
 
   /// No description provided for @serieTerminee.
   ///

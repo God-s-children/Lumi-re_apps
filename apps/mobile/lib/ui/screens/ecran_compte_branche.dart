@@ -35,7 +35,9 @@ class EcranCompteBranche extends ConsumerWidget {
         await notifier.deconnecter();
         if (!garder) {
           await notifier.remplacer(
-            ref.read(sessionCompteProvider).copyWith(synchronises: {}),
+            ref
+                .read(sessionCompteProvider)
+                .copyWith(synchronises: {}, refuses: {}),
           );
         }
       },

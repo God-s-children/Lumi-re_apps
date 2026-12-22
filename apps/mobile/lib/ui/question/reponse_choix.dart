@@ -127,9 +127,16 @@ class _Bouton extends StatelessWidget {
             : BorderSide(color: p.contour),
       ),
     );
-    return Semantics(
-      selected: choisi,
-      child: OutlinedButton(onPressed: onPressed, style: style, child: contenu),
+    // Fusionnés : « choisi » s'annonce avec le bouton, pas à côté.
+    return MergeSemantics(
+      child: Semantics(
+        selected: choisi,
+        child: OutlinedButton(
+          onPressed: onPressed,
+          style: style,
+          child: contenu,
+        ),
+      ),
     );
   }
 }

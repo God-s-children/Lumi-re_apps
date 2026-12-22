@@ -8,6 +8,7 @@ import '../../providers/erreur_globale.dart';
 import '../../providers/onglet.dart';
 import '../../providers/routeur.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/titre_barre.dart';
 
 /// Destinataire du courriel « Signaler ».
 ///
@@ -79,7 +80,7 @@ class EcranErreur extends ConsumerWidget {
     final port = ref.watch(portOngletProvider);
     final recharger = port.plusieursPossibles && stockagePerdu(erreur);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.erreurTitre)),
+      appBar: barreTitre(context, l10n.erreurTitre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,

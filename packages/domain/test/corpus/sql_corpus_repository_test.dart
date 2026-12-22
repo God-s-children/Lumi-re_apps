@@ -119,6 +119,10 @@ void main() {
     final noms = await corpus.properNames();
     expect(noms.map((n) => n.normalizedForm), contains('jesus'));
     expect(noms.map((n) => n.canonicalForm), contains('Lévi'));
+    expect(
+      noms.where((n) => n.normalizedForm == 'saul').map((n) => n.canonicalForm),
+      containsAll(['Saul', 'Saül']),
+    );
     // Deuxième appel : même instance mise en cache (audit PERF-03).
     expect(identical(await corpus.properNames(), noms), isTrue);
   });
