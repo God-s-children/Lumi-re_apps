@@ -182,10 +182,155 @@ class AppLocalizationsFr extends AppLocalizations {
   String get aProposTitre => 'À propos';
 
   @override
-  String get introTitre => 'Introduction';
+  String get introPasser => 'Passer';
 
   @override
-  String get ecranProvisoire => 'Cette page arrive bientôt.';
+  String get introSuivant => 'Suivant';
+
+  @override
+  String get introCommencer => 'Commencer';
+
+  @override
+  String introEtape(int n, int total) {
+    return 'Étape $n sur $total';
+  }
+
+  @override
+  String get introPrincipeTitre => 'La Bible, en questions';
+
+  @override
+  String get introPrincipe =>
+      'Vous avancez livre par livre, à votre rythme. Chaque question vient du texte de la Bible Louis Segond 1910.';
+
+  @override
+  String get introRevisionTitre => 'Ce qui échappe revient';
+
+  @override
+  String get introRevision =>
+      'Un verset manqué revient le lendemain. Chaque bonne réponse l\'éloigne un peu plus, puis il quitte la révision. Une erreur le ramène au lendemain.';
+
+  @override
+  String get introRevisionDelais => 'Délais de révision, en jours';
+
+  @override
+  String get introCompteTitre => 'Aucun compte à créer';
+
+  @override
+  String get introCompte =>
+      'Votre progression reste sur cet appareil. Pour ne pas la perdre, exportez de temps en temps une sauvegarde depuis les paramètres.';
+
+  @override
+  String get parametresTaille => 'Taille du texte';
+
+  @override
+  String get parametresTailleNormale => 'Normale';
+
+  @override
+  String get parametresTailleGrande => 'Grande';
+
+  @override
+  String get parametresTailleTresGrande => 'Très grande';
+
+  @override
+  String get parametresTailleDetail => 'S\'ajoute au réglage de votre appareil';
+
+  @override
+  String get parametresAide => 'Aide et informations';
+
+  @override
+  String get parametresSignaler => 'Signaler un problème';
+
+  @override
+  String get parametresSignalerDetail =>
+      'Ouvre un courriel, que vous relisez avant de l\'envoyer';
+
+  @override
+  String get parametresAProposDetail =>
+      'Sources du texte, licences, confidentialité';
+
+  @override
+  String get reinitTitre => 'Recommencer un livre';
+
+  @override
+  String get reinitDetail => 'Efface votre progression dans ce livre';
+
+  @override
+  String get reinitChoix => 'Quel livre recommencer ?';
+
+  @override
+  String get reinitAucun => 'Vous n\'avez encore commencé aucun livre.';
+
+  @override
+  String reinitQuestion(String livre) {
+    return 'Recommencer $livre ?';
+  }
+
+  @override
+  String get reinitExplication =>
+      'Votre pourcentage, vos niveaux ouverts et vos versets à revoir de ce livre seront effacés. Les autres livres ne changent pas.';
+
+  @override
+  String get reinitContinuer => 'Continuer';
+
+  @override
+  String get reinitAnnuler => 'Annuler';
+
+  @override
+  String reinitSeconde(String livre) {
+    return 'Effacer $livre pour de bon ?';
+  }
+
+  @override
+  String get reinitSecondeExplication =>
+      'Il n\'y a pas de retour en arrière : importer une ancienne sauvegarde ne rendra pas cette progression.';
+
+  @override
+  String get reinitEffacer => 'Effacer';
+
+  @override
+  String reinitFait(String livre) {
+    return '$livre repart de zéro.';
+  }
+
+  @override
+  String get reinitEchec =>
+      'La progression n\'a pas pu être effacée. Rien n\'a changé.';
+
+  @override
+  String get aProposTexteTitre => 'Le texte';
+
+  @override
+  String get aProposSegond =>
+      'Bible Louis Segond 1910, domaine public. Texte numérique : eBible.org. Canon protestant de 66 livres.';
+
+  @override
+  String get aProposOpenBible =>
+      'Références croisées : OpenBible.info, licence CC-BY.';
+
+  @override
+  String get aProposOpenBibleDetail =>
+      'Elles servent à repérer les versets les plus connus.';
+
+  @override
+  String aProposVoirSource(String site) {
+    return 'Voir le site $site';
+  }
+
+  @override
+  String get aProposApplicationTitre => 'L\'application';
+
+  @override
+  String aProposVersion(String version) {
+    return 'Version de l\'application : $version';
+  }
+
+  @override
+  String aProposCorpus(String version) {
+    return 'Version du texte et des annotations : $version';
+  }
+
+  @override
+  String get aProposLicences => 'Licences des bibliothèques et des polices';
 
   @override
   String get pageIntrouvableTitre => 'Page introuvable';

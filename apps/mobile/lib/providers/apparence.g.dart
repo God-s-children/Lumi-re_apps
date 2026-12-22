@@ -188,3 +188,122 @@ final class MouvementContinuProvider
 }
 
 String _$mouvementContinuHash() => r'a3c51ed5bb5a200560eb9d840a04b7fb38d4dfda';
+
+/// La [TailleTexte] choisie, gardée d'une ouverture à l'autre.
+
+@ProviderFor(ChoixTaille)
+final choixTailleProvider = ChoixTailleProvider._();
+
+/// La [TailleTexte] choisie, gardée d'une ouverture à l'autre.
+final class ChoixTailleProvider
+    extends $NotifierProvider<ChoixTaille, TailleTexte> {
+  /// La [TailleTexte] choisie, gardée d'une ouverture à l'autre.
+  ChoixTailleProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'choixTailleProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$choixTailleHash();
+
+  @$internal
+  @override
+  ChoixTaille create() => ChoixTaille();
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(TailleTexte value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<TailleTexte>(value),
+    );
+  }
+}
+
+String _$choixTailleHash() => r'76fdafae9f2c9969ca81f66783ffb8e98fd6c7cb';
+
+/// La [TailleTexte] choisie, gardée d'une ouverture à l'autre.
+
+abstract class _$ChoixTaille extends $Notifier<TailleTexte> {
+  TailleTexte build();
+  @$mustCallSuper
+  @override
+  WhenComplete runBuild() {
+    final ref = this.ref as $Ref<TailleTexte, TailleTexte>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<TailleTexte, TailleTexte>,
+              TailleTexte,
+              Object?,
+              Object?
+            >;
+    return element.handleCreate(ref, build);
+  }
+}
+
+/// Vrai une fois l'introduction vue (LUM-102). Sans préférences, elle ne
+/// pourrait pas être retenue et reviendrait à chaque ouverture : on la passe.
+
+@ProviderFor(IntroVue)
+final introVueProvider = IntroVueProvider._();
+
+/// Vrai une fois l'introduction vue (LUM-102). Sans préférences, elle ne
+/// pourrait pas être retenue et reviendrait à chaque ouverture : on la passe.
+final class IntroVueProvider extends $NotifierProvider<IntroVue, bool> {
+  /// Vrai une fois l'introduction vue (LUM-102). Sans préférences, elle ne
+  /// pourrait pas être retenue et reviendrait à chaque ouverture : on la passe.
+  IntroVueProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'introVueProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$introVueHash();
+
+  @$internal
+  @override
+  IntroVue create() => IntroVue();
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(bool value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<bool>(value),
+    );
+  }
+}
+
+String _$introVueHash() => r'7ed3eaecd793d8be853fa1d0e9708431c4568921';
+
+/// Vrai une fois l'introduction vue (LUM-102). Sans préférences, elle ne
+/// pourrait pas être retenue et reviendrait à chaque ouverture : on la passe.
+
+abstract class _$IntroVue extends $Notifier<bool> {
+  bool build();
+  @$mustCallSuper
+  @override
+  WhenComplete runBuild() {
+    final ref = this.ref as $Ref<bool, bool>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<bool, bool>,
+              bool,
+              Object?,
+              Object?
+            >;
+    return element.handleCreate(ref, build);
+  }
+}

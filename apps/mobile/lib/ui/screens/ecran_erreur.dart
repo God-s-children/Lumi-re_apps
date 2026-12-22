@@ -26,6 +26,27 @@ Uri lienSignalement({required String sujet, required String corps}) => Uri(
       '&body=${Uri.encodeComponent(corps)}',
 );
 
+/// La plateforme, pour les informations techniques d'un signalement.
+String get plateforme => kIsWeb ? 'web' : defaultTargetPlatform.name;
+
+/// Ouvre un courriel de signalement, avec [details] sous le message ; le
+/// dit si aucune application de courriel ne répond.
+Future<void> signaler(BuildContext context, String details) async {
+  final l10n = AppLocalizations.of(context);
+  final messager = ScaffoldMessenger.maybeOf(context);
+  final ouvert = await launchUrl(
+    lienSignalement(
+      sujet: l10n.erreurCourrielSujet,
+      corps: l10n.erreurCourrielCorps(details),
+    ),
+  );
+  if (!ouvert) {
+    messager?.showSnackBar(
+      SnackBar(content: Text(l10n.erreurCourrielImpossible)),
+    );
+  }
+}
+
 /// Écran « Un problème est survenu », affiché à la place de la page courante
 /// quand une erreur n'a pas été rattrapée (LUM-090).
 class EcranErreur extends ConsumerWidget {
@@ -36,7 +57,6 @@ class EcranErreur extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
-    final plateforme = kIsWeb ? 'web' : defaultTargetPlatform.name;
     return Scaffold(
       appBar: AppBar(title: Text(l10n.erreurTitre)),
       body: LargeurLisible(
@@ -46,22 +66,8 @@ class EcranErreur extends ConsumerWidget {
             Text(l10n.erreurTexte),
             const SizedBox(height: 16),
             FilledButton(
-              onPressed: () async {
-                final messager = ScaffoldMessenger.maybeOf(context);
-                final ouvert = await launchUrl(
-                  lienSignalement(
-                    sujet: l10n.erreurCourrielSujet,
-                    corps: l10n.erreurCourrielCorps(
-                      '${erreur.runtimeType} ($plateforme)',
-                    ),
-                  ),
-                );
-                if (!ouvert) {
-                  messager?.showSnackBar(
-                    SnackBar(content: Text(l10n.erreurCourrielImpossible)),
-                  );
-                }
-              },
+              onPressed: () =>
+                  signaler(context, '${erreur.runtimeType} ($plateforme)'),
               child: Text(l10n.erreurSignaler),
             ),
             const SizedBox(height: 8),

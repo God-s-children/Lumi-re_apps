@@ -1,17 +1,14 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/gen/app_localizations.dart';
 import 'largeur_lisible.dart';
 
-/// Écran provisoire du squelette (LUM-090) : un titre, une phrase qui dit
-/// que l'écran viendra plus tard, et des liens vers les écrans suivants.
-///
-/// Chaque écran réel le remplacera dans son propre ticket.
+/// Écran simple (LUM-090) : un titre, une phrase et des liens. Il ne sert
+/// plus qu'à la page introuvable.
 class EcranProvisoire extends StatelessWidget {
   const EcranProvisoire({
     required this.titre,
+    required this.texte,
     this.liens = const [],
-    this.texte,
     this.enTete = const [],
     this.enPlus = const [],
     super.key,
@@ -19,8 +16,8 @@ class EcranProvisoire extends StatelessWidget {
 
   final String titre;
 
-  /// Texte affiché sous le titre ; par défaut, « Cet écran sera construit… ».
-  final String? texte;
+  /// Texte affiché sous le titre.
+  final String texte;
 
   final List<LienProvisoire> liens;
 
@@ -32,7 +29,6 @@ class EcranProvisoire extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(title: Text(titre)),
       body: LargeurLisible(
@@ -40,7 +36,7 @@ class EcranProvisoire extends StatelessWidget {
           padding: const EdgeInsets.all(16) + marges,
           children: [
             ...enTete,
-            Text(texte ?? l10n.ecranProvisoire),
+            Text(texte),
             const SizedBox(height: 16),
             for (final lien in liens)
               Padding(
