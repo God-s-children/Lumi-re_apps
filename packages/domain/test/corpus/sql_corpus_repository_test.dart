@@ -10,6 +10,23 @@ import 'package:test/test.dart';
 
 import '../support/sqlite3_reader.dart';
 
+/// Retient les requêtes, pour demander ensuite leur plan à SQLite.
+class _Espion implements SqlReader {
+  _Espion(this._base);
+
+  final SqlReader _base;
+  final requetes = <(String, List<Object?>)>[];
+
+  @override
+  Future<List<Map<String, Object?>>> select(
+    String sql, [
+    List<Object?> arguments = const [],
+  ]) {
+    requetes.add((sql, arguments));
+    return _base.select(sql, arguments);
+  }
+}
+
 void main() {
   late Database db;
   late SqlCorpusRepository corpus;
@@ -45,6 +62,23 @@ void main() {
       35,
       41,
     ]);
+  });
+
+  test('les versets d\'un niveau se cherchent dans le livre, pas dans toute '
+      'la Bible (LUM-112)', () async {
+    final espion = _Espion(Sqlite3Reader(db));
+    await SqlCorpusRepository(
+      espion,
+      checksum: 'abc',
+    ).levelAnnotations('Mark', 1);
+    final (sql, parametres) = espion.requetes.single;
+    final plan = [
+      for (final r in db.select('EXPLAIN QUERY PLAN $sql', parametres))
+        '${r['detail']}',
+    ];
+    // D'abord le livre, puis l'annotation de chaque verset.
+    expect(plan.first, contains('(book_id=?)'));
+    expect(plan[1], contains('(verse_id=?)'));
   });
 
   test('versets de Marc 1 à 4, au même texte que les doublures', () async {

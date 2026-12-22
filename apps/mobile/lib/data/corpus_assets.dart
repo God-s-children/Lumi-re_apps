@@ -42,7 +42,14 @@ class CorpusIntegrityException implements Exception {
 /// SHA-256 (LUM-016), et même taille quand le manifeste la donne. Lève une
 /// [CorpusIntegrityException] sinon, y compris si le manifeste n'a pas
 /// d'empreinte : un corpus qu'on ne peut pas vérifier n'est pas ouvert.
-void checkCorpusBytes(Uint8List bytes, Map<String, dynamic> manifest) {
+///
+/// [actualSha256] : l'empreinte de [bytes], en hexadécimal, si l'appelant
+/// l'a déjà calculée (le navigateur le fait bien plus vite, LUM-112).
+void checkCorpusBytes(
+  Uint8List bytes,
+  Map<String, dynamic> manifest, {
+  String? actualSha256,
+}) {
   final expected = manifest['sha256'];
   if (expected is! String || expected.isEmpty) {
     throw const CorpusIntegrityException(
@@ -55,7 +62,7 @@ void checkCorpusBytes(Uint8List bytes, Map<String, dynamic> manifest) {
       '${bytes.length} octets reçus, $size attendus.',
     );
   }
-  final actual = sha256.convert(bytes).toString();
+  final actual = actualSha256 ?? sha256.convert(bytes).toString();
   if (actual != expected.toLowerCase()) {
     throw CorpusIntegrityException(
       'empreinte SHA-256 $actual, $expected attendue.',
@@ -74,12 +81,18 @@ const int sqliteHeaderLength = 100;
 /// schéma [userVersion]. Drift trouve ainsi le corpus à la bonne version et
 /// n'a rien à y écrire à l'ouverture.
 Uint8List withUserVersion(Uint8List bytes, int userVersion) {
+  final copy = Uint8List.fromList(bytes);
+  setUserVersion(copy, userVersion);
+  return copy;
+}
+
+/// Comme [withUserVersion], mais dans [bytes] lui-même : sur le Web, copier
+/// 25 Mo entre JavaScript et WebAssembly se voit (LUM-112).
+void setUserVersion(Uint8List bytes, int userVersion) {
   if (bytes.length < sqliteHeaderLength) {
     throw const CorpusIntegrityException("ce n'est pas un fichier SQLite.");
   }
-  final copy = Uint8List.fromList(bytes);
-  ByteData.sublistView(copy).setUint32(_userVersionOffset, userVersion);
-  return copy;
+  ByteData.sublistView(bytes).setUint32(_userVersionOffset, userVersion);
 }
 
 /// Le numéro de schéma inscrit dans [header], le début d'un fichier SQLite ;

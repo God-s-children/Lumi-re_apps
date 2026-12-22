@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-112, poids et démarrage
+
+**Fait (branche `lum-112-poids-et-demarrage`, partie de `lum-104-clavier-et-site`)**
+- Site : une page d'attente s'affiche tout de suite, puis l'introduction pendant que le corpus se télécharge. Sur une 4G simulée, l'introduction arrive en 8 s au lieu de 25, et la première question en 29 s au lieu de 47.
+- Site : la somme de contrôle du corpus est calculée par le navigateur ; la page ne se fige plus 6 s.
+- **Paquet `domain`, à relire par Elie** : `SqlCorpusRepository.levelAnnotations` lit les versets du livre d'abord (`CROSS JOIN`). SQLite parcourait toute la Bible à chaque niveau. Mêmes réponses sur les 398 niveaux du corpus 0.2.0, treize fois plus vite. Un test vérifie le plan de la requête.
+- Mesures et objectif Web dans `docs/qualite/performances.md`.
+
+**À décider à deux** : l'application installée pèse environ 55 Mo sur Android, le ticket en demande moins de 50.
+
+**Reste** : démarrage et mémoire sur le POCO X5 5G (commandes dans `performances.md`).
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-104, clavier, onglet et icône du site
 
 **Fait (branche `lum-104-clavier-et-site`, partie de `lum-101-accessibilite`)**
