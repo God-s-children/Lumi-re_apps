@@ -2,9 +2,11 @@
 // jour ou nuit) et se garde d'une ouverture à l'autre.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lumiere/app/app.dart';
 import 'package:lumiere/app/theme.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
 import 'package:lumiere/providers/apparence.dart';
+import 'package:lumiere/providers/routeur.dart';
 import 'package:lumiere/ui/screens/ecran_parametres.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -97,5 +99,46 @@ void main() {
       find.byType(RadioGroup<ThemeMode>),
     );
     expect(groupe.groupValue, ThemeMode.system);
+  });
+
+  group('taille du texte', () {
+    test('elle s\'ajoute au réglage de l\'appareil, jusqu\'au double', () {
+      double echelle(TailleTexte t, double appareil) =>
+          t.appliquer(TextScaler.linear(appareil)).scale(10) / 10;
+      expect(echelle(TailleTexte.normale, 1.3), closeTo(1.3, 1e-9));
+      expect(echelle(TailleTexte.grande, 1), closeTo(1.3, 1e-9));
+      expect(echelle(TailleTexte.tresGrande, 1.5), 2);
+      // Un appareil réglé plus grand encore n'est jamais réduit.
+      expect(echelle(TailleTexte.tresGrande, 2.5), closeTo(2.5, 1e-9));
+    });
+
+    testWidgets('toute l\'application grandit, et le choix se garde', (
+      tester,
+    ) async {
+      final prefs = await preferences({IntroVue.cle: true});
+      final routeur = creerRouteur(adresseInitiale: '/parametres');
+      addTearDown(routeur.dispose);
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [
+            preferencesProvider.overrideWithValue(prefs),
+            routeurProvider.overrideWithValue(routeur),
+          ],
+          child: const LumiereApp(),
+        ),
+      );
+      await tester.pumpAndSettle();
+      final titre = find.text('Apparence');
+      final avant = tester.getSize(titre).height;
+      await tester.scrollUntilVisible(find.text('Très grande'), 100);
+      await tester.ensureVisible(find.text('Très grande'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Très grande'));
+      await tester.pumpAndSettle();
+      expect(prefs.getString(ChoixTaille.cle), 'tresGrande');
+      await tester.drag(find.byType(ListView), const Offset(0, 2000));
+      await tester.pumpAndSettle();
+      expect(tester.getSize(titre).height, greaterThan(avant * 1.4));
+    });
   });
 }

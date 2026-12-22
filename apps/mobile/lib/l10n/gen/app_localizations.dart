@@ -352,17 +352,257 @@ abstract class AppLocalizations {
   /// **'À propos'**
   String get aProposTitre;
 
-  /// No description provided for @introTitre.
+  /// No description provided for @introPasser.
   ///
   /// In fr, this message translates to:
-  /// **'Introduction'**
-  String get introTitre;
+  /// **'Passer'**
+  String get introPasser;
 
-  /// No description provided for @ecranProvisoire.
+  /// No description provided for @introSuivant.
   ///
   /// In fr, this message translates to:
-  /// **'Cette page arrive bientôt.'**
-  String get ecranProvisoire;
+  /// **'Suivant'**
+  String get introSuivant;
+
+  /// No description provided for @introCommencer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commencer'**
+  String get introCommencer;
+
+  /// No description provided for @introEtape.
+  ///
+  /// In fr, this message translates to:
+  /// **'Étape {n} sur {total}'**
+  String introEtape(int n, int total);
+
+  /// No description provided for @introPrincipeTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'La Bible, en questions'**
+  String get introPrincipeTitre;
+
+  /// No description provided for @introPrincipe.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avancez livre par livre, à votre rythme. Chaque question vient du texte de la Bible Louis Segond 1910.'**
+  String get introPrincipe;
+
+  /// No description provided for @introRevisionTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce qui échappe revient'**
+  String get introRevisionTitre;
+
+  /// No description provided for @introRevision.
+  ///
+  /// In fr, this message translates to:
+  /// **'Un verset manqué revient le lendemain. Chaque bonne réponse l\'éloigne un peu plus, puis il quitte la révision. Une erreur le ramène au lendemain.'**
+  String get introRevision;
+
+  /// No description provided for @introRevisionDelais.
+  ///
+  /// In fr, this message translates to:
+  /// **'Délais de révision, en jours'**
+  String get introRevisionDelais;
+
+  /// No description provided for @introCompteTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun compte à créer'**
+  String get introCompteTitre;
+
+  /// No description provided for @introCompte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre progression reste sur cet appareil. Pour ne pas la perdre, exportez de temps en temps une sauvegarde depuis les paramètres.'**
+  String get introCompte;
+
+  /// No description provided for @parametresTaille.
+  ///
+  /// In fr, this message translates to:
+  /// **'Taille du texte'**
+  String get parametresTaille;
+
+  /// No description provided for @parametresTailleNormale.
+  ///
+  /// In fr, this message translates to:
+  /// **'Normale'**
+  String get parametresTailleNormale;
+
+  /// No description provided for @parametresTailleGrande.
+  ///
+  /// In fr, this message translates to:
+  /// **'Grande'**
+  String get parametresTailleGrande;
+
+  /// No description provided for @parametresTailleTresGrande.
+  ///
+  /// In fr, this message translates to:
+  /// **'Très grande'**
+  String get parametresTailleTresGrande;
+
+  /// No description provided for @parametresTailleDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'S\'ajoute au réglage de votre appareil'**
+  String get parametresTailleDetail;
+
+  /// No description provided for @parametresAide.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aide et informations'**
+  String get parametresAide;
+
+  /// No description provided for @parametresSignaler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Signaler un problème'**
+  String get parametresSignaler;
+
+  /// No description provided for @parametresSignalerDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouvre un courriel, que vous relisez avant de l\'envoyer'**
+  String get parametresSignalerDetail;
+
+  /// No description provided for @parametresAProposDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sources du texte, licences, confidentialité'**
+  String get parametresAProposDetail;
+
+  /// No description provided for @reinitTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Recommencer un livre'**
+  String get reinitTitre;
+
+  /// No description provided for @reinitDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Efface votre progression dans ce livre'**
+  String get reinitDetail;
+
+  /// No description provided for @reinitChoix.
+  ///
+  /// In fr, this message translates to:
+  /// **'Quel livre recommencer ?'**
+  String get reinitChoix;
+
+  /// No description provided for @reinitAucun.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous n\'avez encore commencé aucun livre.'**
+  String get reinitAucun;
+
+  /// No description provided for @reinitQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Recommencer {livre} ?'**
+  String reinitQuestion(String livre);
+
+  /// No description provided for @reinitExplication.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre pourcentage, vos niveaux ouverts et vos versets à revoir de ce livre seront effacés. Les autres livres ne changent pas.'**
+  String get reinitExplication;
+
+  /// No description provided for @reinitContinuer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer'**
+  String get reinitContinuer;
+
+  /// No description provided for @reinitAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler'**
+  String get reinitAnnuler;
+
+  /// No description provided for @reinitSeconde.
+  ///
+  /// In fr, this message translates to:
+  /// **'Effacer {livre} pour de bon ?'**
+  String reinitSeconde(String livre);
+
+  /// No description provided for @reinitSecondeExplication.
+  ///
+  /// In fr, this message translates to:
+  /// **'Il n\'y a pas de retour en arrière : importer une ancienne sauvegarde ne rendra pas cette progression.'**
+  String get reinitSecondeExplication;
+
+  /// No description provided for @reinitEffacer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Effacer'**
+  String get reinitEffacer;
+
+  /// No description provided for @reinitFait.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre} repart de zéro.'**
+  String reinitFait(String livre);
+
+  /// No description provided for @reinitEchec.
+  ///
+  /// In fr, this message translates to:
+  /// **'La progression n\'a pas pu être effacée. Rien n\'a changé.'**
+  String get reinitEchec;
+
+  /// No description provided for @aProposTexteTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le texte'**
+  String get aProposTexteTitre;
+
+  /// No description provided for @aProposSegond.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bible Louis Segond 1910, domaine public. Texte numérique : eBible.org. Canon protestant de 66 livres.'**
+  String get aProposSegond;
+
+  /// No description provided for @aProposOpenBible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Références croisées : OpenBible.info, licence CC-BY.'**
+  String get aProposOpenBible;
+
+  /// No description provided for @aProposOpenBibleDetail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Elles servent à repérer les versets les plus connus.'**
+  String get aProposOpenBibleDetail;
+
+  /// No description provided for @aProposVoirSource.
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir le site {site}'**
+  String aProposVoirSource(String site);
+
+  /// No description provided for @aProposApplicationTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'L\'application'**
+  String get aProposApplicationTitre;
+
+  /// No description provided for @aProposVersion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Version de l\'application : {version}'**
+  String aProposVersion(String version);
+
+  /// No description provided for @aProposCorpus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Version du texte et des annotations : {version}'**
+  String aProposCorpus(String version);
+
+  /// No description provided for @aProposLicences.
+  ///
+  /// In fr, this message translates to:
+  /// **'Licences des bibliothèques et des polices'**
+  String get aProposLicences;
 
   /// No description provided for @pageIntrouvableTitre.
   ///

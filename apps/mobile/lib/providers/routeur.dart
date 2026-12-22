@@ -5,6 +5,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../bible/plan_bible.dart';
 import '../data/livres_provisoires.dart';
 
+import 'apparence.dart';
 import '../ui/screens/ecran_a_propos.dart';
 import '../ui/screens/ecran_accueil.dart';
 import '../ui/screens/ecran_bible.dart';
@@ -26,8 +27,19 @@ part 'routeur.g.dart';
 /// remonte d'un niveau (série → livre → accueil, lecture → table des
 /// livres → accueil). Sur le Web, `context.go` met à jour l'adresse, et le
 /// bouton « précédent » du navigateur suit l'historique.
-GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
+///
+/// Tant que [introAVoir] est vrai, l'accueil mène à l'introduction
+/// (LUM-102). Les autres adresses s'ouvrent directement : un lien partagé,
+/// ou la page de suppression du compte.
+GoRouter creerRouteur({
+  String adresseInitiale = '/',
+  bool Function()? introAVoir,
+}) => GoRouter(
   initialLocation: adresseInitiale,
+  redirect: (context, state) =>
+      state.matchedLocation == '/' && (introAVoir?.call() ?? false)
+      ? '/intro'
+      : null,
   errorBuilder: (context, state) => const EcranIntrouvable(),
   routes: [
     GoRoute(
@@ -125,6 +137,12 @@ GoRouter creerRouteur({String adresseInitiale = '/'}) => GoRouter(
               path: 'compte',
               builder: (context, state) => const EcranCompteBranche(),
             ),
+            // La même page que `/a-propos` : d'ici, le retour ramène aux
+            // paramètres.
+            GoRoute(
+              path: 'a-propos',
+              builder: (context, state) => const EcranAPropos(),
+            ),
           ],
         ),
         // Page publique demandée par Google Play : comment supprimer son
@@ -156,7 +174,7 @@ Widget _fondu(
 /// Le routeur de l'application, gardé en vie pour toute sa durée.
 @Riverpod(keepAlive: true)
 GoRouter routeur(Ref ref) {
-  final routeur = creerRouteur();
+  final routeur = creerRouteur(introAVoir: () => !ref.read(introVueProvider));
   ref.onDispose(routeur.dispose);
   return routeur;
 }

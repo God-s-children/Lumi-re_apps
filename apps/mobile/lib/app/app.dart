@@ -41,17 +41,31 @@ class LumiereApp extends ConsumerWidget {
         supportedLocales: AppLocalizations.supportedLocales,
         builder: (context, page) {
           final erreur = ref.watch(erreurGlobaleProvider);
-          if (erreur != null) return EcranErreur(erreur: erreur);
-          // Sur le Web, le premier démarrage télécharge le corpus : écran de
-          // chargement avec une barre de progression (LUM-092).
-          if (kIsWeb) {
-            final donnees = ref.watch(coucheDonneesProvider);
-            if (donnees.hasError) return EcranErreur(erreur: donnees.error!);
-            if (!donnees.hasValue) return const EcranChargement();
+          final Widget contenu;
+          if (erreur != null) {
+            contenu = EcranErreur(erreur: erreur);
+          } else {
+            contenu = _selonDonnees(ref, page!);
           }
-          return page!;
+          final taille = ref.watch(choixTailleProvider);
+          return MediaQuery(
+            data: MediaQuery.of(context).copyWith(
+              textScaler: taille.appliquer(MediaQuery.textScalerOf(context)),
+            ),
+            child: contenu,
+          );
         },
       ),
     );
+  }
+
+  /// Sur le Web, le premier démarrage télécharge le corpus : écran de
+  /// chargement avec une barre de progression (LUM-092).
+  Widget _selonDonnees(WidgetRef ref, Widget page) {
+    if (!kIsWeb) return page;
+    final donnees = ref.watch(coucheDonneesProvider);
+    if (donnees.hasError) return EcranErreur(erreur: donnees.error!);
+    if (!donnees.hasValue) return const EcranChargement();
+    return page;
   }
 }

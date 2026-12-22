@@ -242,6 +242,13 @@ void main() {
     // 5. Un jour plus tard sur l'horloge de test (outils des paramètres).
     await revenirAccueil(tester);
     await toucher(tester, find.byTooltip('Paramètres'));
+    // Les outils de test sont en bas des paramètres.
+    await attendre(tester, find.text('Apparence'));
+    await tester.scrollUntilVisible(
+      find.text("Avancer d'un jour"),
+      400,
+      scrollable: find.byType(Scrollable).first,
+    );
     await toucher(tester, find.text('Avancer d\'un jour'));
     await attendre(tester, find.text('Horloge : avancée d\'1 jour.'));
     await revenirAccueil(tester);

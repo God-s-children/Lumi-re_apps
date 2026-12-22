@@ -1,5 +1,21 @@
 # Passation entre développeurs
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-102, introduction, paramètres et « À propos »
+
+**Fait (branche `lum-102-introduction-a-propos`, depuis `main` après #230 et #231)**
+- Introduction en trois pages (`/intro`), au premier lancement seulement : le principe, la révision (délais lus dans `leitnerIntervalsDays`), aucun compte. Le routeur y mène depuis `/` tant que la préférence `introVue` manque ; un lien direct vers une autre adresse s'ouvre sans elle.
+- « À propos » (`/a-propos`, et `/parametres/a-propos`) : les mentions des deux fiches `LICENCE.md`, les versions de l'application et du corpus, les licences, la politique de confidentialité.
+- Paramètres : taille du texte (s'ajoute au réglage de l'appareil, jusqu'au double), recommencer un livre après deux confirmations (PROG-12), « Signaler un problème ».
+- Repris de `sauvegarde-local-13-decembre`, adapté aux préférences et au style de `main`.
+
+**À savoir** : la version affichée (`versionApplication`) est écrite dans le code ; un test échoue si elle diffère de `pubspec.yaml`. Une installation déjà en place verra l'introduction une fois, après la mise à jour. La CI rouge de cette PR venait du formatage de `scene_accueil.dart`, arrivé avec #230 et corrigé par #233.
+
+**Vérifié** : suite de l'application et analyse ; Chrome et émulateur Android ; scénario J1.
+
+**Reste** : l'interrupteur des rapports de plantage arrive avec LUM-107 ; `adresseSignalement` est vide, donc le courriel s'ouvre sans destinataire tant que l'adresse de contact n'est pas choisie (LUM-108).
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-100, exporter et importer sa progression
 
 **Fait (branche `lum-100-sauvegarde`, depuis `main` après #224 à #227)**

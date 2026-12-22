@@ -77,7 +77,8 @@ void main() {
     '/livre/Mark/revision': 'Révision : Marc',
     '/parametres': 'Paramètres',
     '/a-propos': 'À propos',
-    '/intro': 'Introduction',
+    '/parametres/a-propos': 'À propos',
+    '/intro': 'La Bible, en questions',
     '/bible': 'TABLE DES LIVRES',
     '/bible/Mark/1': 'MARC 1',
   };
@@ -143,7 +144,7 @@ void main() {
     ) async {
       await ouvrir(tester, '/');
       expect(find.text('Choisir un livre'), findsOneWidget);
-      expect(find.text('Introduction'), findsNothing);
+      expect(find.text('La Bible, en questions'), findsNothing);
       expect(find.text('À propos'), findsNothing);
       // Les paramètres ont maintenant un vrai réglage (le thème jour ou
       // nuit) : ils sont ouverts à tous, depuis l'icône en haut à droite.
@@ -153,13 +154,6 @@ void main() {
       expect(find.text('Cette page arrive bientôt.'), findsNothing);
     });
 
-    testWidgets('une page pas encore faite parle à l\'utilisateur, pas au '
-        'développeur', (tester) async {
-      await ouvrir(tester, '/a-propos');
-      expect(find.text('Cette page arrive bientôt.'), findsOneWidget);
-      expect(find.textContaining('ticket'), findsNothing);
-    });
-
     testWidgets('le bandeau du stockage conseille un export, et les '
         'paramètres le proposent', (tester) async {
       expect(
@@ -167,6 +161,10 @@ void main() {
         contains('exporter une sauvegarde depuis les paramètres'),
       );
       await ouvrir(tester, '/parametres');
+      await tester.scrollUntilVisible(
+        find.text('Exporter ma progression'),
+        200,
+      );
       expect(find.text('Exporter ma progression'), findsOneWidget);
     });
   });
