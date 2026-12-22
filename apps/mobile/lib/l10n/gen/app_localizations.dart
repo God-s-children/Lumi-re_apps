@@ -187,7 +187,7 @@ abstract class AppLocalizations {
   /// No description provided for @livreProgression.
   ///
   /// In fr, this message translates to:
-  /// **'{vus} versets vus sur {total} ({pourcentage} %)'**
+  /// **'{vus, plural, =0{0 verset vu} =1{1 verset vu} other{{vus} versets vus}} sur {total} ({pourcentage} %)'**
   String livreProgression(int vus, int total, int pourcentage);
 
   /// No description provided for @livreEtatVerrouille.
@@ -670,6 +670,36 @@ abstract class AppLocalizations {
   /// **'Lumière télécharge les versets une seule fois : ensuite, l\'application démarre directement.'**
   String get chargementCorpusDetail;
 
+  /// No description provided for @autreOngletTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lumière est ouverte dans un autre onglet'**
+  String get autreOngletTitre;
+
+  /// No description provided for @autreOngletTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pour que vos réponses ne se mélangent pas, Lumière ne s\'utilise que dans un onglet à la fois. Vous pouvez fermer l\'autre, ou continuer ici : vous retrouverez votre progression.'**
+  String get autreOngletTexte;
+
+  /// No description provided for @autreOngletContinuer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer ici'**
+  String get autreOngletContinuer;
+
+  /// No description provided for @erreurStockageTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre navigateur ne donne plus accès aux données de Lumière. Elles ont peut-être été effacées. Rechargez la page ; si votre progression n\'est plus là et que vous avez exporté une sauvegarde, vous pourrez l\'importer depuis les paramètres.'**
+  String get erreurStockageTexte;
+
+  /// No description provided for @erreurRecharger.
+  ///
+  /// In fr, this message translates to:
+  /// **'Recharger la page'**
+  String get erreurRecharger;
+
   /// No description provided for @bandeauStockage.
   ///
   /// In fr, this message translates to:
@@ -826,6 +856,12 @@ abstract class AppLocalizations {
   /// **'Mot manquant'**
   String get questionTrouUnique;
 
+  /// Ce que dit le lecteur d'écran à la place de « 3/12 ».
+  ///
+  /// In fr, this message translates to:
+  /// **'Question {n} sur {total}'**
+  String questionProgressionLue(int n, int total);
+
   /// No description provided for @questionMonter.
   ///
   /// In fr, this message translates to:
@@ -837,6 +873,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Descendre'**
   String get questionDescendre;
+
+  /// No description provided for @questionMonterElement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Monter : {element}'**
+  String questionMonterElement(String element);
+
+  /// No description provided for @questionDescendreElement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Descendre : {element}'**
+  String questionDescendreElement(String element);
+
+  /// Un élément à remettre dans l'ordre, pour le lecteur d'écran.
+  ///
+  /// In fr, this message translates to:
+  /// **'Place {n} sur {total} : {element}'**
+  String questionPlace(int n, int total, String element);
 
   /// No description provided for @questionJuste.
   ///
@@ -939,6 +993,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Vous avez vu tous les versets de ce niveau.'**
   String get serieEpuisee;
+
+  /// No description provided for @serieVerrouillee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce niveau est encore verrouillé. Validez {n} séries du niveau précédent pour l\'ouvrir.'**
+  String serieVerrouillee(int n);
 
   /// No description provided for @serieTerminee.
   ///

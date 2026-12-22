@@ -17,6 +17,7 @@ import '../bilan/vue_bilan.dart';
 import '../question/vue_question.dart';
 import '../widgets/indicateur_calcul.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/titre_barre.dart';
 
 /// Série de questions d'un niveau (route `/livre/:id/niveau/:n/serie`,
 /// LUM-097), avec le retour après chaque question et le bilan de fin
@@ -58,6 +59,9 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
   /// générateur n'a pas de question nouvelle à poser sur eux (GEN-09).
   bool _revisionSansQuestion = false;
 
+  /// Niveau encore verrouillé, demandé par son adresse.
+  bool _verrouille = false;
+
   @override
   void initState() {
     super.initState();
@@ -94,19 +98,23 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
           );
     // Pas de révision : parce qu'il n'y a pas assez de versets dus, ou parce
     // qu'il n'y a plus de question nouvelle ? Le message doit dire vrai.
+    // Et pas de découverte : niveau épuisé, ou encore verrouillé ?
+    final livre = session == null
+        ? await chargerEtatLivre(donnees, widget.idLivre, maintenant: horloge())
+        : null;
     final sansQuestion =
-        session == null &&
-        niveau == null &&
-        (await chargerEtatLivre(
-          donnees,
-          widget.idLivre,
-          maintenant: horloge(),
-        )).revisionProposee;
+        livre != null && niveau == null && livre.revisionProposee;
+    final verrouille =
+        livre != null &&
+        livre.niveaux.any(
+          (n) => n.niveau == niveau && n.etat == LevelState.locked,
+        );
     // La barre du haut (bouton « Abandonner ») dépend aussi de la session.
     if (mounted) {
       setState(() {
         _session = session;
         _revisionSansQuestion = sansQuestion;
+        _verrouille = verrouille;
       });
       _journalChange();
     }
@@ -177,16 +185,28 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
     final l10n = AppLocalizations.of(context);
     final session = _session;
     final enJeu = session != null && !session.finie;
+    final croix = MediaQuery.textScalerOf(context).scale(16) > 20;
     return Scaffold(
-      appBar: AppBar(
-        title: Text(
-          widget.niveau == null
-              ? l10n.revisionTitre(widget.nomLivre)
-              : l10n.serieTitre(widget.nomLivre, widget.niveau!),
-        ),
+      appBar: barreTitre(
+        context,
+        widget.niveau == null
+            ? l10n.revisionTitre(widget.nomLivre)
+            : l10n.serieTitre(widget.nomLivre, widget.niveau!),
+        placeActions: !enJeu
+            ? 0
+            : croix
+            ? 48
+            : 140,
         bottom: const IndicateurCalcul(),
         actions: [
-          if (enJeu)
+          // Texte agrandi : une croix, pour laisser sa place au titre.
+          if (enJeu && croix)
+            IconButton(
+              onPressed: _abandonner,
+              tooltip: l10n.questionAbandonner,
+              icon: const Icon(Icons.close),
+            )
+          else if (enJeu)
             TextButton(
               onPressed: _abandonner,
               child: Text(l10n.questionAbandonner),
@@ -203,7 +223,9 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
           final s = etat.data;
           if (s == null) {
             return _fin(
-              widget.niveau != null
+              _verrouille
+                  ? l10n.serieVerrouillee(passedSeriesToUnlockNextLevel)
+                  : widget.niveau != null
                   ? l10n.serieEpuisee
                   : _revisionSansQuestion
                   ? l10n.revisionSansQuestion

@@ -178,7 +178,7 @@ void main() {
     // Les noms propres présents dans ces versets.
     final norms = [for (final v in verses) ' ${v['text_norm']} '];
     for (final n in db.select(
-      'SELECT * FROM proper_names ORDER BY forme_norm',
+      'SELECT * FROM proper_names ORDER BY forme_norm, canonique',
     )) {
       final forme = ' ${n['forme_norm']} ';
       if (norms.any((t) => t.contains(forme))) insert('proper_names', n.values);

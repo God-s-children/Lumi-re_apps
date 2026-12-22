@@ -27,7 +27,9 @@ Question? generateFillBlankTyped({
 }) {
   if (!annotation.eligible || annotation.maskableWords.isEmpty) return null;
   final settings = gridRowSettings(gridRow);
-  final severity = settings.severity ?? Severity.normal;
+  // Lignes 1 à 3 : TROU_CHOIX seulement. Sans sévérité, pas de TROU_LIBRE.
+  final severity = settings.severity;
+  if (severity == null) return null;
   final rng = Prng(seed);
 
   final words = knowledgeWords(verse, annotation, contextTexts: contextTexts);

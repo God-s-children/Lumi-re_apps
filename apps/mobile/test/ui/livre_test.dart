@@ -5,6 +5,7 @@
 import 'package:domain/domain.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
+import 'package:lumiere/l10n/gen/app_localizations_fr.dart';
 import 'package:lumiere/livre/etat_livre.dart';
 import 'package:lumiere/ui/livre/vue_livre.dart';
 import 'package:material_ui/material_ui.dart';
@@ -54,6 +55,15 @@ Future<Appels> afficher(WidgetTester tester, EtatLivre etat) async {
 }
 
 void main() {
+  test('0, 1 ou plusieurs versets vus : en français, zéro est au singulier '
+      'mais reste zéro', () {
+    String progression(int vus) =>
+        AppLocalizationsFr().livreProgression(vus, 650, 0);
+    expect(progression(0), '0 verset vu sur 650 (0 %)');
+    expect(progression(1), '1 verset vu sur 650 (0 %)');
+    expect(progression(2), '2 versets vus sur 650 (0 %)');
+  });
+
   testWidgets('progression du livre', (tester) async {
     await afficher(tester, livre(const []));
     expect(find.text('37 versets vus sur 138 (26 %)'), findsOneWidget);

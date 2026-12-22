@@ -71,7 +71,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String livreProgression(int vus, int total, int pourcentage) {
-    return '$vus versets vus sur $total ($pourcentage %)';
+    String _temp0 = intl.Intl.pluralLogic(
+      vus,
+      locale: localeName,
+      other: '$vus versets vus',
+      one: '1 verset vu',
+      zero: '0 verset vu',
+    );
+    return '$_temp0 sur $total ($pourcentage %)';
   }
 
   @override
@@ -372,6 +379,23 @@ class AppLocalizationsFr extends AppLocalizations {
       'Lumière télécharge les versets une seule fois : ensuite, l\'application démarre directement.';
 
   @override
+  String get autreOngletTitre => 'Lumière est ouverte dans un autre onglet';
+
+  @override
+  String get autreOngletTexte =>
+      'Pour que vos réponses ne se mélangent pas, Lumière ne s\'utilise que dans un onglet à la fois. Vous pouvez fermer l\'autre, ou continuer ici : vous retrouverez votre progression.';
+
+  @override
+  String get autreOngletContinuer => 'Continuer ici';
+
+  @override
+  String get erreurStockageTexte =>
+      'Votre navigateur ne donne plus accès aux données de Lumière. Elles ont peut-être été effacées. Rechargez la page ; si votre progression n\'est plus là et que vous avez exporté une sauvegarde, vous pourrez l\'importer depuis les paramètres.';
+
+  @override
+  String get erreurRecharger => 'Recharger la page';
+
+  @override
   String get bandeauStockage =>
       'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.';
 
@@ -470,10 +494,30 @@ class AppLocalizationsFr extends AppLocalizations {
   String get questionTrouUnique => 'Mot manquant';
 
   @override
+  String questionProgressionLue(int n, int total) {
+    return 'Question $n sur $total';
+  }
+
+  @override
   String get questionMonter => 'Monter';
 
   @override
   String get questionDescendre => 'Descendre';
+
+  @override
+  String questionMonterElement(String element) {
+    return 'Monter : $element';
+  }
+
+  @override
+  String questionDescendreElement(String element) {
+    return 'Descendre : $element';
+  }
+
+  @override
+  String questionPlace(int n, int total, String element) {
+    return 'Place $n sur $total : $element';
+  }
 
   @override
   String get questionJuste => 'Juste !';
@@ -545,6 +589,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get serieEpuisee => 'Vous avez vu tous les versets de ce niveau.';
+
+  @override
+  String serieVerrouillee(int n) {
+    return 'Ce niveau est encore verrouillé. Validez $n séries du niveau précédent pour l\'ouvrir.';
+  }
 
   @override
   String serieTerminee(int score, int total) {

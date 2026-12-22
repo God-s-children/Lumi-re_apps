@@ -157,19 +157,65 @@ void main() {
       corps: lot,
       entetes: {'authorization': 'Bearer $alice'},
     );
-    final conflit = await corpsDe(
+    final reponse = await appel(
+      handler,
+      'POST',
+      '/v1/evenements',
+      corps: lot,
+      entetes: {'authorization': 'Bearer $bob'},
+    );
+    expect(reponse.statusCode, 409);
+    final conflit = await corpsDe(reponse);
+    expect(conflit['conflits'], 1);
+    expect(conflit['acceptes'], 0);
+    expect(conflit['idsEnConflit'], [identifiant(7)]);
+    expect(signales, isNotEmpty);
+  });
+
+  test(
+    'un lot mixte enregistre le reste et nomme les identifiants refusés',
+    () async {
+      final alice = await acces('alice');
+      final bob = await acces('bob');
       await appel(
         handler,
         'POST',
         '/v1/evenements',
-        corps: lot,
+        corps: {
+          'evenements': [evenementReponse(id: identifiant(7))],
+        },
+        entetes: {'authorization': 'Bearer $alice'},
+      );
+      final reponse = await appel(
+        handler,
+        'POST',
+        '/v1/evenements',
+        corps: {
+          'evenements': [
+            evenementReponse(id: identifiant(7)),
+            evenementReponse(id: identifiant(8)),
+          ],
+        },
         entetes: {'authorization': 'Bearer $bob'},
-      ),
-    );
-    expect(conflit['conflits'], 1);
-    expect(conflit['acceptes'], 0);
-    expect(signales, isNotEmpty);
-  });
+      );
+      expect(reponse.statusCode, 409);
+      final conflit = await corpsDe(reponse);
+      expect(conflit['acceptes'], 1);
+      expect(conflit['idsEnConflit'], [identifiant(7)]);
+      final page = await corpsDe(
+        await appel(
+          handler,
+          'GET',
+          '/v1/evenements?depuis=0',
+          entetes: {'authorization': 'Bearer $bob'},
+        ),
+      );
+      expect(
+        [for (final e in page['evenements'] as List) (e as Map)['event_id']],
+        [identifiant(8)],
+      );
+    },
+  );
 
   test('un lot de plus de 500 événements est refusé', () async {
     final jeton = await acces('alice');

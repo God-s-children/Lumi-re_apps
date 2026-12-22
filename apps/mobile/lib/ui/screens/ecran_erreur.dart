@@ -5,8 +5,10 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/erreur_globale.dart';
+import '../../providers/onglet.dart';
 import '../../providers/routeur.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/titre_barre.dart';
 
 /// Destinataire du courriel « Signaler ».
 ///
@@ -47,6 +49,24 @@ Future<void> signaler(BuildContext context, String details) async {
   }
 }
 
+/// Vrai si [erreur] vient d'un stockage devenu inutilisable : données du
+/// site effacées pendant l'usage, base illisible (LUM-113). La base ne
+/// revient pas toute seule : il faut recharger la page.
+///
+/// Reconnue à son texte : sur le Web, l'erreur arrive d'un worker, et Drift
+/// ne garde pas toujours son type.
+bool stockagePerdu(Object erreur) {
+  final code = RegExp(r'SqliteException\((\d+)\)').firstMatch('$erreur');
+  if (code == null) return false;
+  // Le code principal de SQLite est dans l'octet de poids faible.
+  return const {
+    10, // SQLITE_IOERR
+    11, // SQLITE_CORRUPT
+    14, // SQLITE_CANTOPEN
+    26, // SQLITE_NOTADB
+  }.contains(int.parse(code.group(1)!) & 0xff);
+}
+
 /// Écran « Un problème est survenu », affiché à la place de la page courante
 /// quand une erreur n'a pas été rattrapée (LUM-090).
 class EcranErreur extends ConsumerWidget {
@@ -57,30 +77,48 @@ class EcranErreur extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
+    final port = ref.watch(portOngletProvider);
+    final recharger = port.plusieursPossibles && stockagePerdu(erreur);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.erreurTitre)),
+      appBar: barreTitre(context, l10n.erreurTitre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,
           children: [
-            Text(l10n.erreurTexte),
+            Text(recharger ? l10n.erreurStockageTexte : l10n.erreurTexte),
             const SizedBox(height: 16),
-            FilledButton(
-              onPressed: () =>
-                  signaler(context, '${erreur.runtimeType} ($plateforme)'),
-              child: Text(l10n.erreurSignaler),
-            ),
-            const SizedBox(height: 8),
-            OutlinedButton(
-              onPressed: () {
-                ref.read(erreurGlobaleProvider.notifier).effacer();
-                ref.read(routeurProvider).go('/');
-              },
-              child: Text(l10n.retourAccueil),
-            ),
+            // Le stockage perdu ne revient pas à l'accueil : il faut
+            // recharger.
+            if (recharger) ...[
+              FilledButton(
+                onPressed: port.recharger,
+                child: Text(l10n.erreurRecharger),
+              ),
+              const SizedBox(height: 8),
+              OutlinedButton(
+                onPressed: () => _signaler(context),
+                child: Text(l10n.erreurSignaler),
+              ),
+            ] else ...[
+              FilledButton(
+                onPressed: () => _signaler(context),
+                child: Text(l10n.erreurSignaler),
+              ),
+              const SizedBox(height: 8),
+              OutlinedButton(
+                onPressed: () {
+                  ref.read(erreurGlobaleProvider.notifier).effacer();
+                  ref.read(routeurProvider).go('/');
+                },
+                child: Text(l10n.retourAccueil),
+              ),
+            ],
           ],
         ),
       ),
     );
   }
+
+  Future<void> _signaler(BuildContext context) =>
+      signaler(context, '${erreur.runtimeType} ($plateforme)');
 }

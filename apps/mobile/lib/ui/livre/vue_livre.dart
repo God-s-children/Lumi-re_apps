@@ -107,6 +107,9 @@ class _CarteNiveau extends StatelessWidget {
         : null;
     final attenue = theme.colorScheme.onSurfaceVariant;
     return Card(
+      // Chaque texte à part : fusionnés par la carte, ils se liraient avant
+      // le nom du niveau.
+      semanticContainer: false,
       margin: const EdgeInsets.only(bottom: 12),
       child: Padding(
         padding: const EdgeInsets.all(16),

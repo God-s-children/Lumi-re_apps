@@ -1,5 +1,5 @@
 {
-  "generatorVersion": "4",
+  "generatorVersion": "5",
   "patternId": "trueFalse",
   "bookId": "Demo",
   "entries": [
@@ -8,7 +8,7 @@
       "gridRow": 5,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "777cdf51dff35c8246a5281fee4ad074",
+        "fingerprint": "f397848f92810b381d52791393298bc9",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
@@ -28,7 +28,7 @@
           "mode": "true_false"
         },
         "seed": 1,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -37,13 +37,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "d4fce3ca9595ce41a6b3a36c753cf2dd",
+        "fingerprint": "e46b21a76532c69cca06571a943da40c",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison1 et le chemin1 avec le soleil1 près du pierre1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -57,7 +57,7 @@
           "mode": "true_false"
         },
         "seed": 2,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -66,13 +66,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "887ba720c35518686af059c21322f933",
+        "fingerprint": "7f4443cdd73c850b1dae978efdc1de29",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis1 et le berger1 avec le troupeau1 près du olive1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -86,7 +86,7 @@
           "mode": "true_false"
         },
         "seed": 3,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -95,13 +95,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "037bd9395e1943b021dd3626df905773",
+        "fingerprint": "ef2a60ae71bde0d4abc0752701766277",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison2 et le chemin2 avec le soleil2 près du pierre2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -115,7 +115,7 @@
           "mode": "true_false"
         },
         "seed": 4,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -124,13 +124,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "a0779e7a78d358d9ec44a16d16eab2d5",
+        "fingerprint": "8ac546115c9cf4e5709428cd8d856ea1",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis2 et le berger2 avec le troupeau2 près du olive2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -144,7 +144,7 @@
           "mode": "true_false"
         },
         "seed": 5,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -153,13 +153,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "4ace5037ddcc9acebc30c06971bf749d",
+        "fingerprint": "f13b98a1810db2970c66f5578ba50675",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison3 et le chemin3 avec le soleil3 près du pierre3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -173,7 +173,7 @@
           "mode": "true_false"
         },
         "seed": 6,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -182,7 +182,7 @@
       "gridRow": 5,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "3a5f3f103f7750ec657f96231d071146",
+        "fingerprint": "bec545b2531826efdbe687223a84a031",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
@@ -202,7 +202,7 @@
           "mode": "true_false"
         },
         "seed": 7,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -211,7 +211,7 @@
       "gridRow": 5,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "794984fe03c40b866735db0b93a22c28",
+        "fingerprint": "bbde49523cd704d38a5077fee0332a25",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
@@ -231,7 +231,7 @@
           "mode": "true_false"
         },
         "seed": 8,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -240,13 +240,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "df3b69763536994173d40e50a07ff096",
+        "fingerprint": "1bbb1775eb3fd549cab8a44a57947d71",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1 avec le temple1 près du huile1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -260,7 +260,7 @@
           "mode": "true_false"
         },
         "seed": 9,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -269,13 +269,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "8f503aa114ac700fb92d5f8be846c841",
+        "fingerprint": "5e7a5017e610a8b9e590917922cbe5ae",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin1 et le ble1 avec le orge1 près du miel1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -289,7 +289,7 @@
           "mode": "true_false"
         },
         "seed": 10,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -298,13 +298,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "351963f8e7bd49ecbd1f94a97fac5094",
+        "fingerprint": "2d102604d93b76fcd6fc20bcd55eb5fe",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2 avec le temple2 près du huile2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -318,7 +318,7 @@
           "mode": "true_false"
         },
         "seed": 11,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -327,13 +327,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "5a673dfd6a98c7f520ceba65d7dafa70",
+        "fingerprint": "fcf836980d9d449afea44534ccb0fe33",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin2 et le ble2 avec le orge2 près du miel2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -347,7 +347,7 @@
           "mode": "true_false"
         },
         "seed": 12,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -356,13 +356,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "506a144f298f894fe72e5905e47313f6",
+        "fingerprint": "d62e41b2d315fbc664699ad740db76e8",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3 avec le temple3 près du huile3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -376,7 +376,7 @@
           "mode": "true_false"
         },
         "seed": 13,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -385,7 +385,7 @@
       "gridRow": 5,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "041be760fc7ac7e74b474158be34671b",
+        "fingerprint": "17bc8e34f06ded878acd78e437697448",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
@@ -405,7 +405,7 @@
           "mode": "true_false"
         },
         "seed": 14,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -414,7 +414,7 @@
       "gridRow": 5,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "ac679fb15a808f5622edd82579c65a9e",
+        "fingerprint": "d2ac45c6fca46931681b4e3a25f73242",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
@@ -434,7 +434,7 @@
           "mode": "true_false"
         },
         "seed": 15,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -443,13 +443,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "e9fcacf4bb5d917f61024350c3c45eef",
+        "fingerprint": "4a03455086167d86aa0c868dba6d408e",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable1 et le montagne1 avec le vallee1 près du jardin1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -463,7 +463,7 @@
           "mode": "true_false"
         },
         "seed": 16,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -472,13 +472,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "f96d9cca42bc8e994ca2500a9efecbde",
+        "fingerprint": "0ffc0e1da94fffefee6c80140aa630bc",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait1 et le farine1 avec le sel1 près du encens1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -492,7 +492,7 @@
           "mode": "true_false"
         },
         "seed": 17,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -501,13 +501,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "4a7b2bf4800ad72be477de89b4288833",
+        "fingerprint": "e260da916b8616d5d535303b99482bee",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable2 et le montagne2 avec le vallee2 près du jardin2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -521,7 +521,7 @@
           "mode": "true_false"
         },
         "seed": 18,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -530,13 +530,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "81474a8653d4dab0b31e736c5ffe0e44",
+        "fingerprint": "6636b1a1a2e972eababeb15674fc4005",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait2 et le farine2 avec le sel2 près du encens2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -550,7 +550,7 @@
           "mode": "true_false"
         },
         "seed": 19,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -559,13 +559,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "4c83054a213b109118d39c7305208c72",
+        "fingerprint": "d87b769719c35588b84fdd3efb33ec71",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable3 et le montagne3 avec le vallee3 près du jardin3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -579,7 +579,7 @@
           "mode": "true_false"
         },
         "seed": 20,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -588,7 +588,7 @@
       "gridRow": 5,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "f3daaf7d8ea93990dcd87c1ef8142c08",
+        "fingerprint": "485b7fcb2646e14fec8a53dd608b4e93",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
@@ -608,7 +608,7 @@
           "mode": "true_false"
         },
         "seed": 21,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -617,7 +617,7 @@
       "gridRow": 5,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "cc3c8999d12546be39a62ef3633583cb",
+        "fingerprint": "dd33e414c85c9d0f971458d25294ff57",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
@@ -637,7 +637,7 @@
           "mode": "true_false"
         },
         "seed": 22,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -646,13 +646,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "8ab9c7b520fdeed0cfcb67adbefed984",
+        "fingerprint": "cf497bdbe7b1592505aa04760830c9a9",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte1 et le lampe1 avec le table1 près du pain1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -666,7 +666,7 @@
           "mode": "true_false"
         },
         "seed": 23,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -675,13 +675,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "f8bff4bf062ddef10915eee6579a9f32",
+        "fingerprint": "2452aead1c989161f2b49223c28bd4cc",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin1 et le sceptre1 avec le couronne1 près du armure1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -695,7 +695,7 @@
           "mode": "true_false"
         },
         "seed": 24,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -704,13 +704,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "c2230e7b98c1dd3f979fdce0eca6c3cc",
+        "fingerprint": "e31c24d4f1c4a77c5993c7a1e5d167b8",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte2 et le lampe2 avec le table2 près du pain2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -724,7 +724,7 @@
           "mode": "true_false"
         },
         "seed": 25,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -733,13 +733,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "d6067f5e049920bfa48a6e614b4b618c",
+        "fingerprint": "7987f066003f0d1bf5ad4984ea14c547",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin2 et le sceptre2 avec le couronne2 près du armure2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -753,7 +753,7 @@
           "mode": "true_false"
         },
         "seed": 26,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -762,13 +762,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "e834125ce2400634252d00824124c850",
+        "fingerprint": "87a1bea3f30e194ceaa7bbbaf85eff62",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte3 et le lampe3 avec le table3 près du pain3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -782,7 +782,7 @@
           "mode": "true_false"
         },
         "seed": 27,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -791,7 +791,7 @@
       "gridRow": 5,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "da490bdcfcb3e59da12b6201f6938950",
+        "fingerprint": "8e32811a7f492a75909c784cde3b3c0f",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
@@ -811,7 +811,7 @@
           "mode": "true_false"
         },
         "seed": 28,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -820,7 +820,7 @@
       "gridRow": 5,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "bf9a198c4f9118524dff64b57440139b",
+        "fingerprint": "c600890c77309369aff70c2dc9e382f0",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
@@ -840,7 +840,7 @@
           "mode": "true_false"
         },
         "seed": 29,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -849,13 +849,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "58992469415df1eb905d18fbc4c37816",
+        "fingerprint": "3c5155502ac93b17dd86388e32d63631",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit1 et le arbre1 avec le rocher1 près du source1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -869,7 +869,7 @@
           "mode": "true_false"
         },
         "seed": 30,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -878,13 +878,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "3f7771f4365f665b33a4150430cb2dfe",
+        "fingerprint": "609bc8dcfe5633806eca822195e1836d",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee1 et le bouclier1 avec le casque1 près du sandale1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -898,7 +898,7 @@
           "mode": "true_false"
         },
         "seed": 31,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -907,13 +907,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "610a0be4f8aba82e0077911fa3bd046d",
+        "fingerprint": "5f33603629d8fa36c915773e4cfb98e8",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit2 et le arbre2 avec le rocher2 près du source2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -927,7 +927,7 @@
           "mode": "true_false"
         },
         "seed": 32,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -936,13 +936,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "b55c36e8504cd5333a8ad8785964a077",
+        "fingerprint": "f1b70587d9b0e9b92c304446a0a035e6",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee2 et le bouclier2 avec le casque2 près du sandale2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -956,7 +956,7 @@
           "mode": "true_false"
         },
         "seed": 33,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -965,7 +965,7 @@
       "gridRow": 5,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "2acb2a7a58ec969da3993e97c216f39d",
+        "fingerprint": "780638812228f5563a25c0d11e2809b7",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
@@ -985,7 +985,7 @@
           "mode": "true_false"
         },
         "seed": 34,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -994,7 +994,7 @@
       "gridRow": 5,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "dc755a5be670d16d231981f9c3030f5c",
+        "fingerprint": "327497b687ef41d71860aba0b929ce52",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
@@ -1014,7 +1014,7 @@
           "mode": "true_false"
         },
         "seed": 35,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1023,13 +1023,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "32ee1dd0edb48b3ebd5fce31a24fae66",
+        "fingerprint": "61b496bf10c7fc93837eaa72fae6f128",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire1 et le ancre1 avec le voile1 près du filet1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1043,7 +1043,7 @@
           "mode": "true_false"
         },
         "seed": 36,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1052,13 +1052,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "274fae07163f8a415026515ad2137f81",
+        "fingerprint": "413d0d4b1af9d81a0ace699f33f9e782",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture1 et le manteau1 avec le tunique1 près du anneau1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1072,7 +1072,7 @@
           "mode": "true_false"
         },
         "seed": 37,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1081,13 +1081,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "f89d0c519d84412594280e0946afbc09",
+        "fingerprint": "6f1339e87f38b2543f322998c2e20bb9",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire2 et le ancre2 avec le voile2 près du filet2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1101,7 +1101,7 @@
           "mode": "true_false"
         },
         "seed": 38,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1110,13 +1110,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "728c1c0ed2cfa676ad683fdba024e10a",
+        "fingerprint": "7f6b6a86f0e34f7fdd576e12601ac71e",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture2 et le manteau2 avec le tunique2 près du anneau2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1130,7 +1130,7 @@
           "mode": "true_false"
         },
         "seed": 39,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1139,7 +1139,7 @@
       "gridRow": 5,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "694a6cbe4ffb45e089b76bb185ad9cc7",
+        "fingerprint": "cd67fb27634463142a52614557531caf",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
@@ -1159,7 +1159,7 @@
           "mode": "true_false"
         },
         "seed": 40,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1168,7 +1168,7 @@
       "gridRow": 5,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "b6db0f1035baeefb18239eb694bf6350",
+        "fingerprint": "bb7b8b043e9e3d65b09e27e9c0d763c5",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
@@ -1188,7 +1188,7 @@
           "mode": "true_false"
         },
         "seed": 41,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1197,13 +1197,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "a6b7813a6bf8f80f36a0dbe055365144",
+        "fingerprint": "114935480d9867d6c0e7c867416c2fd7",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison1 et le chemin1 avec le soleil1 près du pierre1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1217,7 +1217,7 @@
           "mode": "true_false"
         },
         "seed": 42,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1226,13 +1226,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "10499d245cad3e2c0c0d5ec6a1c5e252",
+        "fingerprint": "aafb0624ce37d8a63357d187dc7898d9",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis1 et le berger1 avec le troupeau1 près du olive1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1246,7 +1246,7 @@
           "mode": "true_false"
         },
         "seed": 43,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1255,13 +1255,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "8ab4b13975e4a5bcb9e1e7c7b3b1bbf1",
+        "fingerprint": "b0465d572dcbf655563f4981cab14239",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison2 et le chemin2 avec le soleil2 près du pierre2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1275,7 +1275,7 @@
           "mode": "true_false"
         },
         "seed": 44,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1284,13 +1284,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "60bc82a82c704a586cb637f00bd33834",
+        "fingerprint": "8334332b8aa4022673c9553a43ef154e",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis2 et le berger2 avec le troupeau2 près du olive2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1304,7 +1304,7 @@
           "mode": "true_false"
         },
         "seed": 45,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1313,13 +1313,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "33dfc5e0e54884caecc944f228cb23f2",
+        "fingerprint": "0ca3788e2bca6414c4d24bed73ce8f07",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison3 et le chemin3 avec le soleil3 près du pierre3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1333,7 +1333,7 @@
           "mode": "true_false"
         },
         "seed": 46,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1342,7 +1342,7 @@
       "gridRow": 5,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "3a5f3f103f7750ec657f96231d071146",
+        "fingerprint": "bec545b2531826efdbe687223a84a031",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
@@ -1362,7 +1362,7 @@
           "mode": "true_false"
         },
         "seed": 47,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1371,7 +1371,7 @@
       "gridRow": 5,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "86fd323919824999c6b8559c664c7499",
+        "fingerprint": "eb20eb545c4b29db15f4402469aadb9f",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
@@ -1391,7 +1391,7 @@
           "mode": "true_false"
         },
         "seed": 48,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1400,13 +1400,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "df3b69763536994173d40e50a07ff096",
+        "fingerprint": "1bbb1775eb3fd549cab8a44a57947d71",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1 avec le temple1 près du huile1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1420,7 +1420,7 @@
           "mode": "true_false"
         },
         "seed": 49,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1429,13 +1429,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "8f503aa114ac700fb92d5f8be846c841",
+        "fingerprint": "5e7a5017e610a8b9e590917922cbe5ae",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin1 et le ble1 avec le orge1 près du miel1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1449,7 +1449,7 @@
           "mode": "true_false"
         },
         "seed": 50,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1458,13 +1458,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "351963f8e7bd49ecbd1f94a97fac5094",
+        "fingerprint": "2d102604d93b76fcd6fc20bcd55eb5fe",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2 avec le temple2 près du huile2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1478,7 +1478,7 @@
           "mode": "true_false"
         },
         "seed": 51,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1487,13 +1487,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "b2d26cf6144c6088f147439f8bffd86c",
+        "fingerprint": "e2f86ed2eb209f09649170816a19975a",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin2 et le ble2 avec le orge2 près du miel2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1507,7 +1507,7 @@
           "mode": "true_false"
         },
         "seed": 52,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1516,13 +1516,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "17e0356a52a19ac7f96dae3c9f03c006",
+        "fingerprint": "fa1e63c8e508833a66fc498beb4726df",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3 avec le temple3 près du huile3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1536,7 +1536,7 @@
           "mode": "true_false"
         },
         "seed": 53,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1545,7 +1545,7 @@
       "gridRow": 5,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "041be760fc7ac7e74b474158be34671b",
+        "fingerprint": "17bc8e34f06ded878acd78e437697448",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
@@ -1565,7 +1565,7 @@
           "mode": "true_false"
         },
         "seed": 54,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1574,7 +1574,7 @@
       "gridRow": 5,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "ac679fb15a808f5622edd82579c65a9e",
+        "fingerprint": "d2ac45c6fca46931681b4e3a25f73242",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
@@ -1594,7 +1594,7 @@
           "mode": "true_false"
         },
         "seed": 55,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1603,13 +1603,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "e9fcacf4bb5d917f61024350c3c45eef",
+        "fingerprint": "4a03455086167d86aa0c868dba6d408e",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable1 et le montagne1 avec le vallee1 près du jardin1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1623,7 +1623,7 @@
           "mode": "true_false"
         },
         "seed": 56,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1632,13 +1632,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "bc0f19b8db2a582a0b694a4fd70a93ae",
+        "fingerprint": "384eabff5cd4e46e7bb567a65a99209c",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait1 et le farine1 avec le sel1 près du encens1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1652,7 +1652,7 @@
           "mode": "true_false"
         },
         "seed": 57,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1661,13 +1661,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "4a7b2bf4800ad72be477de89b4288833",
+        "fingerprint": "e260da916b8616d5d535303b99482bee",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable2 et le montagne2 avec le vallee2 près du jardin2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1681,7 +1681,7 @@
           "mode": "true_false"
         },
         "seed": 58,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1690,13 +1690,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "4fe9e8eecf538f2aec064d6b0b2e6a2d",
+        "fingerprint": "7d21ca3e854e4c2038c9eb0782df9702",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait2 et le farine2 avec le sel2 près du encens2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1710,7 +1710,7 @@
           "mode": "true_false"
         },
         "seed": 59,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1719,13 +1719,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "00816ab48e686508fc2c9796471836b6",
+        "fingerprint": "ec2abcfa5f84717ee218506747d18333",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable3 et le montagne3 avec le vallee3 près du jardin3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1739,7 +1739,7 @@
           "mode": "true_false"
         },
         "seed": 60,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1748,7 +1748,7 @@
       "gridRow": 5,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "3f4dfe5ed80ea015f82487650fc1046e",
+        "fingerprint": "dfe2f34b335b0138c41a508083478ee6",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
@@ -1768,7 +1768,7 @@
           "mode": "true_false"
         },
         "seed": 61,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1777,7 +1777,7 @@
       "gridRow": 5,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "cc3c8999d12546be39a62ef3633583cb",
+        "fingerprint": "dd33e414c85c9d0f971458d25294ff57",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
@@ -1797,7 +1797,7 @@
           "mode": "true_false"
         },
         "seed": 62,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1806,13 +1806,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "9b6b16114cbae5edf5efbce04ff589d0",
+        "fingerprint": "8fd42efff47371cc2989bc1cd3d04a36",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte1 et le lampe1 avec le table1 près du pain1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1826,7 +1826,7 @@
           "mode": "true_false"
         },
         "seed": 63,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1835,13 +1835,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "f8bff4bf062ddef10915eee6579a9f32",
+        "fingerprint": "2452aead1c989161f2b49223c28bd4cc",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin1 et le sceptre1 avec le couronne1 près du armure1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1855,7 +1855,7 @@
           "mode": "true_false"
         },
         "seed": 64,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1864,13 +1864,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "c2230e7b98c1dd3f979fdce0eca6c3cc",
+        "fingerprint": "e31c24d4f1c4a77c5993c7a1e5d167b8",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte2 et le lampe2 avec le table2 près du pain2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1884,7 +1884,7 @@
           "mode": "true_false"
         },
         "seed": 65,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1893,13 +1893,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "4a3c1b1ebaf1466094b4ec2a7761a44f",
+        "fingerprint": "a2f39a029768ae60ef6178a4062a88e4",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin2 et le sceptre2 avec le couronne2 près du armure2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1913,7 +1913,7 @@
           "mode": "true_false"
         },
         "seed": 66,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1922,13 +1922,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "bdb4365aafc5f994801857888860ddc5",
+        "fingerprint": "17c35bf7d69534c78c39a1d7b8114f6f",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte3 et le lampe3 avec le table3 près du pain3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1942,7 +1942,7 @@
           "mode": "true_false"
         },
         "seed": 67,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1951,7 +1951,7 @@
       "gridRow": 5,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "858b8b9a898a99129ca4aa9af5d26afd",
+        "fingerprint": "3c70903822bbf4b0aca365c1d0246b66",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
@@ -1971,7 +1971,7 @@
           "mode": "true_false"
         },
         "seed": 68,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1980,7 +1980,7 @@
       "gridRow": 5,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "bf9a198c4f9118524dff64b57440139b",
+        "fingerprint": "c600890c77309369aff70c2dc9e382f0",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
@@ -2000,7 +2000,7 @@
           "mode": "true_false"
         },
         "seed": 69,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2009,13 +2009,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "b60e8838b6841f561b00470db0f28392",
+        "fingerprint": "2365b868d77114d4ccb9157d044501b2",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit1 et le arbre1 avec le rocher1 près du source1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2029,7 +2029,7 @@
           "mode": "true_false"
         },
         "seed": 70,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2038,13 +2038,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "394d40fc5c542354eb27783d615f88d8",
+        "fingerprint": "bb22a8f252160c211afa886de2a2aa97",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee1 et le bouclier1 avec le casque1 près du sandale1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2058,7 +2058,7 @@
           "mode": "true_false"
         },
         "seed": 71,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2067,13 +2067,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "610a0be4f8aba82e0077911fa3bd046d",
+        "fingerprint": "5f33603629d8fa36c915773e4cfb98e8",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit2 et le arbre2 avec le rocher2 près du source2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2087,7 +2087,7 @@
           "mode": "true_false"
         },
         "seed": 72,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2096,13 +2096,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "5375e74ce253d7495abe2a11de526818",
+        "fingerprint": "abf4ad829ebda3dab7cd8ba8f15f9edd",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee2 et le bouclier2 avec le casque2 près du sandale2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2116,7 +2116,7 @@
           "mode": "true_false"
         },
         "seed": 73,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2125,7 +2125,7 @@
       "gridRow": 5,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "dcec29e374ad7d58b30a7b7a5d6962de",
+        "fingerprint": "6ef9819391ddbfe04960e1cdb2a61e93",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
@@ -2145,7 +2145,7 @@
           "mode": "true_false"
         },
         "seed": 74,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2154,7 +2154,7 @@
       "gridRow": 5,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "dc755a5be670d16d231981f9c3030f5c",
+        "fingerprint": "327497b687ef41d71860aba0b929ce52",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
@@ -2174,7 +2174,7 @@
           "mode": "true_false"
         },
         "seed": 75,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2183,13 +2183,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "32ee1dd0edb48b3ebd5fce31a24fae66",
+        "fingerprint": "61b496bf10c7fc93837eaa72fae6f128",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire1 et le ancre1 avec le voile1 près du filet1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2203,7 +2203,7 @@
           "mode": "true_false"
         },
         "seed": 76,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2212,13 +2212,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "8cbf0bd187c6bd19c28ffb52c5e6d7cf",
+        "fingerprint": "ecf2e1dbb5d52e984abb474fcf634f15",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture1 et le manteau1 avec le tunique1 près du anneau1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2232,7 +2232,7 @@
           "mode": "true_false"
         },
         "seed": 77,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2241,13 +2241,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "f89d0c519d84412594280e0946afbc09",
+        "fingerprint": "6f1339e87f38b2543f322998c2e20bb9",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire2 et le ancre2 avec le voile2 près du filet2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2261,7 +2261,7 @@
           "mode": "true_false"
         },
         "seed": 78,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2270,13 +2270,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "8fd986ef7cdf0cd5a77168dd40837483",
+        "fingerprint": "6c4b76d7d84fa0a2335b206e456180e7",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture2 et le manteau2 avec le tunique2 près du anneau2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2290,7 +2290,7 @@
           "mode": "true_false"
         },
         "seed": 79,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2299,7 +2299,7 @@
       "gridRow": 5,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "b75372f18c01d388545ee0e778a43df7",
+        "fingerprint": "9090a651b41ec27a8c43630c34058356",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
@@ -2319,7 +2319,7 @@
           "mode": "true_false"
         },
         "seed": 80,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2328,7 +2328,7 @@
       "gridRow": 5,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "b6db0f1035baeefb18239eb694bf6350",
+        "fingerprint": "bb7b8b043e9e3d65b09e27e9c0d763c5",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
@@ -2348,7 +2348,7 @@
           "mode": "true_false"
         },
         "seed": 81,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2357,13 +2357,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "c500d9f13e34a6e93ce1ddb580677281",
+        "fingerprint": "32d925673f6159ad4383fb16214af49c",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison1 et le chemin1 avec le soleil1 près du pierre1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2377,7 +2377,7 @@
           "mode": "true_false"
         },
         "seed": 82,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2386,13 +2386,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "51fd686995045bf2e9c0b2693842668a",
+        "fingerprint": "e877497f6dda5238f45142abba3f9cee",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis1 et le berger1 avec le troupeau1 près du olive1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2406,7 +2406,7 @@
           "mode": "true_false"
         },
         "seed": 83,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2415,13 +2415,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "0507e360fc32f4c5bd5ef6227cf12d59",
+        "fingerprint": "18d885b9bdba66d76e5fcb9cc220a682",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison2 et le chemin2 avec le soleil2 près du pierre2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2435,7 +2435,7 @@
           "mode": "true_false"
         },
         "seed": 84,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2444,13 +2444,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "a0779e7a78d358d9ec44a16d16eab2d5",
+        "fingerprint": "8ac546115c9cf4e5709428cd8d856ea1",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis2 et le berger2 avec le troupeau2 près du olive2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2464,7 +2464,7 @@
           "mode": "true_false"
         },
         "seed": 85,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2473,13 +2473,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "33dfc5e0e54884caecc944f228cb23f2",
+        "fingerprint": "0ca3788e2bca6414c4d24bed73ce8f07",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison3 et le chemin3 avec le soleil3 près du pierre3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2493,7 +2493,7 @@
           "mode": "true_false"
         },
         "seed": 86,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2502,7 +2502,7 @@
       "gridRow": 5,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "cda705694cad1e0424622dd190b17b9f",
+        "fingerprint": "91410ca3af7a3bf37c094f4be8699f59",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
@@ -2522,7 +2522,7 @@
           "mode": "true_false"
         },
         "seed": 87,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2531,7 +2531,7 @@
       "gridRow": 5,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "794984fe03c40b866735db0b93a22c28",
+        "fingerprint": "bbde49523cd704d38a5077fee0332a25",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
@@ -2551,7 +2551,7 @@
           "mode": "true_false"
         },
         "seed": 88,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2560,13 +2560,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "a13885cde6973a178d4553c2aee0d1c5",
+        "fingerprint": "843a5b638a93486313fc2ae357bb411a",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1 avec le temple1 près du huile1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2580,7 +2580,7 @@
           "mode": "true_false"
         },
         "seed": 89,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2589,13 +2589,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "14b391ff15a18469f56872d950f7962e",
+        "fingerprint": "fa04e4ed88164123993dccd3601fc554",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jésus qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin1 et le ble1 avec le orge1 près du miel1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2609,7 +2609,7 @@
           "mode": "true_false"
         },
         "seed": 90,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2618,13 +2618,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "49c8798fc95004a065ab6c8decaf73ad",
+        "fingerprint": "f450215bd2fe1be87a85df399f4bd258",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2 avec le temple2 près du huile2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2638,7 +2638,7 @@
           "mode": "true_false"
         },
         "seed": 91,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2647,13 +2647,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "5a673dfd6a98c7f520ceba65d7dafa70",
+        "fingerprint": "fcf836980d9d449afea44534ccb0fe33",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Pierre qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin2 et le ble2 avec le orge2 près du miel2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2667,7 +2667,7 @@
           "mode": "true_false"
         },
         "seed": 92,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2676,13 +2676,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "b1ead08e523316ccedb9bc94676f5b76",
+        "fingerprint": "47b44e096c5478e69dead9fb9a1ee975",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3 avec le temple3 près du huile3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2696,7 +2696,7 @@
           "mode": "true_false"
         },
         "seed": 93,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2705,7 +2705,7 @@
       "gridRow": 5,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "568c5aecf90cd5d0397a049d88c80d86",
+        "fingerprint": "6b114c92fa8a5079d7f173ed16ed4038",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
@@ -2725,7 +2725,7 @@
           "mode": "true_false"
         },
         "seed": 94,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2734,7 +2734,7 @@
       "gridRow": 5,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "a21cb8de04d87599898db168550300bd",
+        "fingerprint": "6322ec6ce92c1690acd67bb5353e61b5",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
@@ -2754,7 +2754,7 @@
           "mode": "true_false"
         },
         "seed": 95,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2763,13 +2763,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "092546bd6b4921c45da14dc96bb4648b",
+        "fingerprint": "ffa7856ea89c2c5fffb08824ff0824f9",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable1 et le montagne1 avec le vallee1 près du jardin1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2783,7 +2783,7 @@
           "mode": "true_false"
         },
         "seed": 96,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2792,13 +2792,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "bc0f19b8db2a582a0b694a4fd70a93ae",
+        "fingerprint": "384eabff5cd4e46e7bb567a65a99209c",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Marie qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait1 et le farine1 avec le sel1 près du encens1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2812,7 +2812,7 @@
           "mode": "true_false"
         },
         "seed": 97,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2821,13 +2821,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "b9ca583e0511c95e5ae8f5afa40e1ba9",
+        "fingerprint": "a8eefcde5f079452153153ad6829cddc",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jacques qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable2 et le montagne2 avec le vallee2 près du jardin2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2841,7 +2841,7 @@
           "mode": "true_false"
         },
         "seed": 98,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2850,13 +2850,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "72b63c2271ce2f0c620c775e009d3bfa",
+        "fingerprint": "edb1651a9fd21207ba12f73f0df06b73",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est Jean qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait2 et le farine2 avec le sel2 près du encens2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2870,7 +2870,7 @@
           "mode": "true_false"
         },
         "seed": 99,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2879,13 +2879,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "1107d5b2365758b1fce3b2138854ac62",
+        "fingerprint": "e63b286a5f53da26cae8654a593208c4",
         "pattern_id": "true_false",
         "grid_row": 5,
         "prompt": "Vrai ou faux : c’est André qui dit « Voici ».",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable3 et le montagne3 avec le vallee3 près du jardin3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2899,7 +2899,7 @@
           "mode": "true_false"
         },
         "seed": 100,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     }

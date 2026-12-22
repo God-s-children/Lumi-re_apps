@@ -4,9 +4,12 @@ import 'dart:math';
 class SyncNonAutorise implements Exception {}
 
 class ReponseEnvoi {
-  const ReponseEnvoi({required this.dernierSeq});
+  const ReponseEnvoi({required this.dernierSeq, this.idsEnConflit = const []});
 
   final int dernierSeq;
+
+  /// Identifiants refusés par un 409 : déjà pris par un autre compte.
+  final List<String> idsEnConflit;
 }
 
 class PageRecue {
@@ -36,6 +39,10 @@ abstract class JournalSync {
   /// renvoie le serveur compte aussi les événements des autres appareils, pas
   /// encore reçus. Seule la réception avance ce curseur.
   void marquerSynchronises(Iterable<String> ids);
+
+  /// Garde [ids] dans le journal local, hors de la file d'envoi.
+  /// Ils ne sont pas sur le compte : ce ne sont pas des événements synchronisés.
+  void ecarterRefuses(Iterable<String> ids);
   void ajouterRecus(List<Map<String, Object?>> evenements, int prochainSeq);
   int get dernierSeqRecu;
   int get nombre;
@@ -111,10 +118,14 @@ class ServiceSync {
     for (var debut = 0; debut < attente.length; debut += _lot) {
       final fin = min(debut + _lot, attente.length);
       final lot = attente.sublist(debut, fin);
-      await client.envoyer(lot);
+      final reponse = await client.envoyer(lot);
+      final refuses = reponse.idsEnConflit.toSet();
       journal.marquerSynchronises([
-        for (final evenement in lot) evenement['event_id'] as String,
+        for (final evenement in lot)
+          if (!refuses.contains(evenement['event_id']))
+            evenement['event_id'] as String,
       ]);
+      if (refuses.isNotEmpty) journal.ecarterRefuses(refuses);
     }
     while (true) {
       final page = await client.recevoir(journal.dernierSeqRecu);
@@ -142,6 +153,7 @@ class ServiceSync {
 class JournalSyncMemoire implements JournalSync {
   final List<Map<String, Object?>> evenements = [];
   final Set<String> synchronises = {};
+  final Set<String> refuses = {};
   @override
   int dernierSeqRecu = 0;
 
@@ -154,11 +166,16 @@ class JournalSyncMemoire implements JournalSync {
   @override
   List<Map<String, Object?>> nonSynchronises() => [
     for (final evenement in evenements)
-      if (!synchronises.contains(evenement['event_id'])) evenement,
+      if (!synchronises.contains(evenement['event_id']) &&
+          !refuses.contains(evenement['event_id']))
+        evenement,
   ];
 
   @override
   void marquerSynchronises(Iterable<String> ids) => synchronises.addAll(ids);
+
+  @override
+  void ecarterRefuses(Iterable<String> ids) => refuses.addAll(ids);
 
   @override
   void ajouterRecus(List<Map<String, Object?>> recus, int prochainSeq) {

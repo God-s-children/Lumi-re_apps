@@ -109,6 +109,31 @@ void main() {
     },
   );
 
+  test('un 409 marque le reste du lot, écarte les refusés et continue la réception', () async {
+    journal.ajouterLocal(evenement(1));
+    journal.ajouterLocal(evenement(2));
+    client.idsEnConflit = {evenement(1)['event_id'] as String};
+    client.pages = [
+      PageRecue(evenements: [evenement(9)], prochainSeq: 1, encore: false),
+    ];
+    expect(await service.synchroniser(reseau: true), 'Synchronisé');
+    expect(journal.synchronises, {
+      evenement(2)['event_id'],
+      evenement(9)['event_id'],
+    });
+    expect(journal.refuses, {evenement(1)['event_id']});
+    expect(journal.synchronises.contains(evenement(1)['event_id']), isFalse);
+    expect(journal.nonSynchronises(), isEmpty);
+    expect(journal.nombre, 3);
+    expect(journal.dernierSeqRecu, 1);
+    client.idsEnConflit = {};
+    client.pages = [
+      const PageRecue(evenements: [], prochainSeq: 1, encore: false),
+    ];
+    await service.synchroniser(reseau: true);
+    expect(client.lots, hasLength(1));
+  });
+
   test('rien ne part pendant une question', () async {
     journal.ajouterLocal(evenement(1));
     await service.synchroniser(reseau: true, questionEnCours: true);
@@ -128,6 +153,7 @@ class _FauxClient implements ClientSync {
     const PageRecue(evenements: [], prochainSeq: 0, encore: false),
   ];
   var couperEnvoi = false;
+  var idsEnConflit = <String>{};
   var refuserUneFois = false;
   var rafraichirReussit = true;
   var rafraichissements = 0;
@@ -142,7 +168,14 @@ class _FauxClient implements ClientSync {
     if (couperEnvoi) throw StateError('réseau coupé');
     lots.add(evenements);
     _seq += evenements.length;
-    return ReponseEnvoi(dernierSeq: _seq);
+    return ReponseEnvoi(
+      dernierSeq: _seq,
+      idsEnConflit: [
+        for (final evenement in evenements)
+          if (idsEnConflit.contains(evenement['event_id']))
+            evenement['event_id'] as String,
+      ],
+    );
   }
 
   @override

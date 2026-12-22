@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/livre.dart';
 import '../livre/vue_livre.dart';
+import '../widgets/titre_barre.dart';
 
 /// Écran d'un livre (route `/livre/:id`, LUM-096) : les niveaux et leur
 /// état, la révision. Pour J1 on y arrive directement (Marc) ; le
@@ -23,7 +24,7 @@ class EcranLivre extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final etat = ref.watch(etatDuLivreProvider(idLivre));
     return Scaffold(
-      appBar: AppBar(title: Text(nomLivre)),
+      appBar: barreTitre(context, nomLivre),
       body: switch (etat) {
         AsyncData(:final value) => VueLivre(
           etat: value,

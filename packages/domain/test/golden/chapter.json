@@ -1,5 +1,5 @@
 {
-  "generatorVersion": "4",
+  "generatorVersion": "5",
   "patternId": "chapter",
   "bookId": "Demo",
   "entries": [
@@ -8,7 +8,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "5c4bee0e757d73ab367f15b9e5dbdc39",
+        "fingerprint": "3e3abe70b761765376bda952e278ae0a",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -50,7 +50,7 @@
           "mode": "choice"
         },
         "seed": 1,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -59,13 +59,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "3a695f651646e6605c1f8b76f873bd97",
+        "fingerprint": "d8e4f7c8c999120c0d649fa0f2756b11",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison1 et le chemin1 avec le soleil1 près du pierre1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -101,7 +101,7 @@
           "mode": "choice"
         },
         "seed": 2,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -110,13 +110,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "738e2a8ff2bb6b7747a2568be09f0a76",
+        "fingerprint": "35a7fea0fab31f1744252699b61be6ca",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis1 et le berger1 avec le troupeau1 près du olive1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -147,7 +147,7 @@
           "mode": "choice"
         },
         "seed": 3,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -156,13 +156,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "3b9bf92f008ee3f205cff7f320f49f3d",
+        "fingerprint": "5b82ca644a5dcc89a5f1a61521ffb3ca",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison2 et le chemin2 avec le soleil2 près du pierre2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -198,7 +198,7 @@
           "mode": "choice"
         },
         "seed": 4,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -207,13 +207,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "3d806f8a13f097645cd0bcc5cf7e048b",
+        "fingerprint": "f32e698428e9b0c56585825d378d6e03",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis2 et le berger2 avec le troupeau2 près du olive2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -249,7 +249,7 @@
           "mode": "choice"
         },
         "seed": 5,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -258,13 +258,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "ade30764b166dbd3728866b6a2280e03",
+        "fingerprint": "c474a8eeecc41c6181344822985f955c",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison3 et le chemin3 avec le soleil3 près du pierre3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -295,7 +295,7 @@
           "mode": "choice"
         },
         "seed": 6,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -304,7 +304,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "b98afa334d14901a9bec30feed8fa561",
+        "fingerprint": "4e26ae1f738087feb5f288bb8c731109",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -346,7 +346,7 @@
           "mode": "choice"
         },
         "seed": 7,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -355,7 +355,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "c7fcb8952a8204ae450de06f723adac4",
+        "fingerprint": "d6c36850d560d2716346aa5150e906a1",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -397,7 +397,7 @@
           "mode": "choice"
         },
         "seed": 8,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -406,13 +406,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "dc7744091ee401a8f88337005b914f7d",
+        "fingerprint": "9618bb498ba533d01ea9e81accad4aa0",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1 avec le temple1 près du huile1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -443,7 +443,7 @@
           "mode": "choice"
         },
         "seed": 9,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -452,13 +452,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "d675cc3603c218485e9ab12d8e6afe09",
+        "fingerprint": "6e1f0b833caef6c91be739f7a0f7805b",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin1 et le ble1 avec le orge1 près du miel1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -494,7 +494,7 @@
           "mode": "choice"
         },
         "seed": 10,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -503,13 +503,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "47816f13025e4c2043f930b370de2d27",
+        "fingerprint": "799f50c1ac5ab73cfa20052547979903",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2 avec le temple2 près du huile2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -545,7 +545,7 @@
           "mode": "choice"
         },
         "seed": 11,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -554,13 +554,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "017e065e3da8413179c953bb8dfd3b8b",
+        "fingerprint": "018c76907435d104841a1e93707e833e",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin2 et le ble2 avec le orge2 près du miel2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -591,7 +591,7 @@
           "mode": "choice"
         },
         "seed": 12,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -600,13 +600,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "fdcce71397d44fe4f5ec2a9461ad1274",
+        "fingerprint": "36f45a61ef7a775b7c5c5d161a47a7a4",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3 avec le temple3 près du huile3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -642,7 +642,7 @@
           "mode": "choice"
         },
         "seed": 13,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -651,7 +651,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "ece4a09d00448076ce88a62d94d2efaa",
+        "fingerprint": "e12f22556214a7b18e14d5a8f12a2890",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -693,7 +693,7 @@
           "mode": "choice"
         },
         "seed": 14,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -702,7 +702,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "37436162aa5a670bf4c2be3867317172",
+        "fingerprint": "70b6616b8796a0f64d00ee261874d025",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -739,7 +739,7 @@
           "mode": "choice"
         },
         "seed": 15,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -748,13 +748,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "39634c0a9bffb79cbd0430d8f1b7d744",
+        "fingerprint": "aa7b14d503595c6fea5824397fd3efd1",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable1 et le montagne1 avec le vallee1 près du jardin1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -790,7 +790,7 @@
           "mode": "choice"
         },
         "seed": 16,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -799,13 +799,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "f3d3455cbf1808fc2e1bfb88fb028a45",
+        "fingerprint": "53c497dcbc56d4c4ecc653b8b60ca50f",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait1 et le farine1 avec le sel1 près du encens1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -841,7 +841,7 @@
           "mode": "choice"
         },
         "seed": 17,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -850,13 +850,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "5f0ef1f93ae80932789a8d2a583c79e4",
+        "fingerprint": "1e78f907f27d9e7e47410f2dd32975a8",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable2 et le montagne2 avec le vallee2 près du jardin2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -887,7 +887,7 @@
           "mode": "choice"
         },
         "seed": 18,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -896,13 +896,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "9404fe6585b1450f295e2e5b0d84d134",
+        "fingerprint": "02d80d905dfc549cbd0ae8f03cbb1740",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait2 et le farine2 avec le sel2 près du encens2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -938,7 +938,7 @@
           "mode": "choice"
         },
         "seed": 19,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -947,13 +947,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "7131c858f061afa35f87f0d498789780",
+        "fingerprint": "59ad95bda0bfda30ac18b6ed2206543d",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable3 et le montagne3 avec le vallee3 près du jardin3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -989,7 +989,7 @@
           "mode": "choice"
         },
         "seed": 20,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -998,7 +998,7 @@
       "gridRow": 1,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "5643e0285ea7ecc6b9bd5c5ccc355cf2",
+        "fingerprint": "f63da8a505152e1b8f35fa065e08ab67",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -1035,7 +1035,7 @@
           "mode": "choice"
         },
         "seed": 21,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1044,7 +1044,7 @@
       "gridRow": 2,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "da955b23d090b009dbb322b4703c1b20",
+        "fingerprint": "93a049bc332673b24f753adf5b2df79b",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -1086,7 +1086,7 @@
           "mode": "choice"
         },
         "seed": 22,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1095,13 +1095,13 @@
       "gridRow": 3,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "9c4d0061c1538790a5a9c97e11d4b094",
+        "fingerprint": "36ff5988ddf06842aaf8f87e6866db9a",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte1 et le lampe1 avec le table1 près du pain1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1137,7 +1137,7 @@
           "mode": "choice"
         },
         "seed": 23,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1146,13 +1146,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "796ae37f19aad6dd580589d1846ed3cf",
+        "fingerprint": "0d65130c74bd885edfaff15f4067d40e",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin1 et le sceptre1 avec le couronne1 près du armure1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1183,7 +1183,7 @@
           "mode": "choice"
         },
         "seed": 24,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1192,13 +1192,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "74d7ee694f168f81b5966f58c98b6033",
+        "fingerprint": "d46ae9061065d59b0c48e5f652f59bb1",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte2 et le lampe2 avec le table2 près du pain2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1234,7 +1234,7 @@
           "mode": "choice"
         },
         "seed": 25,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1243,13 +1243,13 @@
       "gridRow": 3,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "0de39679913691478742ada215ae1a9c",
+        "fingerprint": "a914b184b042a3f0d428c25b99531806",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin2 et le sceptre2 avec le couronne2 près du armure2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1285,7 +1285,7 @@
           "mode": "choice"
         },
         "seed": 26,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1294,13 +1294,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "5a6c7744411f586acdb505b1724adc3f",
+        "fingerprint": "244dc34f374b7a1823807206b090c645",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte3 et le lampe3 avec le table3 près du pain3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1331,7 +1331,7 @@
           "mode": "choice"
         },
         "seed": 27,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1340,7 +1340,7 @@
       "gridRow": 2,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "4912a99016a05ccb687001228d641906",
+        "fingerprint": "071426071521275026996526fe34ca69",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -1382,7 +1382,7 @@
           "mode": "choice"
         },
         "seed": 28,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1391,7 +1391,7 @@
       "gridRow": 3,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "8503899c39c91ef757d9c24e706a0dbf",
+        "fingerprint": "7bae958c43677617d59aac1e2dd20702",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -1433,7 +1433,7 @@
           "mode": "choice"
         },
         "seed": 29,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1442,13 +1442,13 @@
       "gridRow": 1,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "7a76ca58d0a527a86513881c1d1a4e5d",
+        "fingerprint": "e4dcf4bfd00cf4c20878cf478ce1453f",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit1 et le arbre1 avec le rocher1 près du source1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1479,7 +1479,7 @@
           "mode": "choice"
         },
         "seed": 30,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1488,13 +1488,13 @@
       "gridRow": 2,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "eca5191453f838948cba7bdef72f78ab",
+        "fingerprint": "225406ecaad6f1d14808ce740afb4faf",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee1 et le bouclier1 avec le casque1 près du sandale1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1530,7 +1530,7 @@
           "mode": "choice"
         },
         "seed": 31,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1539,13 +1539,13 @@
       "gridRow": 3,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "7d19c71435ac187d3531f544b8e85931",
+        "fingerprint": "9615e65cd1ba2b3f603416dac1c45cfb",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit2 et le arbre2 avec le rocher2 près du source2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1581,7 +1581,7 @@
           "mode": "choice"
         },
         "seed": 32,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1590,13 +1590,13 @@
       "gridRow": 1,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "c381094308d73daefbc67f47bc65a080",
+        "fingerprint": "e8b06e975d72bfe7a6496f7bce25470b",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee2 et le bouclier2 avec le casque2 près du sandale2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1627,7 +1627,7 @@
           "mode": "choice"
         },
         "seed": 33,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1636,7 +1636,7 @@
       "gridRow": 2,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "e41f77b80867da892c6ac6509aaff255",
+        "fingerprint": "31d798a0038780155bc465d65949dc94",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -1678,7 +1678,7 @@
           "mode": "choice"
         },
         "seed": 34,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1687,7 +1687,7 @@
       "gridRow": 3,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "d4009d824d5db5a94f4bb33ad280152b",
+        "fingerprint": "595211c8a56b118c0220bb013fb1d724",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -1729,7 +1729,7 @@
           "mode": "choice"
         },
         "seed": 35,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1738,13 +1738,13 @@
       "gridRow": 1,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "dba26b27b73d9467d32d09ed4089dbd7",
+        "fingerprint": "d93303bc4652c2d4c7657fea1b7d34b0",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire1 et le ancre1 avec le voile1 près du filet1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1775,7 +1775,7 @@
           "mode": "choice"
         },
         "seed": 36,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1784,13 +1784,13 @@
       "gridRow": 2,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "8864205fd744e188b5e22853322bd554",
+        "fingerprint": "bbae51d0d39f1fbbf2c1036b60a5ef5a",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture1 et le manteau1 avec le tunique1 près du anneau1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1826,7 +1826,7 @@
           "mode": "choice"
         },
         "seed": 37,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1835,13 +1835,13 @@
       "gridRow": 3,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "8b0109e51084f704478ae673063fad27",
+        "fingerprint": "97ca501ace41b4ee63df990504b7f9e6",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire2 et le ancre2 avec le voile2 près du filet2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1877,7 +1877,7 @@
           "mode": "choice"
         },
         "seed": 38,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1886,13 +1886,13 @@
       "gridRow": 1,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "968e281ced469ea2b492df4407565a0c",
+        "fingerprint": "75efe3db2b3d7c606f7971f76d9a5e1f",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture2 et le manteau2 avec le tunique2 près du anneau2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -1923,7 +1923,7 @@
           "mode": "choice"
         },
         "seed": 39,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1932,7 +1932,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "6fb650e54fbfbcaf6184c3541ff73403",
+        "fingerprint": "7b3eb5fcf2167e34a8f7fd84fff5d326",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -1974,7 +1974,7 @@
           "mode": "choice"
         },
         "seed": 40,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -1983,7 +1983,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "5c4bee0e757d73ab367f15b9e5dbdc39",
+        "fingerprint": "3e3abe70b761765376bda952e278ae0a",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -2025,7 +2025,7 @@
           "mode": "choice"
         },
         "seed": 41,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2034,13 +2034,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "3a695f651646e6605c1f8b76f873bd97",
+        "fingerprint": "d8e4f7c8c999120c0d649fa0f2756b11",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison1 et le chemin1 avec le soleil1 près du pierre1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2071,7 +2071,7 @@
           "mode": "choice"
         },
         "seed": 42,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2080,13 +2080,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "738e2a8ff2bb6b7747a2568be09f0a76",
+        "fingerprint": "35a7fea0fab31f1744252699b61be6ca",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis1 et le berger1 avec le troupeau1 près du olive1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2122,7 +2122,7 @@
           "mode": "choice"
         },
         "seed": 43,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2131,13 +2131,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "3b9bf92f008ee3f205cff7f320f49f3d",
+        "fingerprint": "5b82ca644a5dcc89a5f1a61521ffb3ca",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison2 et le chemin2 avec le soleil2 près du pierre2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2173,7 +2173,7 @@
           "mode": "choice"
         },
         "seed": 44,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2182,13 +2182,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "3d806f8a13f097645cd0bcc5cf7e048b",
+        "fingerprint": "f32e698428e9b0c56585825d378d6e03",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis2 et le berger2 avec le troupeau2 près du olive2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2219,7 +2219,7 @@
           "mode": "choice"
         },
         "seed": 45,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2228,13 +2228,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "ade30764b166dbd3728866b6a2280e03",
+        "fingerprint": "c474a8eeecc41c6181344822985f955c",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison3 et le chemin3 avec le soleil3 près du pierre3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2270,7 +2270,7 @@
           "mode": "choice"
         },
         "seed": 46,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2279,7 +2279,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "b98afa334d14901a9bec30feed8fa561",
+        "fingerprint": "4e26ae1f738087feb5f288bb8c731109",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -2321,7 +2321,7 @@
           "mode": "choice"
         },
         "seed": 47,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2330,7 +2330,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "c7fcb8952a8204ae450de06f723adac4",
+        "fingerprint": "d6c36850d560d2716346aa5150e906a1",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -2367,7 +2367,7 @@
           "mode": "choice"
         },
         "seed": 48,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2376,13 +2376,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "dc7744091ee401a8f88337005b914f7d",
+        "fingerprint": "9618bb498ba533d01ea9e81accad4aa0",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1 avec le temple1 près du huile1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2418,7 +2418,7 @@
           "mode": "choice"
         },
         "seed": 49,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2427,13 +2427,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "d675cc3603c218485e9ab12d8e6afe09",
+        "fingerprint": "6e1f0b833caef6c91be739f7a0f7805b",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin1 et le ble1 avec le orge1 près du miel1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2469,7 +2469,7 @@
           "mode": "choice"
         },
         "seed": 50,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2478,13 +2478,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "47816f13025e4c2043f930b370de2d27",
+        "fingerprint": "799f50c1ac5ab73cfa20052547979903",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2 avec le temple2 près du huile2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2515,7 +2515,7 @@
           "mode": "choice"
         },
         "seed": 51,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2524,13 +2524,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "017e065e3da8413179c953bb8dfd3b8b",
+        "fingerprint": "018c76907435d104841a1e93707e833e",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin2 et le ble2 avec le orge2 près du miel2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2566,7 +2566,7 @@
           "mode": "choice"
         },
         "seed": 52,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2575,13 +2575,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "fdcce71397d44fe4f5ec2a9461ad1274",
+        "fingerprint": "36f45a61ef7a775b7c5c5d161a47a7a4",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3 avec le temple3 près du huile3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2617,7 +2617,7 @@
           "mode": "choice"
         },
         "seed": 53,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2626,7 +2626,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "ece4a09d00448076ce88a62d94d2efaa",
+        "fingerprint": "e12f22556214a7b18e14d5a8f12a2890",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -2663,7 +2663,7 @@
           "mode": "choice"
         },
         "seed": 54,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2672,7 +2672,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "37436162aa5a670bf4c2be3867317172",
+        "fingerprint": "70b6616b8796a0f64d00ee261874d025",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -2714,7 +2714,7 @@
           "mode": "choice"
         },
         "seed": 55,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2723,13 +2723,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "39634c0a9bffb79cbd0430d8f1b7d744",
+        "fingerprint": "aa7b14d503595c6fea5824397fd3efd1",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable1 et le montagne1 avec le vallee1 près du jardin1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2765,7 +2765,7 @@
           "mode": "choice"
         },
         "seed": 56,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2774,13 +2774,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "f3d3455cbf1808fc2e1bfb88fb028a45",
+        "fingerprint": "53c497dcbc56d4c4ecc653b8b60ca50f",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait1 et le farine1 avec le sel1 près du encens1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2811,7 +2811,7 @@
           "mode": "choice"
         },
         "seed": 57,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2820,13 +2820,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "5f0ef1f93ae80932789a8d2a583c79e4",
+        "fingerprint": "1e78f907f27d9e7e47410f2dd32975a8",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable2 et le montagne2 avec le vallee2 près du jardin2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2862,7 +2862,7 @@
           "mode": "choice"
         },
         "seed": 58,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2871,13 +2871,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "9404fe6585b1450f295e2e5b0d84d134",
+        "fingerprint": "02d80d905dfc549cbd0ae8f03cbb1740",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait2 et le farine2 avec le sel2 près du encens2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2913,7 +2913,7 @@
           "mode": "choice"
         },
         "seed": 59,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2922,13 +2922,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "7131c858f061afa35f87f0d498789780",
+        "fingerprint": "59ad95bda0bfda30ac18b6ed2206543d",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable3 et le montagne3 avec le vallee3 près du jardin3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -2959,7 +2959,7 @@
           "mode": "choice"
         },
         "seed": 60,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -2968,7 +2968,7 @@
       "gridRow": 2,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "5643e0285ea7ecc6b9bd5c5ccc355cf2",
+        "fingerprint": "f63da8a505152e1b8f35fa065e08ab67",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3010,7 +3010,7 @@
           "mode": "choice"
         },
         "seed": 61,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3019,7 +3019,7 @@
       "gridRow": 3,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "da955b23d090b009dbb322b4703c1b20",
+        "fingerprint": "93a049bc332673b24f753adf5b2df79b",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3061,7 +3061,7 @@
           "mode": "choice"
         },
         "seed": 62,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3070,13 +3070,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "9c4d0061c1538790a5a9c97e11d4b094",
+        "fingerprint": "36ff5988ddf06842aaf8f87e6866db9a",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte1 et le lampe1 avec le table1 près du pain1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3107,7 +3107,7 @@
           "mode": "choice"
         },
         "seed": 63,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3116,13 +3116,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "796ae37f19aad6dd580589d1846ed3cf",
+        "fingerprint": "0d65130c74bd885edfaff15f4067d40e",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin1 et le sceptre1 avec le couronne1 près du armure1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3158,7 +3158,7 @@
           "mode": "choice"
         },
         "seed": 64,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3167,13 +3167,13 @@
       "gridRow": 3,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "74d7ee694f168f81b5966f58c98b6033",
+        "fingerprint": "d46ae9061065d59b0c48e5f652f59bb1",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte2 et le lampe2 avec le table2 près du pain2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3209,7 +3209,7 @@
           "mode": "choice"
         },
         "seed": 65,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3218,13 +3218,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "0de39679913691478742ada215ae1a9c",
+        "fingerprint": "a914b184b042a3f0d428c25b99531806",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin2 et le sceptre2 avec le couronne2 près du armure2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3255,7 +3255,7 @@
           "mode": "choice"
         },
         "seed": 66,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3264,13 +3264,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "5a6c7744411f586acdb505b1724adc3f",
+        "fingerprint": "244dc34f374b7a1823807206b090c645",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe avec le table près du pain dans le récit.",
+            "text": "Voici le porte3 et le lampe3 avec le table3 près du pain3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3306,7 +3306,7 @@
           "mode": "choice"
         },
         "seed": 67,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3315,7 +3315,7 @@
       "gridRow": 3,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "4912a99016a05ccb687001228d641906",
+        "fingerprint": "071426071521275026996526fe34ca69",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3357,7 +3357,7 @@
           "mode": "choice"
         },
         "seed": 68,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3366,7 +3366,7 @@
       "gridRow": 1,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "8503899c39c91ef757d9c24e706a0dbf",
+        "fingerprint": "7bae958c43677617d59aac1e2dd20702",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3403,7 +3403,7 @@
           "mode": "choice"
         },
         "seed": 69,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3412,13 +3412,13 @@
       "gridRow": 2,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "7a76ca58d0a527a86513881c1d1a4e5d",
+        "fingerprint": "e4dcf4bfd00cf4c20878cf478ce1453f",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit1 et le arbre1 avec le rocher1 près du source1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3454,7 +3454,7 @@
           "mode": "choice"
         },
         "seed": 70,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3463,13 +3463,13 @@
       "gridRow": 3,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "eca5191453f838948cba7bdef72f78ab",
+        "fingerprint": "225406ecaad6f1d14808ce740afb4faf",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee1 et le bouclier1 avec le casque1 près du sandale1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3505,7 +3505,7 @@
           "mode": "choice"
         },
         "seed": 71,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3514,13 +3514,13 @@
       "gridRow": 1,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "7d19c71435ac187d3531f544b8e85931",
+        "fingerprint": "9615e65cd1ba2b3f603416dac1c45cfb",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit2 et le arbre2 avec le rocher2 près du source2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3551,7 +3551,7 @@
           "mode": "choice"
         },
         "seed": 72,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3560,13 +3560,13 @@
       "gridRow": 2,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "c381094308d73daefbc67f47bc65a080",
+        "fingerprint": "e8b06e975d72bfe7a6496f7bce25470b",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee2 et le bouclier2 avec le casque2 près du sandale2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3602,7 +3602,7 @@
           "mode": "choice"
         },
         "seed": 73,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3611,7 +3611,7 @@
       "gridRow": 3,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "e41f77b80867da892c6ac6509aaff255",
+        "fingerprint": "31d798a0038780155bc465d65949dc94",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3653,7 +3653,7 @@
           "mode": "choice"
         },
         "seed": 74,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3662,7 +3662,7 @@
       "gridRow": 1,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "d4009d824d5db5a94f4bb33ad280152b",
+        "fingerprint": "595211c8a56b118c0220bb013fb1d724",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3699,7 +3699,7 @@
           "mode": "choice"
         },
         "seed": 75,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3708,13 +3708,13 @@
       "gridRow": 2,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "dba26b27b73d9467d32d09ed4089dbd7",
+        "fingerprint": "d93303bc4652c2d4c7657fea1b7d34b0",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire1 et le ancre1 avec le voile1 près du filet1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3750,7 +3750,7 @@
           "mode": "choice"
         },
         "seed": 76,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3759,13 +3759,13 @@
       "gridRow": 3,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "8864205fd744e188b5e22853322bd554",
+        "fingerprint": "bbae51d0d39f1fbbf2c1036b60a5ef5a",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture1 et le manteau1 avec le tunique1 près du anneau1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3801,7 +3801,7 @@
           "mode": "choice"
         },
         "seed": 77,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3810,13 +3810,13 @@
       "gridRow": 1,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "8b0109e51084f704478ae673063fad27",
+        "fingerprint": "97ca501ace41b4ee63df990504b7f9e6",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire et le ancre avec le voile près du filet dans le récit.",
+            "text": "Voici le navire2 et le ancre2 avec le voile2 près du filet2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3847,7 +3847,7 @@
           "mode": "choice"
         },
         "seed": 78,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3856,13 +3856,13 @@
       "gridRow": 2,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "968e281ced469ea2b492df4407565a0c",
+        "fingerprint": "75efe3db2b3d7c606f7971f76d9a5e1f",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture2 et le manteau2 avec le tunique2 près du anneau2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -3898,7 +3898,7 @@
           "mode": "choice"
         },
         "seed": 79,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3907,7 +3907,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "6fb650e54fbfbcaf6184c3541ff73403",
+        "fingerprint": "7b3eb5fcf2167e34a8f7fd84fff5d326",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3949,7 +3949,7 @@
           "mode": "choice"
         },
         "seed": 80,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -3958,7 +3958,7 @@
       "gridRow": 1,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "5c4bee0e757d73ab367f15b9e5dbdc39",
+        "fingerprint": "3e3abe70b761765376bda952e278ae0a",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -3995,7 +3995,7 @@
           "mode": "choice"
         },
         "seed": 81,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4004,13 +4004,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "3a695f651646e6605c1f8b76f873bd97",
+        "fingerprint": "d8e4f7c8c999120c0d649fa0f2756b11",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison1 et le chemin1 avec le soleil1 près du pierre1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4046,7 +4046,7 @@
           "mode": "choice"
         },
         "seed": 82,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4055,13 +4055,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "738e2a8ff2bb6b7747a2568be09f0a76",
+        "fingerprint": "35a7fea0fab31f1744252699b61be6ca",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis1 et le berger1 avec le troupeau1 près du olive1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4097,7 +4097,7 @@
           "mode": "choice"
         },
         "seed": 83,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4106,13 +4106,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "3b9bf92f008ee3f205cff7f320f49f3d",
+        "fingerprint": "5b82ca644a5dcc89a5f1a61521ffb3ca",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison2 et le chemin2 avec le soleil2 près du pierre2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4143,7 +4143,7 @@
           "mode": "choice"
         },
         "seed": 84,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4152,13 +4152,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "3d806f8a13f097645cd0bcc5cf7e048b",
+        "fingerprint": "f32e698428e9b0c56585825d378d6e03",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis2 et le berger2 avec le troupeau2 près du olive2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4194,7 +4194,7 @@
           "mode": "choice"
         },
         "seed": 85,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4203,13 +4203,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "ade30764b166dbd3728866b6a2280e03",
+        "fingerprint": "c474a8eeecc41c6181344822985f955c",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison3 et le chemin3 avec le soleil3 près du pierre3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4245,7 +4245,7 @@
           "mode": "choice"
         },
         "seed": 86,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4254,7 +4254,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "b98afa334d14901a9bec30feed8fa561",
+        "fingerprint": "4e26ae1f738087feb5f288bb8c731109",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -4291,7 +4291,7 @@
           "mode": "choice"
         },
         "seed": 87,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4300,7 +4300,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "c7fcb8952a8204ae450de06f723adac4",
+        "fingerprint": "d6c36850d560d2716346aa5150e906a1",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -4342,7 +4342,7 @@
           "mode": "choice"
         },
         "seed": 88,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4351,13 +4351,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "dc7744091ee401a8f88337005b914f7d",
+        "fingerprint": "9618bb498ba533d01ea9e81accad4aa0",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1 avec le temple1 près du huile1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4393,7 +4393,7 @@
           "mode": "choice"
         },
         "seed": 89,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4402,13 +4402,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "d675cc3603c218485e9ab12d8e6afe09",
+        "fingerprint": "6e1f0b833caef6c91be739f7a0f7805b",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin1 et le ble1 avec le orge1 près du miel1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4439,7 +4439,7 @@
           "mode": "choice"
         },
         "seed": 90,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4448,13 +4448,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "47816f13025e4c2043f930b370de2d27",
+        "fingerprint": "799f50c1ac5ab73cfa20052547979903",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2 avec le temple2 près du huile2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4490,7 +4490,7 @@
           "mode": "choice"
         },
         "seed": 91,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4499,13 +4499,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "017e065e3da8413179c953bb8dfd3b8b",
+        "fingerprint": "018c76907435d104841a1e93707e833e",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin2 et le ble2 avec le orge2 près du miel2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4541,7 +4541,7 @@
           "mode": "choice"
         },
         "seed": 92,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4550,13 +4550,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "fdcce71397d44fe4f5ec2a9461ad1274",
+        "fingerprint": "36f45a61ef7a775b7c5c5d161a47a7a4",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3 avec le temple3 près du huile3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4587,7 +4587,7 @@
           "mode": "choice"
         },
         "seed": 93,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4596,7 +4596,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "ece4a09d00448076ce88a62d94d2efaa",
+        "fingerprint": "e12f22556214a7b18e14d5a8f12a2890",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -4638,7 +4638,7 @@
           "mode": "choice"
         },
         "seed": 94,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4647,7 +4647,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "37436162aa5a670bf4c2be3867317172",
+        "fingerprint": "70b6616b8796a0f64d00ee261874d025",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
@@ -4689,7 +4689,7 @@
           "mode": "choice"
         },
         "seed": 95,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4698,13 +4698,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "39634c0a9bffb79cbd0430d8f1b7d744",
+        "fingerprint": "aa7b14d503595c6fea5824397fd3efd1",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable1 et le montagne1 avec le vallee1 près du jardin1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4735,7 +4735,7 @@
           "mode": "choice"
         },
         "seed": 96,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4744,13 +4744,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "f3d3455cbf1808fc2e1bfb88fb028a45",
+        "fingerprint": "53c497dcbc56d4c4ecc653b8b60ca50f",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait1 et le farine1 avec le sel1 près du encens1 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4786,7 +4786,7 @@
           "mode": "choice"
         },
         "seed": 97,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4795,13 +4795,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "5f0ef1f93ae80932789a8d2a583c79e4",
+        "fingerprint": "1e78f907f27d9e7e47410f2dd32975a8",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable2 et le montagne2 avec le vallee2 près du jardin2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4837,7 +4837,7 @@
           "mode": "choice"
         },
         "seed": 98,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4846,13 +4846,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "9404fe6585b1450f295e2e5b0d84d134",
+        "fingerprint": "02d80d905dfc549cbd0ae8f03cbb1740",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine avec le sel près du encens dans le récit.",
+            "text": "Voici le lait2 et le farine2 avec le sel2 près du encens2 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4883,7 +4883,7 @@
           "mode": "choice"
         },
         "seed": 99,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     },
@@ -4892,13 +4892,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "7131c858f061afa35f87f0d498789780",
+        "fingerprint": "59ad95bda0bfda30ac18b6ed2206543d",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable3 et le montagne3 avec le vallee3 près du jardin3 dans le récit.",
             "kind": "text"
           }
         ],
@@ -4934,7 +4934,7 @@
           "mode": "choice"
         },
         "seed": 100,
-        "generator_version": "4",
+        "generator_version": "5",
         "corpus_version": "discovery-fixture-1"
       }
     }

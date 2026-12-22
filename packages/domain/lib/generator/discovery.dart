@@ -96,6 +96,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     final speakers = await corpus.speakers(request.bookId);
     final mentions = await corpus.mentions(request.bookId);
     final events = await corpus.storyEvents(request.bookId);
+    final properNames = await corpus.properNames();
 
     final allVerses = <Verse>[];
     for (final ch in await corpus.chapters(request.bookId)) {
@@ -141,6 +142,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       mentions: mentions,
       entities: entities,
       events: events,
+      properNames: properNames,
     );
 
     final remaining = shuffledIds.toSet();
@@ -235,6 +237,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     final speakers = await corpus.speakers(request.bookId);
     final mentions = await corpus.mentions(request.bookId);
     final events = await corpus.storyEvents(request.bookId);
+    final properNames = await corpus.properNames();
 
     final allVerses = <Verse>[];
     for (final ch in await corpus.chapters(request.bookId)) {
@@ -288,6 +291,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       mentions: mentions,
       entities: entities,
       events: events,
+      properNames: properNames,
     );
 
     final forbidden = {
@@ -344,6 +348,17 @@ const _reviewPatterns = [
   PatternId.trueFalse,
 ];
 
+/// Révision : seulement les patrons de la ligne de grille du verset.
+List<PatternId> _reviewPatternsFor(int gridRow) {
+  final weights = patternWeightsForRow(gridRow);
+  final allowed = [
+    for (final p in _reviewPatterns)
+      if (weights.containsKey(p)) p,
+  ];
+  if (allowed.isNotEmpty) return allowed;
+  return [fillPatternForRow(gridRow)];
+}
+
 Question? _reviewQuestion({
   required RevisionItem item,
   required int rank,
@@ -353,14 +368,15 @@ Question? _reviewQuestion({
   required Set<String> forbidden,
 }) {
   final rem = remaining.toList();
+  final allowed = _reviewPatternsFor(ctx.gridRow);
   final alternatives = [
-    for (final p in _reviewPatterns)
+    for (final p in allowed)
       if (p != item.lastPatternId &&
           _patternPossible(p, remaining: rem, ctx: ctx))
         p,
   ];
   final fallback = [
-    for (final p in _reviewPatterns)
+    for (final p in allowed)
       if (p == item.lastPatternId &&
           _patternPossible(p, remaining: rem, ctx: ctx))
         p,
@@ -401,6 +417,7 @@ class _GenCtx {
     required this.mentions,
     required this.entities,
     required this.events,
+    required this.properNames,
   });
 
   final Book book;
@@ -417,6 +434,7 @@ class _GenCtx {
   final List<Mention> mentions;
   final Map<String, Entity> entities;
   final List<StoryEvent> events;
+  final List<ProperName> properNames;
 
   _GenCtx withGridRow(int row) => _GenCtx(
     book: book,
@@ -433,6 +451,7 @@ class _GenCtx {
     mentions: mentions,
     entities: entities,
     events: events,
+    properNames: properNames,
   );
 }
 
@@ -685,6 +704,7 @@ Question? _generateOne({
         corpusVersion: corpusVersion,
         contextVerseIds: contextVerseIds,
         contextTexts: _contextTexts(contextVerseIds, ctx),
+        properNames: ctx.properNames,
       );
     case PatternId.chapter:
       return generateChapter(

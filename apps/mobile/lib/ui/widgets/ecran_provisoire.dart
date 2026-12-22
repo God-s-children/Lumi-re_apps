@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'largeur_lisible.dart';
+import 'titre_barre.dart';
 
 /// Écran simple (LUM-090) : un titre, une phrase et des liens. Il ne sert
 /// plus qu'à la page introuvable.
@@ -30,7 +31,7 @@ class EcranProvisoire extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(titre)),
+      appBar: barreTitre(context, titre),
       body: LargeurLisible(
         builder: (context, marges) => ListView(
           padding: const EdgeInsets.all(16) + marges,

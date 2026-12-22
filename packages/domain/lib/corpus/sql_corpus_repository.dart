@@ -158,7 +158,7 @@ class SqlCorpusRepository implements CorpusRepository {
     if (cached != null) return cached;
     final names = [
       for (final r in await _db.select(
-        'SELECT * FROM proper_names ORDER BY forme_norm',
+        'SELECT * FROM proper_names ORDER BY forme_norm, canonique',
       ))
         ProperName(
           normalizedForm: r['forme_norm'] as String,
