@@ -30,6 +30,7 @@ class JeuPartie {
     VersetsDe? versets,
     AnswerValidator? validateur,
     this.pauseCloture = const Duration(seconds: 3),
+    this.signalerErreur,
   }) : versets = versets ?? ((_) async => const []),
        validateur =
            validateur ?? LexicalAnswerValidator(ProperNameLexicon(const []));
@@ -41,14 +42,31 @@ class JeuPartie {
   final AnswerValidator validateur;
   final DateTime Function() maintenant;
   final Duration pauseCloture;
+  final void Function(Object erreur)? signalerErreur;
 
   Timer? _veille;
+  var _balayage = false;
   final Map<String, String> _publie = {};
 
   void demarrerVeille() {
     _veille ??= Timer.periodic(const Duration(seconds: 1), (_) {
-      unawaited(balayer());
+      unawaited(_tour());
     });
+  }
+
+  /// Une erreur dans une tâche que personne n'attend arrêterait tout le
+  /// serveur : elle est signalée, et le tour suivant reprend. Un tour plus
+  /// long qu'une seconde n'en laisse pas un autre commencer.
+  Future<void> _tour() async {
+    if (_balayage) return;
+    _balayage = true;
+    try {
+      await balayer();
+    } on Object catch (erreur) {
+      signalerErreur?.call(erreur);
+    } finally {
+      _balayage = false;
+    }
   }
 
   void arreter() {
@@ -69,10 +87,14 @@ class JeuPartie {
     await magasin.enregistrerQuestions(salle.id, [
       for (final question in serie.take(questionsParPartie)) question.toJson(),
     ], session: session);
+    final debut = maintenant().toUtc();
+    // L'absence se compte à partir d'ici : on peut attendre les autres bien
+    // plus d'une minute dans la salle.
+    await magasin.tousPresents(salle.id, debut, session: session);
     await magasin.ouvrirQuestion(
       salle.id,
       index: 0,
-      quand: maintenant().toUtc(),
+      quand: debut,
       phase: 'question',
       session: session,
     );
@@ -217,7 +239,7 @@ class JeuPartie {
   /// Retour avant 60 s : le joueur reprend la question en cours.
   Future<void> revenir(String code, String compteId) async {
     final salle = await magasin.salleParCode(code);
-    if (salle == null) return;
+    if (salle == null || salle.statut != 'enCours') return;
     final joueurs = await magasin.joueursDe(salle.id);
     final joueur = joueurs.where((j) => j.compteId == compteId).firstOrNull;
     if (joueur == null || joueur.parti) return;

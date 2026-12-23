@@ -282,6 +282,32 @@ void main() {
     expect((await corpsDe(tard))['erreur'], 'absent');
   });
 
+  test('attendre longtemps dans la salle ne rend pas absent', () async {
+    final anne = await connecter('a8', 'Anne');
+    final paul = await connecter('p8', 'Paul');
+    final creation = await corpsDe(
+      await appel(
+        handler,
+        'POST',
+        '/v1/parties',
+        corps: {'livre': 'Mark', 'niveau': 1, 'places': 2},
+        entetes: auth(anne),
+      ),
+    );
+    final code = creation['code'] as String;
+    maintenant = maintenant.add(const Duration(minutes: 5));
+    await appel(
+      handler,
+      'POST',
+      '/v1/parties/$code/rejoindre',
+      entetes: auth(paul),
+    );
+    final jeu = (await lire(anne, code))['jeu'] as Map;
+    final scores = (jeu['jeu'] as Map)['scores'] as List;
+    expect(scores.map((ligne) => (ligne as Map)['absent']), [false, false]);
+    await repondre(anne, code, 0, juste(0));
+  });
+
   test('la partie n\'écrit aucun événement de journal', () async {
     final anne = await connecter('a7', 'Anne');
     final paul = await connecter('p7', 'Paul');
