@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 23 décembre 2026 — Djo145 (Dev B) : clés de Google (LUM-140, partie serveur)
+
+**Fait (branche `lum-140-cles-google`, depuis `main`)**
+- `lib/auth/cles_google.dart` : le serveur lit les clés publiées par Google et les garde le temps indiqué. `GOOGLE_CERTS_PEM`, une clé collée à la main, disparaît : elle aurait cessé de marcher au premier changement de clé.
+- Clés illisibles : 503 au lieu d'un refus, ou les clés déjà lues si on en a. Seul RS256 est accepté.
+- `docs/runbooks/connexion_google.md` : créer le projet Google Cloud, pas à pas.
+
+**À savoir** : `VerificateurGoogle.verifier` est maintenant asynchrone. D19 note un point à trancher pour le Web : le mode redirection de Google envoie un `POST`, qu'une page statique ne peut pas lire.
+
+**Vérifié** : tests du serveur ; les clés réelles de Google sont bien lues. Aucun vrai jeton n'a été essayé.
+
+**Reste** : le projet Google Cloud, puis la fenêtre de connexion sur Android et sur le Web.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**
