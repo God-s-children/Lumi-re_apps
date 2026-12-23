@@ -1,5 +1,22 @@
 # Passation entre développeurs
 
+## 23 décembre 2026 — Djo145 (Dev B) : sauvegardes du serveur (LUM-149, première partie)
+
+**Fait (branche `lum-149-sauvegardes`, depuis `main`)**
+- `apps/server/exploitation/sauvegarder.sh` : sauvegarde chiffrée, copiée hors du serveur et contrôlée, 30 jours gardés, alerte si elle échoue ou si le disque dépasse 80 %.
+- `verifier_restauration.sh` : restaure dans un PostgreSQL jetable et compare le nombre de comptes et d'événements.
+- `essai.sh` : les deux à la suite, avec une vieille sauvegarde à purger, une base absente et une archive abîmée. La CI le lance.
+- `docs/runbooks/serveur.md` : mise en place, restauration, panne, surveillance, changement des secrets. `docs/runbooks/restaurations.md` attend le premier procès-verbal.
+- Déploiement (`server.yml`) : `API_TAG` ne valait que pour `pull`, donc `up -d` n'avait pas d'étiquette. Il est maintenant écrit dans `.env`, et un redémarrage à la main garde la bonne version.
+
+**Vérifié** : `essai.sh` sur la base de développement.
+
+**Reste**
+- Tout ce qui demande le serveur : stockage, tâche quotidienne, alerte reçue, première vraie restauration, recette de J5.
+- Après une restauration, les réponses envoyées depuis la sauvegarde manquent au serveur, et les appareils ne les renvoient pas : ils les croient synchronisées. À décider ensemble, par exemple en redemandant tout si le serveur annonce un numéro plus petit que celui de l'appareil.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**

@@ -14,14 +14,70 @@ L'instance Oracle Cloud n'est pas créée. La région, la carte bancaire et l'al
 1. Région UE, choisie une fois pour toutes. Ampere A1 dans les limites gratuites, IP publique réservée.
 2. Alerte budgétaire à 1 €, courriel aux deux développeurs.
 3. Enregistrement DNS `A` de `api.<domaine>` vers cette IP.
-4. Copier `docker-compose.prod.yml` et `Caddyfile`. Renseigner `.env` (`DATABASE_URL`, `GOOGLE_WEB_CLIENT_ID`, `JWT_SECRET`, `ALLOWED_ORIGIN`, `SENTRY_DSN`, `POSTGRES_PASSWORD`).
+4. Copier `docker-compose.prod.yml` et `Caddyfile`. Renseigner `.env` (`API_DOMAIN`, `POSTGRES_USER`, `DATABASE_URL`, `GOOGLE_WEB_CLIENT_ID`, `JWT_SECRET`, `ALLOWED_ORIGIN`, `SENTRY_DSN`, `POSTGRES_PASSWORD`). `API_TAG` y est écrit par le déploiement ; pour un premier démarrage à la main, l'ajouter. `.env` doit finir par un retour à la ligne.
 5. `docker compose -f docker-compose.prod.yml up -d`, puis `curl -f https://api.<domaine>/v1/sante`.
 6. PostgreSQL ne publie aucun port. `nmap -p 5432` doit le montrer fermé.
 
 ## Retour arrière
 
-Redéployer l'étiquette d'image précédente : `API_TAG=server-v<précédent> docker compose -f docker-compose.prod.yml up -d`, puis revérifier `/v1/sante`.
+Dans `/opt/lumiere/.env`, remettre l'étiquette précédente : `API_TAG=server-v<précédent>`. Puis `docker compose -f docker-compose.prod.yml up -d` et revérifier `/v1/sante`.
 
 ## Sauvegarde
 
-Chaque jour : `pg_dump` compressé, chiffré avec `age`, clé privée hors du serveur, copie hors de l'instance, conservation 30 jours. Une fois par mois, restaurer la veille dans un PostgreSQL local et comparer le nombre d'utilisateurs et d'événements. Cette restauration n'a pas encore été faite, parce que le serveur n'existe pas.
+`apps/server/exploitation/sauvegarder.sh` fait tout : `pg_dump`, chiffrement avec `age`, copie hors de l'instance avec `rclone`, contrôle de la copie, puis suppression de ce qui a plus de 30 jours. Le serveur n'a que la clé publique : il ne peut pas relire ses sauvegardes.
+
+### Mise en place (une seule fois)
+
+1. **Sur un poste, pas sur le serveur** : `age-keygen -o lumiere-sauvegarde.txt`. Ranger ce fichier dans le coffre de mots de passe des **deux** développeurs. Sans lui, aucune sauvegarde ne se relit. Noter la clé publique (`age1…`).
+2. Stockage : un espace **privé** hors de l'instance. Vérifier ce qui est gratuit le jour même.
+3. Sur le serveur : `sudo apt install age rclone`, puis `rclone config` pour cet espace, avec l'utilisateur `lumiere`. Il doit pouvoir lancer `docker`.
+4. `sudo install -d -o lumiere -m 700 /var/backups/lumiere`, et copier le script dans `/opt/lumiere/`.
+5. Créer un contrôle gratuit chez un service qui prévient **quand un signal manque** (healthchecks.io, par exemple) : un signal par jour, courriel aux deux développeurs.
+6. Écrire `/opt/lumiere/sauvegarde.env`, en droits `600` :
+
+   ```
+   CLE_PUBLIQUE=age1…
+   DISTANT=<nom rclone>:<espace>
+   SIGNAL=https://hc-ping.com/<identifiant>
+   ```
+
+7. `crontab -e`, avec l'utilisateur `lumiere` (heure UTC) :
+
+   ```
+   17 3 * * * bash -c 'set -a; . /opt/lumiere/sauvegarde.env; exec /opt/lumiere/sauvegarder.sh' >> /var/backups/lumiere/journal.txt 2>&1
+   ```
+
+8. La lancer une fois à la main, vérifier que les deux fichiers sont arrivés, puis arrêter la tâche un jour pour voir le courriel d'alerte arriver.
+
+Le même signal prévient si la sauvegarde échoue ou si le disque dépasse 80 %.
+
+### Restauration, chaque mois et avant J5
+
+Sur un poste avec Docker et `age` (Linux, macOS ou WSL), télécharger le `.dump.age` de la veille et son `.compte`, puis :
+
+```
+apps/server/exploitation/verifier_restauration.sh lumiere-<date>.dump.age lumiere-sauvegarde.txt
+```
+
+Le script restaure dans un PostgreSQL jetable, sans réseau, et compare le nombre de comptes et d'événements. Écrire le résultat dans [restaurations.md](restaurations.md), puis effacer l'archive du poste.
+
+### Après une panne
+
+1. Recréer l'instance (plus haut), sans démarrer l'API : `docker compose -f docker-compose.prod.yml up -d postgres`.
+2. Déchiffrer **depuis un poste**, sans copier la clé sur le serveur :
+   `age -d -i lumiere-sauvegarde.txt lumiere-<date>.dump.age | ssh lumiere@<serveur> 'docker exec -i $(docker ps -q --filter label=com.docker.compose.service=postgres) sh -c "pg_restore -U \$POSTGRES_USER -d lumiere --no-owner --exit-on-error"'`
+3. Démarrer le reste, vérifier `/v1/sante`. Ce qui a été joué depuis la sauvegarde n'est plus sur le serveur. Les appareils gardent leur journal, mais ne renvoient pas ce qu'ils croient déjà envoyé : voir « Reste » de LUM-149 dans la passation.
+4. Une sauvegarde peut contenir un compte supprimé depuis : le supprimer de nouveau.
+
+## Surveillance
+
+Un service gratuit appelle `https://api.<domaine>/v1/sante` toutes les 5 minutes et envoie un courriel aux deux développeurs. Cette adresse répond 503 si la base ne répond pas. Le tester une fois en arrêtant l'API.
+
+## Changer un secret
+
+| Secret | Comment | Effet |
+| --- | --- | --- |
+| `JWT_SECRET` | nouvelle valeur dans `.env`, puis `up -d` | les jetons d'accès (15 minutes) sont refusés, les applications les rafraîchissent seules |
+| `POSTGRES_PASSWORD` | `ALTER USER … PASSWORD`, puis `.env` (aussi dans `DATABASE_URL`), puis `up -d` | courte coupure |
+| Clé `age` | nouvelle paire, nouvelle `CLE_PUBLIQUE` | garder l'ancienne clé privée 30 jours, pour les sauvegardes déjà faites |
+| Clé SSH de déploiement | nouvelle clé dans `authorized_keys` et dans les secrets GitHub, retirer l'ancienne | aucun |
