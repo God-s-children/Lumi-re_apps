@@ -42,12 +42,17 @@ class _FauxSalon extends ClientSalon {
 
   var lectures = 0;
   var canalCoupe = false;
+  var canaux = 0;
+
+  /// Les erreurs des prochaines lectures, dans l'ordre.
+  final pannes = <Object>[];
   Object? refus;
   var reponses = 0;
 
   @override
   Future<Map<String, Object?>> lire(String code) async {
     lectures++;
+    if (lectures > 1 && pannes.isNotEmpty) throw pannes.removeAt(0);
     return {
       'code': code,
       'livre': 'Mark',
@@ -69,6 +74,7 @@ class _FauxSalon extends ClientSalon {
 
   @override
   WebSocketChannel direct(String code) {
+    canaux++;
     final flux = StreamController<Object?>();
     if (canalCoupe) unawaited(flux.close());
     return _Canal(flux.stream);
@@ -101,7 +107,10 @@ class _Sortie implements WebSocketSink {
 void main() {
   late _FauxSalon salon;
 
-  Future<void> monter(WidgetTester tester) async {
+  Future<void> monter(
+    WidgetTester tester, {
+    Future<DataLayer> Function(DataLayer donnees)? donnees,
+  }) async {
     tester.view.physicalSize = const Size(1080, 2400);
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);
@@ -112,12 +121,14 @@ void main() {
           adresseApiProvider.overrideWithValue('https://api.exemple'),
           clientSalonProvider.overrideWithValue(salon),
           coucheDonneesProvider.overrideWith(
-            (ref) async => DataLayer(
-              corpus: InMemoryCorpus.markSample(),
-              events: InMemoryEventStore(),
-              series: InMemorySeriesStore(),
-              storage: 'mémoire',
-              close: () async {},
+            (ref) => (donnees ?? Future<DataLayer>.value)(
+              DataLayer(
+                corpus: InMemoryCorpus.markSample(),
+                events: InMemoryEventStore(),
+                series: InMemorySeriesStore(),
+                storage: 'mémoire',
+                close: () async {},
+              ),
             ),
           ),
         ],
@@ -182,6 +193,55 @@ void main() {
     // À 1, 3 et 7 secondes, après la première ouverture.
     expect(salon.lectures, 4);
     await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('après une coupure, une erreur passagère du serveur n\'arrête '
+      'pas les reprises', (tester) async {
+    salon
+      ..canalCoupe = true
+      ..pannes.addAll([
+        ErreurSalon('erreur', 'Panne.'),
+        ErreurSalon('trop_de_requetes', 'Trop de requêtes.'),
+      ]);
+    await monter(tester);
+    expect(salon.lectures, 1);
+    salon.canalCoupe = false;
+    for (var i = 0; i < 100; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    // Deux pannes, puis le retour à 7 secondes.
+    expect(salon.lectures, 4);
+    expect(salon.canaux, 2);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('une salle inconnue arrête les reprises', (tester) async {
+    salon
+      ..canalCoupe = true
+      ..pannes.add(ErreurSalon('code_inconnu', 'Code inconnu.'));
+    await monter(tester);
+    for (var i = 0; i < 100; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    expect(salon.lectures, 2);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('quitter pendant le chargement des versets n\'ouvre pas de '
+      'canal', (tester) async {
+    final attente = Completer<void>();
+    await monter(
+      tester,
+      donnees: (donnees) async {
+        await attente.future;
+        return donnees;
+      },
+    );
+    await tester.pumpWidget(const SizedBox());
+    attente.complete();
+    await tester.pump();
+    await tester.pump();
+    expect(salon.canaux, 0);
   });
 
   test('le salon passe par le client HTTP de l\'application', () async {

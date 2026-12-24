@@ -282,6 +282,42 @@ void main() {
     expect((await corpsDe(tard))['erreur'], 'absent');
   });
 
+  test('une partie abîmée ne bloque pas les autres, et se signale une seule '
+      'fois', () async {
+    final erreurs = <Object>[];
+    final api = apiDeTest(
+      magasin: magasin,
+      google: VerificateurGoogle(
+        clePubliquePem: clePubliqueTest,
+        audience: 'client-web-test',
+      ),
+      maintenant: () => maintenant,
+      signaler: erreurs.add,
+      pauseCloture: const Duration(seconds: 3),
+    );
+    handler = api.handler;
+    for (final n in ['a', 'b']) {
+      await sallePleine([
+        await connecter('a9$n', 'Anne'),
+        await connecter('p9$n', 'Paul'),
+      ]);
+    }
+    final [abimee, saine] = await magasin.codesEnCours();
+    final salle = (await magasin.salleParCode(abimee))!;
+    // Une question qui n'existe pas.
+    await magasin.ouvrirQuestion(
+      salle.id,
+      index: 99,
+      quand: maintenant,
+      phase: 'question',
+    );
+    maintenant = maintenant.add(const Duration(seconds: 46));
+    await api.jeu.balayer();
+    await api.jeu.balayer();
+    expect((await magasin.salleParCode(saine))!.phase, 'cloture');
+    expect(erreurs, hasLength(1));
+  });
+
   test('attendre longtemps dans la salle ne rend pas absent', () async {
     final anne = await connecter('a8', 'Anne');
     final paul = await connecter('p8', 'Paul');

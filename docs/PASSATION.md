@@ -9,6 +9,7 @@
 - Web : le salon passe par le client HTTP de l'application, qui joint le cookie. Sans lui, rafraîchir le jeton échouait et déconnectait la personne.
 - Serveur : une erreur de base pendant la veille des parties, ou un message de présence, arrêtait toute l'API. Elle est signalée, et la veille reprend. Si la connexion à PostgreSQL est perdue, l'API s'arrête et Docker la relance.
 - Image Docker : `dart compile exe` refuse SQLite, ajouté pour les parties. L'image ne se construisait plus. Elle passe par `dart build cli`, et la CI la construit et la démarre à chaque pull request.
+- Relecture d'Elie : une partie abîmée ne bloque plus la veille des autres, et son erreur est signalée une seule fois. Après une coupure, seules `annulee`, `code_inconnu` et `interdit` arrêtent les reprises. Quitter l'écran pendant le chargement des versets n'ouvre plus de canal.
 
 **Vérifié** : une partie commencée dans l'image de production (256 Mo permis, 89 utilisés), tests du serveur, `test/ui/partie_branchee_test.dart`, suite de l'application, analyse.
 

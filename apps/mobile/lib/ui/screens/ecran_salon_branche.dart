@@ -204,21 +204,31 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
       });
       if (_annulee) return;
       await _chargerVersets();
+      // L'écran a pu être quitté entre-temps : un canal ouvert maintenant ne
+      // serait jamais fermé, et le joueur resterait compté présent.
+      if (!mounted || _ferme) return;
       await _ecouter(client);
       _presence ??= Timer.periodic(const Duration(seconds: 20), (_) {
         _canal?.sink.add(jsonEncode({'type': 'vu'}));
       });
-    } on ErreurSalon catch (erreur) {
+    } on Object catch (erreur) {
       if (!mounted || _ferme) return;
-      setState(() {
-        _annulee = erreur.code == 'annulee';
-        _erreur = _annulee ? null : erreur.message;
-      });
-    } on Object {
-      if (!mounted || _ferme) return;
+      final salon = erreur is ErreurSalon ? erreur : null;
+      // Seules ces réponses sont définitives. Une panne du serveur ou trop de
+      // requêtes passent : on réessaie, comme pour une coupure.
+      if (const {'annulee', 'code_inconnu', 'interdit'}.contains(salon?.code)) {
+        setState(() {
+          _annulee = salon!.code == 'annulee';
+          _erreur = _annulee ? null : salon.message;
+        });
+        return;
+      }
       _coupure();
       if (_salle != null) return;
-      setState(() => _erreur = AppLocalizations.of(context).jouerErreur);
+      setState(
+        () => _erreur =
+            salon?.message ?? AppLocalizations.of(context).jouerErreur,
+      );
     }
   }
 

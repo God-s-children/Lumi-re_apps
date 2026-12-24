@@ -48,6 +48,9 @@ class JeuPartie {
   var _balayage = false;
   final Map<String, String> _publie = {};
 
+  /// Parties dont l'erreur en cours est déjà signalée.
+  final Set<String> _abimees = {};
+
   void demarrerVeille() {
     _veille ??= Timer.periodic(const Duration(seconds: 1), (_) {
       unawaited(_tour());
@@ -264,10 +267,19 @@ class JeuPartie {
     await _direSiSeul(code);
   }
 
+  /// Une partie abîmée n'empêche pas les suivantes d'avancer. Son erreur est
+  /// signalée une fois, pas à chaque seconde, jusqu'à ce qu'elle reparte.
   Future<void> balayer() async {
-    for (final code in await magasin.codesEnCours()) {
-      await _publierSiChange(code);
-      if (pauseCloture == Duration.zero) await _avancerSiClos(code);
+    final codes = await magasin.codesEnCours();
+    _abimees.retainAll(codes);
+    for (final code in codes) {
+      try {
+        await _publierSiChange(code);
+        if (pauseCloture == Duration.zero) await _avancerSiClos(code);
+        _abimees.remove(code);
+      } on Object catch (erreur) {
+        if (_abimees.add(code)) signalerErreur?.call(erreur);
+      }
     }
   }
 
