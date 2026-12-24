@@ -418,7 +418,7 @@
     "placeholders": { "n": { "type": "int", "example": "1" } }
   },
   "aProposConfidentialite": "Politique de confidentialité",
-  "aProposConfidentialiteTexte": "Lumière s'utilise sans compte : la progression reste sur l'appareil. Si vous choisissez une connexion Google, le serveur enregistre l'adresse électronique, l'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l'Union européenne. Conservation jusqu'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l'écran Compte. Les rapports de plantage, s'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.",
+  "aProposConfidentialiteTexte": "Lumière s'utilise sans compte : la progression reste sur l'appareil. Si vous choisissez une connexion Google, le serveur enregistre l'adresse électronique, l'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l'Union européenne. Conservation jusqu'à la suppression du compte, puis 30 jours dans les sauvegardes. Les messages écrits pendant une partie passent par le serveur et n'y sont pas gardés. Vous pouvez exporter ou supprimer ces données depuis l'écran Compte. Les rapports de plantage, s'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.",
   "compteAnnuler": "Annuler",
   "compteAutre": "Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.",
   "compteConnexion": "Se connecter avec Google",
@@ -520,5 +520,18 @@
   },
   "partieRetourLivres": "Retour aux livres",
   "partieSeul": "Vous êtes seul. La partie s'arrête.",
-  "partieQuitter": "Quitter"
+  "partieQuitter": "Quitter",
+  "discussionChamp": "Écrire un message",
+  "discussionEnvoyer": "Envoyer",
+  "discussionFermee": "La discussion reprend après la correction.",
+  "discussionVous": "Vous",
+  "discussionAuteur": "{nom} : ",
+  "@discussionAuteur": {
+    "placeholders": {
+      "nom": {"type": "String"}
+    }
+  },
+  "discussionDebit": "Trop de messages. Attendez un peu avant d'écrire encore.",
+  "discussionTropLong": "Un message fait au plus 200 caractères.",
+  "discussionNonEnvoye": "Le message n'est pas parti. Réessayez."
 }

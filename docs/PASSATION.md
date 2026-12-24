@@ -1,5 +1,24 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : discussion écrite d'une salle (LUM-153)
+
+**Fait (branche `lum-153-discussion`, depuis `main`)**
+- Serveur : `{"type": "message", "texte": "…"}` sur le canal direct. Relayé aux joueurs de la salle avec le prénom ; refusé s'il est vide, fait plus de 200 caractères, est le onzième en une minute, ou si une question est ouverte. Le refus ne part qu'à celui qui écrit.
+- Rien n'est gardé : ni table, ni mémoire, ni journal. Il n'y a donc rien à effacer à la fin, ni à exporter.
+- `nettoyerMessage` (domaine) : une seule ligne, sans caractères invisibles ni marques qui retournent le texte.
+- Application : `lib/ui/partie/discussion.dart`, toujours en bas de l'écran, dans la salle d'attente, entre deux questions et sous le classement. Pendant une question, le champ est fermé avec « La discussion reprend après la correction. ». Un texte commencé, refusé ou perdu reste dans le champ.
+- Politique de confidentialité : une phrase sur les messages.
+
+**À savoir**
+- La correction ne dure que 3 secondes : entre deux questions, on a peu de temps pour écrire. L'essentiel se dit avant la partie et après.
+- **Parties ouvertes à tous (LUM-161)** : pas de discussion avec des inconnus. L'écran la cache déjà si la salle est `libre`. Le refus du serveur s'ajoute dès que #265 est dans `main`.
+
+**Vérifié** : `messages_partie_test.dart` (vrais canaux WebSocket et PostgreSQL), `discussion_partie_test.dart` (petit téléphone, clavier ouvert, texte à 200 %, jour et nuit).
+
+**Reste** : un essai entre deux vrais appareils, quand le serveur sera déployé.
+
+---
+
 ## 24 décembre 2026 — Djo145 (Dev B) : Firefox ne démarrait pas (LUM-163)
 
 **Fait (branche `lum-163-demarrage-firefox`, depuis `main`)**

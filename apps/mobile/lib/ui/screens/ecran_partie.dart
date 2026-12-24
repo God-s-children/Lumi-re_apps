@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
 import '../../partie/question_partie.dart';
+import '../partie/discussion.dart';
 import '../question/carte_retour.dart';
 import '../question/vue_question.dart';
 import '../widgets/largeur_lisible.dart';
@@ -29,6 +30,7 @@ class EcranPartie extends StatelessWidget {
     this.resultats = const [],
     this.bilan,
     this.onValider,
+    this.discussion,
     super.key,
   });
 
@@ -48,19 +50,28 @@ class EcranPartie extends StatelessWidget {
   final VoidCallback onQuitter;
   final VoidCallback onLivres;
 
+  /// En bas de l'écran (LUM-153).
+  final Widget? discussion;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    // Le clavier d'une réponse à écrire prend déjà la moitié du téléphone.
+    final cachee = switch (phase) {
+      PhasePartie.annulee || PhasePartie.seul => true,
+      PhasePartie.question => MediaQuery.viewInsetsOf(context).bottom > 0,
+      _ => false,
+    };
     return Scaffold(
       appBar: barreTitre(context, l10n.jouerEnsemble),
-      body: switch (phase) {
+      body: avecDiscussion(switch (phase) {
         PhasePartie.annulee => _message(context, l10n.jouerAnnulee),
         PhasePartie.seul => _message(context, l10n.partieSeul),
         PhasePartie.bilan => _bilan(context),
         PhasePartie.envoyee => _attente(context),
         PhasePartie.cloture => _cloture(context),
         PhasePartie.question => _question(),
-      },
+      }, cachee ? null : discussion),
     );
   }
 

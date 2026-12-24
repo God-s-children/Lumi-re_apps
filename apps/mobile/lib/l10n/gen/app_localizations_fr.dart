@@ -786,7 +786,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aProposConfidentialiteTexte =>
-      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Les messages écrits pendant une partie passent par le serveur et n\'y sont pas gardés. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
 
   @override
   String get compteAnnuler => 'Annuler';
@@ -1053,4 +1053,31 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get partieQuitter => 'Quitter';
+
+  @override
+  String get discussionChamp => 'Écrire un message';
+
+  @override
+  String get discussionEnvoyer => 'Envoyer';
+
+  @override
+  String get discussionFermee => 'La discussion reprend après la correction.';
+
+  @override
+  String get discussionVous => 'Vous';
+
+  @override
+  String discussionAuteur(String nom) {
+    return '$nom : ';
+  }
+
+  @override
+  String get discussionDebit =>
+      'Trop de messages. Attendez un peu avant d\'écrire encore.';
+
+  @override
+  String get discussionTropLong => 'Un message fait au plus 200 caractères.';
+
+  @override
+  String get discussionNonEnvoye => 'Le message n\'est pas parti. Réessayez.';
 }

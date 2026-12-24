@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../data/livres_provisoires.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../partie/discussion.dart';
 import '../widgets/largeur_lisible.dart';
 import '../widgets/titre_barre.dart';
 
@@ -214,6 +215,7 @@ class EcranAttentePartie extends StatelessWidget {
     this.annulee = false,
     this.ouverte = true,
     this.erreur,
+    this.discussion,
     super.key,
   });
 
@@ -228,49 +230,55 @@ class EcranAttentePartie extends StatelessWidget {
   final VoidCallback onAnnuler;
   final VoidCallback onCommencer;
 
+  /// En bas de l'écran (LUM-153).
+  final Widget? discussion;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: barreTitre(context, l10n.jouerEnsemble),
-      body: LargeurLisible(
-        builder: (context, marges) => ListView(
-          padding: marges.add(const EdgeInsets.all(16)),
-          children: [
-            if (annulee)
-              Text(l10n.jouerAnnulee)
-            else ...[
-              Text(l10n.jouerCode),
-              Text(
-                code,
-                textAlign: TextAlign.center,
-                style: Theme.of(context).textTheme.displaySmall,
-              ),
-              TextButton(onPressed: onCopier, child: Text(l10n.jouerCopier)),
-              const SizedBox(height: 12),
-              Text(l10n.jouerPresents),
-              for (final nom in presents) Text(nom),
-              const SizedBox(height: 8),
-              Text(l10n.jouerAttendus(attendus < 0 ? 0 : attendus)),
-              if (erreur != null) ...[
-                const SizedBox(height: 12),
-                Text(erreur!),
-              ],
-              if (ouverte) ...[
-                const SizedBox(height: 16),
-                OutlinedButton(
-                  onPressed: onAnnuler,
-                  child: Text(hote ? l10n.jouerAnnuler : l10n.jouerQuitter),
+      body: avecDiscussion(
+        LargeurLisible(
+          builder: (context, marges) => ListView(
+            padding: marges.add(const EdgeInsets.all(16)),
+            children: [
+              if (annulee)
+                Text(l10n.jouerAnnulee)
+              else ...[
+                Text(l10n.jouerCode),
+                Text(
+                  code,
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.displaySmall,
                 ),
-                if (hote && presents.length >= 2 && attendus > 0)
-                  FilledButton(
-                    onPressed: onCommencer,
-                    child: Text(l10n.jouerCommencer),
+                TextButton(onPressed: onCopier, child: Text(l10n.jouerCopier)),
+                const SizedBox(height: 12),
+                Text(l10n.jouerPresents),
+                for (final nom in presents) Text(nom),
+                const SizedBox(height: 8),
+                Text(l10n.jouerAttendus(attendus < 0 ? 0 : attendus)),
+                if (erreur != null) ...[
+                  const SizedBox(height: 12),
+                  Text(erreur!),
+                ],
+                if (ouverte) ...[
+                  const SizedBox(height: 16),
+                  OutlinedButton(
+                    onPressed: onAnnuler,
+                    child: Text(hote ? l10n.jouerAnnuler : l10n.jouerQuitter),
                   ),
+                  if (hote && presents.length >= 2 && attendus > 0)
+                    FilledButton(
+                      onPressed: onCommencer,
+                      child: Text(l10n.jouerCommencer),
+                    ),
+                ],
               ],
             ],
-          ],
+          ),
         ),
+        annulee ? null : discussion,
       ),
     );
   }

@@ -1231,7 +1231,7 @@ abstract class AppLocalizations {
   /// No description provided for @aProposConfidentialiteTexte.
   ///
   /// In fr, this message translates to:
-  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Les messages écrits pendant une partie passent par le serveur et n\'y sont pas gardés. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
   String get aProposConfidentialiteTexte;
 
   /// No description provided for @compteAnnuler.
@@ -1647,6 +1647,54 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Quitter'**
   String get partieQuitter;
+
+  /// No description provided for @discussionChamp.
+  ///
+  /// In fr, this message translates to:
+  /// **'Écrire un message'**
+  String get discussionChamp;
+
+  /// No description provided for @discussionEnvoyer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer'**
+  String get discussionEnvoyer;
+
+  /// No description provided for @discussionFermee.
+  ///
+  /// In fr, this message translates to:
+  /// **'La discussion reprend après la correction.'**
+  String get discussionFermee;
+
+  /// No description provided for @discussionVous.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous'**
+  String get discussionVous;
+
+  /// No description provided for @discussionAuteur.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} : '**
+  String discussionAuteur(String nom);
+
+  /// No description provided for @discussionDebit.
+  ///
+  /// In fr, this message translates to:
+  /// **'Trop de messages. Attendez un peu avant d\'écrire encore.'**
+  String get discussionDebit;
+
+  /// No description provided for @discussionTropLong.
+  ///
+  /// In fr, this message translates to:
+  /// **'Un message fait au plus 200 caractères.'**
+  String get discussionTropLong;
+
+  /// No description provided for @discussionNonEnvoye.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le message n\'est pas parti. Réessayez.'**
+  String get discussionNonEnvoye;
 }
 
 class _AppLocalizationsDelegate

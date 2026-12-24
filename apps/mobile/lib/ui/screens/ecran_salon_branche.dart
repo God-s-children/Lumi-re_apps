@@ -14,6 +14,7 @@ import '../../providers/couche_donnees.dart';
 import '../../sync/client_api.dart';
 import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
+import '../partie/discussion.dart';
 import 'ecran_partie.dart';
 import 'ecran_salon.dart';
 
@@ -186,6 +187,10 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   StreamSubscription<Object?>? _direct;
   WebSocketChannel? _canal;
   Timer? _presence;
+  final _saisie = TextEditingController();
+  final List<MessageSalon> _messages = [];
+  Timer? _envoi;
+  String? _erreurMessage;
 
   @override
   void initState() {
@@ -246,6 +251,14 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           setState(() => _seul = true);
           return;
         }
+        if (message['type'] == 'message') {
+          _recevoir(message);
+          return;
+        }
+        if (message['type'] == 'refus') {
+          _finEnvoi(erreur: _refus('${message['erreur']}'));
+          return;
+        }
         if (message['type'] == 'question' ||
             message['type'] == 'cloture' ||
             message['type'] == 'bilan') {
@@ -275,6 +288,75 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     if (_reprise) return;
     _reprise = true;
     _ouvrir();
+  }
+
+  /// Le texte reste dans le champ jusqu'à ce que le salon le renvoie : un
+  /// message refusé ou perdu n'est pas à réécrire.
+  void _envoyer() {
+    final texte = nettoyerMessage(_saisie.text);
+    final canal = _canal;
+    if (texte.isEmpty || canal == null || _envoi != null) return;
+    setState(() {
+      _erreurMessage = null;
+      _envoi = Timer(
+        const Duration(seconds: 8),
+        () =>
+            _finEnvoi(erreur: AppLocalizations.of(context).discussionNonEnvoye),
+      );
+    });
+    canal.sink.add(jsonEncode({'type': 'message', 'texte': texte}));
+  }
+
+  void _finEnvoi({String? erreur}) {
+    _envoi?.cancel();
+    _envoi = null;
+    if (!mounted || _ferme) return;
+    setState(() => _erreurMessage = erreur);
+  }
+
+  void _recevoir(Map<Object?, Object?> message) {
+    final recu = (
+      compteId: '${message['compteId']}',
+      nom: '${message['nom']}',
+      texte: '${message['texte']}',
+    );
+    setState(() {
+      _messages.add(recu);
+      if (_messages.length > 100) _messages.removeAt(0);
+    });
+    if (recu.compteId != ref.read(sessionCompteProvider).compteId) return;
+    // Ce qui a été écrit pendant l'envoi reste dans le champ.
+    if (nettoyerMessage(_saisie.text) == recu.texte) _saisie.clear();
+    _finEnvoi();
+  }
+
+  String _refus(String erreur) {
+    final l10n = AppLocalizations.of(context);
+    return switch (erreur) {
+      'question_en_cours' => l10n.discussionFermee,
+      'debit' => l10n.discussionDebit,
+      'trop_long' => l10n.discussionTropLong,
+      _ => l10n.discussionNonEnvoye,
+    };
+  }
+
+  /// `null` dans une partie ouverte à tous : on ne discute pas avec des
+  /// inconnus (LUM-161). Le serveur le refuse aussi.
+  Widget? _discussion(SessionCompte session) {
+    final salle = _salle;
+    final jeu = _jeu;
+    if (salle == null || salle['libre'] == true) return null;
+    return Discussion(
+      messages: _messages,
+      moi: session.compteId ?? '',
+      saisie: _saisie,
+      onEnvoyer: _envoyer,
+      ouverte: jeu == null
+          ? salle['statut'] == 'attente'
+          : jeu['type'] != 'question',
+      envoi: _envoi != null,
+      erreur: _erreurMessage,
+    );
   }
 
   void _appliquerJeu(Map<String, Object?> jeu) {
@@ -308,6 +390,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   void dispose() {
     _ferme = true;
     _presence?.cancel();
+    _envoi?.cancel();
+    _saisie.dispose();
     _direct?.cancel();
     _canal?.sink.close();
     super.dispose();
@@ -352,6 +436,7 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
       annulee: _annulee || salle?['statut'] == 'annulee',
       ouverte: ouverte,
       erreur: _erreur,
+      discussion: _discussion(session),
       onCopier: () => copierCode('${salle?['code'] ?? widget.code}'),
       onAnnuler: () async {
         try {
@@ -421,6 +506,7 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     final livre = '${salle?['livre'] ?? 'Mark'}';
     return EcranPartie(
       phase: phase,
+      discussion: _discussion(session),
       nomLivre: nomsCourtsProvisoires[livre] ?? livre,
       question: questionDuJeu(jeu),
       position: ((jeu?['index'] as num?)?.toInt() ?? 0) + 1,
