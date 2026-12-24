@@ -3,16 +3,15 @@
   "nomApplication": "Lumière",
   "@nomApplication": { "description": "Nom de l'application (Q4)." },
   "accueilTitre": "Accueil",
-  "accueilBienvenue": "Bienvenue dans Lumière",
-  "accueilCommencer": "Choisir un livre",
+  "accueilCommencer": "Faire un quiz",
   "accueilLireBible": "Lire la Bible",
   "@accueilLireBible": { "description": "Bouton de l'accueil qui ouvre la lecture de la Bible (route /bible)." },
-  "accueilVerset": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+  "accueilVerset": "Ta parole est une lampe à mes pieds,\nEt une lumière sur mon sentier.",
   "@accueilVerset": {
     "description": "Psaume 119:105, tel quel dans la Segond 1910 du corpus (vérifié dans corpus.sqlite)."
   },
   "accueilVersetReference": "Psaumes 119:105",
-  "livresTitre": "Livres",
+  "livresTitre": "Choisir un livre",
   "catalogueChargement": "Lecture des livres…",
   "cataloguePourcentage": "{pourcentage} %",
   "@cataloguePourcentage": {

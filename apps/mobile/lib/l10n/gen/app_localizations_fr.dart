@@ -16,23 +16,20 @@ class AppLocalizationsFr extends AppLocalizations {
   String get accueilTitre => 'Accueil';
 
   @override
-  String get accueilBienvenue => 'Bienvenue dans Lumière';
-
-  @override
-  String get accueilCommencer => 'Choisir un livre';
+  String get accueilCommencer => 'Faire un quiz';
 
   @override
   String get accueilLireBible => 'Lire la Bible';
 
   @override
   String get accueilVerset =>
-      'Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.';
+      'Ta parole est une lampe à mes pieds,\nEt une lumière sur mon sentier.';
 
   @override
   String get accueilVersetReference => 'Psaumes 119:105';
 
   @override
-  String get livresTitre => 'Livres';
+  String get livresTitre => 'Choisir un livre';
 
   @override
   String get catalogueChargement => 'Lecture des livres…';

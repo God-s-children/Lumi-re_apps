@@ -32,6 +32,10 @@ class VueLivre extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
+    final verrouilles = [
+      for (final n in etat.niveaux)
+        if (n.etat == LevelState.locked) n.niveau,
+    ];
     return LargeurLisible(
       builder: (context, marges) => ListView(
         padding: const EdgeInsets.all(16) + marges,
@@ -62,15 +66,72 @@ class VueLivre extends StatelessWidget {
             const SizedBox(height: 16),
           ],
           for (final n in etat.niveaux)
-            _CarteNiveau(
-              niveau: n,
-              // Le niveau suivant existe et reste à ouvrir : on montre où en
-              // sont les séries validées.
-              suivantVerrouille: etat.niveaux.any(
-                (s) => s.niveau == n.niveau + 1 && s.etat == LevelState.locked,
+            if (n.etat != LevelState.locked)
+              _CarteNiveau(
+                niveau: n,
+                // Le niveau suivant existe et reste à ouvrir : on montre où
+                // en sont les séries validées.
+                suivantVerrouille: verrouilles.contains(n.niveau + 1),
+                onSerie: () => onSerie(n.niveau),
               ),
-              onSerie: () => onSerie(n.niveau),
+          if (verrouilles.isNotEmpty) _NiveauxVerrouilles(verrouilles),
+        ],
+      ),
+    );
+  }
+}
+
+/// Les niveaux encore fermés, l'un sous l'autre sans cadre : ils disent le
+/// chemin qui reste. Comment ouvrir se lit une fois, sous le premier, le
+/// seul qui puisse s'ouvrir bientôt.
+class _NiveauxVerrouilles extends StatelessWidget {
+  const _NiveauxVerrouilles(this.niveaux);
+
+  final List<int> niveaux;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final attenue = theme.colorScheme.onSurfaceVariant;
+    final style = theme.textTheme.bodyLarge?.copyWith(color: attenue);
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          for (final n in niveaux) ...[
+            MergeSemantics(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                child: Row(
+                  children: [
+                    Icon(Icons.lock_outline, size: 20, color: attenue),
+                    const SizedBox(width: 12),
+                    Expanded(child: Text(l10n.livreNiveau(n), style: style)),
+                    Text(
+                      l10n.livreEtatVerrouille,
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: attenue,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
             ),
+            if (n == niveaux.first)
+              Padding(
+                padding: const EdgeInsets.only(left: 32, bottom: 8),
+                // Un nœud à part : sinon le lecteur d'écran le lirait avant
+                // le nom du niveau.
+                child: Semantics(
+                  container: true,
+                  child: Text(
+                    l10n.livreCommentOuvrir(passedSeriesToUnlockNextLevel),
+                  ),
+                ),
+              ),
+          ],
         ],
       ),
     );
@@ -93,9 +154,9 @@ class _CarteNiveau extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final n = niveau;
-    final verrouille = n.etat == LevelState.locked;
     final (icone, mot) = switch (n.etat) {
-      LevelState.locked => (Icons.lock, l10n.livreEtatVerrouille),
+      // Les niveaux verrouillés ont leur propre liste (_NiveauxVerrouilles).
+      LevelState.locked => throw StateError('niveau verrouillé'),
       LevelState.open => (Icons.lock_open, l10n.livreEtatOuvert),
       LevelState.inProgress => (Icons.timelapse, l10n.livreEtatEnCours),
       LevelState.completed => (Icons.check_circle, l10n.livreEtatTermine),
@@ -105,7 +166,6 @@ class _CarteNiveau extends StatelessWidget {
         : n.peutCommencer
         ? l10n.livreNouvelleSerie
         : null;
-    final attenue = theme.colorScheme.onSurfaceVariant;
     return Card(
       // Chaque texte à part : fusionnés par la carte, ils se liraient avant
       // le nom du niveau.
@@ -119,14 +179,12 @@ class _CarteNiveau extends StatelessWidget {
             MergeSemantics(
               child: Row(
                 children: [
-                  Icon(icone, color: verrouille ? attenue : null),
+                  Icon(icone),
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(
                       l10n.livreNiveau(n.niveau),
-                      style: theme.textTheme.titleMedium?.copyWith(
-                        color: verrouille ? attenue : null,
-                      ),
+                      style: theme.textTheme.titleMedium,
                     ),
                   ),
                   Text(mot, style: theme.textTheme.labelLarge),
@@ -134,8 +192,6 @@ class _CarteNiveau extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 8),
-            if (verrouille)
-              Text(l10n.livreCommentOuvrir(passedSeriesToUnlockNextLevel)),
             if (n.etat == LevelState.completed) Text(l10n.livreNiveauTermine),
             if (n.enCours case final s?)
               Text(
@@ -155,7 +211,7 @@ class _CarteNiveau extends StatelessWidget {
                 SeriesState.abandoned => l10n.livreDerniereAbandonnee,
                 _ => l10n.livreDerniereNonValidee(d.score, d.total),
               }),
-            if (!verrouille && suivantVerrouille)
+            if (suivantVerrouille)
               Text(
                 l10n.livreSeriesValidees(
                   n.seriesValidees,

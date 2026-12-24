@@ -106,16 +106,10 @@ abstract class AppLocalizations {
   /// **'Accueil'**
   String get accueilTitre;
 
-  /// No description provided for @accueilBienvenue.
-  ///
-  /// In fr, this message translates to:
-  /// **'Bienvenue dans Lumière'**
-  String get accueilBienvenue;
-
   /// No description provided for @accueilCommencer.
   ///
   /// In fr, this message translates to:
-  /// **'Choisir un livre'**
+  /// **'Faire un quiz'**
   String get accueilCommencer;
 
   /// Bouton de l'accueil qui ouvre la lecture de la Bible (route /bible).
@@ -127,7 +121,7 @@ abstract class AppLocalizations {
   /// Psaume 119:105, tel quel dans la Segond 1910 du corpus (vérifié dans corpus.sqlite).
   ///
   /// In fr, this message translates to:
-  /// **'Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.'**
+  /// **'Ta parole est une lampe à mes pieds,\nEt une lumière sur mon sentier.'**
   String get accueilVerset;
 
   /// No description provided for @accueilVersetReference.
@@ -139,7 +133,7 @@ abstract class AppLocalizations {
   /// No description provided for @livresTitre.
   ///
   /// In fr, this message translates to:
-  /// **'Livres'**
+  /// **'Choisir un livre'**
   String get livresTitre;
 
   /// No description provided for @catalogueChargement.

@@ -8,8 +8,8 @@ import '../livre/vue_livre.dart';
 import '../widgets/titre_barre.dart';
 
 /// Écran d'un livre (route `/livre/:id`, LUM-096) : les niveaux et leur
-/// état, la révision. Pour J1 on y arrive directement (Marc) ; le
-/// catalogue viendra avec LUM-095.
+/// état, la révision. Le retour mène à la liste des livres, même quand on
+/// est arrivé ici depuis l'accueil ou par un lien.
 class EcranLivre extends ConsumerWidget {
   const EcranLivre({required this.idLivre, required this.nomLivre, super.key});
 
@@ -23,20 +23,26 @@ class EcranLivre extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final etat = ref.watch(etatDuLivreProvider(idLivre));
-    return Scaffold(
-      appBar: barreTitre(context, nomLivre),
-      body: switch (etat) {
-        AsyncData(:final value) => VueLivre(
-          etat: value,
-          onSerie: (niveau) =>
-              context.go('/livre/$idLivre/niveau/$niveau/serie'),
-          onRevision: () => context.go('/livre/$idLivre/revision'),
-        ),
-        // L'erreur remonte à l'écran d'erreur global (LUM-090).
-        AsyncError(:final error, :final stackTrace) =>
-          Error.throwWithStackTrace(error, stackTrace),
-        _ => Center(child: Text(l10n.livreChargement)),
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (parti, _) {
+        if (!parti) context.go('/livres');
       },
+      child: Scaffold(
+        appBar: barreTitre(context, nomLivre),
+        body: switch (etat) {
+          AsyncData(:final value) => VueLivre(
+            etat: value,
+            onSerie: (niveau) =>
+                context.go('/livre/$idLivre/niveau/$niveau/serie'),
+            onRevision: () => context.go('/livre/$idLivre/revision'),
+          ),
+          // L'erreur remonte à l'écran d'erreur global (LUM-090).
+          AsyncError(:final error, :final stackTrace) =>
+            Error.throwWithStackTrace(error, stackTrace),
+          _ => Center(child: Text(l10n.livreChargement)),
+        },
+      ),
     );
   }
 }

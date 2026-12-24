@@ -7,6 +7,7 @@ class LivreCatalogue {
     required this.nom,
     required this.pourcentage,
     required this.versetsDus,
+    this.commence = false,
   });
 
   /// Code OSIS, par exemple `Mark`.
@@ -21,6 +22,9 @@ class LivreCatalogue {
 
   /// Versets à revoir aujourd'hui (révision Leitner, PROG-09).
   final int versetsDus;
+
+  /// Au moins une réponse donnée, même si le livre affiche encore 0 %.
+  final bool commence;
 
   /// Tous les versets éligibles du livre ont été vus.
   bool get couvert => pourcentage == 100;
@@ -85,5 +89,6 @@ LivreCatalogue _livre(
     nom: livre.shortName,
     pourcentage: bookProgress(etatLivre, faitsLivre).displayedPercentage,
     versetsDus: dueItems(etatLivre, maintenant.toUtc()).length,
+    commence: true,
   );
 }

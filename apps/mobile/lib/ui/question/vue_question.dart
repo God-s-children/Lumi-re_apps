@@ -300,6 +300,7 @@ class _VueQuestionState extends State<VueQuestion> {
                   style: theme.textTheme.labelLarge,
                 ),
               ),
+              const SizedBox(height: 8),
               ExcludeSemantics(
                 child: LinearProgressIndicator(
                   value: widget.position / widget.total,
