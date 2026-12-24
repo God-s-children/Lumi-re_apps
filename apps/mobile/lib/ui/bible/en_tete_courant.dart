@@ -44,29 +44,30 @@ class EnTeteCourant extends StatelessWidget {
       centre = Tooltip(
         message: tooltipTitre ?? '',
         child: Semantics(
+          container: true,
           button: true,
           label: titre,
           hint: tooltipTitre,
-          excludeSemantics: true,
-          onTap: onTitre,
           child: InkWell(
             onTap: onTitre,
             borderRadius: const BorderRadius.all(Radius.circular(rayonPierre)),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: 48),
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 12),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Flexible(child: texte),
-                    const SizedBox(width: 4),
-                    Icon(
-                      Icons.expand_more,
-                      size: 20,
-                      color: palette.lampeTexte,
-                    ),
-                  ],
+            child: ExcludeSemantics(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(minHeight: 48),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Flexible(child: texte),
+                      const SizedBox(width: 4),
+                      Icon(
+                        Icons.expand_more,
+                        size: 20,
+                        color: palette.lampeTexte,
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ),

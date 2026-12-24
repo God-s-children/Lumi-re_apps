@@ -216,62 +216,65 @@ class _LigneLivre extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final palette = Palette.of(context);
     return Semantics(
+      container: true,
       button: true,
       label: l10n.bibleLivreSemantique(livre.nom, livre.nombreChapitres),
-      excludeSemantics: true,
-      onTap: onTap,
       child: InkWell(
         onTap: onTap,
         borderRadius: const BorderRadius.all(Radius.circular(8)),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 48),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
-            child: LayoutBuilder(
-              builder: (context, contraintes) {
-                final styleNom = DefaultTextStyle.of(context).style.merge(
-                  TextStyle(
-                    fontFamily: policeLecture,
-                    fontSize: 18,
-                    height: 1.3,
-                    color: palette.encre,
-                  ),
-                );
-                final nom = Text(livre.nom, style: styleNom);
-                final nombre = Text(
-                  '${livre.nombreChapitres}',
-                  style: TextStyle(
-                    fontFamily: policeLecture,
-                    fontSize: 16,
-                    color: palette.encreDouce,
-                    fontFeatures: const [FontFeature.oldstyleFigures()],
-                  ),
-                );
-                // La ligne de points quand le nom tient sur une ligne ;
-                // sinon (un texte très agrandi), le nom passe à la ligne
-                // sans couper ses mots.
-                final echelle = MediaQuery.textScalerOf(context);
-                final mesure = TextPainter(
-                  text: TextSpan(text: livre.nom, style: styleNom),
-                  textDirection: TextDirection.ltr,
-                  textScaler: echelle,
-                )..layout();
-                final tient =
-                    mesure.width + echelle.scale(56) <= contraintes.maxWidth;
-                mesure.dispose();
-                return Row(
-                  children: [
-                    if (tient) ...[
-                      nom,
-                      const Expanded(child: _Points()),
-                    ] else ...[
-                      Expanded(child: nom),
-                      const SizedBox(width: 12),
+        // Le contenu seul est caché : cacher le bouton entier tairait aussi
+        // le focus du clavier.
+        child: ExcludeSemantics(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 48),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
+              child: LayoutBuilder(
+                builder: (context, contraintes) {
+                  final styleNom = DefaultTextStyle.of(context).style.merge(
+                    TextStyle(
+                      fontFamily: policeLecture,
+                      fontSize: 18,
+                      height: 1.3,
+                      color: palette.encre,
+                    ),
+                  );
+                  final nom = Text(livre.nom, style: styleNom);
+                  final nombre = Text(
+                    '${livre.nombreChapitres}',
+                    style: TextStyle(
+                      fontFamily: policeLecture,
+                      fontSize: 16,
+                      color: palette.encreDouce,
+                      fontFeatures: const [FontFeature.oldstyleFigures()],
+                    ),
+                  );
+                  // La ligne de points quand le nom tient sur une ligne ;
+                  // sinon (un texte très agrandi), le nom passe à la ligne
+                  // sans couper ses mots.
+                  final echelle = MediaQuery.textScalerOf(context);
+                  final mesure = TextPainter(
+                    text: TextSpan(text: livre.nom, style: styleNom),
+                    textDirection: TextDirection.ltr,
+                    textScaler: echelle,
+                  )..layout();
+                  final tient =
+                      mesure.width + echelle.scale(56) <= contraintes.maxWidth;
+                  mesure.dispose();
+                  return Row(
+                    children: [
+                      if (tient) ...[
+                        nom,
+                        const Expanded(child: _Points()),
+                      ] else ...[
+                        Expanded(child: nom),
+                        const SizedBox(width: 12),
+                      ],
+                      nombre,
                     ],
-                    nombre,
-                  ],
-                );
-              },
+                  );
+                },
+              ),
             ),
           ),
         ),

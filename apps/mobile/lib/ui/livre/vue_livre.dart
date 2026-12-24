@@ -166,18 +166,14 @@ class _CarteNiveau extends StatelessWidget {
               const SizedBox(height: 12),
               // Plusieurs niveaux ont le même bouton : le lecteur d'écran
               // annonce aussi le niveau.
-              Semantics(
-                container: true,
-                button: true,
-                label: l10n.livreActionNiveau(n.niveau, action),
-                onTap: onSerie,
-                excludeSemantics: true,
-                child: FilledButton(
-                  onPressed: onSerie,
-                  style: const ButtonStyle(
-                    minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
-                  ),
-                  child: Text(action),
+              FilledButton(
+                onPressed: onSerie,
+                style: const ButtonStyle(
+                  minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
+                ),
+                child: Text(
+                  action,
+                  semanticsLabel: l10n.livreActionNiveau(n.niveau, action),
                 ),
               ),
             ],
