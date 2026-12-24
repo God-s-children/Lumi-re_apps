@@ -89,6 +89,8 @@ class ClientSalon {
     final canal = WebSocketChannel.connect(
       Uri.parse('$racine/v1/parties/$code'),
     );
+    // Un échec de connexion arrive aussi par le flux, que l'écran écoute.
+    canal.ready.ignore();
     canal.sink.add(
       jsonEncode({'type': 'auth', 'acces': session().accessToken}),
     );

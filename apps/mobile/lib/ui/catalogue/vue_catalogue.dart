@@ -7,8 +7,9 @@ import '../../livre/catalogue.dart';
 import '../widgets/largeur_lisible.dart';
 
 /// Le catalogue des livres (LUM-095, CLI-01) : les 8 catégories, et pour
-/// chaque livre son nom, une barre de progression avec son pourcentage, le
-/// badge « Couvert » à 100 % et le nombre de versets à revoir.
+/// chaque livre son nom, le badge « Couvert » à 100 % et le nombre de
+/// versets à revoir. La barre de progression et son pourcentage n'arrivent
+/// qu'avec la première réponse : 66 barres vides ne diraient rien.
 ///
 /// Les états se lisent sans les couleurs : un mot et une icône.
 ///
@@ -18,6 +19,7 @@ class VueCatalogue extends StatelessWidget {
   const VueCatalogue({
     required this.sections,
     required this.onLivre,
+    this.enTete,
     super.key,
   });
 
@@ -25,6 +27,9 @@ class VueCatalogue extends StatelessWidget {
 
   /// Ouvre l'écran d'un livre (son code OSIS).
   final ValueChanged<String> onLivre;
+
+  /// Placé avant la première catégorie, et défile avec les livres.
+  final Widget? enTete;
 
   @override
   Widget build(BuildContext context) {
@@ -40,6 +45,11 @@ class VueCatalogue extends StatelessWidget {
         return ListView(
           padding: EdgeInsets.symmetric(vertical: 8, horizontal: marge),
           children: [
+            if (enTete case final enTete?)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+                child: enTete,
+              ),
             for (final section in sections)
               if (section.livres.isNotEmpty) ...[
                 Padding(
@@ -134,25 +144,29 @@ class _LigneLivre extends StatelessWidget {
             ),
         ],
       ),
-      subtitle: Padding(
-        padding: const EdgeInsets.only(top: 6),
-        child: Row(
-          children: [
-            Expanded(
-              child: ExcludeSemantics(
-                child: LinearProgressIndicator(value: livre.pourcentage / 100),
+      subtitle: !livre.commence
+          ? null
+          : Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: ExcludeSemantics(
+                      child: LinearProgressIndicator(
+                        value: livre.pourcentage / 100,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  ExcludeSemantics(
+                    child: Text(
+                      l10n.cataloguePourcentage(livre.pourcentage),
+                      style: theme.textTheme.bodySmall,
+                    ),
+                  ),
+                ],
               ),
             ),
-            const SizedBox(width: 12),
-            ExcludeSemantics(
-              child: Text(
-                l10n.cataloguePourcentage(livre.pourcentage),
-                style: theme.textTheme.bodySmall,
-              ),
-            ),
-          ],
-        ),
-      ),
       trailing: const Icon(Icons.chevron_right),
     );
   }

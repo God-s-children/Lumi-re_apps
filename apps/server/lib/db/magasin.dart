@@ -269,17 +269,6 @@ class MagasinPostgres {
     );
   }
 
-  Future<int> compterJetonsActifs(String deviceId) async {
-    final lignes = await _connexion.execute(
-      Sql.named(
-        'SELECT COUNT(*) AS n FROM refresh_tokens '
-        'WHERE device_id = @device::uuid AND revoked_at IS NULL',
-      ),
-      parameters: {'device': deviceId},
-    );
-    return _entier(lignes.first.toColumnMap()['n']);
-  }
-
   Future<ResultatEnvoi> insererEvenements({
     required String userId,
     required List<Map<String, Object?>> evenements,
@@ -803,6 +792,21 @@ class MagasinPostgres {
         'compte': compteId,
         'quand': quand.toUtc(),
       },
+    );
+  }
+
+  /// La partie commence : chacun est présent à [quand].
+  Future<void> tousPresents(
+    String salleId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND parti = false',
+      ),
+      parameters: {'salle': salleId, 'quand': quand.toUtc()},
     );
   }
 

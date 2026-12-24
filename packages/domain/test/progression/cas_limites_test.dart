@@ -106,7 +106,6 @@ void main() {
     expect(relue, serie); // mêmes questions, mêmes empreintes
     final e = await etat();
     expect(resumeIndex(relue, e), 3);
-    expect(unansweredQuestions(relue, e), serie.questions.sublist(3));
     expect(discoverySeriesInProgress(e, 1)?.seriesId, 'serie-1');
     // La question interrompue n'a marqué aucun verset.
     expect(

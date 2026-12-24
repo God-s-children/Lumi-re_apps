@@ -11,6 +11,7 @@ import 'package:lumiere/sync/session_compte.dart';
 import 'package:lumiere/sync/synchroniseur.dart';
 import 'package:lumiere/ui/camarades/camarades.dart';
 import 'package:lumiere/ui/screens/ecran_partie.dart';
+import 'package:lumiere/ui/screens/ecran_salon_branche.dart';
 import 'package:material_ui/material_ui.dart';
 
 class _Session extends SessionCompteNotifier {
@@ -48,6 +49,9 @@ void main() {
         '${requete.body.isEmpty || requete.body == '{}' ? '' : ' ${requete.body}'}',
       );
     }
+    if (chemin == '/v1/parties/KM23PQ/rejoindre') {
+      return http.Response('{"erreur":"bloque","message":""}', 409);
+    }
     return http.Response(
       jsonEncode(switch (chemin) {
         '/v1/invitations' => {'invitations': invitations},
@@ -66,7 +70,8 @@ void main() {
       routes: [
         GoRoute(
           path: '/',
-          builder: (_, _) => contenu is EcranPartie
+          builder: (_, _) =>
+              contenu is EcranPartie || contenu is EcranRejoindreBranche
               ? contenu
               : Scaffold(body: SingleChildScrollView(child: contenu)),
         ),
@@ -159,6 +164,17 @@ void main() {
     await toucher(tester, 'Continuer');
     expect(appels.last, 'DELETE /v1/camarades/marc');
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('entrer avec un code chez un joueur bloqué : pas « Réessayez »', (
+    tester,
+  ) async {
+    await monter(tester, const EcranRejoindreBranche());
+    await tester.enterText(find.byType(TextField), 'KM23PQ');
+    await tester.tap(find.byType(FilledButton));
+    await tester.pumpAndSettle();
+    expect(find.text('Ce n\'est pas possible avec ce joueur.'), findsOneWidget);
+    expect(find.textContaining('Réessayez'), findsNothing);
   });
 
   testWidgets('bloquer demande une confirmation', (tester) async {

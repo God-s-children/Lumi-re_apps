@@ -17,14 +17,20 @@ void main() {
     await connexion.execute('DROP SCHEMA public CASCADE');
     await connexion.execute('CREATE SCHEMA public');
     final dossier = Directory('migrations');
+    // Compté, et non écrit : deux branches qui ajoutent chacune une migration
+    // se rejoignent sans conflit.
+    final nombre = dossier
+        .listSync()
+        .where((f) => f.path.endsWith('.sql'))
+        .length;
     final premiere = await migrer(connexion, dossier);
-    expect(premiere, 4);
+    expect(premiere, nombre);
     final seconde = await migrer(connexion, dossier);
     expect(seconde, 0);
     final compte = await connexion.execute(
       'SELECT COUNT(*) AS n FROM schema_migrations',
     );
-    expect(compte.first.toColumnMap()['n'], 4);
+    expect(compte.first.toColumnMap()['n'], nombre);
     final tables = await connexion.execute(
       "SELECT tablename FROM pg_tables WHERE schemaname = 'public'",
     );
