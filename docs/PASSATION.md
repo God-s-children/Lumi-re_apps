@@ -7,7 +7,7 @@
 - Clés illisibles : 503 au lieu d'un refus, ou les clés déjà lues si on en a. Seul RS256 est accepté.
 - `docs/runbooks/connexion_google.md` : créer le projet Google Cloud, pas à pas.
 
-**À savoir** : `VerificateurGoogle.verifier` est maintenant asynchrone. D19 note un point à trancher pour le Web : le mode redirection de Google envoie un `POST`, qu'une page statique ne peut pas lire.
+**À savoir** : `VerificateurGoogle.verifier` est maintenant asynchrone. Le retour de Google sur le Web est choisi avec Elie224 (`response_type=id_token`, trois conditions) : voir D19, qui reste à valider sur un aperçu Cloudflare.
 
 **Vérifié** : tests du serveur ; les clés réelles de Google sont bien lues. Aucun vrai jeton n'a été essayé.
 

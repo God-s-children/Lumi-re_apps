@@ -11,12 +11,15 @@ class ClesIndisponibles implements Exception {}
 /// Les clés publiques de Google, gardées le temps que Google indique
 /// (LUM-140). Il les change régulièrement : aucune n'est écrite en dur.
 class ClesGoogle {
-  ClesGoogle({Uri? adresse, DateTime Function()? maintenant})
+  ClesGoogle({Uri? adresse, DateTime Function()? maintenant, this.signaler})
     : adresse = adresse ?? Uri.https('www.googleapis.com', '/oauth2/v3/certs'),
       _maintenant = maintenant ?? DateTime.now;
 
   final Uri adresse;
   final DateTime Function() _maintenant;
+
+  /// Reçoit chaque lecture ratée, même quand les anciennes clés suffisent.
+  final void Function(Object erreur)? signaler;
 
   /// Au plus une lecture par minute, même si l'on nous envoie des jetons aux
   /// clés inventées ou si Google ne répond pas.
@@ -27,8 +30,11 @@ class ClesGoogle {
   DateTime? _valablesJusqua;
   DateTime? _derniereLecture;
   Future<void>? _lecture;
+  var _echec = false;
 
-  /// La clé [kid], ou `null` si Google ne la publie pas.
+  /// La clé [kid], ou `null` si Google ne la publie pas. Lève
+  /// [ClesIndisponibles] si la dernière lecture a échoué : [kid] est
+  /// peut-être une clé nouvelle, qu'on n'a pas pu lire.
   Future<JWTKey?> cle(String kid) async {
     final fin = _valablesJusqua;
     final perimees = fin == null || !_maintenant().isBefore(fin);
@@ -36,8 +42,9 @@ class ClesGoogle {
       await (_lecture ??= _lire().whenComplete(() => _lecture = null));
     }
     // Google injoignable : les clés déjà lues servent encore.
-    if (_cles.isEmpty) throw ClesIndisponibles();
-    return _cles[kid];
+    final cle = _cles[kid];
+    if (cle == null && _echec) throw ClesIndisponibles();
+    return cle;
   }
 
   Future<void> _lire() async {
@@ -56,11 +63,14 @@ class ClesGoogle {
           if (cle case {'kid': final String kid, 'kty': 'RSA'})
             kid: JWTKey.fromJWK(Map<String, dynamic>.from(cle)),
       };
-      if (lues.isEmpty) return;
+      if (lues.isEmpty) throw const FormatException('aucune clé RSA');
       _cles = lues;
       _valablesJusqua = maintenant.add(duree);
-    } on Object {
+      _echec = false;
+    } on Object catch (erreur) {
       // On garde ce qu'on a, et on réessaiera dans une minute.
+      _echec = true;
+      signaler?.call(erreur);
     } finally {
       client.close(force: true);
     }

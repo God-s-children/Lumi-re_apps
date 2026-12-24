@@ -38,6 +38,13 @@ Future<void> main(List<String> arguments) async {
   final lexique = corpus == null
       ? ProperNameLexicon(const [])
       : await corpus.lexique();
+  // Le type seulement : le message d'une erreur PostgreSQL peut citer une
+  // valeur, comme une adresse électronique (LUM-143).
+  void signaler(Object erreur) {
+    stderr.writeln('ERREUR ${erreur.runtimeType}');
+    if (config.dsnSentry.isNotEmpty) Sentry.captureException(erreur);
+  }
+
   final api = ApiLumiere(
     config: config,
     magasin: MagasinPostgres(connexion),
@@ -45,17 +52,10 @@ Future<void> main(List<String> arguments) async {
     versets: corpus?.versets,
     validateur: LexicalAnswerValidator(lexique),
     google: VerificateurGoogle.enLigne(
-      cles: ClesGoogle(),
+      cles: ClesGoogle(signaler: signaler),
       audience: config.googleWebClientId,
     ),
-    // Le type seulement : le message d'une erreur PostgreSQL peut citer une
-    // valeur, comme une adresse électronique (LUM-143).
-    signalerErreur: (erreur) {
-      stderr.writeln('ERREUR ${erreur.runtimeType}');
-      if (config.dsnSentry.isNotEmpty) {
-        Sentry.captureException(erreur);
-      }
-    },
+    signalerErreur: signaler,
   );
   api.jeu.demarrerVeille();
   final port = int.parse(Platform.environment['PORT'] ?? '8080');

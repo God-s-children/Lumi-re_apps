@@ -17,10 +17,12 @@ void main() {
   late List<String> kids;
   var lectures = 0;
   var statut = 200;
+  final signalees = <Object>[];
 
   setUp(() async {
     lectures = 0;
     statut = 200;
+    signalees.clear();
     kids = ['a'];
     maintenant = DateTime.utc(2026, 12, 23, 12);
     google = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
@@ -43,6 +45,7 @@ void main() {
     cles = ClesGoogle(
       adresse: Uri.parse('http://127.0.0.1:${google.port}/certs'),
       maintenant: () => maintenant,
+      signaler: signalees.add,
     );
     verificateur = VerificateurGoogle.enLigne(cles: cles, audience: 'client');
   });
@@ -97,6 +100,21 @@ void main() {
     maintenant = maintenant.add(const Duration(hours: 1));
     expect((await verifier('a')).sub, 'anne');
     expect(lectures, 2);
+    expect(signalees, hasLength(1));
+  });
+
+  test('Google en panne : une clé inconnue est peut-être nouvelle, le jeton '
+      'n\'est pas refusé', () async {
+    await verifier('a');
+    statut = 500;
+    maintenant = maintenant.add(const Duration(minutes: 1));
+    final indisponible = throwsA(isA<ClesIndisponibles>());
+    await expectLater(verifier('b'), indisponible);
+    await expectLater(verifier('b'), indisponible);
+    expect(signalees, hasLength(1));
+    statut = 200;
+    maintenant = maintenant.add(const Duration(minutes: 1));
+    await expectLater(verifier('b'), refuse);
   });
 
   test('Google en panne au démarrage : ni accepté ni refusé, puis '
