@@ -1231,7 +1231,7 @@ abstract class AppLocalizations {
   /// No description provided for @aProposConfidentialiteTexte.
   ///
   /// In fr, this message translates to:
-  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
   String get aProposConfidentialiteTexte;
 
   /// No description provided for @compteAnnuler.
@@ -1456,6 +1456,12 @@ abstract class AppLocalizations {
   /// **'Jouer ensemble'**
   String get jouerEnsemble;
 
+  /// No description provided for @jouerIntro.
+  ///
+  /// In fr, this message translates to:
+  /// **'Répondez ensemble aux mêmes questions, de 2 à 4 joueurs : avec vos proches grâce à un code, ou dans une partie ouverte à tous.'**
+  String get jouerIntro;
+
   /// No description provided for @jouerSansCompte.
   ///
   /// In fr, this message translates to:
@@ -1479,6 +1485,78 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Rejoindre'**
   String get jouerRejoindre;
+
+  /// No description provided for @jouerEntrerCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrer un code'**
+  String get jouerEntrerCode;
+
+  /// No description provided for @jouerOuvertes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Parties ouvertes à tous'**
+  String get jouerOuvertes;
+
+  /// No description provided for @jouerOuvertesAttente.
+  ///
+  /// In fr, this message translates to:
+  /// **'Recherche des parties…'**
+  String get jouerOuvertesAttente;
+
+  /// No description provided for @jouerOuvertesAucune.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune partie ouverte en ce moment. Créez la vôtre et ouvrez-la à tous.'**
+  String get jouerOuvertesAucune;
+
+  /// No description provided for @jouerOuvertesErreur.
+  ///
+  /// In fr, this message translates to:
+  /// **'La liste n\'a pas pu être chargée. Vérifiez votre connexion, puis actualisez.'**
+  String get jouerOuvertesErreur;
+
+  /// No description provided for @jouerOuvertesPrenom.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les autres joueurs de la partie verront votre prénom.'**
+  String get jouerOuvertesPrenom;
+
+  /// No description provided for @jouerActualiser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actualiser'**
+  String get jouerActualiser;
+
+  /// No description provided for @jouerPartieOuverte.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre}, niveau {niveau}'**
+  String jouerPartieOuverte(String livre, int niveau);
+
+  /// No description provided for @jouerPlacesPrises.
+  ///
+  /// In fr, this message translates to:
+  /// **'{joueurs, plural, =1{1 joueur sur {places}} other{{joueurs} joueurs sur {places}}}'**
+  String jouerPlacesPrises(int joueurs, int places);
+
+  /// No description provided for @jouerLibre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouverte à tous'**
+  String get jouerLibre;
+
+  /// No description provided for @jouerLibreOui.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tout joueur connecté peut entrer sans code et verra votre prénom.'**
+  String get jouerLibreOui;
+
+  /// No description provided for @jouerLibreNon.
+  ///
+  /// In fr, this message translates to:
+  /// **'Seules les personnes qui ont le code peuvent entrer.'**
+  String get jouerLibreNon;
 
   /// No description provided for @jouerLivre.
   ///
@@ -1515,6 +1593,18 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Copier le code'**
   String get jouerCopier;
+
+  /// No description provided for @jouerAttenteCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Donnez ce code à vos proches pour qu\'ils entrent.'**
+  String get jouerAttenteCode;
+
+  /// No description provided for @jouerAttenteLibre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Partie ouverte à tous : elle est dans la liste. Vos proches peuvent aussi entrer avec ce code.'**
+  String get jouerAttenteLibre;
 
   /// No description provided for @jouerPresents.
   ///

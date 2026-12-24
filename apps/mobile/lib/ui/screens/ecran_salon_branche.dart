@@ -16,6 +16,7 @@ import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
 import 'ecran_partie.dart';
 import 'ecran_salon.dart';
+import 'parties_ouvertes.dart';
 
 /// Salon branché sur la session et l'API (LUM-151).
 class EcranJouerBranche extends ConsumerWidget {
@@ -29,6 +30,21 @@ class EcranJouerBranche extends ConsumerWidget {
       onCompte: () => context.go('/parametres/compte'),
       onCreer: () => context.go('/jouer/creer'),
       onRejoindre: () => context.go('/jouer/rejoindre'),
+      ouvertes: PartiesOuvertes(
+        charger: () => ref.read(clientSalonProvider).partiesOuvertes(),
+        rejoindre: (code) async {
+          final l10n = AppLocalizations.of(context);
+          try {
+            await ref.read(clientSalonProvider).rejoindre(code);
+            if (context.mounted) context.go('/jouer/$code');
+            return null;
+          } on ErreurSalon catch (erreur) {
+            return _messageSalon(l10n, erreur.code);
+          } on Object {
+            return l10n.jouerErreur;
+          }
+        },
+      ),
     );
   }
 }
@@ -59,7 +75,7 @@ class _EcranCreerBrancheState extends ConsumerState<EcranCreerBranche> {
     return EcranCreerPartie(
       erreur: _erreur,
       occupe: _occupe,
-      onCreer: (livre, niveau, places) async {
+      onCreer: (livre, niveau, places, libre) async {
         if (_occupe) return;
         setState(() => _occupe = true);
         try {
@@ -67,6 +83,7 @@ class _EcranCreerBrancheState extends ConsumerState<EcranCreerBranche> {
             livre: livre,
             niveau: niveau,
             places: places,
+            libre: libre,
           );
           if (!context.mounted) return;
           context.go('/jouer/${salle['code']}');
@@ -134,7 +151,7 @@ class _EcranRejoindreBrancheState extends ConsumerState<EcranRejoindreBranche> {
           if (!mounted) return;
           setState(() {
             _occupe = false;
-            _erreur = _message(l10n, erreur.code);
+            _erreur = _messageSalon(l10n, erreur.code);
           });
         } on Object {
           if (!mounted) return;
@@ -152,15 +169,15 @@ class _EcranRejoindreBrancheState extends ConsumerState<EcranRejoindreBranche> {
     enregistrer: (suivante) =>
         ref.read(sessionCompteProvider.notifier).remplacer(suivante),
   );
-
-  String _message(AppLocalizations l10n, String code) => switch (code) {
-    'code_inconnu' => l10n.jouerCodeInconnu,
-    'salle_pleine' || 'en_cours' => l10n.jouerSallePleine,
-    'expiree' => l10n.jouerSalleExpiree,
-    'annulee' => l10n.jouerSalleAnnulee,
-    _ => l10n.jouerErreur,
-  };
 }
+
+String _messageSalon(AppLocalizations l10n, String code) => switch (code) {
+  'code_inconnu' => l10n.jouerCodeInconnu,
+  'salle_pleine' || 'en_cours' => l10n.jouerSallePleine,
+  'expiree' => l10n.jouerSalleExpiree,
+  'annulee' => l10n.jouerSalleAnnulee,
+  _ => l10n.jouerErreur,
+};
 
 class EcranAttenteBranche extends ConsumerStatefulWidget {
   const EcranAttenteBranche({required this.code, super.key});
@@ -349,6 +366,7 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
       presents: presents,
       attendus: (salle?['attendus'] as int?) ?? 0,
       hote: salle?['hoteId'] == session.compteId,
+      libre: salle?['libre'] == true,
       annulee: _annulee || salle?['statut'] == 'annulee',
       ouverte: ouverte,
       erreur: _erreur,

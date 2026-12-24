@@ -786,7 +786,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aProposConfidentialiteTexte =>
-      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
 
   @override
   String get compteAnnuler => 'Annuler';
@@ -944,6 +944,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get jouerEnsemble => 'Jouer ensemble';
 
   @override
+  String get jouerIntro =>
+      'Répondez ensemble aux mêmes questions, de 2 à 4 joueurs : avec vos proches grâce à un code, ou dans une partie ouverte à tous.';
+
+  @override
   String get jouerSansCompte =>
       'Connectez-vous pour jouer avec d\'autres personnes';
 
@@ -955,6 +959,57 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get jouerRejoindre => 'Rejoindre';
+
+  @override
+  String get jouerEntrerCode => 'Entrer un code';
+
+  @override
+  String get jouerOuvertes => 'Parties ouvertes à tous';
+
+  @override
+  String get jouerOuvertesAttente => 'Recherche des parties…';
+
+  @override
+  String get jouerOuvertesAucune =>
+      'Aucune partie ouverte en ce moment. Créez la vôtre et ouvrez-la à tous.';
+
+  @override
+  String get jouerOuvertesErreur =>
+      'La liste n\'a pas pu être chargée. Vérifiez votre connexion, puis actualisez.';
+
+  @override
+  String get jouerOuvertesPrenom =>
+      'Les autres joueurs de la partie verront votre prénom.';
+
+  @override
+  String get jouerActualiser => 'Actualiser';
+
+  @override
+  String jouerPartieOuverte(String livre, int niveau) {
+    return '$livre, niveau $niveau';
+  }
+
+  @override
+  String jouerPlacesPrises(int joueurs, int places) {
+    String _temp0 = intl.Intl.pluralLogic(
+      joueurs,
+      locale: localeName,
+      other: '$joueurs joueurs sur $places',
+      one: '1 joueur sur $places',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get jouerLibre => 'Ouverte à tous';
+
+  @override
+  String get jouerLibreOui =>
+      'Tout joueur connecté peut entrer sans code et verra votre prénom.';
+
+  @override
+  String get jouerLibreNon =>
+      'Seules les personnes qui ont le code peuvent entrer.';
 
   @override
   String get jouerLivre => 'Livre';
@@ -973,6 +1028,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get jouerCopier => 'Copier le code';
+
+  @override
+  String get jouerAttenteCode =>
+      'Donnez ce code à vos proches pour qu\'ils entrent.';
+
+  @override
+  String get jouerAttenteLibre =>
+      'Partie ouverte à tous : elle est dans la liste. Vos proches peuvent aussi entrer avec ce code.';
 
   @override
   String get jouerPresents => 'Présents';
