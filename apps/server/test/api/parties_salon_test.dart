@@ -356,12 +356,12 @@ void main() {
       corps: {'livre': 'Mark', 'niveau': 2, 'places': 3, 'libre': libre},
       entetes: auth(hote),
     );
-    Future<List<Object?>> liste() async {
+    Future<List<Object?>> liste({Map<String, Object?>? pour}) async {
       final reponse = await appel(
         handler,
         'GET',
         '/v1/parties/libres',
-        entetes: auth(paul),
+        entetes: auth(pour ?? paul),
       );
       expect(reponse.statusCode, 200);
       return (await corpsDe(reponse))['parties']! as List;
@@ -392,6 +392,27 @@ void main() {
     expect(await liste(), [
       {'code': code, 'livre': 'Mark', 'niveau': 2, 'places': 3, 'joueurs': 1},
     ]);
+
+    // Un blocage, dans un sens ou dans l'autre, cache la partie (LUM-155).
+    for (final (qui, autre) in [(hote, lea), (lea, hote)]) {
+      final corps = {'compte': autre['userId']};
+      await appel(
+        handler,
+        'POST',
+        '/v1/blocages',
+        corps: corps,
+        entetes: auth(qui),
+      );
+      expect(await liste(pour: lea), isEmpty);
+      expect(await liste(), hasLength(1));
+      await appel(
+        handler,
+        'DELETE',
+        '/v1/blocages/${autre['userId']}',
+        entetes: auth(qui),
+      );
+      expect(await liste(pour: lea), hasLength(1));
+    }
 
     final rejoint = await corpsDe(
       await appel(

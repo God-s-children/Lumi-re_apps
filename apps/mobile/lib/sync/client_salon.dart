@@ -121,10 +121,30 @@ class ClientSalon {
     final canal = WebSocketChannel.connect(
       Uri.parse('$racine/v1/parties/$code'),
     );
+    // Un échec de connexion arrive aussi par le flux, que l'écran écoute.
+    canal.ready.ignore();
     canal.sink.add(
       jsonEncode({'type': 'auth', 'acces': session().accessToken}),
     );
     return canal;
+  }
+
+  /// Un appel à l'API avec la session, qui lève [ErreurSalon] sur un refus.
+  Future<Map<String, Object?>> appeler(
+    String methode,
+    String chemin, [
+    Map<String, Object?> corps = const {},
+  ]) async {
+    final adresse = Uri.parse('$base$chemin');
+    return _lire(
+      await _avecSession(
+        () => switch (methode) {
+          'GET' => _http.get(adresse, headers: _entetes),
+          'DELETE' => _http.delete(adresse, headers: _entetes),
+          _ => _http.post(adresse, headers: _entetes, body: jsonEncode(corps)),
+        },
+      ),
+    );
   }
 
   Future<Map<String, Object?>> _poster(

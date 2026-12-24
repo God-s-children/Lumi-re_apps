@@ -3,6 +3,8 @@ import 'dart:typed_data';
 
 import 'package:postgres/postgres.dart';
 
+part 'camarades.dart';
+
 /// Un utilisateur du serveur.
 class Utilisateur {
   const Utilisateur({
@@ -267,17 +269,6 @@ class MagasinPostgres {
     );
   }
 
-  Future<int> compterJetonsActifs(String deviceId) async {
-    final lignes = await _connexion.execute(
-      Sql.named(
-        'SELECT COUNT(*) AS n FROM refresh_tokens '
-        'WHERE device_id = @device::uuid AND revoked_at IS NULL',
-      ),
-      parameters: {'device': deviceId},
-    );
-    return _entier(lignes.first.toColumnMap()['n']);
-  }
-
   Future<ResultatEnvoi> insererEvenements({
     required String userId,
     required List<Map<String, Object?>> evenements,
@@ -389,7 +380,9 @@ class MagasinPostgres {
       parameters: {'id': userId},
     );
     final ligne = utilisateur.first.toColumnMap();
+    final camarades = (await camaradesDe(userId))['camarades']!;
     return {
+      'camarades': [for (final camarade in camarades) camarade['nom']],
       'utilisateur': {
         'id': '${ligne['id']}',
         'googleSub': ligne['google_sub'],
@@ -510,19 +503,25 @@ class MagasinPostgres {
       _salleParCode(session ?? _connexion, code);
 
   /// Salles ouvertes à tous qui attendent encore quelqu'un, de la plus
-  /// ancienne à la plus récente, avec leur nombre de joueurs.
+  /// ancienne à la plus récente, avec leur nombre de joueurs. Sans celles où
+  /// [compte] ne pourrait pas entrer, à cause d'un blocage (LUM-155).
   Future<List<({Salle salle, int joueurs})>> sallesLibres(
-    DateTime quand,
-  ) async {
+    DateTime quand, {
+    required String compte,
+  }) async {
     final lignes = await _connexion.execute(
       Sql.named(
         'SELECT s.*, COUNT(j.compte_id) AS joueurs '
         'FROM salles s JOIN salle_joueurs j ON j.salle_id = s.id '
         "WHERE s.libre AND s.statut = 'attente' AND s.expire_le > @quand "
+        'AND NOT EXISTS (SELECT 1 FROM salle_joueurs x JOIN blocages b '
+        'ON (b.bloqueur = x.compte_id AND b.bloque = @compte::uuid) '
+        'OR (b.bloque = x.compte_id AND b.bloqueur = @compte::uuid) '
+        'WHERE x.salle_id = s.id) '
         'GROUP BY s.id HAVING COUNT(j.compte_id) < s.places '
         'ORDER BY s.creee_le',
       ),
-      parameters: {'quand': quand.toUtc()},
+      parameters: {'quand': quand.toUtc(), 'compte': compte},
     );
     return [
       for (final ligne in lignes)
@@ -825,6 +824,21 @@ class MagasinPostgres {
         'compte': compteId,
         'quand': quand.toUtc(),
       },
+    );
+  }
+
+  /// La partie commence : chacun est présent à [quand].
+  Future<void> tousPresents(
+    String salleId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND parti = false',
+      ),
+      parameters: {'salle': salleId, 'quand': quand.toUtc()},
     );
   }
 

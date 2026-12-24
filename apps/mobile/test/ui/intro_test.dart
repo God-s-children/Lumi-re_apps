@@ -13,7 +13,7 @@ import 'package:lumiere/providers/routeur.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const accueil = 'Choisir un livre';
+const accueil = 'Faire un quiz';
 const page1 = 'La Bible, en questions';
 const page2 = 'Ce qui échappe revient';
 const page3 = 'Aucun compte à créer';

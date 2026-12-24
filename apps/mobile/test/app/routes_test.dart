@@ -70,8 +70,8 @@ String adresseCourante(GoRouter routeur) =>
 
 void main() {
   const routes = {
-    '/': 'Choisir un livre',
-    '/livres': 'Livres',
+    '/': 'Faire un quiz',
+    '/livres': 'Choisir un livre',
     '/livre/Mark': 'Marc',
     '/livre/Mark/niveau/1/serie': 'Marc, niveau 1',
     '/livre/Mark/revision': 'Révision : Marc',
@@ -111,7 +111,7 @@ void main() {
 
   testWidgets('les boutons mènent de l\'accueil à une série', (tester) async {
     final routeur = await ouvrir(tester, '/');
-    await tester.tap(find.text('Choisir un livre'));
+    await tester.tap(find.text('Faire un quiz'));
     await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/livres');
     await tester.tap(find.text('Marc'));
@@ -134,6 +134,9 @@ void main() {
     // Bouton « retour » du système Android.
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
+    expect(adresseCourante(routeur), '/livres');
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
     expect(adresseCourante(routeur), '/');
   });
 
@@ -143,7 +146,7 @@ void main() {
       tester,
     ) async {
       await ouvrir(tester, '/');
-      expect(find.text('Choisir un livre'), findsOneWidget);
+      expect(find.text('Faire un quiz'), findsOneWidget);
       expect(find.text('La Bible, en questions'), findsNothing);
       expect(find.text('À propos'), findsNothing);
       // Les paramètres ont maintenant un vrai réglage (le thème jour ou

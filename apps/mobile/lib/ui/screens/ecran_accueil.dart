@@ -15,7 +15,7 @@ import '../widgets/largeur_lisible.dart';
 /// - « Lire la Bible » : la caméra plonge dans la page de droite, puis la
 ///   lecture s'ouvre (`/bible`) sur le même papier. Au retour, elle en
 ///   ressort.
-/// - « Choisir un livre » : les quiz (`/livres`). Des versets à revoir : la
+/// - « Faire un quiz » : le choix du livre (`/livres`). Des versets à revoir : la
 ///   révision passe devant ([AccesRevision]).
 /// - Les paramètres (le thème jour ou nuit) sont en haut à droite.
 ///
@@ -107,12 +107,13 @@ class _EcranAccueilState extends State<EcranAccueil>
       icon: const Icon(Icons.menu_book_outlined),
       label: Text(l10n.accueilLireBible),
     );
-    final choisir = OutlinedButton(
+    final choisir = OutlinedButton.icon(
       onPressed: () => context.go('/livres'),
+      icon: const Icon(Icons.lightbulb_outline),
       style: OutlinedButton.styleFrom(
         backgroundColor: palette.fond.withValues(alpha: 0.72),
       ),
-      child: Text(l10n.accueilCommencer),
+      label: Text(l10n.accueilCommencer),
     );
 
     final enTete = Column(
@@ -142,7 +143,7 @@ class _EcranAccueilState extends State<EcranAccueil>
           l10n.accueilVersetReference,
           textAlign: TextAlign.center,
           style: theme.textTheme.bodyMedium?.copyWith(
-            color: palette.encreDouce,
+            color: palette.encre,
             shadows: halo,
           ),
         ),

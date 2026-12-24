@@ -4,6 +4,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/theme.dart';
 import '../../bible/plan_bible.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../../video/videos_bible.dart';
+import '../video/fenetre_video.dart';
 import 'cadre_bible.dart';
 import 'en_tete_courant.dart';
 
@@ -88,7 +90,9 @@ class TableDesLivres extends StatelessWidget {
                   ),
                   const SizedBox(height: 18),
                   const Center(child: Fleuron(largeur: 160)),
-                  const SizedBox(height: 24),
+                  const SizedBox(height: 12),
+                  _BoutonVideo(l10n.videoBible, videoBible),
+                  const SizedBox(height: 12),
                   if (livreRepris != null) ...[
                     Center(
                       child: OutlinedButton.icon(
@@ -105,9 +109,19 @@ class TableDesLivres extends StatelessWidget {
                     ),
                     const SizedBox(height: 28),
                   ],
-                  for (final (testament, titre) in [
-                    (Testament.oldTestament, l10n.bibleAncienTestament),
-                    (Testament.newTestament, l10n.bibleNouveauTestament),
+                  for (final (testament, titre, titreVideo, videos) in [
+                    (
+                      Testament.oldTestament,
+                      l10n.bibleAncienTestament,
+                      l10n.videoAncienTestament,
+                      videoAncienTestament,
+                    ),
+                    (
+                      Testament.newTestament,
+                      l10n.bibleNouveauTestament,
+                      l10n.videoNouveauTestament,
+                      videoNouveauTestament,
+                    ),
                   ])
                     if (du(testament) case final livres when livres.isNotEmpty)
                       Padding(
@@ -116,7 +130,7 @@ class TableDesLivres extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
                             _TitreTestament(titre),
-                            const SizedBox(height: 10),
+                            _BoutonVideo(titreVideo, videos),
                             _Colonnes(livres: livres, onLivre: onLivre),
                           ],
                         ),
@@ -129,6 +143,22 @@ class TableDesLivres extends StatelessWidget {
       ),
     );
   }
+}
+
+class _BoutonVideo extends StatelessWidget {
+  const _BoutonVideo(this.titre, this.videos);
+
+  final String titre;
+  final List<VideoBible> videos;
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: TextButton.icon(
+      onPressed: () => ouvrirVideo(context, videos),
+      icon: const Icon(Icons.smart_display_outlined),
+      label: Text(titre, textAlign: TextAlign.center),
+    ),
+  );
 }
 
 class _TitreTestament extends StatelessWidget {
@@ -144,6 +174,7 @@ class _TitreTestament extends StatelessWidget {
     return Semantics(
       header: true,
       child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
           filet(),
           Flexible(

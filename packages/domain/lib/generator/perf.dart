@@ -1,7 +1,6 @@
 /// Mesures de performance du générateur (LUM-053, GEN-10).
 library;
 
-import '../config/parametres.dart';
 import '../model/series.dart';
 import '../ports/series_generator.dart';
 
@@ -18,11 +17,6 @@ class SeriesPerfSample {
 
   /// Moyenne par question (microsecondes).
   final double perQuestionMicros;
-
-  bool get withinSeriesBudget => elapsedMicros <= maxSeriesGenerationMicros;
-
-  bool get withinQuestionBudget =>
-      perQuestionMicros <= maxQuestionGenerationMicros;
 }
 
 /// Chronomètre [generator.buildSeries] et dérive le coût moyen par question.
