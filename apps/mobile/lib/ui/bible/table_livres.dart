@@ -184,12 +184,20 @@ class _Colonnes extends StatelessWidget {
     builder: (context, contraintes) {
       final deux =
           contraintes.maxWidth >= MediaQuery.textScalerOf(context).scale(500);
-      Widget colonne(Iterable<LivrePlan> l) => Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          for (final livre in l)
-            _LigneLivre(livre: livre, onTap: () => onLivre?.call(livre.id)),
-        ],
+      // Chaque colonne est un groupe : sinon Tab et le lecteur d'écran vont
+      // d'une colonne à l'autre, ligne par ligne.
+      Widget colonne(Iterable<LivrePlan> l) => FocusTraversalGroup(
+        child: Semantics(
+          container: true,
+          explicitChildNodes: true,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (final livre in l)
+                _LigneLivre(livre: livre, onTap: () => onLivre?.call(livre.id)),
+            ],
+          ),
+        ),
       );
       if (!deux) return colonne(livres);
       final moitie = (livres.length + 1) ~/ 2;

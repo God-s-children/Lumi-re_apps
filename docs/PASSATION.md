@@ -4,6 +4,7 @@
 
 **Fait (branche `lum-164-clavier-muet`, depuis `main`)**
 - « Nouvelle série », les livres de la table de la Bible, le titre d'un chapitre et la grille des chapitres annoncent maintenant leur focus au lecteur d'écran. Leurs libellés n'ont pas changé.
+- Sur grand écran, la table des livres se lit colonne par colonne (Genèse, Exode…), et non plus en zigzag.
 - `test/ui/accessibilite_test.dart` : sur chaque écran, un bouton touchable doit pouvoir annoncer son focus.
 
 **À savoir** : ne pas poser `Semantics(excludeSemantics: true)` autour d'un bouton, cela cache aussi son focus. Mettre `semanticsLabel` sur le texte, ou `ExcludeSemantics` sur le contenu du bouton.
