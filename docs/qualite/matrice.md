@@ -11,7 +11,7 @@ Le même parcours sur chaque cible. Une anomalie = un ticket. Dernier passage : 
 | Chrome 159, taille tablette (820 × 1180) | Réussi | Fenêtre réduite, pas une vraie tablette |
 | Firefox 162, taille téléphone (390 × 844) | Réussi après correction | L'application ne démarrait pas : #267 |
 | WebKit 27.2 sous Windows (390 × 844) | Réussi | Moteur de Safari, mais **pas Safari** |
-| Edge, ordinateur | À faire | Absent de la machine d'essai |
+| Edge, ordinateur | À faire | Par Elie224, qui l'a sur sa machine |
 | Safari, macOS | À faire | |
 | Safari, iPhone | À faire | |
 | Chrome, Android | À faire | |
@@ -34,6 +34,13 @@ Firefox et WebKit sont les versions fournies avec Playwright 1.66.1. La version 
 9. Second onglet : « Lumière est ouverte dans un autre onglet ».
 
 **Les 66 livres** : dans Chrome (390 × 844), une série commence dans chacun et sa première question s'affiche. Les séries n'ont pas été jouées jusqu'au bout, sauf dans Marc.
+
+**Reste à jouer pour #99** (le scénario de LUM-094, étendu aux 66 livres), sur toutes les cibles :
+
+- une série avec au moins 5 erreurs, puis la révision proposée le lendemain ;
+- la hausse du pourcentage du livre ;
+- les 7 types de questions ;
+- des séries jouées jusqu'au bout dans les autres livres que Marc.
 
 ## Différences entre navigateurs
 
