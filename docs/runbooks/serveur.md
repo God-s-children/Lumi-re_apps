@@ -63,10 +63,10 @@ Le script restaure dans un PostgreSQL jetable, sans réseau, et compare le nombr
 
 ### Après une panne
 
-1. Recréer l'instance (plus haut), sans démarrer l'API : `docker compose -f docker-compose.prod.yml up -d postgres`.
+1. Recréer l'instance (plus haut), sans démarrer l'API : `docker compose -f docker-compose.prod.yml up -d postgres`. Toujours restaurer dans une **base neuve** : c'est ce qui fait changer l'identifiant que les appareils surveillent (LUM-165). Sur un serveur gardé, arrêter l'API, puis `DROP DATABASE lumiere` et `CREATE DATABASE lumiere`.
 2. Déchiffrer **depuis un poste**, sans copier la clé sur le serveur :
    `age -d -i lumiere-sauvegarde.txt lumiere-<date>.dump.age | ssh lumiere@<serveur> 'docker exec -i $(docker ps -q --filter label=com.docker.compose.service=postgres) sh -c "pg_restore -U \$POSTGRES_USER -d lumiere --no-owner --exit-on-error"'`
-3. Démarrer le reste, vérifier `/v1/sante`. Ce qui a été joué depuis la sauvegarde n'est plus sur le serveur. Les appareils gardent leur journal, mais ne renvoient pas ce qu'ils croient déjà envoyé : voir « Reste » de LUM-149 dans la passation.
+3. Démarrer le reste, vérifier `/v1/sante`. Ce qui a été joué depuis la sauvegarde n'est plus sur le serveur, mais chaque appareil le renvoie seul à son prochain passage (LUM-165). Un compte créé depuis la sauvegarde n'y est plus : il est recréé avec un autre identifiant, et son appareil refuse la fusion. **À régler avant la mise en service.**
 4. Une sauvegarde peut contenir un compte supprimé depuis : le supprimer de nouveau. **À régler avant la mise en service** : aujourd'hui, rien ne dit lesquels. Il faut garder, hors de la base, la liste des identifiants supprimés depuis 30 jours (l'identifiant interne et la date, sans adresse ni prénom).
 
 ## Surveillance
