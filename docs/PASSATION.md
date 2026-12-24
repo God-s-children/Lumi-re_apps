@@ -1,5 +1,15 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : matrice de navigateurs (LUM-111, première partie)
+
+**Fait (branche `lum-111-matrice`, depuis `main`)**
+- `docs/qualite/matrice.md` : parcours complet dans Chrome (trois tailles), Firefox et WebKit, et une série commencée dans chacun des 66 livres.
+- Une anomalie trouvée : Firefox ne démarrait pas (#267, corrigé dans #268).
+
+**Reste** : Edge, Safari (Mac et iPhone) et les trois appareils Android, à passer sur de vrais appareils. Le ticket reste ouvert.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**
