@@ -32,6 +32,7 @@ Une fiche par décision (LUM-002) et par question tranchée (LUM-003). Chaque fi
 | D22 · Nom de domaine | À écrire dans LUM-108 |
 | [D23 · Protection de `main` par convention, sans blocage automatique](D23-protection-main-par-convention.md) | Acceptée |
 | [D24 · Contrat du domaine : questions vraies et sans ambiguïté, réponse juste ou fausse, code en anglais](D24-contrat-du-domaine.md) | Acceptée |
+| [D26 · Des questions qui demandent de connaître le texte](D26-questions-de-savoir.md) | Proposée |
 
 ## Questions tranchées
 
