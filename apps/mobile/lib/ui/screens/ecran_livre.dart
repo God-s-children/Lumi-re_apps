@@ -4,7 +4,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/livre.dart';
+import '../../video/videos_bible.dart';
 import '../livre/vue_livre.dart';
+import '../video/fenetre_video.dart';
 import '../widgets/titre_barre.dart';
 
 /// Écran d'un livre (route `/livre/:id`, LUM-096) : les niveaux et leur
@@ -24,7 +26,18 @@ class EcranLivre extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final etat = ref.watch(etatDuLivreProvider(idLivre));
     return Scaffold(
-      appBar: barreTitre(context, nomLivre),
+      appBar: barreTitre(
+        context,
+        nomLivre,
+        placeActions: 48,
+        actions: [
+          IconButton(
+            tooltip: l10n.videoVoir,
+            icon: const Icon(Icons.smart_display_outlined),
+            onPressed: () => ouvrirVideo(context, videosDesLivres[idLivre]!),
+          ),
+        ],
+      ),
       body: switch (etat) {
         AsyncData(:final value) => VueLivre(
           etat: value,

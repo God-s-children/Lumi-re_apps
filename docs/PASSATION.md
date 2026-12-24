@@ -1,5 +1,21 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : résumés en vidéo (LUM-160)
+
+**Fait (branche `lum-160-videos`, depuis `main`)**
+- Une fenêtre joue le résumé animé du livre : depuis la page d'un chapitre (la vidéo qui raconte ce chapitre), depuis l'écran du quiz d'un livre, et depuis la table des livres pour l'Ancien Testament, le Nouveau et toute la Bible.
+- `lib/video/videos_bible.dart` : 74 vidéos de « BibleProject - Français ». Les 66 livres sont couverts, chaque chapitre a une vidéo et une seule.
+- Sur le Web, le lecteur de YouTube s'affiche dans la fenêtre. Firefox et Safari ne le permettent pas avec l'isolation du site (COEP) : la vidéo s'ouvre dans un onglet. Sur Android, elle s'ouvre dans le navigateur intégré.
+
+**À savoir**
+- Rien n'est demandé à YouTube avant « Regarder ». La politique de confidentialité le dit.
+- Conditions de BibleProject (bibleproject.com/terms) : intégrer est permis à une application gratuite ; copier ou modifier la vidéo ne l'est pas. Son nom et le lien vers son site doivent rester près de la vidéo.
+- Ces résumés sont une explication, pas le texte de la Bible : la fenêtre le dit.
+
+**Vérifié** : `test/ui/video_test.dart` ; lecture réelle dans Chrome avec COOP et COEP. **Reste** : un essai sur un vrai téléphone, et l'accord d'Elie224 sur le contenu des vidéos.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**

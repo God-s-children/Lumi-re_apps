@@ -782,11 +782,46 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get videoVoir => 'Voir la vidéo';
+
+  @override
+  String get videoBible => 'La Bible en vidéo';
+
+  @override
+  String get videoAncienTestament => 'L\'Ancien Testament en vidéo';
+
+  @override
+  String get videoNouveauTestament => 'Le Nouveau Testament en vidéo';
+
+  @override
+  String get videoFermer => 'Fermer';
+
+  @override
+  String get videoRegarder => 'Regarder';
+
+  @override
+  String videoChapitres(int premier, int dernier) {
+    return 'Chapitres $premier à $dernier';
+  }
+
+  @override
+  String get videoAuteur =>
+      'Résumé animé créé par BibleProject, qui en est propriétaire. Il explique avec ses propres mots et ne remplace pas le texte de la Bible.';
+
+  @override
+  String get videoYoutube =>
+      'La vidéo vient de YouTube et demande une connexion internet. YouTube reçoit votre adresse IP seulement si vous la lancez.';
+
+  @override
+  String get videoEchec =>
+      'La vidéo ne s\'est pas ouverte. Vérifiez votre connexion, puis réessayez.';
+
+  @override
   String get aProposConfidentialite => 'Politique de confidentialité';
 
   @override
   String get aProposConfidentialiteTexte =>
-      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.';
 
   @override
   String get compteAnnuler => 'Annuler';
