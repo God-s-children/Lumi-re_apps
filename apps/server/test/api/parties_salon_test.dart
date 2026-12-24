@@ -345,6 +345,93 @@ void main() {
     expect('$messages', isNot(contains('example.com')));
   });
 
+  test('une partie ouverte à tous se trouve et se rejoint sans code', () async {
+    final hote = await connecter('h11', 'Anne');
+    final paul = await connecter('p11', 'Paul');
+    final lea = await connecter('l11', 'Léa');
+    Future<Response> ouvrir(Object? libre) => appel(
+      handler,
+      'POST',
+      '/v1/parties',
+      corps: {'livre': 'Mark', 'niveau': 2, 'places': 3, 'libre': libre},
+      entetes: auth(hote),
+    );
+    Future<List<Object?>> liste() async {
+      final reponse = await appel(
+        handler,
+        'GET',
+        '/v1/parties/libres',
+        entetes: auth(paul),
+      );
+      expect(reponse.statusCode, 200);
+      return (await corpsDe(reponse))['parties']! as List;
+    }
+
+    expect((await ouvrir('oui')).statusCode, 400);
+    final privee = (await creer(hote, places: 3))['code'] as String;
+    final code = (await corpsDe(await ouvrir(true)))['code'] as String;
+    expect(await liste(), isEmpty, reason: 'l\'hôte n\'est pas là');
+
+    final serveur = await io.serve(handler, InternetAddress.loopbackIPv4, 0);
+    addTearDown(() => serveur.close(force: true));
+    Future<WebSocket> entrer(String salle) async {
+      final socket = await WebSocket.connect(
+        'ws://127.0.0.1:${serveur.port}/v1/parties/$salle',
+        headers: {'authorization': 'Bearer ${hote['accessToken']}'},
+      );
+      addTearDown(socket.close);
+      var entre = false;
+      socket.listen((_) => entre = true);
+      await attendre(() => entre);
+      return socket;
+    }
+
+    await entrer(privee);
+    final socket = await entrer(code);
+    // Seule la partie ouverte est montrée, et sans aucun prénom.
+    expect(await liste(), [
+      {'code': code, 'livre': 'Mark', 'niveau': 2, 'places': 3, 'joueurs': 1},
+    ]);
+
+    final rejoint = await corpsDe(
+      await appel(
+        handler,
+        'POST',
+        '/v1/parties/$code/rejoindre',
+        entetes: auth(paul),
+      ),
+    );
+    expect(rejoint['libre'], isTrue);
+    expect((await liste()).single, containsPair('joueurs', 2));
+
+    final heure = maintenant;
+    maintenant = heure.add(const Duration(minutes: 31));
+    expect(await liste(), isEmpty, reason: 'la salle a expiré');
+    maintenant = heure;
+
+    // L'hôte s'en va : la salle disparaît, puis revient avec lui.
+    await socket.close();
+    for (var essai = 0; essai < 25 && (await liste()).isNotEmpty; essai++) {
+      await Future<void>.delayed(const Duration(milliseconds: 20));
+    }
+    expect(await liste(), isEmpty);
+    await entrer(code);
+    expect(await liste(), hasLength(1));
+
+    await appel(
+      handler,
+      'POST',
+      '/v1/parties/$code/rejoindre',
+      entetes: auth(lea),
+    );
+    expect(await liste(), isEmpty, reason: 'la salle est pleine');
+  });
+
+  test('la liste des parties ouvertes demande un compte', () async {
+    final reponse = await appel(handler, 'GET', '/v1/parties/libres');
+    expect(reponse.statusCode, 401);
+  });
+
   test('deux arrivées simultanées ne dépassent pas les places', () async {
     final hote = await connecter('h9', 'Anne');
     final paul = await connecter('p9', 'Paul');

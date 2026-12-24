@@ -150,6 +150,8 @@ class ApiLumiere {
       ..delete('/v1/compte', _supprimer)
       ..get('/v1/compte/export', _exporter)
       ..post('/v1/parties', _creerPartie)
+      // Avant <code>. Aucun code ne vaut LIBRES : l'alphabet n'a pas de I.
+      ..get('/v1/parties/libres', _partiesLibres)
       ..get('/v1/parties/<code>', _lirePartie)
       ..post('/v1/parties/<code>/rejoindre', _rejoindre)
       ..post('/v1/parties/<code>/quitter', _quitter)
@@ -399,8 +401,12 @@ class ApiLumiere {
     final livre = carte['livre'];
     final niveau = carte['niveau'];
     final places = carte['places'];
+    final libre = carte['libre'] ?? false;
     if (livre is! String || livre.isEmpty || niveau is! int || places is! int) {
       return _erreur(400, 'requete', 'livre, niveau et places sont requis.');
+    }
+    if (libre is! bool) {
+      return _erreur(400, 'requete', 'libre doit être vrai ou faux.');
     }
     if (!placesAcceptees(places)) {
       return _erreur(400, 'places', 'Choisissez 2, 3 ou 4 places.');
@@ -440,11 +446,39 @@ class ApiLumiere {
       graine: _tirage.nextInt(0x7fffffff),
       creeeLe: maintenantUtc,
       expireLe: expire,
+      libre: libre,
     );
     return _json(200, {
       'code': code,
       'places': places,
       'expireLe': expire.toIso8601String(),
+    });
+  }
+
+  /// Parties ouvertes à tous. Aucun prénom n'en sort : les joueurs ne se
+  /// voient qu'une fois dans la même salle.
+  Future<Response> _partiesLibres(Request requete) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    if (!_debitUtilisateur(session as JetonAcces)) {
+      return _erreur(429, 'debit', 'Trop de requêtes.');
+    }
+    final salles = await magasin.sallesLibres(maintenant());
+    return _json(200, {
+      'parties': [
+        for (final (:salle, :joueurs)
+            in salles
+                // Sans hôte devant son écran, personne ne lancerait la partie.
+                .where((s) => salon.present(s.salle.code, s.salle.hoteId))
+                .take(20))
+          {
+            'code': salle.code,
+            'livre': salle.livre,
+            'niveau': salle.niveau,
+            'places': salle.places,
+            'joueurs': joueurs,
+          },
+      ],
     });
   }
 
@@ -712,6 +746,7 @@ class ApiLumiere {
       'livre': salle.livre,
       'niveau': salle.niveau,
       'places': salle.places,
+      'libre': salle.libre,
       'statut': salle.statut,
       'hoteId': salle.hoteId,
       'expireLe': salle.expireLe.toIso8601String(),
@@ -752,7 +787,9 @@ class ApiLumiere {
     final deja = _jetonWebsocket(requete);
     final handler = webSocketHandler((canal, _) {
       _brancherWebsocket(canal, code, deja);
-    });
+      // Un téléphone qui perd le réseau ne ferme pas son canal : sans ce
+      // contrôle, son hôte resterait compté présent.
+    }, pingInterval: const Duration(seconds: 30));
     return await handler(requete);
   }
 
