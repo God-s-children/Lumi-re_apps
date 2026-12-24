@@ -10,7 +10,8 @@
 - Politique de confidentialité : une phrase sur les messages.
 
 **À savoir**
-- La correction ne dure que 3 secondes : entre deux questions, on a peu de temps pour écrire. L'essentiel se dit avant la partie et après.
+- La correction dure maintenant 8 secondes au lieu de 3 (choix d'Elie224), pour la lire et pour écrire.
+- Un joueur bloqué pendant que les deux sont encore dans la salle ne reçoit plus les messages de l'autre, et inversement. Rien ne le lui dit.
 - **Parties ouvertes à tous (LUM-161)** : pas de discussion avec des inconnus (accord avec Elie224 dans #265). L'écran la cache si la salle est `libre`, et le serveur la refuse (`fermee`).
 
 **Vérifié** : `messages_partie_test.dart` (vrais canaux WebSocket et PostgreSQL), `discussion_branchee_test.dart` (envoi, refus, silence du serveur, partie ouverte), `discussion_partie_test.dart` (petit téléphone, clavier ouvert, texte à 200 %, jour et nuit).

@@ -290,4 +290,29 @@ void main() {
     expect(chezAnne.refus, ['fermee']);
     expect(chezPaul.messages, isEmpty);
   });
+
+  test('un blocage en cours de partie coupe les messages entre les deux, '
+      'pas ceux des autres', () async {
+    final anne = await connecter('Anne');
+    final paul = await connecter('Paul');
+    final lea = await connecter('Léa');
+    final code = await creer(anne, 4);
+    await poster(paul, '/v1/parties/$code/rejoindre');
+    await poster(lea, '/v1/parties/$code/rejoindre');
+    final chezAnne = await brancher(anne, code);
+    final chezPaul = await brancher(paul, code);
+    final chezLea = await brancher(lea, code);
+    await poster(anne, '/v1/blocages', {'compte': paul['userId']});
+
+    chezPaul.ecrire('de Paul');
+    await attendre(() => chezLea.messages.length == 1, 'chez Léa');
+    chezAnne.ecrire('d\'Anne');
+    await attendre(() => chezLea.messages.length == 2, 'chez Léa');
+    chezLea.ecrire('de Léa');
+    await attendre(() => chezAnne.messages.contains('de Léa'), 'chez Anne');
+    await attendre(() => chezPaul.messages.contains('de Léa'), 'chez Paul');
+    expect(chezAnne.messages, ['d\'Anne', 'de Léa']);
+    expect(chezPaul.messages, ['de Paul', 'de Léa']);
+    expect(chezPaul.refus, isEmpty, reason: 'le blocage ne se voit pas');
+  });
 }

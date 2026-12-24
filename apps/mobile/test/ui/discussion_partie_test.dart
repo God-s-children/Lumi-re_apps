@@ -1,5 +1,6 @@
 // LUM-153 : la discussion écrite d'une salle, à l'écran.
 
+import 'package:domain/domain.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lumiere/app/theme.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
@@ -137,6 +138,35 @@ void main() {
     expect(find.byType(Discussion), findsNothing);
   });
 
+  testWidgets('ouvrir puis fermer le clavier garde la réponse commencée', (
+    tester,
+  ) async {
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.question,
+        nomLivre: 'Marc',
+        question: questionDuJeu(_aEcrire),
+        onValider: (_) async {},
+        onQuitter: () {},
+        onLivres: () {},
+        discussion: discussion(ouverte: false),
+      ),
+    );
+    final champ = find.byWidgetPredicate(
+      (w) => w is TextField && w.enabled != false,
+    );
+    await tester.tap(champ);
+    for (final hauteur in [280.0, 0.0]) {
+      tester.view.viewInsets = FakeViewPadding(bottom: hauteur);
+      await tester.pumpAndSettle();
+      if (hauteur > 0) await tester.enterText(champ, 'les cieux');
+      await tester.pumpAndSettle();
+      expect(find.byType(Discussion), findsNWidgets(hauteur > 0 ? 0 : 1));
+      expect(find.text('les cieux'), findsOneWidget);
+    }
+  });
+
   for (final (nom, taille, clavier, echelle) in [
     ('petit téléphone', const Size(360, 640), 0.0, 1.0),
     ('petit téléphone et clavier', const Size(360, 640), 280.0, 1.0),
@@ -205,6 +235,21 @@ void main() {
     });
   }
 }
+
+final _aEcrire = <String, Object?>{
+  'type': 'question',
+  'index': 0,
+  'question': {
+    'mode': 'typing',
+    'patternId': 'fillBlankTyped',
+    'prompt': 'Complétez le verset.',
+    'passage': [
+      const PassageSegment.text('Dieu créa ').toJson(),
+      const PassageSegment.blank(0).toJson(),
+    ],
+    'trous': 1,
+  },
+};
 
 const _question = <String, Object?>{
   'type': 'question',

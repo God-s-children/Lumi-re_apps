@@ -188,4 +188,16 @@ void main() {
     expect(find.byType(Discussion), findsNothing);
     await tester.pumpWidget(const SizedBox());
   });
+
+  testWidgets('arrivé pendant une question : le texte reste, sans erreur à la '
+      'correction suivante', (tester) async {
+    final salon = _FauxSalon();
+    await monter(tester, salon);
+    await ecrire(tester, 'Bonjour');
+    salon.recevoir({'type': 'refus', 'erreur': 'question_en_cours'});
+    await avancer(tester);
+    expect(saisie(tester), 'Bonjour');
+    expect(find.textContaining('reprend après'), findsNothing);
+    await tester.pumpWidget(const SizedBox());
+  });
 }

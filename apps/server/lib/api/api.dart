@@ -80,7 +80,7 @@ class ApiLumiere {
     TirerSerie? tirer,
     VersetsDe? versets,
     AnswerValidator? validateur,
-    Duration pauseCloture = const Duration(seconds: 3),
+    Duration pauseCloture = const Duration(seconds: 8),
     void Function(Object erreur)? signalerErreur,
   }) : this._(
          config: config,
@@ -955,7 +955,7 @@ class ApiLumiere {
         'compteId': compteId,
         'nom': joueur.nom,
         'texte': texte,
-      });
+      }, sauf: await magasin.bloquesAvec(compteId));
     } on Object catch (erreur) {
       signalerErreur?.call(erreur);
       refuser('erreur', 'Le message n\'est pas parti.');

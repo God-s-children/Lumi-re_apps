@@ -152,25 +152,26 @@ class Discussion extends StatelessWidget {
 
 /// [contenu], avec la [discussion] posée dessous. Elle ne prend jamais plus
 /// de la moitié de la hauteur, sauf si le clavier ne laisse presque rien.
-Widget avecDiscussion(Widget contenu, Widget? discussion) => discussion == null
-    ? contenu
-    : LayoutBuilder(
-        builder: (context, place) => Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(child: contenu),
-            ConstrainedBox(
-              constraints: BoxConstraints(
-                maxHeight: math.min(
-                  place.maxHeight,
-                  math.max(
-                    place.maxHeight / 2,
-                    MediaQuery.textScalerOf(context).scale(90) + 32,
-                  ),
-                ),
-              ),
-              child: discussion,
+///
+/// La structure reste la même sans [discussion] : sinon [contenu] serait
+/// recréé quand le clavier la cache, et la réponse en cours perdue.
+Widget avecDiscussion(Widget contenu, Widget? discussion) => LayoutBuilder(
+  builder: (context, place) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Expanded(child: contenu),
+      ConstrainedBox(
+        constraints: BoxConstraints(
+          maxHeight: math.min(
+            place.maxHeight,
+            math.max(
+              place.maxHeight / 2,
+              MediaQuery.textScalerOf(context).scale(90) + 32,
             ),
-          ],
+          ),
         ),
-      );
+        child: discussion ?? const SizedBox.shrink(),
+      ),
+    ],
+  ),
+);

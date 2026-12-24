@@ -100,6 +100,18 @@ extension MagasinCamarades on MagasinPostgres {
     return lignes.isNotEmpty;
   }
 
+  /// Les comptes que [compte] a bloqués, et ceux qui l'ont bloqué.
+  Future<Set<String>> bloquesAvec(String compte) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT bloque AS autre FROM blocages WHERE bloqueur = @compte::uuid '
+        'UNION SELECT bloqueur FROM blocages WHERE bloque = @compte::uuid',
+      ),
+      parameters: {'compte': compte},
+    );
+    return {for (final l in lignes) '${l.toColumnMap()['autre']}'};
+  }
+
   /// Vrai si [compte] et un joueur de la salle se sont bloqués, dans un sens
   /// ou dans l'autre.
   Future<bool> bloqueDansSalle(

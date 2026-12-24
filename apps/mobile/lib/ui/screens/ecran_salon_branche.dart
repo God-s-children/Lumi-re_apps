@@ -357,10 +357,12 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     _finEnvoi();
   }
 
-  String _refus(String erreur) {
+  /// `null` si le champ fermé dit déjà pourquoi : une erreur gardée
+  /// reviendrait à la correction suivante, quand il est ouvert.
+  String? _refus(String erreur) {
     final l10n = AppLocalizations.of(context);
     return switch (erreur) {
-      'question_en_cours' => l10n.discussionFermee,
+      'question_en_cours' => null,
       'debit' => l10n.discussionDebit,
       'trop_long' => l10n.discussionTropLong,
       _ => l10n.discussionNonEnvoye,
