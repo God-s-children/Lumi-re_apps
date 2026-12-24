@@ -29,7 +29,7 @@ Dans `/opt/lumiere/.env`, remettre l'étiquette précédente : `API_TAG=server-v
 ### Mise en place (une seule fois)
 
 1. **Sur un poste, pas sur le serveur** : `age-keygen -o lumiere-sauvegarde.txt`. Ranger ce fichier dans le coffre de mots de passe des **deux** développeurs. Sans lui, aucune sauvegarde ne se relit. Noter la clé publique (`age1…`).
-2. Stockage : un espace **privé** hors de l'instance. Vérifier ce qui est gratuit le jour même.
+2. Stockage : un espace **privé** hors de l'instance, qui **garde les versions effacées** ou bloque l'effacement pendant 30 jours. Le script efface les copies trop vieilles : quelqu'un qui pirate le serveur pourrait donc aussi les effacer toutes. Le compte utilisé par `rclone` ne doit pas pouvoir retirer cette protection. Vérifier ce qui est gratuit le jour même.
 3. Sur le serveur : `sudo apt install age rclone`, puis `rclone config` pour cet espace, avec l'utilisateur `lumiere`. Il doit pouvoir lancer `docker`.
 4. `sudo install -d -o lumiere -m 700 /var/backups/lumiere`, et copier le script dans `/opt/lumiere/`.
 5. Créer un contrôle gratuit chez un service qui prévient **quand un signal manque** (healthchecks.io, par exemple) : un signal par jour, courriel aux deux développeurs.
@@ -67,7 +67,7 @@ Le script restaure dans un PostgreSQL jetable, sans réseau, et compare le nombr
 2. Déchiffrer **depuis un poste**, sans copier la clé sur le serveur :
    `age -d -i lumiere-sauvegarde.txt lumiere-<date>.dump.age | ssh lumiere@<serveur> 'docker exec -i $(docker ps -q --filter label=com.docker.compose.service=postgres) sh -c "pg_restore -U \$POSTGRES_USER -d lumiere --no-owner --exit-on-error"'`
 3. Démarrer le reste, vérifier `/v1/sante`. Ce qui a été joué depuis la sauvegarde n'est plus sur le serveur. Les appareils gardent leur journal, mais ne renvoient pas ce qu'ils croient déjà envoyé : voir « Reste » de LUM-149 dans la passation.
-4. Une sauvegarde peut contenir un compte supprimé depuis : le supprimer de nouveau.
+4. Une sauvegarde peut contenir un compte supprimé depuis : le supprimer de nouveau. **À régler avant la mise en service** : aujourd'hui, rien ne dit lesquels. Il faut garder, hors de la base, la liste des identifiants supprimés depuis 30 jours (l'identifiant interne et la date, sans adresse ni prénom).
 
 ## Surveillance
 
