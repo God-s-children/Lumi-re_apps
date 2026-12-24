@@ -107,10 +107,7 @@ class _Sortie implements WebSocketSink {
 void main() {
   late _FauxSalon salon;
 
-  Future<void> monter(
-    WidgetTester tester, {
-    Future<DataLayer> Function(DataLayer donnees)? donnees,
-  }) async {
+  Future<void> monter(WidgetTester tester, {Future<void>? versetsPrets}) async {
     tester.view.physicalSize = const Size(1080, 2400);
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);
@@ -120,17 +117,16 @@ void main() {
           sessionCompteProvider.overrideWith(_Session.new),
           adresseApiProvider.overrideWithValue('https://api.exemple'),
           clientSalonProvider.overrideWithValue(salon),
-          coucheDonneesProvider.overrideWith(
-            (ref) => (donnees ?? Future<DataLayer>.value)(
-              DataLayer(
-                corpus: InMemoryCorpus.markSample(),
-                events: InMemoryEventStore(),
-                series: InMemorySeriesStore(),
-                storage: 'mémoire',
-                close: () async {},
-              ),
-            ),
-          ),
+          coucheDonneesProvider.overrideWith((ref) async {
+            await versetsPrets;
+            return DataLayer(
+              corpus: InMemoryCorpus.markSample(),
+              events: InMemoryEventStore(),
+              series: InMemorySeriesStore(),
+              storage: 'mémoire',
+              close: () async {},
+            );
+          }),
         ],
         child: MaterialApp(
           localizationsDelegates: const [
@@ -230,13 +226,7 @@ void main() {
   testWidgets('quitter pendant le chargement des versets n\'ouvre pas de '
       'canal', (tester) async {
     final attente = Completer<void>();
-    await monter(
-      tester,
-      donnees: (donnees) async {
-        await attente.future;
-        return donnees;
-      },
-    );
+    await monter(tester, versetsPrets: attente.future);
     await tester.pumpWidget(const SizedBox());
     attente.complete();
     await tester.pump();
