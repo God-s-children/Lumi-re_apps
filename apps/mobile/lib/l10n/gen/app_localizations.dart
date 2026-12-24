@@ -106,16 +106,10 @@ abstract class AppLocalizations {
   /// **'Accueil'**
   String get accueilTitre;
 
-  /// No description provided for @accueilBienvenue.
-  ///
-  /// In fr, this message translates to:
-  /// **'Bienvenue dans Lumière'**
-  String get accueilBienvenue;
-
   /// No description provided for @accueilCommencer.
   ///
   /// In fr, this message translates to:
-  /// **'Choisir un livre'**
+  /// **'Faire un quiz'**
   String get accueilCommencer;
 
   /// Bouton de l'accueil qui ouvre la lecture de la Bible (route /bible).
@@ -127,7 +121,7 @@ abstract class AppLocalizations {
   /// Psaume 119:105, tel quel dans la Segond 1910 du corpus (vérifié dans corpus.sqlite).
   ///
   /// In fr, this message translates to:
-  /// **'Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.'**
+  /// **'Ta parole est une lampe à mes pieds,\nEt une lumière sur mon sentier.'**
   String get accueilVerset;
 
   /// No description provided for @accueilVersetReference.
@@ -139,7 +133,7 @@ abstract class AppLocalizations {
   /// No description provided for @livresTitre.
   ///
   /// In fr, this message translates to:
-  /// **'Livres'**
+  /// **'Choisir un livre'**
   String get livresTitre;
 
   /// No description provided for @catalogueChargement.
@@ -1222,6 +1216,66 @@ abstract class AppLocalizations {
   /// **'Verset {n}'**
   String bibleVerset(int n);
 
+  /// No description provided for @videoVoir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir la vidéo'**
+  String get videoVoir;
+
+  /// No description provided for @videoBible.
+  ///
+  /// In fr, this message translates to:
+  /// **'La Bible en vidéo'**
+  String get videoBible;
+
+  /// No description provided for @videoAncienTestament.
+  ///
+  /// In fr, this message translates to:
+  /// **'L\'Ancien Testament en vidéo'**
+  String get videoAncienTestament;
+
+  /// No description provided for @videoNouveauTestament.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le Nouveau Testament en vidéo'**
+  String get videoNouveauTestament;
+
+  /// No description provided for @videoFermer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Fermer'**
+  String get videoFermer;
+
+  /// No description provided for @videoRegarder.
+  ///
+  /// In fr, this message translates to:
+  /// **'Regarder'**
+  String get videoRegarder;
+
+  /// No description provided for @videoChapitres.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chapitres {premier} à {dernier}'**
+  String videoChapitres(int premier, int dernier);
+
+  /// No description provided for @videoAuteur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Résumé animé créé par BibleProject, qui en est propriétaire. Il explique avec ses propres mots et ne remplace pas le texte de la Bible.'**
+  String get videoAuteur;
+
+  /// No description provided for @videoYoutube.
+  ///
+  /// In fr, this message translates to:
+  /// **'La vidéo vient de YouTube et demande une connexion internet. YouTube reçoit votre adresse IP seulement si vous la lancez.'**
+  String get videoYoutube;
+
+  /// No description provided for @videoEchec.
+  ///
+  /// In fr, this message translates to:
+  /// **'La vidéo ne s\'est pas ouverte. Vérifiez votre connexion, puis réessayez.'**
+  String get videoEchec;
+
   /// No description provided for @aProposConfidentialite.
   ///
   /// In fr, this message translates to:
@@ -1231,7 +1285,7 @@ abstract class AppLocalizations {
   /// No description provided for @aProposConfidentialiteTexte.
   ///
   /// In fr, this message translates to:
-  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.'**
   String get aProposConfidentialiteTexte;
 
   /// No description provided for @compteAnnuler.
@@ -1378,6 +1432,156 @@ abstract class AppLocalizations {
   /// **'Compte'**
   String get compteTitre;
 
+  /// No description provided for @camaradesTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Camarades'**
+  String get camaradesTitre;
+
+  /// No description provided for @camaradesAucun.
+  ///
+  /// In fr, this message translates to:
+  /// **'Personne pour l\'instant. À la fin d\'une partie, vous pouvez proposer à un joueur de devenir camarades.'**
+  String get camaradesAucun;
+
+  /// No description provided for @camaradesChargement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chargement des camarades…'**
+  String get camaradesChargement;
+
+  /// No description provided for @camaradesErreur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cela n\'a pas marché. Vérifiez votre connexion, puis réessayez.'**
+  String get camaradesErreur;
+
+  /// No description provided for @camaradesReessayer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réessayer'**
+  String get camaradesReessayer;
+
+  /// No description provided for @camaradesImpossible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce n\'est pas possible avec ce joueur.'**
+  String get camaradesImpossible;
+
+  /// No description provided for @camaradesRecue.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} propose de devenir camarades'**
+  String camaradesRecue(String nom);
+
+  /// No description provided for @camaradesAccepter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Accepter'**
+  String get camaradesAccepter;
+
+  /// No description provided for @camaradesRefuser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Refuser'**
+  String get camaradesRefuser;
+
+  /// No description provided for @camaradesRetirer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retirer'**
+  String get camaradesRetirer;
+
+  /// No description provided for @camaradesRetirerQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retirer {nom} de vos camarades ?'**
+  String camaradesRetirerQuestion(String nom);
+
+  /// No description provided for @camaradesBloquer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bloquer'**
+  String get camaradesBloquer;
+
+  /// No description provided for @camaradesBloquerQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bloquer {nom} ? Vous ne pourrez plus être camarades ni jouer dans la même partie.'**
+  String camaradesBloquerQuestion(String nom);
+
+  /// No description provided for @camaradesDebloquer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Débloquer'**
+  String get camaradesDebloquer;
+
+  /// No description provided for @camaradesBloque.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compte bloqué'**
+  String get camaradesBloque;
+
+  /// No description provided for @camaradesEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demande envoyée'**
+  String get camaradesEnvoyee;
+
+  /// No description provided for @camaradesDeja.
+  ///
+  /// In fr, this message translates to:
+  /// **'Camarades'**
+  String get camaradesDeja;
+
+  /// No description provided for @camaradesProposer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Devenir camarades'**
+  String get camaradesProposer;
+
+  /// No description provided for @camaradesBilan.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rejouer ensemble plus tard'**
+  String get camaradesBilan;
+
+  /// No description provided for @inviterTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Inviter un camarade'**
+  String get inviterTitre;
+
+  /// No description provided for @inviterAide.
+  ///
+  /// In fr, this message translates to:
+  /// **'L\'invitation apparaît chez votre camarade, dans « Jouer ensemble ».'**
+  String get inviterAide;
+
+  /// No description provided for @inviterBouton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Inviter'**
+  String get inviterBouton;
+
+  /// No description provided for @inviterFait.
+  ///
+  /// In fr, this message translates to:
+  /// **'Invitation envoyée'**
+  String get inviterFait;
+
+  /// No description provided for @invitationRecue.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} vous invite à jouer'**
+  String invitationRecue(String nom);
+
+  /// No description provided for @invitationPartie.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre}, niveau {niveau}'**
+  String invitationPartie(String livre, int niveau);
+
   /// No description provided for @sauvegardeTitre.
   ///
   /// In fr, this message translates to:
@@ -1456,6 +1660,12 @@ abstract class AppLocalizations {
   /// **'Jouer ensemble'**
   String get jouerEnsemble;
 
+  /// No description provided for @jouerIntro.
+  ///
+  /// In fr, this message translates to:
+  /// **'Répondez ensemble aux mêmes questions, de 2 à 4 joueurs : avec vos proches grâce à un code, ou dans une partie ouverte à tous.'**
+  String get jouerIntro;
+
   /// No description provided for @jouerSansCompte.
   ///
   /// In fr, this message translates to:
@@ -1479,6 +1689,78 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Rejoindre'**
   String get jouerRejoindre;
+
+  /// No description provided for @jouerEntrerCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrer un code'**
+  String get jouerEntrerCode;
+
+  /// No description provided for @jouerOuvertes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Parties ouvertes à tous'**
+  String get jouerOuvertes;
+
+  /// No description provided for @jouerOuvertesAttente.
+  ///
+  /// In fr, this message translates to:
+  /// **'Recherche des parties…'**
+  String get jouerOuvertesAttente;
+
+  /// No description provided for @jouerOuvertesAucune.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune partie ouverte en ce moment. Créez la vôtre et ouvrez-la à tous.'**
+  String get jouerOuvertesAucune;
+
+  /// No description provided for @jouerOuvertesErreur.
+  ///
+  /// In fr, this message translates to:
+  /// **'La liste n\'a pas pu être chargée. Vérifiez votre connexion, puis actualisez.'**
+  String get jouerOuvertesErreur;
+
+  /// No description provided for @jouerOuvertesPrenom.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les autres joueurs de la partie verront votre prénom.'**
+  String get jouerOuvertesPrenom;
+
+  /// No description provided for @jouerActualiser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actualiser'**
+  String get jouerActualiser;
+
+  /// No description provided for @jouerPartieOuverte.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre}, niveau {niveau}'**
+  String jouerPartieOuverte(String livre, int niveau);
+
+  /// No description provided for @jouerPlacesPrises.
+  ///
+  /// In fr, this message translates to:
+  /// **'{joueurs, plural, =1{1 joueur sur {places}} other{{joueurs} joueurs sur {places}}}'**
+  String jouerPlacesPrises(int joueurs, int places);
+
+  /// No description provided for @jouerLibre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouverte à tous'**
+  String get jouerLibre;
+
+  /// No description provided for @jouerLibreOui.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tout joueur connecté peut entrer sans code et verra votre prénom.'**
+  String get jouerLibreOui;
+
+  /// No description provided for @jouerLibreNon.
+  ///
+  /// In fr, this message translates to:
+  /// **'Seules les personnes qui ont le code peuvent entrer.'**
+  String get jouerLibreNon;
 
   /// No description provided for @jouerLivre.
   ///
@@ -1515,6 +1797,18 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Copier le code'**
   String get jouerCopier;
+
+  /// No description provided for @jouerAttenteCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Donnez ce code à vos proches pour qu\'ils entrent.'**
+  String get jouerAttenteCode;
+
+  /// No description provided for @jouerAttenteLibre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Partie ouverte à tous : elle est dans la liste. Vos proches peuvent aussi entrer avec ce code.'**
+  String get jouerAttenteLibre;
 
   /// No description provided for @jouerPresents.
   ///
@@ -1635,6 +1929,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Retour aux livres'**
   String get partieRetourLivres;
+
+  /// No description provided for @partieTropTard.
+  ///
+  /// In fr, this message translates to:
+  /// **'Trop tard : le temps de cette question est écoulé.'**
+  String get partieTropTard;
+
+  /// No description provided for @partieAbsent.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez été absent plus d\'une minute. Les autres joueurs finissent la partie.'**
+  String get partieAbsent;
+
+  /// No description provided for @partieNonEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre réponse n\'est pas partie. Réessayez.'**
+  String get partieNonEnvoyee;
 
   /// No description provided for @partieSeul.
   ///

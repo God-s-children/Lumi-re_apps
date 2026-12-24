@@ -132,6 +132,14 @@ jobs:
           DATABASE_URL: postgres://lumiere:lumiere@localhost:54329/lumiere
         run: dart test -j 1
 
+      # LUM-149 : sauvegarder, restaurer, comparer, avec les vrais scripts.
+      - name: Sauvegarde et restauration
+        env:
+          CONTENEUR: ${{ job.services.postgres.id }}
+        run: |
+          sudo apt-get install -y -q age rclone > /dev/null
+          bash apps/server/exploitation/essai.sh
+
       # LUM-145, LUM-146 : la synchronisation et les parcours du compte, avec
       # le code de l'application, contre l'API.
       - name: Synchronisation de bout en bout
@@ -142,3 +150,16 @@ jobs:
           (cd apps/server && dart run test/serveur_essai.dart) &
           curl -sf --retry 30 --retry-delay 2 --retry-connrefused "$API_ESSAI/v1/sante"
           cd apps/mobile && flutter test --no-pub test/sync/sync_bout_en_bout_test.dart test/sync/compte_parcours_test.dart
+
+      # LUM-148 : l'image de production, sinon construite au déploiement
+      # seulement. Elle doit démarrer et trouver le corpus des parties.
+      - name: Image du serveur
+        run: |
+          docker build -q -f apps/server/Dockerfile -t api:essai .
+          docker run -d --name api --network host -e PORT=8097 \
+            -e DATABASE_URL=postgres://lumiere:lumiere@localhost:54329/lumiere \
+            -e GOOGLE_WEB_CLIENT_ID=essai -e JWT_SECRET=essai \
+            -e ALLOWED_ORIGIN=http://localhost api:essai
+          curl -sf --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:8097/v1/sante || { docker logs api; exit 1; }
+          docker logs api 2>&1 | tee api.log
+          ! grep -q 'Corpus introuvable' api.log

@@ -118,11 +118,11 @@ class EcranCompte extends StatelessWidget {
               child: Text(l10n.compteDeconnexion),
             ),
           ],
+          if (suite != null) ...[const SizedBox(height: 24), suite!],
           const SizedBox(height: 16),
           Text(l10n.aProposConfidentialite, style: theme.textTheme.titleMedium),
           const SizedBox(height: 8),
           Text(l10n.aProposConfidentialiteTexte),
-          if (suite != null) ...[const SizedBox(height: 24), suite!],
         ],
       ),
     );
