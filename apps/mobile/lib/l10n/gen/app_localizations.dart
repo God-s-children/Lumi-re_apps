@@ -1636,6 +1636,24 @@ abstract class AppLocalizations {
   /// **'Retour aux livres'**
   String get partieRetourLivres;
 
+  /// No description provided for @partieTropTard.
+  ///
+  /// In fr, this message translates to:
+  /// **'Trop tard : le temps de cette question est écoulé.'**
+  String get partieTropTard;
+
+  /// No description provided for @partieAbsent.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez été absent plus d\'une minute. Les autres joueurs finissent la partie.'**
+  String get partieAbsent;
+
+  /// No description provided for @partieNonEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre réponse n\'est pas partie. Réessayez.'**
+  String get partieNonEnvoyee;
+
   /// No description provided for @partieSeul.
   ///
   /// In fr, this message translates to:

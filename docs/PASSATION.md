@@ -1,5 +1,22 @@
 # Passation entre développeurs
 
+## 23 décembre 2026 — Djo145 (Dev B) : relecture de la partie (LUM-152)
+
+**Fait (branche `lum-152-corrections`, depuis `main`)** — #254 était déjà fusionnée, voici ce que la relecture a trouvé.
+- Un joueur qui avait attendu plus de 60 s dans la salle était marqué absent dès la première question, sans retour possible. L'absence se compte maintenant à partir du début de la partie.
+- Une réponse envoyée trop tard, ou sans réseau, ouvrait l'écran d'erreur de toute l'application. Un message le dit, et on peut renvoyer.
+- Une coupure du canal direct ouvrait aussi cet écran. Elle est reprise après 1, 2, 4… 32 secondes au plus. Avant, un canal bloqué relançait sans arrêt, et une panne de réseau arrêtait les reprises.
+- Web : le salon passe par le client HTTP de l'application, qui joint le cookie. Sans lui, rafraîchir le jeton échouait et déconnectait la personne.
+- Serveur : une erreur de base pendant la veille des parties, ou un message de présence, arrêtait toute l'API. Elle est signalée, et la veille reprend. Si la connexion à PostgreSQL est perdue, l'API s'arrête et Docker la relance.
+- Image Docker : `dart compile exe` refuse SQLite, ajouté pour les parties. L'image ne se construisait plus. Elle passe par `dart build cli`, et la CI la construit et la démarre à chaque pull request.
+- Relecture d'Elie : une partie abîmée ne bloque plus la veille des autres, et son erreur est signalée une seule fois. Après une coupure, seules `annulee`, `code_inconnu` et `interdit` arrêtent les reprises. Quitter l'écran pendant le chargement des versets n'ouvre plus de canal.
+
+**Vérifié** : une partie commencée dans l'image de production (256 Mo permis, 89 utilisés), tests du serveur, `test/ui/partie_branchee_test.dart`, suite de l'application, analyse.
+
+**Reste** : l'écran ne montre pas le temps qui reste (20 s pour un choix), alors que le serveur l'envoie dans `finLe` et `tempsMs`.
+
+---
+
 ## 24 décembre 2026 — Djo145 (Dev B) : Firefox ne démarrait pas (LUM-163)
 
 **Fait (branche `lum-163-demarrage-firefox`, depuis `main`)**

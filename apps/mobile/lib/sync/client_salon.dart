@@ -1,10 +1,24 @@
 import 'dart:convert';
 
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
 import 'package:web_socket_channel/web_socket_channel.dart';
 
 import 'client_api.dart';
 import 'session_compte.dart';
+import 'synchroniseur.dart';
+
+/// Le salon, avec la session, l'adresse et le client HTTP de l'application :
+/// sur le Web, lui seul joint le cookie qui rafraîchit la session.
+final clientSalonProvider = Provider<ClientSalon>(
+  (ref) => ClientSalon(
+    session: () => ref.read(sessionCompteProvider),
+    enregistrer: (suivante) =>
+        ref.read(sessionCompteProvider.notifier).remplacer(suivante),
+    httpClient: ref.watch(clientHttpProvider),
+    base: ref.watch(adresseApiProvider),
+  ),
+);
 
 /// Erreur lisible d'un salon (LUM-151).
 class ErreurSalon implements Exception {
@@ -75,6 +89,8 @@ class ClientSalon {
     final canal = WebSocketChannel.connect(
       Uri.parse('$racine/v1/parties/$code'),
     );
+    // Un échec de connexion arrive aussi par le flux, que l'écran écoute.
+    canal.ready.ignore();
     canal.sink.add(
       jsonEncode({'type': 'auth', 'acces': session().accessToken}),
     );

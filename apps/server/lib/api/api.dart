@@ -122,6 +122,7 @@ class ApiLumiere {
          versets: versets,
          validateur: validateur,
          maintenant: maintenant,
+         signalerErreur: signalerErreur,
          pauseCloture: pauseCloture,
        );
 
@@ -797,7 +798,13 @@ class ApiLumiere {
       (brut) {
         if (entre) {
           final id = compte;
-          if (id != null) unawaited(jeu.vu(code, id));
+          if (id != null) {
+            unawaited(
+              jeu.vu(code, id).onError<Object>((erreur, _) {
+                signalerErreur?.call(erreur);
+              }),
+            );
+          }
           return;
         }
         if (deja != null) return;
