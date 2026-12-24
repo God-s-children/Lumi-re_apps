@@ -45,13 +45,11 @@ const Set<String> motsBanals = {
 
 /// Vrai si la forme ne doit jamais être un trou ni un leurre (#229) :
 /// mot banal, ou forme tronquée par une élision (`Quoiqu`, `aujourd`).
-bool estFormeExclue(String form) {
-  final n = normaliser(form);
-  return n.isEmpty ||
-      motsBanals.contains(n) ||
-      n.endsWith('qu') ||
-      n == 'aujourd';
-}
+bool estFormeExclue(String form) => estNormaliseExclue(normaliser(form));
+
+/// [estFormeExclue], pour une forme déjà normalisée.
+bool estNormaliseExclue(String n) =>
+    n.isEmpty || motsBanals.contains(n) || n.endsWith('qu') || n == 'aujourd';
 
 /// Vrai si le mot est suivi d'une apostrophe dans le texte (`jusqu’`).
 bool estElide(String text, MaskableWord w) {
@@ -184,8 +182,11 @@ const Set<String> _determinants = {
 /// Vrai si [candidate] peut suivre [left] aussi bien que [correct] (#229) :
 /// élision (`l’` + voyelle ou h, `le` + consonne) et, après un
 /// déterminant, même marque du pluriel que la bonne réponse.
-bool compatibleAvecGauche(String left, String candidate, String correct) {
-  final c = normaliser(candidate);
+bool compatibleAvecGauche(String left, String candidate, String correct) =>
+    accordeAvecGauche(left, normaliser(candidate), normaliser(correct));
+
+/// [compatibleAvecGauche], pour des formes déjà normalisées.
+bool accordeAvecGauche(String left, String c, String correct) {
   if (c.isEmpty) return false;
   final voyelle = 'aeiouy'.contains(c[0]);
   if (left.endsWith("'")) {
@@ -193,8 +194,7 @@ bool compatibleAvecGauche(String left, String candidate, String correct) {
   } else if (_elidables.contains(left) && voyelle) {
     return false;
   }
-  if (_determinants.contains(left) &&
-      _pluriel(c) != _pluriel(normaliser(correct))) {
+  if (_determinants.contains(left) && _pluriel(c) != _pluriel(correct)) {
     return false;
   }
   return true;

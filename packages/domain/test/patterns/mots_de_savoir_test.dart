@@ -119,6 +119,97 @@ void main() {
     });
   });
 
+  group('leurres après une élision', () {
+    final v = _verse('Béni soit l’Éternel, dit le peuple.');
+    final ann = VerseAnnotation(
+      verseId: v.id,
+      eligible: true,
+      maskableWords: [
+        MaskableWord(
+          start: v.text.indexOf('Éternel'),
+          end: v.text.indexOf('Éternel') + 'Éternel'.length - 1,
+          category: MaskableCategory.divineTitle,
+          score: 1,
+        ),
+      ],
+      notoriety: 0,
+      difficulty: 0,
+    );
+    DistractorCandidate c(
+      String form,
+      MaskableCategory category, [
+      String left = '',
+    ]) => DistractorCandidate(
+      verseId: 'Mark.2.1',
+      chapter: 2,
+      ordinal: 40,
+      form: form,
+      category: category,
+      leftWord: left,
+    );
+    final titres = [
+      for (final t in ['Dieu', 'Seigneur', 'Très-Haut', 'Saint', 'Esprit'])
+        c(t, MaskableCategory.divineTitle),
+    ];
+    // Ligne 1 : trois choix, donc deux leurres.
+    Set<String> leurres(List<DistractorCandidate> pool, int seed) {
+      final q = generateFillBlankChoice(
+        verse: v,
+        annotation: ann,
+        book: const Book(
+          id: 'Mark',
+          rank: 41,
+          testament: Testament.newTestament,
+          categoryId: 'evangiles',
+          shortName: 'Marc',
+          longName: 'Évangile selon Marc',
+          nominalForm: "l'Évangile selon Marc",
+          genitiveForm: "de l'Évangile selon Marc",
+          chapterCount: 16,
+          levelCount: 10,
+        ),
+        gridRow: 1,
+        seed: seed,
+        corpusVersion: 'test',
+        bookCandidates: pool,
+      )!;
+      final key = q.answerKey as ChoiceAnswerKey;
+      return {for (final x in key.choices) x.label}..remove('Éternel');
+    }
+
+    test(
+      '« l’Éternel » : complétés par une autre catégorie, jamais « Dieu »',
+      () {
+        final pool = [
+          ...titres,
+          c('Égypte', MaskableCategory.properName, "l'"),
+          c('homme', MaskableCategory.other, "l'"),
+          c('Galilée', MaskableCategory.properName, 'la'),
+        ];
+        for (var seed = 0; seed < 30; seed++) {
+          // La majuscule ne trahit pas non plus la réponse.
+          expect(leurres(pool, seed), {'Esprit', 'Égypte'});
+        }
+      },
+    );
+
+    test('un nom à majuscule passe avant un mot vu après « l’ »', () {
+      final pool = [
+        ...titres,
+        c('Israël', MaskableCategory.properName, 'enfants'),
+        c('homme', MaskableCategory.other, "l'"),
+        c('ange', MaskableCategory.other, "l'"),
+      ];
+      for (var seed = 0; seed < 30; seed++) {
+        expect(leurres(pool, seed), {'Esprit', 'Israël'});
+      }
+    });
+
+    test('livre trop petit : la question reste possible', () {
+      expect(leurres(titres, 1), hasLength(2));
+    });
+  });
+
   test('aucun mot banal ne reste dans la liste comme forme non normalisée', () {
     for (final m in motsBanals) {
       expect(m, normaliser(m), reason: m);

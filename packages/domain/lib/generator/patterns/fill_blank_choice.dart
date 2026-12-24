@@ -13,7 +13,7 @@ import 'fill_blank_shared.dart';
 
 /// Mot masquable d'un autre verset, pour les distracteurs (GEN-06).
 class DistractorCandidate {
-  const DistractorCandidate({
+  DistractorCandidate({
     required this.verseId,
     required this.chapter,
     required this.ordinal,
@@ -33,7 +33,9 @@ class DistractorCandidate {
   /// Mot à gauche de cette occurrence, voir [leftWordBefore] (#229).
   final String leftWord;
 
-  String get normalized => normaliser(form);
+  /// Calculés une seule fois : tout le livre est relu à chaque trou.
+  late final String normalized = normaliser(form);
+  late final bool exclu = estNormaliseExclue(normalized);
 }
 
 /// Génère une question [PatternId.fillBlankChoice], ou `null` si le verset
@@ -166,19 +168,22 @@ _ChoiceSet? _buildChoices({
   }
   if (wrong.length < need) {
     // Relâchement : compléter avec d'autres formes du pool élargi.
-    final loose = _loosePool(
-      bookCandidates,
-      blanks.first.category,
-      forbidden,
-      left: leftWordBefore(verse.text, blanks.first.start),
-      correct: correctParts.first,
-      need: need,
-    );
-    if (loose.isEmpty) return null;
+    final loose = [
+      for (var i = 0; i < blanks.length; i++)
+        _loosePool(
+          bookCandidates,
+          blanks[i].category,
+          forbidden,
+          left: leftWordBefore(verse.text, blanks[i].start),
+          correct: correctParts[i],
+          need: need,
+        ),
+    ];
+    if (loose.any((p) => p.isEmpty)) return null;
     while (wrong.length < need) {
       final parts = [
         for (var i = 0; i < blanks.length; i++)
-          loose[rng.nextInt(loose.length)],
+          loose[i][rng.nextInt(loose[i].length)],
       ];
       if (_sameParts(parts, correctParts)) continue;
       if (_repeatsWord(parts, correctParts) && guard++ < 400) continue;
@@ -233,6 +238,7 @@ List<String> _distractorsFor({
   final category = blank.category;
   final verseOrd = _ordinalOf(verse.id, bookCandidates) ?? 0;
   final left = leftWordBefore(verse.text, blank.start);
+  final correctNorm = normaliser(correct);
   final levels = [
     proximity,
     // Relâchement progressif si le livre est trop petit (section 4.3).
@@ -241,7 +247,8 @@ List<String> _distractorsFor({
 
   // #229 : à chaque niveau de proximité, on préfère les leurres vus après
   // le même mot à gauche, puis ceux qui s'accordent avec lui (élision,
-  // pluriel). Faute de mieux seulement, n'importe quel leurre du niveau.
+  // pluriel), puis des mots accordés d'une autre catégorie. Faute de mieux
+  // seulement, n'importe quel leurre du niveau.
   List<String>? loose;
   for (final level in levels) {
     final out = <String>[];
@@ -254,7 +261,7 @@ List<String> _distractorsFor({
       if (forbidden.contains(c.form) || forbidden.contains(c.normalized)) {
         continue;
       }
-      if (estFormeExclue(c.form)) continue;
+      if (c.exclu) continue;
       if (!_matchesProximity(
         level: level,
         candidate: c,
@@ -265,10 +272,9 @@ List<String> _distractorsFor({
       )) {
         continue;
       }
-      final key = normaliser(c.form);
-      if (!seen.add(key)) continue;
+      if (!seen.add(c.normalized)) continue;
       out.add(c.form);
-      if (compatibleAvecGauche(left, c.form, correct)) {
+      if (accordeAvecGauche(left, c.normalized, correctNorm)) {
         compatible.add(c.form);
         if (left.isNotEmpty && c.leftWord == left) sameLeft.add(c.form);
       }
@@ -277,8 +283,64 @@ List<String> _distractorsFor({
     if (compatible.length >= need) return compatible;
     if (out.isNotEmpty) loose ??= out;
   }
-  return loose ?? const [];
+  if (loose == null) return const [];
+  return _accordes(
+        bookCandidates,
+        category,
+        forbidden,
+        left: left,
+        correct: correct,
+        need: need,
+      ) ??
+      loose;
 }
+
+/// Leurres du livre accordés avec le mot à gauche, complétés par d'autres
+/// catégories si la bonne en a trop peu (#229) ; `null` s'il en manque.
+///
+/// Après « l’ », les titres divins n'offrent que « Éternel » et « Esprit » :
+/// sans ce complément, « Dieu » ou « Seigneur » trahiraient la réponse. On
+/// complète d'abord avec des mots de même casse initiale, sinon la majuscule
+/// trahirait la réponse à son tour, et de préférence vus après le même mot à
+/// gauche.
+List<String>? _accordes(
+  List<DistractorCandidate> bookCandidates,
+  MaskableCategory category,
+  Set<String> forbidden, {
+  required String left,
+  required String correct,
+  required int need,
+}) {
+  final correctNorm = normaliser(correct);
+  final majuscule = _commenceParMajuscule(correct);
+  final memeCategorie = <String, String>{};
+  final memeCasseEtGauche = <String, String>{};
+  final memeCasse = <String, String>{};
+  final autres = <String, String>{};
+  for (final c in bookCandidates) {
+    if (c.exclu || forbidden.contains(c.normalized)) continue;
+    if (!accordeAvecGauche(left, c.normalized, correctNorm)) continue;
+    if (c.category == category) {
+      memeCategorie.putIfAbsent(c.normalized, () => c.form);
+      continue;
+    }
+    autres.putIfAbsent(c.normalized, () => c.form);
+    if (_commenceParMajuscule(c.form) != majuscule) continue;
+    memeCasse.putIfAbsent(c.normalized, () => c.form);
+    if (left.isNotEmpty && c.leftWord == left) {
+      memeCasseEtGauche.putIfAbsent(c.normalized, () => c.form);
+    }
+  }
+  if (memeCategorie.length >= need) return [...memeCategorie.values];
+  for (final complement in [memeCasseEtGauche, memeCasse, autres]) {
+    final tous = {...complement, ...memeCategorie};
+    if (tous.length >= need) return [...tous.values];
+  }
+  return null;
+}
+
+bool _commenceParMajuscule(String form) =>
+    form.isNotEmpty && form[0] != form[0].toLowerCase();
 
 List<String> _loosePool(
   List<DistractorCandidate> bookCandidates,
@@ -288,21 +350,26 @@ List<String> _loosePool(
   required String correct,
   required int need,
 }) {
+  final accordes = _accordes(
+    bookCandidates,
+    category,
+    forbidden,
+    left: left,
+    correct: correct,
+    need: need,
+  );
+  if (accordes != null) return accordes;
   final seen = <String>{};
   final out = <String>[];
-  final compatible = <String>[];
   for (final c in bookCandidates) {
     if (c.category != category) continue;
     if (forbidden.contains(c.form) || forbidden.contains(c.normalized)) {
       continue;
     }
-    if (estFormeExclue(c.form)) continue;
-    if (seen.add(normaliser(c.form))) {
-      out.add(c.form);
-      if (compatibleAvecGauche(left, c.form, correct)) compatible.add(c.form);
-    }
+    if (c.exclu) continue;
+    if (seen.add(c.normalized)) out.add(c.form);
   }
-  return compatible.length >= need ? compatible : out;
+  return out;
 }
 
 bool _matchesProximity({
