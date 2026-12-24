@@ -47,10 +47,6 @@ class GridRowSettings {
 
   /// Sévérité du validateur (TROU_LIBRE) ; ignorée pour TROU_CHOIX.
   final Severity? severity;
-
-  /// Nombre de trous pour cette ligne : le maximum prévu (tirage 1..max
-  /// dans le générateur selon les mots disponibles).
-  int get blankBudget => maxBlanks;
 }
 
 /// Les 10 lignes de la grille.

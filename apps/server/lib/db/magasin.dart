@@ -267,17 +267,6 @@ class MagasinPostgres {
     );
   }
 
-  Future<int> compterJetonsActifs(String deviceId) async {
-    final lignes = await _connexion.execute(
-      Sql.named(
-        'SELECT COUNT(*) AS n FROM refresh_tokens '
-        'WHERE device_id = @device::uuid AND revoked_at IS NULL',
-      ),
-      parameters: {'device': deviceId},
-    );
-    return _entier(lignes.first.toColumnMap()['n']);
-  }
-
   Future<ResultatEnvoi> insererEvenements({
     required String userId,
     required List<Map<String, Object?>> evenements,
