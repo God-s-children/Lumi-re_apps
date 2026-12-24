@@ -3,6 +3,8 @@ import 'dart:typed_data';
 
 import 'package:postgres/postgres.dart';
 
+part 'camarades.dart';
+
 /// Un utilisateur du serveur.
 class Utilisateur {
   const Utilisateur({
@@ -389,7 +391,9 @@ class MagasinPostgres {
       parameters: {'id': userId},
     );
     final ligne = utilisateur.first.toColumnMap();
+    final camarades = (await camaradesDe(userId))['camarades']!;
     return {
+      'camarades': [for (final camarade in camarades) camarade['nom']],
       'utilisateur': {
         'id': '${ligne['id']}',
         'googleSub': ligne['google_sub'],

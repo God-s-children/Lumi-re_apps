@@ -18,13 +18,13 @@ void main() {
     await connexion.execute('CREATE SCHEMA public');
     final dossier = Directory('migrations');
     final premiere = await migrer(connexion, dossier);
-    expect(premiere, 3);
+    expect(premiere, 4);
     final seconde = await migrer(connexion, dossier);
     expect(seconde, 0);
     final compte = await connexion.execute(
       'SELECT COUNT(*) AS n FROM schema_migrations',
     );
-    expect(compte.first.toColumnMap()['n'], 3);
+    expect(compte.first.toColumnMap()['n'], 4);
     final tables = await connexion.execute(
       "SELECT tablename FROM pg_tables WHERE schemaname = 'public'",
     );
@@ -40,6 +40,9 @@ void main() {
         'salle_joueurs',
         'partie_questions',
         'salle_reponses',
+        'liens',
+        'blocages',
+        'invitations',
       ]),
     );
   });
