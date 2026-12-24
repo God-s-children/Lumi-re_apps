@@ -1231,7 +1231,7 @@ abstract class AppLocalizations {
   /// No description provided for @aProposConfidentialiteTexte.
   ///
   /// In fr, this message translates to:
-  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
   String get aProposConfidentialiteTexte;
 
   /// No description provided for @compteAnnuler.
@@ -1377,6 +1377,156 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Compte'**
   String get compteTitre;
+
+  /// No description provided for @camaradesTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Camarades'**
+  String get camaradesTitre;
+
+  /// No description provided for @camaradesAucun.
+  ///
+  /// In fr, this message translates to:
+  /// **'Personne pour l\'instant. À la fin d\'une partie, vous pouvez proposer à un joueur de devenir camarades.'**
+  String get camaradesAucun;
+
+  /// No description provided for @camaradesChargement.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chargement des camarades…'**
+  String get camaradesChargement;
+
+  /// No description provided for @camaradesErreur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cela n\'a pas marché. Vérifiez votre connexion, puis réessayez.'**
+  String get camaradesErreur;
+
+  /// No description provided for @camaradesReessayer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réessayer'**
+  String get camaradesReessayer;
+
+  /// No description provided for @camaradesImpossible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce n\'est pas possible avec ce joueur.'**
+  String get camaradesImpossible;
+
+  /// No description provided for @camaradesRecue.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} propose de devenir camarades'**
+  String camaradesRecue(String nom);
+
+  /// No description provided for @camaradesAccepter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Accepter'**
+  String get camaradesAccepter;
+
+  /// No description provided for @camaradesRefuser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Refuser'**
+  String get camaradesRefuser;
+
+  /// No description provided for @camaradesRetirer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retirer'**
+  String get camaradesRetirer;
+
+  /// No description provided for @camaradesRetirerQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retirer {nom} de vos camarades ?'**
+  String camaradesRetirerQuestion(String nom);
+
+  /// No description provided for @camaradesBloquer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bloquer'**
+  String get camaradesBloquer;
+
+  /// No description provided for @camaradesBloquerQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bloquer {nom} ? Vous ne pourrez plus être camarades ni jouer dans la même partie.'**
+  String camaradesBloquerQuestion(String nom);
+
+  /// No description provided for @camaradesDebloquer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Débloquer'**
+  String get camaradesDebloquer;
+
+  /// No description provided for @camaradesBloque.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compte bloqué'**
+  String get camaradesBloque;
+
+  /// No description provided for @camaradesEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demande envoyée'**
+  String get camaradesEnvoyee;
+
+  /// No description provided for @camaradesDeja.
+  ///
+  /// In fr, this message translates to:
+  /// **'Camarades'**
+  String get camaradesDeja;
+
+  /// No description provided for @camaradesProposer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Devenir camarades'**
+  String get camaradesProposer;
+
+  /// No description provided for @camaradesBilan.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rejouer ensemble plus tard'**
+  String get camaradesBilan;
+
+  /// No description provided for @inviterTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Inviter un camarade'**
+  String get inviterTitre;
+
+  /// No description provided for @inviterAide.
+  ///
+  /// In fr, this message translates to:
+  /// **'L\'invitation apparaît chez votre camarade, dans « Jouer ensemble ».'**
+  String get inviterAide;
+
+  /// No description provided for @inviterBouton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Inviter'**
+  String get inviterBouton;
+
+  /// No description provided for @inviterFait.
+  ///
+  /// In fr, this message translates to:
+  /// **'Invitation envoyée'**
+  String get inviterFait;
+
+  /// No description provided for @invitationRecue.
+  ///
+  /// In fr, this message translates to:
+  /// **'{nom} vous invite à jouer'**
+  String invitationRecue(String nom);
+
+  /// No description provided for @invitationPartie.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre}, niveau {niveau}'**
+  String invitationPartie(String livre, int niveau);
 
   /// No description provided for @sauvegardeTitre.
   ///

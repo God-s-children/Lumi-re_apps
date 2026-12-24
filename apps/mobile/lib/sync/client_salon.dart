@@ -1,10 +1,24 @@
 import 'dart:convert';
 
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
 import 'package:web_socket_channel/web_socket_channel.dart';
 
 import 'client_api.dart';
 import 'session_compte.dart';
+import 'synchroniseur.dart';
+
+/// Le salon, avec la session, l'adresse et le client HTTP de l'application :
+/// sur le Web, lui seul joint le cookie qui rafraîchit la session.
+final clientSalonProvider = Provider<ClientSalon>(
+  (ref) => ClientSalon(
+    session: () => ref.read(sessionCompteProvider),
+    enregistrer: (suivante) =>
+        ref.read(sessionCompteProvider.notifier).remplacer(suivante),
+    httpClient: ref.watch(clientHttpProvider),
+    base: ref.watch(adresseApiProvider),
+  ),
+);
 
 /// Erreur lisible d'un salon (LUM-151).
 class ErreurSalon implements Exception {
@@ -79,6 +93,24 @@ class ClientSalon {
       jsonEncode({'type': 'auth', 'acces': session().accessToken}),
     );
     return canal;
+  }
+
+  /// Un appel à l'API avec la session, qui lève [ErreurSalon] sur un refus.
+  Future<Map<String, Object?>> appeler(
+    String methode,
+    String chemin, [
+    Map<String, Object?> corps = const {},
+  ]) async {
+    final adresse = Uri.parse('$base$chemin');
+    return _lire(
+      await _avecSession(
+        () => switch (methode) {
+          'GET' => _http.get(adresse, headers: _entetes),
+          'DELETE' => _http.delete(adresse, headers: _entetes),
+          _ => _http.post(adresse, headers: _entetes, body: jsonEncode(corps)),
+        },
+      ),
+    );
   }
 
   Future<Map<String, Object?>> _poster(

@@ -14,6 +14,7 @@ import '../../providers/couche_donnees.dart';
 import '../../sync/client_api.dart';
 import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
+import '../camarades/camarades.dart';
 import 'ecran_partie.dart';
 import 'ecran_salon.dart';
 
@@ -29,6 +30,7 @@ class EcranJouerBranche extends ConsumerWidget {
       onCompte: () => context.go('/parametres/compte'),
       onCreer: () => context.go('/jouer/creer'),
       onRejoindre: () => context.go('/jouer/rejoindre'),
+      invitations: const InvitationsRecues(),
     );
   }
 }
@@ -352,6 +354,13 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
       annulee: _annulee || salle?['statut'] == 'annulee',
       ouverte: ouverte,
       erreur: _erreur,
+      suite: InviterCamarades(
+        code: widget.code,
+        presents: {
+          for (final joueur in (salle?['presents'] as List? ?? const []))
+            if (joueur is Map) '${joueur['compteId']}',
+        },
+      ),
       onCopier: () => copierCode('${salle?['code'] ?? widget.code}'),
       onAnnuler: () async {
         try {
@@ -467,6 +476,19 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
         if (context.mounted) context.go('/jouer');
       },
       onLivres: () => context.go('/livres'),
+      suite: CamaradesDuBilan(
+        joueurs: [
+          if (jeu case {'bilan': {'lignes': final List<Object?> lignes}})
+            for (final ligne in lignes)
+              if (ligne
+                  case {
+                    'compteId': final String compteId,
+                    'nom': final String nom,
+                  }
+                  when compteId != session.compteId)
+                (compteId: compteId, nom: nom),
+        ],
+      ),
     );
   }
 }

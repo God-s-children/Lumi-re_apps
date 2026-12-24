@@ -786,7 +786,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aProposConfidentialiteTexte =>
-      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
 
   @override
   String get compteAnnuler => 'Annuler';
@@ -887,6 +887,94 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get compteTitre => 'Compte';
+
+  @override
+  String get camaradesTitre => 'Camarades';
+
+  @override
+  String get camaradesAucun =>
+      'Personne pour l\'instant. À la fin d\'une partie, vous pouvez proposer à un joueur de devenir camarades.';
+
+  @override
+  String get camaradesChargement => 'Chargement des camarades…';
+
+  @override
+  String get camaradesErreur =>
+      'Cela n\'a pas marché. Vérifiez votre connexion, puis réessayez.';
+
+  @override
+  String get camaradesReessayer => 'Réessayer';
+
+  @override
+  String get camaradesImpossible => 'Ce n\'est pas possible avec ce joueur.';
+
+  @override
+  String camaradesRecue(String nom) {
+    return '$nom propose de devenir camarades';
+  }
+
+  @override
+  String get camaradesAccepter => 'Accepter';
+
+  @override
+  String get camaradesRefuser => 'Refuser';
+
+  @override
+  String get camaradesRetirer => 'Retirer';
+
+  @override
+  String camaradesRetirerQuestion(String nom) {
+    return 'Retirer $nom de vos camarades ?';
+  }
+
+  @override
+  String get camaradesBloquer => 'Bloquer';
+
+  @override
+  String camaradesBloquerQuestion(String nom) {
+    return 'Bloquer $nom ? Vous ne pourrez plus être camarades ni jouer dans la même partie.';
+  }
+
+  @override
+  String get camaradesDebloquer => 'Débloquer';
+
+  @override
+  String get camaradesBloque => 'Compte bloqué';
+
+  @override
+  String get camaradesEnvoyee => 'Demande envoyée';
+
+  @override
+  String get camaradesDeja => 'Camarades';
+
+  @override
+  String get camaradesProposer => 'Devenir camarades';
+
+  @override
+  String get camaradesBilan => 'Rejouer ensemble plus tard';
+
+  @override
+  String get inviterTitre => 'Inviter un camarade';
+
+  @override
+  String get inviterAide =>
+      'L\'invitation apparaît chez votre camarade, dans « Jouer ensemble ».';
+
+  @override
+  String get inviterBouton => 'Inviter';
+
+  @override
+  String get inviterFait => 'Invitation envoyée';
+
+  @override
+  String invitationRecue(String nom) {
+    return '$nom vous invite à jouer';
+  }
+
+  @override
+  String invitationPartie(String livre, int niveau) {
+    return '$livre, niveau $niveau';
+  }
 
   @override
   String get sauvegardeTitre => 'Sauvegarde';

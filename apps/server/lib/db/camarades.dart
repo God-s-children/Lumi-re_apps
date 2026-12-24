@@ -1,5 +1,8 @@
 part of 'magasin.dart';
 
+/// Le prénom montré : « Joueur » si Google n'en a pas donné.
+const _prenom = "COALESCE(NULLIF(TRIM(u.given_name), ''), 'Joueur')";
+
 /// Camarades, blocages et invitations (LUM-155).
 extension MagasinCamarades on MagasinPostgres {
   /// Demande à [autre] de devenir camarade, ou accepte s'il l'avait déjà
@@ -139,11 +142,11 @@ extension MagasinCamarades on MagasinPostgres {
         'SELECT CASE '
         "WHEN l.statut = 'accepte' THEN 'camarades' "
         "WHEN l.demandeur = @moi::uuid THEN 'envoyees' ELSE 'recues' END "
-        'AS liste, u.id, u.given_name AS nom '
+        'AS liste, u.id, $_prenom AS nom '
         'FROM liens l JOIN users u ON u.id = '
         'CASE WHEN l.compte_a = @moi::uuid THEN l.compte_b ELSE l.compte_a END '
         'WHERE @moi::uuid IN (l.compte_a, l.compte_b) '
-        "UNION ALL SELECT 'bloques', u.id, u.given_name "
+        "UNION ALL SELECT 'bloques', u.id, $_prenom "
         'FROM blocages b JOIN users u ON u.id = b.bloque '
         'WHERE b.bloqueur = @moi::uuid '
         'ORDER BY nom, id',
@@ -184,7 +187,7 @@ extension MagasinCamarades on MagasinPostgres {
   ) async {
     final lignes = await _connexion.execute(
       Sql.named(
-        'SELECT s.code, s.livre, s.niveau, u.given_name AS de '
+        'SELECT s.code, s.livre, s.niveau, $_prenom AS de '
         'FROM invitations i JOIN salles s ON s.id = i.salle_id '
         'JOIN users u ON u.id = i.de '
         "WHERE i.invite = @moi::uuid AND s.statut = 'attente' "

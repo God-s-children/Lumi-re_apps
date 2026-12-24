@@ -13,6 +13,7 @@ class EcranJouerEnsemble extends StatelessWidget {
     required this.onCompte,
     required this.onCreer,
     required this.onRejoindre,
+    this.invitations,
     super.key,
   });
 
@@ -20,6 +21,9 @@ class EcranJouerEnsemble extends StatelessWidget {
   final VoidCallback onCompte;
   final VoidCallback onCreer;
   final VoidCallback onRejoindre;
+
+  /// Invitations de camarades, montrées une fois connecté (LUM-155).
+  final Widget? invitations;
 
   @override
   Widget build(BuildContext context) {
@@ -38,6 +42,7 @@ class EcranJouerEnsemble extends StatelessWidget {
                 child: Text(l10n.jouerVersCompte),
               ),
             ] else ...[
+              ?invitations,
               FilledButton(onPressed: onCreer, child: Text(l10n.jouerCreer)),
               const SizedBox(height: 12),
               OutlinedButton(
@@ -214,6 +219,7 @@ class EcranAttentePartie extends StatelessWidget {
     this.annulee = false,
     this.ouverte = true,
     this.erreur,
+    this.suite,
     super.key,
   });
 
@@ -227,6 +233,9 @@ class EcranAttentePartie extends StatelessWidget {
   final VoidCallback onCopier;
   final VoidCallback onAnnuler;
   final VoidCallback onCommencer;
+
+  /// Sous les boutons, tant que la salle attend (LUM-155).
+  final Widget? suite;
 
   @override
   Widget build(BuildContext context) {
@@ -267,6 +276,7 @@ class EcranAttentePartie extends StatelessWidget {
                     onPressed: onCommencer,
                     child: Text(l10n.jouerCommencer),
                   ),
+                if (suite != null) ...[const SizedBox(height: 24), suite!],
               ],
             ],
           ],
