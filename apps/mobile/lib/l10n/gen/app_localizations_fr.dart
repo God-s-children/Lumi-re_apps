@@ -1049,6 +1049,17 @@ class AppLocalizationsFr extends AppLocalizations {
   String get partieRetourLivres => 'Retour aux livres';
 
   @override
+  String get partieTropTard =>
+      'Trop tard : le temps de cette question est écoulé.';
+
+  @override
+  String get partieAbsent =>
+      'Vous avez été absent plus d\'une minute. Les autres joueurs finissent la partie.';
+
+  @override
+  String get partieNonEnvoyee => 'Votre réponse n\'est pas partie. Réessayez.';
+
+  @override
   String get partieSeul => 'Vous êtes seul. La partie s\'arrête.';
 
   @override

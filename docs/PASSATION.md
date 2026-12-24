@@ -15,6 +15,49 @@
 
 ---
 
+## 23 décembre 2026 — Djo145 (Dev B) : sauvegardes du serveur (LUM-149, première partie)
+
+**Fait (branche `lum-149-sauvegardes`, depuis `main`)**
+- `apps/server/exploitation/sauvegarder.sh` : sauvegarde chiffrée, copiée hors du serveur et contrôlée, 30 jours gardés, alerte si elle échoue ou si le disque dépasse 80 %.
+- `verifier_restauration.sh` : restaure dans un PostgreSQL jetable et compare le nombre de comptes et d'événements.
+- `essai.sh` : les deux à la suite, avec une vieille sauvegarde à purger, une base absente et une archive abîmée. La CI le lance.
+- `docs/runbooks/serveur.md` : mise en place, restauration, panne, surveillance, changement des secrets. `docs/runbooks/restaurations.md` attend le premier procès-verbal.
+- Déploiement (`server.yml`) : `API_TAG` ne valait que pour `pull`, donc `up -d` n'avait pas d'étiquette. Il est maintenant écrit dans `.env`, et un redémarrage à la main garde la bonne version.
+
+**Vérifié** : `essai.sh` sur la base de développement.
+
+**Reste**
+- Tout ce qui demande le serveur : stockage, tâche quotidienne, alerte reçue, première vraie restauration, recette de J5.
+- Après une restauration, les réponses envoyées depuis la sauvegarde manquent au serveur, et les appareils ne les renvoient pas : ils les croient synchronisées. À décider ensemble, par exemple en redemandant tout si le serveur annonce un numéro plus petit que celui de l'appareil.
+
+---
+
+## 23 décembre 2026 — Djo145 (Dev B) : relecture de la partie (LUM-152)
+
+**Fait (branche `lum-152-corrections`, depuis `main`)** — #254 était déjà fusionnée, voici ce que la relecture a trouvé.
+- Un joueur qui avait attendu plus de 60 s dans la salle était marqué absent dès la première question, sans retour possible. L'absence se compte maintenant à partir du début de la partie.
+- Une réponse envoyée trop tard, ou sans réseau, ouvrait l'écran d'erreur de toute l'application. Un message le dit, et on peut renvoyer.
+- Une coupure du canal direct ouvrait aussi cet écran. Elle est reprise après 1, 2, 4… 32 secondes au plus. Avant, un canal bloqué relançait sans arrêt, et une panne de réseau arrêtait les reprises.
+- Web : le salon passe par le client HTTP de l'application, qui joint le cookie. Sans lui, rafraîchir le jeton échouait et déconnectait la personne.
+- Serveur : une erreur de base pendant la veille des parties, ou un message de présence, arrêtait toute l'API. Elle est signalée, et la veille reprend. Si la connexion à PostgreSQL est perdue, l'API s'arrête et Docker la relance.
+- Image Docker : `dart compile exe` refuse SQLite, ajouté pour les parties. L'image ne se construisait plus. Elle passe par `dart build cli`, et la CI la construit et la démarre à chaque pull request.
+- Relecture d'Elie : une partie abîmée ne bloque plus la veille des autres, et son erreur est signalée une seule fois. Après une coupure, seules `annulee`, `code_inconnu` et `interdit` arrêtent les reprises. Quitter l'écran pendant le chargement des versets n'ouvre plus de canal.
+
+**Vérifié** : une partie commencée dans l'image de production (256 Mo permis, 89 utilisés), tests du serveur, `test/ui/partie_branchee_test.dart`, suite de l'application, analyse.
+
+**Reste** : l'écran ne montre pas le temps qui reste (20 s pour un choix), alors que le serveur l'envoie dans `finLe` et `tempsMs`.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : Firefox ne démarrait pas (LUM-163)
+
+**Fait (branche `lum-163-demarrage-firefox`, depuis `main`)**
+- `lib/data/open_data_layer_web.dart` : l'application n'attend plus que 500 ms la réponse à la demande de stockage persistant. Firefox pose la question à la personne et ne répond qu'après elle : Lumière restait sur « Préparation des versets… ».
+
+**À savoir** : sans réponse, le réglage est « inconnu » et le bandeau « stockage non persistant » ne s'affiche pas. Au démarrage suivant, Firefox répond aussitôt si la personne a choisi entre-temps.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**

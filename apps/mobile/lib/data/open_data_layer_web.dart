@@ -278,12 +278,19 @@ Future<Uint8List> _download(String url) {
 
 /// Demande un stockage persistant (`navigator.storage.persist()`) : sans
 /// lui, le navigateur peut effacer les données quand l'espace manque.
-/// Renvoie `null` si le navigateur ne sait pas répondre.
+/// Renvoie `null` si le navigateur ne sait pas répondre, ou pas tout de suite.
 Future<bool?> _requestPersistentStorage() async {
   try {
     final storage = web.window.navigator.storage;
     if ((await storage.persisted().toDart).toDart) return true;
-    return (await storage.persist().toDart).toDart;
+    // Firefox pose la question à l'utilisateur et ne répond qu'après lui :
+    // l'application resterait sur l'écran de chargement. La demande reste
+    // ouverte, sa réponse sera lue au prochain démarrage.
+    return await storage
+        .persist()
+        .toDart
+        .then<bool?>((accepted) => accepted.toDart)
+        .timeout(const Duration(milliseconds: 500), onTimeout: () => null);
   } on Object {
     return null;
   }
