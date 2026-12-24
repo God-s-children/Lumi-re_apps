@@ -23,6 +23,11 @@ class EcranLivres extends ConsumerWidget {
         AsyncData(:final value) => VueCatalogue(
           sections: value,
           onLivre: (id) => context.go('/livre/$id'),
+          enTete: OutlinedButton.icon(
+            onPressed: () => context.go('/jouer'),
+            icon: const Icon(Icons.groups_outlined),
+            label: Text(l10n.jouerEnsemble),
+          ),
         ),
         // L'erreur remonte à l'écran d'erreur global (LUM-090).
         AsyncError(:final error, :final stackTrace) =>

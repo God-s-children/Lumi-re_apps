@@ -1,5 +1,379 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : discussion écrite d'une salle (LUM-153)
+
+**Fait (branche `lum-153-discussion`, depuis `main`)**
+- Serveur : `{"type": "message", "texte": "…"}` sur le canal direct. Relayé aux joueurs de la salle avec le prénom ; refusé s'il est vide, fait plus de 200 caractères, est le onzième en une minute, ou si une question est ouverte. Le refus ne part qu'à celui qui écrit.
+- Rien n'est gardé : ni table, ni mémoire, ni journal. Il n'y a donc rien à effacer à la fin, ni à exporter.
+- `nettoyerMessage` (domaine) : une seule ligne, sans caractères invisibles ni marques qui retournent le texte.
+- Application : `lib/ui/partie/discussion.dart`, toujours en bas de l'écran, dans la salle d'attente, entre deux questions et sous le classement. Pendant une question, le champ est fermé avec « La discussion reprend après la correction. ». Un texte commencé, refusé ou perdu reste dans le champ.
+- Politique de confidentialité : une phrase sur les messages.
+
+**À savoir**
+- La correction dure maintenant 8 secondes au lieu de 3 (choix d'Elie224), pour la lire et pour écrire.
+- Un joueur bloqué pendant que les deux sont encore dans la salle ne reçoit plus les messages de l'autre, et inversement. Rien ne le lui dit.
+- **Parties ouvertes à tous (LUM-161)** : pas de discussion avec des inconnus (accord avec Elie224 dans #265). L'écran la cache si la salle est `libre`, et le serveur la refuse (`fermee`).
+
+**Vérifié** : `messages_partie_test.dart` (vrais canaux WebSocket et PostgreSQL), `discussion_branchee_test.dart` (envoi, refus, silence du serveur, partie ouverte), `discussion_partie_test.dart` (petit téléphone, clavier ouvert, texte à 200 %, jour et nuit).
+
+**Reste** : un essai entre deux vrais appareils, quand le serveur sera déployé.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : boutons muets au clavier (LUM-164)
+
+**Fait (branche `lum-164-clavier-muet`, depuis `main`)**
+- « Nouvelle série », les livres de la table de la Bible, le titre d'un chapitre et la grille des chapitres annoncent maintenant leur focus au lecteur d'écran. Leurs libellés n'ont pas changé.
+- Sur grand écran, la table des livres se lit colonne par colonne (Genèse, Exode…), et non plus en zigzag.
+- `test/ui/accessibilite_test.dart` : sur chaque écran, un bouton touchable doit pouvoir annoncer son focus.
+
+**À savoir** : ne pas poser `Semantics(excludeSemantics: true)` autour d'un bouton, cela cache aussi son focus. Mettre `semanticsLabel` sur le texte, ou `ExcludeSemantics` sur le contenu du bouton.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : matrice de navigateurs (LUM-111, première partie)
+
+**Fait (branche `lum-111-matrice`, depuis `main`)**
+- `docs/qualite/matrice.md` : parcours complet dans Chrome (trois tailles), Firefox et WebKit, et une série commencée dans chacun des 66 livres.
+- Une anomalie trouvée : Firefox ne démarrait pas (#267, corrigé dans #268).
+
+**Reste** : Edge, Safari (Mac et iPhone) et les trois appareils Android, à passer sur de vrais appareils. Le ticket reste ouvert.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : parties ouvertes à tous (LUM-161)
+
+**Fait (branche `lum-161-salon-ouvert`, depuis `main`)**
+- En créant une partie, l'hôte peut l'ouvrir à tous. Elle apparaît dans « Jouer ensemble », et on la rejoint sans code. Par défaut, une partie reste privée.
+- Serveur : migration `004_salles_libres.sql` (colonne `libre`), `libre` dans `POST /v1/parties`, et `GET /v1/parties/libres`. La liste montre 20 parties au plus, sans aucun prénom, et seulement celles qui attendent encore quelqu'un et dont l'hôte est connecté.
+- Le serveur vérifie toutes les 30 s que chaque canal répond : un téléphone qui perd le réseau ne compte plus comme présent.
+- « Jouer ensemble », la création et l'attente expliquent maintenant ce qu'il faut faire.
+- La politique de confidentialité dit que le prénom est montré aux joueurs de la même partie.
+
+**À décider avec Elie224** : l'epic #207 avait écarté le jeu avec des inconnus, faute de modération. Ces parties n'ont ni écrit ni voix ; LUM-153 et LUM-154 devront les laisser fermés quand `libre` est vrai.
+
+**Vérifié** : `parties_salon_test.dart` avec PostgreSQL, `salon_partie_test.dart`, suites du serveur et de l'application, analyse, écrans regardés sur téléphone, sur ordinateur et en mode nuit. **Reste** : un essai à deux appareils, quand le serveur sera déployé et la connexion Google prête.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : camarades, blocage et invitations (LUM-155)
+
+**Fait (branche `lum-155-camarades`, depuis `main`)**
+- Serveur : migration `005_camarades.sql` (`liens`, `blocages`, `invitations`), routes dans `lib/api/camarades.dart`, requêtes dans `lib/db/camarades.dart`. Un blocage efface le lien et les invitations, et interdit la même salle dans les deux sens. L'export donne les prénoms des camarades. Supprimer le compte efface tout.
+- Le journal du serveur masque aussi l'identifiant du compte dans l'adresse.
+- Application : proposer ou bloquer sous le classement ; accepter, refuser, retirer, bloquer et débloquer dans le compte ; inviter ses camarades depuis la salle d'attente ; les invitations reçues en haut de « Jouer ensemble », relues toutes les 30 s.
+
+**Trois écarts avec le ticket**
+- Les blocages ont leur propre table, une ligne par sens : si chacun bloque l'autre, lever l'un ne lève pas l'autre.
+- On invite depuis la salle d'attente, et non en choisissant les camarades avant de créer la partie.
+- Une invitation disparaît dès que la salle n'attend plus ou que son code expire (30 minutes), et non au bout de 24 h : elle ne mènerait nulle part.
+
+**À savoir** : la migration porte le numéro 005 parce que #265 prend le 004. L'ordre de fusion n'a pas d'importance, chaque numéro manquant est appliqué. Une fois #265 fusionnée, la liste des parties ouvertes devra cacher celles d'un joueur bloqué ; en attendant, l'entrée est refusée.
+
+**Vérifié** : `camarades_test.dart` (serveur avec PostgreSQL, et application), suites du serveur et de l'application, analyse, écrans regardés de jour et de nuit. **Reste** : un essai à deux appareils, quand le serveur sera déployé.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : écrans plus simples (LUM-162)
+
+**Fait (branche `interface-relecture`, depuis `main`)**
+- Accueil : « Choisir un livre » devient « Faire un quiz ». La référence du psaume est plus lisible.
+- Liste des livres : « Jouer ensemble » est un vrai bouton en haut ; la barre de progression n'apparaît que pour un livre commencé.
+- Écran d'un livre : les niveaux verrouillés forment une liste courte, et la façon de les ouvrir n'est dite qu'une fois. Le retour mène à la liste des livres.
+- Fonctions que personne n'appelait, retirées : `accueilBienvenue`, `compterJetonsActifs`, `blankBudget`, `withinSeriesBudget`, `withinQuestionBudget`, `requiresTierB`, `LiveJournal.reload`, `unansweredQuestions`.
+
+**Pour Elie224** : cinq de ces fonctions étaient dans `packages/domain` et une dans `apps/server`. Si tu comptais t'en servir, dis-le et je les remets.
+
+**Vérifié** : suite de l'application, analyse, écrans regardés sur téléphone, sur ordinateur et en mode nuit. **Reste** : un essai sur un vrai téléphone.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : résumés en vidéo (LUM-160)
+
+**Fait (branche `lum-160-videos`, depuis `main`)**
+- Une fenêtre joue le résumé animé du livre : depuis la page d'un chapitre (la vidéo qui raconte ce chapitre), depuis l'écran du quiz d'un livre, et depuis la table des livres pour l'Ancien Testament, le Nouveau et toute la Bible.
+- `lib/video/videos_bible.dart` : 74 vidéos de « BibleProject - Français ». Les 66 livres sont couverts, chaque chapitre a une vidéo et une seule.
+- Sur le Web, le lecteur de YouTube s'affiche dans la fenêtre. Firefox et Safari ne le permettent pas avec l'isolation du site (COEP) : la vidéo s'ouvre dans un onglet. Sur Android, elle s'ouvre dans le navigateur intégré.
+
+**À savoir**
+- Rien n'est demandé à YouTube avant « Regarder ». La politique de confidentialité le dit.
+- Conditions de BibleProject (bibleproject.com/terms) : intégrer est permis à une application gratuite ; copier ou modifier la vidéo ne l'est pas. Son nom et le lien vers son site doivent rester près de la vidéo.
+- Ces résumés sont une explication, pas le texte de la Bible : la fenêtre le dit.
+
+**Vérifié** : `test/ui/video_test.dart` ; lecture réelle dans Chrome avec COOP et COEP. **Reste** : un essai sur un vrai téléphone, et l'accord d'Elie224 sur le contenu des vidéos.
+
+---
+
+## 23 décembre 2026 — Djo145 (Dev B) : clés de Google (LUM-140, partie serveur)
+
+**Fait (branche `lum-140-cles-google`, depuis `main`)**
+- `lib/auth/cles_google.dart` : le serveur lit les clés publiées par Google et les garde le temps indiqué. `GOOGLE_CERTS_PEM`, une clé collée à la main, disparaît : elle aurait cessé de marcher au premier changement de clé.
+- Clés illisibles : 503 au lieu d'un refus, ou les clés déjà lues si on en a. Seul RS256 est accepté.
+- `docs/runbooks/connexion_google.md` : créer le projet Google Cloud, pas à pas.
+
+**À savoir** : `VerificateurGoogle.verifier` est maintenant asynchrone. Le retour de Google sur le Web est choisi avec Elie224 (`response_type=id_token`, trois conditions) : voir D19, qui reste à valider sur un aperçu Cloudflare.
+
+**Vérifié** : tests du serveur ; les clés réelles de Google sont bien lues. Aucun vrai jeton n'a été essayé.
+
+**Reste** : le projet Google Cloud, puis la fenêtre de connexion sur Android et sur le Web.
+
+---
+
+## 23 décembre 2026 — Djo145 (Dev B) : sauvegardes du serveur (LUM-149, première partie)
+
+**Fait (branche `lum-149-sauvegardes`, depuis `main`)**
+- `apps/server/exploitation/sauvegarder.sh` : sauvegarde chiffrée, copiée hors du serveur et contrôlée, 30 jours gardés, alerte si elle échoue ou si le disque dépasse 80 %.
+- `verifier_restauration.sh` : restaure dans un PostgreSQL jetable et compare le nombre de comptes et d'événements.
+- `essai.sh` : les deux à la suite, avec une vieille sauvegarde à purger, une base absente et une archive abîmée. La CI le lance.
+- `docs/runbooks/serveur.md` : mise en place, restauration, panne, surveillance, changement des secrets. `docs/runbooks/restaurations.md` attend le premier procès-verbal.
+- Déploiement (`server.yml`) : `API_TAG` ne valait que pour `pull`, donc `up -d` n'avait pas d'étiquette. Il est maintenant écrit dans `.env`, et un redémarrage à la main garde la bonne version.
+
+**Vérifié** : `essai.sh` sur la base de développement.
+
+**Reste**
+- Tout ce qui demande le serveur : stockage, tâche quotidienne, alerte reçue, première vraie restauration, recette de J5.
+- Après une restauration, les réponses envoyées depuis la sauvegarde manquent au serveur, et les appareils ne les renvoient pas : ils les croient synchronisées. À décider ensemble, par exemple en redemandant tout si le serveur annonce un numéro plus petit que celui de l'appareil.
+
+---
+
+## 23 décembre 2026 — Djo145 (Dev B) : relecture de la partie (LUM-152)
+
+**Fait (branche `lum-152-corrections`, depuis `main`)** — #254 était déjà fusionnée, voici ce que la relecture a trouvé.
+- Un joueur qui avait attendu plus de 60 s dans la salle était marqué absent dès la première question, sans retour possible. L'absence se compte maintenant à partir du début de la partie.
+- Une réponse envoyée trop tard, ou sans réseau, ouvrait l'écran d'erreur de toute l'application. Un message le dit, et on peut renvoyer.
+- Une coupure du canal direct ouvrait aussi cet écran. Elle est reprise après 1, 2, 4… 32 secondes au plus. Avant, un canal bloqué relançait sans arrêt, et une panne de réseau arrêtait les reprises.
+- Web : le salon passe par le client HTTP de l'application, qui joint le cookie. Sans lui, rafraîchir le jeton échouait et déconnectait la personne.
+- Serveur : une erreur de base pendant la veille des parties, ou un message de présence, arrêtait toute l'API. Elle est signalée, et la veille reprend. Si la connexion à PostgreSQL est perdue, l'API s'arrête et Docker la relance.
+- Image Docker : `dart compile exe` refuse SQLite, ajouté pour les parties. L'image ne se construisait plus. Elle passe par `dart build cli`, et la CI la construit et la démarre à chaque pull request.
+- Relecture d'Elie : une partie abîmée ne bloque plus la veille des autres, et son erreur est signalée une seule fois. Après une coupure, seules `annulee`, `code_inconnu` et `interdit` arrêtent les reprises. Quitter l'écran pendant le chargement des versets n'ouvre plus de canal.
+
+**Vérifié** : une partie commencée dans l'image de production (256 Mo permis, 89 utilisés), tests du serveur, `test/ui/partie_branchee_test.dart`, suite de l'application, analyse.
+
+**Reste** : l'écran ne montre pas le temps qui reste (20 s pour un choix), alors que le serveur l'envoie dans `finLe` et `tempsMs`.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : Firefox ne démarrait pas (LUM-163)
+
+**Fait (branche `lum-163-demarrage-firefox`, depuis `main`)**
+- `lib/data/open_data_layer_web.dart` : l'application n'attend plus que 500 ms la réponse à la demande de stockage persistant. Firefox pose la question à la personne et ne répond qu'après elle : Lumière restait sur « Préparation des versets… ».
+
+**À savoir** : sans réponse, le réglage est « inconnu » et le bandeau « stockage non persistant » ne s'affiche pas. Au démarrage suivant, Firefox répond aussitôt si la personne a choisi entre-temps.
+
+---
+
+## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
+
+**Fait (branche `lum-146-connexion`, depuis `main`)**
+- `lib/sync/connexion_compte.dart` : se connecter à partir d'un jeton Google, changer de compte, se déconnecter, supprimer le compte. L'écran Compte y est branché.
+- Première connexion : tout le journal part, celui du compte arrive, et l'écran annonce le nombre de réponses ajoutées.
+- L'appareil retient à quel compte appartient sa progression, même après une déconnexion ou un redémarrage. Un autre compte est refusé : rien n'est envoyé ni reçu. On peut annuler, ou effacer l'appareil après deux confirmations.
+- « Oublier la progression » vide maintenant vraiment le journal, les séries et la place dans la Bible. Avant, l'application tente un dernier envoi et prévient s'il reste des réponses qui seraient perdues.
+- Compte supprimé : la progression reste sur l'appareil et pourra partir vers un nouveau compte.
+- Web : les requêtes joignent le cookie de rafraîchissement ; sans lui, la session aurait fini au bout de 15 minutes.
+- `lib/sync/synchroniseur.dart` : le passage de synchronisation, sorti du pilote. Un seul à la fois ; ce qui arrive après une déconnexion n'est pas écrit.
+
+**À savoir**
+- Le journal reste en ajout seul (D2) : `DataLayer.effacerProgression` vide tout l'appareil, et aucun événement ne peut être modifié ou retiré seul.
+- Un compte supprimé puis recréé avec la même adresse Google est un autre compte pour le serveur. Un second appareil, resté lié à l'ancien, sera donc refusé tant qu'il n'est pas effacé : exporter une sauvegarde avant.
+
+**Vérifié** : `test/sync/compte_parcours_test.dart` (parcours contre une API en mémoire et, dans la CI, contre la vraie API avec PostgreSQL), `test/ui/compte_branche_test.dart`, suite de l'application, analyse.
+
+**Reste** : la fenêtre de Google elle-même (`jetonGoogleProvider`), qui attend le projet Google Cloud (LUM-140), puis un essai sur Android et dans un navigateur ; le lien vers la politique de confidentialité, une fois celle-ci publiée. Le bouton dit d'ici là que la connexion n'est pas prête.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-152, partie, scores et gagnant
+
+**Fait (branche `cursor/lum-152-partie-4106`, depuis `main`)**
+- Migration `003_partie.sql` : questions de la salle, réponses, score, présence (`vu_le`, `absent`, `parti`), phase de la question.
+- Au passage `enCours`, le serveur tire 10 questions et les garde avec leur clé. Les joueurs reçoivent `QuestionPublique`, le temps imparti et les scores. `POST /v1/parties/{code}/reponse` corrige avec le validateur, compte 0 ou 1, ignore une seconde réponse, refuse un absent.
+- La question se clôt quand chaque présent a répondu, ou quand le temps est écoulé. Alors seulement partent la réponse attendue, les versets, juste ou raté, et le score. Après la dixième clôture, la salle passe `terminee` et le classement est envoyé.
+- Un silence de 60 s marque l'absence. Un retour avant 60 s reprend la question en cours. La correction n'écrit rien dans le journal du livre.
+- Écran : la question du jeu seul, « Réponse envoyée » sans la clé, le bandeau à la clôture, le rang et le score sur 10, « Retour aux livres ». Seul ou salle annulée : le texte le dit et propose de quitter.
+
+**À savoir** : le serveur lit `corpus.sqlite` ou l'archive `corpus.sqlite.gz`. Sans corpus, une salle ne peut pas démarrer. L'écran envoie un message toutes les 20 s pour rester présent.
+
+**Vérifié** : `apps/server/test/api/parties_jeu_test.dart` et `apps/mobile/test/ui/partie_test.dart`.
+
+**Reste** : le scénario téléphone + navigateur, dès que l'API est déployée et que `API_BASE` est renseigné. LUM-153, LUM-154 et LUM-155 suivent. Le ticket reste ouvert.
+
+---
+
+## 22 décembre 2026 — Djo145 (Dev B) : synchronisation plus fiable (LUM-145)
+
+**Fait (branche `lum-145-synchro-fiable`, partie de `main`)**
+- Jetons : la synchronisation et l'écran Compte partagent le même rafraîchissement. Deux demandes en même temps avec le même jeton faisaient révoquer la session par le serveur.
+- Session refusée (401) : l'application se dit « Non connecté », mais garde le compte, la file d'envoi et sa place dans la réception. Serveur en panne : la session reste ouverte et l'essai suivant attend son délai.
+- Un événement refusé pour son contenu (400 ou 413) ne bloque plus les autres. L'application retire ceux que le serveur nomme dans `idsRefuses` (#250) ; s'il n'en nomme aucun, elle coupe le lot en deux jusqu'à isoler le mauvais, avec 60 refus au plus par passage. L'événement reste à envoyer et repart à la prochaine ouverture.
+- Un événement reçu d'une version plus récente de l'application ne bloque plus la réception. Il est redemandé à chaque passage, donc enregistré une fois l'application à jour (`lib/sync/journal_a_envoyer.dart`).
+
+**À savoir** : le découpage reste utile pour un `event_id` qui n'est pas un UUID (sauvegarde importée) et pour un corps trop gros (413) : le serveur ne nomme alors personne.
+
+- Test de bout en bout : `apps/mobile/test/sync/sync_bout_en_bout_test.dart` fait converger deux appareils simulés contre la vraie API (`apps/server/test/serveur_essai.dart`) et PostgreSQL. La CI le lance avec les tests du serveur ; sans `API_ESSAI`, il est passé.
+
+**Vérifié** : `test/sync`, bout en bout, suite de l'application et analyse.
+
+**Reste** : essayer sur de vrais appareils, une fois la connexion Google configurée (LUM-140).
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-151, salon de partie
+
+**Fait (branche `cursor/lum-151-salon-4106`, depuis `main`)**
+- Migration `002_parties.sql` : prénom Google sur le compte, tables `salles`, `salle_joueurs` et `salle_creations`.
+- API : créer une salle (2, 3 ou 4 places), rejoindre, quitter, baisser les places, lire l'état, WebSocket `/v1/parties/{code}`. Le code a 6 caractères de l'alphabet sans 0, O, 1 ni I. Une salle non démarrée expire après 30 minutes. 10 créations par heure et par compte.
+- `data/capacite_parties.json` dit quels niveaux ont assez de versets pour 10 questions. Sinon la création répond `livre_insuffisant` et n'écrit rien.
+- Le nom montré est le prénom Google, ou « Joueur ». Le courriel n'est ni dans les réponses ni dans le journal : le code est remplacé par `*` dans le journal.
+- Écrans : « Jouer ensemble » depuis la liste des livres, création, attente, rejoindre. Sans compte, y compris par l'adresse directe, le texte demande de se connecter et le lien mène au compte. Un invité peut quitter tant que la salle attend. Une erreur de lecture n'affiche pas « partie annulée ».
+- Rejoindre, quitter et baisser les places verrouillent la salle. Deux arrivées simultanées ne prennent pas la même dernière place. Le jeton du WebSocket part dans le premier message, pas dans l'adresse. Un départ ferme le canal de ce joueur. Un 401 rafraîchit le jeton d'accès.
+
+**À savoir** : quand le dernier joueur attendu arrive, ou quand l'hôte baisse les places jusqu'aux présents, la salle passe `enCours`. Le déroulement de la partie est LUM-152.
+
+**Vérifié** : `apps/server/test/api/parties_salon_test.dart` et `apps/mobile/test/ui/salon_partie_test.dart`.
+
+**Reste** : LUM-152, la partie elle-même. Relancer `dart run tool/capacite_parties.dart` dans `apps/server` si le corpus change.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : lieu proposé à côté d’une filiation (#246)
+
+**Fait (branche `cursor/lum-246-lieu-filiation-4106`, depuis `main`)**
+- `preannoter` baisse à 0,5 la confiance d’un `LIEU:` quand « fils de », « fille de », « père de », « mère de », « femme de », « frère de » ou « engendra » est juste avant ou juste après la forme. La mention entre alors dans `a_verifier`.
+- Genèse 12:6, Sichem la ville, garde sa confiance. Genèse 41:52 dit « le nom d’Éphraïm » : aucune de ces formules n’y touche la forme, la confiance reste 1. Genèse 50:23, « les fils d’Éphraïm », est le cas que la règle attrape.
+
+**À savoir** : la règle ne change pas l’entité proposée. Elle ne relit pas les mentions déjà `valide` ou `corrige`. Les annotations de la Genèse sont sur `main` depuis LUM-038.
+
+**Vérifié** : `dart format`, `dart analyze`, et les tests de `packages/corpus_tools`. Sur les mentions actuelles de la Genèse : 0 mention sous 0,9 avant la règle, 2 après. Les deux sont Édom en 36:9 et 36:43, encore `LIEU:edom`. Sidon en 10:15 et Séir en 36:20 et 36:21 sont des personnes, donc la règle ne les baisse plus.
+
+**Reste** : relecture humaine des mentions signalées, livre par livre, quand les annotations existent.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-038, pré-annotation de la Genèse
+
+**Fait (branche `cursor/lum-038-genese-4106`, depuis `main`)**
+- `data/annotations/Gen/` : entités et mentions proposées. Le livre reste `en_cours` : aucune mention n’est relue.
+- Règles dans `data/regles/regles_preannotation.yaml` : Abram et Abraham, Saraï et Sara, Jacob et Israël, les Lémec, les Hénoc, les deux Nachor.
+- La Segond écrit **Lémec**, pas Lamech. Le texte nomme aussi deux autres Hénoc (Genèse 25:4 et 46:9).
+- Après la relecture de Djo145 : les homonymes qu’une seule entité écrasait sont séparés. Éphraïm est le fils de Joseph. Sichem, Canaan, Mamré, Madian, Moab, Havila, Dan, Cusch et Béla distinguent la personne et le lieu. Ada, Basmath, Hadad, Jobab, Séba, Uts, Zérach, Aram, Dedan, Ana et Hetsron ont une entité par personne.
+- L’apostrophe des identifiants est un tiret : `ada-femme-d-esau`, `nachor-frere-d-abram`, et les six autres du même type.
+- Après la règle « fils de » / « engendra » : Sidon en 10:15 est le fils de Canaan, `PERS:sidon` ; la ville reste `LIEU:sidon` en 10:19 et 49:13. Séir en 36:20 et 36:21 est le Horien, `PERS:seir` ; la montagne reste `LIEU:seir`. Édom en 36:9 et 36:43 (« père d’Édom », « chefs d’Édom ») reste `LIEU:edom` tant que le choix personne, peuple ou lieu n’est pas tranché.
+
+**À savoir** : les mentions `propose` n’entrent pas dans le corpus. `palier_b` de la Genèse reste à 0 tant qu’aucune mention n’est validée. Genèse 19:18, « Seigneur » dit par Lot aux visiteurs, est proposé comme Dieu : à corriger à la relecture. En 14:13, une seule mention de Mamré : « chênes de Mamré, l’Amoréen », proposée comme la personne.
+
+**Vérifié** : `corpus_tools preannoter Gen` (2987 mentions, aucune forme sans entité, toutes à 0,9 ou plus) ; `annotations check` ; `preannotation_genese_test.dart`.
+
+**Reste** : relecture des mentions, puis locuteurs, événements, péricopes et versets sensibles, comme pour Marc.
+
+---
+
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-107, rapports de plantage
+
+**Fait (branche `lum-107-rapports-plantage`, partie de `main`)**
+- `lib/crash/` : les erreurs non rattrapées partent à Sentry, Android et Web. Le rapport est **recopié champ par champ** (`filtre_rapports.dart`) : type de l'erreur, trace, version, système, navigateur. Jamais le message de l'erreur, qui peut citer une réponse.
+- Interrupteur « Envoyer les rapports de plantage » dans les paramètres, activé par défaut, relu à chaque envoi. Dix rapports au plus par ouverture.
+- « Provoquer une erreur », dans les outils de test.
+- **Sans `SENTRY_DSN` à la compilation, rien ne démarre** et l'interrupteur n'apparaît pas : c'est le cas aujourd'hui.
+
+- Web : une erreur immédiate, sur un bouton touché **avec un lecteur d'écran**, n'affichait ni la page d'erreur ni rien d'autre. Corrigé dans `installerGestionErreurs`.
+
+**À relire, Elie224** : le paquet est `sentry` et non `sentry_flutter` comme dans le ticket ; les raisons et ce qu'on perd sont dans `docs/decisions/Q01-rapports-de-plantage.md`.
+
+**À savoir** : la permission `INTERNET` manquait à la version Android publiée ; le compte et la synchronisation n'y auraient pas marché non plus.
+
+**Reste, avec un compte Sentry** (`docs/runbooks/rapports_plantage.md`) : le secret `SENTRY_DSN`, la règle d'alerte, l'envoi des *source maps* et des symboles, et les trois rapports à vérifier sur Android et sur le Web. LUM-105 passera les deux `--dart-define` dans `release.yml` ; LUM-114 déclare Sentry dans la politique complète.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-084, banque d'encouragements
+
+**Fait (branche `cursor/lum-084-encouragements-4106`, depuis `main`)**
+- `data/encouragements/banque.yaml` : 15 messages pour une question juste, 15 pour une question fausse, 16 pour une série validée, 15 pour une série non validée ; 5 par palier de couverture (10, 25, 50, 75, 100) ; 5 pour le niveau ouvert, le niveau terminé, la révision terminée et le retour après une absence. Tous restent des brouillons inactifs.
+- Après la relecture de Djo145 : « ci-dessus » sous la correction, formes du livre avec leur article, palier écrit sans `{pourcentage}`, sans-faute séparé du presque sans faute, révision annoncée pour le lendemain.
+- `corpus_tools encouragements check --stats` affiche les volumes par événement.
+
+**À savoir** : une réponse est juste ou fausse (D24). Il n'y a pas de déclencheur pour une question partielle : ces réponses suivent `question_incorrect`. Aucun message n'est relu, donc l'application n'en affiche toujours aucun (PR-3).
+
+**Vérifié** : `corpus_tools encouragements check --stats` ; longueurs du guide éditorial, variables remplacées par leur valeur la plus longue.
+
+**Reste** : LUM-085, relecture par quelqu'un d'autre que l'auteur, puis activation.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-031c, taux d’acceptation sur Marc
+
+**Fait (branche `cursor/lum-031c-mesure-marc-4106`, depuis `main`)**
+- Le pré-annotateur, relancé sur Marc, propose 577 mentions. Comparées à `data/annotations/Mark/mentions.yaml` : 572 ont la même entité, 5 diffèrent. Taux d’acceptation sans correction : 572/577, soit 99 %.
+- Les 5 écarts sont les `Seigneur` déjà corrigés : le pré-annotateur propose `PERS:jesus`, la relecture a retenu `PERS:dieu` (Marc 1:3, 5:19, 11:9, 12:11, 13:20).
+- Le chiffre est dans `docs/annotation/mesures.md` et verrouillé par `preannotation_test.dart`.
+
+**À savoir** : la mesure suit la première relecture d’Elie224. `livre.yaml` a encore `relecture_mentions.seconde: null`. Si la seconde relecture change une entité, le test et le tableau sont à mettre à jour. Les temps passés par type d’annotation n’ont pas été chronométrés : LUM-037 reste incomplet sur ce point.
+
+**Vérifié** : les 273 tests de `packages/corpus_tools`, dont la comparaison des 577 mentions.
+
+**Reste** : seconde relecture des mentions de Marc (Djo145).
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : corpus de test du validateur (LUM-064)
+
+**Fait (branche `cursor/lum-064-validateur-4106`, depuis `main`)**
+- `packages/domain/test/fixtures/validateur_cas.yaml` : 301 cas (réponse attendue, saisie, sévérité, statut, catégorie). Les huit catégories du ticket y sont.
+- `packages/domain/test/validateur/corpus_cas_test.dart` : rapport par catégorie. 0 acceptation à tort en homonyme et en négation. 0 refus à tort sur 136 réponses justes.
+- Le corpus a montré un trou : le validateur acceptait « Saul » pour « Saül », parce que les deux mots ont la même forme sans accents. Une correspondance exacte sur un nom propre passe maintenant par le lexique. « Jerusalem » reste accepté pour « Jérusalem ».
+
+**À savoir** : aucune saisie réelle de J1 n’a été conservée. Le journal n’exporte pas les réponses tapées. Les cas viennent des règles de la table 4.4 et des exemples de LUM-062 et LUM-063. `packages/domain/tool/gen_validateur_cas.dart` régénère le fichier ; les statuts attendus y sont écrits d’après la table, pas d’après le validateur.
+
+**Vérifié** : `flutter analyze` ; `dart test -x compatibilite` dans `packages/domain` (429 réussis) ; `dart test -t compatibilite` sur la VM.
+
+**Reste** : recueillir de vraies saisies de J1 et les ajouter au corpus.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-029, échantillons du palier A
+
+**Fait (branche `cursor/lum-029-echantillon-4106`, depuis `main`)**
+- `corpus_tools sample` sans `--livre` tire 50 versets (ou tous, si le livre en a moins) pour chacun des 66 livres et écrit `docs/relectures/<Livre>.csv`. Un CSV déjà présent est sauté.
+- `corpus_tools sample-report` calcule, par livre, les lignes relues et le taux d'erreur. Au-dessus de 5 % sur un livre entièrement relu, la commande échoue.
+- Les 66 CSV sont versionnés, graine 2026, la même que `Mark.csv` déjà présent. Les colonnes `ok ?` et `commentaire` sont vides.
+
+**À savoir** : le taux se calcule sur les lignes relues. Un livre incomplet n'est pas déclaré au-dessus du seuil.
+
+**Vérifié** : `packages/corpus_tools/test/sample_test.dart`, puis le tirage des 66 livres et `sample-report`.
+
+**Reste** : la relecture humaine. Remplir `ok ?` (`oui` ou `non`) et, si `non`, le commentaire. Si un livre dépasse 5 %, corriger la règle LUM-023 ou LUM-024, reconstruire, puis tirer un nouvel échantillon avec une autre graine.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-110, échantillon de questions
+
+**Fait (branche `cursor/lum-110-questions-4106`, depuis `main`)**
+- `corpus_tools questions-sample` écrit `docs/relectures/questions/<Livre>.csv` : 30 questions par patron pour Marc (palier B), 10 questions pour chacun des 65 autres livres. Graine 1. 860 questions.
+- `corpus_tools questions-report` calcule les taux par livre et par patron. Les colonnes `classement` et `commentaire` sont vides.
+
+**À savoir** : sur Marc, le générateur de séries ne produit pas 30 questions ORDRE distinctes. Le complément tire alors ORDRE sur les événements de tout le livre, avec les mêmes règles de patron.
+
+**Vérifié** : `packages/corpus_tools/test/questions_relecture_test.dart`, puis le tirage des 66 livres.
+
+**Reste** : la relecture humaine. Classer chaque question `ok`, `mineure` ou `bloquante`. Une erreur bloquante se corrige à sa cause. Le ticket demande moins de 2 % d'erreurs bloquantes après correction.
+
+---
+
+## 22 décembre 2026 — Elie224 (Dev A) : LUM-144, identifiants refusés dans le 400
+
+**Fait (branche `cursor/lum-144-400-ids-4106`, depuis `main`)**
+- `POST /v1/evenements` : un lot qui contient un événement invalide reste refusé en entier, et rien n’est enregistré. La réponse `400` ajoute `idsRefuses`, les `event_id` UUID présents sur les événements refusés, dans l’ordre du lot.
+- Un élément qui n’est pas un objet, ou un `event_id` absent ou invalide, est refusé sans identifiant. Le `413` d’un lot de plus de 500 événements ne change pas.
+
+**À savoir** : le client sur `main` traite encore tout `400` comme un échec d’envoi. Lire `idsRefuses` est le travail de LUM-145.
+
+**Vérifié** : `apps/server/test/api/evenements_test.dart`.
+
+**Reste** : brancher le client sur `idsRefuses`, pour qu’il retire ces événements et renvoie le reste sans découper le lot.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-113, robustesse
 
 **Fait (branche `lum-113-robustesse`, depuis `main` après #232 et #235)**
@@ -44,6 +418,39 @@
 
 ---
 
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-112, poids et démarrage
+
+**Fait (branche `lum-112-poids-et-demarrage`, partie de `lum-104-clavier-et-site`)**
+- Site : une page d'attente s'affiche tout de suite, puis l'introduction pendant que le corpus se télécharge. Sur une 4G simulée, l'introduction arrive en 8 s au lieu de 25, et la première question en 29 s au lieu de 47.
+- Site : la somme de contrôle du corpus est calculée par le navigateur ; la page ne se fige plus 6 s.
+- **Paquet `domain`, à relire par Elie** : `SqlCorpusRepository.levelAnnotations` lit les versets du livre d'abord (`CROSS JOIN`). SQLite parcourait toute la Bible à chaque niveau. Mêmes réponses sur les 398 niveaux du corpus 0.2.0, treize fois plus vite. Un test vérifie le plan de la requête.
+- Mesures et objectif Web dans `docs/qualite/performances.md`.
+
+**À décider à deux** : l'application installée pèse environ 55 Mo sur Android, le ticket en demande moins de 50.
+
+**Reste** : démarrage et mémoire sur le POCO X5 5G (commandes dans `performances.md`).
+
+---
+
+## 22 décembre 2026 — Djo145 (Dev B) : LUM-104, clavier, onglet et icône du site
+
+**Fait (branche `lum-104-clavier-et-site`, partie de `lum-101-accessibilite`)**
+- Au clavier : 1 à 5 (ou A à E, les lettres affichées) choisit une réponse, 1 et 2 répondent Vrai et Faux, Entrée valide puis continue, Échap propose d'abandonner la série ou revient au livre (`lib/ui/widgets/raccourcis_clavier.dart`). Les chiffres se lisent à la place de la touche : ils marchent sans Majuscule sur un clavier français.
+- Remise en ordre : Entrée ne valide qu'un ordre déjà modifié, pour qu'un appui de trop après « Question suivante » ne compte pas une réponse.
+- Corrigé : deux appuis rapides sur « Question suivante » sautaient une question, et deux sur « Valider » pouvaient inscrire deux réponses.
+- Corrigé : Entrée ne continuait qu'après la première question. Flutter reprenait le bouton « Valider » pour « Question suivante », et il ne prenait le focus qu'une fois.
+- Après relecture : si une réponse ne s'enregistre pas, la question peut être validée de nouveau, et la réponse ne s'inscrit jamais deux fois (`SessionSerie.valider`).
+- Site : titre « Lumière », page en français, description, couleurs de fond du thème pendant le chargement, icônes (un livre ouvert) à la place de celles de Flutter. `test/web/page_test.dart` les vérifie.
+- La largeur de 720 px et les colonnes du catalogue étaient déjà faites (`test/ui/responsive_test.dart`).
+
+**À savoir** : Vrai et Faux répondent tout de suite au clavier, comme au toucher ; un mauvais chiffre ne se rattrape donc pas, alors qu'un choix se change avant « Valider ». L'icône est une proposition ; l'identité de l'application, avec l'icône Android, se décide à deux dans LUM-106.
+
+**Vérifié** : suite de l'application (523 tests), analyse et formatage ; Chrome en 1440 x 900, deux séries jouées au clavier jusqu'au bilan ; scénario J1 sur l'émulateur Android. Ces essais réunissaient aussi le corpus 0.2.0 (#235). J1 a échoué une fois, au tout premier essai après le démarrage de l'émulateur, puis réussi six fois de suite. Le journal de cet échec n'a pas été gardé : cause inconnue, à surveiller.
+
+**Reste** : Safari sur un vrai iPhone (clavier, zoom au focus).
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : LUM-101, accessibilité
 
 **Fait (branche `lum-101-accessibilite`, partie de `lum-102-introduction-a-propos`)**
@@ -53,7 +460,6 @@
 - Après « Valider », le curseur de TalkBack va au verdict ; à la question suivante, à la position dans la série. Avant, il repartait en haut de l'écran.
 - À 200 % : les étiquettes du catalogue passent sous le nom du livre, les titres passent sur deux lignes (`barreTitre` ; ils ne se resserrent que si cela ne suffit pas), « Abandonner » devient une croix.
 - « 1 versets vus » corrigé en « 1 verset vu ».
-
 - Après relecture : le verdict et la position ne sont plus une zone annoncée (`liveRegion`) que sur le Web. Sur Android, le curseur y est placé, et ils auraient pu être dits deux fois.
 
 **Vérifié** : suite de l'application et analyse ; J1 sur l'émulateur ; système Android à 200 % ; avec TalkBack et ses gestes, sur l'émulateur : parcours d'une question, choix, validation, verdict, question suivante. Le journal de TalkBack montre que « Juste ! » et « Question 2 sur 10 » sont dits une seule fois.

@@ -71,6 +71,15 @@ class OutilsDeTest extends ConsumerWidget {
               ),
           ],
         ),
+        const SizedBox(height: 16),
+        // Pour vérifier que le rapport arrive (LUM-107).
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: OutlinedButton(
+            onPressed: () => throw StateError('Erreur provoquée pour essai'),
+            child: Text(l10n.outilsTestProvoquerErreur),
+          ),
+        ),
       ],
     );
   }

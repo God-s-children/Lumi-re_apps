@@ -152,14 +152,14 @@ void main() {
   /// Remonte avec le bouton retour de la barre du haut, jusqu'à l'accueil.
   Future<void> revenirAccueil(WidgetTester tester) async {
     for (var i = 0; i < 4; i++) {
-      if (find.text('Choisir un livre').evaluate().isNotEmpty) return;
+      if (find.text('Faire un quiz').evaluate().isNotEmpty) return;
       await toucher(tester, find.byTooltip('Retour'));
     }
-    await attendre(tester, find.text('Choisir un livre'));
+    await attendre(tester, find.text('Faire un quiz'));
   }
 
   Future<void> ouvrirMarc(WidgetTester tester) async {
-    await toucher(tester, find.text('Choisir un livre'));
+    await toucher(tester, find.text('Faire un quiz'));
     // Le catalogue (LUM-095) liste les 66 livres : Marc est plus bas, dans
     // les Évangiles, et la liste ne construit que ce qui est à l'écran.
     await attendre(tester, find.text('Pentateuque'));

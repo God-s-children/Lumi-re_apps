@@ -1,5 +1,6 @@
 // LUM-090 : gestion d'erreurs globale et bouton « Signaler ».
 import 'dart:async';
+import 'dart:ui' show SemanticsAction, SemanticsActionEvent;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -30,7 +31,7 @@ void main() {
     await tester.tap(find.text("Revenir à l'accueil"));
     await tester.pumpAndSettle();
     expect(conteneur.read(erreurGlobaleProvider), isNull);
-    expect(find.text('Choisir un livre'), findsOneWidget);
+    expect(find.text('Faire un quiz'), findsOneWidget);
   });
 
   test('installerGestionErreurs relaie les erreurs de Flutter', () async {
@@ -82,6 +83,38 @@ void main() {
       installerGestionErreurs(conteneur);
       // Comme un bouton dont l'action échoue : personne ne l'attend.
       unawaited(Future<void>.delayed(Duration.zero, () => throw erreur));
+    });
+    await Future<void>.delayed(const Duration(milliseconds: 20));
+    expect(conteneur.read(erreurGlobaleProvider), same(erreur));
+  });
+
+  test('sur le Web, l\'erreur d\'un bouton touché au lecteur d\'écran affiche '
+      'l\'écran d\'erreur (LUM-107)', () async {
+    final repartiteur = PlatformDispatcher.instance;
+    final avant = FlutterError.onError;
+    final relaisAvant = repartiteur.onError;
+    final actionAvant = repartiteur.onSemanticsActionEvent;
+    addTearDown(() {
+      FlutterError.onError = avant;
+      repartiteur
+        ..onError = relaisAvant
+        ..onSemanticsActionEvent = actionAvant;
+    });
+    final conteneur = ProviderContainer();
+    addTearDown(conteneur.dispose);
+    final erreur = StateError('bouton');
+    repartiteur.onSemanticsActionEvent = (_) => throw erreur;
+
+    lancerAvecGarde(web: true, () async {
+      installerGestionErreurs(conteneur, web: true);
+      // Comme le moteur Web : appelé directement, déjà dans notre zone.
+      repartiteur.onSemanticsActionEvent!(
+        const SemanticsActionEvent(
+          type: SemanticsAction.tap,
+          viewId: 0,
+          nodeId: 0,
+        ),
+      );
     });
     await Future<void>.delayed(const Duration(milliseconds: 20));
     expect(conteneur.read(erreurGlobaleProvider), same(erreur));

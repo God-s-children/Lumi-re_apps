@@ -18,6 +18,13 @@ class JournalVivant implements EventStore {
 
   Future<LiveJournal> _ouvrir() => _vivant ??= LiveJournal.open(_magasin);
 
+  /// À appeler quand le journal a été vidé : l'état sera relu au prochain
+  /// besoin.
+  void repartir() {
+    _vivant = null;
+    _magasin.montres = [];
+  }
+
   /// L'état de l'utilisateur, à jour de tous les événements ajoutés.
   Future<UserState> etat() async => (await _ouvrir()).state;
 

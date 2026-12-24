@@ -3,16 +3,15 @@
   "nomApplication": "Lumière",
   "@nomApplication": { "description": "Nom de l'application (Q4)." },
   "accueilTitre": "Accueil",
-  "accueilBienvenue": "Bienvenue dans Lumière",
-  "accueilCommencer": "Choisir un livre",
+  "accueilCommencer": "Faire un quiz",
   "accueilLireBible": "Lire la Bible",
   "@accueilLireBible": { "description": "Bouton de l'accueil qui ouvre la lecture de la Bible (route /bible)." },
-  "accueilVerset": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+  "accueilVerset": "Ta parole est une lampe à mes pieds,\nEt une lumière sur mon sentier.",
   "@accueilVerset": {
     "description": "Psaume 119:105, tel quel dans la Segond 1910 du corpus (vérifié dans corpus.sqlite)."
   },
   "accueilVersetReference": "Psaumes 119:105",
-  "livresTitre": "Livres",
+  "livresTitre": "Choisir un livre",
   "catalogueChargement": "Lecture des livres…",
   "cataloguePourcentage": "{pourcentage} %",
   "@cataloguePourcentage": {
@@ -128,6 +127,8 @@
   "parametresAide": "Aide et informations",
   "parametresSignaler": "Signaler un problème",
   "parametresSignalerDetail": "Ouvre un courriel, que vous relisez avant de l'envoyer",
+  "parametresRapports": "Envoyer les rapports de plantage",
+  "parametresRapportsDetail": "Aide à corriger les pannes. Ni vos réponses, ni votre compte n'y figurent",
   "parametresAProposDetail": "Sources du texte, licences, confidentialité",
   "reinitTitre": "Recommencer un livre",
   "reinitDetail": "Efface votre progression dans ce livre",
@@ -290,6 +291,7 @@
   "outilsTestLigneForcee": "Ligne de grille imposée : {ligne}.",
   "@outilsTestLigneForcee": {"placeholders": {"ligne": {"type": "int"}}},
   "outilsTestLigneAucune": "Celle du niveau",
+  "outilsTestProvoquerErreur": "Provoquer une erreur",
   "calculEnCours": "Calcul en cours",
   "@calculEnCours": {"description": "Annoncé aux lecteurs d'écran pendant la construction d'une série ou d'un bilan."},
   "serieChargement": "Préparation de la série…",
@@ -414,8 +416,24 @@
   "@bibleVerset": {
     "placeholders": { "n": { "type": "int", "example": "1" } }
   },
+  "videoVoir": "Voir la vidéo",
+  "videoBible": "La Bible en vidéo",
+  "videoAncienTestament": "L'Ancien Testament en vidéo",
+  "videoNouveauTestament": "Le Nouveau Testament en vidéo",
+  "videoFermer": "Fermer",
+  "videoRegarder": "Regarder",
+  "videoChapitres": "Chapitres {premier} à {dernier}",
+  "@videoChapitres": {
+    "placeholders": {
+      "premier": { "type": "int", "example": "1" },
+      "dernier": { "type": "int", "example": "11" }
+    }
+  },
+  "videoAuteur": "Résumé animé créé par BibleProject, qui en est propriétaire. Il explique avec ses propres mots et ne remplace pas le texte de la Bible.",
+  "videoYoutube": "La vidéo vient de YouTube et demande une connexion internet. YouTube reçoit votre adresse IP seulement si vous la lancez.",
+  "videoEchec": "La vidéo ne s'est pas ouverte. Vérifiez votre connexion, puis réessayez.",
   "aProposConfidentialite": "Politique de confidentialité",
-  "aProposConfidentialiteTexte": "Lumière s'utilise sans compte : la progression reste sur l'appareil. Si vous choisissez une connexion Google, le serveur enregistre l'adresse électronique, l'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l'Union européenne. Conservation jusqu'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l'écran Compte. Les rapports de plantage, s'ils sont activés, ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.",
+  "aProposConfidentialiteTexte": "Lumière s'utilise sans compte : la progression reste sur l'appareil. Si vous choisissez une connexion Google, le serveur enregistre l'adresse électronique, l'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l'Union européenne. Conservation jusqu'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Les messages écrits pendant une partie passent par le serveur et n'y sont pas gardés. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l'écran Compte. Les rapports de plantage, s'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.",
   "compteAnnuler": "Annuler",
   "compteAutre": "Cet appareil a déjà été synchronisé avec un autre compte. La fusion est refusée.",
   "compteConnexion": "Se connecter avec Google",
@@ -423,10 +441,21 @@
   "compteDeconnexion": "Se déconnecter",
   "compteEchecExport": "L'export n'a pas pu être fait. Vérifiez votre connexion, puis réessayez.",
   "compteEchecSuppression": "Le compte n'a pas été supprimé. Vérifiez votre connexion, puis réessayez.",
+  "compteEchecConnexion": "La connexion n'a pas abouti. Vérifiez votre réseau, puis réessayez.",
+  "compteEchecEffacement": "La progression de cet appareil n'a pas pu être effacée.",
+  "compteEffacerConfirmation": "Toute la progression de cet appareil sera effacée, sans retour possible.",
+  "compteNonEnvoyees": "{n, plural, =1{1 réponse de cet appareil n'est pas encore sur votre compte. Elle sera perdue.} other{{n} réponses de cet appareil ne sont pas encore sur votre compte. Elles seront perdues.}}",
+  "@compteNonEnvoyees": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "compteEffacer": "Effacer les données de cet appareil puis se connecter",
   "compteExplication": "Votre progression sera sauvegardée et retrouvée sur vos autres appareils. L'application reste utilisable sans compte.",
   "compteExporter": "Exporter mes données",
-  "compteFusion": "{n} réponses de cet appareil ont été ajoutées à votre compte.",
+  "compteFusion": "{n, plural, =1{1 réponse de cet appareil a été ajoutée} other{{n} réponses de cet appareil ont été ajoutées}} à votre compte.",
   "@compteFusion": {
     "placeholders": {
       "n": {
@@ -443,6 +472,38 @@
   "compteSupprimer1": "Supprimer le compte sur le serveur ? La progression de cet appareil est conservée.",
   "compteSupprimer2": "Confirmez une seconde fois la suppression du compte.",
   "compteTitre": "Compte",
+  "camaradesTitre": "Camarades",
+  "camaradesAucun": "Personne pour l'instant. À la fin d'une partie, vous pouvez proposer à un joueur de devenir camarades.",
+  "camaradesChargement": "Chargement des camarades…",
+  "camaradesErreur": "Cela n'a pas marché. Vérifiez votre connexion, puis réessayez.",
+  "camaradesReessayer": "Réessayer",
+  "camaradesImpossible": "Ce n'est pas possible avec ce joueur.",
+  "camaradesRecue": "{nom} propose de devenir camarades",
+  "@camaradesRecue": { "placeholders": { "nom": { "type": "String" } } },
+  "camaradesAccepter": "Accepter",
+  "camaradesRefuser": "Refuser",
+  "camaradesRetirer": "Retirer",
+  "camaradesRetirerQuestion": "Retirer {nom} de vos camarades ?",
+  "@camaradesRetirerQuestion": { "placeholders": { "nom": { "type": "String" } } },
+  "camaradesBloquer": "Bloquer",
+  "camaradesBloquerQuestion": "Bloquer {nom} ? Vous ne pourrez plus être camarades ni jouer dans la même partie.",
+  "@camaradesBloquerQuestion": { "placeholders": { "nom": { "type": "String" } } },
+  "camaradesDebloquer": "Débloquer",
+  "camaradesBloque": "Compte bloqué",
+  "camaradesEnvoyee": "Demande envoyée",
+  "camaradesDeja": "Camarades",
+  "camaradesProposer": "Devenir camarades",
+  "camaradesBilan": "Rejouer ensemble plus tard",
+  "inviterTitre": "Inviter un camarade",
+  "inviterAide": "L'invitation apparaît chez votre camarade, dans « Jouer ensemble ».",
+  "inviterBouton": "Inviter",
+  "inviterFait": "Invitation envoyée",
+  "invitationRecue": "{nom} vous invite à jouer",
+  "@invitationRecue": { "placeholders": { "nom": { "type": "String" } } },
+  "invitationPartie": "{livre}, niveau {niveau}",
+  "@invitationPartie": {
+    "placeholders": { "livre": { "type": "String" }, "niveau": { "type": "int" } }
+  },
   "sauvegardeTitre": "Sauvegarde",
   "sauvegardeExporter": "Exporter ma progression",
   "sauvegardeExporterDetail": "Garder toutes vos réponses dans un fichier",
@@ -457,5 +518,91 @@
   "sauvegardeEchecExport": "La sauvegarde n'a pas pu être créée. Réessayez.",
   "sauvegardeEchecImport": "Le fichier n'a pas pu être importé. Réessayez.",
   "supprimerCompteTexte": "Ouvrez Lumière, puis Paramètres, Compte, et Supprimer mon compte. Si vous n'avez plus l'application, écrivez à l'adresse de contact du domaine dès qu'il est en place. Aucun domaine n'est acheté pour l'instant.",
-  "supprimerCompteTitre": "Supprimer un compte"
+  "supprimerCompteTitre": "Supprimer un compte",
+  "jouerEnsemble": "Jouer ensemble",
+  "jouerIntro": "Répondez ensemble aux mêmes questions, de 2 à 4 joueurs : avec vos proches grâce à un code, ou dans une partie ouverte à tous.",
+  "jouerSansCompte": "Connectez-vous pour jouer avec d'autres personnes",
+  "jouerVersCompte": "Aller au compte",
+  "jouerCreer": "Créer une partie",
+  "jouerRejoindre": "Rejoindre",
+  "jouerEntrerCode": "Entrer un code",
+  "jouerOuvertes": "Parties ouvertes à tous",
+  "jouerOuvertesAttente": "Recherche des parties…",
+  "jouerOuvertesAucune": "Aucune partie ouverte en ce moment. Créez la vôtre et ouvrez-la à tous.",
+  "jouerOuvertesErreur": "La liste n'a pas pu être chargée. Vérifiez votre connexion, puis actualisez.",
+  "jouerOuvertesPrenom": "Les autres joueurs de la partie verront votre prénom.",
+  "jouerActualiser": "Actualiser",
+  "jouerPartieOuverte": "{livre}, niveau {niveau}",
+  "@jouerPartieOuverte": {
+    "placeholders": { "livre": { "type": "String" }, "niveau": { "type": "int" } }
+  },
+  "jouerPlacesPrises": "{joueurs, plural, =1{1 joueur sur {places}} other{{joueurs} joueurs sur {places}}}",
+  "@jouerPlacesPrises": {
+    "placeholders": { "joueurs": { "type": "int" }, "places": { "type": "int" } }
+  },
+  "jouerLibre": "Ouverte à tous",
+  "jouerLibreOui": "Tout joueur connecté peut entrer sans code et verra votre prénom.",
+  "jouerLibreNon": "Seules les personnes qui ont le code peuvent entrer.",
+  "jouerLivre": "Livre",
+  "jouerNiveau": "Niveau",
+  "jouerPlaces": "Nombre de joueurs",
+  "jouerCreerBouton": "Créer la partie",
+  "jouerCode": "Code",
+  "jouerCopier": "Copier le code",
+  "jouerAttenteCode": "Donnez ce code à vos proches pour qu'ils entrent.",
+  "jouerAttenteLibre": "Partie ouverte à tous : elle est dans la liste. Vos proches peuvent aussi entrer avec ce code.",
+  "jouerPresents": "Présents",
+  "jouerAttendus": "{n, plural, =0{La salle est complète.} =1{Encore 1 joueur.} other{Encore {n} joueurs.}}",
+  "@jouerAttendus": {
+    "placeholders": { "n": { "type": "int", "example": "2" } }
+  },
+  "jouerAnnuler": "Annuler",
+  "jouerQuitter": "Quitter",
+  "jouerCommencer": "Commencer à ce nombre",
+  "jouerAnnulee": "La partie a été annulée",
+  "jouerCodeChamp": "Code de la partie",
+  "jouerCodeInconnu": "Code inconnu",
+  "jouerSallePleine": "La salle est pleine",
+  "jouerSalleExpiree": "Ce code a expiré",
+  "jouerSalleAnnulee": "La partie a été annulée",
+  "jouerLivreInsuffisant": "Ce livre n'a pas assez de versets pour ce niveau",
+  "jouerErreur": "La partie n'a pas pu s'ouvrir. Réessayez.",
+  "jouerListeFigee": "La liste des présents ne se met plus à jour.",
+  "partieReponseEnvoyee": "Réponse envoyée",
+  "partieScore": "{nom} : {score}",
+  "@partieScore": {
+    "placeholders": {
+      "nom": { "type": "String" },
+      "score": { "type": "int" }
+    }
+  },
+  "partieJuste": "juste",
+  "partieRate": "raté",
+  "partieRang": "{rang}. {nom} — {score} / 10",
+  "@partieRang": {
+    "placeholders": {
+      "rang": { "type": "int" },
+      "nom": { "type": "String" },
+      "score": { "type": "int" }
+    }
+  },
+  "partieRetourLivres": "Retour aux livres",
+  "partieTropTard": "Trop tard : le temps de cette question est écoulé.",
+  "partieAbsent": "Vous avez été absent plus d'une minute. Les autres joueurs finissent la partie.",
+  "partieNonEnvoyee": "Votre réponse n'est pas partie. Réessayez.",
+  "partieSeul": "Vous êtes seul. La partie s'arrête.",
+  "partieQuitter": "Quitter",
+  "discussionChamp": "Écrire un message",
+  "discussionEnvoyer": "Envoyer",
+  "discussionFermee": "La discussion reprend après la correction.",
+  "discussionVous": "Vous",
+  "discussionAuteur": "{nom} : ",
+  "@discussionAuteur": {
+    "placeholders": {
+      "nom": {"type": "String"}
+    }
+  },
+  "discussionDebit": "Trop de messages. Attendez un peu avant d'écrire encore.",
+  "discussionTropLong": "Un message fait au plus 200 caractères.",
+  "discussionNonEnvoye": "Le message n'est pas parti. Réessayez."
 }

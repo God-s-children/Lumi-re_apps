@@ -21,6 +21,7 @@ class DataLayer {
     required this.series,
     required this.storage,
     required Future<void> Function() close,
+    this._eraseProgress,
     this.persistentStorage,
     this.showStorageWarning = false,
     void Function()? markStorageWarningSeen,
@@ -51,10 +52,22 @@ class DataLayer {
   final bool showStorageWarning;
 
   final Future<void> Function() _closeDatabases;
+  final Future<void> Function()? _eraseProgress;
   final void Function()? _onStorageWarningSeen;
 
   /// Note que le bandeau a été vu : il ne s'affichera plus.
   void markStorageWarningSeen() => _onStorageWarningSeen?.call();
+
+  /// Efface **tout** le journal et toutes les séries de cet appareil
+  /// (LUM-146). Le journal reste en ajout seul (D2) : aucun événement n'est
+  /// jamais modifié ni retiré seul. Seul l'écran Compte appelle ceci, quand la
+  /// personne demande d'oublier la progression.
+  Future<void> effacerProgression() async {
+    final effacer = _eraseProgress;
+    if (effacer == null) throw UnsupportedError('effacement non fourni');
+    await effacer();
+    events.repartir();
+  }
 
   /// Ferme les bases.
   Future<void> close() => _closeDatabases();

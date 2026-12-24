@@ -16,6 +16,8 @@ class EcranCompte extends StatelessWidget {
     this.onConnexion,
     this.onDeconnexion,
     this.onEffacerPuisConnecter,
+    this.onAbandonner,
+    this.occupe = false,
     this.onExporter,
     this.onSupprimer,
     this.suite,
@@ -29,6 +31,12 @@ class EcranCompte extends StatelessWidget {
   final VoidCallback? onConnexion;
   final void Function(bool garder)? onDeconnexion;
   final VoidCallback? onEffacerPuisConnecter;
+
+  /// Renoncer à l'autre compte, sans rien effacer.
+  final VoidCallback? onAbandonner;
+
+  /// Une action est en cours : les boutons attendent.
+  final bool occupe;
   final VoidCallback? onExporter;
   final VoidCallback? onSupprimer;
 
@@ -50,15 +58,17 @@ class EcranCompte extends StatelessWidget {
           const SizedBox(height: 16),
           if (!connecte && !autreCompte) ...[
             FilledButton(
-              onPressed: () {
-                if (!connexionConfiguree) {
-                  ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text(l10n.compteNonConfigure)),
-                  );
-                  return;
-                }
-                onConnexion?.call();
-              },
+              onPressed: occupe
+                  ? null
+                  : () {
+                      if (!connexionConfiguree) {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(content: Text(l10n.compteNonConfigure)),
+                        );
+                        return;
+                      }
+                      onConnexion?.call();
+                    },
               style: const ButtonStyle(
                 minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
               ),
@@ -74,11 +84,16 @@ class EcranCompte extends StatelessWidget {
             Text(l10n.compteAutre),
             const SizedBox(height: 12),
             FilledButton(
-              onPressed: () => _confirmerEffacement(context),
+              onPressed: occupe ? null : () => _confirmerEffacement(context),
               style: const ButtonStyle(
                 minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
               ),
               child: Text(l10n.compteEffacer),
+            ),
+            const SizedBox(height: 8),
+            TextButton(
+              onPressed: occupe ? null : onAbandonner,
+              child: Text(l10n.compteAnnuler),
             ),
           ],
           if (connecte) ...[
@@ -91,7 +106,7 @@ class EcranCompte extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             OutlinedButton(
-              onPressed: () => _confirmerSuppression(context),
+              onPressed: occupe ? null : () => _confirmerSuppression(context),
               style: const ButtonStyle(
                 minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
               ),
@@ -99,15 +114,15 @@ class EcranCompte extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             TextButton(
-              onPressed: () => _confirmerDeconnexion(context),
+              onPressed: occupe ? null : () => _confirmerDeconnexion(context),
               child: Text(l10n.compteDeconnexion),
             ),
           ],
+          if (suite != null) ...[const SizedBox(height: 24), suite!],
           const SizedBox(height: 16),
           Text(l10n.aProposConfidentialite, style: theme.textTheme.titleMedium),
           const SizedBox(height: 8),
           Text(l10n.aProposConfidentialiteTexte),
-          if (suite != null) ...[const SizedBox(height: 24), suite!],
         ],
       ),
     );
@@ -136,21 +151,22 @@ class EcranCompte extends StatelessWidget {
 
   Future<void> _confirmerEffacement(BuildContext context) async {
     final l10n = AppLocalizations.of(context);
-    final premiere = await _ouiNon(context, l10n.compteAutre);
+    final premiere = await confirmer(context, l10n.compteAutre);
     if (!premiere || !context.mounted) return;
-    final seconde = await _ouiNon(context, l10n.compteEffacer);
+    final seconde = await confirmer(context, l10n.compteEffacerConfirmation);
     if (seconde) onEffacerPuisConnecter?.call();
   }
 
   Future<void> _confirmerSuppression(BuildContext context) async {
     final l10n = AppLocalizations.of(context);
-    final premiere = await _ouiNon(context, l10n.compteSupprimer1);
+    final premiere = await confirmer(context, l10n.compteSupprimer1);
     if (!premiere || !context.mounted) return;
-    final seconde = await _ouiNon(context, l10n.compteSupprimer2);
+    final seconde = await confirmer(context, l10n.compteSupprimer2);
     if (seconde) onSupprimer?.call();
   }
 
-  Future<bool> _ouiNon(BuildContext context, String message) async {
+  /// Annuler ou Continuer. Fermer la fenêtre vaut Annuler.
+  static Future<bool> confirmer(BuildContext context, String message) async {
     final l10n = AppLocalizations.of(context);
     final reponse = await showDialog<bool>(
       context: context,

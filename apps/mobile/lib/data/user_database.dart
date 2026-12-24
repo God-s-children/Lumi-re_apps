@@ -50,6 +50,12 @@ class UserDatabase extends _$UserDatabase {
   @override
   int get schemaVersion => 1;
 
+  /// Vide le journal et les séries, d'un seul coup ou pas du tout (LUM-146).
+  Future<void> eraseProgress() => transaction(() async {
+    await delete(events).go();
+    await delete(storedSeries).go();
+  });
+
   @override
   MigrationStrategy get migration => MigrationStrategy(
     onCreate: (m) async {

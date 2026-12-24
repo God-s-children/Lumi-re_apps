@@ -192,7 +192,9 @@ void main() {
       return ouverts;
     }
 
-    testWidgets('catégories, noms, pourcentages et barres', (tester) async {
+    testWidgets('catégories, noms ; la barre du seul livre commencé', (
+      tester,
+    ) async {
       await afficher(
         tester,
         catalogue([reponse(1, 'Mark.1.1'), reponse(2, 'Mark.1.2')]),
@@ -202,13 +204,13 @@ void main() {
       expect(find.text('Marc'), findsOneWidget);
       expect(find.text('Genèse'), findsOneWidget);
       expect(find.text('50 %'), findsOneWidget);
-      expect(find.text('0 %'), findsNWidgets(3));
+      expect(find.text('0 %'), findsNothing);
       final barres = tester
           .widgetList<LinearProgressIndicator>(
             find.byType(LinearProgressIndicator),
           )
           .map((b) => b.value);
-      expect(barres, [0, 0, 0, 0.5]);
+      expect(barres, [0.5]);
       expect(find.text('Couvert'), findsNothing);
     });
 

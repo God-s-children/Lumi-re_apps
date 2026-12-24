@@ -13,6 +13,21 @@ import '../ports/series_generator.dart';
 /// Nombre de questions d'une partie.
 const int questionsParPartie = 10;
 
+/// Longueur la plus grande d'un message écrit dans une salle (LUM-153).
+const int longueurMaxMessage = 200;
+
+/// Le texte d'un message, sur une seule ligne. Vide s'il ne contient rien de
+/// visible. Les marques qui retournent le sens de lecture sont retirées :
+/// elles serviraient à écrire à la place d'un autre nom.
+String nettoyerMessage(String brut) {
+  final texte = brut
+      .replaceAll(RegExp(r'[\u202A-\u202E\u2066-\u2069]'), '')
+      .replaceAll(RegExp(r'[\p{Cc}\p{Zl}\p{Zp}]+', unicode: true), ' ')
+      .trim();
+  final visible = RegExp(r'[^\p{Cc}\p{Cf}\p{Z}]', unicode: true);
+  return visible.hasMatch(texte) ? texte : '';
+}
+
 /// Un joueur déconnecté devient absent après ce délai.
 const Duration delaiAbsence = Duration(seconds: 60);
 

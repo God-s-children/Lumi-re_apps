@@ -22,12 +22,14 @@ import 'package:corpus_tools/encouragements/grammars.dart';
 import 'package:corpus_tools/ids/verse_ids.dart';
 import 'package:corpus_tools/integrity/integrite.dart';
 import 'package:corpus_tools/lexiques/lexique.dart';
+import 'package:corpus_tools/relecture/questions.dart';
 import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:domain/domain.dart';
 import 'package:path/path.dart' as p;
+import 'package:sqlite3/sqlite3.dart';
 import 'package:yaml/yaml.dart';
 
-void main(List<String> arguments) {
+Future<void> main(List<String> arguments) async {
   final commande = arguments.isEmpty ? '' : arguments.first;
   switch (commande) {
     case 'check':
@@ -52,10 +54,16 @@ void main(List<String> arguments) {
       _allocation();
     case 'sample':
       _sample(arguments.sublist(1));
+    case 'sample-report':
+      _sampleReport();
+    case 'questions-sample':
+      await _questionsSample(arguments.sublist(1));
+    case 'questions-report':
+      _questionsReport();
     case 'build':
       _build(arguments.sublist(1));
     case 'encouragements' when arguments.length > 1 && arguments[1] == 'check':
-      _encouragementsCheck();
+      _encouragementsCheck(arguments.sublist(2));
     default:
       stdout.write(usage);
       if (commande.isNotEmpty && commande != 'help') exitCode = 64;
@@ -505,16 +513,17 @@ void _build(List<String> options) {
   }
 }
 
-/// `sample --livre X [--n 50] [--graine 1] [--forcer]` : tire un
-/// échantillon reproductible du livre X et écrit
-/// `docs/relectures/<X>.csv` pour la relecture du palier A (LUM-028).
-/// Refuse d'écraser un fichier existant (déjà relu, peut-être) sans
-/// `--forcer`.
+/// `sample [--livre X] [--n 50] [--graine 1] [--forcer]` : tire un
+/// échantillon reproductible et écrit `docs/relectures/<X>.csv` pour la
+/// relecture du palier A (LUM-028, LUM-029). Sans `--livre`, tire les 66
+/// livres. Avec `--livre`, refuse d'écraser un fichier existant sans
+/// `--forcer`. Sans `--livre`, saute les fichiers déjà présents.
 void _sample(List<String> options) {
   String? livre;
   var n = 50;
   var graine = 1;
   var forcer = false;
+  var invalide = false;
   for (var i = 0; i < options.length; i++) {
     final valeur = i + 1 < options.length ? options[i + 1] : null;
     switch (options[i]) {
@@ -530,45 +539,230 @@ void _sample(List<String> options) {
       case '--forcer':
         forcer = true;
       default:
-        livre = null;
+        invalide = true;
         i = options.length;
     }
   }
-  if (livre == null || n < 1 || !codesLivres.any((l) => l.osis == livre)) {
+  if (invalide ||
+      n < 1 ||
+      (livre != null && !codesLivres.any((l) => l.osis == livre))) {
     stderr.writeln(
-      'Usage : sample --livre <code OSIS> [--n 50] [--graine 1] [--forcer]',
+      'Usage : sample [--livre <code OSIS>] [--n 50] [--graine 1] [--forcer]',
     );
     exitCode = 64;
     return;
   }
   final racine = trouverRacine(Directory.current);
   final data = p.join(racine.path, 'data');
-  final sortie = File(p.join(racine.path, 'docs', 'relectures', '$livre.csv'));
-  if (sortie.existsSync() && !forcer) {
+  final livres = livre == null
+      ? [for (final l in codesLivres) l.osis]
+      : [livre];
+  // Même texte (NFC) et mêmes lexiques que le corpus (LUM-016).
+  final lexiques = LexiquesPalierA.lire(data);
+  for (final id in livres) {
+    final sortie = File(p.join(racine.path, 'docs', 'relectures', '$id.csv'));
+    if (sortie.existsSync() && !forcer) {
+      if (livre != null) {
+        stderr.writeln(
+          '${p.relative(sortie.path, from: racine.path)} existe déjà '
+          '(peut-être déjà relu) : ajoutez --forcer pour le remplacer.',
+        );
+        exitCode = 1;
+        return;
+      }
+      stdout.writeln(
+        '${p.relative(sortie.path, from: racine.path)} existe déjà, ignoré.',
+      );
+      continue;
+    }
+    final versets = textesVersets(data, livre: id);
+    final statuts = statutsEligibilite(data, versets, lexiques);
+    final calcul = lexiques.masquables(versets);
+    final lignes = lignesRelecture(
+      tirerEchantillon(versets, n, graine),
+      statuts,
+      calcul,
+    );
+    sortie
+      ..createSync(recursive: true)
+      ..writeAsStringSync(echantillonEnCsv(lignes));
+    stdout.writeln(
+      '$id : ${lignes.length} versets sur ${versets.length} '
+      '(graine $graine) : ${p.relative(sortie.path, from: racine.path)}',
+    );
+  }
+}
+
+/// `sample-report` : taux d'erreur des CSV de `docs/relectures/<Livre>.csv`.
+void _sampleReport() {
+  final racine = trouverRacine(Directory.current);
+  final dossier = Directory(p.join(racine.path, 'docs', 'relectures'));
+  if (!dossier.existsSync()) {
+    stderr.writeln('docs/relectures/ est absent.');
+    exitCode = 1;
+    return;
+  }
+  final connus = {for (final l in codesLivres) l.osis};
+  final fichiers = dossier.listSync().whereType<File>().where((f) {
+    final nom = p.basenameWithoutExtension(f.path);
+    return f.path.endsWith('.csv') && connus.contains(nom);
+  }).toList()..sort((a, b) => a.path.compareTo(b.path));
+  if (fichiers.isEmpty) {
+    stderr.writeln('Aucun CSV de livre dans docs/relectures/.');
+    exitCode = 1;
+    return;
+  }
+  try {
+    final lignes = <LigneRapportEchantillon>[
+      for (final fichier in fichiers)
+        rapportEchantillonLivre(
+          p.basenameWithoutExtension(fichier.path),
+          lireEchantillonCsv(fichier.readAsStringSync()),
+        ),
+    ];
+    stdout.write(RapportEchantillon(lignes).texte());
+    final depasses = [
+      for (final l in lignes)
+        if (l.auDessusDuSeuil) l.livre,
+    ];
+    if (depasses.isNotEmpty) {
+      stderr.writeln(
+        'Taux d\'erreur au-dessus de 5 % : ${depasses.join(', ')}. '
+        'Corriger la règle (LUM-023 ou LUM-024), puis tirer un nouvel '
+        'échantillon.',
+      );
+      exitCode = 1;
+    }
+  } on FormatException catch (e) {
+    stderr.writeln(e.message);
+    exitCode = 1;
+  }
+}
+
+class _SqliteReader implements SqlReader {
+  _SqliteReader(this.db);
+
+  final Database db;
+
+  @override
+  Future<List<Map<String, Object?>>> select(
+    String sql, [
+    List<Object?> arguments = const [],
+  ]) async => [for (final row in db.select(sql, arguments)) Map.of(row)];
+}
+
+/// `questions-sample [--livre Mark] [--graine 1] [--forcer]`.
+Future<void> _questionsSample(List<String> options) async {
+  String? livre;
+  var graine = 1;
+  var forcer = false;
+  for (var i = 0; i < options.length; i++) {
+    final valeur = i + 1 < options.length ? options[i + 1] : null;
+    switch (options[i]) {
+      case '--livre' when valeur != null:
+        livre = valeur;
+        i++;
+      case '--graine' when valeur != null && int.tryParse(valeur) != null:
+        graine = int.parse(valeur);
+        i++;
+      case '--forcer':
+        forcer = true;
+      default:
+        stderr.writeln(
+          'Usage : questions-sample [--livre <code OSIS>] [--graine 1] [--forcer]',
+        );
+        exitCode = 64;
+        return;
+    }
+  }
+  if (livre != null && !codesLivres.any((l) => l.osis == livre)) {
+    stderr.writeln('Livre inconnu : $livre');
+    exitCode = 64;
+    return;
+  }
+  final racine = trouverRacine(Directory.current);
+  final fichier = File(p.join(racine.path, 'build', 'corpus.sqlite'));
+  if (!fichier.existsSync()) {
     stderr.writeln(
-      '${p.relative(sortie.path, from: racine.path)} existe déjà '
-      '(peut-être déjà relu) : ajoutez --forcer pour le remplacer.',
+      'build/corpus.sqlite absent : lancez d’abord corpus_tools build.',
     );
     exitCode = 1;
     return;
   }
-  // Même texte (NFC) et mêmes lexiques que le corpus (LUM-016).
-  final versets = textesVersets(data, livre: livre);
-  final lexiques = LexiquesPalierA.lire(data);
-  final statuts = statutsEligibilite(data, versets, lexiques);
-  final calcul = lexiques.masquables(versets);
-  final lignes = lignesRelecture(
-    tirerEchantillon(versets, n, graine),
-    statuts,
-    calcul,
+  final db = sqlite3.open(fichier.path, mode: OpenMode.readOnly);
+  final corpus = SqlCorpusRepository(_SqliteReader(db), checksum: 'corpus');
+  try {
+    final livres = livre == null
+        ? [for (final b in await corpus.books()) b.id]
+        : [livre];
+    var incomplet = false;
+    for (final id in livres) {
+      final sortie = File(
+        p.join(racine.path, 'docs', 'relectures', 'questions', '$id.csv'),
+      );
+      if (sortie.existsSync() && !forcer) {
+        stderr.writeln(
+          '${p.relative(sortie.path, from: racine.path)} existe déjà '
+          '(peut-être déjà relu) : ajoutez --forcer pour le remplacer.',
+        );
+        exitCode = 1;
+        return;
+      }
+      final echantillon = await tirerQuestions(corpus, id, graine: graine);
+      sortie
+        ..createSync(recursive: true)
+        ..writeAsStringSync(
+          questionsEnCsv([
+            for (final q in echantillon.questions) ligneQuestion(id, q),
+          ]),
+        );
+      stdout.writeln(
+        '$id : ${echantillon.questions.length} questions '
+        '(graine $graine) → ${p.relative(sortie.path, from: racine.path)}',
+      );
+      if (!echantillon.complet) {
+        incomplet = true;
+        stderr.writeln('  quota incomplet : ${echantillon.manquants}');
+      }
+    }
+    if (incomplet) exitCode = 1;
+  } finally {
+    db.close();
+  }
+}
+
+void _questionsReport() {
+  final racine = trouverRacine(Directory.current);
+  final dossier = Directory(
+    p.join(racine.path, 'docs', 'relectures', 'questions'),
   );
-  sortie
-    ..createSync(recursive: true)
-    ..writeAsStringSync(echantillonEnCsv(lignes));
-  stdout.writeln(
-    '${lignes.length} versets sur ${versets.length} '
-    '(graine $graine) : ${p.relative(sortie.path, from: racine.path)}',
-  );
+  if (!dossier.existsSync()) {
+    stderr.writeln('docs/relectures/questions/ est absent.');
+    exitCode = 1;
+    return;
+  }
+  final fichiers =
+      dossier
+          .listSync()
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.csv'))
+          .toList()
+        ..sort((a, b) => a.path.compareTo(b.path));
+  if (fichiers.isEmpty) {
+    stderr.writeln('Aucun CSV dans docs/relectures/questions/.');
+    exitCode = 1;
+    return;
+  }
+  try {
+    final lignes = <LigneQuestion>[
+      for (final fichier in fichiers)
+        ...lireQuestionsCsv(fichier.readAsStringSync()),
+    ];
+    stdout.write(rapportQuestions(lignes).texte());
+  } on FormatException catch (e) {
+    stderr.writeln(e.message);
+    exitCode = 1;
+  }
 }
 
 /// La banque d'encouragements (LUM-081), ou `null` si elle a des problèmes
@@ -590,7 +784,7 @@ List<EncouragementMessage>? _banqueEncouragements(String data) {
   return banque.messages;
 }
 
-void _encouragementsCheck() {
+void _encouragementsCheck(List<String> options) {
   final racine = trouverRacine(Directory.current);
   final data = p.join(racine.path, 'data');
   if (!File(p.join(data, 'encouragements', 'banque.yaml')).existsSync()) {
@@ -608,6 +802,9 @@ void _encouragementsCheck() {
     "Banque d'encouragements : ${messages.length} message(s), $actifs "
     'actif(s) et relu(s), ${messages.length - actifs} brouillon(s). OK.',
   );
+  if (options.contains('--stats')) {
+    stdout.write(encouragementVolumeReport(messages));
+  }
   // LUM-082 : les grammaires, s'il y en a. Toutes leurs combinaisons doivent
   // avoir été relues.
   final grammaires = File(p.join(data, 'encouragements', 'grammaires.yaml'));

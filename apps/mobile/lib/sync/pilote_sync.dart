@@ -1,15 +1,11 @@
 import 'dart:async';
 
-import 'package:domain/domain.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../providers/couche_donnees.dart';
-import '../providers/livre.dart';
 import '../providers/routeur.dart';
-import 'client_api.dart';
-import 'service_sync.dart';
 import 'session_compte.dart';
+import 'synchroniseur.dart';
 
 /// Vrai pendant qu'une question est à l'écran : la synchronisation attend
 /// (LUM-145).
@@ -48,10 +44,6 @@ class PiloteSync extends ConsumerStatefulWidget {
 class _PiloteSyncState extends ConsumerState<PiloteSync>
     with WidgetsBindingObserver {
   Timer? _periode;
-  var _enCours = false;
-
-  /// Gardé d'un passage à l'autre : il retient le délai après un échec.
-  var _etat = EtatSync();
 
   @override
   void initState() {
@@ -81,71 +73,12 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
   }
 
   Future<void> maintenant() async {
-    // Sans adresse d'API (tests, versions sans serveur), rien à faire.
-    if (_enCours || !mounted || apiBase.isEmpty) return;
-    final session = ref.read(sessionCompteProvider);
-    if (!session.connecte) return;
-    if (_surUneQuestion() && ref.read(questionEnCoursProvider)) return;
-    if (!_surUneQuestion() && ref.read(questionEnCoursProvider)) {
+    if (!mounted || !ref.read(sessionCompteProvider).connecte) return;
+    if (ref.read(questionEnCoursProvider)) {
+      if (_surUneQuestion()) return;
       ref.read(questionEnCoursProvider.notifier).definir(false);
     }
-    _enCours = true;
-    try {
-      final donnees = await ref.read(coucheDonneesProvider.future);
-      final locaux = await donnees.events.all();
-      final journal = _PontJournal(
-        [for (final e in locaux) Map<String, Object?>.from(e.toJson())],
-        {...session.synchronises},
-        {...session.refuses},
-        session.dernierSeq,
-      );
-      if (_etat.compteId != session.compteId) {
-        _etat = EtatSync(compteId: session.compteId);
-      }
-      final etat = _etat..indicateur = session.indicateur;
-      final client = ClientApi(
-        session: () => ref.read(sessionCompteProvider),
-        enregistrer: (suivante) =>
-            ref.read(sessionCompteProvider.notifier).remplacer(suivante),
-      );
-      final service = ServiceSync(client: client, journal: journal, etat: etat);
-      final indicateur = await service.synchroniser(
-        reseau: true,
-        questionEnCours: false,
-      );
-      if (journal.recus.isNotEmpty) {
-        await donnees.events.appendAll([
-          for (final recu in journal.recus)
-            JournalEvent.fromJson(Map<String, dynamic>.from(recu)),
-        ]);
-        if (!mounted) return;
-        // Les écrans déjà ouverts relisent la progression reçue.
-        ref
-          ..invalidate(etatDuLivreProvider)
-          ..invalidate(revisionsProposeesProvider)
-          ..invalidate(catalogueProvider);
-      }
-      // Déconnecté, ou compte changé, pendant la synchronisation : son
-      // résultat n'appartient plus à la session.
-      if (!mounted) return;
-      if (ref.read(sessionCompteProvider).compteId != session.compteId) return;
-      await ref
-          .read(sessionCompteProvider.notifier)
-          .remplacer(
-            ref
-                .read(sessionCompteProvider)
-                .copyWith(
-                  dernierSeq: journal.dernierSeqRecu,
-                  synchronises: journal.synchronises,
-                  refuses: journal.refuses,
-                  indicateur: indicateur,
-                ),
-          );
-    } on Object {
-      // Pas de réseau, ou base pas prête : on réessaiera au prochain passage.
-    } finally {
-      _enCours = false;
-    }
+    await ref.read(synchroniseurProvider).passer();
   }
 
   bool _surUneQuestion() {
@@ -163,53 +96,5 @@ class _PiloteSyncState extends ConsumerState<PiloteSync>
       if (avant != apres) maintenant();
     });
     return widget.child;
-  }
-}
-
-class _PontJournal implements JournalSync {
-  _PontJournal(
-    this.evenements,
-    this.synchronises,
-    this.refuses,
-    this.dernierSeqRecu,
-  );
-
-  final List<Map<String, Object?>> evenements;
-  final Set<String> synchronises;
-  final Set<String> refuses;
-  final List<Map<String, Object?>> recus = [];
-
-  @override
-  int dernierSeqRecu;
-
-  @override
-  int get nombre => evenements.length;
-
-  @override
-  List<Map<String, Object?>> nonSynchronises() => [
-    for (final evenement in evenements)
-      if (!synchronises.contains(evenement['event_id']) &&
-          !refuses.contains(evenement['event_id']))
-        evenement,
-  ];
-
-  @override
-  void marquerSynchronises(Iterable<String> ids) => synchronises.addAll(ids);
-
-  @override
-  void ecarterRefuses(Iterable<String> ids) => refuses.addAll(ids);
-
-  @override
-  void ajouterRecus(List<Map<String, Object?>> nouveaux, int prochainSeq) {
-    final connus = {for (final e in evenements) e['event_id'] as String};
-    for (final recu in nouveaux) {
-      final id = recu['event_id'] as String;
-      synchronises.add(id);
-      if (connus.add(id)) {
-        evenements.add(recu);
-        recus.add(recu);
-      }
-    }
-    dernierSeqRecu = prochainSeq;
   }
 }

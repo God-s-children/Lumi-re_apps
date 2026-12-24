@@ -4,6 +4,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/theme.dart';
 import '../../bible/plan_bible.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../../video/videos_bible.dart';
+import '../video/fenetre_video.dart';
 import 'cadre_bible.dart';
 import 'en_tete_courant.dart';
 
@@ -88,7 +90,9 @@ class TableDesLivres extends StatelessWidget {
                   ),
                   const SizedBox(height: 18),
                   const Center(child: Fleuron(largeur: 160)),
-                  const SizedBox(height: 24),
+                  const SizedBox(height: 12),
+                  _BoutonVideo(l10n.videoBible, videoBible),
+                  const SizedBox(height: 12),
                   if (livreRepris != null) ...[
                     Center(
                       child: OutlinedButton.icon(
@@ -105,9 +109,19 @@ class TableDesLivres extends StatelessWidget {
                     ),
                     const SizedBox(height: 28),
                   ],
-                  for (final (testament, titre) in [
-                    (Testament.oldTestament, l10n.bibleAncienTestament),
-                    (Testament.newTestament, l10n.bibleNouveauTestament),
+                  for (final (testament, titre, titreVideo, videos) in [
+                    (
+                      Testament.oldTestament,
+                      l10n.bibleAncienTestament,
+                      l10n.videoAncienTestament,
+                      videoAncienTestament,
+                    ),
+                    (
+                      Testament.newTestament,
+                      l10n.bibleNouveauTestament,
+                      l10n.videoNouveauTestament,
+                      videoNouveauTestament,
+                    ),
                   ])
                     if (du(testament) case final livres when livres.isNotEmpty)
                       Padding(
@@ -116,7 +130,7 @@ class TableDesLivres extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
                             _TitreTestament(titre),
-                            const SizedBox(height: 10),
+                            _BoutonVideo(titreVideo, videos),
                             _Colonnes(livres: livres, onLivre: onLivre),
                           ],
                         ),
@@ -129,6 +143,22 @@ class TableDesLivres extends StatelessWidget {
       ),
     );
   }
+}
+
+class _BoutonVideo extends StatelessWidget {
+  const _BoutonVideo(this.titre, this.videos);
+
+  final String titre;
+  final List<VideoBible> videos;
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: TextButton.icon(
+      onPressed: () => ouvrirVideo(context, videos),
+      icon: const Icon(Icons.smart_display_outlined),
+      label: Text(titre, textAlign: TextAlign.center),
+    ),
+  );
 }
 
 class _TitreTestament extends StatelessWidget {
@@ -144,6 +174,7 @@ class _TitreTestament extends StatelessWidget {
     return Semantics(
       header: true,
       child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
           filet(),
           Flexible(
@@ -184,12 +215,20 @@ class _Colonnes extends StatelessWidget {
     builder: (context, contraintes) {
       final deux =
           contraintes.maxWidth >= MediaQuery.textScalerOf(context).scale(500);
-      Widget colonne(Iterable<LivrePlan> l) => Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          for (final livre in l)
-            _LigneLivre(livre: livre, onTap: () => onLivre?.call(livre.id)),
-        ],
+      // Chaque colonne est un groupe : sinon Tab et le lecteur d'écran vont
+      // d'une colonne à l'autre, ligne par ligne.
+      Widget colonne(Iterable<LivrePlan> l) => FocusTraversalGroup(
+        child: Semantics(
+          container: true,
+          explicitChildNodes: true,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (final livre in l)
+                _LigneLivre(livre: livre, onTap: () => onLivre?.call(livre.id)),
+            ],
+          ),
+        ),
       );
       if (!deux) return colonne(livres);
       final moitie = (livres.length + 1) ~/ 2;
@@ -216,62 +255,65 @@ class _LigneLivre extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final palette = Palette.of(context);
     return Semantics(
+      container: true,
       button: true,
       label: l10n.bibleLivreSemantique(livre.nom, livre.nombreChapitres),
-      excludeSemantics: true,
-      onTap: onTap,
       child: InkWell(
         onTap: onTap,
         borderRadius: const BorderRadius.all(Radius.circular(8)),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 48),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
-            child: LayoutBuilder(
-              builder: (context, contraintes) {
-                final styleNom = DefaultTextStyle.of(context).style.merge(
-                  TextStyle(
-                    fontFamily: policeLecture,
-                    fontSize: 18,
-                    height: 1.3,
-                    color: palette.encre,
-                  ),
-                );
-                final nom = Text(livre.nom, style: styleNom);
-                final nombre = Text(
-                  '${livre.nombreChapitres}',
-                  style: TextStyle(
-                    fontFamily: policeLecture,
-                    fontSize: 16,
-                    color: palette.encreDouce,
-                    fontFeatures: const [FontFeature.oldstyleFigures()],
-                  ),
-                );
-                // La ligne de points quand le nom tient sur une ligne ;
-                // sinon (un texte très agrandi), le nom passe à la ligne
-                // sans couper ses mots.
-                final echelle = MediaQuery.textScalerOf(context);
-                final mesure = TextPainter(
-                  text: TextSpan(text: livre.nom, style: styleNom),
-                  textDirection: TextDirection.ltr,
-                  textScaler: echelle,
-                )..layout();
-                final tient =
-                    mesure.width + echelle.scale(56) <= contraintes.maxWidth;
-                mesure.dispose();
-                return Row(
-                  children: [
-                    if (tient) ...[
-                      nom,
-                      const Expanded(child: _Points()),
-                    ] else ...[
-                      Expanded(child: nom),
-                      const SizedBox(width: 12),
+        // Le contenu seul est caché : cacher le bouton entier tairait aussi
+        // le focus du clavier.
+        child: ExcludeSemantics(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 48),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
+              child: LayoutBuilder(
+                builder: (context, contraintes) {
+                  final styleNom = DefaultTextStyle.of(context).style.merge(
+                    TextStyle(
+                      fontFamily: policeLecture,
+                      fontSize: 18,
+                      height: 1.3,
+                      color: palette.encre,
+                    ),
+                  );
+                  final nom = Text(livre.nom, style: styleNom);
+                  final nombre = Text(
+                    '${livre.nombreChapitres}',
+                    style: TextStyle(
+                      fontFamily: policeLecture,
+                      fontSize: 16,
+                      color: palette.encreDouce,
+                      fontFeatures: const [FontFeature.oldstyleFigures()],
+                    ),
+                  );
+                  // La ligne de points quand le nom tient sur une ligne ;
+                  // sinon (un texte très agrandi), le nom passe à la ligne
+                  // sans couper ses mots.
+                  final echelle = MediaQuery.textScalerOf(context);
+                  final mesure = TextPainter(
+                    text: TextSpan(text: livre.nom, style: styleNom),
+                    textDirection: TextDirection.ltr,
+                    textScaler: echelle,
+                  )..layout();
+                  final tient =
+                      mesure.width + echelle.scale(56) <= contraintes.maxWidth;
+                  mesure.dispose();
+                  return Row(
+                    children: [
+                      if (tient) ...[
+                        nom,
+                        const Expanded(child: _Points()),
+                      ] else ...[
+                        Expanded(child: nom),
+                        const SizedBox(width: 12),
+                      ],
+                      nombre,
                     ],
-                    nombre,
-                  ],
-                );
-              },
+                  );
+                },
+              ),
             ),
           ),
         ),

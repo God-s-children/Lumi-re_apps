@@ -17,6 +17,9 @@ dependencies:
   sentry: ^10.9.0
   shelf: ^1.4.2
   shelf_router: ^1.1.4
+  shelf_web_socket: ^3.0.0
+  sqlite3: ^3.9.2
+  web_socket_channel: ^3.0.3
 
 dev_dependencies:
   lints: ^6.0.0

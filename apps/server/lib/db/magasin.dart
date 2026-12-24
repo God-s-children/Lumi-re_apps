@@ -3,17 +3,23 @@ import 'dart:typed_data';
 
 import 'package:postgres/postgres.dart';
 
+part 'camarades.dart';
+
 /// Un utilisateur du serveur.
 class Utilisateur {
   const Utilisateur({
     required this.id,
     required this.googleSub,
     required this.email,
+    this.nomAffiche = 'Joueur',
   });
 
   final String id;
   final String googleSub;
   final String email;
+
+  /// Prénom montré aux autres joueurs. Jamais le courriel.
+  final String nomAffiche;
 }
 
 /// Un appareil relié à un compte.
@@ -96,25 +102,54 @@ class MagasinPostgres {
     required String id,
     required String googleSub,
     required String email,
+    String nomAffiche = 'Joueur',
   }) async {
     await _connexion.execute(
       Sql.named(
-        'INSERT INTO users (id, google_sub, email) '
-        'VALUES (@id::uuid, @sub, @email) '
+        'INSERT INTO users (id, google_sub, email, given_name) '
+        'VALUES (@id::uuid, @sub, @email, @nom) '
         'ON CONFLICT (google_sub) DO NOTHING',
       ),
-      parameters: {'id': id, 'sub': googleSub, 'email': email},
+      parameters: {
+        'id': id,
+        'sub': googleSub,
+        'email': email,
+        'nom': nomAffiche,
+      },
     );
+    if (nomAffiche.isNotEmpty && nomAffiche != 'Joueur') {
+      await _connexion.execute(
+        Sql.named('UPDATE users SET given_name = @nom WHERE google_sub = @sub'),
+        parameters: {'nom': nomAffiche, 'sub': googleSub},
+      );
+    }
     final ligne = (await _connexion.execute(
       Sql.named(
-        'SELECT id, google_sub, email FROM users WHERE google_sub = @sub',
+        'SELECT id, google_sub, email, given_name FROM users WHERE google_sub = @sub',
       ),
       parameters: {'sub': googleSub},
     )).first.toColumnMap();
+    return _utilisateur(ligne);
+  }
+
+  Future<Utilisateur?> utilisateurParId(String id) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT id, google_sub, email, given_name FROM users WHERE id = @id::uuid',
+      ),
+      parameters: {'id': id},
+    );
+    if (lignes.isEmpty) return null;
+    return _utilisateur(lignes.first.toColumnMap());
+  }
+
+  Utilisateur _utilisateur(Map<String, dynamic> ligne) {
+    final nom = '${ligne['given_name'] ?? ''}'.trim();
     return Utilisateur(
       id: '${ligne['id']}',
       googleSub: ligne['google_sub'] as String,
       email: ligne['email'] as String,
+      nomAffiche: nom.isEmpty ? 'Joueur' : nom,
     );
   }
 
@@ -234,17 +269,6 @@ class MagasinPostgres {
     );
   }
 
-  Future<int> compterJetonsActifs(String deviceId) async {
-    final lignes = await _connexion.execute(
-      Sql.named(
-        'SELECT COUNT(*) AS n FROM refresh_tokens '
-        'WHERE device_id = @device::uuid AND revoked_at IS NULL',
-      ),
-      parameters: {'device': deviceId},
-    );
-    return _entier(lignes.first.toColumnMap()['n']);
-  }
-
   Future<ResultatEnvoi> insererEvenements({
     required String userId,
     required List<Map<String, Object?>> evenements,
@@ -356,7 +380,9 @@ class MagasinPostgres {
       parameters: {'id': userId},
     );
     final ligne = utilisateur.first.toColumnMap();
+    final camarades = (await camaradesDe(userId))['camarades']!;
     return {
+      'camarades': [for (final camarade in camarades) camarade['nom']],
       'utilisateur': {
         'id': '${ligne['id']}',
         'googleSub': ligne['google_sub'],
@@ -395,9 +421,571 @@ class MagasinPostgres {
 
   Future<void> vider() async {
     await _connexion.execute(
-      'TRUNCATE refresh_tokens, events, devices, users RESTART IDENTITY CASCADE',
+      'TRUNCATE salle_reponses, partie_questions, salle_creations, salle_joueurs, salles, refresh_tokens, events, devices, users RESTART IDENTITY CASCADE',
     );
   }
+
+  Future<int> creationsDepuis(String userId, DateTime depuis) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT COUNT(*) AS n FROM salle_creations '
+        'WHERE compte_id = @id::uuid AND creee_le >= @depuis',
+      ),
+      parameters: {'id': userId, 'depuis': depuis.toUtc()},
+    );
+    return _entier(lignes.first.toColumnMap()['n']);
+  }
+
+  Future<Set<String>> codesOuverts() async {
+    final lignes = await _connexion.execute(
+      "SELECT code FROM salles WHERE statut IN ('attente', 'enCours')",
+    );
+    return {for (final ligne in lignes) ligne.toColumnMap()['code'] as String};
+  }
+
+  Future<void> creerSalle({
+    required String id,
+    required String code,
+    required String hoteId,
+    required String nomHote,
+    required String livre,
+    required int niveau,
+    required int places,
+    required int graine,
+    required DateTime creeeLe,
+    required DateTime expireLe,
+    bool libre = false,
+  }) async {
+    await _connexion.runTx((session) async {
+      await session.execute(
+        Sql.named(
+          'INSERT INTO salles '
+          '(id, code, hote_id, livre, niveau, places, statut, graine, creee_le, expire_le, libre) '
+          'VALUES (@id::uuid, @code, @hote::uuid, @livre, @niveau, @places, '
+          "'attente', @graine, @creee, @expire, @libre)",
+        ),
+        parameters: {
+          'id': id,
+          'code': code,
+          'hote': hoteId,
+          'livre': livre,
+          'niveau': niveau,
+          'places': places,
+          'graine': graine,
+          'creee': creeeLe.toUtc(),
+          'expire': expireLe.toUtc(),
+          'libre': libre,
+        },
+      );
+      await session.execute(
+        Sql.named(
+          'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le, vu_le) '
+          'VALUES (@salle::uuid, @compte::uuid, @nom, @quand, @quand)',
+        ),
+        parameters: {
+          'salle': id,
+          'compte': hoteId,
+          'nom': nomHote,
+          'quand': creeeLe.toUtc(),
+        },
+      );
+      await session.execute(
+        Sql.named(
+          'INSERT INTO salle_creations (compte_id, creee_le) '
+          'VALUES (@compte::uuid, @quand)',
+        ),
+        parameters: {'compte': hoteId, 'quand': creeeLe.toUtc()},
+      );
+    });
+  }
+
+  Future<Salle?> salleParCode(String code, {Session? session}) =>
+      _salleParCode(session ?? _connexion, code);
+
+  /// Salles ouvertes à tous qui attendent encore quelqu'un, de la plus
+  /// ancienne à la plus récente, avec leur nombre de joueurs. Sans celles où
+  /// [compte] ne pourrait pas entrer, à cause d'un blocage (LUM-155).
+  Future<List<({Salle salle, int joueurs})>> sallesLibres(
+    DateTime quand, {
+    required String compte,
+  }) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT s.*, COUNT(j.compte_id) AS joueurs '
+        'FROM salles s JOIN salle_joueurs j ON j.salle_id = s.id '
+        "WHERE s.libre AND s.statut = 'attente' AND s.expire_le > @quand "
+        'AND NOT EXISTS (SELECT 1 FROM salle_joueurs x JOIN blocages b '
+        'ON (b.bloqueur = x.compte_id AND b.bloque = @compte::uuid) '
+        'OR (b.bloque = x.compte_id AND b.bloqueur = @compte::uuid) '
+        'WHERE x.salle_id = s.id) '
+        'GROUP BY s.id HAVING COUNT(j.compte_id) < s.places '
+        'ORDER BY s.creee_le',
+      ),
+      parameters: {'quand': quand.toUtc(), 'compte': compte},
+    );
+    return [
+      for (final ligne in lignes)
+        (
+          salle: _salle(ligne.toColumnMap()),
+          joueurs: _entier(ligne.toColumnMap()['joueurs']),
+        ),
+    ];
+  }
+
+  /// Verrouille la salle le temps de [action], pour que deux arrivées
+  /// simultanées ne prennent pas la même dernière place.
+  Future<T?> avecSalleVerrouillee<T>(
+    String code,
+    Future<T> Function(Session session, Salle salle) action,
+  ) {
+    return _connexion.runTx((session) async {
+      final salle = await _salleParCode(session, code, verrou: true);
+      if (salle == null) return null;
+      return action(session, salle);
+    });
+  }
+
+  Future<Salle?> _salleParCode(
+    Session session,
+    String code, {
+    bool verrou = false,
+  }) async {
+    final lignes = await session.execute(
+      Sql.named(
+        'SELECT id, code, hote_id, livre, niveau, places, statut, graine, '
+        'creee_le, expire_le, libre, question_index, question_ouverte_le, phase '
+        'FROM salles WHERE code = @code '
+        "AND statut IN ('attente', 'enCours', 'annulee', 'terminee') "
+        'ORDER BY creee_le DESC LIMIT 1${verrou ? ' FOR UPDATE' : ''}',
+      ),
+      parameters: {'code': code},
+    );
+    if (lignes.isEmpty) return null;
+    return _salle(lignes.first.toColumnMap());
+  }
+
+  Future<List<JoueurSalle>> joueursDe(
+    String salleId, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
+      Sql.named(
+        'SELECT compte_id, nom_affiche, absent, vu_le, score, parti FROM salle_joueurs '
+        'WHERE salle_id = @id::uuid ORDER BY rejoint_le',
+      ),
+      parameters: {'id': salleId},
+    );
+    return [
+      for (final ligne in lignes)
+        JoueurSalle(
+          compteId: '${ligne.toColumnMap()['compte_id']}',
+          nom: ligne.toColumnMap()['nom_affiche'] as String,
+          absent: ligne.toColumnMap()['absent'] == true,
+          vuLe: ligne.toColumnMap()['vu_le'] == null
+              ? null
+              : _date(ligne.toColumnMap()['vu_le']),
+          score: _entier(ligne.toColumnMap()['score'] ?? 0),
+          parti: ligne.toColumnMap()['parti'] == true,
+        ),
+    ];
+  }
+
+  Future<bool> estMembre(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
+      Sql.named(
+        'SELECT 1 FROM salle_joueurs '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+    return lignes.isNotEmpty;
+  }
+
+  Future<void> ajouterJoueur({
+    required String salleId,
+    required String compteId,
+    required String nom,
+    required DateTime quand,
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'INSERT INTO salle_joueurs (salle_id, compte_id, nom_affiche, rejoint_le, vu_le) '
+        'VALUES (@salle::uuid, @compte::uuid, @nom, @quand, @quand) '
+        'ON CONFLICT DO NOTHING',
+      ),
+      parameters: {
+        'salle': salleId,
+        'compte': compteId,
+        'nom': nom,
+        'quand': quand.toUtc(),
+      },
+    );
+  }
+
+  Future<void> retirerJoueur(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'DELETE FROM salle_joueurs '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+  }
+
+  Future<void> changerStatut(
+    String salleId,
+    String statut, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named('UPDATE salles SET statut = @statut WHERE id = @id::uuid'),
+      parameters: {'statut': statut, 'id': salleId},
+    );
+  }
+
+  Future<void> changerPlaces(
+    String salleId,
+    int places, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named('UPDATE salles SET places = @places WHERE id = @id::uuid'),
+      parameters: {'places': places, 'id': salleId},
+    );
+  }
+
+  Future<void> enregistrerQuestions(
+    String salleId,
+    List<Map<String, Object?>> questions, {
+    Session? session,
+  }) async {
+    final db = session ?? _connexion;
+    for (var i = 0; i < questions.length; i++) {
+      await db.execute(
+        Sql.named(
+          'INSERT INTO partie_questions (salle_id, index, question) '
+          'VALUES (@salle::uuid, @index, @question::jsonb)',
+        ),
+        parameters: {
+          'salle': salleId,
+          'index': i,
+          'question': jsonEncode(questions[i]),
+        },
+      );
+    }
+  }
+
+  Future<List<Map<String, Object?>>> questionsDe(
+    String salleId, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
+      Sql.named(
+        'SELECT question FROM partie_questions '
+        'WHERE salle_id = @salle::uuid ORDER BY index',
+      ),
+      parameters: {'salle': salleId},
+    );
+    return [
+      for (final ligne in lignes) _objetJson(ligne.toColumnMap()['question']),
+    ];
+  }
+
+  Future<void> ouvrirQuestion(
+    String salleId, {
+    required int index,
+    required DateTime quand,
+    required String phase,
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salles SET question_index = @index, question_ouverte_le = @quand, '
+        'phase = @phase WHERE id = @id::uuid',
+      ),
+      parameters: {
+        'index': index,
+        'quand': quand.toUtc(),
+        'phase': phase,
+        'id': salleId,
+      },
+    );
+  }
+
+  Future<bool> enregistrerReponse({
+    required String salleId,
+    required int index,
+    required String compteId,
+    required Map<String, Object?>? reponse,
+    required int points,
+    required bool juste,
+    Session? session,
+  }) async {
+    final resultat = await (session ?? _connexion).execute(
+      Sql.named(
+        'INSERT INTO salle_reponses '
+        '(salle_id, question_index, compte_id, reponse, points, juste) '
+        'VALUES (@salle::uuid, @index, @compte::uuid, @reponse::jsonb, @points, @juste) '
+        'ON CONFLICT DO NOTHING',
+      ),
+      parameters: {
+        'salle': salleId,
+        'index': index,
+        'compte': compteId,
+        'reponse': reponse == null ? null : jsonEncode(reponse),
+        'points': points,
+        'juste': juste,
+      },
+    );
+    return resultat.affectedRows > 0;
+  }
+
+  Future<List<ReponseSalle>> reponsesDe(
+    String salleId,
+    int index, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
+      Sql.named(
+        'SELECT compte_id, points, juste FROM salle_reponses '
+        'WHERE salle_id = @salle::uuid AND question_index = @index',
+      ),
+      parameters: {'salle': salleId, 'index': index},
+    );
+    return [
+      for (final ligne in lignes)
+        ReponseSalle(
+          compteId: '${ligne.toColumnMap()['compte_id']}',
+          points: _entier(ligne.toColumnMap()['points']),
+          juste: ligne.toColumnMap()['juste'] == true,
+        ),
+    ];
+  }
+
+  Future<void> ajouterScore(
+    String salleId,
+    String compteId,
+    int points, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET score = score + @points '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId, 'points': points},
+    );
+  }
+
+  Future<void> marquerVu(
+    String salleId,
+    String compteId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid '
+        'AND parti = false AND absent = false',
+      ),
+      parameters: {
+        'salle': salleId,
+        'compte': compteId,
+        'quand': quand.toUtc(),
+      },
+    );
+  }
+
+  /// Remet présent un joueur revenu avant le délai d'absence.
+  Future<void> marquerRevenu(
+    String salleId,
+    String compteId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid '
+        'AND parti = false',
+      ),
+      parameters: {
+        'salle': salleId,
+        'compte': compteId,
+        'quand': quand.toUtc(),
+      },
+    );
+  }
+
+  /// La partie commence : chacun est présent à [quand].
+  Future<void> tousPresents(
+    String salleId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND parti = false',
+      ),
+      parameters: {'salle': salleId, 'quand': quand.toUtc()},
+    );
+  }
+
+  Future<void> marquerAbsent(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET absent = true '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+  }
+
+  Future<void> marquerParti(
+    String salleId,
+    String compteId, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET parti = true, absent = true '
+        'WHERE salle_id = @salle::uuid AND compte_id = @compte::uuid',
+      ),
+      parameters: {'salle': salleId, 'compte': compteId},
+    );
+  }
+
+  Future<List<String>> codesEnCours() async {
+    final lignes = await _connexion.execute(
+      "SELECT code FROM salles WHERE statut = 'enCours'",
+    );
+    return [for (final ligne in lignes) ligne.toColumnMap()['code'] as String];
+  }
+
+  Salle _salle(Map<String, dynamic> ligne) => Salle(
+    id: '${ligne['id']}',
+    code: ligne['code'] as String,
+    hoteId: '${ligne['hote_id']}',
+    livre: ligne['livre'] as String,
+    niveau: _entier(ligne['niveau']),
+    places: _entier(ligne['places']),
+    statut: ligne['statut'] as String,
+    graine: _entier(ligne['graine']),
+    creeeLe: _date(ligne['creee_le']),
+    expireLe: _date(ligne['expire_le']),
+    libre: ligne['libre'] == true,
+    questionIndex: ligne['question_index'] == null
+        ? null
+        : _entier(ligne['question_index']),
+    questionOuverteLe: ligne['question_ouverte_le'] == null
+        ? null
+        : _date(ligne['question_ouverte_le']),
+    phase: ligne['phase'] as String?,
+  );
+}
+
+/// Une salle de partie.
+class Salle {
+  const Salle({
+    required this.id,
+    required this.code,
+    required this.hoteId,
+    required this.livre,
+    required this.niveau,
+    required this.places,
+    required this.statut,
+    required this.graine,
+    required this.creeeLe,
+    required this.expireLe,
+    this.libre = false,
+    this.questionIndex,
+    this.questionOuverteLe,
+    this.phase,
+  });
+
+  final String id;
+  final String code;
+  final String hoteId;
+  final String livre;
+  final int niveau;
+  final int places;
+  final String statut;
+  final int graine;
+  final DateTime creeeLe;
+  final DateTime expireLe;
+
+  /// Ouverte à tous : visible dans la liste des parties ouvertes.
+  final bool libre;
+  final int? questionIndex;
+  final DateTime? questionOuverteLe;
+  final String? phase;
+
+  Salle avec({int? places, String? statut}) => Salle(
+    id: id,
+    code: code,
+    hoteId: hoteId,
+    livre: livre,
+    niveau: niveau,
+    places: places ?? this.places,
+    statut: statut ?? this.statut,
+    graine: graine,
+    creeeLe: creeeLe,
+    expireLe: expireLe,
+    libre: libre,
+    questionIndex: questionIndex,
+    questionOuverteLe: questionOuverteLe,
+    phase: phase,
+  );
+}
+
+/// Un joueur présent dans une salle.
+class JoueurSalle {
+  const JoueurSalle({
+    required this.compteId,
+    required this.nom,
+    required this.absent,
+    this.vuLe,
+    this.score = 0,
+    this.parti = false,
+  });
+
+  final String compteId;
+  final String nom;
+  final bool absent;
+  final DateTime? vuLe;
+  final int score;
+  final bool parti;
+
+  /// Encore dans la partie : ni parti, ni absent depuis 60 s.
+  bool get present => !parti && !absent;
+}
+
+/// Une réponse déjà enregistrée pour une question de partie.
+class ReponseSalle {
+  const ReponseSalle({
+    required this.compteId,
+    required this.points,
+    required this.juste,
+  });
+
+  final String compteId;
+  final int points;
+  final bool juste;
 }
 
 Map<String, Object?> _objetJson(Object? valeur) {

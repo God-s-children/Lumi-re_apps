@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -65,13 +64,25 @@ class LumiereApp extends ConsumerWidget {
 
   /// Sur le Web, le premier démarrage télécharge le corpus : écran de
   /// chargement avec une barre de progression (LUM-092).
+  ///
+  /// L'introduction, elle, n'a pas besoin du corpus : elle se lit pendant
+  /// qu'il se télécharge (LUM-112).
   Widget _selonDonnees(WidgetRef ref, Widget page) {
-    if (!kIsWeb) return page;
+    if (!ref.watch(attendreDonneesProvider)) return page;
     final donnees = ref.watch(coucheDonneesProvider);
     if (donnees.hasError) return EcranErreur(erreur: donnees.error!);
     // `isLoading` : après un passage par un autre onglet, l'ancienne couche,
     // déjà fermée, reste visible le temps que la nouvelle s'ouvre.
-    if (!donnees.hasValue || donnees.isLoading) return const EcranChargement();
-    return page;
+    if (donnees.hasValue && !donnees.isLoading) return page;
+    final adresse = ref
+        .read(routeurProvider)
+        .routeInformationProvider
+        .value
+        .uri
+        .path;
+    final intro =
+        !ref.watch(introVueProvider) &&
+        const ['', '/', '/intro'].contains(adresse);
+    return intro ? page : const EcranChargement();
   }
 }
