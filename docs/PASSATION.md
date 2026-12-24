@@ -1,5 +1,23 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : camarades, blocage et invitations (LUM-155)
+
+**Fait (branche `lum-155-camarades`, depuis `main`)**
+- Serveur : migration `005_camarades.sql` (`liens`, `blocages`, `invitations`), routes dans `lib/api/camarades.dart`, requêtes dans `lib/db/camarades.dart`. Un blocage efface le lien et les invitations, et interdit la même salle dans les deux sens. L'export donne les prénoms des camarades. Supprimer le compte efface tout.
+- Le journal du serveur masque aussi l'identifiant du compte dans l'adresse.
+- Application : proposer ou bloquer sous le classement ; accepter, refuser, retirer, bloquer et débloquer dans le compte ; inviter ses camarades depuis la salle d'attente ; les invitations reçues en haut de « Jouer ensemble », relues toutes les 30 s.
+
+**Trois écarts avec le ticket**
+- Les blocages ont leur propre table, une ligne par sens : si chacun bloque l'autre, lever l'un ne lève pas l'autre.
+- On invite depuis la salle d'attente, et non en choisissant les camarades avant de créer la partie.
+- Une invitation disparaît dès que la salle n'attend plus ou que son code expire (30 minutes), et non au bout de 24 h : elle ne mènerait nulle part.
+
+**À savoir** : la migration porte le numéro 005 parce que #265 prend le 004. L'ordre de fusion n'a pas d'importance, chaque numéro manquant est appliqué. Une fois #265 fusionnée, la liste des parties ouvertes devra cacher celles d'un joueur bloqué ; en attendant, l'entrée est refusée.
+
+**Vérifié** : `camarades_test.dart` (serveur avec PostgreSQL, et application), suites du serveur et de l'application, analyse, écrans regardés de jour et de nuit. **Reste** : un essai à deux appareils, quand le serveur sera déployé.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**
