@@ -367,6 +367,7 @@ class ApiLumiere {
       limite: limite,
     );
     return _json(200, {
+      'base': await magasin.identifiantBase(),
       'evenements': page.evenements,
       'prochainSeq': page.prochainSeq,
       'encore': page.encore,

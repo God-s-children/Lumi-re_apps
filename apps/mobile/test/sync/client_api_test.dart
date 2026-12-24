@@ -49,9 +49,11 @@ void main() {
   test('une page d\'événements est lue', () {
     final page = lirePage(
       200,
-      '{"evenements":[{"event_id":"a"}],"prochainSeq":3,"encore":false}',
+      '{"evenements":[{"event_id":"a"}],"prochainSeq":3,"encore":false,'
+      '"base":"b"}',
     );
     expect(page.prochainSeq, 3);
+    expect(page.base, 'b');
     expect(page.encore, isFalse);
     expect(page.evenements.single['event_id'], 'a');
   });

@@ -1,6 +1,7 @@
 @Tags(['db'])
 library;
 
+import 'package:postgres/postgres.dart';
 import 'package:serveur/auth/verificateur_google.dart';
 import 'package:serveur/db/magasin.dart';
 import 'package:shelf/shelf.dart';
@@ -10,12 +11,13 @@ import '../auth/cles.dart';
 import '../support.dart';
 
 void main() {
+  late Connection connexion;
   late MagasinPostgres magasin;
   late Handler handler;
   final signales = <Object>[];
 
   setUpAll(() async {
-    final connexion = await ouvrirPostgres();
+    connexion = await ouvrirPostgres();
     magasin = await magasinMigre(connexion);
     addTearDown(connexion.close);
   });
@@ -320,5 +322,35 @@ void main() {
     );
     expect(reponse.statusCode, 400);
     expect((await corpsDe(reponse))['idsRefuses'], isEmpty);
+  });
+
+  test('une base recréée se reconnaît, la même garde son identifiant '
+      '(LUM-165)', () async {
+    final jeton = await acces('alice');
+    Future<Object?> lue() async => (await corpsDe(
+      await appel(
+        handler,
+        'GET',
+        '/v1/evenements?depuis=0',
+        entetes: {'authorization': 'Bearer $jeton'},
+      ),
+    ))['base'];
+    final avant = await lue();
+    expect(avant, isA<String>());
+    expect(await lue(), avant);
+    // Un autre démarrage de l'API, sur la même base.
+    expect(await MagasinPostgres(connexion).identifiantBase(), avant);
+
+    // Restaurer, c'est toujours remplir une base neuve.
+    const neuve = 'essai_restauration';
+    await connexion.execute('DROP DATABASE IF EXISTS $neuve');
+    await connexion.execute('CREATE DATABASE $neuve');
+    final autre = await ouvrirPostgres(base: neuve);
+    try {
+      expect(await MagasinPostgres(autre).identifiantBase(), isNot(avant));
+    } finally {
+      await autre.close();
+      await connexion.execute('DROP DATABASE $neuve');
+    }
   });
 }
