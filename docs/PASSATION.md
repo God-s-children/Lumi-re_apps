@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : écrans plus simples (LUM-162)
+
+**Fait (branche `interface-relecture`, depuis `main`)**
+- Accueil : « Choisir un livre » devient « Faire un quiz ». La référence du psaume est plus lisible.
+- Liste des livres : « Jouer ensemble » est un vrai bouton en haut ; la barre de progression n'apparaît que pour un livre commencé.
+- Écran d'un livre : les niveaux verrouillés forment une liste courte, et la façon de les ouvrir n'est dite qu'une fois. Le retour mène à la liste des livres.
+- Fonctions que personne n'appelait, retirées : `accueilBienvenue`, `compterJetonsActifs`, `blankBudget`, `withinSeriesBudget`, `withinQuestionBudget`, `requiresTierB`, `LiveJournal.reload`, `unansweredQuestions`.
+
+**Pour Elie224** : cinq de ces fonctions étaient dans `packages/domain` et une dans `apps/server`. Si tu comptais t'en servir, dis-le et je les remets.
+
+**Vérifié** : suite de l'application, analyse, écrans regardés sur téléphone, sur ordinateur et en mode nuit. **Reste** : un essai sur un vrai téléphone.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**
