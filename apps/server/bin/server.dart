@@ -6,6 +6,7 @@ import 'package:sentry/sentry.dart';
 import 'package:shelf/shelf_io.dart' as io;
 
 import 'package:serveur/api/api.dart';
+import 'package:serveur/auth/cles_google.dart';
 import 'package:serveur/auth/verificateur_google.dart';
 import 'package:serveur/config.dart';
 import 'package:serveur/db/magasin.dart';
@@ -37,10 +38,6 @@ Future<void> main(List<String> arguments) async {
   );
   final dossier = Directory('migrations');
   await migrer(connexion, dossier);
-  // La clé publique Google est lue dans GOOGLE_CERTS_PEM le temps que le
-  // cache JWKS de production soit branché (LUM-140). Sans elle, le
-  // vérificateur refuse tout jeton.
-  final pem = Platform.environment['GOOGLE_CERTS_PEM'] ?? '';
   final corpus = await CorpusPartie.ouvrir();
   if (corpus == null) {
     stderr.writeln(
@@ -50,24 +47,24 @@ Future<void> main(List<String> arguments) async {
   final lexique = corpus == null
       ? ProperNameLexicon(const [])
       : await corpus.lexique();
+  // Le type seulement : le message d'une erreur PostgreSQL peut citer une
+  // valeur, comme une adresse électronique (LUM-143).
+  void signaler(Object erreur) {
+    stderr.writeln('ERREUR ${erreur.runtimeType}');
+    if (config.dsnSentry.isNotEmpty) Sentry.captureException(erreur);
+  }
+
   final api = ApiLumiere(
     config: config,
     magasin: MagasinPostgres(connexion),
     tirer: corpus?.serie,
     versets: corpus?.versets,
     validateur: LexicalAnswerValidator(lexique),
-    google: VerificateurGoogle(
-      clePubliquePem: pem,
+    google: VerificateurGoogle.enLigne(
+      cles: ClesGoogle(signaler: signaler),
       audience: config.googleWebClientId,
     ),
-    // Le type seulement : le message d'une erreur PostgreSQL peut citer une
-    // valeur, comme une adresse électronique (LUM-143).
-    signalerErreur: (erreur) {
-      stderr.writeln('ERREUR ${erreur.runtimeType}');
-      if (config.dsnSentry.isNotEmpty) {
-        Sentry.captureException(erreur);
-      }
-    },
+    signalerErreur: signaler,
   );
   api.jeu.demarrerVeille();
   final port = int.parse(Platform.environment['PORT'] ?? '8080');

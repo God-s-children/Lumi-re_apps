@@ -132,6 +132,14 @@ jobs:
           DATABASE_URL: postgres://lumiere:lumiere@localhost:54329/lumiere
         run: dart test -j 1
 
+      # LUM-149 : sauvegarder, restaurer, comparer, avec les vrais scripts.
+      - name: Sauvegarde et restauration
+        env:
+          CONTENEUR: ${{ job.services.postgres.id }}
+        run: |
+          sudo apt-get install -y -q age rclone > /dev/null
+          bash apps/server/exploitation/essai.sh
+
       # LUM-145, LUM-146 : la synchronisation et les parcours du compte, avec
       # le code de l'application, contre l'API.
       - name: Synchronisation de bout en bout

@@ -66,13 +66,13 @@ void main() {
     port.change(false);
     await tester.pumpAndSettle();
     expect(find.text(_message), findsOneWidget);
-    expect(find.text('Choisir un livre'), findsNothing);
+    expect(find.text('Faire un quiz'), findsNothing);
 
     await tester.tap(find.text('Continuer ici'));
     await tester.pumpAndSettle();
     expect(port.prises, 1);
     expect(find.text(_message), findsNothing);
-    expect(find.text('Choisir un livre'), findsOneWidget);
+    expect(find.text('Faire un quiz'), findsOneWidget);
   });
 
   testWidgets('la place est prise ailleurs, puis rendue : une erreur '
@@ -81,7 +81,7 @@ void main() {
     final conteneur = await ouvrir(tester, port);
     port.change(true);
     await tester.pumpAndSettle();
-    expect(find.text('Choisir un livre'), findsOneWidget);
+    expect(find.text('Faire un quiz'), findsOneWidget);
 
     port.change(false);
     conteneur
@@ -93,7 +93,7 @@ void main() {
 
     port.change(true);
     await tester.pumpAndSettle();
-    expect(find.text('Choisir un livre'), findsOneWidget);
+    expect(find.text('Faire un quiz'), findsOneWidget);
   });
 
   test('les données ne s\'ouvrent pas tant que l\'onglet n\'est pas actif, '

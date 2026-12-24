@@ -1,5 +1,141 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : discussion écrite d'une salle (LUM-153)
+
+**Fait (branche `lum-153-discussion`, depuis `main`)**
+- Serveur : `{"type": "message", "texte": "…"}` sur le canal direct. Relayé aux joueurs de la salle avec le prénom ; refusé s'il est vide, fait plus de 200 caractères, est le onzième en une minute, ou si une question est ouverte. Le refus ne part qu'à celui qui écrit.
+- Rien n'est gardé : ni table, ni mémoire, ni journal. Il n'y a donc rien à effacer à la fin, ni à exporter.
+- `nettoyerMessage` (domaine) : une seule ligne, sans caractères invisibles ni marques qui retournent le texte.
+- Application : `lib/ui/partie/discussion.dart`, toujours en bas de l'écran, dans la salle d'attente, entre deux questions et sous le classement. Pendant une question, le champ est fermé avec « La discussion reprend après la correction. ». Un texte commencé, refusé ou perdu reste dans le champ.
+- Politique de confidentialité : une phrase sur les messages.
+
+**À savoir**
+- La correction dure maintenant 8 secondes au lieu de 3 (choix d'Elie224), pour la lire et pour écrire.
+- Un joueur bloqué pendant que les deux sont encore dans la salle ne reçoit plus les messages de l'autre, et inversement. Rien ne le lui dit.
+- **Parties ouvertes à tous (LUM-161)** : pas de discussion avec des inconnus (accord avec Elie224 dans #265). L'écran la cache si la salle est `libre`, et le serveur la refuse (`fermee`).
+
+**Vérifié** : `messages_partie_test.dart` (vrais canaux WebSocket et PostgreSQL), `discussion_branchee_test.dart` (envoi, refus, silence du serveur, partie ouverte), `discussion_partie_test.dart` (petit téléphone, clavier ouvert, texte à 200 %, jour et nuit).
+
+**Reste** : un essai entre deux vrais appareils, quand le serveur sera déployé.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : boutons muets au clavier (LUM-164)
+
+**Fait (branche `lum-164-clavier-muet`, depuis `main`)**
+- « Nouvelle série », les livres de la table de la Bible, le titre d'un chapitre et la grille des chapitres annoncent maintenant leur focus au lecteur d'écran. Leurs libellés n'ont pas changé.
+- Sur grand écran, la table des livres se lit colonne par colonne (Genèse, Exode…), et non plus en zigzag.
+- `test/ui/accessibilite_test.dart` : sur chaque écran, un bouton touchable doit pouvoir annoncer son focus.
+
+**À savoir** : ne pas poser `Semantics(excludeSemantics: true)` autour d'un bouton, cela cache aussi son focus. Mettre `semanticsLabel` sur le texte, ou `ExcludeSemantics` sur le contenu du bouton.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : matrice de navigateurs (LUM-111, première partie)
+
+**Fait (branche `lum-111-matrice`, depuis `main`)**
+- `docs/qualite/matrice.md` : parcours complet dans Chrome (trois tailles), Firefox et WebKit, et une série commencée dans chacun des 66 livres.
+- Une anomalie trouvée : Firefox ne démarrait pas (#267, corrigé dans #268).
+
+**Reste** : Edge, Safari (Mac et iPhone) et les trois appareils Android, à passer sur de vrais appareils. Le ticket reste ouvert.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : parties ouvertes à tous (LUM-161)
+
+**Fait (branche `lum-161-salon-ouvert`, depuis `main`)**
+- En créant une partie, l'hôte peut l'ouvrir à tous. Elle apparaît dans « Jouer ensemble », et on la rejoint sans code. Par défaut, une partie reste privée.
+- Serveur : migration `004_salles_libres.sql` (colonne `libre`), `libre` dans `POST /v1/parties`, et `GET /v1/parties/libres`. La liste montre 20 parties au plus, sans aucun prénom, et seulement celles qui attendent encore quelqu'un et dont l'hôte est connecté.
+- Le serveur vérifie toutes les 30 s que chaque canal répond : un téléphone qui perd le réseau ne compte plus comme présent.
+- « Jouer ensemble », la création et l'attente expliquent maintenant ce qu'il faut faire.
+- La politique de confidentialité dit que le prénom est montré aux joueurs de la même partie.
+
+**À décider avec Elie224** : l'epic #207 avait écarté le jeu avec des inconnus, faute de modération. Ces parties n'ont ni écrit ni voix ; LUM-153 et LUM-154 devront les laisser fermés quand `libre` est vrai.
+
+**Vérifié** : `parties_salon_test.dart` avec PostgreSQL, `salon_partie_test.dart`, suites du serveur et de l'application, analyse, écrans regardés sur téléphone, sur ordinateur et en mode nuit. **Reste** : un essai à deux appareils, quand le serveur sera déployé et la connexion Google prête.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : camarades, blocage et invitations (LUM-155)
+
+**Fait (branche `lum-155-camarades`, depuis `main`)**
+- Serveur : migration `005_camarades.sql` (`liens`, `blocages`, `invitations`), routes dans `lib/api/camarades.dart`, requêtes dans `lib/db/camarades.dart`. Un blocage efface le lien et les invitations, et interdit la même salle dans les deux sens. L'export donne les prénoms des camarades. Supprimer le compte efface tout.
+- Le journal du serveur masque aussi l'identifiant du compte dans l'adresse.
+- Application : proposer ou bloquer sous le classement ; accepter, refuser, retirer, bloquer et débloquer dans le compte ; inviter ses camarades depuis la salle d'attente ; les invitations reçues en haut de « Jouer ensemble », relues toutes les 30 s.
+
+**Trois écarts avec le ticket**
+- Les blocages ont leur propre table, une ligne par sens : si chacun bloque l'autre, lever l'un ne lève pas l'autre.
+- On invite depuis la salle d'attente, et non en choisissant les camarades avant de créer la partie.
+- Une invitation disparaît dès que la salle n'attend plus ou que son code expire (30 minutes), et non au bout de 24 h : elle ne mènerait nulle part.
+
+**À savoir** : la migration porte le numéro 005 parce que #265 prend le 004. L'ordre de fusion n'a pas d'importance, chaque numéro manquant est appliqué. Une fois #265 fusionnée, la liste des parties ouvertes devra cacher celles d'un joueur bloqué ; en attendant, l'entrée est refusée.
+
+**Vérifié** : `camarades_test.dart` (serveur avec PostgreSQL, et application), suites du serveur et de l'application, analyse, écrans regardés de jour et de nuit. **Reste** : un essai à deux appareils, quand le serveur sera déployé.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : écrans plus simples (LUM-162)
+
+**Fait (branche `interface-relecture`, depuis `main`)**
+- Accueil : « Choisir un livre » devient « Faire un quiz ». La référence du psaume est plus lisible.
+- Liste des livres : « Jouer ensemble » est un vrai bouton en haut ; la barre de progression n'apparaît que pour un livre commencé.
+- Écran d'un livre : les niveaux verrouillés forment une liste courte, et la façon de les ouvrir n'est dite qu'une fois. Le retour mène à la liste des livres.
+- Fonctions que personne n'appelait, retirées : `accueilBienvenue`, `compterJetonsActifs`, `blankBudget`, `withinSeriesBudget`, `withinQuestionBudget`, `requiresTierB`, `LiveJournal.reload`, `unansweredQuestions`.
+
+**Pour Elie224** : cinq de ces fonctions étaient dans `packages/domain` et une dans `apps/server`. Si tu comptais t'en servir, dis-le et je les remets.
+
+**Vérifié** : suite de l'application, analyse, écrans regardés sur téléphone, sur ordinateur et en mode nuit. **Reste** : un essai sur un vrai téléphone.
+
+---
+
+## 24 décembre 2026 — Djo145 (Dev B) : résumés en vidéo (LUM-160)
+
+**Fait (branche `lum-160-videos`, depuis `main`)**
+- Une fenêtre joue le résumé animé du livre : depuis la page d'un chapitre (la vidéo qui raconte ce chapitre), depuis l'écran du quiz d'un livre, et depuis la table des livres pour l'Ancien Testament, le Nouveau et toute la Bible.
+- `lib/video/videos_bible.dart` : 74 vidéos de « BibleProject - Français ». Les 66 livres sont couverts, chaque chapitre a une vidéo et une seule.
+- Sur le Web, le lecteur de YouTube s'affiche dans la fenêtre. Firefox et Safari ne le permettent pas avec l'isolation du site (COEP) : la vidéo s'ouvre dans un onglet. Sur Android, elle s'ouvre dans le navigateur intégré.
+
+**À savoir**
+- Rien n'est demandé à YouTube avant « Regarder ». La politique de confidentialité le dit.
+- Conditions de BibleProject (bibleproject.com/terms) : intégrer est permis à une application gratuite ; copier ou modifier la vidéo ne l'est pas. Son nom et le lien vers son site doivent rester près de la vidéo.
+- Ces résumés sont une explication, pas le texte de la Bible : la fenêtre le dit.
+
+**Vérifié** : `test/ui/video_test.dart` ; lecture réelle dans Chrome avec COOP et COEP. **Reste** : un essai sur un vrai téléphone, et l'accord d'Elie224 sur le contenu des vidéos.
+
+---
+
+## 23 décembre 2026 — Djo145 (Dev B) : clés de Google (LUM-140, partie serveur)
+
+**Fait (branche `lum-140-cles-google`, depuis `main`)**
+- `lib/auth/cles_google.dart` : le serveur lit les clés publiées par Google et les garde le temps indiqué. `GOOGLE_CERTS_PEM`, une clé collée à la main, disparaît : elle aurait cessé de marcher au premier changement de clé.
+- Clés illisibles : 503 au lieu d'un refus, ou les clés déjà lues si on en a. Seul RS256 est accepté.
+- `docs/runbooks/connexion_google.md` : créer le projet Google Cloud, pas à pas.
+
+**À savoir** : `VerificateurGoogle.verifier` est maintenant asynchrone. Le retour de Google sur le Web est choisi avec Elie224 (`response_type=id_token`, trois conditions) : voir D19, qui reste à valider sur un aperçu Cloudflare.
+
+**Vérifié** : tests du serveur ; les clés réelles de Google sont bien lues. Aucun vrai jeton n'a été essayé.
+
+**Reste** : le projet Google Cloud, puis la fenêtre de connexion sur Android et sur le Web.
+
+---
+
+## 23 décembre 2026 — Djo145 (Dev B) : sauvegardes du serveur (LUM-149, première partie)
+
+**Fait (branche `lum-149-sauvegardes`, depuis `main`)**
+- `apps/server/exploitation/sauvegarder.sh` : sauvegarde chiffrée, copiée hors du serveur et contrôlée, 30 jours gardés, alerte si elle échoue ou si le disque dépasse 80 %.
+- `verifier_restauration.sh` : restaure dans un PostgreSQL jetable et compare le nombre de comptes et d'événements.
+- `essai.sh` : les deux à la suite, avec une vieille sauvegarde à purger, une base absente et une archive abîmée. La CI le lance.
+- `docs/runbooks/serveur.md` : mise en place, restauration, panne, surveillance, changement des secrets. `docs/runbooks/restaurations.md` attend le premier procès-verbal.
+- Déploiement (`server.yml`) : `API_TAG` ne valait que pour `pull`, donc `up -d` n'avait pas d'étiquette. Il est maintenant écrit dans `.env`, et un redémarrage à la main garde la bonne version.
+
+**Vérifié** : `essai.sh` sur la base de développement.
+
+**Reste**
+- Tout ce qui demande le serveur : stockage, tâche quotidienne, alerte reçue, première vraie restauration, recette de J5.
+- Après une restauration, les réponses envoyées depuis la sauvegarde manquent au serveur, et les appareils ne les renvoient pas : ils les croient synchronisées. À décider ensemble, par exemple en redemandant tout si le serveur annonce un numéro plus petit que celui de l'appareil.
+
+---
+
 ## 23 décembre 2026 — Djo145 (Dev B) : relecture de la partie (LUM-152)
 
 **Fait (branche `lum-152-corrections`, depuis `main`)** — #254 était déjà fusionnée, voici ce que la relecture a trouvé.

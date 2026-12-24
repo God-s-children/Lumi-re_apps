@@ -28,6 +28,15 @@ class ErreurSalon implements Exception {
   final String message;
 }
 
+/// Une partie ouverte à tous, telle que la liste la montre (LUM-161).
+typedef PartieOuverte = ({
+  String code,
+  String livre,
+  int niveau,
+  int places,
+  int joueurs,
+});
+
 /// Appels du salon. Le courriel n'entre jamais dans ces échanges.
 class ClientSalon {
   ClientSalon({
@@ -51,11 +60,34 @@ class ClientSalon {
     required String livre,
     required int niveau,
     required int places,
+    bool libre = false,
   }) => _poster('/v1/parties', {
     'livre': livre,
     'niveau': niveau,
     'places': places,
+    'libre': libre,
   });
+
+  Future<List<PartieOuverte>> partiesOuvertes() async {
+    final corps = await lire('libres');
+    return [
+      for (final partie in corps['parties']! as List)
+        if (partie case {
+          'code': final String code,
+          'livre': final String livre,
+          'niveau': final int niveau,
+          'places': final int places,
+          'joueurs': final int joueurs,
+        })
+          (
+            code: code,
+            livre: livre,
+            niveau: niveau,
+            places: places,
+            joueurs: joueurs,
+          ),
+    ];
+  }
 
   Future<Map<String, Object?>> rejoindre(String code) =>
       _poster('/v1/parties/$code/rejoindre', const {});
@@ -95,6 +127,24 @@ class ClientSalon {
       jsonEncode({'type': 'auth', 'acces': session().accessToken}),
     );
     return canal;
+  }
+
+  /// Un appel à l'API avec la session, qui lève [ErreurSalon] sur un refus.
+  Future<Map<String, Object?>> appeler(
+    String methode,
+    String chemin, [
+    Map<String, Object?> corps = const {},
+  ]) async {
+    final adresse = Uri.parse('$base$chemin');
+    return _lire(
+      await _avecSession(
+        () => switch (methode) {
+          'GET' => _http.get(adresse, headers: _entetes),
+          'DELETE' => _http.delete(adresse, headers: _entetes),
+          _ => _http.post(adresse, headers: _entetes, body: jsonEncode(corps)),
+        },
+      ),
+    );
   }
 
   Future<Map<String, Object?>> _poster(

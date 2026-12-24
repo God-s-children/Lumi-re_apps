@@ -37,6 +37,44 @@ void main() {
     debugDefaultTargetPlatformOverride = null;
   });
 
+  testWidgets('sur deux colonnes, les livres se lisent colonne par colonne, '
+      'au clavier comme au lecteur d\'écran', (tester) async {
+    final semantique = tester.ensureSemantics();
+    fenetre(tester, 1280, 4000);
+    await ouvrirBible(tester, corpus, '/bible');
+    const debut = ['Genèse', 'Exode', 'Lévitique'];
+    List<String> livres(Iterable<String> libelles) => [
+      for (final l in libelles)
+        if (l.contains(' chapitre')) l.split(',').first,
+    ];
+
+    expect(
+      livres([
+        for (final n in tester.semantics.simulatedAccessibilityTraversal())
+          n.label,
+      ]).take(3),
+      debut,
+    );
+
+    final parTab = <String>[];
+    for (var i = 0; i < 12 && livres(parTab).length < 3; i++) {
+      await tester.sendKeyEvent(LogicalKeyboardKey.tab);
+      await tester.pump();
+      parTab.add(
+        tester
+            .getSemantics(
+              find.byElementPredicate(
+                (e) => e == FocusManager.instance.primaryFocus!.context,
+              ),
+            )
+            .label,
+      );
+    }
+    expect(livres(parTab), debut);
+    semantique.dispose();
+    debugDefaultTargetPlatformOverride = null;
+  });
+
   testWidgets(
     'sur ordinateur, le clavier fait défiler la page lue et la table',
     (tester) async {

@@ -16,23 +16,20 @@ class AppLocalizationsFr extends AppLocalizations {
   String get accueilTitre => 'Accueil';
 
   @override
-  String get accueilBienvenue => 'Bienvenue dans Lumière';
-
-  @override
-  String get accueilCommencer => 'Choisir un livre';
+  String get accueilCommencer => 'Faire un quiz';
 
   @override
   String get accueilLireBible => 'Lire la Bible';
 
   @override
   String get accueilVerset =>
-      'Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.';
+      'Ta parole est une lampe à mes pieds,\nEt une lumière sur mon sentier.';
 
   @override
   String get accueilVersetReference => 'Psaumes 119:105';
 
   @override
-  String get livresTitre => 'Livres';
+  String get livresTitre => 'Choisir un livre';
 
   @override
   String get catalogueChargement => 'Lecture des livres…';
@@ -782,11 +779,46 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get videoVoir => 'Voir la vidéo';
+
+  @override
+  String get videoBible => 'La Bible en vidéo';
+
+  @override
+  String get videoAncienTestament => 'L\'Ancien Testament en vidéo';
+
+  @override
+  String get videoNouveauTestament => 'Le Nouveau Testament en vidéo';
+
+  @override
+  String get videoFermer => 'Fermer';
+
+  @override
+  String get videoRegarder => 'Regarder';
+
+  @override
+  String videoChapitres(int premier, int dernier) {
+    return 'Chapitres $premier à $dernier';
+  }
+
+  @override
+  String get videoAuteur =>
+      'Résumé animé créé par BibleProject, qui en est propriétaire. Il explique avec ses propres mots et ne remplace pas le texte de la Bible.';
+
+  @override
+  String get videoYoutube =>
+      'La vidéo vient de YouTube et demande une connexion internet. YouTube reçoit votre adresse IP seulement si vous la lancez.';
+
+  @override
+  String get videoEchec =>
+      'La vidéo ne s\'est pas ouverte. Vérifiez votre connexion, puis réessayez.';
+
+  @override
   String get aProposConfidentialite => 'Politique de confidentialité';
 
   @override
   String get aProposConfidentialiteTexte =>
-      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.';
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Les messages écrits pendant une partie passent par le serveur et n\'y sont pas gardés. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.';
 
   @override
   String get compteAnnuler => 'Annuler';
@@ -889,6 +921,94 @@ class AppLocalizationsFr extends AppLocalizations {
   String get compteTitre => 'Compte';
 
   @override
+  String get camaradesTitre => 'Camarades';
+
+  @override
+  String get camaradesAucun =>
+      'Personne pour l\'instant. À la fin d\'une partie, vous pouvez proposer à un joueur de devenir camarades.';
+
+  @override
+  String get camaradesChargement => 'Chargement des camarades…';
+
+  @override
+  String get camaradesErreur =>
+      'Cela n\'a pas marché. Vérifiez votre connexion, puis réessayez.';
+
+  @override
+  String get camaradesReessayer => 'Réessayer';
+
+  @override
+  String get camaradesImpossible => 'Ce n\'est pas possible avec ce joueur.';
+
+  @override
+  String camaradesRecue(String nom) {
+    return '$nom propose de devenir camarades';
+  }
+
+  @override
+  String get camaradesAccepter => 'Accepter';
+
+  @override
+  String get camaradesRefuser => 'Refuser';
+
+  @override
+  String get camaradesRetirer => 'Retirer';
+
+  @override
+  String camaradesRetirerQuestion(String nom) {
+    return 'Retirer $nom de vos camarades ?';
+  }
+
+  @override
+  String get camaradesBloquer => 'Bloquer';
+
+  @override
+  String camaradesBloquerQuestion(String nom) {
+    return 'Bloquer $nom ? Vous ne pourrez plus être camarades ni jouer dans la même partie.';
+  }
+
+  @override
+  String get camaradesDebloquer => 'Débloquer';
+
+  @override
+  String get camaradesBloque => 'Compte bloqué';
+
+  @override
+  String get camaradesEnvoyee => 'Demande envoyée';
+
+  @override
+  String get camaradesDeja => 'Camarades';
+
+  @override
+  String get camaradesProposer => 'Devenir camarades';
+
+  @override
+  String get camaradesBilan => 'Rejouer ensemble plus tard';
+
+  @override
+  String get inviterTitre => 'Inviter un camarade';
+
+  @override
+  String get inviterAide =>
+      'L\'invitation apparaît chez votre camarade, dans « Jouer ensemble ».';
+
+  @override
+  String get inviterBouton => 'Inviter';
+
+  @override
+  String get inviterFait => 'Invitation envoyée';
+
+  @override
+  String invitationRecue(String nom) {
+    return '$nom vous invite à jouer';
+  }
+
+  @override
+  String invitationPartie(String livre, int niveau) {
+    return '$livre, niveau $niveau';
+  }
+
+  @override
   String get sauvegardeTitre => 'Sauvegarde';
 
   @override
@@ -944,6 +1064,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get jouerEnsemble => 'Jouer ensemble';
 
   @override
+  String get jouerIntro =>
+      'Répondez ensemble aux mêmes questions, de 2 à 4 joueurs : avec vos proches grâce à un code, ou dans une partie ouverte à tous.';
+
+  @override
   String get jouerSansCompte =>
       'Connectez-vous pour jouer avec d\'autres personnes';
 
@@ -955,6 +1079,57 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get jouerRejoindre => 'Rejoindre';
+
+  @override
+  String get jouerEntrerCode => 'Entrer un code';
+
+  @override
+  String get jouerOuvertes => 'Parties ouvertes à tous';
+
+  @override
+  String get jouerOuvertesAttente => 'Recherche des parties…';
+
+  @override
+  String get jouerOuvertesAucune =>
+      'Aucune partie ouverte en ce moment. Créez la vôtre et ouvrez-la à tous.';
+
+  @override
+  String get jouerOuvertesErreur =>
+      'La liste n\'a pas pu être chargée. Vérifiez votre connexion, puis actualisez.';
+
+  @override
+  String get jouerOuvertesPrenom =>
+      'Les autres joueurs de la partie verront votre prénom.';
+
+  @override
+  String get jouerActualiser => 'Actualiser';
+
+  @override
+  String jouerPartieOuverte(String livre, int niveau) {
+    return '$livre, niveau $niveau';
+  }
+
+  @override
+  String jouerPlacesPrises(int joueurs, int places) {
+    String _temp0 = intl.Intl.pluralLogic(
+      joueurs,
+      locale: localeName,
+      other: '$joueurs joueurs sur $places',
+      one: '1 joueur sur $places',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get jouerLibre => 'Ouverte à tous';
+
+  @override
+  String get jouerLibreOui =>
+      'Tout joueur connecté peut entrer sans code et verra votre prénom.';
+
+  @override
+  String get jouerLibreNon =>
+      'Seules les personnes qui ont le code peuvent entrer.';
 
   @override
   String get jouerLivre => 'Livre';
@@ -973,6 +1148,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get jouerCopier => 'Copier le code';
+
+  @override
+  String get jouerAttenteCode =>
+      'Donnez ce code à vos proches pour qu\'ils entrent.';
+
+  @override
+  String get jouerAttenteLibre =>
+      'Partie ouverte à tous : elle est dans la liste. Vos proches peuvent aussi entrer avec ce code.';
 
   @override
   String get jouerPresents => 'Présents';
@@ -1064,4 +1247,31 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get partieQuitter => 'Quitter';
+
+  @override
+  String get discussionChamp => 'Écrire un message';
+
+  @override
+  String get discussionEnvoyer => 'Envoyer';
+
+  @override
+  String get discussionFermee => 'La discussion reprend après la correction.';
+
+  @override
+  String get discussionVous => 'Vous';
+
+  @override
+  String discussionAuteur(String nom) {
+    return '$nom : ';
+  }
+
+  @override
+  String get discussionDebit =>
+      'Trop de messages. Attendez un peu avant d\'écrire encore.';
+
+  @override
+  String get discussionTropLong => 'Un message fait au plus 200 caractères.';
+
+  @override
+  String get discussionNonEnvoye => 'Le message n\'est pas parti. Réessayez.';
 }
