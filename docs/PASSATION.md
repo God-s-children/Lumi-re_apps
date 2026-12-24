@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : parties ouvertes à tous (LUM-161)
+
+**Fait (branche `lum-161-salon-ouvert`, depuis `main`)**
+- En créant une partie, l'hôte peut l'ouvrir à tous. Elle apparaît dans « Jouer ensemble », et on la rejoint sans code. Par défaut, une partie reste privée.
+- Serveur : migration `004_salles_libres.sql` (colonne `libre`), `libre` dans `POST /v1/parties`, et `GET /v1/parties/libres`. La liste montre 20 parties au plus, sans aucun prénom, et seulement celles qui attendent encore quelqu'un et dont l'hôte est connecté.
+- Le serveur vérifie toutes les 30 s que chaque canal répond : un téléphone qui perd le réseau ne compte plus comme présent.
+- « Jouer ensemble », la création et l'attente expliquent maintenant ce qu'il faut faire.
+- La politique de confidentialité dit que le prénom est montré aux joueurs de la même partie.
+
+**À décider avec Elie224** : l'epic #207 avait écarté le jeu avec des inconnus, faute de modération. Ces parties n'ont ni écrit ni voix ; LUM-153 et LUM-154 devront les laisser fermés quand `libre` est vrai.
+
+**Vérifié** : `parties_salon_test.dart` avec PostgreSQL, `salon_partie_test.dart`, suites du serveur et de l'application, analyse, écrans regardés sur téléphone, sur ordinateur et en mode nuit. **Reste** : un essai à deux appareils, quand le serveur sera déployé et la connexion Google prête.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**
