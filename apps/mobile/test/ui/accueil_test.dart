@@ -1,5 +1,5 @@
 // L'accueil : la scène de la Bible ouverte sur tout l'écran, le nom, le
-// verset, « Lire la Bible » et « Choisir un livre ». Rien ne déborde, même
+// verset, « Lire la Bible » et « Faire un quiz ». Rien ne déborde, même
 // sur un petit téléphone avec un grand texte ; « Lire la Bible » plonge dans
 // la page puis ouvre la lecture (`/bible`).
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -97,7 +97,7 @@ void main() {
     expect(find.text('Lumière'), findsOneWidget);
     expect(
       find.text(
-        'Ta parole est une lampe à mes pieds, '
+        'Ta parole est une lampe à mes pieds,\n'
         'Et une lumière sur mon sentier.',
       ),
       findsOneWidget,
@@ -105,7 +105,7 @@ void main() {
     expect(find.text('Psaumes 119:105'), findsOneWidget);
     expect(find.widgetWithText(FilledButton, 'Lire la Bible'), findsOneWidget);
     expect(
-      find.widgetWithText(OutlinedButton, 'Choisir un livre'),
+      find.widgetWithText(OutlinedButton, 'Faire un quiz'),
       findsOneWidget,
     );
     expect(find.byTooltip('Paramètres'), findsOneWidget);
@@ -145,7 +145,7 @@ void main() {
           expect(tester.takeException(), isNull);
 
           // La page défile jusqu'au dernier bouton s'il le faut.
-          final choisir = find.text('Choisir un livre');
+          final choisir = find.text('Faire un quiz');
           await tester.scrollUntilVisible(
             choisir,
             100,
@@ -166,7 +166,7 @@ void main() {
     fenetre(tester, const Size(1440, 900));
     await ouvrir(tester);
     final lire = tester.getRect(find.text('Lire la Bible'));
-    final choisir = tester.getRect(find.text('Choisir un livre'));
+    final choisir = tester.getRect(find.text('Faire un quiz'));
     // Les deux boutons côte à côte, de part et d'autre du milieu.
     expect(lire.center.dy, closeTo(choisir.center.dy, 1));
     expect(lire.right, lessThan(720));
@@ -214,7 +214,7 @@ void main() {
     await tester.tap(find.text('Lire la Bible'));
     await tester.pump();
     await tester.pump(EcranAccueil.dureeVoyage ~/ 4);
-    await tester.tap(find.text('Choisir un livre'), warnIfMissed: false);
+    await tester.tap(find.text('Faire un quiz'), warnIfMissed: false);
     await tester.tap(find.byTooltip('Paramètres'), warnIfMissed: false);
     await tester.pump();
     expect(adresse(routeur), '/');
@@ -237,7 +237,7 @@ void main() {
     expect(adresse(routeur), '/');
     expect(opaciteAccueil(tester), 1);
     // Et les boutons répondent de nouveau.
-    await tester.tap(find.text('Choisir un livre'));
+    await tester.tap(find.text('Faire un quiz'));
     await tester.pumpAndSettle();
     expect(adresse(routeur), '/livres');
   });
@@ -257,9 +257,9 @@ void main() {
     expect(adresse(routeur), '/bible');
   });
 
-  testWidgets('« Choisir un livre » mène aux livres', (tester) async {
+  testWidgets('« Faire un quiz » mène aux livres', (tester) async {
     final routeur = await ouvrir(tester);
-    await tester.tap(find.text('Choisir un livre'));
+    await tester.tap(find.text('Faire un quiz'));
     await tester.pumpAndSettle();
     expect(adresse(routeur), '/livres');
   });

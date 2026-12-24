@@ -1,6 +1,8 @@
 // LUM-101 : sur chaque écran, de jour comme de nuit, les cibles font au
 // moins 48 dp et ont un libellé, le texte respecte le contraste AA, et rien
 // n'est coupé quand le texte est agrandi à 200 %.
+import 'dart:ui' show Tristate;
+
 import 'package:domain/domain.dart';
 import 'package:domain/testing/testing.dart';
 import 'package:flutter/rendering.dart';
@@ -76,6 +78,31 @@ Future<void> _regles(WidgetTester tester, {bool contraste = true}) async {
   if (contraste) {
     await expectLater(tester, meetsGuideline(textContrastGuideline));
   }
+  expect(_boutonsMuets(tester), isEmpty);
+}
+
+/// Les boutons que Tab atteint sans que le lecteur d'écran le sache
+/// (LUM-164) : un `Semantics(excludeSemantics: true)` posé autour d'un
+/// bouton cache aussi qu'il a le focus.
+List<String> _boutonsMuets(WidgetTester tester) {
+  final muets = <String>[];
+  bool visiter(SemanticsNode noeud) {
+    final donnees = noeud.getSemanticsData();
+    if (donnees.flagsCollection.isButton &&
+        donnees.hasAction(SemanticsAction.tap) &&
+        // Le fond d'une fenêtre, posé par Flutter, se ferme avec Échap.
+        donnees.label != 'Ignorer' &&
+        donnees.flagsCollection.isFocused == Tristate.none) {
+      muets.add(donnees.label);
+    }
+    noeud.visitChildren(visiter);
+    return true;
+  }
+
+  visiter(
+    tester.binding.renderViews.single.owner!.semanticsOwner!.rootSemanticsNode!,
+  );
+  return muets;
 }
 
 /// Un élément d'écran seul, dans le thème de l'application.
@@ -268,6 +295,18 @@ void main() {
       }
     });
   }
+
+  testWidgets('la grille des chapitres : cibles, libellés, contraste', (
+    tester,
+  ) async {
+    final semantique = tester.ensureSemantics();
+    await _ouvrir(tester, '/bible/Mark/4', nuit: false, echelle: 1);
+    await tester.tap(find.byIcon(Icons.expand_more));
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('Chapitre 4'), findsOneWidget);
+    await _regles(tester);
+    semantique.dispose();
+  });
 
   group('texte à 200 %', () {
     // En dernier : les contrastes se mesurent avec la police des tests, aux

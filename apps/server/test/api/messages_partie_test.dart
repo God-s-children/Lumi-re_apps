@@ -100,12 +100,16 @@ void main() {
     'authorization': 'Bearer ${session['accessToken']}',
   };
 
-  Future<String> creer(Map<String, Object?> hote, int places) async {
+  Future<String> creer(
+    Map<String, Object?> hote,
+    int places, {
+    bool libre = false,
+  }) async {
     final reponse = await appel(
       handler,
       'POST',
       '/v1/parties',
-      corps: {'livre': 'Mark', 'niveau': 1, 'places': places},
+      corps: {'livre': 'Mark', 'niveau': 1, 'places': places, 'libre': libre},
       entetes: auth(hote),
     );
     return (await corpsDe(reponse))['code'] as String;
@@ -271,5 +275,19 @@ void main() {
     await attendre(() => chezAnne.refus.isNotEmpty, 'le refus');
     expect(chezAnne.refus, ['annulee']);
     expect(chezAnne.messages, isEmpty);
+  });
+
+  test('pas de discussion dans une partie ouverte à tous', () async {
+    final anne = await connecter('Anne');
+    final paul = await connecter('Paul');
+    final code = await creer(anne, 3, libre: true);
+    await poster(paul, '/v1/parties/$code/rejoindre');
+    final chezAnne = await brancher(anne, code);
+    final chezPaul = await brancher(paul, code);
+
+    chezAnne.ecrire('Bonjour');
+    await attendre(() => chezAnne.refus.isNotEmpty, 'le refus');
+    expect(chezAnne.refus, ['fermee']);
+    expect(chezPaul.messages, isEmpty);
   });
 }

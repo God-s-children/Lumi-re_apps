@@ -14,6 +14,8 @@ class EcranJouerEnsemble extends StatelessWidget {
     required this.onCompte,
     required this.onCreer,
     required this.onRejoindre,
+    this.ouvertes,
+    this.invitations,
     super.key,
   });
 
@@ -21,6 +23,12 @@ class EcranJouerEnsemble extends StatelessWidget {
   final VoidCallback onCompte;
   final VoidCallback onCreer;
   final VoidCallback onRejoindre;
+
+  /// Liste des parties ouvertes à tous, montrée une fois connecté.
+  final Widget? ouvertes;
+
+  /// Invitations de camarades, montrées une fois connecté (LUM-155).
+  final Widget? invitations;
 
   @override
   Widget build(BuildContext context) {
@@ -31,6 +39,8 @@ class EcranJouerEnsemble extends StatelessWidget {
         builder: (context, marges) => ListView(
           padding: marges.add(const EdgeInsets.all(16)),
           children: [
+            Text(l10n.jouerIntro),
+            const SizedBox(height: 16),
             if (!connecte) ...[
               Text(l10n.jouerSansCompte),
               const SizedBox(height: 16),
@@ -39,12 +49,14 @@ class EcranJouerEnsemble extends StatelessWidget {
                 child: Text(l10n.jouerVersCompte),
               ),
             ] else ...[
+              ?invitations,
               FilledButton(onPressed: onCreer, child: Text(l10n.jouerCreer)),
               const SizedBox(height: 12),
               OutlinedButton(
                 onPressed: onRejoindre,
-                child: Text(l10n.jouerRejoindre),
+                child: Text(l10n.jouerEntrerCode),
               ),
+              if (ouvertes != null) ...[const SizedBox(height: 24), ouvertes!],
             ],
           ],
         ),
@@ -62,7 +74,7 @@ class EcranCreerPartie extends StatefulWidget {
     super.key,
   });
 
-  final void Function(String livre, int niveau, int places) onCreer;
+  final void Function(String livre, int niveau, int places, bool libre) onCreer;
   final String? erreur;
   final bool occupe;
 
@@ -74,6 +86,7 @@ class _EcranCreerPartieState extends State<EcranCreerPartie> {
   String _livre = 'Mark';
   int _niveau = 1;
   int _places = 2;
+  bool _libre = false;
 
   @override
   Widget build(BuildContext context) {
@@ -112,6 +125,7 @@ class _EcranCreerPartieState extends State<EcranCreerPartie> {
             ),
             const SizedBox(height: 12),
             Text(l10n.jouerPlaces),
+            const SizedBox(height: 8),
             SegmentedButton<int>(
               segments: const [
                 ButtonSegment(value: 2, label: Text('2')),
@@ -122,6 +136,14 @@ class _EcranCreerPartieState extends State<EcranCreerPartie> {
               onSelectionChanged: (choix) =>
                   setState(() => _places = choix.single),
             ),
+            const SizedBox(height: 12),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: Text(l10n.jouerLibre),
+              subtitle: Text(_libre ? l10n.jouerLibreOui : l10n.jouerLibreNon),
+              value: _libre,
+              onChanged: (valeur) => setState(() => _libre = valeur),
+            ),
             if (widget.erreur != null) ...[
               const SizedBox(height: 12),
               Text(widget.erreur!),
@@ -130,7 +152,7 @@ class _EcranCreerPartieState extends State<EcranCreerPartie> {
             FilledButton(
               onPressed: widget.occupe
                   ? null
-                  : () => widget.onCreer(_livre, _niveau, _places),
+                  : () => widget.onCreer(_livre, _niveau, _places, _libre),
               child: Text(l10n.jouerCreerBouton),
             ),
           ],
@@ -214,7 +236,9 @@ class EcranAttentePartie extends StatelessWidget {
     required this.onCommencer,
     this.annulee = false,
     this.ouverte = true,
+    this.libre = false,
     this.erreur,
+    this.suite,
     this.discussion,
     super.key,
   });
@@ -225,10 +249,16 @@ class EcranAttentePartie extends StatelessWidget {
   final bool hote;
   final bool annulee;
   final bool ouverte;
+
+  /// Dans la liste des parties ouvertes à tous.
+  final bool libre;
   final String? erreur;
   final VoidCallback onCopier;
   final VoidCallback onAnnuler;
   final VoidCallback onCommencer;
+
+  /// Sous les boutons, tant que la salle attend (LUM-155).
+  final Widget? suite;
 
   /// En bas de l'écran (LUM-153).
   final Widget? discussion;
@@ -236,6 +266,7 @@ class EcranAttentePartie extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final textes = Theme.of(context).textTheme;
     return Scaffold(
       appBar: barreTitre(context, l10n.jouerEnsemble),
       body: avecDiscussion(
@@ -246,17 +277,39 @@ class EcranAttentePartie extends StatelessWidget {
               if (annulee)
                 Text(l10n.jouerAnnulee)
               else ...[
-                Text(l10n.jouerCode),
-                Text(
-                  code,
-                  textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.displaySmall,
+                Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      children: [
+                        Text(l10n.jouerCode),
+                        Text(
+                          code,
+                          textAlign: TextAlign.center,
+                          style: textes.displaySmall,
+                        ),
+                        TextButton(
+                          onPressed: onCopier,
+                          child: Text(l10n.jouerCopier),
+                        ),
+                        Text(
+                          libre
+                              ? l10n.jouerAttenteLibre
+                              : l10n.jouerAttenteCode,
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
+                  ),
                 ),
-                TextButton(onPressed: onCopier, child: Text(l10n.jouerCopier)),
-                const SizedBox(height: 12),
-                Text(l10n.jouerPresents),
-                for (final nom in presents) Text(nom),
-                const SizedBox(height: 8),
+                const SizedBox(height: 16),
+                Text(l10n.jouerPresents, style: textes.titleMedium),
+                for (final nom in presents)
+                  ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    leading: const Icon(Icons.person_outline),
+                    title: Text(nom),
+                  ),
                 Text(l10n.jouerAttendus(attendus < 0 ? 0 : attendus)),
                 if (erreur != null) ...[
                   const SizedBox(height: 12),
@@ -264,15 +317,18 @@ class EcranAttentePartie extends StatelessWidget {
                 ],
                 if (ouverte) ...[
                   const SizedBox(height: 16),
-                  OutlinedButton(
-                    onPressed: onAnnuler,
-                    child: Text(hote ? l10n.jouerAnnuler : l10n.jouerQuitter),
-                  ),
-                  if (hote && presents.length >= 2 && attendus > 0)
+                  if (hote && presents.length >= 2 && attendus > 0) ...[
                     FilledButton(
                       onPressed: onCommencer,
                       child: Text(l10n.jouerCommencer),
                     ),
+                    const SizedBox(height: 12),
+                  ],
+                  OutlinedButton(
+                    onPressed: onAnnuler,
+                    child: Text(hote ? l10n.jouerAnnuler : l10n.jouerQuitter),
+                  ),
+                  if (suite != null) ...[const SizedBox(height: 24), suite!],
                 ],
               ],
             ],

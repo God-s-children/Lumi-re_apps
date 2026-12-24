@@ -8,6 +8,7 @@ import '../../l10n/gen/app_localizations.dart';
 import '../../sync/connexion_compte.dart';
 import '../../sync/session_compte.dart';
 import '../../sync/synchroniseur.dart';
+import '../camarades/camarades.dart';
 import 'ecran_compte.dart';
 
 /// Écran Compte branché sur la session locale et, s'il y a un compte, sur
@@ -32,6 +33,7 @@ class EcranCompteBranche extends ConsumerWidget {
       onDeconnexion: (garder) => _deconnecter(context, ref, garder: garder),
       onExporter: () => _exporter(context, ref),
       onSupprimer: () => _supprimer(context, ref),
+      suite: session.connecte ? const SectionCamarades() : null,
     );
   }
 

@@ -13,6 +13,7 @@ import 'package:shelf_router/shelf_router.dart';
 import 'package:shelf_web_socket/shelf_web_socket.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 
+import '../auth/cles_google.dart';
 import '../auth/jetons.dart';
 import '../auth/verificateur_google.dart';
 import '../config.dart';
@@ -21,6 +22,8 @@ import '../partie/capacite.dart';
 import '../partie/jeu.dart';
 import '../partie/prenom.dart';
 import '../partie/salon.dart';
+
+part 'camarades.dart';
 
 /// Journal du serveur. Il ne reçoit jamais le corps des requêtes, les
 /// jetons ni les adresses électroniques (LUM-143).
@@ -122,6 +125,7 @@ class ApiLumiere {
          versets: versets,
          validateur: validateur,
          maintenant: maintenant,
+         signalerErreur: signalerErreur,
          pauseCloture: pauseCloture,
        );
 
@@ -150,11 +154,22 @@ class ApiLumiere {
       ..delete('/v1/compte', _supprimer)
       ..get('/v1/compte/export', _exporter)
       ..post('/v1/parties', _creerPartie)
+      // Avant <code>. Aucun code ne vaut LIBRES : l'alphabet n'a pas de I.
+      ..get('/v1/parties/libres', _partiesLibres)
       ..get('/v1/parties/<code>', _lirePartie)
       ..post('/v1/parties/<code>/rejoindre', _rejoindre)
       ..post('/v1/parties/<code>/quitter', _quitter)
       ..post('/v1/parties/<code>/places', _places)
-      ..post('/v1/parties/<code>/reponse', _reponse);
+      ..post('/v1/parties/<code>/reponse', _reponse)
+      ..post('/v1/parties/<code>/inviter', _inviter)
+      ..get('/v1/invitations', _invitations)
+      ..get('/v1/camarades', _camarades)
+      ..post('/v1/camarades', _demander)
+      ..post('/v1/camarades/<compte>/accepter', _accepter)
+      ..post('/v1/camarades/<compte>/refuser', _refuser)
+      ..delete('/v1/camarades/<compte>', _retirer)
+      ..post('/v1/blocages', _bloquer)
+      ..delete('/v1/blocages/<compte>', _debloquer);
 
     final pipeline = Pipeline()
         .addMiddleware(_journaliser())
@@ -195,9 +210,12 @@ class ApiLumiere {
     }
     final IdentiteGoogle identite;
     try {
-      identite = google.verifier(idToken);
+      identite = await google.verifier(idToken);
     } on JWTException {
       return _erreur(401, 'jeton', 'Jeton Google refusé.');
+    } on ClesIndisponibles catch (erreur) {
+      signalerErreur?.call(erreur);
+      return _erreur(503, 'google', 'La connexion Google ne répond pas.');
     }
     final utilisateur = await magasin.utilisateurParGoogle(
       id: uuidV4(),
@@ -399,8 +417,12 @@ class ApiLumiere {
     final livre = carte['livre'];
     final niveau = carte['niveau'];
     final places = carte['places'];
+    final libre = carte['libre'] ?? false;
     if (livre is! String || livre.isEmpty || niveau is! int || places is! int) {
       return _erreur(400, 'requete', 'livre, niveau et places sont requis.');
+    }
+    if (libre is! bool) {
+      return _erreur(400, 'requete', 'libre doit être vrai ou faux.');
     }
     if (!placesAcceptees(places)) {
       return _erreur(400, 'places', 'Choisissez 2, 3 ou 4 places.');
@@ -440,11 +462,43 @@ class ApiLumiere {
       graine: _tirage.nextInt(0x7fffffff),
       creeeLe: maintenantUtc,
       expireLe: expire,
+      libre: libre,
     );
     return _json(200, {
       'code': code,
       'places': places,
       'expireLe': expire.toIso8601String(),
+    });
+  }
+
+  /// Parties ouvertes à tous. Aucun prénom n'en sort : les joueurs ne se
+  /// voient qu'une fois dans la même salle.
+  Future<Response> _partiesLibres(Request requete) async {
+    final session = _session(requete);
+    if (session is Response) return session;
+    final jeton = session as JetonAcces;
+    if (!_debitUtilisateur(jeton)) {
+      return _erreur(429, 'debit', 'Trop de requêtes.');
+    }
+    final salles = await magasin.sallesLibres(
+      maintenant(),
+      compte: jeton.userId,
+    );
+    return _json(200, {
+      'parties': [
+        for (final (:salle, :joueurs)
+            in salles
+                // Sans hôte devant son écran, personne ne lancerait la partie.
+                .where((s) => salon.present(s.salle.code, s.salle.hoteId))
+                .take(20))
+          {
+            'code': salle.code,
+            'livre': salle.livre,
+            'niveau': salle.niveau,
+            'places': salle.places,
+            'joueurs': joueurs,
+          },
+      ],
     });
   }
 
@@ -482,6 +536,13 @@ class ApiLumiere {
       }
       if (ouverte.statut != 'attente') {
         return _erreur(409, 'en_cours', 'La partie a déjà commencé.');
+      }
+      if (await magasin.bloqueDansSalle(
+        ouverte.id,
+        jeton.userId,
+        session: tx,
+      )) {
+        return _refusBlocage;
       }
       final joueurs = await magasin.joueursDe(ouverte.id, session: tx);
       if (joueurs.length >= ouverte.places) {
@@ -712,6 +773,7 @@ class ApiLumiere {
       'livre': salle.livre,
       'niveau': salle.niveau,
       'places': salle.places,
+      'libre': salle.libre,
       'statut': salle.statut,
       'hoteId': salle.hoteId,
       'expireLe': salle.expireLe.toIso8601String(),
@@ -752,7 +814,9 @@ class ApiLumiere {
     final deja = _jetonWebsocket(requete);
     final handler = webSocketHandler((canal, _) {
       _brancherWebsocket(canal, code, deja);
-    });
+      // Un téléphone qui perd le réseau ne ferme pas son canal : sans ce
+      // contrôle, son hôte resterait compté présent.
+    }, pingInterval: const Duration(seconds: 30));
     return await handler(requete);
   }
 
@@ -797,7 +861,13 @@ class ApiLumiere {
       (brut) {
         if (entre) {
           final id = compte;
-          if (id != null) unawaited(jeu.vu(code, id));
+          if (id != null) {
+            unawaited(
+              jeu.vu(code, id).onError<Object>((erreur, _) {
+                signalerErreur?.call(erreur);
+              }),
+            );
+          }
           if (id != null) unawaited(_discuter(canal, code, id, brut));
           return;
         }
@@ -858,6 +928,10 @@ class ApiLumiere {
                 .firstOrNull;
       if (salle == null || joueur == null) {
         return refuser('interdit', 'Vous n\'êtes pas dans cette salle.');
+      }
+      // Une partie ouverte à tous réunit des inconnus (LUM-161).
+      if (salle.libre) {
+        return refuser('fermee', 'Pas de discussion dans une partie ouverte.');
       }
       if (salle.statut == 'annulee') {
         return refuser('annulee', 'La partie a été annulée');
@@ -1094,8 +1168,11 @@ class ApiLumiere {
       _json(statut, {'erreur': code, 'message': message});
 }
 
-String _cheminJournal(String chemin) =>
-    chemin.replaceFirst(RegExp(r'v1/parties/[^/]+'), 'v1/parties/*');
+/// Ni code de salle, ni identifiant de compte dans le journal.
+String _cheminJournal(String chemin) => chemin.replaceFirstMapped(
+  RegExp(r'v1/(parties|camarades|blocages)/[^/]+'),
+  (m) => 'v1/${m[1]}/*',
+);
 
 bool _uuid(String valeur) => RegExp(
   r'^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$',

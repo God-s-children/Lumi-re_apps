@@ -83,7 +83,7 @@ void main() {
       );
       expect(find.text('Niveau 2'), findsOneWidget);
       expect(find.text('Verrouillé'), findsOneWidget);
-      expect(find.byIcon(Icons.lock), findsOneWidget);
+      expect(find.byIcon(Icons.lock_outline), findsOneWidget);
       expect(
         find.text('Validez 2 séries du niveau précédent pour l\'ouvrir.'),
         findsOneWidget,
@@ -91,6 +91,19 @@ void main() {
       // Aucun bouton pour y jouer.
       expect(find.byType(FilledButton), findsNothing);
       expect(appels.series, isEmpty);
+    });
+
+    testWidgets('plusieurs verrouillés : comment ouvrir n\'est dit qu\'une '
+        'fois', (tester) async {
+      await afficher(
+        tester,
+        livre(const [
+          EtatNiveau(niveau: 2, etat: LevelState.locked, seriesValidees: 0),
+          EtatNiveau(niveau: 3, etat: LevelState.locked, seriesValidees: 0),
+        ]),
+      );
+      expect(find.text('Verrouillé'), findsNWidgets(2));
+      expect(find.textContaining('Validez 2 séries'), findsOneWidget);
     });
 
     testWidgets('ouvert : « Nouvelle série »', (tester) async {

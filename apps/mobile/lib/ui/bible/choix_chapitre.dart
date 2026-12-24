@@ -65,11 +65,9 @@ class _GrilleChapitres extends StatelessWidget {
                 final n = i + 1;
                 final choisi = n == courant;
                 return Semantics(
+                  container: true,
                   button: true,
                   selected: choisi,
-                  label: l10n.bibleChapitre(n),
-                  excludeSemantics: true,
-                  onTap: () => Navigator.of(context).pop(n),
                   child: Material(
                     color: choisi ? palette.lampeVoile : Colors.transparent,
                     shape: RoundedRectangleBorder(
@@ -86,6 +84,7 @@ class _GrilleChapitres extends StatelessWidget {
                       child: Center(
                         child: Text(
                           '$n',
+                          semanticsLabel: l10n.bibleChapitre(n),
                           style: TextStyle(
                             fontFamily: policeLecture,
                             fontSize: 18,

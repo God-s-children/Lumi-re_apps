@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
 import 'package:lumiere/ui/screens/ecran_salon.dart';
+import 'package:lumiere/ui/screens/parties_ouvertes.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -49,13 +50,15 @@ void main() {
     String? livre;
     int? niveau;
     int? places;
+    bool? libre;
     await monter(
       tester,
       EcranCreerPartie(
-        onCreer: (l, n, p) {
+        onCreer: (l, n, p, ouverte) {
           livre = l;
           niveau = n;
           places = p;
+          libre = ouverte;
         },
       ),
     );
@@ -69,13 +72,65 @@ void main() {
     expect(livre, 'Mark');
     expect(niveau, 1);
     expect(places, 4);
+    expect(libre, isFalse, reason: 'une partie est privée par défaut');
+
+    await tester.tap(find.text('Ouverte à tous'));
+    await tester.pump();
+    expect(find.textContaining('verra votre prénom'), findsOneWidget);
+    await tester.tap(find.text('Créer la partie'));
+    expect(libre, isTrue);
+  });
+
+  testWidgets('la liste des parties ouvertes se rejoint et se recharge', (
+    tester,
+  ) async {
+    var chargements = 0;
+    String? rejointe;
+    await monter(
+      tester,
+      EcranJouerEnsemble(
+        connecte: true,
+        onCompte: () {},
+        onCreer: () {},
+        onRejoindre: () {},
+        ouvertes: PartiesOuvertes(
+          charger: () async => switch (++chargements) {
+            1 => throw Exception('réseau coupé'),
+            2 => [
+              (code: 'AB23CD', livre: 'Mark', niveau: 2, places: 3, joueurs: 1),
+            ],
+            _ => const [],
+          },
+          rejoindre: (code) async {
+            rejointe = code;
+            return 'La salle est pleine';
+          },
+        ),
+      ),
+      taille: const Size(360, 640),
+    );
+    await tester.pump();
+    expect(find.textContaining('n\'a pas pu être chargée'), findsOneWidget);
+
+    await tester.tap(find.byTooltip('Actualiser'));
+    await tester.pumpAndSettle();
+    expect(find.text('Marc, niveau 2'), findsOneWidget);
+    expect(find.text('1 joueur sur 3'), findsOneWidget);
+
+    await tester.ensureVisible(find.text('Rejoindre'));
+    await tester.tap(find.text('Rejoindre'));
+    await tester.pumpAndSettle();
+    expect(rejointe, 'AB23CD');
+    expect(find.text('La salle est pleine'), findsOneWidget);
+    expect(find.textContaining('Aucune partie ouverte'), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('un second toucher ne crée pas une autre salle', (tester) async {
     var appels = 0;
     await monter(
       tester,
-      EcranCreerPartie(occupe: true, onCreer: (_, _, _) => appels++),
+      EcranCreerPartie(occupe: true, onCreer: (_, _, _, _) => appels++),
     );
     await tester.tap(find.text('Créer la partie'));
     expect(appels, 0);

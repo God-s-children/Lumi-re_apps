@@ -30,8 +30,8 @@ void main() {
     return '${morceaux[0]}.${morceaux[1]}.$alt';
   }
 
-  test('un jeton signé par la clé de test est accepté', () {
-    final identite = verificateur.verifier(jeton());
+  test('un jeton signé par la clé de test est accepté', () async {
+    final identite = await verificateur.verifier(jeton());
     expect(identite.sub, 'google-sub-1');
     expect(identite.email, 'personne@example.com');
   });

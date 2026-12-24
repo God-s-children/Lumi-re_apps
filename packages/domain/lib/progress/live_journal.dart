@@ -44,9 +44,4 @@ class LiveJournal {
     }
     return added;
   }
-
-  /// Recharge [state] depuis le magasin (après sync externe rare).
-  Future<void> reload() async {
-    _state = projectJournal(await _store.all());
-  }
 }
