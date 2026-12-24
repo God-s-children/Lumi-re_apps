@@ -798,6 +798,7 @@ class ApiLumiere {
         if (entre) {
           final id = compte;
           if (id != null) unawaited(jeu.vu(code, id));
+          if (id != null) unawaited(_discuter(canal, code, id, brut));
           return;
         }
         if (deja != null) return;
@@ -812,6 +813,79 @@ class ApiLumiere {
       onDone: () => salon.retirer(code, canal),
       onError: (_) => salon.retirer(code, canal),
     );
+  }
+
+  /// Relaie un message écrit aux joueurs de la salle (LUM-153). Il n'est
+  /// gardé nulle part : ni table, ni mémoire, ni journal.
+  Future<void> _discuter(
+    WebSocketChannel canal,
+    String code,
+    String compteId,
+    Object? brut,
+  ) async {
+    void refuser(String erreur, String texte) {
+      try {
+        canal.sink.add(
+          jsonEncode({'type': 'refus', 'erreur': erreur, 'message': texte}),
+        );
+      } on StateError {
+        // Le canal vient de se fermer : plus personne à prévenir.
+      }
+    }
+
+    const tropLong = 'Un message fait au plus $longueurMaxMessage caractères.';
+    try {
+      // Bien plus que 200 caractères une fois écrits en JSON.
+      if (brut is! String) return;
+      if (brut.length > 4000) return refuser('trop_long', tropLong);
+      final Object? lu;
+      try {
+        lu = jsonDecode(brut);
+      } on FormatException {
+        return;
+      }
+      if (lu is! Map || lu['type'] != 'message') return;
+      final texte = nettoyerMessage('${lu['texte'] ?? ''}');
+      if (texte.isEmpty) return refuser('vide', 'Le message est vide.');
+      if (texte.runes.length > longueurMaxMessage) {
+        return refuser('trop_long', tropLong);
+      }
+      final salle = await magasin.salleParCode(code);
+      final joueur = salle == null
+          ? null
+          : (await magasin.joueursDe(salle.id))
+                .where((j) => j.compteId == compteId && !j.parti)
+                .firstOrNull;
+      if (salle == null || joueur == null) {
+        return refuser('interdit', 'Vous n\'êtes pas dans cette salle.');
+      }
+      if (salle.statut == 'annulee') {
+        return refuser('annulee', 'La partie a été annulée');
+      }
+      // Pendant une question, un message pourrait donner la réponse.
+      if (salle.statut == 'enCours' && salle.phase != 'cloture') {
+        return refuser(
+          'question_en_cours',
+          'La discussion reprend après la correction.',
+        );
+      }
+      if (!limiteur.autoriser(
+        'message:$compteId',
+        maximum: 10,
+        fenetre: const Duration(minutes: 1),
+      )) {
+        return refuser('debit', 'Trop de messages. Attendez un peu.');
+      }
+      salon.diffuser(code, {
+        'type': 'message',
+        'compteId': compteId,
+        'nom': joueur.nom,
+        'texte': texte,
+      });
+    } on Object catch (erreur) {
+      signalerErreur?.call(erreur);
+      refuser('erreur', 'Le message n\'est pas parti.');
+    }
   }
 
   JetonAcces? _jetonMessage(Object? brut) {
