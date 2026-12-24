@@ -1,5 +1,15 @@
 # Passation entre développeurs
 
+## 24 décembre 2026 — Djo145 (Dev B) : boutons muets au clavier (LUM-164)
+
+**Fait (branche `lum-164-clavier-muet`, depuis `main`)**
+- « Nouvelle série », les livres de la table de la Bible, le titre d'un chapitre et la grille des chapitres annoncent maintenant leur focus au lecteur d'écran. Leurs libellés n'ont pas changé.
+- `test/ui/accessibilite_test.dart` : sur chaque écran, un bouton touchable doit pouvoir annoncer son focus.
+
+**À savoir** : ne pas poser `Semantics(excludeSemantics: true)` autour d'un bouton, cela cache aussi son focus. Mettre `semanticsLabel` sur le texte, ou `ExcludeSemantics` sur le contenu du bouton.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**
