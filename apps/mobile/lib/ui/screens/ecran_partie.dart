@@ -29,6 +29,7 @@ class EcranPartie extends StatelessWidget {
     this.resultats = const [],
     this.bilan,
     this.onValider,
+    this.suite,
     super.key,
   });
 
@@ -47,6 +48,9 @@ class EcranPartie extends StatelessWidget {
   final Future<void> Function(UserAnswer reponse)? onValider;
   final VoidCallback onQuitter;
   final VoidCallback onLivres;
+
+  /// Sous le classement : les autres joueurs (LUM-155).
+  final Widget? suite;
 
   @override
   Widget build(BuildContext context) {
@@ -145,6 +149,7 @@ class EcranPartie extends StatelessWidget {
                   (ligne['score'] as num?)?.toInt() ?? 0,
                 ),
               ),
+          if (suite != null) ...[const SizedBox(height: 24), suite!],
           const SizedBox(height: 24),
           FilledButton(
             onPressed: onLivres,

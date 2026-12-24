@@ -13,6 +13,7 @@ class EnTeteCourant extends StatelessWidget {
     required this.tooltipRetour,
     this.onTitre,
     this.tooltipTitre,
+    this.action,
     super.key,
   });
 
@@ -21,6 +22,9 @@ class EnTeteCourant extends StatelessWidget {
   final String tooltipRetour;
   final VoidCallback? onTitre;
   final String? tooltipTitre;
+
+  /// À droite, en face du retour : un bouton de 48 px.
+  final Widget? action;
 
   @override
   Widget build(BuildContext context) {
@@ -93,7 +97,7 @@ class EnTeteCourant extends StatelessWidget {
                   onPressed: onRetour,
                 ),
                 Expanded(child: Center(child: centre)),
-                const SizedBox(width: 48),
+                SizedBox(width: 48, child: action),
               ],
             ),
             const SizedBox(height: 4),

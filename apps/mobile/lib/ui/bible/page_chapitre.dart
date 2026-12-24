@@ -8,6 +8,8 @@ import '../../app/theme.dart';
 import '../../bible/plan_bible.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../providers/bible.dart';
+import '../../video/videos_bible.dart';
+import '../video/fenetre_video.dart';
 import 'cadre_bible.dart';
 import 'en_tete_courant.dart';
 
@@ -64,6 +66,16 @@ class PageChapitre extends ConsumerWidget {
             tooltipRetour: l10n.bibleTableTitre,
             onTitre: onChapitres,
             tooltipTitre: l10n.bibleChoisirChapitre,
+            action: IconButton(
+              tooltip: l10n.videoVoir,
+              icon: const Icon(Icons.smart_display_outlined),
+              color: Palette.of(context).encre,
+              onPressed: () => ouvrirVideo(
+                context,
+                videosDesLivres[lieu.idLivre]!,
+                chapitre: lieu.chapitre,
+              ),
+            ),
           ),
           Expanded(
             child: switch (versets) {
