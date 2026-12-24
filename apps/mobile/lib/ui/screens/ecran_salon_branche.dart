@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math' as math;
 
 import 'package:domain/domain.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -11,9 +12,10 @@ import '../../data/livres_provisoires.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../partie/question_partie.dart';
 import '../../providers/couche_donnees.dart';
-import '../../sync/client_api.dart';
 import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
+import '../../sync/synchroniseur.dart';
+import '../question/vue_question.dart';
 import 'ecran_partie.dart';
 import 'ecran_salon.dart';
 
@@ -25,7 +27,7 @@ class EcranJouerBranche extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final session = ref.watch(sessionCompteProvider);
     return EcranJouerEnsemble(
-      connecte: session.connecte && apiBase.isNotEmpty,
+      connecte: session.connecte && ref.watch(adresseApiProvider).isNotEmpty,
       onCompte: () => context.go('/parametres/compte'),
       onCreer: () => context.go('/jouer/creer'),
       onRejoindre: () => context.go('/jouer/rejoindre'),
@@ -47,7 +49,7 @@ class _EcranCreerBrancheState extends ConsumerState<EcranCreerBranche> {
   @override
   Widget build(BuildContext context) {
     final session = ref.watch(sessionCompteProvider);
-    if (!session.connecte || apiBase.isEmpty) {
+    if (!session.connecte || ref.watch(adresseApiProvider).isEmpty) {
       return EcranJouerEnsemble(
         connecte: false,
         onCompte: () => context.go('/parametres/compte'),
@@ -89,11 +91,7 @@ class _EcranCreerBrancheState extends ConsumerState<EcranCreerBranche> {
     );
   }
 
-  ClientSalon _client() => ClientSalon(
-    session: () => ref.read(sessionCompteProvider),
-    enregistrer: (suivante) =>
-        ref.read(sessionCompteProvider.notifier).remplacer(suivante),
-  );
+  ClientSalon _client() => ref.read(clientSalonProvider);
 }
 
 class EcranRejoindreBranche extends ConsumerStatefulWidget {
@@ -111,7 +109,7 @@ class _EcranRejoindreBrancheState extends ConsumerState<EcranRejoindreBranche> {
   @override
   Widget build(BuildContext context) {
     final session = ref.watch(sessionCompteProvider);
-    if (!session.connecte || apiBase.isEmpty) {
+    if (!session.connecte || ref.watch(adresseApiProvider).isEmpty) {
       return EcranJouerEnsemble(
         connecte: false,
         onCompte: () => context.go('/parametres/compte'),
@@ -147,11 +145,7 @@ class _EcranRejoindreBrancheState extends ConsumerState<EcranRejoindreBranche> {
     );
   }
 
-  ClientSalon _client() => ClientSalon(
-    session: () => ref.read(sessionCompteProvider),
-    enregistrer: (suivante) =>
-        ref.read(sessionCompteProvider.notifier).remplacer(suivante),
-  );
+  ClientSalon _client() => ref.read(clientSalonProvider);
 
   String _message(AppLocalizations l10n, String code) => switch (code) {
     'code_inconnu' => l10n.jouerCodeInconnu,
@@ -182,7 +176,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   int? _indexEnvoye;
   String? _erreur;
   var _ferme = false;
-  var _reprise = false;
+  Timer? _reprise;
+  var _essais = 0;
   StreamSubscription<Object?>? _direct;
   WebSocketChannel? _canal;
   Timer? _presence;
@@ -193,11 +188,7 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     _ouvrir();
   }
 
-  ClientSalon _client() => ClientSalon(
-    session: () => ref.read(sessionCompteProvider),
-    enregistrer: (suivante) =>
-        ref.read(sessionCompteProvider.notifier).remplacer(suivante),
-  );
+  ClientSalon _client() => ref.read(clientSalonProvider);
 
   Future<void> _ouvrir() async {
     final client = _client();
@@ -209,33 +200,45 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
         _salle = salle;
         _annulee = salle['statut'] == 'annulee';
         _erreur = null;
-        _reprise = false;
         if (jeu is Map) _appliquerJeu(Map<String, Object?>.from(jeu));
       });
       if (_annulee) return;
       await _chargerVersets();
+      // L'écran a pu être quitté entre-temps : un canal ouvert maintenant ne
+      // serait jamais fermé, et le joueur resterait compté présent.
+      if (!mounted || _ferme) return;
       await _ecouter(client);
       _presence ??= Timer.periodic(const Duration(seconds: 20), (_) {
         _canal?.sink.add(jsonEncode({'type': 'vu'}));
       });
-    } on ErreurSalon catch (erreur) {
+    } on Object catch (erreur) {
       if (!mounted || _ferme) return;
-      setState(() {
-        _annulee = erreur.code == 'annulee';
-        _erreur = _annulee ? null : erreur.message;
-      });
-    } on Object {
-      if (!mounted || _ferme) return;
-      setState(() => _erreur = AppLocalizations.of(context).jouerErreur);
+      final salon = erreur is ErreurSalon ? erreur : null;
+      // Seules ces réponses sont définitives. Une panne du serveur ou trop de
+      // requêtes passent : on réessaie, comme pour une coupure.
+      if (const {'annulee', 'code_inconnu', 'interdit'}.contains(salon?.code)) {
+        setState(() {
+          _annulee = salon!.code == 'annulee';
+          _erreur = _annulee ? null : salon.message;
+        });
+        return;
+      }
+      _coupure();
+      if (_salle != null) return;
+      setState(
+        () => _erreur =
+            salon?.message ?? AppLocalizations.of(context).jouerErreur,
+      );
     }
   }
 
   Future<void> _ecouter(ClientSalon client) async {
-    await _direct?.cancel();
+    unawaited(_direct?.cancel());
     final canal = client.direct(widget.code);
     _canal = canal;
     _direct = canal.stream.listen(
       (brut) {
+        _essais = 0;
         final message = jsonDecode('$brut');
         if (message is! Map || !mounted || _ferme) return;
         if (message['type'] == 'annulee') {
@@ -270,12 +273,16 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   }
 
   void _coupure() {
-    if (_ferme || _annulee || !mounted) return;
+    if (_ferme || _annulee || _finie || !mounted) return;
     setState(() => _erreur = AppLocalizations.of(context).jouerListeFigee);
-    if (_reprise) return;
-    _reprise = true;
-    _ouvrir();
+    // Tant que le canal ne donne rien, on attend de plus en plus : des
+    // reprises sans fin useraient les requêtes permises par le serveur.
+    if (_reprise?.isActive ?? false) return;
+    _reprise = Timer(Duration(seconds: 1 << math.min(_essais++, 5)), _ouvrir);
   }
+
+  /// Le classement est arrivé : il n'y a plus rien à attendre du serveur.
+  bool get _finie => _jeu?['type'] == 'bilan';
 
   void _appliquerJeu(Map<String, Object?> jeu) {
     final index = (jeu['index'] as num?)?.toInt();
@@ -308,6 +315,7 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   void dispose() {
     _ferme = true;
     _presence?.cancel();
+    _reprise?.cancel();
     _direct?.cancel();
     _canal?.sink.close();
     super.dispose();
@@ -318,7 +326,7 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     final salle = _salle;
     final session = ref.watch(sessionCompteProvider);
     final l10n = AppLocalizations.of(context);
-    if (!session.connecte || apiBase.isEmpty) {
+    if (!session.connecte || ref.watch(adresseApiProvider).isEmpty) {
       return EcranJouerEnsemble(
         connecte: false,
         onCompte: () => context.go('/parametres/compte'),
@@ -437,6 +445,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           ? Map<String, Object?>.from(jeu!['bilan'] as Map)
           : null,
       onValider: (reponse) async {
+        final messages = ScaffoldMessenger.of(context);
+        final l10n = AppLocalizations.of(context);
         final index = (jeu?['index'] as num?)?.toInt() ?? 0;
         try {
           final recu = await _client().repondre(
@@ -454,8 +464,20 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
             }
           });
           await _chargerVersets();
-        } on ErreurSalon {
-          rethrow;
+        } on ErreurSalon catch (erreur) {
+          messages.showSnackBar(
+            SnackBar(
+              content: Text(switch (erreur.code) {
+                'close' => l10n.partieTropTard,
+                'absent' => l10n.partieAbsent,
+                _ => l10n.partieNonEnvoyee,
+              }),
+            ),
+          );
+          throw const ReponseNonEnvoyee();
+        } on Object {
+          messages.showSnackBar(SnackBar(content: Text(l10n.partieNonEnvoyee)));
+          throw const ReponseNonEnvoyee();
         }
       },
       onQuitter: () async {

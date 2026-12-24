@@ -16,6 +16,12 @@ import 'reponse_ordre.dart';
 import 'reponse_saisie.dart';
 import 'reponse_vrai_faux.dart';
 
+/// L'envoi d'une réponse a échoué et l'écran l'a déjà dit : la question peut
+/// être validée de nouveau, sans passer par l'écran d'erreur.
+class ReponseNonEnvoyee implements Exception {
+  const ReponseNonEnvoyee();
+}
+
 /// Une question à l'écran (LUM-097, CLI-01) : l'énoncé, le passage avec ses
 /// trous, les versets de contexte en gris, le mode de réponse, puis, une
 /// fois la réponse validée, le retour (juste ou faux, réponse attendue,
@@ -218,16 +224,17 @@ class _VueQuestionState extends State<VueQuestion> {
     final question = widget.question.fingerprint;
     try {
       await widget.onValidate(reponse);
-    } on Object {
+    } on Object catch (erreur) {
       // Rien n'a été enregistré : la question peut être validée de nouveau.
-      // L'erreur, elle, suit son chemin jusqu'à l'écran d'erreur.
+      // L'erreur, elle, suit son chemin jusqu'à l'écran d'erreur, sauf si
+      // l'appelant l'a déjà dite.
       if (mounted && widget.question.fingerprint == question) {
         setState(() {
           _envoyee = false;
           _vraiFaux = null;
         });
       }
-      rethrow;
+      if (erreur is! ReponseNonEnvoyee) rethrow;
     }
   }
 
