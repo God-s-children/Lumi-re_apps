@@ -92,6 +92,7 @@ class _FenetreVideoState extends State<_FenetreVideo> {
               if (widget.videos.length > 1)
                 Wrap(
                   spacing: 8,
+                  runSpacing: 8,
                   children: [
                     for (final v in widget.videos)
                       ChoiceChip(
