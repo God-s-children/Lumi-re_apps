@@ -791,6 +791,21 @@ class MagasinPostgres {
     );
   }
 
+  /// La partie commence : chacun est présent à [quand].
+  Future<void> tousPresents(
+    String salleId,
+    DateTime quand, {
+    Session? session,
+  }) async {
+    await (session ?? _connexion).execute(
+      Sql.named(
+        'UPDATE salle_joueurs SET vu_le = @quand, absent = false '
+        'WHERE salle_id = @salle::uuid AND parti = false',
+      ),
+      parameters: {'salle': salleId, 'quand': quand.toUtc()},
+    );
+  }
+
   Future<void> marquerAbsent(
     String salleId,
     String compteId, {

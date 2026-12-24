@@ -1216,6 +1216,66 @@ abstract class AppLocalizations {
   /// **'Verset {n}'**
   String bibleVerset(int n);
 
+  /// No description provided for @videoVoir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir la vidéo'**
+  String get videoVoir;
+
+  /// No description provided for @videoBible.
+  ///
+  /// In fr, this message translates to:
+  /// **'La Bible en vidéo'**
+  String get videoBible;
+
+  /// No description provided for @videoAncienTestament.
+  ///
+  /// In fr, this message translates to:
+  /// **'L\'Ancien Testament en vidéo'**
+  String get videoAncienTestament;
+
+  /// No description provided for @videoNouveauTestament.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le Nouveau Testament en vidéo'**
+  String get videoNouveauTestament;
+
+  /// No description provided for @videoFermer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Fermer'**
+  String get videoFermer;
+
+  /// No description provided for @videoRegarder.
+  ///
+  /// In fr, this message translates to:
+  /// **'Regarder'**
+  String get videoRegarder;
+
+  /// No description provided for @videoChapitres.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chapitres {premier} à {dernier}'**
+  String videoChapitres(int premier, int dernier);
+
+  /// No description provided for @videoAuteur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Résumé animé créé par BibleProject, qui en est propriétaire. Il explique avec ses propres mots et ne remplace pas le texte de la Bible.'**
+  String get videoAuteur;
+
+  /// No description provided for @videoYoutube.
+  ///
+  /// In fr, this message translates to:
+  /// **'La vidéo vient de YouTube et demande une connexion internet. YouTube reçoit votre adresse IP seulement si vous la lancez.'**
+  String get videoYoutube;
+
+  /// No description provided for @videoEchec.
+  ///
+  /// In fr, this message translates to:
+  /// **'La vidéo ne s\'est pas ouverte. Vérifiez votre connexion, puis réessayez.'**
+  String get videoEchec;
+
   /// No description provided for @aProposConfidentialite.
   ///
   /// In fr, this message translates to:
@@ -1225,7 +1285,7 @@ abstract class AppLocalizations {
   /// No description provided for @aProposConfidentialiteTexte.
   ///
   /// In fr, this message translates to:
-  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP.'**
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.'**
   String get aProposConfidentialiteTexte;
 
   /// No description provided for @compteAnnuler.
@@ -1629,6 +1689,24 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Retour aux livres'**
   String get partieRetourLivres;
+
+  /// No description provided for @partieTropTard.
+  ///
+  /// In fr, this message translates to:
+  /// **'Trop tard : le temps de cette question est écoulé.'**
+  String get partieTropTard;
+
+  /// No description provided for @partieAbsent.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez été absent plus d\'une minute. Les autres joueurs finissent la partie.'**
+  String get partieAbsent;
+
+  /// No description provided for @partieNonEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre réponse n\'est pas partie. Réessayez.'**
+  String get partieNonEnvoyee;
 
   /// No description provided for @partieSeul.
   ///

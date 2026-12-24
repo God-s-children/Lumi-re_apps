@@ -13,6 +13,7 @@ import 'package:shelf_router/shelf_router.dart';
 import 'package:shelf_web_socket/shelf_web_socket.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 
+import '../auth/cles_google.dart';
 import '../auth/jetons.dart';
 import '../auth/verificateur_google.dart';
 import '../config.dart';
@@ -122,6 +123,7 @@ class ApiLumiere {
          versets: versets,
          validateur: validateur,
          maintenant: maintenant,
+         signalerErreur: signalerErreur,
          pauseCloture: pauseCloture,
        );
 
@@ -195,9 +197,12 @@ class ApiLumiere {
     }
     final IdentiteGoogle identite;
     try {
-      identite = google.verifier(idToken);
+      identite = await google.verifier(idToken);
     } on JWTException {
       return _erreur(401, 'jeton', 'Jeton Google refusé.');
+    } on ClesIndisponibles catch (erreur) {
+      signalerErreur?.call(erreur);
+      return _erreur(503, 'google', 'La connexion Google ne répond pas.');
     }
     final utilisateur = await magasin.utilisateurParGoogle(
       id: uuidV4(),
@@ -797,7 +802,13 @@ class ApiLumiere {
       (brut) {
         if (entre) {
           final id = compte;
-          if (id != null) unawaited(jeu.vu(code, id));
+          if (id != null) {
+            unawaited(
+              jeu.vu(code, id).onError<Object>((erreur, _) {
+                signalerErreur?.call(erreur);
+              }),
+            );
+          }
           return;
         }
         if (deja != null) return;

@@ -1,6 +1,7 @@
 @Tags(['db'])
 library;
 
+import 'package:serveur/auth/cles_google.dart';
 import 'package:serveur/auth/jetons.dart';
 import 'package:serveur/auth/verificateur_google.dart';
 import 'package:serveur/db/magasin.dart';
@@ -49,6 +50,31 @@ void main() {
     expect(reponse.statusCode, 200);
     return corpsDe(reponse);
   }
+
+  test('clés de Google illisibles : 503, pas un refus', () async {
+    final reponse = await appel(
+      apiDeTest(
+        magasin: magasin,
+        google: VerificateurGoogle.enLigne(
+          cles: ClesGoogle(adresse: Uri.parse('http://127.0.0.1:1/certs')),
+          audience: 'client-web-test',
+        ),
+      ).handler,
+      'POST',
+      '/v1/auth/google',
+      corps: {
+        'idToken': idTokenDeTest(
+          clePriveePem: clePriveeTest,
+          audience: 'client-web-test',
+          sub: 'sub-1',
+          email: 'personne@example.com',
+          kid: 'a',
+        ),
+        'plateforme': 'android',
+      },
+    );
+    expect(reponse.statusCode, 503);
+  });
 
   test(
     'connexion, appel authentifié, rafraîchissement et déconnexion',
