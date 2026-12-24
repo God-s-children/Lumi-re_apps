@@ -16,6 +16,15 @@
 
 ---
 
+## 24 décembre 2026 — Djo145 (Dev B) : Firefox ne démarrait pas (LUM-163)
+
+**Fait (branche `lum-163-demarrage-firefox`, depuis `main`)**
+- `lib/data/open_data_layer_web.dart` : l'application n'attend plus que 500 ms la réponse à la demande de stockage persistant. Firefox pose la question à la personne et ne répond qu'après elle : Lumière restait sur « Préparation des versets… ».
+
+**À savoir** : sans réponse, le réglage est « inconnu » et le bandeau « stockage non persistant » ne s'affiche pas. Au démarrage suivant, Firefox répond aussitôt si la personne a choisi entre-temps.
+
+---
+
 ## 22 décembre 2026 — Djo145 (Dev B) : connexion et changement de compte (LUM-146)
 
 **Fait (branche `lum-146-connexion`, depuis `main`)**
