@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:postgres/postgres.dart';
@@ -25,6 +26,14 @@ Future<void> main(List<String> arguments) async {
   final connexion = await Connection.open(
     pointDepuisUrl(config.databaseUrl),
     settings: const ConnectionSettings(sslMode: SslMode.disable),
+  );
+  // La connexion ne se rouvre pas seule. Sans elle l'API ne sert plus à rien :
+  // on s'arrête, et Docker relance le tout.
+  unawaited(
+    connexion.closed.then((_) {
+      stderr.writeln('Connexion à PostgreSQL perdue : arrêt.');
+      exit(1);
+    }),
   );
   final dossier = Directory('migrations');
   await migrer(connexion, dossier);
