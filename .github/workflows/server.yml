@@ -44,5 +44,5 @@ jobs:
           printf '%s\n' "$SSH_KEY" > ~/.ssh/lumiere
           chmod 600 ~/.ssh/lumiere
           ssh -i ~/.ssh/lumiere -o StrictHostKeyChecking=accept-new "lumiere@$SSH_HOST" \
-            "cd /opt/lumiere && API_TAG=${{ github.ref_name }} docker compose -f docker-compose.prod.yml pull && docker compose -f docker-compose.prod.yml up -d"
+            "cd /opt/lumiere && sed -i '/^API_TAG=/d' .env && echo 'API_TAG=${{ github.ref_name }}' >> .env && docker compose -f docker-compose.prod.yml pull && docker compose -f docker-compose.prod.yml up -d"
           curl -f "https://api.${{ secrets.LUMIERE_DOMAINE }}/v1/sante"
