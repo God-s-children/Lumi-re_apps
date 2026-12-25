@@ -707,6 +707,17 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String bilanLivreVersets(String livre, int nouveaux, int vus, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      nouveaux,
+      locale: localeName,
+      other: '$nouveaux nouveaux versets vus',
+      one: '1 nouveau verset vu',
+    );
+    return '$livre : $_temp0 dans cette série. Vous en avez vu $vus sur $total.';
+  }
+
+  @override
   String bilanPalier(int palier) {
     return 'Palier atteint : $palier % du livre.';
   }

@@ -357,6 +357,15 @@
       "apres": { "type": "int" }
     }
   },
+  "bilanLivreVersets": "{livre} : {nouveaux, plural, =1{1 nouveau verset vu} other{{nouveaux} nouveaux versets vus}} dans cette série. Vous en avez vu {vus} sur {total}.",
+  "@bilanLivreVersets": {
+    "placeholders": {
+      "livre": { "type": "String" },
+      "nouveaux": { "type": "int" },
+      "vus": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
   "bilanPalier": "Palier atteint : {palier} % du livre.",
   "@bilanPalier": {
     "placeholders": { "palier": { "type": "int" } }

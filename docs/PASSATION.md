@@ -1,5 +1,14 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : le bilan compte les versets dans les grands livres (LUM-173)
+
+**Fait (branche `lum-173-bilan-grands-livres`, depuis `main`)**
+- Dans un grand livre, une série complète pouvait donner « 0 % avant cette série, 0 % maintenant » (10 livres sur 66 à la première série). Le bilan dit alors « 10 nouveaux versets vus dans cette série. Vous en avez vu 12 sur 2000. »
+- Dès que le pourcentage affiché change, la phrase habituelle revient. Rien ne change pour une révision.
+- `SeriesReport` porte trois nombres de plus : `newVerses`, `seenVerses`, `eligibleVerses`. Le calcul de la progression ne change pas.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : une base biblique plus légère (LUM-171)
 
 **Fait (branche `lum-171-corpus-compact`, depuis `main`)**
