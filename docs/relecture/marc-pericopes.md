@@ -1,6 +1,6 @@
 # Marc : relecture des péricopes et des versets sensibles (LUM-036)
 
-Première relecture faite le 12 décembre 2026 par Djo145. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les 90 péricopes sont relues. Six titres sont changés : cinq pour couvrir tout leur passage (17, 23, 29, 43 et 58), un parce qu’il répétait le verset 9:40 (47). Il reste la partie 2.
+Première relecture faite le 12 décembre 2026 par Djo145. **Seconde relecture faite le 25 décembre 2026 par Elie224** : les 90 péricopes sont relues. Six titres sont changés : cinq pour couvrir tout leur passage (17, 23, 29, 43 et 58), un parce qu’il répétait le verset 9:40 (47). 17 versets sensibles sont ajoutés aux 31 premiers.
 
 ## 1. Péricopes
 
@@ -107,37 +107,54 @@ Fichier : `data/annotations/Mark/sensibles.yaml`. Ces versets, lus seuls, trompe
 
 | Marc | Verset | Raison | OK ? |
 | --- | --- | --- | --- |
-| 1:24 | Qu’y a-t-il entre nous et toi, Jésus de Nazareth? Tu es venu pour nous perdre. Je sais qui tu es: le Saint de Dieu. | parole d’un esprit impur | ☐ |
-| 2:7 | Comment cet homme parle-t-il ainsi? Il blasphème. Qui peut pardonner les péchés, si ce n’est Dieu seul? | accusation des scribes contre Jésus (« Il blasphème ») | ☐ |
-| 3:11 | Les esprits impurs, quand ils le voyaient, se prosternaient devant lui, et s’écriaient: Tu es le Fils de Dieu. | parole des esprits impurs | ☐ |
-| 3:21 | Les parents de Jésus, ayant appris ce qui se passait, vinrent pour se saisir de lui; car ils disaient: Il est hors de sens. | jugement des proches de Jésus (« Il est hors de sens ») | ☐ |
-| 3:22 | Et les scribes, qui étaient descendus de Jérusalem, dirent: Il est possédé de Béelzébul; c’est par le prince des démons qu’il chasse les démons. | accusation des scribes (« Il est possédé de Béelzébul ») | ☐ |
-| 3:30 | Jésus parla ainsi parce qu’ils disaient: Il est possédé d’un esprit impur. | reprend l’accusation des scribes (« Il est possédé d’un esprit impur ») | ☐ |
-| 5:7 | et s’écria d’une voix forte: Qu’y a-t-il entre moi et toi, Jésus, Fils du Dieu Très-Haut? Je t’en conjure au nom de Dieu, ne me tourmente pas. | parole de l’homme possédé | ☐ |
-| 5:9 | Et, il lui demanda: Quel est ton nom? Légion est mon nom, lui répondit-il, car nous sommes plusieurs. | réponse de l’esprit impur (« Légion est mon nom ») | ☐ |
-| 5:12 | Et les démons le prièrent, disant: Envoie-nous dans ces pourceaux, afin que nous entrions en eux. | demande des démons | ☐ |
-| 6:14 | Le roi Hérode entendit parler de Jésus, dont le nom était devenu célèbre, et il dit: Jean-Baptiste est ressuscité des morts, et c’est pour cela qu’il se fait par lui des miracles. | opinion fausse d’Hérode sur Jésus (Jean-Baptiste ressuscité) | ☐ |
-| 6:15 | D’autres disaient: C’est Élie. Et d’autres disaient: C’est un prophète comme l’un des prophètes. | opinions fausses de la foule sur Jésus | ☐ |
-| 6:16 | Mais Hérode, en apprenant cela, disait: Ce Jean que j’ai fait décapiter, c’est lui qui est ressuscité. | opinion fausse d’Hérode sur Jésus | ☐ |
-| 8:28 | Ils répondirent: Jean-Baptiste; les autres, Élie, les autres, l’un des prophètes. | opinions fausses sur Jésus, rapportées par les disciples | ☐ |
-| 10:2 | Les pharisiens l’abordèrent; et, pour l’éprouver, ils lui demandèrent s’il est permis à un homme de répudier sa femme. | question piège des pharisiens sur le divorce | ☐ |
-| 10:4 | Moïse, dirent-ils, a permis d’écrire une lettre de divorce et de répudier. | réponse des pharisiens, que Jésus corrige ensuite | ☐ |
-| 12:14 | Et ils vinrent lui dire: Maître, nous savons que tu es vrai, et que tu ne t’inquiètes de personne; car tu ne regardes pas à l’apparence des hommes, et tu enseignes la voie de Dieu selon la vérité. Est-il permis, ou non, de payer le tribut à César? Devons-nous payer, ou ne pas payer? | flatterie et question piège sur le tribut à César | ☐ |
-| 12:18 | Les sadducéens, qui disent qu’il n’y a point de résurrection, vinrent auprès de Jésus, et lui firent cette question: | doctrine des sadducéens (« il n’y a point de résurrection ») | ☐ |
-| 12:23 | A la résurrection, duquel d’entre eux sera-t-elle la femme? Car les sept l’ont eue pour femme. | question piège des sadducéens | ☐ |
-| 14:4 | Quelques-uns exprimèrent entre eux leur indignation: A quoi bon perdre ce parfum? | reproche fait à la femme au parfum, que Jésus désapprouve | ☐ |
-| 14:5 | On aurait pu le vendre plus de trois cents deniers, et les donner aux pauvres. Et ils s’irritaient contre cette femme. | reproche fait à la femme au parfum, que Jésus désapprouve | ☐ |
-| 14:58 | Nous l’avons entendu dire: Je détruirai ce temple fait de main d’homme, et en trois jours j’en bâtirai un autre qui ne sera pas fait de main d’homme. | faux témoignage contre Jésus | ☐ |
-| 14:64 | Vous avez entendu le blasphème. Que vous en semble? Tous le condamnèrent comme méritant la mort. | accusation de blasphème du souverain sacrificateur | ☐ |
-| 14:68 | Il le nia, disant: Je ne sais pas, je ne comprends pas ce que tu veux dire. Puis il sortit pour aller dans le vestibule. Et le coq chanta. | reniement de Pierre | ☐ |
-| 14:71 | Alors il commença à faire des imprécations et à jurer: Je ne connais pas cet homme dont vous parlez. | reniement de Pierre | ☐ |
-| 15:18 | Puis ils se mirent à le saluer: Salut, roi des Juifs! | moquerie des soldats | ☐ |
-| 15:29 | Les passants l’injuriaient, et secouaient la tête, en disant: Hé! toi qui détruis le temple, et qui le rebâtis en trois jours, | injure des passants | ☐ |
-| 15:30 | sauve-toi toi-même, en descendant de la croix! | injure des passants | ☐ |
-| 15:31 | Les principaux sacrificateurs aussi, avec les scribes, se moquaient entre eux, et disaient: Il a sauvé les autres, et il ne peut se sauver lui-même! | moquerie des principaux sacrificateurs et des scribes | ☐ |
-| 15:32 | Que le Christ, le roi d’Israël, descende maintenant de la croix, afin que nous voyions et que nous croyions! Ceux qui étaient crucifiés avec lui l’insultaient aussi. | moquerie des principaux sacrificateurs et des scribes | ☐ |
-| 15:35 | Quelques-uns de ceux qui étaient là, l’ayant entendu, dirent: Voici, il appelle Élie. | méprise des assistants (« il appelle Élie ») | ☐ |
-| 15:36 | Et l’un d’eux courut remplir une éponge de vinaigre, et, l’ayant fixée à un roseau, il lui donna à boire, en disant: Laissez, voyons si Élie viendra le descendre. | moquerie d’un assistant | ☐ |
+| 1:24 | Qu’y a-t-il entre nous et toi, Jésus de Nazareth? Tu es venu pour nous perdre. Je sais qui tu es: le Saint de Dieu. | parole d’un esprit impur | ☑ |
+| 2:7 | Comment cet homme parle-t-il ainsi? Il blasphème. Qui peut pardonner les péchés, si ce n’est Dieu seul? | accusation des scribes contre Jésus (« Il blasphème ») | ☑ |
+| 2:16 | Les scribes et les pharisiens, le voyant manger avec les publicains et les gens de mauvaise vie, dirent à ses disciples: Pourquoi mange-t-il et boit-il avec les publicains et les gens de mauvaise vie? | reproche des scribes et des pharisiens ; ajouté à la seconde relecture | ☑ |
+| 2:24 | Les pharisiens lui dirent: Voici, pourquoi font-ils ce qui n’est pas permis pendant le sabbat? | accusation des pharisiens contre les disciples ; ajouté à la seconde relecture | ☑ |
+| 3:11 | Les esprits impurs, quand ils le voyaient, se prosternaient devant lui, et s’écriaient: Tu es le Fils de Dieu. | parole des esprits impurs | ☑ |
+| 3:21 | Les parents de Jésus, ayant appris ce qui se passait, vinrent pour se saisir de lui; car ils disaient: Il est hors de sens. | jugement des proches de Jésus (« Il est hors de sens ») | ☑ |
+| 3:22 | Et les scribes, qui étaient descendus de Jérusalem, dirent: Il est possédé de Béelzébul; c’est par le prince des démons qu’il chasse les démons. | accusation des scribes (« Il est possédé de Béelzébul ») | ☑ |
+| 3:30 | Jésus parla ainsi parce qu’ils disaient: Il est possédé d’un esprit impur. | reprend l’accusation des scribes (« Il est possédé d’un esprit impur ») | ☑ |
+| 5:7 | et s’écria d’une voix forte: Qu’y a-t-il entre moi et toi, Jésus, Fils du Dieu Très-Haut? Je t’en conjure au nom de Dieu, ne me tourmente pas. | parole de l’homme possédé | ☑ |
+| 5:9 | Et, il lui demanda: Quel est ton nom? Légion est mon nom, lui répondit-il, car nous sommes plusieurs. | réponse de l’esprit impur (« Légion est mon nom ») | ☑ |
+| 5:12 | Et les démons le prièrent, disant: Envoie-nous dans ces pourceaux, afin que nous entrions en eux. | demande des démons | ☑ |
+| 6:14 | Le roi Hérode entendit parler de Jésus, dont le nom était devenu célèbre, et il dit: Jean-Baptiste est ressuscité des morts, et c’est pour cela qu’il se fait par lui des miracles. | opinion fausse d’Hérode sur Jésus (Jean-Baptiste ressuscité) | ☑ |
+| 6:15 | D’autres disaient: C’est Élie. Et d’autres disaient: C’est un prophète comme l’un des prophètes. | opinions fausses de la foule sur Jésus | ☑ |
+| 6:16 | Mais Hérode, en apprenant cela, disait: Ce Jean que j’ai fait décapiter, c’est lui qui est ressuscité. | opinion fausse d’Hérode sur Jésus | ☑ |
+| 7:5 | Et les pharisiens et les scribes lui demandèrent: Pourquoi tes disciples ne suivent-ils pas la tradition des anciens, mais prennent-ils leurs repas avec des mains impures? | reproche des pharisiens et des scribes ; ajouté à la seconde relecture | ☑ |
+| 8:28 | Ils répondirent: Jean-Baptiste; les autres, Élie, les autres, l’un des prophètes. | opinions fausses sur Jésus, rapportées par les disciples | ☑ |
+| 10:2 | Les pharisiens l’abordèrent; et, pour l’éprouver, ils lui demandèrent s’il est permis à un homme de répudier sa femme. | question piège des pharisiens sur le divorce | ☑ |
+| 10:4 | Moïse, dirent-ils, a permis d’écrire une lettre de divorce et de répudier. | réponse des pharisiens, que Jésus corrige ensuite | ☑ |
+| 11:28 | et lui dirent: Par quelle autorité fais-tu ces choses, et qui t’a donné l’autorité de les faire? | question piège des chefs religieux ; ajouté à la seconde relecture | ☑ |
+| 11:31 | Mais ils raisonnèrent ainsi entre eux: Si nous répondons: Du ciel, il dira: Pourquoi donc n’avez-vous pas cru en lui? | calcul des chefs religieux ; ajouté à la seconde relecture | ☑ |
+| 11:32 | Et si nous répondons: Des hommes… Ils craignaient le peuple, car tous tenaient réellement Jean pour un prophète. | calcul des chefs religieux ; ajouté à la seconde relecture | ☑ |
+| 12:7 | Mais ces vignerons dirent entre eux: Voici l’héritier; venez, tuons-le, et l’héritage sera à nous. | parole des vignerons meurtriers, dans la parabole ; ajouté à la seconde relecture | ☑ |
+| 12:14 | Et ils vinrent lui dire: Maître, nous savons que tu es vrai, et que tu ne t’inquiètes de personne; car tu ne regardes pas à l’apparence des hommes, et tu enseignes la voie de Dieu selon la vérité. Est-il permis, ou non, de payer le tribut à César? Devons-nous payer, ou ne pas payer? | flatterie et question piège sur le tribut à César | ☑ |
+| 12:18 | Les sadducéens, qui disent qu’il n’y a point de résurrection, vinrent auprès de Jésus, et lui firent cette question: | doctrine des sadducéens (« il n’y a point de résurrection ») | ☑ |
+| 12:19 | Maître, voici ce que Moïse nous a prescrit: Si le frère de quelqu’un meurt, et laisse une femme, sans avoir d’enfants, son frère épousera sa veuve, et suscitera une postérité à son frère. | début de la question piège des sadducéens ; ajouté à la seconde relecture | ☑ |
+| 12:20 | Or, il y avait sept frères. Le premier se maria, et mourut sans laisser de postérité. | histoire inventée par les sadducéens ; ajouté à la seconde relecture | ☑ |
+| 12:21 | Le second prit la veuve pour femme, et mourut sans laisser de postérité. Il en fut de même du troisième, | histoire inventée par les sadducéens ; ajouté à la seconde relecture | ☑ |
+| 12:22 | et aucun des sept ne laissa de postérité. Après eux tous, la femme mourut aussi. | histoire inventée par les sadducéens ; ajouté à la seconde relecture | ☑ |
+| 12:23 | A la résurrection, duquel d’entre eux sera-t-elle la femme? Car les sept l’ont eue pour femme. | question piège des sadducéens | ☑ |
+| 14:2 | Car ils disaient: Que ce ne soit pas pendant la fête, afin qu’il n’y ait pas de tumulte parmi le peuple. | complot contre Jésus ; ajouté à la seconde relecture | ☑ |
+| 14:4 | Quelques-uns exprimèrent entre eux leur indignation: A quoi bon perdre ce parfum? | reproche fait à la femme au parfum, que Jésus désapprouve | ☑ |
+| 14:5 | On aurait pu le vendre plus de trois cents deniers, et les donner aux pauvres. Et ils s’irritaient contre cette femme. | reproche fait à la femme au parfum, que Jésus désapprouve | ☑ |
+| 14:45 | Dès qu’il fut arrivé, il s’approcha de Jésus, disant: Rabbi! Et il le baisa. | baiser de Judas : lu seul, il semble amical ; ajouté à la seconde relecture | ☑ |
+| 14:58 | Nous l’avons entendu dire: Je détruirai ce temple fait de main d’homme, et en trois jours j’en bâtirai un autre qui ne sera pas fait de main d’homme. | faux témoignage contre Jésus | ☑ |
+| 14:63 | Alors le souverain sacrificateur déchira ses vêtements, et dit: Qu’avons-nous encore besoin de témoins? | parole du souverain sacrificateur contre Jésus ; ajouté à la seconde relecture | ☑ |
+| 14:64 | Vous avez entendu le blasphème. Que vous en semble? Tous le condamnèrent comme méritant la mort. | accusation de blasphème du souverain sacrificateur | ☑ |
+| 14:65 | Et quelques-uns se mirent à cracher sur lui, à lui voiler le visage et à le frapper à coups de poing, en lui disant: Devine! Et les serviteurs le reçurent en lui donnant des soufflets. | moquerie de ceux qui frappent Jésus ; ajouté à la seconde relecture | ☑ |
+| 14:68 | Il le nia, disant: Je ne sais pas, je ne comprends pas ce que tu veux dire. Puis il sortit pour aller dans le vestibule. Et le coq chanta. | reniement de Pierre | ☑ |
+| 14:71 | Alors il commença à faire des imprécations et à jurer: Je ne connais pas cet homme dont vous parlez. | reniement de Pierre | ☑ |
+| 15:13 | Ils crièrent de nouveau: Crucifie-le! | cri de la foule contre Jésus ; ajouté à la seconde relecture | ☑ |
+| 15:14 | Pilate leur dit: Quel mal a-t-il fait? Et ils crièrent encore plus fort: Crucifie-le! | cri de la foule contre Jésus (« Crucifie-le! ») ; ajouté à la seconde relecture | ☑ |
+| 15:18 | Puis ils se mirent à le saluer: Salut, roi des Juifs! | moquerie des soldats | ☑ |
+| 15:29 | Les passants l’injuriaient, et secouaient la tête, en disant: Hé! toi qui détruis le temple, et qui le rebâtis en trois jours, | injure des passants | ☑ |
+| 15:30 | sauve-toi toi-même, en descendant de la croix! | injure des passants | ☑ |
+| 15:31 | Les principaux sacrificateurs aussi, avec les scribes, se moquaient entre eux, et disaient: Il a sauvé les autres, et il ne peut se sauver lui-même! | moquerie des principaux sacrificateurs et des scribes | ☑ |
+| 15:32 | Que le Christ, le roi d’Israël, descende maintenant de la croix, afin que nous voyions et que nous croyions! Ceux qui étaient crucifiés avec lui l’insultaient aussi. | moquerie des principaux sacrificateurs et des scribes | ☑ |
+| 15:35 | Quelques-uns de ceux qui étaient là, l’ayant entendu, dirent: Voici, il appelle Élie. | méprise des assistants (« il appelle Élie ») | ☑ |
+| 15:36 | Et l’un d’eux courut remplir une éponge de vinaigre, et, l’ayant fixée à un roseau, il lui donna à boire, en disant: Laissez, voyons si Élie viendra le descendre. | moquerie d’un assistant | ☑ |
 
 ## 3. Numérotation
 

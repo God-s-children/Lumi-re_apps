@@ -289,7 +289,7 @@ void main() {
           "JOIN verses v ON v.id = a.verse_id WHERE v.book_id = 'Mark' "
           'AND a.sensitive = 1',
         ),
-        31,
+        48,
       );
       final m = db
           .select(
