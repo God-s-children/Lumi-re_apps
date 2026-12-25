@@ -1,5 +1,14 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : une rafale de messages ne charge plus la base (LUM-168)
+
+**Fait (branche `lum-168-rafale-presence`, depuis `main`)**, d'après la relecture de #291 par Elie
+- Pendant une partie, la présence d'un joueur est notée au plus une fois toutes les 5 secondes. L'application envoie son signal toutes les 20 secondes et l'absence se compte à 60 : rien ne change pour les joueurs.
+
+**Reste** : un message écrit lit encore la base avant sa propre limite de débit. À reprendre après la fusion de #291, qui modifie ces lignes.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : dire que le compte est déconnecté (LUM-166)
 
 **Fait (branche `lum-166-session-perdue`, depuis `main`)**

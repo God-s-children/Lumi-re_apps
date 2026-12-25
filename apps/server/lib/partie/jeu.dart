@@ -48,6 +48,14 @@ class JeuPartie {
   var _balayage = false;
   final Map<String, String> _publie = {};
 
+  /// Dernière présence notée de chaque joueur, le temps de [_ecartPresence].
+  final Map<(String, String), DateTime> _presences = {};
+
+  /// Chaque message reçu vaut une présence. Une rafale ne doit pas devenir
+  /// autant d'écritures (LUM-168) ; l'absence se compte en dizaines de
+  /// secondes, l'écart ne change rien pour le joueur.
+  static const _ecartPresence = Duration(seconds: 5);
+
   /// Parties dont l'erreur en cours est déjà signalée.
   final Set<String> _abimees = {};
 
@@ -225,6 +233,10 @@ class JeuPartie {
   }
 
   Future<void> vu(String code, String compteId) async {
+    final quand = maintenant();
+    _presences.removeWhere((_, le) => quand.difference(le) >= _ecartPresence);
+    if (_presences.containsKey((code, compteId))) return;
+    _presences[(code, compteId)] = quand;
     final salle = await magasin.salleParCode(code);
     if (salle == null || salle.statut != 'enCours') return;
     final joueurs = await magasin.joueursDe(salle.id);
