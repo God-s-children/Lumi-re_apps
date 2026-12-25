@@ -1,10 +1,10 @@
 # Marc : relecture des locuteurs (LUM-034)
 
-Première relecture faite le 12 décembre 2026. **Seconde relecture à faire** : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
+Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1, 2 et 4 sont relues, et 5 paroles attribuées à Jésus par erreur sont passées en partie 3. Il reste les 28 autres de la partie 3 et la partie 5. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
 
 Fichier relu : `data/annotations/Mark/locuteurs.yaml`. Une parole sert au patron « Qui a dit… ? » sauf si elle est dans la partie 3.
 
-- 347 paroles, dont 28 hors du patron QUI.
+- 347 paroles, dont 33 hors du patron QUI.
 - Le pré-annotateur avait proposé 401 morceaux ; ceux d’une même parole ont été réunis.
 
 ## 1. Locuteur changé
@@ -13,8 +13,8 @@ Le pré-annotateur proposait un autre locuteur (Jésus en 6:14, Hérode en 6:24)
 
 | Marc | Parole | Locuteur retenu | OK ? |
 | --- | --- | --- | --- |
-| 6:14 | Jean-Baptiste est ressuscité des morts, et c’est pour cela qu’il se fait par lui des miracles. | Hérode Antipas | ☐ |
-| 6:24 | La tête de Jean-Baptiste. | Hérodias | ☐ |
+| 6:14 | Jean-Baptiste est ressuscité des morts, et c’est pour cela qu’il se fait par lui des miracles. | Hérode Antipas | ☑ |
+| 6:24 | La tête de Jean-Baptiste. | Hérodias | ☑ |
 
 ## 2. Paroles ajoutées
 
@@ -22,17 +22,17 @@ Paroles que le pré-annotateur n’avait pas vues, dont le locuteur est nommé p
 
 | Marc | Parole | Locuteur retenu | OK ? |
 | --- | --- | --- | --- |
-| 1:8 | Moi, je vous ai baptisés d’eau; lui, il vous baptisera du Saint-Esprit. | Jean-Baptiste | ☐ |
-| 1:11 | Tu es mon Fils bien-aimé, en toi j’ai mis toute mon affection. | Dieu | ☐ |
-| 5:23 | Ma petite fille est à l’extrémité, viens, impose-lui les mains, afin qu’elle soit sauvée et qu’elle vive. | Jaïrus | ☐ |
-| 9:7 | Celui-ci est mon Fils bien-aimé: écoutez-le! | Dieu | ☐ |
-| 10:28 | Voici, nous avons tout quitté, et nous t’avons suivi. | Simon Pierre | ☐ |
-| 10:47 | Fils de David, Jésus aie pitié de moi! | Bartimée | ☐ |
-| 10:51 | que je recouvre la vue. | Bartimée | ☐ |
-| 14:44 | Celui que je baiserai, c’est lui; saisissez-le, et emmenez-le sûrement. | Judas Iscariot | ☐ |
-| 14:71 | Je ne connais pas cet homme dont vous parlez. | Simon Pierre | ☐ |
-| 15:2 | Es-tu le roi des Juifs? | Pilate | ☐ |
-| 15:4 | Ne réponds-tu rien? Vois de combien de choses ils t’accusent. | Pilate | ☐ |
+| 1:8 | Moi, je vous ai baptisés d’eau; lui, il vous baptisera du Saint-Esprit. | Jean-Baptiste | ☑ |
+| 1:11 | Tu es mon Fils bien-aimé, en toi j’ai mis toute mon affection. | Dieu | ☑ |
+| 5:23 | Ma petite fille est à l’extrémité, viens, impose-lui les mains, afin qu’elle soit sauvée et qu’elle vive. | Jaïrus | ☑ |
+| 9:7 | Celui-ci est mon Fils bien-aimé: écoutez-le! | Dieu | ☑ |
+| 10:28 | Voici, nous avons tout quitté, et nous t’avons suivi. | Simon Pierre | ☑ |
+| 10:47 | Fils de David, Jésus aie pitié de moi! | Bartimée | ☑ |
+| 10:51 | que je recouvre la vue. | Bartimée | ☑ |
+| 14:44 | Celui que je baiserai, c’est lui; saisissez-le, et emmenez-le sûrement. | Judas Iscariot | ☑ |
+| 14:71 | Je ne connais pas cet homme dont vous parlez. | Simon Pierre | ☑ |
+| 15:2 | Es-tu le roi des Juifs? | Pilate | ☑ |
+| 15:4 | Ne réponds-tu rien? Vois de combien de choses ils t’accusent. | Pilate | ☑ |
 
 ## 3. Paroles gardées hors du patron QUI
 
@@ -42,6 +42,7 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | --- | --- | --- | --- |
 | 2:11 | Je te l’ordonne, | morceau trop court | ☐ |
 | 2:12 | Nous n’avons jamais rien vu de pareil. | locuteur réel : la foule (pas d’entité) | ☐ |
+| 3:30 | Il est possédé d’un esprit impur. | locuteur réel : les scribes (« ils disaient ») (pas d’entité) ; corrigé à la seconde relecture | ☑ |
 | 3:32 | Voici, ta mère et tes frères sont dehors et te demandent. | locuteur réel : la foule (« on lui dit ») (pas d’entité) | ☐ |
 | 3:34 | Voici, | morceau trop court | ☐ |
 | 5:7 | Qu’y a-t-il entre moi et toi, Jésus, Fils du Dieu Très-Haut? Je t’en conjure au nom de Dieu, ne me tourmente pas. | locuteur réel : l’homme possédé (pas d’entité) | ☐ |
@@ -53,14 +54,18 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 8:29 | Et vous, | morceau trop court | ☐ |
 | 9:17 | Maître, j’ai amené auprès de toi mon fils, qui est possédé d’un esprit muet. | locuteur réel : un homme de la foule (pas d’entité) | ☐ |
 | 9:24 | Je crois! Viens au secours de mon incrédulité! | locuteur réel : le père de l’enfant (pas d’entité) | ☐ |
+| 9:28 | Pourquoi n’avons-nous pu chasser cet esprit? | locuteur réel : les disciples (pas d’entité) ; corrigé à la seconde relecture | ☑ |
 | 10:7 | c’est pourquoi l’homme quittera son père et sa mère, et s’attachera à sa femme, | citation de la Genèse dite par Jésus | ☐ |
 | 10:20 | Maître, j’ai observé toutes ces choses dès ma jeunesse. | locuteur réel : l’homme riche (pas d’entité) | ☐ |
+| 10:35 | Maître, nous voudrions que tu fisses pour nous ce que nous te demanderons. | locuteur réel : Jacques et Jean, ensemble ; corrigé à la seconde relecture | ☑ |
 | 10:49 | Prends courage, lève-toi, il t’appelle. | locuteur réel : la foule (pas d’entité) | ☐ |
+| 11:9 | Hosanna! Béni soit celui qui vient au nom du Seigneur! | locuteur réel : la foule (pas d’entité) ; corrigé à la seconde relecture | ☑ |
 | 12:11 | C’est par la volonté du Seigneur qu’elle l’est devenue, Et c’est un prodige à nos yeux? | citation du Psaume 118 dite par Jésus | ☐ |
 | 12:28 | Quel est le premier de tous les commandements? | locuteur réel : un scribe (pas d’entité) | ☐ |
 | 12:30 | et: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, de toute ta pensée, et de toute ta force. | citation du Deutéronome dite par Jésus | ☐ |
 | 12:32 | Bien, maître; tu as dit avec vérité que Dieu est unique, et qu’il n’y en a point d’autre que lui, | locuteur réel : un scribe (pas d’entité) | ☐ |
 | 13:1 | Maître, regarde quelles pierres, et quelles constructions! | locuteur réel : un disciple (pas d’entité) | ☐ |
+| 14:12 | Où veux-tu que nous allions te préparer la Pâque? | locuteur réel : les disciples (pas d’entité) ; corrigé à la seconde relecture | ☑ |
 | 14:45 | Rabbi! | trop court : Pierre dit aussi « Rabbi » | ☐ |
 | 14:61 | Es-tu le Christ, le Fils du Dieu béni? | locuteur réel : le souverain sacrificateur (pas d’entité) | ☐ |
 | 14:63 | Qu’avons-nous encore besoin de témoins? | locuteur réel : le souverain sacrificateur (pas d’entité) | ☐ |
@@ -75,23 +80,23 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 
 | Marc | Parole | Locuteur | OK ? |
 | --- | --- | --- | --- |
-| 1:7 | Il vient après moi celui qui est plus puissant que moi, et je ne suis pas digne de délier, en me baissant, la courroie de ses souliers. | Jean-Baptiste | ☐ |
-| 6:16 | Ce Jean que j’ai fait décapiter, c’est lui qui est ressuscité. | Hérode Antipas | ☐ |
-| 6:18 | Il ne t’est pas permis d’avoir la femme de ton frère. | Jean-Baptiste | ☐ |
-| 6:22 | Demande-moi ce que tu voudras, et je te le donnerai. | Hérode Antipas | ☐ |
-| 6:23 | Ce que tu me demanderas, je te le donnerai, fût-ce la moitié de mon royaume. | Hérode Antipas | ☐ |
-| 8:29 | Tu es le Christ. | Simon Pierre | ☐ |
-| 9:5 | Rabbi, il est bon que nous soyons ici; dressons trois tentes, une pour toi, une pour Moïse, et une pour Élie. | Simon Pierre | ☐ |
-| 9:38 | Maître, nous avons vu un homme qui chasse des démons en ton nom; et nous l’en avons empêché, parce qu’il ne nous suit pas. | Jean, fils de Zébédée | ☐ |
-| 11:21 | Rabbi, regarde, le figuier que tu as maudit a séché. | Simon Pierre | ☐ |
-| 14:29 | Quand tous seraient scandalisés, je ne serai pas scandalisé. | Simon Pierre | ☐ |
-| 14:31 | Quand il me faudrait mourir avec toi, je ne te renierai pas. | Simon Pierre | ☐ |
-| 14:68 | Je ne sais pas, je ne comprends pas ce que tu veux dire. | Simon Pierre | ☐ |
-| 15:9 | Voulez-vous que je vous relâche le roi des Juifs? | Pilate | ☐ |
-| 15:12 | Que voulez-vous donc que je fasse de celui que vous appelez le roi des Juifs? | Pilate | ☐ |
-| 15:14 | Quel mal a-t-il fait? | Pilate | ☐ |
+| 1:7 | Il vient après moi celui qui est plus puissant que moi, et je ne suis pas digne de délier, en me baissant, la courroie de ses souliers. | Jean-Baptiste | ☑ |
+| 6:16 | Ce Jean que j’ai fait décapiter, c’est lui qui est ressuscité. | Hérode Antipas | ☑ |
+| 6:18 | Il ne t’est pas permis d’avoir la femme de ton frère. | Jean-Baptiste | ☑ |
+| 6:22 | Demande-moi ce que tu voudras, et je te le donnerai. | Hérode Antipas | ☑ |
+| 6:23 | Ce que tu me demanderas, je te le donnerai, fût-ce la moitié de mon royaume. | Hérode Antipas | ☑ |
+| 8:29 | Tu es le Christ. | Simon Pierre | ☑ |
+| 9:5 | Rabbi, il est bon que nous soyons ici; dressons trois tentes, une pour toi, une pour Moïse, et une pour Élie. | Simon Pierre | ☑ |
+| 9:38 | Maître, nous avons vu un homme qui chasse des démons en ton nom; et nous l’en avons empêché, parce qu’il ne nous suit pas. | Jean, fils de Zébédée | ☑ |
+| 11:21 | Rabbi, regarde, le figuier que tu as maudit a séché. | Simon Pierre | ☑ |
+| 14:29 | Quand tous seraient scandalisés, je ne serai pas scandalisé. | Simon Pierre | ☑ |
+| 14:31 | Quand il me faudrait mourir avec toi, je ne te renierai pas. | Simon Pierre | ☑ |
+| 14:68 | Je ne sais pas, je ne comprends pas ce que tu veux dire. | Simon Pierre | ☑ |
+| 15:9 | Voulez-vous que je vous relâche le roi des Juifs? | Pilate | ☑ |
+| 15:12 | Que voulez-vous donc que je fasse de celui que vous appelez le roi des Juifs? | Pilate | ☑ |
+| 15:14 | Quel mal a-t-il fait? | Pilate | ☑ |
 
-## 5. Paroles de Jésus (291)
+## 5. Paroles de Jésus (286)
 
 À vérifier : la parole est bien de Jésus, et elle commence et finit au bon endroit.
 
@@ -128,7 +133,6 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 3:27 | Personne ne peut entrer dans la maison d’un homme fort et piller ses biens, sans avoir auparavant lié cet homme fort; alors il pillera sa maison. | ☐ |
 | 3:28 | Je vous le dis en vérité, tous les péchés seront pardonnés aux fils des hommes, et les blasphèmes qu’ils auront proférés; | ☐ |
 | 3:29 | mais quiconque blasphémera contre le Saint-Esprit n’obtiendra jamais de pardon: il est coupable d’un péché éternel. | ☐ |
-| 3:30 | Il est possédé d’un esprit impur. | ☐ |
 | 3:33 | Qui est ma mère, et qui sont mes frères? | ☐ |
 | 3:34 | ma mère et mes frères. | ☐ |
 | 3:35 | Car, quiconque fait la volonté de Dieu, celui-là est mon frère, ma sœur, et ma mère. | ☐ |
@@ -226,7 +230,6 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 9:21 | Combien y a-t-il de temps que cela lui arrive? | ☐ |
 | 9:23 | Si tu peux!… Tout est possible à celui qui croit. | ☐ |
 | 9:25 | Esprit muet et sourd, je te l’ordonne, sors de cet enfant, et n’y rentre plus. | ☐ |
-| 9:28 | Pourquoi n’avons-nous pu chasser cet esprit? | ☐ |
 | 9:29 | Cette espèce-là ne peut sortir que par la prière. | ☐ |
 | 9:31 | Le Fils de l’homme sera livré entre les mains des hommes; ils le feront mourir, et, trois jours après qu’il aura été mis à mort, il ressuscitera. | ☐ |
 | 9:33 | De quoi discutiez-vous en chemin? | ☐ |
@@ -267,7 +270,6 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 10:31 | Plusieurs des premiers seront les derniers, et plusieurs des derniers seront les premiers. | ☐ |
 | 10:33 | Voici, nous montons à Jérusalem, et le Fils de l’homme sera livré aux principaux sacrificateurs et aux scribes. Ils le condamneront à mort, et ils le livreront aux païens, | ☐ |
 | 10:34 | qui se moqueront de lui, cracheront sur lui, le battront de verges, et le feront mourir; et, trois jours après, il ressuscitera. | ☐ |
-| 10:35 | Maître, nous voudrions que tu fisses pour nous ce que nous te demanderons. | ☐ |
 | 10:36 | Que voulez-vous que je fasse pour vous? | ☐ |
 | 10:38 | Vous ne savez ce que vous demandez. Pouvez-vous boire la coupe que je dois boire, ou être baptisés du baptême dont je dois être baptisé? | ☐ |
 | 10:39 | Il est vrai que vous boirez la coupe que je dois boire, et que vous serez baptisés du baptême dont je dois être baptisé; | ☐ |
@@ -281,7 +283,6 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 10:52 | Va, ta foi t’a sauvé. | ☐ |
 | 11:2 | Allez au village qui est devant vous; dès que vous y serez entrés, vous trouverez un ânon attaché, sur lequel aucun homme ne s’est encore assis; détachez-le, et amenez-le. | ☐ |
 | 11:3 | Si quelqu’un vous dit: Pourquoi faites-vous cela? Répondez: Le Seigneur en a besoin. Et à l’instant il le laissera venir ici. | ☐ |
-| 11:9 | Hosanna! Béni soit celui qui vient au nom du Seigneur! | ☐ |
 | 11:14 | Que jamais personne ne mange de ton fruit! | ☐ |
 | 11:17 | N’est-il pas écrit: Ma maison sera appelée une maison de prière pour toutes les nations? Mais vous, vous en avez fait une caverne de voleurs. | ☐ |
 | 11:22 | Ayez foi en Dieu. | ☐ |
@@ -358,7 +359,6 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 14:7 | car vous avez toujours les pauvres avec vous, et vous pouvez leur faire du bien quand vous voulez, mais vous ne m’avez pas toujours. | ☐ |
 | 14:8 | Elle a fait ce qu’elle a pu; elle a d’avance embaumé mon corps pour la sépulture. | ☐ |
 | 14:9 | Je vous le dis en vérité, partout où la bonne nouvelle sera prêchée, dans le monde entier, on racontera aussi en mémoire de cette femme ce qu’elle a fait. | ☐ |
-| 14:12 | Où veux-tu que nous allions te préparer la Pâque? | ☐ |
 | 14:13 | Allez à la ville; vous rencontrerez un homme portant une cruche d’eau, suivez-le. | ☐ |
 | 14:14 | Quelque part qu’il entre, dites au maître de la maison: Le maître dit: Où est le lieu où je mangerai la Pâque avec mes disciples? | ☐ |
 | 14:15 | Et il vous montrera une grande chambre haute, meublée et toute prête: c’est là que vous nous préparerez la Pâque. | ☐ |
