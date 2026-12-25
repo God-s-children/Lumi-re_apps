@@ -1,5 +1,5 @@
 # Entités de Jean (LUM-039), préparées en autonomie à la demande d'Elie224
-# (2026-12-25) : première relecture à faire. Les identifiants déjà utilisés
+# (2026-12-25), première relecture faite avec Elie224. Les identifiants déjà utilisés
 # pour Marc, Luc et la Genèse sont repris tels quels.
 
 - id: PERS:jesus
@@ -203,7 +203,7 @@
 - id: PEUPLE:israel
   type: peuple
   nom_affiche: "Israël"
-  formes: ["Israël"]
+  formes: ["Israël", "Israélite"]
   homonymes: []
   description: "Le peuple d’Israël."
 - id: PEUPLE:juifs
@@ -377,7 +377,7 @@
 - id: LIEU:gabbatha
   type: lieu
   nom_affiche: "Gabbatha"
-  formes: ["Gabbatha"]
+  formes: ["Gabbatha", "Pavé"]
   homonymes: []
   description: "Lieu pavé où Pilate siège au tribunal."
 - id: LIEU:salim
@@ -434,3 +434,15 @@
   formes: ["Romains"]
   homonymes: []
   description: "Peuple qui gouverne la Judée au temps de Jésus."
+- id: AUTRE:tabernacles
+  type: autre
+  nom_affiche: "la fête des Tabernacles"
+  formes: ["Tabernacles"]
+  homonymes: []
+  description: "Fête des Juifs, célébrée à Jérusalem."
+- id: AUTRE:dedicace
+  type: autre
+  nom_affiche: "la fête de la Dédicace"
+  formes: ["Dédicace"]
+  homonymes: []
+  description: "Fête célébrée à Jérusalem, en hiver."
