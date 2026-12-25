@@ -1,0 +1,682 @@
+# Entités de l'Exode (LUM-039), préparées puis relues en autonomie à la demande
+# d'Elie224 (2026-12-25) : première relecture humaine à faire. Les identifiants déjà utilisés
+# pour la Genèse et les autres livres sont repris tels quels.
+
+- id: PERS:dieu
+  type: personne
+  nom_affiche: "Dieu"
+  formes: ["Dieu", "Éternel", "Seigneur", "Tout-Puissant", "Très-Haut"]
+  homonymes: []
+  description: "Dieu, appelé aussi l’Éternel."
+- id: PERS:henoc-ruben
+  type: personne
+  nom_affiche: "Hénoc, fils de Ruben"
+  formes: ["Hénoc"]
+  homonymes: []
+  description: "Fils de Ruben (Genèse 46:9)."
+- id: PERS:abraham
+  type: personne
+  nom_affiche: "Abraham"
+  formes: ["Abraham", "Abram"]
+  homonymes: []
+  description: "Le patriarche, d’abord appelé Abram."
+- id: PEUPLE:amoreens
+  type: peuple
+  nom_affiche: "Amoréens"
+  formes: ["Amoréens", "Amoréen"]
+  homonymes: []
+  description: "Peuple établi en Canaan avant Israël."
+- id: PERS:aser
+  type: personne
+  nom_affiche: "Aser"
+  formes: ["Aser"]
+  homonymes: []
+  description: "Fils de Jacob et de Zilpa."
+- id: PERS:benjamin
+  type: personne
+  nom_affiche: "Benjamin"
+  formes: ["Benjamin", "Ben-Oni"]
+  homonymes: []
+  description: "Fils de Jacob et de Rachel."
+- id: LIEU:canaan
+  type: lieu
+  nom_affiche: "Canaan"
+  formes: ["Canaan"]
+  homonymes: []
+  description: "Pays de Canaan."
+- id: PEUPLE:cananeens
+  type: peuple
+  nom_affiche: "Cananéens"
+  formes: ["Cananéens", "Cananéen", "Cananéenne"]
+  homonymes: []
+  description: "Les habitants du pays de Canaan."
+- id: PERS:carmi
+  type: personne
+  nom_affiche: "Carmi"
+  formes: ["Carmi"]
+  homonymes: []
+  description: "Fils de Ruben."
+- id: PERS:dan
+  type: personne
+  nom_affiche: "Dan"
+  formes: ["Dan"]
+  homonymes: []
+  description: "Fils de Jacob et de Bilha."
+- id: PERS:gad
+  type: personne
+  nom_affiche: "Gad"
+  formes: ["Gad"]
+  homonymes: []
+  description: "Fils de Jacob et de Zilpa."
+- id: LIEU:gosen
+  type: lieu
+  nom_affiche: "Gosen"
+  formes: ["Gosen"]
+  homonymes: []
+  description: "Région d’Égypte où habitait la famille de Jacob."
+- id: PERS:guerschon
+  type: personne
+  nom_affiche: "Guerschon"
+  formes: ["Guerschon"]
+  homonymes: []
+  description: "Fils de Lévi."
+- id: PERS:hetsron-fils-de-ruben
+  type: personne
+  nom_affiche: "Hetsron, fils de Ruben"
+  formes: ["Hetsron"]
+  homonymes: []
+  description: "Fils de Ruben (Genèse 46:9)."
+- id: PEUPLE:hebreux
+  type: peuple
+  nom_affiche: "Hébreux"
+  formes: ["Hébreux", "Hébreu"]
+  homonymes: []
+  description: "Le peuple descendant d’Abraham par Isaac et Jacob."
+- id: PEUPLE:hethiens
+  type: peuple
+  nom_affiche: "Héthiens"
+  formes: ["Héthiens", "Héthien"]
+  homonymes: []
+  description: "Peuple établi en Canaan avant Israël, descendant de Heth."
+- id: PEUPLE:heviens
+  type: peuple
+  nom_affiche: "Héviens"
+  formes: ["Héviens", "Hévien"]
+  homonymes: []
+  description: "Peuple établi en Canaan avant Israël ; Sichem en faisait partie."
+- id: PERS:isaac
+  type: personne
+  nom_affiche: "Isaac"
+  formes: ["Isaac"]
+  homonymes: []
+  description: "Fils d’Abraham et de Sara, père de Jacob et d’Ésaü."
+- id: PEUPLE:israel
+  type: peuple
+  nom_affiche: "Israël"
+  formes: ["Israël", "Israélites"]
+  homonymes: [PERS:jacob]
+  description: "Le peuple issu de Jacob. Le pré-annotateur départage ce nom de Jacob lui-même."
+- id: PERS:issacar
+  type: personne
+  nom_affiche: "Issacar"
+  formes: ["Issacar"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa."
+- id: PERS:jacob
+  type: personne
+  nom_affiche: "Jacob"
+  formes: ["Jacob", "Israël"]
+  homonymes: [PEUPLE:israel]
+  description: "Le patriarche, fils d’Isaac, aussi appelé Israël."
+- id: PERS:jakin
+  type: personne
+  nom_affiche: "Jakin"
+  formes: ["Jakin"]
+  homonymes: []
+  description: "Fils de Siméon."
+- id: PERS:jamin
+  type: personne
+  nom_affiche: "Jamin"
+  formes: ["Jamin"]
+  homonymes: []
+  description: "Fils de Siméon."
+- id: PERS:jemuel
+  type: personne
+  nom_affiche: "Jemuel"
+  formes: ["Jemuel"]
+  homonymes: []
+  description: "Fils de Siméon."
+- id: PERS:joseph
+  type: personne
+  nom_affiche: "Joseph"
+  formes: ["Joseph", "Tsaphnath-Paenéach"]
+  homonymes: []
+  description: "Fils de Jacob et de Rachel."
+- id: PERS:juda
+  type: personne
+  nom_affiche: "Juda"
+  formes: ["Juda"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa."
+- id: PEUPLE:jebusiens
+  type: peuple
+  nom_affiche: "Jébusiens"
+  formes: ["Jébusiens", "Jébusien"]
+  homonymes: []
+  description: "Peuple établi en Canaan avant Israël, à Jérusalem."
+- id: PERS:kehath
+  type: personne
+  nom_affiche: "Kehath"
+  formes: ["Kehath"]
+  homonymes: []
+  description: "Fils de Lévi, ancêtre de Moïse et d’Aaron."
+- id: PERS:levi-fils-de-jacob
+  type: personne
+  nom_affiche: "Lévi"
+  formes: ["Lévi"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa."
+- id: PERS:merari
+  type: personne
+  nom_affiche: "Merari"
+  formes: ["Merari"]
+  homonymes: []
+  description: "Fils de Lévi."
+- id: LIEU:moab
+  type: lieu
+  nom_affiche: "Moab"
+  formes: ["Moab"]
+  homonymes: []
+  description: "Pays de Moab (Genèse 36:35)."
+- id: PERS:nephthali
+  type: personne
+  nom_affiche: "Nephthali"
+  formes: ["Nephthali"]
+  homonymes: []
+  description: "Fils de Jacob et de Bilha."
+- id: PERS:ohad
+  type: personne
+  nom_affiche: "Ohad"
+  formes: ["Ohad"]
+  homonymes: []
+  description: "Fils de Siméon."
+- id: PERS:pallu
+  type: personne
+  nom_affiche: "Pallu"
+  formes: ["Pallu"]
+  homonymes: []
+  description: "Fils de Ruben."
+- id: PEUPLE:philistins
+  type: peuple
+  nom_affiche: "Philistins"
+  formes: ["Philistins"]
+  homonymes: []
+  description: "Peuple de la côte, au sud-ouest de Canaan."
+- id: PEUPLE:pheresiens
+  type: peuple
+  nom_affiche: "Phérésiens"
+  formes: ["Phérésiens", "Phéréziens"]
+  homonymes: []
+  description: "Peuple établi en Canaan avant Israël, nommé souvent avec les Cananéens."
+- id: LIEU:ramses
+  type: lieu
+  nom_affiche: "Ramsès"
+  formes: ["Ramsès"]
+  homonymes: []
+  description: "Ville d’Égypte."
+- id: PERS:ruben
+  type: personne
+  nom_affiche: "Ruben"
+  formes: ["Ruben"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa, l’aîné."
+- id: PERS:saul
+  type: personne
+  nom_affiche: "Saul"
+  formes: ["Saul", "Saül"]
+  homonymes: []
+  description: "Fils de Siméon (Genèse 46:10)."
+- id: LIEU:schur
+  type: lieu
+  nom_affiche: "Schur"
+  formes: ["Schur"]
+  homonymes: []
+  description: "Désert à l’est de l’Égypte."
+- id: PERS:simeon
+  type: personne
+  nom_affiche: "Siméon"
+  formes: ["Siméon"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa."
+- id: LIEU:succoth-en-egypte
+  type: lieu
+  nom_affiche: "Succoth"
+  formes: ["Succoth"]
+  homonymes: []
+  description: "Première étape d’Israël après Ramsès, en Égypte."
+- id: PERS:tsochar-fils-de-simeon
+  type: personne
+  nom_affiche: "Tsochar, fils de Siméon"
+  formes: ["Tsochar"]
+  homonymes: []
+  description: "Fils de Siméon (Genèse 46:10)."
+- id: PERS:zabulon
+  type: personne
+  nom_affiche: "Zabulon"
+  formes: ["Zabulon"]
+  homonymes: []
+  description: "Fils de Jacob et de Léa."
+- id: LIEU:edom
+  type: lieu
+  nom_affiche: "Édom"
+  formes: ["Édom"]
+  homonymes: []
+  description: "Pays d’Ésaü et de ses descendants."
+- id: LIEU:egypte
+  type: lieu
+  nom_affiche: "Égypte"
+  formes: ["Égypte", "Egypte"]
+  homonymes: []
+  description: "Pays du Nil, au sud-ouest de Canaan."
+- id: PEUPLE:egyptiens
+  type: peuple
+  nom_affiche: "Égyptiens"
+  formes: ["Égyptiens", "Égyptienne", "Égyptien", "Égyptiennes"]
+  homonymes: []
+  description: "Les habitants de l’Égypte."
+- id: PERS:saint-esprit
+  type: personne
+  nom_affiche: "le Saint-Esprit"
+  formes: ["Saint-Esprit", "Esprit-Saint", "Esprit"]
+  homonymes: []
+  description: "L’Esprit de Dieu."
+- id: PERS:moise
+  type: personne
+  nom_affiche: "Moïse"
+  formes: ["Moïse"]
+  homonymes: []
+  description: "Le législateur d’Israël."
+- id: AUTRE:paque
+  type: autre
+  nom_affiche: "la Pâque"
+  formes: ["Pâque"]
+  homonymes: []
+  description: "Fête de la Pâque."
+- id: PERS:aaron
+  type: personne
+  nom_affiche: "Aaron"
+  formes: ["Aaron"]
+  homonymes: []
+  description: "Frère de Moïse, premier souverain sacrificateur."
+- id: PERS:nachschon
+  type: personne
+  nom_affiche: "Nachschon"
+  formes: ["Naasson", "Nachschon"]
+  homonymes: []
+  description: "Père de Salmon."
+- id: PERS:amminadab
+  type: personne
+  nom_affiche: "Amminadab"
+  formes: ["Aminadab", "Amminadab"]
+  homonymes: []
+  description: "Père de Nachschon."
+- id: PEUPLE:levites
+  type: peuple
+  nom_affiche: "les Lévites"
+  formes: ["Lévite", "Lévites"]
+  homonymes: []
+  description: "Membres de la tribu de Lévi, au service du temple."
+- id: PERS:josue
+  type: personne
+  nom_affiche: "Josué"
+  formes: ["Josué"]
+  homonymes: []
+  description: "Il conduit le peuple dans le pays promis."
+- id: PERS:pharaon-de-moise
+  type: personne
+  nom_affiche: "Pharaon, au temps de Moïse"
+  formes: ["Pharaon"]
+  homonymes: [PERS:pharaon-de-lexode]
+  description: "Roi d’Égypte à l’époque de Moïse."
+- id: LIEU:madian
+  type: lieu
+  nom_affiche: "le pays de Madian"
+  formes: ["Madian"]
+  homonymes: []
+  description: "Pays où Moïse se réfugie."
+- id: LIEU:mer-rouge
+  type: lieu
+  nom_affiche: "la mer Rouge"
+  formes: ["Rouge"]
+  homonymes: []
+  description: "Mer traversée par Israël à la sortie d’Égypte."
+- id: LIEU:sinai
+  type: lieu
+  nom_affiche: "le Sinaï"
+  formes: ["Sinaï"]
+  homonymes: []
+  description: "Montagne où Dieu parle à Moïse."
+- id: PERS:pharaon-de-lexode
+  type: personne
+  nom_affiche: "Pharaon, à la sortie d’Égypte"
+  formes: ["Pharaon"]
+  homonymes: [PERS:pharaon-de-moise]
+  description: "Roi d’Égypte qui refuse de laisser partir Israël."
+- id: PERS:jethro
+  type: personne
+  nom_affiche: "Jéthro"
+  formes: ["Jéthro", "Réuel"]
+  homonymes: []
+  description: "Sacrificateur de Madian, beau-père de Moïse ; appelé Réuel en Exode 2:18."
+- id: PERS:sephora
+  type: personne
+  nom_affiche: "Séphora"
+  formes: ["Séphora"]
+  homonymes: []
+  description: "Femme de Moïse."
+- id: PERS:guerschom
+  type: personne
+  nom_affiche: "Guerschom"
+  formes: ["Guerschom"]
+  homonymes: []
+  description: "Fils de Moïse et de Séphora."
+- id: PERS:eliezer-fils-de-moise
+  type: personne
+  nom_affiche: "Éliézer, fils de Moïse"
+  formes: ["Éliézer"]
+  homonymes: []
+  description: "Fils de Moïse et de Séphora."
+- id: PERS:marie-soeur-daaron
+  type: personne
+  nom_affiche: "Marie, sœur d’Aaron"
+  formes: ["Marie"]
+  homonymes: []
+  description: "Prophétesse, sœur d’Aaron."
+- id: PERS:schiphra
+  type: personne
+  nom_affiche: "Schiphra"
+  formes: ["Schiphra"]
+  homonymes: []
+  description: "Sage-femme en Égypte."
+- id: PERS:pua-sage-femme
+  type: personne
+  nom_affiche: "Pua, sage-femme"
+  formes: ["Pua"]
+  homonymes: []
+  description: "Sage-femme en Égypte."
+- id: PERS:amram
+  type: personne
+  nom_affiche: "Amram"
+  formes: ["Amram"]
+  homonymes: []
+  description: "Père d’Aaron et de Moïse."
+- id: PERS:jokebed
+  type: personne
+  nom_affiche: "Jokébed"
+  formes: ["Jokébed"]
+  homonymes: []
+  description: "Mère d’Aaron et de Moïse."
+- id: PERS:jitsehar
+  type: personne
+  nom_affiche: "Jitsehar"
+  formes: ["Jitsehar"]
+  homonymes: []
+  description: "Fils de Kehath."
+- id: PERS:hebron-fils-de-kehath
+  type: personne
+  nom_affiche: "Hébron, fils de Kehath"
+  formes: ["Hébron"]
+  homonymes: []
+  description: "Fils de Kehath."
+- id: PERS:uziel
+  type: personne
+  nom_affiche: "Uziel"
+  formes: ["Uziel"]
+  homonymes: []
+  description: "Fils de Kehath."
+- id: PERS:libni
+  type: personne
+  nom_affiche: "Libni"
+  formes: ["Libni"]
+  homonymes: []
+  description: "Fils de Guerschon."
+- id: PERS:schimei
+  type: personne
+  nom_affiche: "Schimeï, fils de Guerschon"
+  formes: ["Schimeï"]
+  homonymes: []
+  description: "Fils de Guerschon."
+- id: PERS:machli
+  type: personne
+  nom_affiche: "Machli"
+  formes: ["Machli"]
+  homonymes: []
+  description: "Fils de Merari."
+- id: PERS:muschi
+  type: personne
+  nom_affiche: "Muschi"
+  formes: ["Muschi"]
+  homonymes: []
+  description: "Fils de Merari."
+- id: PERS:kore-fils-de-jitsehar
+  type: personne
+  nom_affiche: "Koré, fils de Jitsehar"
+  formes: ["Koré"]
+  homonymes: []
+  description: "Descendant de Lévi."
+- id: PEUPLE:korites
+  type: peuple
+  nom_affiche: "les Korites"
+  formes: ["Korites"]
+  homonymes: []
+  description: "Descendants de Koré, fils de Jitsehar."
+- id: PERS:nepheg
+  type: personne
+  nom_affiche: "Népheg"
+  formes: ["Népheg"]
+  homonymes: []
+  description: "Fils de Jitsehar."
+- id: PERS:zicri
+  type: personne
+  nom_affiche: "Zicri"
+  formes: ["Zicri"]
+  homonymes: []
+  description: "Fils de Jitsehar."
+- id: PERS:mischael
+  type: personne
+  nom_affiche: "Mischaël"
+  formes: ["Mischaël"]
+  homonymes: []
+  description: "Fils d’Uziel."
+- id: PERS:eltsaphan
+  type: personne
+  nom_affiche: "Eltsaphan"
+  formes: ["Eltsaphan"]
+  homonymes: []
+  description: "Fils d’Uziel."
+- id: PERS:sithri
+  type: personne
+  nom_affiche: "Sithri"
+  formes: ["Sithri"]
+  homonymes: []
+  description: "Fils d’Uziel."
+- id: PERS:elischeba
+  type: personne
+  nom_affiche: "Élischéba"
+  formes: ["Élischéba"]
+  homonymes: []
+  description: "Femme d’Aaron."
+- id: PERS:nadab
+  type: personne
+  nom_affiche: "Nadab"
+  formes: ["Nadab"]
+  homonymes: []
+  description: "Fils d’Aaron."
+- id: PERS:abihu
+  type: personne
+  nom_affiche: "Abihu"
+  formes: ["Abihu"]
+  homonymes: []
+  description: "Fils d’Aaron."
+- id: PERS:eleazar-fils-daaron
+  type: personne
+  nom_affiche: "Éléazar, fils d’Aaron"
+  formes: ["Éléazar"]
+  homonymes: []
+  description: "Fils d’Aaron."
+- id: PERS:ithamar
+  type: personne
+  nom_affiche: "Ithamar"
+  formes: ["Ithamar"]
+  homonymes: []
+  description: "Fils d’Aaron."
+- id: PERS:phinees
+  type: personne
+  nom_affiche: "Phinées"
+  formes: ["Phinées"]
+  homonymes: []
+  description: "Fils d’Éléazar, petit-fils d’Aaron."
+- id: PERS:puthiel
+  type: personne
+  nom_affiche: "Puthiel"
+  formes: ["Puthiel"]
+  homonymes: []
+  description: "Beau-père d’Éléazar."
+- id: PERS:assir
+  type: personne
+  nom_affiche: "Assir"
+  formes: ["Assir"]
+  homonymes: []
+  description: "Fils de Koré."
+- id: PERS:elkana-fils-de-kore
+  type: personne
+  nom_affiche: "Elkana, fils de Koré"
+  formes: ["Elkana"]
+  homonymes: []
+  description: "Fils de Koré."
+- id: PERS:abiasaph
+  type: personne
+  nom_affiche: "Abiasaph"
+  formes: ["Abiasaph"]
+  homonymes: []
+  description: "Fils de Koré."
+- id: PERS:hur
+  type: personne
+  nom_affiche: "Hur"
+  formes: ["Hur"]
+  homonymes: [PERS:hur-pere-duri]
+  description: "Il soutient les mains de Moïse avec Aaron."
+- id: PERS:hur-pere-duri
+  type: personne
+  nom_affiche: "Hur, père d’Uri"
+  formes: ["Hur"]
+  homonymes: [PERS:hur]
+  description: "Grand-père de Betsaleel, de la tribu de Juda."
+- id: PERS:uri
+  type: personne
+  nom_affiche: "Uri"
+  formes: ["Uri"]
+  homonymes: []
+  description: "Père de Betsaleel."
+- id: PERS:betsaleel
+  type: personne
+  nom_affiche: "Betsaleel"
+  formes: ["Betsaleel"]
+  homonymes: []
+  description: "Artisan du tabernacle, de la tribu de Juda."
+- id: PERS:oholiab
+  type: personne
+  nom_affiche: "Oholiab"
+  formes: ["Oholiab"]
+  homonymes: []
+  description: "Artisan du tabernacle, de la tribu de Dan."
+- id: PERS:ahisamac
+  type: personne
+  nom_affiche: "Ahisamac"
+  formes: ["Ahisamac"]
+  homonymes: []
+  description: "Père d’Oholiab."
+- id: PERS:nun
+  type: personne
+  nom_affiche: "Nun"
+  formes: ["Nun"]
+  homonymes: []
+  description: "Père de Josué."
+- id: PEUPLE:amalek
+  type: peuple
+  nom_affiche: "le peuple d’Amalek"
+  formes: ["Amalek"]
+  homonymes: []
+  description: "Peuple qui combat Israël à Rephidim."
+- id: LIEU:pithom
+  type: lieu
+  nom_affiche: "Pithom"
+  formes: ["Pithom"]
+  homonymes: []
+  description: "Ville bâtie par les Israélites en Égypte."
+- id: LIEU:horeb
+  type: lieu
+  nom_affiche: "Horeb"
+  formes: ["Horeb"]
+  homonymes: []
+  description: "Montagne de Dieu."
+- id: LIEU:etham
+  type: lieu
+  nom_affiche: "Étham"
+  formes: ["Étham"]
+  homonymes: []
+  description: "Étape à l’extrémité du désert."
+- id: LIEU:pi-hahiroth
+  type: lieu
+  nom_affiche: "Pi-Hahiroth"
+  formes: ["Pi-Hahiroth"]
+  homonymes: []
+  description: "Lieu où Israël campe près de la mer."
+- id: LIEU:migdol
+  type: lieu
+  nom_affiche: "Migdol"
+  formes: ["Migdol"]
+  homonymes: []
+  description: "Lieu proche de la mer."
+- id: LIEU:baal-tsephon
+  type: lieu
+  nom_affiche: "Baal-Tsephon"
+  formes: ["Baal-Tsephon"]
+  homonymes: []
+  description: "Lieu proche de la mer."
+- id: LIEU:mara
+  type: lieu
+  nom_affiche: "Mara"
+  formes: ["Mara"]
+  homonymes: []
+  description: "Lieu dont l’eau est amère."
+- id: LIEU:elim
+  type: lieu
+  nom_affiche: "Élim"
+  formes: ["Élim"]
+  homonymes: []
+  description: "Étape aux douze sources et aux soixante-dix palmiers."
+- id: LIEU:desert-de-sin
+  type: lieu
+  nom_affiche: "le désert de Sin"
+  formes: ["Sin"]
+  homonymes: []
+  description: "Désert entre Élim et le Sinaï."
+- id: LIEU:rephidim
+  type: lieu
+  nom_affiche: "Rephidim"
+  formes: ["Rephidim"]
+  homonymes: []
+  description: "Lieu où Israël combat Amalek."
+- id: LIEU:massa
+  type: lieu
+  nom_affiche: "Massa"
+  formes: ["Massa"]
+  homonymes: []
+  description: "Lieu où Israël tente l’Éternel."
+- id: LIEU:meriba
+  type: lieu
+  nom_affiche: "Meriba"
+  formes: ["Meriba"]
+  homonymes: []
+  description: "Lieu où Israël conteste."
