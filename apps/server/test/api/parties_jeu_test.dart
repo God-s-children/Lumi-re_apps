@@ -196,6 +196,41 @@ void main() {
     expect(scores['type'], 'question');
   });
 
+  test('la question dit le temps restant et qui a répondu ; une réponse '
+      'renvoyée après la clôture n\'est pas refusée (LUM-169)', () async {
+    final anne = await connecter('a11', 'Anne');
+    final paul = await connecter('p11', 'Paul');
+    final code = await sallePleine([anne, paul]);
+    Future<Map<Object?, Object?>> question(Map<String, Object?> jeton) async =>
+        (await lire(jeton, code))['jeu']! as Map;
+    final avant = await question(anne);
+    expect(avant['resteMs'], avant['tempsMs']);
+    expect(avant['repondu'], isEmpty);
+
+    maintenant = maintenant.add(const Duration(seconds: 7));
+    await repondre(anne, code, 0, juste(0));
+    final apres = await question(paul);
+    expect(apres['resteMs'], (apres['tempsMs']! as int) - 7000);
+    expect(apres['repondu'], hasLength(1));
+
+    maintenant = maintenant.add(const Duration(seconds: 46));
+    Future<int> renvoyer(Map<String, Object?> jeton) async => (await appel(
+      handler,
+      'POST',
+      '/v1/parties/$code/reponse',
+      corps: {'index': 0, 'reponse': faux(0)},
+      entetes: auth(jeton),
+    )).statusCode;
+    expect(await renvoyer(anne), 200);
+    // Paul n'avait rien envoyé.
+    expect(await renvoyer(paul), 409);
+    final jeu = (await question(anne))['jeu']! as Map;
+    expect(
+      [for (final ligne in jeu['scores']! as List) (ligne as Map)['score']],
+      [1, 0],
+    );
+  });
+
   test('le temps écoulé donne zéro', () async {
     final anne = await connecter('a3', 'Anne');
     final paul = await connecter('p3', 'Paul');
@@ -280,6 +315,45 @@ void main() {
     );
     expect(tard.statusCode, 409);
     expect((await corpsDe(tard))['erreur'], 'absent');
+  });
+
+  test('une rafale de messages ne note la présence qu\'une fois en 5 s '
+      '(LUM-168)', () async {
+    final api = apiDeTest(
+      magasin: magasin,
+      google: VerificateurGoogle(
+        clePubliquePem: clePubliqueTest,
+        audience: 'client-web-test',
+      ),
+      maintenant: () => maintenant,
+    );
+    handler = api.handler;
+    final anne = await connecter('a10', 'Anne');
+    final code = await sallePleine([anne, await connecter('p10', 'Paul')]);
+    final salle = (await magasin.salleParCode(code))!;
+    final [un, deux] = [
+      for (final joueur in await magasin.joueursDe(salle.id)) joueur.compteId,
+    ];
+    Future<JoueurSalle> joueur(String id) async =>
+        (await magasin.joueursDe(salle.id)).firstWhere((j) => j.compteId == id);
+    final debut = maintenant;
+    DateTime apres(int secondes) => debut.add(Duration(seconds: secondes));
+
+    maintenant = apres(10);
+    await api.jeu.vu(code, un);
+    maintenant = apres(14);
+    await api.jeu.vu(code, un);
+    await api.jeu.vu(code, deux);
+    expect((await joueur(un)).vuLe, apres(10));
+    expect((await joueur(deux)).vuLe, apres(14));
+    maintenant = apres(15);
+    await api.jeu.vu(code, un);
+    expect((await joueur(un)).vuLe, apres(15));
+
+    // L'absence reste constatée au premier message d'un joueur revenu tard.
+    maintenant = apres(75);
+    await api.jeu.vu(code, un);
+    expect((await joueur(un)).absent, isTrue);
   });
 
   test('une partie abîmée ne bloque pas les autres, et se signale une seule '

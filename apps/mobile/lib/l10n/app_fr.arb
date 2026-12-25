@@ -593,7 +593,20 @@
   "partieRetourLivres": "Retour aux livres",
   "partieTropTard": "Trop tard : le temps de cette question est écoulé.",
   "partieAbsent": "Vous avez été absent plus d'une minute. Les autres joueurs finissent la partie.",
-  "partieNonEnvoyee": "Votre réponse n'est pas partie. Réessayez.",
+  "partieNonEnvoyee": "Le serveur n'a pas confirmé votre réponse. Vérifiez votre connexion, puis réessayez.",
+  "partieTempsRestant": "Il reste {secondes} s",
+  "@partieTempsRestant": {
+    "placeholders": {
+      "secondes": {"type": "int"}
+    }
+  },
+  "partieTempsRestantLu": "{secondes, plural, =1{Il reste 1 seconde} other{Il reste {secondes} secondes}}",
+  "@partieTempsRestantLu": {
+    "placeholders": {
+      "secondes": {"type": "int"}
+    }
+  },
+  "partieTempsEcoule": "Temps écoulé",
   "partieSeul": "Vous êtes seul. La partie s'arrête.",
   "partieQuitter": "Quitter",
   "discussionChamp": "Écrire un message",

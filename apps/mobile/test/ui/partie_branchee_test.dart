@@ -1,5 +1,6 @@
 // LUM-152 : l'écran de partie branché, quand le réseau ou le temps manquent.
 import 'dart:async';
+import 'dart:convert';
 
 import 'package:domain/domain.dart';
 import 'package:domain/testing/testing.dart';
@@ -48,17 +49,17 @@ class _FauxSalon extends ClientSalon {
   final pannes = <Object>[];
   Object? refus;
   var reponses = 0;
+  Map<String, Object?> jeu = _question;
+  final flux = <StreamController<Object?>>[];
+
+  /// Une réponse du serveur qui n'arrive jamais.
+  var muet = false;
 
   @override
   Future<Map<String, Object?>> lire(String code) async {
     lectures++;
     if (lectures > 1 && pannes.isNotEmpty) throw pannes.removeAt(0);
-    return {
-      'code': code,
-      'livre': 'Mark',
-      'statut': 'enCours',
-      'jeu': _question,
-    };
+    return {'code': code, 'livre': 'Mark', 'statut': 'enCours', 'jeu': jeu};
   }
 
   @override
@@ -68,6 +69,7 @@ class _FauxSalon extends ClientSalon {
     required Map<String, Object?> reponse,
   }) async {
     reponses++;
+    if (muet) await Completer<void>().future;
     if (refus case final Object erreur) throw erreur;
     return {'ok': true};
   }
@@ -75,9 +77,10 @@ class _FauxSalon extends ClientSalon {
   @override
   WebSocketChannel direct(String code) {
     canaux++;
-    final flux = StreamController<Object?>();
-    if (canalCoupe) unawaited(flux.close());
-    return _Canal(flux.stream);
+    final canal = StreamController<Object?>();
+    flux.add(canal);
+    if (canalCoupe) unawaited(canal.close());
+    return _Canal(canal.stream);
   }
 }
 
@@ -168,7 +171,7 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
     expect(tester.takeException(), isNull);
-    expect(find.textContaining('n\'est pas partie'), findsOneWidget);
+    expect(find.textContaining('n\'a pas confirmé'), findsOneWidget);
 
     salon.refus = null;
     await tester.tap(find.text('Valider'));
@@ -176,6 +179,95 @@ void main() {
     await tester.pump();
     expect(find.text('Réponse envoyée'), findsOneWidget);
     expect(salon.reponses, 3);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  Map<String, Object?> question({int reste = 20000, List<String>? repondu}) => {
+    ..._question,
+    'resteMs': reste,
+    'repondu': repondu ?? <String>[],
+  };
+
+  testWidgets('le temps restant descend, et se recale au message suivant '
+      '(LUM-169)', (tester) async {
+    salon.jeu = question(reste: 12000);
+    await monter(tester);
+    expect(find.text('Il reste 12 s'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 3));
+    expect(find.text('Il reste 9 s'), findsOneWidget);
+    salon.flux.last.add(jsonEncode(question(reste: 5000)));
+    await tester.pump();
+    await tester.pump();
+    expect(find.text('Il reste 5 s'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 6));
+    expect(find.text('Temps écoulé'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('revenir après avoir répondu ne repose pas la question', (
+    tester,
+  ) async {
+    salon.jeu = question(repondu: ['anne']);
+    await monter(tester);
+    expect(find.text('Réponse envoyée'), findsOneWidget);
+    expect(find.text('Valider'), findsNothing);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('la réponse est arrivée mais sa confirmation s\'est perdue : '
+      'aucune erreur', (tester) async {
+    salon
+      ..jeu = question()
+      ..muet = true;
+    await monter(tester);
+    await valider(tester);
+    salon.flux.last.add(jsonEncode(question(repondu: ['anne'])));
+    await tester.pump();
+    await tester.pump();
+    expect(find.text('Réponse envoyée'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 9));
+    await tester.pump();
+    expect(find.byType(SnackBar), findsNothing);
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('sans aucune confirmation, on peut renvoyer', (tester) async {
+    salon
+      ..jeu = question()
+      ..muet = true;
+    await monter(tester);
+    await valider(tester);
+    await tester.pump(const Duration(seconds: 8));
+    await tester.pump();
+    expect(find.textContaining('n\'a pas confirmé'), findsOneWidget);
+    salon.muet = false;
+    await tester.tap(find.text('Valider'));
+    await tester.pump();
+    await tester.pump();
+    expect(find.text('Réponse envoyée'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('une question en retard n\'efface pas sa correction', (
+    tester,
+  ) async {
+    salon.jeu = question();
+    await monter(tester);
+    salon.flux.last
+      ..add(
+        jsonEncode({
+          'type': 'cloture',
+          'index': 0,
+          'correction': {'reponseAttendue': 'les cieux'},
+          'resultats': <Object?>[],
+        }),
+      )
+      ..add(jsonEncode(question(repondu: ['anne'])));
+    await tester.pump();
+    await tester.pump();
+    expect(find.textContaining('les cieux'), findsOneWidget);
+    expect(find.text('Réponse envoyée'), findsNothing);
     await tester.pumpWidget(const SizedBox());
   });
 

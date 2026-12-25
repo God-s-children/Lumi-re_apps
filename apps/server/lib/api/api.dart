@@ -18,6 +18,7 @@ import '../auth/jetons.dart';
 import '../auth/verificateur_google.dart';
 import '../config.dart';
 import '../db/magasin.dart';
+import '../db/suppressions.dart';
 import '../partie/capacite.dart';
 import '../partie/jeu.dart';
 import '../partie/prenom.dart';
@@ -218,7 +219,7 @@ class ApiLumiere {
       return _erreur(503, 'google', 'La connexion Google ne répond pas.');
     }
     final utilisateur = await magasin.utilisateurParGoogle(
-      id: uuidV4(),
+      id: identifiantCompte(identite.sub, config.secretComptes),
       googleSub: identite.sub,
       email: identite.email,
       nomAffiche: prenomAffiche(
@@ -384,7 +385,7 @@ class ApiLumiere {
       limite: limite,
     );
     return _json(200, {
-      'base': await magasin.identifiantBase(),
+      'base': await magasin.basePour(jeton.userId),
       'evenements': page.evenements,
       'prochainSeq': page.prochainSeq,
       'encore': page.encore,
@@ -394,7 +395,13 @@ class ApiLumiere {
   Future<Response> _supprimer(Request requete) async {
     final session = _session(requete);
     if (session is Response) return session;
-    await magasin.supprimerCompte((session as JetonAcces).userId);
+    final compte = (session as JetonAcces).userId;
+    // Noté d'abord : si l'écriture échoue, le compte existe encore et la
+    // personne peut réessayer.
+    if (config.dossierSuppressions case final dossier when dossier.isNotEmpty) {
+      await noterSuppression(dossier, compte, quand: maintenant());
+    }
+    await magasin.supprimerCompte(compte);
     return _json(200, {'ok': true});
   }
 
@@ -1021,6 +1028,15 @@ class ApiLumiere {
       if (texte.isEmpty) return refuser('vide', 'Le message est vide.');
       if (texte.runes.length > longueurMaxMessage) {
         return refuser('trop_long', tropLong);
+      }
+      // Avant la base : une rafale ne doit pas la charger. Large, car les
+      // messages refusés plus bas comptent aussi.
+      if (!limiteur.autoriser(
+        'discussion:$compteId',
+        maximum: 60,
+        fenetre: const Duration(minutes: 1),
+      )) {
+        return refuser('debit', 'Trop de messages. Attendez un peu.');
       }
       final salle = await magasin.salleParCode(code);
       final joueur = salle == null
