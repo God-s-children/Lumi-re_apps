@@ -1,6 +1,6 @@
 # Marc : relecture des péricopes et des versets sensibles (LUM-036)
 
-Première relecture faite le 12 décembre 2026. **Seconde relecture à faire.**
+Première relecture faite le 12 décembre 2026 par Djo145. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les péricopes 1 à 42 sont relues, et trois titres sont changés pour couvrir tout leur passage (17, 23 et 29). Il reste les péricopes 43 à 90 et la partie 2.
 
 ## 1. Péricopes
 
@@ -10,48 +10,48 @@ Fichier : `data/annotations/Mark/pericopes.yaml`. 90 épisodes qui se suivent sa
 
 | N° | Marc | Titre | Premier verset | OK ? |
 | --- | --- | --- | --- | --- |
-| 1 | 1:1 – 8 | Prédication de Jean-Baptiste | Commencement de l’Évangile de Jésus-Christ, Fils de Dieu. | ☐ |
-| 2 | 1:9 – 11 | Baptême de Jésus | En ce temps-là, Jésus vint de Nazareth en Galilée, et il fut baptisé … | ☐ |
-| 3 | 1:12 – 13 | Tentation de Jésus au désert | Aussitôt, l’Esprit poussa Jésus dans le désert, | ☐ |
-| 4 | 1:14 – 15 | Début de la prédication de Jésus en Galilée | Après que Jean eut été livré, Jésus alla dans la Galilée, prêchant l’… | ☐ |
-| 5 | 1:16 – 20 | Appel des quatre premiers disciples | Comme il passait le long de la mer de Galilée, il vit Simon et André,… | ☐ |
-| 6 | 1:21 – 28 | Enseignement dans la synagogue de Capernaüm et guérison d’un homme possédé | Ils se rendirent à Capernaüm. Et, le jour du sabbat, Jésus entra d’ab… | ☐ |
-| 7 | 1:29 – 34 | Guérison de la belle-mère de Simon et de nombreux malades | En sortant de la synagogue, ils se rendirent avec Jacques et Jean à l… | ☐ |
-| 8 | 1:35 – 39 | Jésus prie à l’écart, puis parcourt la Galilée | Vers le matin, pendant qu’il faisait encore très sombre, il se leva, … | ☐ |
-| 9 | 1:40 – 45 | Guérison d’un lépreux | Un lépreux vint à lui; et, se jetant à genoux, il lui dit d’un ton su… | ☐ |
-| 10 | 2:1 – 12 | Guérison d’un paralytique à Capernaüm | Quelques jours après, Jésus revint à Capernaüm. On apprit qu’il était… | ☐ |
-| 11 | 2:13 – 17 | Appel de Lévi et repas avec les publicains | Jésus sortit de nouveau du côté de la mer. Toute la foule venait à lu… | ☐ |
-| 12 | 2:18 – 22 | Question sur le jeûne | Les disciples de Jean et les pharisiens jeûnaient. Ils vinrent dire à… | ☐ |
-| 13 | 2:23 – 28 | Les épis arrachés un jour de sabbat | Il arriva, un jour de sabbat, que Jésus traversa des champs de blé. S… | ☐ |
-| 14 | 3:1 – 6 | Guérison de l’homme à la main sèche | Jésus entra de nouveau dans la synagogue. Il s’y trouvait un homme qu… | ☐ |
-| 15 | 3:7 – 12 | La foule au bord de la mer | Jésus se retira vers la mer avec ses disciples. Une grande multitude … | ☐ |
-| 16 | 3:13 – 19 | Choix des douze apôtres | Il monta ensuite sur la montagne; il appela ceux qu’il voulut, et ils… | ☐ |
-| 17 | 3:20 – 30 | Accusation des scribes et péché contre le Saint-Esprit | Ils se rendirent à la maison, et la foule s’assembla de nouveau, en s… | ☐ |
-| 18 | 3:31 – 35 | La mère et les frères de Jésus | Survinrent sa mère et ses frères, qui, se tenant dehors, l’envoyèrent… | ☐ |
-| 19 | 4:1 – 9 | Parabole du semeur | Jésus se mit de nouveau à enseigner au bord de la mer. Une grande fou… | ☐ |
-| 20 | 4:10 – 20 | Explication de la parabole du semeur | Lorsqu’il fut en particulier, ceux qui l’entouraient avec les douze l… | ☐ |
-| 21 | 4:21 – 25 | La lampe et la mesure | Il leur dit encore: Apporte-t-on la lampe pour la mettre sous le bois… | ☐ |
-| 22 | 4:26 – 29 | Parabole de la semence qui pousse d’elle-même | Il dit encore: Il en est du royaume de Dieu comme quand un homme jett… | ☐ |
-| 23 | 4:30 – 34 | Parabole du grain de sénevé | Il dit encore: A quoi comparerons-nous le royaume de Dieu, ou par que… | ☐ |
-| 24 | 4:35 – 41 | La tempête apaisée | Ce même jour, sur le soir, Jésus leur dit: Passons à l’autre bord. | ☐ |
-| 25 | 5:1 – 20 | Guérison d’un homme possédé au pays des Gadaréniens | Ils arrivèrent à l’autre bord de la mer, dans le pays des Gadaréniens. | ☐ |
-| 26 | 5:21 – 43 | La fille de Jaïrus et la femme malade depuis douze ans | Jésus dans la barque regagna l’autre rive, où une grande foule s’asse… | ☐ |
-| 27 | 6:1 – 6 | Jésus rejeté dans sa patrie | Jésus partit de là, et se rendit dans sa patrie. Ses disciples le sui… | ☐ |
-| 28 | 6:7 – 13 | Envoi des douze | Alors il appela les douze, et il commença à les envoyer deux à deux, … | ☐ |
-| 29 | 6:14 – 29 | Mort de Jean-Baptiste | Le roi Hérode entendit parler de Jésus, dont le nom était devenu célè… | ☐ |
-| 30 | 6:30 – 44 | Multiplication des pains pour cinq mille hommes | Les apôtres, s’étant rassemblés auprès de Jésus, lui racontèrent tout… | ☐ |
-| 31 | 6:45 – 52 | Jésus marche sur la mer | Aussitôt après, il obligea ses disciples à monter dans la barque et à… | ☐ |
-| 32 | 6:53 – 56 | Guérisons à Génésareth | Après avoir traversé la mer, ils vinrent dans le pays de Génésareth, … | ☐ |
-| 33 | 7:1 – 23 | La tradition des anciens et ce qui souille l’homme | Les pharisiens et quelques scribes, venus de Jérusalem, s’assemblèren… | ☐ |
-| 34 | 7:24 – 30 | La femme syro-phénicienne | Jésus, étant parti de là, s’en alla dans le territoire de Tyr et de S… | ☐ |
-| 35 | 7:31 – 37 | Guérison d’un sourd-muet | Jésus quitta le territoire de Tyr, et revint par Sidon vers la mer de… | ☐ |
-| 36 | 8:1 – 10 | Multiplication des pains pour quatre mille hommes | En ces jours-là, une foule nombreuse s’étant de nouveau réunie et n’a… | ☐ |
-| 37 | 8:11 – 13 | Les pharisiens demandent un signe | Les pharisiens survinrent, se mirent à discuter avec Jésus, et, pour … | ☐ |
-| 38 | 8:14 – 21 | Le levain des pharisiens et d’Hérode | Les disciples avaient oublié de prendre des pains; ils n’en avaient q… | ☐ |
-| 39 | 8:22 – 26 | Guérison d’un aveugle à Bethsaïda | Ils se rendirent à Bethsaïda; et on amena vers Jésus un aveugle, qu’o… | ☐ |
-| 40 | 8:27 – 30 | Pierre déclare que Jésus est le Christ | Jésus s’en alla, avec ses disciples, dans les villages de Césarée de … | ☐ |
-| 41 | 8:31 – 33 | Première annonce de la mort et de la résurrection de Jésus | Alors il commença à leur apprendre qu’il fallait que le Fils de l’hom… | ☐ |
-| 42 | 8:34 – 9:1 | Renoncer à soi-même pour suivre Jésus | Puis, ayant appelé la foule avec ses disciples, il leur dit: Si quelq… | ☐ |
+| 1 | 1:1 – 8 | Prédication de Jean-Baptiste | Commencement de l’Évangile de Jésus-Christ, Fils de Dieu. | ☑ |
+| 2 | 1:9 – 11 | Baptême de Jésus | En ce temps-là, Jésus vint de Nazareth en Galilée, et il fut baptisé … | ☑ |
+| 3 | 1:12 – 13 | Tentation de Jésus au désert | Aussitôt, l’Esprit poussa Jésus dans le désert, | ☑ |
+| 4 | 1:14 – 15 | Début de la prédication de Jésus en Galilée | Après que Jean eut été livré, Jésus alla dans la Galilée, prêchant l’… | ☑ |
+| 5 | 1:16 – 20 | Appel des quatre premiers disciples | Comme il passait le long de la mer de Galilée, il vit Simon et André,… | ☑ |
+| 6 | 1:21 – 28 | Enseignement dans la synagogue de Capernaüm et guérison d’un homme possédé | Ils se rendirent à Capernaüm. Et, le jour du sabbat, Jésus entra d’ab… | ☑ |
+| 7 | 1:29 – 34 | Guérison de la belle-mère de Simon et de nombreux malades | En sortant de la synagogue, ils se rendirent avec Jacques et Jean à l… | ☑ |
+| 8 | 1:35 – 39 | Jésus prie à l’écart, puis parcourt la Galilée | Vers le matin, pendant qu’il faisait encore très sombre, il se leva, … | ☑ |
+| 9 | 1:40 – 45 | Guérison d’un lépreux | Un lépreux vint à lui; et, se jetant à genoux, il lui dit d’un ton su… | ☑ |
+| 10 | 2:1 – 12 | Guérison d’un paralytique à Capernaüm | Quelques jours après, Jésus revint à Capernaüm. On apprit qu’il était… | ☑ |
+| 11 | 2:13 – 17 | Appel de Lévi et repas avec les publicains | Jésus sortit de nouveau du côté de la mer. Toute la foule venait à lu… | ☑ |
+| 12 | 2:18 – 22 | Question sur le jeûne | Les disciples de Jean et les pharisiens jeûnaient. Ils vinrent dire à… | ☑ |
+| 13 | 2:23 – 28 | Les épis arrachés un jour de sabbat | Il arriva, un jour de sabbat, que Jésus traversa des champs de blé. S… | ☑ |
+| 14 | 3:1 – 6 | Guérison de l’homme à la main sèche | Jésus entra de nouveau dans la synagogue. Il s’y trouvait un homme qu… | ☑ |
+| 15 | 3:7 – 12 | La foule au bord de la mer | Jésus se retira vers la mer avec ses disciples. Une grande multitude … | ☑ |
+| 16 | 3:13 – 19 | Choix des douze apôtres | Il monta ensuite sur la montagne; il appela ceux qu’il voulut, et ils… | ☑ |
+| 17 | 3:20 – 30 | Accusations contre Jésus et péché contre le Saint-Esprit | Ils se rendirent à la maison, et la foule s’assembla de nouveau, en s… | ☑ |
+| 18 | 3:31 – 35 | La mère et les frères de Jésus | Survinrent sa mère et ses frères, qui, se tenant dehors, l’envoyèrent… | ☑ |
+| 19 | 4:1 – 9 | Parabole du semeur | Jésus se mit de nouveau à enseigner au bord de la mer. Une grande fou… | ☑ |
+| 20 | 4:10 – 20 | Explication de la parabole du semeur | Lorsqu’il fut en particulier, ceux qui l’entouraient avec les douze l… | ☑ |
+| 21 | 4:21 – 25 | La lampe et la mesure | Il leur dit encore: Apporte-t-on la lampe pour la mettre sous le bois… | ☑ |
+| 22 | 4:26 – 29 | Parabole de la semence qui pousse d’elle-même | Il dit encore: Il en est du royaume de Dieu comme quand un homme jett… | ☑ |
+| 23 | 4:30 – 34 | Le grain de sénevé et la fin des paraboles | Il dit encore: A quoi comparerons-nous le royaume de Dieu, ou par que… | ☑ |
+| 24 | 4:35 – 41 | La tempête apaisée | Ce même jour, sur le soir, Jésus leur dit: Passons à l’autre bord. | ☑ |
+| 25 | 5:1 – 20 | Guérison d’un homme possédé au pays des Gadaréniens | Ils arrivèrent à l’autre bord de la mer, dans le pays des Gadaréniens. | ☑ |
+| 26 | 5:21 – 43 | La fille de Jaïrus et la femme malade depuis douze ans | Jésus dans la barque regagna l’autre rive, où une grande foule s’asse… | ☑ |
+| 27 | 6:1 – 6 | Jésus rejeté dans sa patrie | Jésus partit de là, et se rendit dans sa patrie. Ses disciples le sui… | ☑ |
+| 28 | 6:7 – 13 | Envoi des douze | Alors il appela les douze, et il commença à les envoyer deux à deux, … | ☑ |
+| 29 | 6:14 – 29 | Hérode et la mort de Jean-Baptiste | Le roi Hérode entendit parler de Jésus, dont le nom était devenu célè… | ☑ |
+| 30 | 6:30 – 44 | Multiplication des pains pour cinq mille hommes | Les apôtres, s’étant rassemblés auprès de Jésus, lui racontèrent tout… | ☑ |
+| 31 | 6:45 – 52 | Jésus marche sur la mer | Aussitôt après, il obligea ses disciples à monter dans la barque et à… | ☑ |
+| 32 | 6:53 – 56 | Guérisons à Génésareth | Après avoir traversé la mer, ils vinrent dans le pays de Génésareth, … | ☑ |
+| 33 | 7:1 – 23 | La tradition des anciens et ce qui souille l’homme | Les pharisiens et quelques scribes, venus de Jérusalem, s’assemblèren… | ☑ |
+| 34 | 7:24 – 30 | La femme syro-phénicienne | Jésus, étant parti de là, s’en alla dans le territoire de Tyr et de S… | ☑ |
+| 35 | 7:31 – 37 | Guérison d’un sourd-muet | Jésus quitta le territoire de Tyr, et revint par Sidon vers la mer de… | ☑ |
+| 36 | 8:1 – 10 | Multiplication des pains pour quatre mille hommes | En ces jours-là, une foule nombreuse s’étant de nouveau réunie et n’a… | ☑ |
+| 37 | 8:11 – 13 | Les pharisiens demandent un signe | Les pharisiens survinrent, se mirent à discuter avec Jésus, et, pour … | ☑ |
+| 38 | 8:14 – 21 | Le levain des pharisiens et d’Hérode | Les disciples avaient oublié de prendre des pains; ils n’en avaient q… | ☑ |
+| 39 | 8:22 – 26 | Guérison d’un aveugle à Bethsaïda | Ils se rendirent à Bethsaïda; et on amena vers Jésus un aveugle, qu’o… | ☑ |
+| 40 | 8:27 – 30 | Pierre déclare que Jésus est le Christ | Jésus s’en alla, avec ses disciples, dans les villages de Césarée de … | ☑ |
+| 41 | 8:31 – 33 | Première annonce de la mort et de la résurrection de Jésus | Alors il commença à leur apprendre qu’il fallait que le Fils de l’hom… | ☑ |
+| 42 | 8:34 – 9:1 | Renoncer à soi-même pour suivre Jésus | Puis, ayant appelé la foule avec ses disciples, il leur dit: Si quelq… | ☑ |
 | 43 | 9:2 – 13 | La transfiguration | Six jours après, Jésus prit avec lui Pierre, Jacques et Jean, et il l… | ☐ |
 | 44 | 9:14 – 29 | Guérison d’un enfant possédé d’un esprit muet | Lorsqu’ils furent arrivés près des disciples, ils virent autour d’eux… | ☐ |
 | 45 | 9:30 – 32 | Deuxième annonce de la mort et de la résurrection de Jésus | Ils partirent de là, et traversèrent la Galilée. Jésus ne voulait pas… | ☐ |
