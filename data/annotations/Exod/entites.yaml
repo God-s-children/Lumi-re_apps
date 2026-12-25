@@ -1,5 +1,5 @@
-# Entités de l'Exode (LUM-039), préparées en autonomie à la demande d'Elie224
-# (2026-12-25) : première relecture à faire. Les identifiants déjà utilisés
+# Entités de l'Exode (LUM-039), préparées puis relues en autonomie à la demande
+# d'Elie224 (2026-12-25) : première relecture humaine à faire. Les identifiants déjà utilisés
 # pour la Genèse et les autres livres sont repris tels quels.
 
 - id: PERS:dieu
@@ -7,7 +7,7 @@
   nom_affiche: "Dieu"
   formes: ["Dieu", "Éternel", "Seigneur", "Tout-Puissant", "Très-Haut"]
   homonymes: []
-  description: "Dieu, appelé aussi l’Éternel dans la Genèse."
+  description: "Dieu, appelé aussi l’Éternel."
 - id: PERS:henoc-ruben
   type: personne
   nom_affiche: "Hénoc, fils de Ruben"
@@ -25,19 +25,19 @@
   nom_affiche: "Amoréens"
   formes: ["Amoréens", "Amoréen"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Peuple établi en Canaan avant Israël."
 - id: PERS:aser
   type: personne
   nom_affiche: "Aser"
   formes: ["Aser"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Jacob et de Zilpa."
 - id: PERS:benjamin
   type: personne
   nom_affiche: "Benjamin"
   formes: ["Benjamin", "Ben-Oni"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Jacob et de Rachel."
 - id: LIEU:canaan
   type: lieu
   nom_affiche: "Canaan"
@@ -49,13 +49,13 @@
   nom_affiche: "Cananéens"
   formes: ["Cananéens", "Cananéen", "Cananéenne"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Les habitants du pays de Canaan."
 - id: PERS:carmi
   type: personne
   nom_affiche: "Carmi"
   formes: ["Carmi"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Ruben."
 - id: PERS:dan
   type: personne
   nom_affiche: "Dan"
@@ -67,19 +67,19 @@
   nom_affiche: "Gad"
   formes: ["Gad"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Jacob et de Zilpa."
 - id: LIEU:gosen
   type: lieu
   nom_affiche: "Gosen"
   formes: ["Gosen"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Région d’Égypte où habitait la famille de Jacob."
 - id: PERS:guerschon
   type: personne
   nom_affiche: "Guerschon"
   formes: ["Guerschon"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Lévi."
 - id: PERS:hetsron-fils-de-ruben
   type: personne
   nom_affiche: "Hetsron, fils de Ruben"
@@ -91,25 +91,25 @@
   nom_affiche: "Hébreux"
   formes: ["Hébreux", "Hébreu"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Le peuple descendant d’Abraham par Isaac et Jacob."
 - id: PEUPLE:hethiens
   type: peuple
   nom_affiche: "Héthiens"
   formes: ["Héthiens", "Héthien"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Peuple établi en Canaan avant Israël, descendant de Heth."
 - id: PEUPLE:heviens
   type: peuple
   nom_affiche: "Héviens"
   formes: ["Héviens", "Hévien"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Peuple établi en Canaan avant Israël ; Sichem en faisait partie."
 - id: PERS:isaac
   type: personne
   nom_affiche: "Isaac"
   formes: ["Isaac"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils d’Abraham et de Sara, père de Jacob et d’Ésaü."
 - id: PEUPLE:israel
   type: peuple
   nom_affiche: "Israël"
@@ -121,7 +121,7 @@
   nom_affiche: "Issacar"
   formes: ["Issacar"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Jacob et de Léa."
 - id: PERS:jacob
   type: personne
   nom_affiche: "Jacob"
@@ -133,19 +133,19 @@
   nom_affiche: "Jakin"
   formes: ["Jakin"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Siméon."
 - id: PERS:jamin
   type: personne
   nom_affiche: "Jamin"
   formes: ["Jamin"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Siméon."
 - id: PERS:jemuel
   type: personne
   nom_affiche: "Jemuel"
   formes: ["Jemuel"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Siméon."
 - id: PERS:joseph
   type: personne
   nom_affiche: "Joseph"
@@ -163,13 +163,13 @@
   nom_affiche: "Jébusiens"
   formes: ["Jébusiens", "Jébusien"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Peuple établi en Canaan avant Israël, à Jérusalem."
 - id: PERS:kehath
   type: personne
   nom_affiche: "Kehath"
   formes: ["Kehath"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Lévi, ancêtre de Moïse et d’Aaron."
 - id: PERS:levi-fils-de-jacob
   type: personne
   nom_affiche: "Lévi"
@@ -181,7 +181,7 @@
   nom_affiche: "Merari"
   formes: ["Merari"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Lévi."
 - id: LIEU:moab
   type: lieu
   nom_affiche: "Moab"
@@ -193,43 +193,43 @@
   nom_affiche: "Nephthali"
   formes: ["Nephthali"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Jacob et de Bilha."
 - id: PERS:ohad
   type: personne
   nom_affiche: "Ohad"
   formes: ["Ohad"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Siméon."
 - id: PERS:pallu
   type: personne
   nom_affiche: "Pallu"
   formes: ["Pallu"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Ruben."
 - id: PEUPLE:philistins
   type: peuple
   nom_affiche: "Philistins"
   formes: ["Philistins"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Peuple de la côte, au sud-ouest de Canaan."
 - id: PEUPLE:pheresiens
   type: peuple
   nom_affiche: "Phérésiens"
   formes: ["Phérésiens", "Phéréziens"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Peuple établi en Canaan avant Israël, nommé souvent avec les Cananéens."
 - id: LIEU:ramses
   type: lieu
   nom_affiche: "Ramsès"
   formes: ["Ramsès"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Ville d’Égypte."
 - id: PERS:ruben
   type: personne
   nom_affiche: "Ruben"
   formes: ["Ruben"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Jacob et de Léa, l’aîné."
 - id: PERS:saul
   type: personne
   nom_affiche: "Saul"
@@ -241,19 +241,19 @@
   nom_affiche: "Schur"
   formes: ["Schur"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Désert à l’est de l’Égypte."
 - id: PERS:simeon
   type: personne
   nom_affiche: "Siméon"
   formes: ["Siméon"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
-- id: LIEU:succoth
+  description: "Fils de Jacob et de Léa."
+- id: LIEU:succoth-en-egypte
   type: lieu
   nom_affiche: "Succoth"
   formes: ["Succoth"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Première étape d’Israël après Ramsès, en Égypte."
 - id: PERS:tsochar-fils-de-simeon
   type: personne
   nom_affiche: "Tsochar, fils de Siméon"
@@ -265,7 +265,7 @@
   nom_affiche: "Zabulon"
   formes: ["Zabulon"]
   homonymes: []
-  description: "Personne nommée dans la Genèse."
+  description: "Fils de Jacob et de Léa."
 - id: LIEU:edom
   type: lieu
   nom_affiche: "Édom"
@@ -277,13 +277,13 @@
   nom_affiche: "Égypte"
   formes: ["Égypte", "Egypte"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Pays du Nil, au sud-ouest de Canaan."
 - id: PEUPLE:egyptiens
   type: peuple
   nom_affiche: "Égyptiens"
   formes: ["Égyptiens", "Égyptienne", "Égyptien", "Égyptiennes"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Les habitants de l’Égypte."
 - id: PERS:saint-esprit
   type: personne
   nom_affiche: "le Saint-Esprit"
