@@ -12,6 +12,7 @@ class SessionCompte {
     this.accessToken = '',
     this.refreshToken = '',
     this.dernierSeq = 0,
+    this.base,
     this.synchronises = const {},
     this.refuses = const {},
     this.indicateur = 'Non connecté',
@@ -28,6 +29,10 @@ class SessionCompte {
   final String accessToken;
   final String refreshToken;
   final int dernierSeq;
+
+  /// La base du serveur à laquelle [dernierSeq] et [synchronises] se
+  /// rapportent (LUM-165).
+  final String? base;
   final Set<String> synchronises;
 
   /// Événements refusés par le serveur (409) : gardés en local, hors file d'envoi.
@@ -54,6 +59,7 @@ class SessionCompte {
     String? accessToken,
     String? refreshToken,
     int? dernierSeq,
+    String? base,
     Set<String>? synchronises,
     Set<String>? refuses,
     String? indicateur,
@@ -68,6 +74,7 @@ class SessionCompte {
     accessToken: accessToken ?? this.accessToken,
     refreshToken: refreshToken ?? this.refreshToken,
     dernierSeq: dernierSeq ?? this.dernierSeq,
+    base: base ?? this.base,
     synchronises: synchronises ?? this.synchronises,
     refuses: refuses ?? this.refuses,
     indicateur: indicateur ?? this.indicateur,
@@ -85,6 +92,7 @@ class SessionCompteNotifier extends Notifier<SessionCompte> {
   static const _access = 'sync_access';
   static const _refresh = 'sync_refresh';
   static const _seq = 'sync_seq';
+  static const _base = 'sync_base';
   static const _ids = 'sync_ids';
   static const _refuses = 'sync_refuses';
   static const _indicateur = 'sync_indicateur';
@@ -103,6 +111,7 @@ class SessionCompteNotifier extends Notifier<SessionCompte> {
       accessToken: prefs.getString(_access) ?? '',
       refreshToken: prefs.getString(_refresh) ?? '',
       dernierSeq: prefs.getInt(_seq) ?? 0,
+      base: prefs.getString(_base),
       synchronises: {...?prefs.getStringList(_ids)},
       refuses: {...?prefs.getStringList(_refuses)},
       indicateur: prefs.getString(_indicateur) ?? 'Non connecté',
@@ -117,6 +126,7 @@ class SessionCompteNotifier extends Notifier<SessionCompte> {
       for (final (cle, valeur) in [
         (_compte, suivante.compteId),
         (_proprietaire, suivante.proprietaire),
+        (_base, suivante.base),
       ]) {
         if (valeur == null) {
           await prefs.remove(cle);

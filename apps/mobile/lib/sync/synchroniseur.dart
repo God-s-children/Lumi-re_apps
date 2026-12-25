@@ -72,6 +72,7 @@ class Synchroniseur {
         synchronises: {...session.synchronises},
         refuses: {...session.refuses},
         dernierSeqRecu: session.dernierSeq,
+        base: session.base,
       );
       if (_etat.compteId != session.compteId) {
         _etat = EtatSync(compteId: session.compteId);
@@ -105,6 +106,7 @@ class Synchroniseur {
           .remplacer(
             actuelle.copyWith(
               dernierSeq: journal.seqAGarder,
+              base: journal.base,
               synchronises: journal.synchronises,
               refuses: journal.refuses,
               indicateur: indicateur,

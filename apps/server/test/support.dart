@@ -15,8 +15,10 @@ import 'package:shelf/shelf.dart';
 
 const urlLocale = 'postgres://lumiere:lumiere@localhost:54329/lumiere';
 
-Future<Connection> ouvrirPostgres() async {
-  final uri = Uri.parse(Platform.environment['DATABASE_URL'] ?? urlLocale);
+/// La base de test, ou une [base] voisine sur le même serveur.
+Future<Connection> ouvrirPostgres({String? base}) async {
+  var uri = Uri.parse(Platform.environment['DATABASE_URL'] ?? urlLocale);
+  if (base != null) uri = uri.replace(path: '/$base');
   // Les tests vident la base et suppriment son schéma. DATABASE_URL est aussi
   // le nom de la variable de production : on refuse tout ce qui n'est pas local.
   if (uri.host != 'localhost' && uri.host != '127.0.0.1') {
