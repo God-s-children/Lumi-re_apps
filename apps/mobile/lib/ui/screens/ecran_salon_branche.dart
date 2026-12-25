@@ -14,6 +14,7 @@ import '../../partie/moteur_webrtc.dart';
 import '../../partie/question_partie.dart';
 import '../../partie/voix.dart';
 import '../../providers/couche_donnees.dart';
+import '../../sync/client_camarades.dart';
 import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
 import '../../sync/synchroniseur.dart';
@@ -220,6 +221,9 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     );
     // L'application n'est plus devant : le micro se ferme.
     _veille = AppLifecycleListener(onInactive: _voix.relacher);
+    // Un joueur bloqué pendant la partie : la voix ne passe pas par le
+    // serveur, c'est donc ici qu'elle se coupe.
+    ref.listenManual(camaradesProvider, (_, _) => _majVoix());
     _ouvrir();
   }
 
@@ -227,7 +231,16 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   @override
   void setState(VoidCallback fn) {
     super.setState(fn);
+    _majVoix();
+  }
+
+  void _majVoix() {
     final moi = ref.read(sessionCompteProvider).compteId;
+    final bloques = {
+      for (final joueur
+          in ref.read(camaradesProvider).value?.bloques ?? const [])
+        joueur.compteId,
+    };
     _voix.mettreAJour(
       ouverte: _discussionOuverte && !_annulee && !_seul,
       autres: {
@@ -236,7 +249,9 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           'presents': final List<Object?> presents,
         })
           for (final joueur in presents)
-            if (joueur case {'compteId': final String id} when id != moi) id,
+            if (joueur case {'compteId': final String id}
+                when id != moi && !bloques.contains(id))
+              id,
       },
     );
   }

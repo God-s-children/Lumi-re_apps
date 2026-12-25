@@ -7,7 +7,7 @@
 - Le micro n'est ouvert que pendant l'appui. L'autorisation est demandée au premier appui, jamais au lancement.
 - Une question qui commence, un joueur qui part ou une coupure du réseau ferment le micro et les liaisons. L'application mise en arrière-plan ferme le micro.
 - Micro refusé ou liaison impossible : la phrase prévue remplace le bouton, l'écrit reste. Une liaison impossible se retente à la correction suivante.
-- Pas de voix dans une partie ouverte à tous.
+- Pas de voix dans une partie ouverte à tous, ni avec un joueur qu'on a bloqué : bloquer pendant la partie coupe la liaison aussitôt (relecture d'Elie).
 - Nouvelle dépendance : `flutter_webrtc` (MIT). Le texte de confidentialité dit que la voix va d'un appareil à l'autre et montre l'adresse IP.
 
 **Comment** : `lib/partie/voix.dart` décide (testé avec une doublure), `lib/partie/moteur_webrtc.dart` parle à WebRTC. Chacun ouvre sa propre liaison pour parler : pas de renégociation. La description part avec tous ses chemins, donc le message `candidat` du serveur ne sert pas encore.

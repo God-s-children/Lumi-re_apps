@@ -13,6 +13,7 @@ import 'package:lumiere/app/theme.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
 import 'package:lumiere/partie/moteur_webrtc.dart';
 import 'package:lumiere/partie/voix.dart';
+import 'package:lumiere/sync/client_camarades.dart';
 import 'package:lumiere/sync/client_salon.dart';
 import 'package:lumiere/sync/session_compte.dart';
 import 'package:lumiere/sync/synchroniseur.dart';
@@ -93,6 +94,17 @@ class _Salon extends ClientSalon {
   final bool libre;
   final flux = StreamController<Object?>();
   final envoyes = <Map<String, Object?>>[];
+  var bloques = <Map<String, Object?>>[];
+
+  @override
+  Future<Map<String, Object?>> appeler(
+    String methode,
+    String chemin, [
+    Map<String, Object?> corps = const {},
+  ]) async => {
+    for (final liste in ['camarades', 'recues', 'envoyees']) liste: <Object?>[],
+    'bloques': bloques,
+  };
 
   @override
   Future<Map<String, Object?>> lire(String code) async => {
@@ -487,6 +499,40 @@ void main() {
       await etapes(tester);
       await tester.pumpWidget(const SizedBox());
     });
+
+    testWidgets(
+      'bloquer un joueur coupe aussitôt la voix, dans les deux sens',
+      (tester) async {
+        final salon = await ouvrir(tester);
+        salon.flux.add(
+          jsonEncode({
+            'type': 'offre',
+            'de': 'paul',
+            'donnees': <String, Object?>{},
+          }),
+        );
+        final doigt = await tester.startGesture(
+          tester.getCenter(find.text(_parler)),
+        );
+        await etapes(tester);
+        expect(moteur.micro, isTrue);
+        expect(moteur.ecoutes.single.fermee, isFalse);
+        salon.bloques = [
+          {'compteId': 'paul', 'nom': 'Paul'},
+        ];
+        ProviderScope.containerOf(
+          tester.element(find.byType(EcranAttenteBranche)),
+        ).invalidate(camaradesProvider);
+        await etapes(tester);
+        expect(moteur.micro, isFalse);
+        expect(moteur.sorties.single.fermee, isTrue);
+        expect(moteur.ecoutes.single.fermee, isTrue);
+        expect(find.text(_parler), findsNothing);
+        await doigt.up();
+        await etapes(tester);
+        await tester.pumpWidget(const SizedBox());
+      },
+    );
 
     testWidgets('pas de voix dans une partie ouverte à tous', (tester) async {
       final salon = await ouvrir(tester, libre: true);
