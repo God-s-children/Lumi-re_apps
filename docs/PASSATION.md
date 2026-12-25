@@ -10,7 +10,10 @@
 - Synchronisation : une réponse à un patron inconnu n'est pas perdue. L'appareil la redemande jusqu'à sa mise à jour. En attendant, elle ne compte pas dans la progression affichée.
 - Des versets entiers comme choix se lisent et se touchent sur un petit téléphone, texte à 200 %.
 
-**À savoir pour la mise en service** : déployer le serveur **avant** l'application. Un serveur trop ancien refuse les réponses aux nouveaux patrons ; elles restent sur l'appareil et repartent à une ouverture suivante.
+**Ordre de mise en service** (relecture d'Elie : dans une partie, c'est le serveur qui tire les questions)
+1. Publier l'application avec #290, et laisser aux joueurs le temps de la mettre à jour.
+2. Mettre à jour le serveur avec les nouveaux patrons.
+3. Publier l'application qui crée elle-même ces questions. Avant l'étape 2, le serveur refuserait leurs réponses ; elles resteraient sur l'appareil et repartiraient à une ouverture suivante.
 
 ---
 
