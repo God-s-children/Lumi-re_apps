@@ -1,5 +1,5 @@
 # Entités de Luc (LUM-039), préparées en autonomie à la demande d'Elie224
-# (2026-12-25) : première relecture à faire. Les identifiants déjà utilisés
+# (2026-12-25), puis relues avec lui. Seconde relecture à faire. Les identifiants déjà utilisés
 # pour Marc et la Genèse sont repris tels quels.
 
 - id: PERS:jesus
@@ -168,7 +168,7 @@
   type: personne
   nom_affiche: "César"
   formes: ["César"]
-  homonymes: []
+  homonymes: [PERS:auguste, PERS:tibere]
   description: "L’empereur romain."
 - id: PERS:barabbas
   type: personne
@@ -320,6 +320,12 @@
   formes: ["Cyrène"]
   homonymes: []
   description: "Ville d’Afrique du Nord."
+- id: LIEU:golgotha
+  type: lieu
+  nom_affiche: "Golgotha"
+  formes: ["Crâne"]
+  homonymes: []
+  description: "Lieu de la crucifixion."
 - id: LIEU:arimathee
   type: lieu
   nom_affiche: "Arimathée"
@@ -539,14 +545,14 @@
 - id: PERS:auguste
   type: personne
   nom_affiche: "César Auguste"
-  formes: ["Auguste"]
-  homonymes: []
+  formes: ["Auguste", "César"]
+  homonymes: [PERS:cesar, PERS:tibere]
   description: "Empereur romain à la naissance de Jésus."
 - id: PERS:tibere
   type: personne
   nom_affiche: "Tibère César"
-  formes: ["Tibère"]
-  homonymes: []
+  formes: ["Tibère", "César"]
+  homonymes: [PERS:auguste, PERS:cesar]
   description: "Empereur romain quand Jean-Baptiste commence à prêcher."
 - id: PERS:simon-le-pharisien
   type: personne

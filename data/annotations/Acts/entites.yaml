@@ -1,11 +1,11 @@
 # Entités de Actes (LUM-039), préparées en autonomie à la demande d'Elie224
-# (2026-12-25) : première relecture à faire. Les identifiants déjà utilisés
+# (2026-12-25), première relecture faite avec Elie224. Les identifiants déjà utilisés
 # pour Marc, Luc et la Genèse sont repris tels quels.
 
 - id: PERS:jesus
   type: personne
   nom_affiche: "Jésus"
-  formes: ["Jésus", "Christ", "Jésus-Christ", "Fils", "Saint", "Seigneur", "Sauveur", "Nazaréen"]
+  formes: ["Jésus", "Christ", "Jésus-Christ", "Fils", "Saint", "Seigneur", "Sauveur", "Nazaréen", "Juste", "Prince", "Oint"]
   homonymes: []
   description: "Jésus de Nazareth, le Christ."
 - id: PERS:dieu
@@ -41,7 +41,7 @@
 - id: PERS:simon-le-cananite
   type: personne
   nom_affiche: "Simon le Cananite"
-  formes: ["Simon", "Cananite"]
+  formes: ["Simon", "Cananite", "Zélote"]
   homonymes: [PERS:simon-le-corroyeur, PERS:simon-le-magicien, PERS:simon-pierre]
   description: "L’un des douze apôtres (Marc 3:18)."
 - id: PERS:jacques-fils-de-zebedee
@@ -1562,3 +1562,27 @@
   formes: ["Euraquilon"]
   homonymes: []
   description: "Vent violent qui emporte le navire."
+- id: PERS:second
+  type: personne
+  nom_affiche: "Second, de Thessalonique"
+  formes: ["Second"]
+  homonymes: []
+  description: "Compagnon de Paul, de Thessalonique."
+- id: LIEU:la-belle
+  type: lieu
+  nom_affiche: "la Belle porte du temple"
+  formes: ["Belle"]
+  homonymes: []
+  description: "Porte du temple de Jérusalem."
+- id: LIEU:beaux-ports
+  type: lieu
+  nom_affiche: "Beaux Ports"
+  formes: ["Ports"]
+  homonymes: []
+  description: "Port de Crète, près de Lasée."
+- id: AUTRE:affranchis
+  type: autre
+  nom_affiche: "les Affranchis"
+  formes: ["Affranchis"]
+  homonymes: []
+  description: "Membres d’une synagogue qui discutent avec Étienne."

@@ -1,5 +1,5 @@
 # Entités de Matthieu (LUM-039), préparées en autonomie à la demande d'Elie224
-# (2026-12-25) : première relecture à faire. Les identifiants déjà utilisés
+# (2026-12-25), relues en autonomie : première relecture humaine à faire. Les identifiants déjà utilisés
 # pour Marc, Luc, Jean et la Genèse sont repris tels quels.
 
 - id: PERS:jesus
@@ -108,13 +108,13 @@
   type: personne
   nom_affiche: "Joses, frère de Jésus"
   formes: ["Joses", "Joseph"]
-  homonymes: [PERS:joseph-mari-de-marie, PERS:joses-fils-de-marie]
+  homonymes: [PERS:joseph-darimathee, PERS:joseph-mari-de-marie, PERS:joses-fils-de-marie]
   description: "Cité en Marc 6:3."
 - id: PERS:joses-fils-de-marie
   type: personne
   nom_affiche: "Joses, fils de Marie"
   formes: ["Joses", "Joseph"]
-  homonymes: [PERS:joseph-mari-de-marie, PERS:joses-frere-de-jesus]
+  homonymes: [PERS:joseph-darimathee, PERS:joseph-mari-de-marie, PERS:joses-frere-de-jesus]
   description: "Frère de Jacques le mineur (Marc 15:40)."
 - id: PERS:philippe-apotre
   type: personne
@@ -500,11 +500,17 @@
   formes: ["Égypte", "Egypte"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
+- id: PERS:joseph-darimathee
+  type: personne
+  nom_affiche: "Joseph d’Arimathée"
+  formes: ["Joseph"]
+  homonymes: [PERS:joseph-mari-de-marie, PERS:joses-fils-de-marie, PERS:joses-frere-de-jesus]
+  description: "Il ensevelit Jésus."
 - id: PERS:joseph-mari-de-marie
   type: personne
   nom_affiche: "Joseph, mari de Marie"
   formes: ["Joseph"]
-  homonymes: [PERS:joses-fils-de-marie, PERS:joses-frere-de-jesus]
+  homonymes: [PERS:joseph-darimathee, PERS:joses-fils-de-marie, PERS:joses-frere-de-jesus]
   description: "Le mari de Marie, mère de Jésus."
 - id: PERS:herode-le-grand
   type: personne

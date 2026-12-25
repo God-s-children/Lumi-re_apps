@@ -1,8 +1,9 @@
 # Événements de Jean (LUM-039).
-# Rédigés en autonomie à la demande d'Elie224 (2026-12-25) : libellés à relire,
-# puis seconde relecture. Libellés au présent, sans interprétation.
-# L'ordre est celui du récit de Jean, qui diffère des autres évangiles (les
-# vendeurs du temple y sont au début) : le livre a donc ses propres séquences.
+# Rédigés en autonomie, puis relus avec Elie224 (2026-12-25). Seconde
+# relecture : à faire. Libellés au présent, sans interprétation.
+# L'ordre est celui du récit de Jean. La question ne nomme pas le livre : un
+# événement que Marc place à un autre moment n'est donc pas repris (vendeurs du
+# temple, 2:13-17) ou précise le moment (parfum, « six jours avant la Pâque »).
 
 # --- Les premiers signes (1 à 4) ---
 - id: EVT:jean-temoignage-de-jean
@@ -29,28 +30,22 @@
   rang: 4
   verset_cle: John.2.9
   versets: [John.2.1, John.2.2, John.2.3, John.2.4, John.2.5, John.2.6, John.2.7, John.2.8, John.2.9, John.2.10, John.2.11]
-- id: EVT:jean-vendeurs-du-temple
-  libelle: Jésus chasse les vendeurs du temple avec un fouet
-  sequence: jean-premiers-signes
-  rang: 5
-  verset_cle: John.2.15
-  versets: [John.2.13, John.2.14, John.2.15, John.2.16, John.2.17]
 - id: EVT:jean-nicodeme
   libelle: Nicodème vient voir Jésus de nuit
   sequence: jean-premiers-signes
-  rang: 6
+  rang: 5
   verset_cle: John.3.2
   versets: [John.3.1, John.3.2, John.3.3, John.3.4, John.3.5, John.3.6, John.3.7, John.3.8, John.3.9, John.3.10, John.3.11, John.3.12, John.3.13, John.3.14, John.3.15, John.3.16, John.3.17, John.3.18, John.3.19, John.3.20, John.3.21]
 - id: EVT:jean-femme-samaritaine
   libelle: Jésus parle à une Samaritaine au puits de Jacob
   sequence: jean-premiers-signes
-  rang: 7
+  rang: 6
   verset_cle: John.4.7
   versets: [John.4.5, John.4.6, John.4.7, John.4.8, John.4.9, John.4.10, John.4.11, John.4.12, John.4.13, John.4.14, John.4.15, John.4.16, John.4.17, John.4.18, John.4.19, John.4.20, John.4.21, John.4.22, John.4.23, John.4.24, John.4.25, John.4.26]
 - id: EVT:jean-fils-de-l-officier
   libelle: Jésus guérit le fils d’un officier du roi
   sequence: jean-premiers-signes
-  rang: 8
+  rang: 7
   verset_cle: John.4.50
   versets: [John.4.46, John.4.47, John.4.48, John.4.49, John.4.50, John.4.51, John.4.52, John.4.53, John.4.54]
 
@@ -80,7 +75,7 @@
   verset_cle: John.6.35
   versets: [John.6.25, John.6.26, John.6.27, John.6.28, John.6.29, John.6.30, John.6.31, John.6.32, John.6.33, John.6.34, John.6.35, John.6.36, John.6.37, John.6.38, John.6.39, John.6.40, John.6.41, John.6.42, John.6.43, John.6.44, John.6.45, John.6.46, John.6.47, John.6.48, John.6.49, John.6.50, John.6.51, John.6.52, John.6.53, John.6.54, John.6.55, John.6.56, John.6.57, John.6.58, John.6.59]
 - id: EVT:jean-fete-des-tabernacles
-  libelle: Jésus enseigne au temple pendant les Tabernacles
+  libelle: Jésus enseigne au temple à la fête des Tabernacles
   sequence: jean-signes-et-debats
   rang: 5
   verset_cle: John.7.14
@@ -124,7 +119,7 @@
 
 # --- Les derniers jours (12 à 19) ---
 - id: EVT:jean-parfum-de-marie
-  libelle: Marie verse du parfum sur les pieds de Jésus
+  libelle: "Six jours avant la Pâque, Marie parfume les pieds de Jésus"
   sequence: jean-derniers-jours
   rang: 1
   verset_cle: John.12.3
@@ -160,7 +155,7 @@
   verset_cle: John.18.3
   versets: [John.18.1, John.18.2, John.18.3, John.18.4, John.18.5, John.18.6, John.18.7, John.18.8, John.18.9, John.18.10, John.18.11, John.18.12]
 - id: EVT:jean-chez-anne
-  libelle: Jésus est emmené d’abord chez Anne
+  libelle: "Jésus est emmené chez Anne, beau-père de Caïphe"
   sequence: jean-derniers-jours
   rang: 7
   verset_cle: John.18.13
@@ -208,7 +203,7 @@
   verset_cle: John.19.34
   versets: [John.19.31, John.19.32, John.19.33, John.19.34, John.19.35, John.19.36, John.19.37]
 - id: EVT:jean-mise-au-tombeau
-  libelle: Joseph et Nicodème déposent Jésus au sépulcre
+  libelle: Joseph d’Arimathée et Nicodème ensevelissent Jésus
   sequence: jean-derniers-jours
   rang: 15
   verset_cle: John.19.42
@@ -240,7 +235,7 @@
   verset_cle: John.20.19
   versets: [John.20.19, John.20.20, John.20.21, John.20.22, John.20.23]
 - id: EVT:jean-apparition-a-thomas
-  libelle: Thomas voit Jésus huit jours après
+  libelle: Thomas voit Jésus et croit
   sequence: jean-apparitions
   rang: 5
   verset_cle: John.20.27
