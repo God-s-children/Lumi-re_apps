@@ -64,6 +64,10 @@ const String _ouvrants = ' \t«‹"“([—–-';
 /// Ponctuation qui termine une phrase.
 const String _finsDePhrase = '.!?:…';
 
+/// Titres divins qui sont de simples noms communs en tête de phrase, dans un
+/// livre où aucune entité ne les porte : « Fils de Ruben: Hénoc, Pallu… ».
+const Set<String> _nomsCommunsEnTete = {'Fils'};
+
 /// Teste si le mot à [position] commence une phrase.
 bool _debutDePhrase(String texte, int position) {
   var i = position - 1;
@@ -341,7 +345,9 @@ ResultatPreannotation preannoter({
       final candidates = parForme[forme];
       if (candidates == null) {
         if (formesLexique.contains(forme) &&
-            !_estMotVide(texte, m, motsVides)) {
+            !_estMotVide(texte, m, motsVides) &&
+            !(_nomsCommunsEnTete.contains(forme) &&
+                _debutDePhrase(texte, m.start))) {
           sansEntite.add((id, forme));
         }
         continue;

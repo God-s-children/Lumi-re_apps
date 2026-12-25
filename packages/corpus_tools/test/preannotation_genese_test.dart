@@ -126,6 +126,10 @@ void main() {
     expect(villes, ['Gen.41.45', 'Gen.41.50', 'Gen.46.20']);
   });
 
+  test('« Fils de Ruben » en tête de liste n’est pas un titre', () {
+    expect(resultat.propositions.where((m) => m.forme == 'Fils'), isEmpty);
+  });
+
   test('homonymes trouvés à la première relecture', () {
     const attendus = {
       ('Gen.36.12', 'Thimna'): 'PERS:thimna',
