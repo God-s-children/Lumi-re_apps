@@ -158,7 +158,7 @@ jobs:
           docker build -q -f apps/server/Dockerfile -t api:essai .
           docker run -d --name api --network host -e PORT=8097 \
             -e DATABASE_URL=postgres://lumiere:lumiere@localhost:54329/lumiere \
-            -e GOOGLE_WEB_CLIENT_ID=essai -e JWT_SECRET=essai \
+            -e GOOGLE_WEB_CLIENT_ID=essai -e JWT_SECRET=essai -e SECRET_COMPTES=essai \
             -e ALLOWED_ORIGIN=http://localhost api:essai
           curl -sf --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:8097/v1/sante || { docker logs api; exit 1; }
           docker logs api 2>&1 | tee api.log

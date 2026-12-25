@@ -150,6 +150,28 @@ void main() {
       expect(mots.map((m) => m.forme), isNot(contains('On')));
     });
 
+    test('On en tête de vers (pronom), après une virgule, un point-virgule '
+        'ou sans ponctuation, n\'est jamais masquable', () {
+      for (final id in ['Ps.90.6', 'Isa.33.8', 'Ezek.23.42']) {
+        final mots = calcul(id.split('.').first).pour(texte(id));
+        expect(mots.map((m) => m.forme), isNot(contains('On')), reason: id);
+      }
+    });
+
+    test('dans toute la Bible, On n\'est masquable qu\'après « d’ »', () {
+      final villes = <String>[];
+      for (final livre in {
+        for (final (id, _) in versets) id.split('.').first,
+      }) {
+        final gen = calcul(livre);
+        for (final (id, t) in versets) {
+          if (id.split('.').first != livre || !t.contains('On')) continue;
+          if (gen.pour(t).any((m) => m.forme == 'On')) villes.add(id);
+        }
+      }
+      expect(villes, ['Gen.41.45', 'Gen.41.50', 'Gen.46.20', 'Ezek.30.17']);
+    });
+
     test('d\'On (ville) est un nom propre malgré on mot vide', () {
       final gen = calcul('Gen');
       final on = gen.pour(texte('Gen.46.20')).where((m) => m.forme == 'On');

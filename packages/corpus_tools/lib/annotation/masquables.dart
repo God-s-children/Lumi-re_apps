@@ -65,6 +65,10 @@ bool _debutDePhrase(String texte, int position) {
   return i < 0 || _finsDePhrase.contains(texte[i]);
 }
 
+/// Vrai si le mot qui commence à [position] suit une apostrophe (« d’On »).
+bool _apresElision(String texte, int position) =>
+    position > 0 && (texte[position - 1] == '’' || texte[position - 1] == "'");
+
 /// Teste si [start, end) est un fragment d'un mot entier vide (apostrophe).
 bool _estFragmentMotEntierVide(String texte, int start, int end) {
   final lower = texte.toLowerCase();
@@ -191,6 +195,9 @@ class CalculMasquables {
   /// le filtre des mots vides : ainsi « Aï » et « On » (ville) restent
   /// masquables alors que « ai » et « on » restent des mots vides. En tête
   /// de phrase, un homographe de mot vide (« On » pronom) est laissé de côté.
+  /// En poésie, chaque vers commence par une majuscule, même après une
+  /// virgule : un nom écrit exactement comme un mot vide (« On ») n'est donc
+  /// retenu qu'après une élision (« prêtre d’On »).
   List<MotMasquable> pour(String texte) {
     final occurrences = <String, int>{};
     final mots = <MotMasquable>[];
@@ -199,7 +206,9 @@ class CalculMasquables {
       final n = normaliser(forme);
       final estNomPropre = nomsPropres.contains(forme);
       if (estNomPropre) {
-        if (motsVides.contains(n) && _debutDePhrase(texte, m.start)) {
+        if (motsVides.contains(n) &&
+            (_debutDePhrase(texte, m.start) ||
+                (forme.toLowerCase() == n && !_apresElision(texte, m.start)))) {
           continue;
         }
       } else if (motsVides.contains(n) ||

@@ -3,6 +3,7 @@ library;
 
 import '../ports/corpus_repository.dart';
 import 'patterns/fill_blank_choice.dart';
+import 'patterns/fill_blank_shared.dart';
 
 /// Tous les mots masquables du livre, avec leur rang canonique.
 Future<List<DistractorCandidate>> buildDistractorPool(
@@ -23,6 +24,8 @@ Future<List<DistractorCandidate>> buildDistractorPool(
       for (final w in ann.maskableWords) {
         final form = v.text.substring(w.start, w.end + 1);
         if (form.trim().isEmpty) continue;
+        // #229 : une forme élidée (`jusqu’`) n'est jamais un leurre.
+        if (estElide(v.text, w)) continue;
         out.add(
           DistractorCandidate(
             verseId: v.id,
@@ -30,6 +33,7 @@ Future<List<DistractorCandidate>> buildDistractorPool(
             ordinal: ordinal,
             form: form,
             category: w.category,
+            leftWord: leftWordBefore(v.text, w.start),
           ),
         );
       }
