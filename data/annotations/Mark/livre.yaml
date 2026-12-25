@@ -1,8 +1,8 @@
 # État de l'annotation de Marc (LUM-030).
 # LUM-033 (mentions) : première relecture Elie224, 2026-12-08 ; seconde en attente.
 # LUM-035 (événements) : première rédaction Elie224, 2026-12-08 ; libellés à relire.
-# LUM-034 (locuteurs) : première relecture Djo145, 2026-12-12 ; seconde en attente.
-# LUM-036 (péricopes, versets sensibles) : première relecture Djo145, 2026-12-12 ; seconde en attente.
+# LUM-034 (locuteurs) : première relecture Djo145, 2026-12-12 ; seconde Elie224, 2026-12-25.
+# LUM-036 (péricopes, versets sensibles) : première relecture Djo145, 2026-12-12 ; seconde Elie224, 2026-12-25.
 # Le contrôle passe déjà avec « termine » : le statut changera après les secondes relectures.
 livre: Mark
 statut: en_cours
@@ -17,8 +17,10 @@ relecture_evenements:
 relecture_locuteurs:
   premiere: Djo145
   date_premiere: 2026-12-12
-  seconde: null
+  seconde: Elie224
+  date_seconde: 2026-12-25
 relecture_pericopes:
   premiere: Djo145
   date_premiere: 2026-12-12
-  seconde: null
+  seconde: Elie224
+  date_seconde: 2026-12-25

@@ -12,6 +12,13 @@
 
 ---
 
+## 25 décembre 2026 — Djo145 (Dev B) : la discussion écrite a une limite avant la base (LUM-170)
+
+**Fait (branche `lum-170-debit-discussion`, depuis `main`)**, suite de la remarque d'Elie sur #291
+- Au-delà de 60 messages par minute, refusés compris, le serveur répond « Trop de messages » sans lire la base. La limite visible, 10 messages transmis par minute, ne change pas.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la mise en relation des voix, côté serveur (LUM-154a)
 
 **Fait (branche `lum-154-voix-serveur`, depuis `main`)**
@@ -71,6 +78,20 @@
 - Savoir quels comptes ont été supprimés depuis la sauvegarde.
 - Un compte créé depuis la sauvegarde revient avec un autre identifiant : son appareil croit à un autre compte. Piste d'Elie224 : calculer l'identifiant à partir du compte Google et d'un secret du serveur.
 - Un message visible pour demander de se reconnecter : « Non connecté » ne s'affiche que dans Compte et Paramètres.
+## 24 décembre 2026 — Elie224 (Dev A) : mots de savoir dans les versets à trou (LUM-229, première partie)
+
+**Fait (branche `lum-229-mots-de-savoir`, `main` fusionné)**
+- Un trou ne porte plus sur un mot écrit ailleurs dans le verset ou le contexte affiché, ni sur un mot banal (« dit », « fait », « ô »…), ni sur une forme élidée.
+- Les mauvais choix s'accordent avec le mot à gauche (élision, singulier ou pluriel) et ne répètent pas un mot. Si la catégorie en offre trop peu (« l'Éternel »), ils sont complétés par une autre, de même casse initiale.
+- Les formes normalisées ne sont calculées qu'une fois par série : préparation environ deux fois plus rapide que sur `main` pour les Psaumes, la Genèse et Marc, au niveau 1 (sur un PC).
+- Générateur en version 5, questions de référence refaites. `tool/echantillon_quiz.dart` écrit l'échantillon à trou de tout le corpus.
+
+**Vérifié** : 12 098 questions à trou sur le corpus 0.2.1, avant et après. Défauts mesurés à 0, autant de questions par patron, aucun niveau sans série. `mots_de_savoir_test.dart`.
+
+**Reste (le ticket reste ouvert)**
+- Des verbes sont encore masqués ou proposés : le corpus ne dit pas la nature d'un mot.
+- D26 à décider ensemble : suite du verset, verset suivant, répartition des patrons.
+- « Qui a dit » : nom visible dans le verset, et trop de réponses « Jésus ».
 
 ---
 

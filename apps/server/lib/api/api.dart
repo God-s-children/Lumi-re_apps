@@ -1029,6 +1029,15 @@ class ApiLumiere {
       if (texte.runes.length > longueurMaxMessage) {
         return refuser('trop_long', tropLong);
       }
+      // Avant la base : une rafale ne doit pas la charger. Large, car les
+      // messages refusés plus bas comptent aussi.
+      if (!limiteur.autoriser(
+        'discussion:$compteId',
+        maximum: 60,
+        fenetre: const Duration(minutes: 1),
+      )) {
+        return refuser('debit', 'Trop de messages. Attendez un peu.');
+      }
       final salle = await magasin.salleParCode(code);
       final joueur = salle == null
           ? null
