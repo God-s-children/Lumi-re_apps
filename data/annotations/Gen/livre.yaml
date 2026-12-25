@@ -1,7 +1,10 @@
 # État de l'annotation de la Genèse (LUM-038).
-# Pré-annotation des mentions lancée ; relecture humaine pas encore faite.
+# Première relecture des mentions commencée par Elie224 ; pas encore finie.
+# La Genèse reste hors du corpus tant que ses versets sensibles ne sont pas
+# relevés : retirer « dans_le_corpus: false » quand elle est prête.
 livre: Gen
 statut: en_cours
+dans_le_corpus: false
 relecture_mentions:
   premiere: null
   date_premiere: null
