@@ -1,5 +1,17 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : une base biblique plus légère (LUM-171)
+
+**Fait (branche `lum-171-corpus-compact`, depuis `main`)**
+- `maskable_json` devient une seule liste d'entiers, quatre par mot (`d, f, c, s × 100`). La base passe de 26,2 à 18,1 Mo.
+- `SqlCorpusRepository` lit les deux formats : les fixtures et le corpus 0.2.1 embarqué marchent sans changement.
+
+**Vérifié** : corpus construit dans les deux formats, 291 871 mots comparés, aucune différence, ni dans les autres colonnes.
+
+**Reste** : le corpus embarqué n'est pas refait ici. Le gain viendra avec la prochaine version : monter `data/VERSION`, `corpus_tools build --check`, puis `tool/embarquer_corpus.dart`. Les relectures de Marc et du lexique y entreront en même temps.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : le bouton « Maintenir pour parler » (LUM-154b)
 
 **Fait (branche `lum-154-voix-application`, depuis `main` ; a besoin du serveur de LUM-154a)**

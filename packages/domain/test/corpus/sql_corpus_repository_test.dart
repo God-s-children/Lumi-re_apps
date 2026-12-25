@@ -81,6 +81,55 @@ void main() {
     expect(plan[1], contains('(verse_id=?)'));
   });
 
+  test('les mots masquables se lisent pareil dans l\'ancien format et dans le '
+      'compact (LUM-171)', () async {
+    Future<List<MaskableWord>> lire(String json) async {
+      final copie = sqlite3.openInMemory();
+      addTearDown(copie.close);
+      await db.backup(copie, nPage: -1).drain<void>();
+      copie.execute(
+        'UPDATE verse_annotations SET maskable_json = ? WHERE verse_id = ?',
+        [json, 'Mark.4.39'],
+      );
+      final annotation = await SqlCorpusRepository(
+        Sqlite3Reader(copie),
+        checksum: 'abc',
+      ).annotation('Mark.4.39');
+      return annotation!.maskableWords;
+    }
+
+    final compact = await lire('[0,4,1,537,9,14,2,300,30,38,0,46]');
+    expect(compact, const [
+      MaskableWord(
+        start: 0,
+        end: 4,
+        category: MaskableCategory.properName,
+        score: 5.37,
+      ),
+      MaskableWord(
+        start: 9,
+        end: 14,
+        category: MaskableCategory.divineTitle,
+        score: 3,
+      ),
+      MaskableWord(
+        start: 30,
+        end: 38,
+        category: MaskableCategory.other,
+        score: 0.46,
+      ),
+    ]);
+    expect(
+      await lire(
+        '[{"d":0,"f":4,"c":"nom_propre","s":5.37},'
+        '{"d":9,"f":14,"c":"titre_divin","s":3},'
+        '{"d":30,"f":38,"c":"autre","s":0.46}]',
+      ),
+      compact,
+    );
+    expect(await lire('[]'), isEmpty);
+  });
+
   test('versets de Marc 1 à 4, au même texte que les doublures', () async {
     final tous = [
       for (var c = 1; c <= 4; c++) ...await corpus.chapterVerses('Mark', c),
