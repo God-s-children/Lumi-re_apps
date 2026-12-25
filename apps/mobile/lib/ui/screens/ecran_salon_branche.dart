@@ -10,7 +10,9 @@ import 'package:web_socket_channel/web_socket_channel.dart';
 
 import '../../data/livres_provisoires.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../../partie/moteur_webrtc.dart';
 import '../../partie/question_partie.dart';
+import '../../partie/voix.dart';
 import '../../providers/couche_donnees.dart';
 import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
@@ -206,11 +208,43 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   final List<MessageSalon> _messages = [];
   Timer? _envoi;
   String? _erreurMessage;
+  late final VoixPartie _voix;
+  late final AppLifecycleListener _veille;
 
   @override
   void initState() {
     super.initState();
+    _voix = VoixPartie(
+      moteur: ref.read(moteurVoixProvider),
+      envoyer: (message) => _canal?.sink.add(jsonEncode(message)),
+    );
+    // L'application n'est plus devant : le micro se ferme.
+    _veille = AppLifecycleListener(onInactive: _voix.relacher);
     _ouvrir();
+  }
+
+  /// La voix suit la salle et la question, quel que soit le message reçu.
+  @override
+  void setState(VoidCallback fn) {
+    super.setState(fn);
+    final moi = ref.read(sessionCompteProvider).compteId;
+    _voix.mettreAJour(
+      ouverte: _discussionOuverte && !_annulee && !_seul,
+      autres: {
+        if (_salle case {
+          'libre': != true,
+          'presents': final List<Object?> presents,
+        })
+          for (final joueur in presents)
+            if (joueur case {'compteId': final String id} when id != moi) id,
+      },
+    );
+  }
+
+  bool get _discussionOuverte {
+    final jeu = _jeu;
+    if (jeu == null) return _salle?['statut'] == 'attente';
+    return jeu['type'] != 'question';
   }
 
   ClientSalon _client() => ref.read(clientSalonProvider);
@@ -278,6 +312,14 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           _recevoir(message);
           return;
         }
+        if (const {
+          'offre',
+          'reponse',
+          'voix_finie',
+        }.contains(message['type'])) {
+          _voix.recevoir(message);
+          return;
+        }
         if (message['type'] == 'refus') {
           _finEnvoi(erreur: _refus('${message['erreur']}'));
           return;
@@ -307,6 +349,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
 
   void _coupure() {
     if (_ferme || _annulee || _finie || !mounted) return;
+    // Pour les autres, ce joueur est parti : sa voix aussi.
+    _voix.couper();
     setState(() => _erreur = AppLocalizations.of(context).jouerListeFigee);
     // Tant que le canal ne donne rien, on attend de plus en plus : des
     // reprises sans fin useraient les requêtes permises par le serveur.
@@ -373,16 +417,14 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   /// inconnus (LUM-161). Le serveur le refuse aussi.
   Widget? _discussion(SessionCompte session) {
     final salle = _salle;
-    final jeu = _jeu;
     if (salle == null || salle['libre'] == true) return null;
     return Discussion(
       messages: _messages,
       moi: session.compteId ?? '',
       saisie: _saisie,
       onEnvoyer: _envoyer,
-      ouverte: jeu == null
-          ? salle['statut'] == 'attente'
-          : jeu['type'] != 'question',
+      ouverte: _discussionOuverte,
+      voix: _voix,
       envoi: _envoi != null,
       erreur: _erreurMessage,
     );
@@ -418,6 +460,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   @override
   void dispose() {
     _ferme = true;
+    _veille.dispose();
+    _voix.dispose();
     _presence?.cancel();
     _reprise?.cancel();
     _envoi?.cancel();

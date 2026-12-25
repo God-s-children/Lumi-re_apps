@@ -4,7 +4,9 @@ import 'package:domain/domain.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/gen/app_localizations.dart';
+import '../../partie/voix.dart';
 import '../widgets/largeur_lisible.dart';
+import 'bouton_parler.dart';
 
 /// Un message reçu du salon. Il ne vit que dans l'écran ouvert.
 typedef MessageSalon = ({String compteId, String nom, String texte});
@@ -21,6 +23,7 @@ class Discussion extends StatelessWidget {
     this.ouverte = true,
     this.envoi = false,
     this.erreur,
+    this.voix,
     super.key,
   });
 
@@ -38,8 +41,16 @@ class Discussion extends StatelessWidget {
   final bool envoi;
   final String? erreur;
 
+  /// `null` : pas de voix dans cette salle.
+  final VoixPartie? voix;
+
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: Listenable.merge([voix]),
+    builder: (context, _) => _contenu(context),
+  );
+
+  Widget _contenu(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final couleurs = Theme.of(context).colorScheme;
     // Pendant une question, la place revient à la question.
@@ -62,6 +73,8 @@ class Discussion extends StatelessWidget {
         ),
       if (erreur != null && ouverte)
         Text(erreur!, style: TextStyle(color: couleurs.error)),
+      if (ouverte && voix?.etat == EtatVoix.indisponible)
+        Text(l10n.voixIndisponible),
     ];
     return Material(
       color: couleurs.surfaceContainerLow,
@@ -133,13 +146,35 @@ class Discussion extends StatelessWidget {
                     ],
                   )
                 else
-                  TextField(
-                    enabled: false,
-                    decoration: InputDecoration(
-                      hintText: l10n.discussionFermee,
-                      hintMaxLines: 3,
-                      hintStyle: TextStyle(color: couleurs.onSurfaceVariant),
-                    ),
+                  Row(
+                    children: [
+                      if (voix != null)
+                        IconButton(
+                          tooltip: l10n.voixParler,
+                          onPressed: null,
+                          icon: const Icon(Icons.mic_off_outlined),
+                        ),
+                      Expanded(
+                        child: TextField(
+                          enabled: false,
+                          decoration: InputDecoration(
+                            hintText: l10n.discussionFermee,
+                            hintMaxLines: 3,
+                            hintStyle: TextStyle(
+                              color: couleurs.onSurfaceVariant,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                if (voix case final voix?
+                    when ouverte &&
+                        !voix.seul &&
+                        voix.etat != EtatVoix.indisponible)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: BoutonParler(voix: voix),
                   ),
               ],
             ),
