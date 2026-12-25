@@ -8,15 +8,15 @@
 /// Le corpus ne contient que les livres décrits dans `data/livres.yaml`
 /// (LUM-014) : en J1, Marc peut y être seul.
 ///
-/// `maskable_json` : un tableau d'objets `{d, f, c, s}`, un par mot
-/// masquable, du plus intéressant au moins intéressant :
+/// `maskable_json` : une seule liste d'entiers, quatre par mot masquable
+/// (`d, f, c, s, d, f, c, s…`), du plus intéressant au moins intéressant.
+/// Des objets avec leurs clés prenaient 11 Mo sur les 26 du corpus (LUM-171).
 /// - `d`, `f` : position du premier et du dernier caractère du mot dans
 ///   `verses.text` (le mot est `text.substring(d, f + 1)`) ;
-/// - `c` : catégorie (`nom_propre`, `titre_divin` ou `autre`) ;
-/// - `s` : score, arrondi au centième.
+/// - `c` : catégorie (0 `autre`, 1 `nom_propre`, 2 `titre_divin`) ;
+/// - `s` : score, en centièmes.
 /// La forme affichée et la forme normalisée ne sont pas stockées : elles se
-/// déduisent du texte. Clés courtes et arrondi gardent le fichier sous la
-/// limite de 25 Mo.
+/// déduisent du texte.
 library;
 
 import 'dart:convert';
@@ -66,14 +66,18 @@ String empreinteSources(String data) {
 
 /// Les mots masquables au format de `maskable_json` (voir l'en-tête).
 String masquablesCorpusJson(List<MotMasquable> mots) => jsonEncode([
-  for (final m in mots)
-    {'d': m.debut, 'f': m.fin, 'c': m.categorie, 's': _arrondi(m.score)},
+  for (final m in mots) ...[
+    m.debut,
+    m.fin,
+    switch (m.categorie) {
+      'autre' => 0,
+      'nom_propre' => 1,
+      'titre_divin' => 2,
+      final autre => throw ArgumentError.value(autre, 'categorie'),
+    },
+    (m.score * 100).round(),
+  ],
 ]);
-
-num _arrondi(double x) {
-  final r = (x * 100).round() / 100;
-  return r == r.roundToDouble() ? r.round() : r;
-}
 
 /// Le manifeste (`build/manifest.json`).
 class Manifeste {

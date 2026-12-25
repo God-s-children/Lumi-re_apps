@@ -45,7 +45,7 @@ CREATE TABLE verse_annotations (
   verse_id TEXT PRIMARY KEY REFERENCES verses(id),
   eligible INTEGER NOT NULL,           -- 0/1
   exclusion_reason TEXT,               -- 'trop_court', 'genealogie', 'derogation', …
-  maskable_json TEXT NOT NULL,         -- [{d, f, c, s}] : début, fin (inclus), catégorie, score ; voir LUM-016
+  maskable_json TEXT NOT NULL,         -- [d, f, c, s, …] : début, fin (inclus), catégorie, score × 100 ; voir construction.dart
   notoriety REAL NOT NULL,             -- 0..1
   difficulty REAL NOT NULL,            -- 0..1
   level INTEGER,                       -- niveau alloué, NULL si non éligible

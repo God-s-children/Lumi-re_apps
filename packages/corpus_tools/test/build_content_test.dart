@@ -191,13 +191,10 @@ void main() {
           )
           .single;
       final mots = jsonDecode(ligne['maskable_json'] as String) as List;
-      final premier = mots.first as Map<String, Object?>;
-      expect(premier.keys, ['d', 'f', 'c', 's']);
+      expect(mots, everyElement(isA<int>()));
+      expect(mots.length % 4, 0);
       final texte = ligne['text'] as String;
-      expect(
-        texte.substring(premier['d']! as int, (premier['f']! as int) + 1),
-        'réveillé',
-      );
+      expect(texte.substring(mots[0] as int, (mots[1] as int) + 1), 'réveillé');
     });
 
     test('notoriété, difficulté et niveau entre leurs bornes', () {
