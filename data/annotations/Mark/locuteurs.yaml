@@ -1,6 +1,6 @@
 # Locuteurs de Marc (LUM-032, relus pour LUM-034).
 # Première relecture : 12 décembre 2026. Seconde relecture : commencée le
-# 25 décembre 2026 ; reste à finir : paroles de Jésus, chapitres 10 à 16.
+# 25 décembre 2026 ; reste à finir : paroles de Jésus, chapitres 13 à 16.
 #
 # - « valide » : la proposition du pré-annotateur est juste telle quelle.
 # - « corrige » : le relecteur a changé le locuteur ou les positions, réuni
@@ -221,7 +221,7 @@
 - {verset: Mark.10.44, debut: 0, fin: 75, entite: PERS:jesus, statut: valide, confiance: 0.95}  # et quiconque veut être le premier parmi vous, qu’il soit l’…
 - {verset: Mark.10.45, debut: 0, fin: 117, entite: PERS:jesus, statut: corrige}  # Car le Fils de l’homme est venu, non pour être servi, mais …
 - {verset: Mark.10.47, debut: 65, fin: 103, entite: PERS:bartimee, statut: corrige}  # ajoutée — Fils de David, Jésus aie pitié de moi!
-- {verset: Mark.10.49, debut: 24, fin: 35, entite: PERS:jesus, statut: valide, confiance: 0.95}  # Appelez-le.
+- {verset: Mark.10.49, debut: 24, fin: 35, entite: PERS:jesus, statut: corrige, exclu_qui: true, confiance: 0.95}  # morceau trop court — Appelez-le.
 - {verset: Mark.10.49, debut: 77, fin: 116, entite: PERS:jesus, statut: corrige, exclu_qui: true, confiance: 0.5}  # locuteur réel : la foule (pas d’entité) — Prends courage, lève-toi, il t’appelle.
 - {verset: Mark.10.51, debut: 35, fin: 63, entite: PERS:jesus, statut: valide, confiance: 0.95}  # Que veux-tu que je te fasse?
 - {verset: Mark.10.51, debut: 98, fin: 121, entite: PERS:bartimee, statut: corrige}  # ajoutée — que je recouvre la vue.

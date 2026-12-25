@@ -1,10 +1,10 @@
 # Marc : relecture des locuteurs (LUM-034)
 
-Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1 à 4 sont relues, et la partie 5 pour les chapitres 1 à 9. 5 paroles attribuées à Jésus par erreur et trois morceaux trop courts (3:34, 9:19, 9:39) sont passés en partie 3. Il reste la partie 5, chapitres 10 à 16. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
+Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1 à 4 sont relues, et la partie 5 pour les chapitres 1 à 12. 5 paroles attribuées à Jésus par erreur et quatre morceaux trop courts (3:34, 9:19, 9:39, 10:49) sont passés en partie 3. Il reste la partie 5, chapitres 13 à 16. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
 
 Fichier relu : `data/annotations/Mark/locuteurs.yaml`. Une parole sert au patron « Qui a dit… ? » sauf si elle est dans la partie 3.
 
-- 347 paroles, dont 36 hors du patron QUI.
+- 347 paroles, dont 37 hors du patron QUI.
 - Le pré-annotateur avait proposé 401 morceaux ; ceux d’une même parole ont été réunis.
 
 ## 1. Locuteur changé
@@ -61,6 +61,7 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 10:7 | c’est pourquoi l’homme quittera son père et sa mère, et s’attachera à sa femme, | citation de la Genèse dite par Jésus | ☑ |
 | 10:20 | Maître, j’ai observé toutes ces choses dès ma jeunesse. | locuteur réel : l’homme riche (pas d’entité) | ☑ |
 | 10:35 | Maître, nous voudrions que tu fisses pour nous ce que nous te demanderons. | locuteur réel : Jacques et Jean, ensemble ; corrigé à la seconde relecture | ☑ |
+| 10:49 | Appelez-le. | morceau trop court ; exclu à la seconde relecture | ☑ |
 | 10:49 | Prends courage, lève-toi, il t’appelle. | locuteur réel : la foule (pas d’entité) | ☑ |
 | 11:9 | Hosanna! Béni soit celui qui vient au nom du Seigneur! | locuteur réel : la foule (pas d’entité) ; corrigé à la seconde relecture | ☑ |
 | 12:11 | C’est par la volonté du Seigneur qu’elle l’est devenue, Et c’est un prodige à nos yeux? | citation du Psaume 118 dite par Jésus | ☑ |
@@ -99,7 +100,7 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 15:12 | Que voulez-vous donc que je fasse de celui que vous appelez le roi des Juifs? | Pilate | ☑ |
 | 15:14 | Quel mal a-t-il fait? | Pilate | ☑ |
 
-## 5. Paroles de Jésus (283)
+## 5. Paroles de Jésus (282)
 
 À vérifier : la parole est bien de Jésus, et elle commence et finit au bon endroit.
 
@@ -249,78 +250,77 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 9:49 | Car tout homme sera salé de feu. | ☑ |
 | 9:50 | Le sel est une bonne chose; mais si le sel devient sans saveur, avec quoi l’assaisonnerez-vous? | ☑ |
 | 9:51 | Ayez du sel en vous-mêmes, et soyez en paix les uns avec les autres. | ☑ |
-| 10:3 | Que vous a prescrit Moïse? | ☐ |
-| 10:5 | C’est à cause de la dureté de votre cœur que Moïse vous a donné ce précepte. | ☐ |
-| 10:6 | Mais au commencement de la création, Dieu fit l’homme et la femme; | ☐ |
-| 10:8 | et les deux deviendront une seule chair. Ainsi ils ne sont plus deux, mais ils sont une seule chair. | ☐ |
-| 10:9 | Que l’homme donc ne sépare pas ce que Dieu a joint. | ☐ |
-| 10:11 | Celui qui répudie sa femme et qui en épouse une autre, commet un adultère à son égard; | ☐ |
-| 10:12 | et si une femme quitte son mari et en épouse un autre, elle commet un adultère. | ☐ |
-| 10:14 | Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent. | ☐ |
-| 10:15 | Je vous le dis en vérité, quiconque ne recevra pas le royaume de Dieu comme un petit enfant n’y entrera point. | ☐ |
-| 10:18 | Pourquoi m’appelles-tu bon? Il n’y a de bon que Dieu seul. | ☐ |
-| 10:19 | Tu connais les commandements: Tu ne commettras point d’adultère; tu ne tueras point; tu ne déroberas point; tu ne diras point de faux témoignage; tu ne feras tort à personne; honore ton père et ta mère. | ☐ |
-| 10:21 | Il te manque une chose; va, vends tout ce que tu as, donne-le aux pauvres, et tu auras un trésor dans le ciel. Puis viens, et suis-moi. | ☐ |
-| 10:23 | Qu’il sera difficile à ceux qui ont des richesses d’entrer dans le royaume de Dieu! | ☐ |
-| 10:24 | Mes enfants, qu’il est difficile à ceux qui se confient dans les richesses d’entrer dans le royaume de Dieu! | ☐ |
-| 10:25 | Il est plus facile à un chameau de passer par le trou d’une aiguille qu’à un riche d’entrer dans le royaume de Dieu. | ☐ |
-| 10:27 | Cela est impossible aux hommes, mais non à Dieu: car tout est possible à Dieu. | ☐ |
-| 10:29 | Je vous le dis en vérité, il n’est personne qui, ayant quitté, à cause de moi et à cause de la bonne nouvelle, sa maison, ou ses frères, ou ses sœurs, ou sa mère, ou son père, ou ses enfants, ou ses terres, | ☐ |
-| 10:30 | ne reçoive au centuple, présentement dans ce siècle-ci, des maisons, des frères, des sœurs, des mères, des enfants, et des terres, avec des persécutions, et, dans le siècle à venir, la vie éternelle. | ☐ |
-| 10:31 | Plusieurs des premiers seront les derniers, et plusieurs des derniers seront les premiers. | ☐ |
-| 10:33 | Voici, nous montons à Jérusalem, et le Fils de l’homme sera livré aux principaux sacrificateurs et aux scribes. Ils le condamneront à mort, et ils le livreront aux païens, | ☐ |
-| 10:34 | qui se moqueront de lui, cracheront sur lui, le battront de verges, et le feront mourir; et, trois jours après, il ressuscitera. | ☐ |
-| 10:36 | Que voulez-vous que je fasse pour vous? | ☐ |
-| 10:38 | Vous ne savez ce que vous demandez. Pouvez-vous boire la coupe que je dois boire, ou être baptisés du baptême dont je dois être baptisé? | ☐ |
-| 10:39 | Il est vrai que vous boirez la coupe que je dois boire, et que vous serez baptisés du baptême dont je dois être baptisé; | ☐ |
-| 10:40 | mais pour ce qui est d’être assis à ma droite ou à ma gauche, cela ne dépend pas de moi, et ne sera donné qu’à ceux à qui cela est réservé. | ☐ |
-| 10:42 | Vous savez que ceux qu’on regarde comme les chefs des nations les tyrannisent, et que les grands les dominent. | ☐ |
-| 10:43 | Il n’en est pas de même au milieu de vous. Mais quiconque veut être grand parmi vous, qu’il soit votre serviteur; | ☐ |
-| 10:44 | et quiconque veut être le premier parmi vous, qu’il soit l’esclave de tous. | ☐ |
-| 10:45 | Car le Fils de l’homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs. | ☐ |
-| 10:49 | Appelez-le. | ☐ |
-| 10:51 | Que veux-tu que je te fasse? | ☐ |
-| 10:52 | Va, ta foi t’a sauvé. | ☐ |
-| 11:2 | Allez au village qui est devant vous; dès que vous y serez entrés, vous trouverez un ânon attaché, sur lequel aucun homme ne s’est encore assis; détachez-le, et amenez-le. | ☐ |
-| 11:3 | Si quelqu’un vous dit: Pourquoi faites-vous cela? Répondez: Le Seigneur en a besoin. Et à l’instant il le laissera venir ici. | ☐ |
-| 11:14 | Que jamais personne ne mange de ton fruit! | ☐ |
-| 11:17 | N’est-il pas écrit: Ma maison sera appelée une maison de prière pour toutes les nations? Mais vous, vous en avez fait une caverne de voleurs. | ☐ |
-| 11:22 | Ayez foi en Dieu. | ☐ |
-| 11:23 | Je vous le dis en vérité, si quelqu’un dit à cette montagne: Ote-toi de là et jette-toi dans la mer, et s’il ne doute point en son cœur, mais croit que ce qu’il dit arrive, il le verra s’accomplir. | ☐ |
-| 11:24 | C’est pourquoi je vous dis: Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir. | ☐ |
-| 11:25 | Et, lorsque vous êtes debout faisant votre prière, si vous avez quelque chose contre quelqu’un, pardonnez, afin que votre Père qui est dans les cieux vous pardonne aussi vos offenses. | ☐ |
-| 11:26 | Mais si vous ne pardonnez pas, votre Père qui est dans les cieux ne vous pardonnera pas non plus vos offenses. | ☐ |
-| 11:29 | Je vous adresserai aussi une question; répondez-moi, et je vous dirai par quelle autorité je fais ces choses. | ☐ |
-| 11:30 | Le baptême de Jean venait-il du ciel, ou des hommes? Répondez-moi. | ☐ |
-| 11:33 | Moi non plus, je ne vous dirai pas par quelle autorité je fais ces choses. | ☐ |
-| 12:1 | Un homme planta une vigne. Il l’entoura d’une haie, creusa un pressoir, et bâtit une tour; puis il l’afferma à des vignerons, et quitta le pays. | ☐ |
-| 12:2 | Au temps de la récolte, il envoya un serviteur vers les vignerons, pour recevoir d’eux une part du produit de la vigne. | ☐ |
-| 12:3 | S’étant saisis de lui, ils le battirent, et le renvoyèrent à vide. | ☐ |
-| 12:4 | Il envoya de nouveau vers eux un autre serviteur; ils le frappèrent à la tête, et l’outragèrent. | ☐ |
-| 12:5 | Il en envoya un troisième, qu’ils tuèrent; puis plusieurs autres, qu’ils battirent ou tuèrent. | ☐ |
-| 12:6 | Il avait encore un fils bien-aimé; il l’envoya vers eux le dernier, en disant: Ils auront du respect pour mon fils. | ☐ |
-| 12:7 | Mais ces vignerons dirent entre eux: Voici l’héritier; venez, tuons-le, et l’héritage sera à nous. | ☐ |
-| 12:8 | Et ils se saisirent de lui, le tuèrent, et le jetèrent hors de la vigne. | ☐ |
-| 12:9 | Maintenant, que fera le maître de la vigne? Il viendra, fera périr les vignerons, et il donnera la vigne à d’autres. | ☐ |
-| 12:10 | N’avez-vous pas lu cette parole de l’Écriture: La pierre qu’ont rejetée ceux qui bâtissaient Est devenue la principale de l’angle; | ☐ |
-| 12:15 | Pourquoi me tentez-vous? Apportez-moi un denier, afin que je le voie. | ☐ |
-| 12:16 | De qui sont cette effigie et cette inscription? | ☐ |
-| 12:17 | Rendez à César ce qui est à César, et à Dieu ce qui est à Dieu. | ☐ |
-| 12:24 | N’êtes-vous pas dans l’erreur, parce que vous ne comprenez ni les Écritures, ni la puissance de Dieu? | ☐ |
-| 12:25 | Car, à la résurrection des morts, les hommes ne prendront point de femmes, ni les femmes de maris, mais ils seront comme les anges dans les cieux. | ☐ |
-| 12:26 | Pour ce qui est de la résurrection des morts, n’avez-vous pas lu, dans le livre de Moïse, ce que Dieu lui dit, à propos du buisson: Je suis le Dieu d’Abraham, le Dieu d’Isaac, et le Dieu de Jacob? | ☐ |
-| 12:27 | Dieu n’est pas Dieu des morts, mais des vivants. Vous êtes grandement dans l’erreur. | ☐ |
-| 12:29 | Voici le premier: Écoute, Israël, le Seigneur, notre Dieu, est l’unique Seigneur; | ☐ |
-| 12:31 | Voici le second: Tu aimeras ton prochain comme toi-même. Il n’y a pas d’autre commandement plus grand que ceux-là. | ☐ |
-| 12:34 | Tu n’es pas loin du royaume de Dieu. | ☐ |
-| 12:35 | Comment les scribes disent-ils que le Christ est fils de David? | ☐ |
-| 12:36 | David lui-même, animé par l’Esprit-Saint, a dit: Le Seigneur a dit à mon Seigneur: Assieds-toi à ma droite, Jusqu’à ce que je fasse de tes ennemis ton marchepied. | ☐ |
-| 12:37 | David lui-même l’appelle Seigneur; comment donc est-il son fils? | ☐ |
-| 12:38 | Gardez-vous des scribes, qui aiment à se promener en robes longues, et à être salués dans les places publiques; | ☐ |
-| 12:39 | qui recherchent les premiers sièges dans les synagogues, et les premières places dans les festins; | ☐ |
-| 12:40 | qui dévorent les maisons des veuves, et qui font pour l’apparence de longues prières. Ils seront jugés plus sévèrement. | ☐ |
-| 12:43 | Je vous le dis en vérité, cette pauvre veuve a donné plus qu’aucun de ceux qui ont mis dans le tronc; | ☐ |
-| 12:44 | car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu’elle possédait, tout ce qu’elle avait pour vivre. | ☐ |
+| 10:3 | Que vous a prescrit Moïse? | ☑ |
+| 10:5 | C’est à cause de la dureté de votre cœur que Moïse vous a donné ce précepte. | ☑ |
+| 10:6 | Mais au commencement de la création, Dieu fit l’homme et la femme; | ☑ |
+| 10:8 | et les deux deviendront une seule chair. Ainsi ils ne sont plus deux, mais ils sont une seule chair. | ☑ |
+| 10:9 | Que l’homme donc ne sépare pas ce que Dieu a joint. | ☑ |
+| 10:11 | Celui qui répudie sa femme et qui en épouse une autre, commet un adultère à son égard; | ☑ |
+| 10:12 | et si une femme quitte son mari et en épouse un autre, elle commet un adultère. | ☑ |
+| 10:14 | Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent. | ☑ |
+| 10:15 | Je vous le dis en vérité, quiconque ne recevra pas le royaume de Dieu comme un petit enfant n’y entrera point. | ☑ |
+| 10:18 | Pourquoi m’appelles-tu bon? Il n’y a de bon que Dieu seul. | ☑ |
+| 10:19 | Tu connais les commandements: Tu ne commettras point d’adultère; tu ne tueras point; tu ne déroberas point; tu ne diras point de faux témoignage; tu ne feras tort à personne; honore ton père et ta mère. | ☑ |
+| 10:21 | Il te manque une chose; va, vends tout ce que tu as, donne-le aux pauvres, et tu auras un trésor dans le ciel. Puis viens, et suis-moi. | ☑ |
+| 10:23 | Qu’il sera difficile à ceux qui ont des richesses d’entrer dans le royaume de Dieu! | ☑ |
+| 10:24 | Mes enfants, qu’il est difficile à ceux qui se confient dans les richesses d’entrer dans le royaume de Dieu! | ☑ |
+| 10:25 | Il est plus facile à un chameau de passer par le trou d’une aiguille qu’à un riche d’entrer dans le royaume de Dieu. | ☑ |
+| 10:27 | Cela est impossible aux hommes, mais non à Dieu: car tout est possible à Dieu. | ☑ |
+| 10:29 | Je vous le dis en vérité, il n’est personne qui, ayant quitté, à cause de moi et à cause de la bonne nouvelle, sa maison, ou ses frères, ou ses sœurs, ou sa mère, ou son père, ou ses enfants, ou ses terres, | ☑ |
+| 10:30 | ne reçoive au centuple, présentement dans ce siècle-ci, des maisons, des frères, des sœurs, des mères, des enfants, et des terres, avec des persécutions, et, dans le siècle à venir, la vie éternelle. | ☑ |
+| 10:31 | Plusieurs des premiers seront les derniers, et plusieurs des derniers seront les premiers. | ☑ |
+| 10:33 | Voici, nous montons à Jérusalem, et le Fils de l’homme sera livré aux principaux sacrificateurs et aux scribes. Ils le condamneront à mort, et ils le livreront aux païens, | ☑ |
+| 10:34 | qui se moqueront de lui, cracheront sur lui, le battront de verges, et le feront mourir; et, trois jours après, il ressuscitera. | ☑ |
+| 10:36 | Que voulez-vous que je fasse pour vous? | ☑ |
+| 10:38 | Vous ne savez ce que vous demandez. Pouvez-vous boire la coupe que je dois boire, ou être baptisés du baptême dont je dois être baptisé? | ☑ |
+| 10:39 | Il est vrai que vous boirez la coupe que je dois boire, et que vous serez baptisés du baptême dont je dois être baptisé; | ☑ |
+| 10:40 | mais pour ce qui est d’être assis à ma droite ou à ma gauche, cela ne dépend pas de moi, et ne sera donné qu’à ceux à qui cela est réservé. | ☑ |
+| 10:42 | Vous savez que ceux qu’on regarde comme les chefs des nations les tyrannisent, et que les grands les dominent. | ☑ |
+| 10:43 | Il n’en est pas de même au milieu de vous. Mais quiconque veut être grand parmi vous, qu’il soit votre serviteur; | ☑ |
+| 10:44 | et quiconque veut être le premier parmi vous, qu’il soit l’esclave de tous. | ☑ |
+| 10:45 | Car le Fils de l’homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs. | ☑ |
+| 10:51 | Que veux-tu que je te fasse? | ☑ |
+| 10:52 | Va, ta foi t’a sauvé. | ☑ |
+| 11:2 | Allez au village qui est devant vous; dès que vous y serez entrés, vous trouverez un ânon attaché, sur lequel aucun homme ne s’est encore assis; détachez-le, et amenez-le. | ☑ |
+| 11:3 | Si quelqu’un vous dit: Pourquoi faites-vous cela? Répondez: Le Seigneur en a besoin. Et à l’instant il le laissera venir ici. | ☑ |
+| 11:14 | Que jamais personne ne mange de ton fruit! | ☑ |
+| 11:17 | N’est-il pas écrit: Ma maison sera appelée une maison de prière pour toutes les nations? Mais vous, vous en avez fait une caverne de voleurs. | ☑ |
+| 11:22 | Ayez foi en Dieu. | ☑ |
+| 11:23 | Je vous le dis en vérité, si quelqu’un dit à cette montagne: Ote-toi de là et jette-toi dans la mer, et s’il ne doute point en son cœur, mais croit que ce qu’il dit arrive, il le verra s’accomplir. | ☑ |
+| 11:24 | C’est pourquoi je vous dis: Tout ce que vous demanderez en priant, croyez que vous l’avez reçu, et vous le verrez s’accomplir. | ☑ |
+| 11:25 | Et, lorsque vous êtes debout faisant votre prière, si vous avez quelque chose contre quelqu’un, pardonnez, afin que votre Père qui est dans les cieux vous pardonne aussi vos offenses. | ☑ |
+| 11:26 | Mais si vous ne pardonnez pas, votre Père qui est dans les cieux ne vous pardonnera pas non plus vos offenses. | ☑ |
+| 11:29 | Je vous adresserai aussi une question; répondez-moi, et je vous dirai par quelle autorité je fais ces choses. | ☑ |
+| 11:30 | Le baptême de Jean venait-il du ciel, ou des hommes? Répondez-moi. | ☑ |
+| 11:33 | Moi non plus, je ne vous dirai pas par quelle autorité je fais ces choses. | ☑ |
+| 12:1 | Un homme planta une vigne. Il l’entoura d’une haie, creusa un pressoir, et bâtit une tour; puis il l’afferma à des vignerons, et quitta le pays. | ☑ |
+| 12:2 | Au temps de la récolte, il envoya un serviteur vers les vignerons, pour recevoir d’eux une part du produit de la vigne. | ☑ |
+| 12:3 | S’étant saisis de lui, ils le battirent, et le renvoyèrent à vide. | ☑ |
+| 12:4 | Il envoya de nouveau vers eux un autre serviteur; ils le frappèrent à la tête, et l’outragèrent. | ☑ |
+| 12:5 | Il en envoya un troisième, qu’ils tuèrent; puis plusieurs autres, qu’ils battirent ou tuèrent. | ☑ |
+| 12:6 | Il avait encore un fils bien-aimé; il l’envoya vers eux le dernier, en disant: Ils auront du respect pour mon fils. | ☑ |
+| 12:7 | Mais ces vignerons dirent entre eux: Voici l’héritier; venez, tuons-le, et l’héritage sera à nous. | ☑ |
+| 12:8 | Et ils se saisirent de lui, le tuèrent, et le jetèrent hors de la vigne. | ☑ |
+| 12:9 | Maintenant, que fera le maître de la vigne? Il viendra, fera périr les vignerons, et il donnera la vigne à d’autres. | ☑ |
+| 12:10 | N’avez-vous pas lu cette parole de l’Écriture: La pierre qu’ont rejetée ceux qui bâtissaient Est devenue la principale de l’angle; | ☑ |
+| 12:15 | Pourquoi me tentez-vous? Apportez-moi un denier, afin que je le voie. | ☑ |
+| 12:16 | De qui sont cette effigie et cette inscription? | ☑ |
+| 12:17 | Rendez à César ce qui est à César, et à Dieu ce qui est à Dieu. | ☑ |
+| 12:24 | N’êtes-vous pas dans l’erreur, parce que vous ne comprenez ni les Écritures, ni la puissance de Dieu? | ☑ |
+| 12:25 | Car, à la résurrection des morts, les hommes ne prendront point de femmes, ni les femmes de maris, mais ils seront comme les anges dans les cieux. | ☑ |
+| 12:26 | Pour ce qui est de la résurrection des morts, n’avez-vous pas lu, dans le livre de Moïse, ce que Dieu lui dit, à propos du buisson: Je suis le Dieu d’Abraham, le Dieu d’Isaac, et le Dieu de Jacob? | ☑ |
+| 12:27 | Dieu n’est pas Dieu des morts, mais des vivants. Vous êtes grandement dans l’erreur. | ☑ |
+| 12:29 | Voici le premier: Écoute, Israël, le Seigneur, notre Dieu, est l’unique Seigneur; | ☑ |
+| 12:31 | Voici le second: Tu aimeras ton prochain comme toi-même. Il n’y a pas d’autre commandement plus grand que ceux-là. | ☑ |
+| 12:34 | Tu n’es pas loin du royaume de Dieu. | ☑ |
+| 12:35 | Comment les scribes disent-ils que le Christ est fils de David? | ☑ |
+| 12:36 | David lui-même, animé par l’Esprit-Saint, a dit: Le Seigneur a dit à mon Seigneur: Assieds-toi à ma droite, Jusqu’à ce que je fasse de tes ennemis ton marchepied. | ☑ |
+| 12:37 | David lui-même l’appelle Seigneur; comment donc est-il son fils? | ☑ |
+| 12:38 | Gardez-vous des scribes, qui aiment à se promener en robes longues, et à être salués dans les places publiques; | ☑ |
+| 12:39 | qui recherchent les premiers sièges dans les synagogues, et les premières places dans les festins; | ☑ |
+| 12:40 | qui dévorent les maisons des veuves, et qui font pour l’apparence de longues prières. Ils seront jugés plus sévèrement. | ☑ |
+| 12:43 | Je vous le dis en vérité, cette pauvre veuve a donné plus qu’aucun de ceux qui ont mis dans le tronc; | ☑ |
+| 12:44 | car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu’elle possédait, tout ce qu’elle avait pour vivre. | ☑ |
 | 13:2 | Vois-tu ces grandes constructions? Il ne restera pas pierre sur pierre qui ne soit renversée. | ☐ |
 | 13:5 | Prenez garde que personne ne vous séduise. | ☐ |
 | 13:6 | Car plusieurs viendront sous mon nom, disant; C’est moi. Et ils séduiront beaucoup de gens. | ☐ |
