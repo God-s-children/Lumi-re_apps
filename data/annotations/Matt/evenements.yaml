@@ -1,0 +1,283 @@
+# Événements de Matthieu (LUM-039).
+# Rédigés puis relus en autonomie à la demande d'Elie224 (2026-12-25). Première
+# relecture humaine : à faire. Libellés au présent, sans interprétation.
+# L'ordre est celui du récit de Matthieu. La question ne nomme pas le livre : un
+# événement que Marc ou Luc place à un autre moment n'est donc pas repris
+# (paralytique, appel de Matthieu, question de Jean-Baptiste, main sèche,
+# paraboles au bord de la mer, figuier), ni le parfum, que Jean raconte avant
+# l'entrée à Jérusalem.
+
+# --- La naissance et l’enfance (1 et 2) ---
+- id: EVT:matt-songe-de-joseph
+  libelle: Un ange dit à Joseph de prendre Marie avec lui
+  sequence: matt-naissance
+  rang: 1
+  verset_cle: Matt.1.20
+  versets: [Matt.1.18, Matt.1.19, Matt.1.20, Matt.1.21, Matt.1.22, Matt.1.23, Matt.1.24, Matt.1.25]
+- id: EVT:matt-mages
+  libelle: Les mages offrent de l’or, de l’encens et de la myrrhe
+  sequence: matt-naissance
+  rang: 2
+  verset_cle: Matt.2.11
+  versets: [Matt.2.1, Matt.2.2, Matt.2.3, Matt.2.4, Matt.2.5, Matt.2.6, Matt.2.7, Matt.2.8, Matt.2.9, Matt.2.10, Matt.2.11, Matt.2.12]
+- id: EVT:matt-fuite-en-egypte
+  libelle: Joseph emmène l’enfant et sa mère en Égypte
+  sequence: matt-naissance
+  rang: 3
+  verset_cle: Matt.2.14
+  versets: [Matt.2.13, Matt.2.14, Matt.2.15]
+- id: EVT:matt-enfants-de-bethlehem
+  libelle: Hérode fait tuer les enfants de Bethléhem
+  sequence: matt-naissance
+  rang: 4
+  verset_cle: Matt.2.16
+  versets: [Matt.2.16, Matt.2.17, Matt.2.18]
+- id: EVT:matt-retour-a-nazareth
+  libelle: Joseph revient et demeure à Nazareth
+  sequence: matt-naissance
+  rang: 5
+  verset_cle: Matt.2.23
+  versets: [Matt.2.19, Matt.2.20, Matt.2.21, Matt.2.22, Matt.2.23]
+
+# --- En Galilée (3 à 10) ---
+- id: EVT:matt-bapteme
+  libelle: Jésus est baptisé dans le Jourdain
+  sequence: matt-en-galilee
+  rang: 1
+  verset_cle: Matt.3.16
+  versets: [Matt.3.13, Matt.3.14, Matt.3.15, Matt.3.16, Matt.3.17]
+- id: EVT:matt-tentation
+  libelle: Jésus est tenté par le diable au désert
+  sequence: matt-en-galilee
+  rang: 2
+  verset_cle: Matt.4.1
+  versets: [Matt.4.1, Matt.4.2, Matt.4.3, Matt.4.4, Matt.4.5, Matt.4.6, Matt.4.7, Matt.4.8, Matt.4.9, Matt.4.10, Matt.4.11]
+- id: EVT:matt-quatre-disciples
+  libelle: Jésus appelle quatre pêcheurs
+  sequence: matt-en-galilee
+  rang: 3
+  verset_cle: Matt.4.19
+  versets: [Matt.4.18, Matt.4.19, Matt.4.20, Matt.4.21, Matt.4.22]
+- id: EVT:matt-sermon-sur-la-montagne
+  libelle: Jésus enseigne sur la montagne
+  sequence: matt-en-galilee
+  rang: 4
+  verset_cle: Matt.5.1
+  versets: [Matt.5.1, Matt.5.2, Matt.5.3, Matt.5.4, Matt.5.5, Matt.5.6, Matt.5.7, Matt.5.8, Matt.5.9, Matt.5.10, Matt.5.11, Matt.5.12, Matt.5.13, Matt.5.14, Matt.5.15, Matt.5.16, Matt.5.17, Matt.5.18, Matt.5.19, Matt.5.20, Matt.5.21, Matt.5.22, Matt.5.23, Matt.5.24, Matt.5.25, Matt.5.26, Matt.5.27, Matt.5.28, Matt.5.29, Matt.5.30, Matt.5.31, Matt.5.32, Matt.5.33, Matt.5.34, Matt.5.35, Matt.5.36, Matt.5.37, Matt.5.38, Matt.5.39, Matt.5.40, Matt.5.41, Matt.5.42, Matt.5.43, Matt.5.44, Matt.5.45, Matt.5.46, Matt.5.47, Matt.5.48, Matt.6.1, Matt.6.2, Matt.6.3, Matt.6.4, Matt.6.5, Matt.6.6, Matt.6.7, Matt.6.8, Matt.6.9, Matt.6.10, Matt.6.11, Matt.6.12, Matt.6.13, Matt.6.14, Matt.6.15, Matt.6.16, Matt.6.17, Matt.6.18, Matt.6.19, Matt.6.20, Matt.6.21, Matt.6.22, Matt.6.23, Matt.6.24, Matt.6.25, Matt.6.26, Matt.6.27, Matt.6.28, Matt.6.29, Matt.6.30, Matt.6.31, Matt.6.32, Matt.6.33, Matt.6.34, Matt.7.1, Matt.7.2, Matt.7.3, Matt.7.4, Matt.7.5, Matt.7.6, Matt.7.7, Matt.7.8, Matt.7.9, Matt.7.10, Matt.7.11, Matt.7.12, Matt.7.13, Matt.7.14, Matt.7.15, Matt.7.16, Matt.7.17, Matt.7.18, Matt.7.19, Matt.7.20, Matt.7.21, Matt.7.22, Matt.7.23, Matt.7.24, Matt.7.25, Matt.7.26, Matt.7.27, Matt.7.28, Matt.7.29]
+- id: EVT:matt-centenier
+  libelle: Jésus guérit le serviteur d’un centenier
+  sequence: matt-en-galilee
+  rang: 5
+  verset_cle: Matt.8.13
+  versets: [Matt.8.5, Matt.8.6, Matt.8.7, Matt.8.8, Matt.8.9, Matt.8.10, Matt.8.11, Matt.8.12, Matt.8.13]
+- id: EVT:matt-tempete
+  libelle: Jésus menace les vents et la mer
+  sequence: matt-en-galilee
+  rang: 6
+  verset_cle: Matt.8.26
+  versets: [Matt.8.23, Matt.8.24, Matt.8.25, Matt.8.26, Matt.8.27]
+- id: EVT:matt-gadareniens
+  libelle: Des démons entrent dans un troupeau de pourceaux
+  sequence: matt-en-galilee
+  rang: 7
+  verset_cle: Matt.8.32
+  versets: [Matt.8.28, Matt.8.29, Matt.8.30, Matt.8.31, Matt.8.32, Matt.8.33, Matt.8.34]
+- id: EVT:matt-fille-du-chef
+  libelle: Jésus ramène à la vie la fille d’un chef
+  sequence: matt-en-galilee
+  rang: 8
+  verset_cle: Matt.9.25
+  versets: [Matt.9.18, Matt.9.19, Matt.9.20, Matt.9.21, Matt.9.22, Matt.9.23, Matt.9.24, Matt.9.25, Matt.9.26]
+- id: EVT:matt-envoi-des-douze
+  libelle: Jésus envoie les douze disciples
+  sequence: matt-en-galilee
+  rang: 9
+  verset_cle: Matt.10.5
+  versets: [Matt.10.1, Matt.10.2, Matt.10.3, Matt.10.4, Matt.10.5, Matt.10.6, Matt.10.7, Matt.10.8, Matt.10.9, Matt.10.10, Matt.10.11, Matt.10.12, Matt.10.13, Matt.10.14, Matt.10.15, Matt.10.16, Matt.10.17, Matt.10.18, Matt.10.19, Matt.10.20, Matt.10.21, Matt.10.22, Matt.10.23, Matt.10.24, Matt.10.25, Matt.10.26, Matt.10.27, Matt.10.28, Matt.10.29, Matt.10.30, Matt.10.31, Matt.10.32, Matt.10.33, Matt.10.34, Matt.10.35, Matt.10.36, Matt.10.37, Matt.10.38, Matt.10.39, Matt.10.40, Matt.10.41, Matt.10.42]
+
+
+# --- De la Galilée à Jérusalem (14 à 20) ---
+- id: EVT:matt-mort-de-jean
+  libelle: Hérode fait décapiter Jean-Baptiste
+  sequence: matt-vers-jerusalem
+  rang: 1
+  verset_cle: Matt.14.10
+  versets: [Matt.14.3, Matt.14.4, Matt.14.5, Matt.14.6, Matt.14.7, Matt.14.8, Matt.14.9, Matt.14.10, Matt.14.11, Matt.14.12]
+- id: EVT:matt-cinq-mille
+  libelle: Jésus nourrit cinq mille hommes
+  sequence: matt-vers-jerusalem
+  rang: 2
+  verset_cle: Matt.14.19
+  versets: [Matt.14.13, Matt.14.14, Matt.14.15, Matt.14.16, Matt.14.17, Matt.14.18, Matt.14.19, Matt.14.20, Matt.14.21]
+- id: EVT:matt-pierre-sur-les-eaux
+  libelle: Pierre marche sur les eaux et a peur
+  sequence: matt-vers-jerusalem
+  rang: 3
+  verset_cle: Matt.14.29
+  versets: [Matt.14.22, Matt.14.23, Matt.14.24, Matt.14.25, Matt.14.26, Matt.14.27, Matt.14.28, Matt.14.29, Matt.14.30, Matt.14.31, Matt.14.32, Matt.14.33]
+- id: EVT:matt-cananeenne
+  libelle: Jésus guérit la fille d’une Cananéenne
+  sequence: matt-vers-jerusalem
+  rang: 4
+  verset_cle: Matt.15.28
+  versets: [Matt.15.21, Matt.15.22, Matt.15.23, Matt.15.24, Matt.15.25, Matt.15.26, Matt.15.27, Matt.15.28]
+- id: EVT:matt-quatre-mille
+  libelle: Jésus nourrit quatre mille hommes
+  sequence: matt-vers-jerusalem
+  rang: 5
+  verset_cle: Matt.15.36
+  versets: [Matt.15.32, Matt.15.33, Matt.15.34, Matt.15.35, Matt.15.36, Matt.15.37, Matt.15.38, Matt.15.39]
+- id: EVT:matt-pierre-declare
+  libelle: Pierre dit que Jésus est le Christ
+  sequence: matt-vers-jerusalem
+  rang: 6
+  verset_cle: Matt.16.16
+  versets: [Matt.16.13, Matt.16.14, Matt.16.15, Matt.16.16, Matt.16.17, Matt.16.18, Matt.16.19, Matt.16.20]
+- id: EVT:matt-transfiguration
+  libelle: Jésus est transfiguré sur une haute montagne
+  sequence: matt-vers-jerusalem
+  rang: 7
+  verset_cle: Matt.17.2
+  versets: [Matt.17.1, Matt.17.2, Matt.17.3, Matt.17.4, Matt.17.5, Matt.17.6, Matt.17.7, Matt.17.8, Matt.17.9]
+- id: EVT:matt-enfant-lunatique
+  libelle: Jésus guérit un enfant lunatique
+  sequence: matt-vers-jerusalem
+  rang: 8
+  verset_cle: Matt.17.18
+  versets: [Matt.17.14, Matt.17.15, Matt.17.16, Matt.17.17, Matt.17.18, Matt.17.19, Matt.17.20, Matt.17.21]
+- id: EVT:matt-statere
+  libelle: Jésus envoie Pierre pêcher un poisson pour l’impôt
+  sequence: matt-vers-jerusalem
+  rang: 9
+  verset_cle: Matt.17.27
+  versets: [Matt.17.24, Matt.17.25, Matt.17.26, Matt.17.27]
+- id: EVT:matt-petits-enfants
+  libelle: Jésus impose les mains à des petits enfants
+  sequence: matt-vers-jerusalem
+  rang: 10
+  verset_cle: Matt.19.15
+  versets: [Matt.19.13, Matt.19.14, Matt.19.15]
+- id: EVT:matt-jeune-homme-riche
+  libelle: Un jeune homme riche s’en va tout triste
+  sequence: matt-vers-jerusalem
+  rang: 11
+  verset_cle: Matt.19.22
+  versets: [Matt.19.16, Matt.19.17, Matt.19.18, Matt.19.19, Matt.19.20, Matt.19.21, Matt.19.22]
+- id: EVT:matt-aveugles-de-jericho
+  libelle: Jésus guérit deux aveugles près de Jéricho
+  sequence: matt-vers-jerusalem
+  rang: 12
+  verset_cle: Matt.20.34
+  versets: [Matt.20.29, Matt.20.30, Matt.20.31, Matt.20.32, Matt.20.33, Matt.20.34]
+
+# --- Les derniers jours à Jérusalem (21 à 27) ---
+- id: EVT:matt-entree-a-jerusalem
+  libelle: Jésus entre à Jérusalem sur un ânon
+  sequence: matt-derniers-jours
+  rang: 1
+  verset_cle: Matt.21.7
+  versets: [Matt.21.1, Matt.21.2, Matt.21.3, Matt.21.4, Matt.21.5, Matt.21.6, Matt.21.7, Matt.21.8, Matt.21.9, Matt.21.10, Matt.21.11]
+- id: EVT:matt-vendeurs
+  libelle: Jésus chasse les vendeurs du temple
+  sequence: matt-derniers-jours
+  rang: 2
+  verset_cle: Matt.21.12
+  versets: [Matt.21.12, Matt.21.13, Matt.21.14, Matt.21.15, Matt.21.16, Matt.21.17]
+- id: EVT:matt-trente-pieces
+  libelle: Judas reçoit trente pièces d’argent
+  sequence: matt-derniers-jours
+  rang: 3
+  verset_cle: Matt.26.15
+  versets: [Matt.26.14, Matt.26.15, Matt.26.16]
+- id: EVT:matt-repas-de-la-paque
+  libelle: Jésus partage le pain et la coupe
+  sequence: matt-derniers-jours
+  rang: 4
+  verset_cle: Matt.26.26
+  versets: [Matt.26.20, Matt.26.21, Matt.26.22, Matt.26.23, Matt.26.24, Matt.26.25, Matt.26.26, Matt.26.27, Matt.26.28, Matt.26.29, Matt.26.30]
+- id: EVT:matt-gethsemane
+  libelle: Jésus prie à Gethsémané
+  sequence: matt-derniers-jours
+  rang: 5
+  verset_cle: Matt.26.39
+  versets: [Matt.26.36, Matt.26.37, Matt.26.38, Matt.26.39, Matt.26.40, Matt.26.41, Matt.26.42, Matt.26.43, Matt.26.44, Matt.26.45, Matt.26.46]
+- id: EVT:matt-arrestation
+  libelle: Jésus est arrêté
+  sequence: matt-derniers-jours
+  rang: 6
+  verset_cle: Matt.26.50
+  versets: [Matt.26.47, Matt.26.48, Matt.26.49, Matt.26.50, Matt.26.51, Matt.26.52, Matt.26.53, Matt.26.54, Matt.26.55, Matt.26.56]
+- id: EVT:matt-sanhedrin
+  libelle: Jésus est jugé chez Caïphe
+  sequence: matt-derniers-jours
+  rang: 7
+  verset_cle: Matt.26.57
+  versets: [Matt.26.57, Matt.26.58, Matt.26.59, Matt.26.60, Matt.26.61, Matt.26.62, Matt.26.63, Matt.26.64, Matt.26.65, Matt.26.66, Matt.26.67, Matt.26.68]
+- id: EVT:matt-reniement
+  libelle: Pierre renie Jésus trois fois
+  sequence: matt-derniers-jours
+  rang: 8
+  verset_cle: Matt.26.74
+  versets: [Matt.26.69, Matt.26.70, Matt.26.71, Matt.26.72, Matt.26.73, Matt.26.74, Matt.26.75]
+- id: EVT:matt-mort-de-judas
+  libelle: Judas jette les pièces d’argent et se pend
+  sequence: matt-derniers-jours
+  rang: 9
+  verset_cle: Matt.27.5
+  versets: [Matt.27.3, Matt.27.4, Matt.27.5, Matt.27.6, Matt.27.7, Matt.27.8, Matt.27.9, Matt.27.10]
+- id: EVT:matt-pilate
+  libelle: Pilate se lave les mains devant la foule
+  sequence: matt-derniers-jours
+  rang: 10
+  verset_cle: Matt.27.24
+  versets: [Matt.27.11, Matt.27.12, Matt.27.13, Matt.27.14, Matt.27.15, Matt.27.16, Matt.27.17, Matt.27.18, Matt.27.19, Matt.27.20, Matt.27.21, Matt.27.22, Matt.27.23, Matt.27.24, Matt.27.25, Matt.27.26]
+- id: EVT:matt-crucifixion
+  libelle: Jésus est crucifié à Golgotha
+  sequence: matt-derniers-jours
+  rang: 11
+  verset_cle: Matt.27.35
+  versets: [Matt.27.32, Matt.27.33, Matt.27.34, Matt.27.35, Matt.27.36, Matt.27.37, Matt.27.38, Matt.27.39, Matt.27.40, Matt.27.41, Matt.27.42, Matt.27.43, Matt.27.44]
+- id: EVT:matt-mort-de-jesus
+  libelle: Jésus meurt et le voile du temple se déchire
+  sequence: matt-derniers-jours
+  rang: 12
+  verset_cle: Matt.27.50
+  versets: [Matt.27.45, Matt.27.46, Matt.27.47, Matt.27.48, Matt.27.49, Matt.27.50, Matt.27.51, Matt.27.52, Matt.27.53, Matt.27.54, Matt.27.55, Matt.27.56]
+- id: EVT:matt-mise-au-tombeau
+  libelle: Joseph d’Arimathée dépose Jésus dans son sépulcre
+  sequence: matt-derniers-jours
+  rang: 13
+  verset_cle: Matt.27.60
+  versets: [Matt.27.57, Matt.27.58, Matt.27.59, Matt.27.60, Matt.27.61]
+- id: EVT:matt-sepulcre-garde
+  libelle: Des gardes surveillent le sépulcre
+  sequence: matt-derniers-jours
+  rang: 14
+  verset_cle: Matt.27.66
+  versets: [Matt.27.62, Matt.27.63, Matt.27.64, Matt.27.65, Matt.27.66]
+
+# --- La résurrection (28) ---
+- id: EVT:matt-pierre-roulee
+  libelle: Un ange roule la pierre du sépulcre
+  sequence: matt-resurrection
+  rang: 1
+  verset_cle: Matt.28.2
+  versets: [Matt.28.1, Matt.28.2, Matt.28.3, Matt.28.4, Matt.28.5, Matt.28.6, Matt.28.7]
+- id: EVT:matt-jesus-et-les-femmes
+  libelle: Jésus vient à la rencontre des femmes
+  sequence: matt-resurrection
+  rang: 2
+  verset_cle: Matt.28.9
+  versets: [Matt.28.8, Matt.28.9, Matt.28.10]
+- id: EVT:matt-gardes-payes
+  libelle: Les gardes reçoivent de l’argent pour mentir
+  sequence: matt-resurrection
+  rang: 3
+  verset_cle: Matt.28.12
+  versets: [Matt.28.11, Matt.28.12, Matt.28.13, Matt.28.14, Matt.28.15]
+- id: EVT:matt-envoi-final
+  libelle: Jésus envoie ses disciples vers toutes les nations
+  sequence: matt-resurrection
+  rang: 4
+  verset_cle: Matt.28.19
+  versets: [Matt.28.16, Matt.28.17, Matt.28.18, Matt.28.19, Matt.28.20]

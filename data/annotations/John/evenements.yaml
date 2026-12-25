@@ -1,0 +1,254 @@
+# Événements de Jean (LUM-039).
+# Rédigés en autonomie, puis relus avec Elie224 (2026-12-25). Seconde
+# relecture : à faire. Libellés au présent, sans interprétation.
+# L'ordre est celui du récit de Jean. La question ne nomme pas le livre : un
+# événement que Marc place à un autre moment n'est donc pas repris (vendeurs du
+# temple, 2:13-17) ou précise le moment (parfum, « six jours avant la Pâque »).
+
+# --- Les premiers signes (1 à 4) ---
+- id: EVT:jean-temoignage-de-jean
+  libelle: Jean-Baptiste appelle Jésus l’Agneau de Dieu
+  sequence: jean-premiers-signes
+  rang: 1
+  verset_cle: John.1.29
+  versets: [John.1.29, John.1.30, John.1.31, John.1.32, John.1.33, John.1.34]
+- id: EVT:jean-premiers-disciples
+  libelle: André conduit son frère Simon vers Jésus
+  sequence: jean-premiers-signes
+  rang: 2
+  verset_cle: John.1.42
+  versets: [John.1.35, John.1.36, John.1.37, John.1.38, John.1.39, John.1.40, John.1.41, John.1.42]
+- id: EVT:jean-nathanael
+  libelle: Philippe conduit Nathanaël vers Jésus
+  sequence: jean-premiers-signes
+  rang: 3
+  verset_cle: John.1.46
+  versets: [John.1.43, John.1.44, John.1.45, John.1.46, John.1.47, John.1.48, John.1.49, John.1.50, John.1.51]
+- id: EVT:jean-noces-de-cana
+  libelle: Jésus change l’eau en vin à Cana
+  sequence: jean-premiers-signes
+  rang: 4
+  verset_cle: John.2.9
+  versets: [John.2.1, John.2.2, John.2.3, John.2.4, John.2.5, John.2.6, John.2.7, John.2.8, John.2.9, John.2.10, John.2.11]
+- id: EVT:jean-nicodeme
+  libelle: Nicodème vient voir Jésus de nuit
+  sequence: jean-premiers-signes
+  rang: 5
+  verset_cle: John.3.2
+  versets: [John.3.1, John.3.2, John.3.3, John.3.4, John.3.5, John.3.6, John.3.7, John.3.8, John.3.9, John.3.10, John.3.11, John.3.12, John.3.13, John.3.14, John.3.15, John.3.16, John.3.17, John.3.18, John.3.19, John.3.20, John.3.21]
+- id: EVT:jean-femme-samaritaine
+  libelle: Jésus parle à une Samaritaine au puits de Jacob
+  sequence: jean-premiers-signes
+  rang: 6
+  verset_cle: John.4.7
+  versets: [John.4.5, John.4.6, John.4.7, John.4.8, John.4.9, John.4.10, John.4.11, John.4.12, John.4.13, John.4.14, John.4.15, John.4.16, John.4.17, John.4.18, John.4.19, John.4.20, John.4.21, John.4.22, John.4.23, John.4.24, John.4.25, John.4.26]
+- id: EVT:jean-fils-de-l-officier
+  libelle: Jésus guérit le fils d’un officier du roi
+  sequence: jean-premiers-signes
+  rang: 7
+  verset_cle: John.4.50
+  versets: [John.4.46, John.4.47, John.4.48, John.4.49, John.4.50, John.4.51, John.4.52, John.4.53, John.4.54]
+
+# --- Signes et débats (5 à 11) ---
+- id: EVT:jean-bethesda
+  libelle: Jésus guérit un malade à la piscine de Béthesda
+  sequence: jean-signes-et-debats
+  rang: 1
+  verset_cle: John.5.8
+  versets: [John.5.1, John.5.2, John.5.3, John.5.4, John.5.5, John.5.6, John.5.7, John.5.8, John.5.9]
+- id: EVT:jean-multiplication-des-pains
+  libelle: Jésus nourrit la foule avec cinq pains d’orge
+  sequence: jean-signes-et-debats
+  rang: 2
+  verset_cle: John.6.11
+  versets: [John.6.1, John.6.2, John.6.3, John.6.4, John.6.5, John.6.6, John.6.7, John.6.8, John.6.9, John.6.10, John.6.11, John.6.12, John.6.13]
+- id: EVT:jean-marche-sur-la-mer
+  libelle: Jésus marche sur la mer vers la barque
+  sequence: jean-signes-et-debats
+  rang: 3
+  verset_cle: John.6.19
+  versets: [John.6.16, John.6.17, John.6.18, John.6.19, John.6.20, John.6.21]
+- id: EVT:jean-pain-de-vie
+  libelle: Jésus dit qu’il est le pain de vie
+  sequence: jean-signes-et-debats
+  rang: 4
+  verset_cle: John.6.35
+  versets: [John.6.25, John.6.26, John.6.27, John.6.28, John.6.29, John.6.30, John.6.31, John.6.32, John.6.33, John.6.34, John.6.35, John.6.36, John.6.37, John.6.38, John.6.39, John.6.40, John.6.41, John.6.42, John.6.43, John.6.44, John.6.45, John.6.46, John.6.47, John.6.48, John.6.49, John.6.50, John.6.51, John.6.52, John.6.53, John.6.54, John.6.55, John.6.56, John.6.57, John.6.58, John.6.59]
+- id: EVT:jean-fete-des-tabernacles
+  libelle: Jésus enseigne au temple à la fête des Tabernacles
+  sequence: jean-signes-et-debats
+  rang: 5
+  verset_cle: John.7.14
+  versets: [John.7.10, John.7.11, John.7.12, John.7.13, John.7.14, John.7.15, John.7.16, John.7.17, John.7.18, John.7.19, John.7.20, John.7.21, John.7.22, John.7.23, John.7.24, John.7.25, John.7.26, John.7.27, John.7.28, John.7.29, John.7.30, John.7.31, John.7.32, John.7.33, John.7.34, John.7.35, John.7.36, John.7.37, John.7.38, John.7.39]
+- id: EVT:jean-femme-adultere
+  libelle: Les accusateurs d’une femme se retirent un à un
+  sequence: jean-signes-et-debats
+  rang: 6
+  verset_cle: John.8.9
+  versets: [John.8.2, John.8.3, John.8.4, John.8.5, John.8.6, John.8.7, John.8.8, John.8.9, John.8.10, John.8.11]
+- id: EVT:jean-aveugle-ne
+  libelle: Jésus ouvre les yeux d’un aveugle de naissance
+  sequence: jean-signes-et-debats
+  rang: 7
+  verset_cle: John.9.7
+  versets: [John.9.1, John.9.2, John.9.3, John.9.4, John.9.5, John.9.6, John.9.7]
+- id: EVT:jean-dedicace
+  libelle: Jésus se promène au temple à la fête de la Dédicace
+  sequence: jean-signes-et-debats
+  rang: 8
+  verset_cle: John.10.23
+  versets: [John.10.22, John.10.23, John.10.24, John.10.25, John.10.26, John.10.27, John.10.28, John.10.29, John.10.30, John.10.31, John.10.32, John.10.33, John.10.34, John.10.35, John.10.36, John.10.37, John.10.38, John.10.39]
+- id: EVT:jean-mort-de-lazare
+  libelle: Lazare meurt à Béthanie
+  sequence: jean-signes-et-debats
+  rang: 9
+  verset_cle: John.11.14
+  versets: [John.11.1, John.11.2, John.11.3, John.11.4, John.11.5, John.11.6, John.11.7, John.11.8, John.11.9, John.11.10, John.11.11, John.11.12, John.11.13, John.11.14, John.11.15, John.11.16]
+- id: EVT:jean-resurrection-de-lazare
+  libelle: Lazare sort vivant du sépulcre
+  sequence: jean-signes-et-debats
+  rang: 10
+  verset_cle: John.11.44
+  versets: [John.11.38, John.11.39, John.11.40, John.11.41, John.11.42, John.11.43, John.11.44]
+- id: EVT:jean-decision-du-sanhedrin
+  libelle: Le sanhédrin décide de faire mourir Jésus
+  sequence: jean-signes-et-debats
+  rang: 11
+  verset_cle: John.11.53
+  versets: [John.11.45, John.11.46, John.11.47, John.11.48, John.11.49, John.11.50, John.11.51, John.11.52, John.11.53]
+
+# --- Les derniers jours (12 à 19) ---
+- id: EVT:jean-parfum-de-marie
+  libelle: "Six jours avant la Pâque, Marie parfume les pieds de Jésus"
+  sequence: jean-derniers-jours
+  rang: 1
+  verset_cle: John.12.3
+  versets: [John.12.1, John.12.2, John.12.3, John.12.4, John.12.5, John.12.6, John.12.7, John.12.8]
+- id: EVT:jean-entree-a-jerusalem
+  libelle: La foule accueille Jésus avec des palmes
+  sequence: jean-derniers-jours
+  rang: 2
+  verset_cle: John.12.13
+  versets: [John.12.12, John.12.13, John.12.14, John.12.15, John.12.16]
+- id: EVT:jean-lavement-des-pieds
+  libelle: Jésus lave les pieds des disciples
+  sequence: jean-derniers-jours
+  rang: 3
+  verset_cle: John.13.5
+  versets: [John.13.1, John.13.2, John.13.3, John.13.4, John.13.5, John.13.6, John.13.7, John.13.8, John.13.9, John.13.10, John.13.11]
+- id: EVT:jean-depart-de-judas
+  libelle: Judas prend le morceau et sort dans la nuit
+  sequence: jean-derniers-jours
+  rang: 4
+  verset_cle: John.13.30
+  versets: [John.13.21, John.13.22, John.13.23, John.13.24, John.13.25, John.13.26, John.13.27, John.13.28, John.13.29, John.13.30]
+- id: EVT:jean-priere-pour-les-siens
+  libelle: Jésus prie son Père pour ses disciples
+  sequence: jean-derniers-jours
+  rang: 5
+  verset_cle: John.17.1
+  versets: [John.17.1, John.17.2, John.17.3, John.17.4, John.17.5, John.17.6, John.17.7, John.17.8, John.17.9, John.17.10, John.17.11, John.17.12, John.17.13, John.17.14, John.17.15, John.17.16, John.17.17, John.17.18, John.17.19, John.17.20, John.17.21, John.17.22, John.17.23, John.17.24, John.17.25, John.17.26]
+- id: EVT:jean-arrestation
+  libelle: Judas conduit la cohorte au jardin
+  sequence: jean-derniers-jours
+  rang: 6
+  verset_cle: John.18.3
+  versets: [John.18.1, John.18.2, John.18.3, John.18.4, John.18.5, John.18.6, John.18.7, John.18.8, John.18.9, John.18.10, John.18.11, John.18.12]
+- id: EVT:jean-chez-anne
+  libelle: "Jésus est emmené chez Anne, beau-père de Caïphe"
+  sequence: jean-derniers-jours
+  rang: 7
+  verset_cle: John.18.13
+  versets: [John.18.13, John.18.14, John.18.15, John.18.16, John.18.17, John.18.18, John.18.19, John.18.20, John.18.21, John.18.22, John.18.23, John.18.24]
+- id: EVT:jean-troisieme-reniement
+  libelle: Pierre nie de nouveau et le coq chante
+  sequence: jean-derniers-jours
+  rang: 8
+  verset_cle: John.18.27
+  versets: [John.18.25, John.18.26, John.18.27]
+- id: EVT:jean-devant-pilate
+  libelle: Jésus est conduit devant Pilate au prétoire
+  sequence: jean-derniers-jours
+  rang: 9
+  verset_cle: John.18.28
+  versets: [John.18.28, John.18.29, John.18.30, John.18.31, John.18.32, John.18.33, John.18.34, John.18.35, John.18.36, John.18.37, John.18.38]
+- id: EVT:jean-couronne-d-epines
+  libelle: Les soldats posent une couronne d’épines sur Jésus
+  sequence: jean-derniers-jours
+  rang: 10
+  verset_cle: John.19.2
+  versets: [John.19.1, John.19.2, John.19.3, John.19.4, John.19.5]
+- id: EVT:jean-crucifixion
+  libelle: Jésus est crucifié à Golgotha
+  sequence: jean-derniers-jours
+  rang: 11
+  verset_cle: John.19.18
+  versets: [John.19.17, John.19.18, John.19.19, John.19.20, John.19.21, John.19.22, John.19.23, John.19.24]
+- id: EVT:jean-mere-de-jesus
+  libelle: Jésus confie sa mère au disciple qu’il aime
+  sequence: jean-derniers-jours
+  rang: 12
+  verset_cle: John.19.27
+  versets: [John.19.25, John.19.26, John.19.27]
+- id: EVT:jean-mort-de-jesus
+  libelle: Jésus dit « Tout est accompli » et rend l’esprit
+  sequence: jean-derniers-jours
+  rang: 13
+  verset_cle: John.19.30
+  versets: [John.19.28, John.19.29, John.19.30]
+- id: EVT:jean-cote-perce
+  libelle: Un soldat perce le côté de Jésus avec une lance
+  sequence: jean-derniers-jours
+  rang: 14
+  verset_cle: John.19.34
+  versets: [John.19.31, John.19.32, John.19.33, John.19.34, John.19.35, John.19.36, John.19.37]
+- id: EVT:jean-mise-au-tombeau
+  libelle: Joseph d’Arimathée et Nicodème ensevelissent Jésus
+  sequence: jean-derniers-jours
+  rang: 15
+  verset_cle: John.19.42
+  versets: [John.19.38, John.19.39, John.19.40, John.19.41, John.19.42]
+
+# --- Les apparitions (20 et 21) ---
+- id: EVT:jean-pierre-otee
+  libelle: Marie de Magdala voit que la pierre est ôtée
+  sequence: jean-apparitions
+  rang: 1
+  verset_cle: John.20.1
+  versets: [John.20.1, John.20.2]
+- id: EVT:jean-course-au-sepulcre
+  libelle: Pierre et l’autre disciple courent au sépulcre
+  sequence: jean-apparitions
+  rang: 2
+  verset_cle: John.20.4
+  versets: [John.20.3, John.20.4, John.20.5, John.20.6, John.20.7, John.20.8, John.20.9, John.20.10]
+- id: EVT:jean-apparition-a-marie
+  libelle: Jésus apparaît à Marie de Magdala
+  sequence: jean-apparitions
+  rang: 3
+  verset_cle: John.20.16
+  versets: [John.20.11, John.20.12, John.20.13, John.20.14, John.20.15, John.20.16, John.20.17, John.20.18]
+- id: EVT:jean-apparition-du-soir
+  libelle: Jésus vient au milieu des disciples enfermés
+  sequence: jean-apparitions
+  rang: 4
+  verset_cle: John.20.19
+  versets: [John.20.19, John.20.20, John.20.21, John.20.22, John.20.23]
+- id: EVT:jean-apparition-a-thomas
+  libelle: Thomas voit Jésus et croit
+  sequence: jean-apparitions
+  rang: 5
+  verset_cle: John.20.27
+  versets: [John.20.26, John.20.27, John.20.28, John.20.29]
+- id: EVT:jean-peche-de-tiberiade
+  libelle: Les disciples tirent un filet plein de poissons
+  sequence: jean-apparitions
+  rang: 6
+  verset_cle: John.21.11
+  versets: [John.21.1, John.21.2, John.21.3, John.21.4, John.21.5, John.21.6, John.21.7, John.21.8, John.21.9, John.21.10, John.21.11, John.21.12, John.21.13, John.21.14]
+- id: EVT:jean-pais-mes-brebis
+  libelle: Jésus demande trois fois à Pierre s’il l’aime
+  sequence: jean-apparitions
+  rang: 7
+  verset_cle: John.21.17
+  versets: [John.21.15, John.21.16, John.21.17, John.21.18, John.21.19]

@@ -31,6 +31,7 @@ import 'package:yaml/yaml.dart';
 /// [textes] : `versetId → texte exact`. [ords] : `versetId → ord` global.
 /// Les entrées dont le verset n'est pas dans [textes] sont ignorées
 /// (construction partielle, ex. fixture Marc 1–4).
+/// Un livre dont `livre.yaml` porte `dans_le_corpus: false` est ignoré.
 /// Met `books.palier_b = 1` dès qu'un livre a au moins une mention, un
 /// locuteur ou un événement écrit.
 void insererPalierB(
@@ -44,6 +45,7 @@ void insererPalierB(
     ..sort((a, b) => a.path.compareTo(b.path));
   for (final dossier in livres) {
     final osis = p.basename(dossier.path);
+    if (!_dansLeCorpus(dossier)) continue;
     final ok = _insererLivre(
       db,
       dossier: dossier,
@@ -55,6 +57,20 @@ void insererPalierB(
       db.execute('UPDATE books SET palier_b = 1 WHERE id = ?', [osis]);
     }
   }
+}
+
+/// Faux si `livre.yaml` retient le livre (`dans_le_corpus: false`) : sa
+/// relecture n'est pas assez avancée pour en tirer des questions.
+bool _dansLeCorpus(Directory dossier) {
+  final f = File(p.join(dossier.path, 'livre.yaml'));
+  if (!f.existsSync()) return true;
+  final contenu = loadYaml(f.readAsStringSync());
+  final valeur = contenu is YamlMap ? contenu['dans_le_corpus'] : null;
+  if (valeur == null) return true;
+  if (valeur is! bool) {
+    throw FormatException('${f.path} : dans_le_corpus doit être true ou false');
+  }
+  return valeur;
 }
 
 bool _insererLivre(
