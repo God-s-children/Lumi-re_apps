@@ -17,6 +17,10 @@
 #   début de phrase, ou formes regroupées (accents, singulier et pluriel).
 # - « type » est le type principal : un même nom peut désigner une personne,
 #   une tribu et un pays (Juda). LUM-031 distingue ensuite les entités.
+#   Règle (Elie224, 25 décembre 2026) : le sens le plus fréquent dans la
+#   Bible ; rien ne change si l’écart est d’un seul emploi (Églon, Havila).
+#   Exceptions : Uts reste un lieu (le pays de Job) ; les tribus gardent le
+#   type de leur ancêtre, sauf Juda et Éphraïm, classés « lieu ».
 # - Les titres divins sont dans titres_divins.txt ; les anges et Satan sont
 #   ici, de type « autre ».
 #
@@ -531,7 +535,7 @@ noms:
     occurrences: 72
     note: "indices : personne 41, lieu 18.5"
   - canonique: "Dedan"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 12
@@ -989,7 +993,7 @@ noms:
     livre: Gen
     occurrences: 1
   - canonique: "Javan"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 12
@@ -1195,7 +1199,7 @@ noms:
     occurrences: 40
     note: "indices : personne 39, lieu 1.75"
   - canonique: "Kédar"
-    type: personne
+    type: peuple
     variantes: []
     livre: Gen
     occurrences: 12
@@ -1253,7 +1257,7 @@ noms:
     occurrences: 7
     note: "indices : personne 3"
   - canonique: "Lud"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 6
@@ -1379,7 +1383,7 @@ noms:
     livre: Gen
     occurrences: 2
   - canonique: "Massa"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 7
@@ -1502,7 +1506,7 @@ noms:
     livre: Gen
     occurrences: 4
   - canonique: "Méschec"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 9
@@ -1721,7 +1725,7 @@ noms:
     livre: Gen
     occurrences: 3
   - canonique: "Puth"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 7
@@ -1786,7 +1790,7 @@ noms:
     livre: Gen
     occurrences: 1
   - canonique: "Rosch"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 4
@@ -2077,7 +2081,7 @@ noms:
     occurrences: 27
     note: "indices : lieu 7.5"
   - canonique: "Thimna"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 17
@@ -2175,7 +2179,7 @@ noms:
     occurrences: 5
     note: "indices : personne 4"
   - canonique: "Tubal"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 8
@@ -2292,7 +2296,7 @@ noms:
     occurrences: 15
     note: "indices : personne 17, lieu 1.75"
   - canonique: "Élam"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 29
@@ -2850,7 +2854,7 @@ noms:
     occurrences: 5
     note: "indices : personne 10, lieu 1.25"
   - canonique: "Ammon"
-    type: lieu
+    type: peuple
     variantes: []
     livre: Num
     occurrences: 97
@@ -3799,7 +3803,7 @@ noms:
     occurrences: 1
     note: "indices : personne 2"
   - canonique: "Rehob"
-    type: personne
+    type: lieu
     variantes: []
     livre: Num
     occurrences: 10
@@ -5818,7 +5822,7 @@ noms:
     occurrences: 1
     note: "indices : lieu 6"
   - canonique: "Rimmon"
-    type: personne
+    type: lieu
     variantes: []
     livre: Josh
     occurrences: 14
@@ -12343,7 +12347,7 @@ noms:
     livre: Ezra
     occurrences: 2
   - canonique: "Ariel"
-    type: personne
+    type: lieu
     variantes: []
     livre: Ezra
     occurrences: 6
