@@ -10,10 +10,13 @@ import 'package:material_ui/material_ui.dart';
 import 'question_support.dart';
 
 void main() {
-  // Les cinq versets les plus longs de l'extrait, le plus long en dernier.
+  // Deux versets à la suite : l'extrait n'en a pas d'assez long. Le plus
+  // long en dernier.
   final longs =
-      (markSampleVerses.where((v) => v.id != 'Mark.4.40').toList()
-            ..sort((a, b) => b.text.length.compareTo(a.text.length)))
+      ([
+            for (var i = 0; i + 1 < markSampleVerses.length; i += 2)
+              '${markSampleVerses[i].text} ${markSampleVerses[i + 1].text}',
+          ]..sort((a, b) => b.length.compareTo(a.length)))
           .take(5)
           .toList()
           .reversed
@@ -21,7 +24,7 @@ void main() {
   final question = questionDu(PatternId.fillBlankChoice).copyWith(
     answerKey: AnswerKey.choice(
       choices: [
-        for (final v in longs) Choice(parts: [v.text]),
+        for (final texte in longs) Choice(parts: [texte]),
       ],
       correctIndex: 4,
     ),
@@ -72,9 +75,9 @@ void main() {
         'dernier choix se lit en entier, se touche et se valide', (
       tester,
     ) async {
-      expect(longs[4].text.length, greaterThan(190));
+      expect(longs[4].length, greaterThanOrEqualTo(200));
       final validees = await monter(tester, echelle: echelle);
-      final dernier = find.text(longs[4].text);
+      final dernier = find.text(longs[4]);
       await tester.ensureVisible(dernier);
       await tester.pumpAndSettle();
       expect(
@@ -82,7 +85,8 @@ void main() {
         greaterThan(60),
         reason: 'le texte passe à la ligne, il n\'est pas coupé',
       );
-      await tester.tap(dernier);
+      // À 200 %, il est plus haut que l'écran : on touche son début, visible.
+      await tester.tapAt(tester.getTopLeft(dernier) + const Offset(20, 20));
       await tester.pumpAndSettle();
       await tester.ensureVisible(find.text('Valider'));
       await tester.tap(find.text('Valider'));
@@ -98,7 +102,7 @@ void main() {
         echelle: echelle,
         result: ValidationResult(
           status: AnswerStatus.incorrect,
-          expectedAnswer: longs[4].text,
+          expectedAnswer: longs[4],
           correctBlanks: const [false],
           referenceVerseIds: const ['Mark.4.40'],
         ),
