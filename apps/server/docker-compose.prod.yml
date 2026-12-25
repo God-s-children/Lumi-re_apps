@@ -17,6 +17,10 @@ services:
     image: ghcr.io/god-s-children/lumiere-api:${API_TAG}
     restart: unless-stopped
     env_file: /opt/lumiere/.env
+    environment:
+      DOSSIER_SUPPRESSIONS: /suppressions
+    volumes:
+      - /opt/lumiere/suppressions:/suppressions
     depends_on:
       - postgres
     mem_limit: 256m

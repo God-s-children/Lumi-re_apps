@@ -1303,7 +1303,7 @@ abstract class AppLocalizations {
   /// No description provided for @aProposConfidentialiteTexte.
   ///
   /// In fr, this message translates to:
-  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Les messages écrits pendant une partie passent par le serveur et n\'y sont pas gardés. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.'**
+  /// **'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Les messages écrits pendant une partie passent par le serveur et n\'y sont pas gardés. Si vous parlez au micro, votre voix va directement aux appareils des autres joueurs : elle ne passe pas par le serveur et n\'est jamais enregistrée. Ces appareils voient alors l\'adresse IP les uns des autres. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.'**
   String get aProposConfidentialiteTexte;
 
   /// No description provided for @compteAnnuler.
@@ -1969,8 +1969,26 @@ abstract class AppLocalizations {
   /// No description provided for @partieNonEnvoyee.
   ///
   /// In fr, this message translates to:
-  /// **'Votre réponse n\'est pas partie. Réessayez.'**
+  /// **'Le serveur n\'a pas confirmé votre réponse. Vérifiez votre connexion, puis réessayez.'**
   String get partieNonEnvoyee;
+
+  /// No description provided for @partieTempsRestant.
+  ///
+  /// In fr, this message translates to:
+  /// **'Il reste {secondes} s'**
+  String partieTempsRestant(int secondes);
+
+  /// No description provided for @partieTempsRestantLu.
+  ///
+  /// In fr, this message translates to:
+  /// **'{secondes, plural, =1{Il reste 1 seconde} other{Il reste {secondes} secondes}}'**
+  String partieTempsRestantLu(int secondes);
+
+  /// No description provided for @partieTempsEcoule.
+  ///
+  /// In fr, this message translates to:
+  /// **'Temps écoulé'**
+  String get partieTempsEcoule;
 
   /// No description provided for @partieSeul.
   ///
@@ -2031,6 +2049,30 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Le message n\'est pas parti. Réessayez.'**
   String get discussionNonEnvoye;
+
+  /// No description provided for @voixParler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Maintenir pour parler'**
+  String get voixParler;
+
+  /// No description provided for @voixConnexion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Connexion…'**
+  String get voixConnexion;
+
+  /// No description provided for @voixParle.
+  ///
+  /// In fr, this message translates to:
+  /// **'On vous entend'**
+  String get voixParle;
+
+  /// No description provided for @voixIndisponible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le micro est désactivé. La discussion écrite reste disponible.'**
+  String get voixIndisponible;
 }
 
 class _AppLocalizationsDelegate

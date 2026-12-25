@@ -48,6 +48,14 @@ class JeuPartie {
   var _balayage = false;
   final Map<String, String> _publie = {};
 
+  /// Dernière présence notée de chaque joueur, le temps de [_ecartPresence].
+  final Map<(String, String), DateTime> _presences = {};
+
+  /// Chaque message reçu vaut une présence. Une rafale ne doit pas devenir
+  /// autant d'écritures (LUM-168) ; l'absence se compte en dizaines de
+  /// secondes, l'écart ne change rien pour le joueur.
+  static const _ecartPresence = Duration(seconds: 5);
+
   /// Parties dont l'erreur en cours est déjà signalée.
   final Set<String> _abimees = {};
 
@@ -150,6 +158,16 @@ class JeuPartie {
     await magasin.avecSalleVerrouillee(code, (session, salle) async {
       await _echeancesVerrouillees(session, salle);
       final actuelle = await _relire(session, code) ?? salle;
+      // Renvoyée après une coupure, une réponse déjà comptée n'est pas « trop
+      // tard » (LUM-169).
+      if (await magasin.aRepondu(
+        actuelle.id,
+        index,
+        compteId,
+        session: session,
+      )) {
+        return;
+      }
       final joueursAvant = await magasin.joueursDe(
         actuelle.id,
         session: session,
@@ -225,6 +243,10 @@ class JeuPartie {
   }
 
   Future<void> vu(String code, String compteId) async {
+    final quand = maintenant();
+    _presences.removeWhere((_, le) => quand.difference(le) >= _ecartPresence);
+    if (_presences.containsKey((code, compteId))) return;
+    _presences[(code, compteId)] = quand;
     final salle = await magasin.salleParCode(code);
     if (salle == null || salle.statut != 'enCours') return;
     final joueurs = await magasin.joueursDe(salle.id);
@@ -455,12 +477,20 @@ class JeuPartie {
     );
     final ouverte = salle.questionOuverteLe ?? maintenant().toUtc();
     final duree = tempsImparti(question.patternId);
+    final fin = ouverte.add(duree);
+    final reste = fin.difference(maintenant().toUtc()).inMilliseconds;
     return {
       'type': 'question',
       'index': index,
       'question': questionPublique(question),
       'tempsMs': duree.inMilliseconds,
-      'finLe': ouverte.add(duree).toIso8601String(),
+      'finLe': fin.toIso8601String(),
+      // L'horloge d'un téléphone peut être fausse : il compte à partir d'ici.
+      'resteMs': reste < 0 ? 0 : reste,
+      'repondu': [
+        for (final reponse in await magasin.reponsesDe(salle.id, index))
+          reponse.compteId,
+      ],
       'jeu': await etatJeu(salle),
     };
   }

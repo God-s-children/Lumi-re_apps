@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../../partie/question_partie.dart';
 import '../partie/discussion.dart';
+import '../partie/temps_restant.dart';
 import '../question/carte_retour.dart';
 import '../question/vue_question.dart';
 import '../widgets/largeur_lisible.dart';
@@ -32,6 +33,7 @@ class EcranPartie extends StatelessWidget {
     this.onValider,
     this.suite,
     this.discussion,
+    this.temps,
     super.key,
   });
 
@@ -57,6 +59,9 @@ class EcranPartie extends StatelessWidget {
   /// En bas de l'écran (LUM-153).
   final Widget? discussion;
 
+  /// Toujours visible au-dessus de la question, puis de l'attente (LUM-169).
+  final TempsRestant? temps;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -72,12 +77,25 @@ class EcranPartie extends StatelessWidget {
         PhasePartie.annulee => _message(context, l10n.jouerAnnulee),
         PhasePartie.seul => _message(context, l10n.partieSeul),
         PhasePartie.bilan => _bilan(context),
-        PhasePartie.envoyee => _attente(context),
+        PhasePartie.envoyee => _avecTemps(_attente(context)),
         PhasePartie.cloture => _cloture(context),
-        PhasePartie.question => _question(),
+        PhasePartie.question => _avecTemps(_question()),
       }, cachee ? null : discussion),
     );
   }
+
+  Widget _avecTemps(Widget contenu) => temps == null
+      ? contenu
+      : Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+              child: temps,
+            ),
+            Expanded(child: contenu),
+          ],
+        );
 
   Widget _question() {
     final actuelle = question;

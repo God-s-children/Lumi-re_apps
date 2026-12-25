@@ -36,6 +36,11 @@ Future<void> main(List<String> arguments) async {
       exit(1);
     }),
   );
+  if (config.dossierSuppressions.isEmpty) {
+    stderr.writeln(
+      'DOSSIER_SUPPRESSIONS absent : les comptes supprimés ne sont pas notés.',
+    );
+  }
   final dossier = Directory('migrations');
   await migrer(connexion, dossier);
   final corpus = await CorpusPartie.ouvrir();

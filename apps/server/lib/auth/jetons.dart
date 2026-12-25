@@ -65,12 +65,27 @@ Uint8List hacherJeton(String jeton) =>
 
 String uuidV4() {
   final octets = List<int>.generate(16, (_) => Random.secure().nextInt(256));
-  octets[6] = (octets[6] & 0x0f) | 0x40;
+  return _uuid(octets, version: 0x40);
+}
+
+String _uuid(List<int> source, {required int version}) {
+  final octets = source.sublist(0, 16);
+  octets[6] = (octets[6] & 0x0f) | version;
   octets[8] = (octets[8] & 0x3f) | 0x80;
   final hex = octets.map((o) => o.toRadixString(16).padLeft(2, '0')).join();
   return '${hex.substring(0, 8)}-${hex.substring(8, 12)}-'
       '${hex.substring(12, 16)}-${hex.substring(16, 20)}-${hex.substring(20)}';
 }
+
+/// L'identifiant d'un nouveau compte (LUM-167). Calculé, il est le même si le
+/// compte doit être recréé après une panne : ses appareils le reconnaissent.
+/// Le secret empêche de le retrouver depuis un identifiant Google connu,
+/// puisque les autres joueurs le voient.
+String identifiantCompte(String googleSub, String secret) => _uuid(
+  Hmac(sha256, utf8.encode(secret)).convert(utf8.encode(googleSub)).bytes,
+  // Version 8 : un UUID dont le contenu nous appartient.
+  version: 0x80,
+);
 
 String _signer(String contenu, String secret) {
   final mac = Hmac(sha256, utf8.encode(secret));
