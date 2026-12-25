@@ -1,0 +1,280 @@
+# Événements de l'Exode (LUM-039).
+# Rédigés en autonomie à la demande d'Elie224 (2026-12-25) : libellés à relire,
+# puis seconde relecture. Libellés au présent, sans interprétation.
+# L'ordre est celui du récit.
+
+# --- L’oppression et la jeunesse de Moïse (1 et 2) ---
+- id: EVT:exode-servitude
+  libelle: Les Égyptiens réduisent Israël en servitude
+  sequence: exode-naissance-de-moise
+  rang: 1
+  verset_cle: Exod.1.13
+  versets: [Exod.1.8, Exod.1.9, Exod.1.10, Exod.1.11, Exod.1.12, Exod.1.13, Exod.1.14]
+- id: EVT:exode-sages-femmes
+  libelle: Les sages-femmes laissent vivre les garçons
+  sequence: exode-naissance-de-moise
+  rang: 2
+  verset_cle: Exod.1.17
+  versets: [Exod.1.15, Exod.1.16, Exod.1.17, Exod.1.18, Exod.1.19, Exod.1.20, Exod.1.21]
+- id: EVT:exode-moise-dans-les-roseaux
+  libelle: La mère de Moïse le dépose parmi les roseaux
+  sequence: exode-naissance-de-moise
+  rang: 3
+  verset_cle: Exod.2.3
+  versets: [Exod.2.1, Exod.2.2, Exod.2.3, Exod.2.4]
+- id: EVT:exode-fille-de-pharaon
+  libelle: La fille de Pharaon recueille Moïse
+  sequence: exode-naissance-de-moise
+  rang: 4
+  verset_cle: Exod.2.6
+  versets: [Exod.2.5, Exod.2.6, Exod.2.7, Exod.2.8, Exod.2.9, Exod.2.10]
+- id: EVT:exode-egyptien-tue
+  libelle: Moïse tue un Égyptien
+  sequence: exode-naissance-de-moise
+  rang: 5
+  verset_cle: Exod.2.12
+  versets: [Exod.2.11, Exod.2.12, Exod.2.13, Exod.2.14]
+- id: EVT:exode-fuite-a-madian
+  libelle: Moïse s’enfuit dans le pays de Madian
+  sequence: exode-naissance-de-moise
+  rang: 6
+  verset_cle: Exod.2.15
+  versets: [Exod.2.15, Exod.2.16, Exod.2.17, Exod.2.18, Exod.2.19, Exod.2.20, Exod.2.21, Exod.2.22]
+
+# --- L’appel de Moïse (3 à 6) ---
+- id: EVT:exode-buisson
+  libelle: Dieu appelle Moïse du milieu du buisson en feu
+  sequence: exode-appel-de-moise
+  rang: 1
+  verset_cle: Exod.3.4
+  versets: [Exod.3.1, Exod.3.2, Exod.3.3, Exod.3.4, Exod.3.5, Exod.3.6, Exod.3.7, Exod.3.8, Exod.3.9, Exod.3.10, Exod.3.11, Exod.3.12]
+- id: EVT:exode-nom-de-dieu
+  libelle: Dieu fait connaître son nom à Moïse
+  sequence: exode-appel-de-moise
+  rang: 2
+  verset_cle: Exod.3.14
+  versets: [Exod.3.13, Exod.3.14, Exod.3.15, Exod.3.16, Exod.3.17, Exod.3.18, Exod.3.19, Exod.3.20, Exod.3.21, Exod.3.22]
+- id: EVT:exode-verge-serpent
+  libelle: La verge de Moïse devient un serpent
+  sequence: exode-appel-de-moise
+  rang: 3
+  verset_cle: Exod.4.3
+  versets: [Exod.4.1, Exod.4.2, Exod.4.3, Exod.4.4, Exod.4.5, Exod.4.6, Exod.4.7, Exod.4.8, Exod.4.9]
+- id: EVT:exode-moise-et-aaron
+  libelle: Aaron rencontre Moïse à la montagne de Dieu
+  sequence: exode-appel-de-moise
+  rang: 4
+  verset_cle: Exod.4.27
+  versets: [Exod.4.27, Exod.4.28, Exod.4.29, Exod.4.30, Exod.4.31]
+- id: EVT:exode-refus-de-pharaon
+  libelle: Pharaon refuse de laisser aller Israël
+  sequence: exode-appel-de-moise
+  rang: 5
+  verset_cle: Exod.5.2
+  versets: [Exod.5.1, Exod.5.2, Exod.5.3, Exod.5.4, Exod.5.5]
+- id: EVT:exode-briques-sans-paille
+  libelle: Pharaon ne donne plus de paille pour les briques
+  sequence: exode-appel-de-moise
+  rang: 6
+  verset_cle: Exod.5.7
+  versets: [Exod.5.6, Exod.5.7, Exod.5.8, Exod.5.9, Exod.5.10, Exod.5.11, Exod.5.12, Exod.5.13, Exod.5.14, Exod.5.15, Exod.5.16, Exod.5.17, Exod.5.18, Exod.5.19]
+
+# --- Les dix plaies et la sortie d’Égypte (7 à 13) ---
+- id: EVT:exode-verge-aaron
+  libelle: La verge d’Aaron engloutit celles des magiciens
+  sequence: exode-plaies
+  rang: 1
+  verset_cle: Exod.7.12
+  versets: [Exod.7.8, Exod.7.9, Exod.7.10, Exod.7.11, Exod.7.12, Exod.7.13]
+- id: EVT:exode-plaie-sang
+  libelle: L’eau du fleuve est changée en sang
+  sequence: exode-plaies
+  rang: 2
+  verset_cle: Exod.7.20
+  versets: [Exod.7.14, Exod.7.15, Exod.7.16, Exod.7.17, Exod.7.18, Exod.7.19, Exod.7.20, Exod.7.21, Exod.7.22, Exod.7.23, Exod.7.24, Exod.7.25]
+- id: EVT:exode-plaie-grenouilles
+  libelle: Les grenouilles couvrent l’Égypte
+  sequence: exode-plaies
+  rang: 3
+  verset_cle: Exod.8.2
+  versets: [Exod.7.26, Exod.7.27, Exod.7.28, Exod.7.29, Exod.8.1, Exod.8.2, Exod.8.3, Exod.8.4, Exod.8.5, Exod.8.6, Exod.8.7, Exod.8.8, Exod.8.9, Exod.8.10, Exod.8.11]
+- id: EVT:exode-plaie-poux
+  libelle: La poussière est changée en poux
+  sequence: exode-plaies
+  rang: 4
+  verset_cle: Exod.8.13
+  versets: [Exod.8.12, Exod.8.13, Exod.8.14, Exod.8.15]
+- id: EVT:exode-plaie-mouches
+  libelle: Les mouches venimeuses envahissent l’Égypte
+  sequence: exode-plaies
+  rang: 5
+  verset_cle: Exod.8.20
+  versets: [Exod.8.16, Exod.8.17, Exod.8.18, Exod.8.19, Exod.8.20, Exod.8.21, Exod.8.22, Exod.8.23, Exod.8.24, Exod.8.25, Exod.8.26, Exod.8.27, Exod.8.28]
+- id: EVT:exode-plaie-troupeaux
+  libelle: Les troupeaux des Égyptiens périssent
+  sequence: exode-plaies
+  rang: 6
+  verset_cle: Exod.9.6
+  versets: [Exod.9.1, Exod.9.2, Exod.9.3, Exod.9.4, Exod.9.5, Exod.9.6, Exod.9.7]
+- id: EVT:exode-plaie-ulceres
+  libelle: Des ulcères frappent hommes et animaux
+  sequence: exode-plaies
+  rang: 7
+  verset_cle: Exod.9.10
+  versets: [Exod.9.8, Exod.9.9, Exod.9.10, Exod.9.11, Exod.9.12]
+- id: EVT:exode-plaie-grele
+  libelle: La grêle frappe l’Égypte
+  sequence: exode-plaies
+  rang: 8
+  verset_cle: Exod.9.23
+  versets: [Exod.9.13, Exod.9.14, Exod.9.15, Exod.9.16, Exod.9.17, Exod.9.18, Exod.9.19, Exod.9.20, Exod.9.21, Exod.9.22, Exod.9.23, Exod.9.24, Exod.9.25, Exod.9.26, Exod.9.27, Exod.9.28, Exod.9.29, Exod.9.30, Exod.9.31, Exod.9.32, Exod.9.33, Exod.9.34, Exod.9.35]
+- id: EVT:exode-plaie-sauterelles
+  libelle: Les sauterelles couvrent l’Égypte
+  sequence: exode-plaies
+  rang: 9
+  verset_cle: Exod.10.14
+  versets: [Exod.10.1, Exod.10.2, Exod.10.3, Exod.10.4, Exod.10.5, Exod.10.6, Exod.10.7, Exod.10.8, Exod.10.9, Exod.10.10, Exod.10.11, Exod.10.12, Exod.10.13, Exod.10.14, Exod.10.15, Exod.10.16, Exod.10.17, Exod.10.18, Exod.10.19, Exod.10.20]
+- id: EVT:exode-plaie-tenebres
+  libelle: Les ténèbres durent trois jours en Égypte
+  sequence: exode-plaies
+  rang: 10
+  verset_cle: Exod.10.22
+  versets: [Exod.10.21, Exod.10.22, Exod.10.23, Exod.10.24, Exod.10.25, Exod.10.26, Exod.10.27, Exod.10.28, Exod.10.29]
+- id: EVT:exode-mort-des-premiers-nes
+  libelle: Les premiers-nés d’Égypte meurent
+  sequence: exode-plaies
+  rang: 11
+  verset_cle: Exod.12.29
+  versets: [Exod.12.29, Exod.12.30, Exod.12.31, Exod.12.32, Exod.12.33, Exod.12.34, Exod.12.35, Exod.12.36]
+- id: EVT:exode-depart
+  libelle: Israël part de Ramsès pour Succoth
+  sequence: exode-plaies
+  rang: 12
+  verset_cle: Exod.12.37
+  versets: [Exod.12.37, Exod.12.38, Exod.12.39, Exod.12.40, Exod.12.41, Exod.12.42]
+
+# --- De la mer au Sinaï (14 à 18) ---
+- id: EVT:exode-passage-de-la-mer
+  libelle: Israël traverse la mer à sec
+  sequence: exode-au-desert
+  rang: 1
+  verset_cle: Exod.14.22
+  versets: [Exod.14.15, Exod.14.16, Exod.14.17, Exod.14.18, Exod.14.19, Exod.14.20, Exod.14.21, Exod.14.22, Exod.14.23, Exod.14.24, Exod.14.25, Exod.14.26, Exod.14.27, Exod.14.28, Exod.14.29, Exod.14.30, Exod.14.31]
+- id: EVT:exode-cantique
+  libelle: Moïse et Israël chantent un cantique à l’Éternel
+  sequence: exode-au-desert
+  rang: 2
+  verset_cle: Exod.15.1
+  versets: [Exod.15.1, Exod.15.2, Exod.15.3, Exod.15.4, Exod.15.5, Exod.15.6, Exod.15.7, Exod.15.8, Exod.15.9, Exod.15.10, Exod.15.11, Exod.15.12, Exod.15.13, Exod.15.14, Exod.15.15, Exod.15.16, Exod.15.17, Exod.15.18, Exod.15.19, Exod.15.20, Exod.15.21]
+- id: EVT:exode-mara
+  libelle: L’eau amère de Mara devient douce
+  sequence: exode-au-desert
+  rang: 3
+  verset_cle: Exod.15.25
+  versets: [Exod.15.22, Exod.15.23, Exod.15.24, Exod.15.25, Exod.15.26]
+- id: EVT:exode-manne
+  libelle: Dieu donne la manne à Israël
+  sequence: exode-au-desert
+  rang: 4
+  verset_cle: Exod.16.15
+  versets: [Exod.16.1, Exod.16.2, Exod.16.3, Exod.16.4, Exod.16.5, Exod.16.6, Exod.16.7, Exod.16.8, Exod.16.9, Exod.16.10, Exod.16.11, Exod.16.12, Exod.16.13, Exod.16.14, Exod.16.15, Exod.16.16, Exod.16.17, Exod.16.18, Exod.16.19, Exod.16.20, Exod.16.21, Exod.16.22, Exod.16.23, Exod.16.24, Exod.16.25, Exod.16.26, Exod.16.27, Exod.16.28, Exod.16.29, Exod.16.30, Exod.16.31, Exod.16.32, Exod.16.33, Exod.16.34, Exod.16.35, Exod.16.36]
+- id: EVT:exode-eau-du-rocher
+  libelle: Moïse frappe le rocher et l’eau en sort
+  sequence: exode-au-desert
+  rang: 5
+  verset_cle: Exod.17.6
+  versets: [Exod.17.1, Exod.17.2, Exod.17.3, Exod.17.4, Exod.17.5, Exod.17.6, Exod.17.7]
+- id: EVT:exode-amalek
+  libelle: Josué remporte le combat contre Amalek
+  sequence: exode-au-desert
+  rang: 6
+  verset_cle: Exod.17.13
+  versets: [Exod.17.8, Exod.17.9, Exod.17.10, Exod.17.11, Exod.17.12, Exod.17.13, Exod.17.14, Exod.17.15, Exod.17.16]
+- id: EVT:exode-jethro
+  libelle: Jéthro conseille à Moïse d’établir des chefs
+  sequence: exode-au-desert
+  rang: 7
+  verset_cle: Exod.18.21
+  versets: [Exod.18.13, Exod.18.14, Exod.18.15, Exod.18.16, Exod.18.17, Exod.18.18, Exod.18.19, Exod.18.20, Exod.18.21, Exod.18.22, Exod.18.23, Exod.18.24, Exod.18.25, Exod.18.26, Exod.18.27]
+
+# --- L’alliance au Sinaï (19 à 24) ---
+- id: EVT:exode-arrivee-au-sinai
+  libelle: Israël campe au désert de Sinaï
+  sequence: exode-alliance
+  rang: 1
+  verset_cle: Exod.19.2
+  versets: [Exod.19.1, Exod.19.2, Exod.19.3, Exod.19.4, Exod.19.5, Exod.19.6, Exod.19.7, Exod.19.8, Exod.19.9, Exod.19.10, Exod.19.11, Exod.19.12, Exod.19.13, Exod.19.14, Exod.19.15]
+- id: EVT:exode-dieu-descend
+  libelle: Dieu descend sur la montagne de Sinaï
+  sequence: exode-alliance
+  rang: 2
+  verset_cle: Exod.19.20
+  versets: [Exod.19.16, Exod.19.17, Exod.19.18, Exod.19.19, Exod.19.20, Exod.19.21, Exod.19.22, Exod.19.23, Exod.19.24, Exod.19.25]
+- id: EVT:exode-dix-commandements
+  libelle: Dieu donne les dix commandements
+  sequence: exode-alliance
+  rang: 3
+  verset_cle: Exod.20.1
+  versets: [Exod.20.1, Exod.20.2, Exod.20.3, Exod.20.4, Exod.20.5, Exod.20.6, Exod.20.7, Exod.20.8, Exod.20.9, Exod.20.10, Exod.20.11, Exod.20.12, Exod.20.13, Exod.20.14, Exod.20.15, Exod.20.16, Exod.20.17]
+- id: EVT:exode-sang-de-lalliance
+  libelle: Moïse répand le sang de l’alliance sur le peuple
+  sequence: exode-alliance
+  rang: 4
+  verset_cle: Exod.24.8
+  versets: [Exod.24.3, Exod.24.4, Exod.24.5, Exod.24.6, Exod.24.7, Exod.24.8]
+- id: EVT:exode-quarante-jours
+  libelle: Moïse reste quarante jours sur la montagne
+  sequence: exode-alliance
+  rang: 5
+  verset_cle: Exod.24.18
+  versets: [Exod.24.12, Exod.24.13, Exod.24.14, Exod.24.15, Exod.24.16, Exod.24.17, Exod.24.18]
+
+# --- Le veau d’or et le tabernacle (31 à 40) ---
+- id: EVT:exode-premieres-tables
+  libelle: Dieu donne à Moïse les deux tables de pierre
+  sequence: exode-veau-dor
+  rang: 1
+  verset_cle: Exod.31.18
+  versets: [Exod.31.18]
+- id: EVT:exode-veau-dor-fabrique
+  libelle: Aaron fabrique un veau d’or
+  sequence: exode-veau-dor
+  rang: 2
+  verset_cle: Exod.32.4
+  versets: [Exod.32.1, Exod.32.2, Exod.32.3, Exod.32.4, Exod.32.5, Exod.32.6]
+- id: EVT:exode-tables-brisees
+  libelle: Moïse brise les tables au pied de la montagne
+  sequence: exode-veau-dor
+  rang: 3
+  verset_cle: Exod.32.19
+  versets: [Exod.32.15, Exod.32.16, Exod.32.17, Exod.32.18, Exod.32.19, Exod.32.20]
+- id: EVT:exode-gloire
+  libelle: Dieu fait passer sa gloire devant Moïse
+  sequence: exode-veau-dor
+  rang: 4
+  verset_cle: Exod.34.6
+  versets: [Exod.33.18, Exod.33.19, Exod.33.20, Exod.33.21, Exod.33.22, Exod.33.23, Exod.34.1, Exod.34.2, Exod.34.3, Exod.34.4, Exod.34.5, Exod.34.6, Exod.34.7, Exod.34.8]
+- id: EVT:exode-nouvelles-tables
+  libelle: Les paroles de l’alliance sont écrites à nouveau
+  sequence: exode-veau-dor
+  rang: 5
+  verset_cle: Exod.34.28
+  versets: [Exod.34.27, Exod.34.28]
+- id: EVT:exode-visage-rayonnant
+  libelle: Le visage de Moïse rayonne
+  sequence: exode-veau-dor
+  rang: 6
+  verset_cle: Exod.34.29
+  versets: [Exod.34.29, Exod.34.30, Exod.34.31, Exod.34.32, Exod.34.33, Exod.34.34, Exod.34.35]
+- id: EVT:exode-tabernacle-dresse
+  libelle: Moïse dresse le tabernacle
+  sequence: exode-veau-dor
+  rang: 7
+  verset_cle: Exod.40.18
+  versets: [Exod.40.16, Exod.40.17, Exod.40.18, Exod.40.19, Exod.40.20, Exod.40.21, Exod.40.22, Exod.40.23, Exod.40.24, Exod.40.25, Exod.40.26, Exod.40.27, Exod.40.28, Exod.40.29, Exod.40.30, Exod.40.31, Exod.40.32, Exod.40.33]
+- id: EVT:exode-nuee
+  libelle: La nuée couvre la tente d’assignation
+  sequence: exode-veau-dor
+  rang: 8
+  verset_cle: Exod.40.34
+  versets: [Exod.40.34, Exod.40.35, Exod.40.36, Exod.40.37, Exod.40.38]
