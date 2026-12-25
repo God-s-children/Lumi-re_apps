@@ -1,6 +1,6 @@
 # Marc : relecture des péricopes et des versets sensibles (LUM-036)
 
-Première relecture faite le 12 décembre 2026 par Djo145. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les péricopes 1 à 42 sont relues, et trois titres sont changés pour couvrir tout leur passage (17, 23 et 29). Il reste les péricopes 43 à 90 et la partie 2.
+Première relecture faite le 12 décembre 2026 par Djo145. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les 90 péricopes sont relues. Six titres sont changés : cinq pour couvrir tout leur passage (17, 23, 29, 43 et 58), un parce qu’il répétait le verset 9:40 (47). Il reste la partie 2.
 
 ## 1. Péricopes
 
@@ -52,54 +52,54 @@ Fichier : `data/annotations/Mark/pericopes.yaml`. 90 épisodes qui se suivent sa
 | 40 | 8:27 – 30 | Pierre déclare que Jésus est le Christ | Jésus s’en alla, avec ses disciples, dans les villages de Césarée de … | ☑ |
 | 41 | 8:31 – 33 | Première annonce de la mort et de la résurrection de Jésus | Alors il commença à leur apprendre qu’il fallait que le Fils de l’hom… | ☑ |
 | 42 | 8:34 – 9:1 | Renoncer à soi-même pour suivre Jésus | Puis, ayant appelé la foule avec ses disciples, il leur dit: Si quelq… | ☑ |
-| 43 | 9:2 – 13 | La transfiguration | Six jours après, Jésus prit avec lui Pierre, Jacques et Jean, et il l… | ☐ |
-| 44 | 9:14 – 29 | Guérison d’un enfant possédé d’un esprit muet | Lorsqu’ils furent arrivés près des disciples, ils virent autour d’eux… | ☐ |
-| 45 | 9:30 – 32 | Deuxième annonce de la mort et de la résurrection de Jésus | Ils partirent de là, et traversèrent la Galilée. Jésus ne voulait pas… | ☐ |
-| 46 | 9:33 – 37 | Qui est le plus grand ? | Ils arrivèrent à Capernaüm. Lorsqu’il fut dans la maison, Jésus leur … | ☐ |
-| 47 | 9:38 – 41 | Celui qui n’est pas contre nous est pour nous | Jean lui dit: Maître, nous avons vu un homme qui chasse des démons en… | ☐ |
-| 48 | 9:42 – 51 | Les occasions de chute et le sel | Mais, si quelqu’un scandalisait un de ces petits qui croient, il vaud… | ☐ |
-| 49 | 10:1 – 12 | Question sur le divorce | Jésus, étant parti de là, se rendit dans le territoire de la Judée au… | ☐ |
-| 50 | 10:13 – 16 | Jésus bénit les petits enfants | On lui amena des petits enfants, afin qu’il les touchât. Mais les dis… | ☐ |
-| 51 | 10:17 – 31 | L’homme riche et le danger des richesses | Comme Jésus se mettait en chemin, un homme accourut, et se jetant à g… | ☐ |
-| 52 | 10:32 – 34 | Troisième annonce de la mort et de la résurrection de Jésus | Ils étaient en chemin pour monter à Jérusalem, et Jésus allait devant… | ☐ |
-| 53 | 10:35 – 45 | La demande de Jacques et de Jean | Les fils de Zébédée, Jacques et Jean, s’approchèrent de Jésus, et lui… | ☐ |
-| 54 | 10:46 – 53 | Guérison de l’aveugle Bartimée | Ils arrivèrent à Jéricho. Et, lorsque Jésus en sortit, avec ses disci… | ☐ |
-| 55 | 11:1 – 11 | Entrée de Jésus à Jérusalem | Lorsqu’ils approchèrent de Jérusalem, et qu’ils furent près de Bethph… | ☐ |
-| 56 | 11:12 – 14 | Le figuier sans fruit | Le lendemain, après qu’ils furent sortis de Béthanie, Jésus eut faim. | ☐ |
-| 57 | 11:15 – 19 | Les vendeurs chassés du temple | Ils arrivèrent à Jérusalem, et Jésus entra dans le temple. Il se mit … | ☐ |
-| 58 | 11:20 – 26 | Le figuier desséché et la foi | Le matin, en passant, les disciples virent le figuier séché jusqu’aux… | ☐ |
-| 59 | 11:27 – 33 | Question sur l’autorité de Jésus | Ils se rendirent de nouveau à Jérusalem, et, pendant que Jésus se pro… | ☐ |
-| 60 | 12:1 – 12 | Parabole des vignerons | Jésus se mit ensuite à leur parler en paraboles. Un homme planta une … | ☐ |
-| 61 | 12:13 – 17 | Le tribut à César | Ils envoyèrent auprès de Jésus quelques-uns des pharisiens et des hér… | ☐ |
-| 62 | 12:18 – 27 | Question des sadducéens sur la résurrection | Les sadducéens, qui disent qu’il n’y a point de résurrection, vinrent… | ☐ |
-| 63 | 12:28 – 34 | Le premier de tous les commandements | Un des scribes, qui les avait entendus discuter, sachant que Jésus av… | ☐ |
-| 64 | 12:35 – 37 | Le Christ, fils et Seigneur de David | Jésus, continuant à enseigner dans le temple, dit: Comment les scribe… | ☐ |
-| 65 | 12:38 – 40 | Mise en garde contre les scribes | Il leur disait dans son enseignement: Gardez-vous des scribes, qui ai… | ☐ |
-| 66 | 12:41 – 44 | L’offrande de la pauvre veuve | Jésus, s’étant assis vis-à-vis du tronc, regardait comment la foule y… | ☐ |
-| 67 | 13:1 – 2 | Annonce de la destruction du temple | Lorsque Jésus sortit du temple, un de ses disciples lui dit: Maître, … | ☐ |
-| 68 | 13:3 – 13 | Les signes et les persécutions à venir | Il s’assit sur la montagne des oliviers, en face du temple. Et Pierre… | ☐ |
-| 69 | 13:14 – 23 | La grande détresse | Lorsque vous verrez l’abomination de la désolation établie là où elle… | ☐ |
-| 70 | 13:24 – 27 | La venue du Fils de l’homme | Mais dans ces jours, après cette détresse, le soleil s’obscurcira, la… | ☐ |
-| 71 | 13:28 – 37 | La leçon du figuier et l’appel à veiller | Instruisez-vous par une comparaison tirée du figuier. Dès que ses bra… | ☐ |
-| 72 | 14:1 – 2 | Complot contre Jésus | La fête de Pâque et des pains sans levain devait avoir lieu deux jour… | ☐ |
-| 73 | 14:3 – 9 | Le parfum répandu à Béthanie | Comme Jésus était à Béthanie, dans la maison de Simon le lépreux, une… | ☐ |
-| 74 | 14:10 – 11 | Judas s’engage à livrer Jésus | Judas Iscariot, l’un des douze, alla vers les principaux sacrificateu… | ☐ |
-| 75 | 14:12 – 16 | Préparation de la Pâque | Le premier jour des pains sans levain, où l’on immolait la Pâque, les… | ☐ |
-| 76 | 14:17 – 21 | Jésus annonce qu’un des douze le livrera | Le soir étant venu, il arriva avec les douze. | ☐ |
-| 77 | 14:22 – 26 | Le pain et la coupe | Pendant qu’ils mangeaient, Jésus prit du pain; et, après avoir rendu … | ☐ |
-| 78 | 14:27 – 31 | Jésus annonce le reniement de Pierre | Jésus leur dit: Vous serez tous scandalisés; car il est écrit: Je fra… | ☐ |
-| 79 | 14:32 – 42 | La prière à Gethsémané | Ils allèrent ensuite dans un lieu appelé Gethsémané, et Jésus dit à s… | ☐ |
-| 80 | 14:43 – 52 | Arrestation de Jésus | Et aussitôt, comme il parlait encore, arriva Judas l’un des douze, et… | ☐ |
-| 81 | 14:53 – 65 | Jésus devant le sanhédrin | Ils emmenèrent Jésus chez le souverain sacrificateur, où s’assemblère… | ☐ |
-| 82 | 14:66 – 72 | Reniement de Pierre | Pendant que Pierre était en bas dans la cour, il vint une des servant… | ☐ |
-| 83 | 15:1 – 15 | Jésus devant Pilate | Dès le matin, les principaux sacrificateurs tinrent conseil avec les … | ☐ |
-| 84 | 15:16 – 20 | Les soldats se moquent de Jésus | Les soldats conduisirent Jésus dans l’intérieur de la cour, c’est-à-d… | ☐ |
-| 85 | 15:21 – 32 | La crucifixion | Ils forcèrent à porter la croix de Jésus un passant qui revenait des … | ☐ |
-| 86 | 15:33 – 41 | La mort de Jésus | La sixième heure étant venue, il y eut des ténèbres sur toute la terr… | ☐ |
-| 87 | 15:42 – 47 | Mise au tombeau | Le soir étant venu, comme c’était la préparation, c’est-à-dire, la ve… | ☐ |
-| 88 | 16:1 – 8 | Le tombeau vide | Lorsque le sabbat fut passé, Marie de Magdala, Marie, mère de Jacques… | ☐ |
-| 89 | 16:9 – 14 | Apparitions de Jésus ressuscité | Jésus, étant ressuscité le matin du premier jour de la semaine, appar… | ☐ |
-| 90 | 16:15 – 20 | Envoi des disciples et enlèvement de Jésus au ciel | Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvel… | ☐ |
+| 43 | 9:2 – 13 | La transfiguration et la question sur Élie | Six jours après, Jésus prit avec lui Pierre, Jacques et Jean, et il l… | ☑ |
+| 44 | 9:14 – 29 | Guérison d’un enfant possédé d’un esprit muet | Lorsqu’ils furent arrivés près des disciples, ils virent autour d’eux… | ☑ |
+| 45 | 9:30 – 32 | Deuxième annonce de la mort et de la résurrection de Jésus | Ils partirent de là, et traversèrent la Galilée. Jésus ne voulait pas… | ☑ |
+| 46 | 9:33 – 37 | Qui est le plus grand ? | Ils arrivèrent à Capernaüm. Lorsqu’il fut dans la maison, Jésus leur … | ☑ |
+| 47 | 9:38 – 41 | L’homme qui ne suivait pas les disciples | Jean lui dit: Maître, nous avons vu un homme qui chasse des démons en… | ☑ |
+| 48 | 9:42 – 51 | Les occasions de chute et le sel | Mais, si quelqu’un scandalisait un de ces petits qui croient, il vaud… | ☑ |
+| 49 | 10:1 – 12 | Question sur le divorce | Jésus, étant parti de là, se rendit dans le territoire de la Judée au… | ☑ |
+| 50 | 10:13 – 16 | Jésus bénit les petits enfants | On lui amena des petits enfants, afin qu’il les touchât. Mais les dis… | ☑ |
+| 51 | 10:17 – 31 | L’homme riche et le danger des richesses | Comme Jésus se mettait en chemin, un homme accourut, et se jetant à g… | ☑ |
+| 52 | 10:32 – 34 | Troisième annonce de la mort et de la résurrection de Jésus | Ils étaient en chemin pour monter à Jérusalem, et Jésus allait devant… | ☑ |
+| 53 | 10:35 – 45 | La demande de Jacques et de Jean | Les fils de Zébédée, Jacques et Jean, s’approchèrent de Jésus, et lui… | ☑ |
+| 54 | 10:46 – 53 | Guérison de l’aveugle Bartimée | Ils arrivèrent à Jéricho. Et, lorsque Jésus en sortit, avec ses disci… | ☑ |
+| 55 | 11:1 – 11 | Entrée de Jésus à Jérusalem | Lorsqu’ils approchèrent de Jérusalem, et qu’ils furent près de Bethph… | ☑ |
+| 56 | 11:12 – 14 | Le figuier sans fruit | Le lendemain, après qu’ils furent sortis de Béthanie, Jésus eut faim. | ☑ |
+| 57 | 11:15 – 19 | Les vendeurs chassés du temple | Ils arrivèrent à Jérusalem, et Jésus entra dans le temple. Il se mit … | ☑ |
+| 58 | 11:20 – 26 | Le figuier desséché, la foi et le pardon | Le matin, en passant, les disciples virent le figuier séché jusqu’aux… | ☑ |
+| 59 | 11:27 – 33 | Question sur l’autorité de Jésus | Ils se rendirent de nouveau à Jérusalem, et, pendant que Jésus se pro… | ☑ |
+| 60 | 12:1 – 12 | Parabole des vignerons | Jésus se mit ensuite à leur parler en paraboles. Un homme planta une … | ☑ |
+| 61 | 12:13 – 17 | Le tribut à César | Ils envoyèrent auprès de Jésus quelques-uns des pharisiens et des hér… | ☑ |
+| 62 | 12:18 – 27 | Question des sadducéens sur la résurrection | Les sadducéens, qui disent qu’il n’y a point de résurrection, vinrent… | ☑ |
+| 63 | 12:28 – 34 | Le premier de tous les commandements | Un des scribes, qui les avait entendus discuter, sachant que Jésus av… | ☑ |
+| 64 | 12:35 – 37 | Le Christ, fils et Seigneur de David | Jésus, continuant à enseigner dans le temple, dit: Comment les scribe… | ☑ |
+| 65 | 12:38 – 40 | Mise en garde contre les scribes | Il leur disait dans son enseignement: Gardez-vous des scribes, qui ai… | ☑ |
+| 66 | 12:41 – 44 | L’offrande de la pauvre veuve | Jésus, s’étant assis vis-à-vis du tronc, regardait comment la foule y… | ☑ |
+| 67 | 13:1 – 2 | Annonce de la destruction du temple | Lorsque Jésus sortit du temple, un de ses disciples lui dit: Maître, … | ☑ |
+| 68 | 13:3 – 13 | Les signes et les persécutions à venir | Il s’assit sur la montagne des oliviers, en face du temple. Et Pierre… | ☑ |
+| 69 | 13:14 – 23 | La grande détresse | Lorsque vous verrez l’abomination de la désolation établie là où elle… | ☑ |
+| 70 | 13:24 – 27 | La venue du Fils de l’homme | Mais dans ces jours, après cette détresse, le soleil s’obscurcira, la… | ☑ |
+| 71 | 13:28 – 37 | La leçon du figuier et l’appel à veiller | Instruisez-vous par une comparaison tirée du figuier. Dès que ses bra… | ☑ |
+| 72 | 14:1 – 2 | Complot contre Jésus | La fête de Pâque et des pains sans levain devait avoir lieu deux jour… | ☑ |
+| 73 | 14:3 – 9 | Le parfum répandu à Béthanie | Comme Jésus était à Béthanie, dans la maison de Simon le lépreux, une… | ☑ |
+| 74 | 14:10 – 11 | Judas s’engage à livrer Jésus | Judas Iscariot, l’un des douze, alla vers les principaux sacrificateu… | ☑ |
+| 75 | 14:12 – 16 | Préparation de la Pâque | Le premier jour des pains sans levain, où l’on immolait la Pâque, les… | ☑ |
+| 76 | 14:17 – 21 | Jésus annonce qu’un des douze le livrera | Le soir étant venu, il arriva avec les douze. | ☑ |
+| 77 | 14:22 – 26 | Le pain et la coupe | Pendant qu’ils mangeaient, Jésus prit du pain; et, après avoir rendu … | ☑ |
+| 78 | 14:27 – 31 | Jésus annonce le reniement de Pierre | Jésus leur dit: Vous serez tous scandalisés; car il est écrit: Je fra… | ☑ |
+| 79 | 14:32 – 42 | La prière à Gethsémané | Ils allèrent ensuite dans un lieu appelé Gethsémané, et Jésus dit à s… | ☑ |
+| 80 | 14:43 – 52 | Arrestation de Jésus | Et aussitôt, comme il parlait encore, arriva Judas l’un des douze, et… | ☑ |
+| 81 | 14:53 – 65 | Jésus devant le sanhédrin | Ils emmenèrent Jésus chez le souverain sacrificateur, où s’assemblère… | ☑ |
+| 82 | 14:66 – 72 | Reniement de Pierre | Pendant que Pierre était en bas dans la cour, il vint une des servant… | ☑ |
+| 83 | 15:1 – 15 | Jésus devant Pilate | Dès le matin, les principaux sacrificateurs tinrent conseil avec les … | ☑ |
+| 84 | 15:16 – 20 | Les soldats se moquent de Jésus | Les soldats conduisirent Jésus dans l’intérieur de la cour, c’est-à-d… | ☑ |
+| 85 | 15:21 – 32 | La crucifixion | Ils forcèrent à porter la croix de Jésus un passant qui revenait des … | ☑ |
+| 86 | 15:33 – 41 | La mort de Jésus | La sixième heure étant venue, il y eut des ténèbres sur toute la terr… | ☑ |
+| 87 | 15:42 – 47 | Mise au tombeau | Le soir étant venu, comme c’était la préparation, c’est-à-dire, la ve… | ☑ |
+| 88 | 16:1 – 8 | Le tombeau vide | Lorsque le sabbat fut passé, Marie de Magdala, Marie, mère de Jacques… | ☑ |
+| 89 | 16:9 – 14 | Apparitions de Jésus ressuscité | Jésus, étant ressuscité le matin du premier jour de la semaine, appar… | ☑ |
+| 90 | 16:15 – 20 | Envoi des disciples et enlèvement de Jésus au ciel | Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvel… | ☑ |
 
 ## 2. Versets sensibles
 
