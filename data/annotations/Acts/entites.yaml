@@ -1,0 +1,1564 @@
+# Entités de Actes (LUM-039), préparées en autonomie à la demande d'Elie224
+# (2026-12-25) : première relecture à faire. Les identifiants déjà utilisés
+# pour Marc, Luc et la Genèse sont repris tels quels.
+
+- id: PERS:jesus
+  type: personne
+  nom_affiche: "Jésus"
+  formes: ["Jésus", "Christ", "Jésus-Christ", "Fils", "Saint", "Seigneur", "Sauveur", "Nazaréen"]
+  homonymes: []
+  description: "Jésus de Nazareth, le Christ."
+- id: PERS:dieu
+  type: personne
+  nom_affiche: "Dieu"
+  formes: ["Dieu", "Père", "Très-Haut", "Seigneur"]
+  homonymes: []
+  description: "Dieu le Père."
+- id: PERS:saint-esprit
+  type: personne
+  nom_affiche: "le Saint-Esprit"
+  formes: ["Saint-Esprit", "Esprit-Saint", "Esprit"]
+  homonymes: []
+  description: "L’Esprit de Dieu."
+- id: PERS:jean-baptiste
+  type: personne
+  nom_affiche: "Jean-Baptiste"
+  formes: ["Jean", "Jean-Baptiste"]
+  homonymes: [PERS:jean-apotre, PERS:jean-le-sacrificateur, PERS:jean-marc]
+  description: "Jean, qui baptisait dans le Jourdain."
+- id: PERS:jean-apotre
+  type: personne
+  nom_affiche: "Jean, fils de Zébédée"
+  formes: ["Jean"]
+  homonymes: [PERS:jean-baptiste, PERS:jean-le-sacrificateur, PERS:jean-marc]
+  description: "L’apôtre Jean, frère de Jacques."
+- id: PERS:simon-pierre
+  type: personne
+  nom_affiche: "Simon Pierre"
+  formes: ["Simon", "Pierre"]
+  homonymes: [PERS:simon-le-cananite, PERS:simon-le-corroyeur, PERS:simon-le-magicien]
+  description: "L’apôtre Simon, surnommé Pierre."
+- id: PERS:simon-le-cananite
+  type: personne
+  nom_affiche: "Simon le Cananite"
+  formes: ["Simon", "Cananite"]
+  homonymes: [PERS:simon-le-corroyeur, PERS:simon-le-magicien, PERS:simon-pierre]
+  description: "L’un des douze apôtres (Marc 3:18)."
+- id: PERS:jacques-fils-de-zebedee
+  type: personne
+  nom_affiche: "Jacques, fils de Zébédée"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-dalphee, PERS:jacques-frere-de-jesus, PERS:jacques-pere-de-jude]
+  description: "L’apôtre Jacques, frère de Jean."
+- id: PERS:jacques-fils-dalphee
+  type: personne
+  nom_affiche: "Jacques, fils d’Alphée"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-de-zebedee, PERS:jacques-frere-de-jesus, PERS:jacques-pere-de-jude]
+  description: "L’un des douze apôtres (Marc 3:18)."
+- id: PERS:jacques-frere-de-jesus
+  type: personne
+  nom_affiche: "Jacques, frère de Jésus"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-dalphee, PERS:jacques-fils-de-zebedee, PERS:jacques-pere-de-jude]
+  description: "Cité en Marc 6:3."
+- id: PERS:marie-mere-de-jesus
+  type: personne
+  nom_affiche: "Marie, mère de Jésus"
+  formes: ["Marie"]
+  homonymes: [PERS:marie-mere-de-marc]
+  description: "Citée en Marc 6:3."
+- id: PERS:philippe-apotre
+  type: personne
+  nom_affiche: "Philippe"
+  formes: ["Philippe"]
+  homonymes: [PERS:philippe-levangeliste]
+  description: "L’un des douze apôtres."
+- id: PERS:judas-iscariot
+  type: personne
+  nom_affiche: "Judas Iscariot"
+  formes: ["Judas", "Iscariot"]
+  homonymes: [PERS:judas-de-damas, PERS:judas-le-galileen]
+  description: "L’apôtre qui livra Jésus."
+- id: PERS:andre
+  type: personne
+  nom_affiche: "André"
+  formes: ["André"]
+  homonymes: []
+  description: "Apôtre, frère de Simon Pierre."
+- id: PERS:barthelemy
+  type: personne
+  nom_affiche: "Barthélemy"
+  formes: ["Barthélemy"]
+  homonymes: []
+  description: "L’un des douze apôtres."
+- id: PERS:matthieu
+  type: personne
+  nom_affiche: "Matthieu"
+  formes: ["Matthieu"]
+  homonymes: []
+  description: "L’un des douze apôtres."
+- id: PERS:thomas
+  type: personne
+  nom_affiche: "Thomas"
+  formes: ["Thomas"]
+  homonymes: []
+  description: "L’un des douze apôtres."
+- id: PERS:alphee
+  type: personne
+  nom_affiche: "Alphée"
+  formes: ["Alphée"]
+  homonymes: []
+  description: "Père de Lévi (Marc 2:14) et de Jacques (Marc 3:18)."
+- id: PERS:herode-antipas
+  type: personne
+  nom_affiche: "Hérode Antipas"
+  formes: ["Hérode"]
+  homonymes: [PERS:herode-agrippa, PERS:herode-le-grand]
+  description: "Tétrarque de Galilée."
+- id: PERS:pilate
+  type: personne
+  nom_affiche: "Pilate"
+  formes: ["Pilate", "Ponce"]
+  homonymes: []
+  description: "Gouverneur romain de Judée."
+- id: PERS:cesar
+  type: personne
+  nom_affiche: "César"
+  formes: ["César"]
+  homonymes: []
+  description: "L’empereur romain."
+- id: PERS:moise
+  type: personne
+  nom_affiche: "Moïse"
+  formes: ["Moïse"]
+  homonymes: []
+  description: "Le législateur d’Israël."
+- id: PERS:esaie
+  type: personne
+  nom_affiche: "Ésaïe"
+  formes: ["Ésaïe"]
+  homonymes: []
+  description: "Le prophète Ésaïe."
+- id: PERS:david
+  type: personne
+  nom_affiche: "David"
+  formes: ["David"]
+  homonymes: []
+  description: "Le roi David."
+- id: PERS:abraham
+  type: personne
+  nom_affiche: "Abraham"
+  formes: ["Abraham"]
+  homonymes: []
+  description: "Le patriarche."
+- id: PERS:isaac
+  type: personne
+  nom_affiche: "Isaac"
+  formes: ["Isaac"]
+  homonymes: []
+  description: "Le patriarche, fils d’Abraham."
+- id: PERS:jacob
+  type: personne
+  nom_affiche: "Jacob"
+  formes: ["Jacob"]
+  homonymes: []
+  description: "Le patriarche, fils d’Isaac."
+- id: LIEU:galilee
+  type: lieu
+  nom_affiche: "la Galilée"
+  formes: ["Galilée"]
+  homonymes: []
+  description: "Région du nord."
+- id: LIEU:jerusalem
+  type: lieu
+  nom_affiche: "Jérusalem"
+  formes: ["Jérusalem"]
+  homonymes: []
+  description: "Ville sainte, en Judée."
+- id: LIEU:judee
+  type: lieu
+  nom_affiche: "la Judée"
+  formes: ["Judée"]
+  homonymes: []
+  description: "Région du sud."
+- id: LIEU:nazareth
+  type: lieu
+  nom_affiche: "Nazareth"
+  formes: ["Nazareth"]
+  homonymes: []
+  description: "Ville de Galilée."
+- id: LIEU:tyr
+  type: lieu
+  nom_affiche: "Tyr"
+  formes: ["Tyr"]
+  homonymes: []
+  description: "Ville de Phénicie."
+- id: LIEU:sidon
+  type: lieu
+  nom_affiche: "Sidon"
+  formes: ["Sidon"]
+  homonymes: []
+  description: "Ville de Phénicie."
+- id: LIEU:cyrene
+  type: lieu
+  nom_affiche: "Cyrène"
+  formes: ["Cyrène"]
+  homonymes: []
+  description: "Ville d’Afrique du Nord."
+- id: PEUPLE:israel
+  type: peuple
+  nom_affiche: "Israël"
+  formes: ["Israël", "Israélites"]
+  homonymes: []
+  description: "Le peuple d’Israël."
+- id: PEUPLE:juifs
+  type: peuple
+  nom_affiche: "les Juifs"
+  formes: ["Juifs", "Juif", "Juive"]
+  homonymes: []
+  description: "Le peuple juif."
+- id: PEUPLE:galileens
+  type: peuple
+  nom_affiche: "les Galiléens"
+  formes: ["Galiléen", "Galiléens"]
+  homonymes: []
+  description: "Habitants de la Galilée."
+- id: AUTRE:satan
+  type: autre
+  nom_affiche: "Satan"
+  formes: ["Satan"]
+  homonymes: []
+  description: "L’adversaire, ange déchu."
+- id: AUTRE:paque
+  type: autre
+  nom_affiche: "la Pâque"
+  formes: ["Pâque"]
+  homonymes: []
+  description: "Fête de la Pâque."
+- id: PERS:benjamin
+  type: personne
+  nom_affiche: "Benjamin"
+  formes: ["Benjamin", "Ben-Oni"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: LIEU:canaan
+  type: lieu
+  nom_affiche: "Canaan"
+  formes: ["Canaan"]
+  homonymes: []
+  description: "Pays de Canaan."
+- id: LIEU:charan
+  type: lieu
+  nom_affiche: "Charan"
+  formes: ["Charan", "Charran"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:damas
+  type: lieu
+  nom_affiche: "Damas"
+  formes: ["Damas"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: LIEU:gaza
+  type: lieu
+  nom_affiche: "Gaza"
+  formes: ["Gaza"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:hamor
+  type: personne
+  nom_affiche: "Hamor"
+  formes: ["Hamor", "Hémor"]
+  homonymes: []
+  description: "Personne nommée dans la Genèse."
+- id: PEUPLE:hebreux
+  type: peuple
+  nom_affiche: "Hébreux"
+  formes: ["Hébreux", "Hébreu"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:joseph
+  type: personne
+  nom_affiche: "Joseph"
+  formes: ["Joseph", "Tsaphnath-Paenéach"]
+  homonymes: [PERS:barnabas, PERS:joseph-barsabbas]
+  description: "Fils de Jacob et de Rachel."
+- id: LIEU:mesopotamie
+  type: lieu
+  nom_affiche: "Mésopotamie"
+  formes: ["Mésopotamie"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PERS:pharaon
+  type: personne
+  nom_affiche: "Pharaon (Joseph)"
+  formes: ["Pharaon"]
+  homonymes: [PERS:pharaon-de-moise]
+  description: "Roi d’Égypte au temps de Joseph (Genèse 37 à 50)."
+- id: LIEU:sichem
+  type: lieu
+  nom_affiche: "Sichem"
+  formes: ["Sichem"]
+  homonymes: [PERS:sichem]
+  description: "Ville de Sichem."
+- id: PERS:sichem
+  type: personne
+  nom_affiche: "Sichem, fils de Hamor"
+  formes: ["Sichem"]
+  homonymes: [LIEU:sichem]
+  description: "Fils de Hamor (Genèse 33:19 et chapitre 34)."
+- id: LIEU:egypte
+  type: lieu
+  nom_affiche: "Égypte"
+  formes: ["Égypte", "Egypte"]
+  homonymes: []
+  description: "Lieu nommé dans la Genèse."
+- id: PEUPLE:egyptiens
+  type: peuple
+  nom_affiche: "Égyptiens"
+  formes: ["Égyptiens", "Égyptienne", "Égyptien"]
+  homonymes: []
+  description: "Peuple nommé dans la Genèse."
+- id: PERS:jacques-pere-de-jude
+  type: personne
+  nom_affiche: "Jacques, père de Jude"
+  formes: ["Jacques"]
+  homonymes: [PERS:jacques-fils-dalphee, PERS:jacques-fils-de-zebedee, PERS:jacques-frere-de-jesus]
+  description: "Père de l’apôtre Jude."
+- id: PERS:herode-le-grand
+  type: personne
+  nom_affiche: "Hérode le Grand"
+  formes: ["Hérode"]
+  homonymes: [PERS:herode-agrippa, PERS:herode-antipas]
+  description: "Roi de Judée à la naissance de Jésus."
+- id: PERS:anne-le-sacrificateur
+  type: personne
+  nom_affiche: "Anne, souverain sacrificateur"
+  formes: ["Anne"]
+  homonymes: []
+  description: "Souverain sacrificateur, avec Caïphe."
+- id: PERS:caiphe
+  type: personne
+  nom_affiche: "Caïphe"
+  formes: ["Caïphe"]
+  homonymes: []
+  description: "Souverain sacrificateur au temps de Jésus."
+- id: PERS:theophile
+  type: personne
+  nom_affiche: "Théophile"
+  formes: ["Théophile"]
+  homonymes: []
+  description: "Celui à qui Luc adresse son récit."
+- id: PERS:salomon
+  type: personne
+  nom_affiche: "Salomon"
+  formes: ["Salomon"]
+  homonymes: []
+  description: "Roi d’Israël, fils de David, connu pour sa sagesse."
+- id: PERS:aaron
+  type: personne
+  nom_affiche: "Aaron"
+  formes: ["Aaron"]
+  homonymes: []
+  description: "Frère de Moïse, premier souverain sacrificateur."
+- id: PERS:isai
+  type: personne
+  nom_affiche: "Isaï"
+  formes: ["Isaï"]
+  homonymes: []
+  description: "Père de David."
+- id: LIEU:syrie
+  type: lieu
+  nom_affiche: "la Syrie"
+  formes: ["Syrie"]
+  homonymes: []
+  description: "Pays voisin de la Galilée."
+- id: LIEU:samarie
+  type: lieu
+  nom_affiche: "la Samarie"
+  formes: ["Samarie"]
+  homonymes: []
+  description: "Région entre la Judée et la Galilée."
+- id: PEUPLE:samaritains
+  type: peuple
+  nom_affiche: "les Samaritains"
+  formes: ["Samaritains", "Samaritain"]
+  homonymes: []
+  description: "Habitants de la Samarie."
+- id: PEUPLE:levites
+  type: peuple
+  nom_affiche: "les Lévites"
+  formes: ["Lévite"]
+  homonymes: []
+  description: "Membres de la tribu de Lévi, au service du temple."
+- id: PERS:jude-fils-de-jacques
+  type: personne
+  nom_affiche: "Jude, fils de Jacques"
+  formes: ["Jude"]
+  homonymes: [PERS:jude-barsabas]
+  description: "Un des douze apôtres."
+- id: PEUPLE:grecs
+  type: peuple
+  nom_affiche: "les Grecs"
+  formes: ["Grecs"]
+  homonymes: []
+  description: "Peuple de langue grecque."
+- id: PEUPLE:romains
+  type: peuple
+  nom_affiche: "les Romains"
+  formes: ["Romains", "Romain"]
+  homonymes: []
+  description: "Peuple qui gouverne la Judée au temps de Jésus."
+- id: PERS:paul
+  type: personne
+  nom_affiche: "Paul (Saul de Tarse)"
+  formes: ["Paul", "Saul"]
+  homonymes: []
+  description: "Persécuteur des disciples, puis apôtre envoyé aux nations."
+- id: PERS:barnabas
+  type: personne
+  nom_affiche: "Barnabas"
+  formes: ["Barnabas", "Joseph"]
+  homonymes: [PERS:joseph, PERS:joseph-barsabbas]
+  description: "Lévite de Chypre, compagnon de Paul."
+- id: PERS:silas
+  type: personne
+  nom_affiche: "Silas"
+  formes: ["Silas"]
+  homonymes: []
+  description: "Prophète de Jérusalem, compagnon de Paul."
+- id: PERS:timothee
+  type: personne
+  nom_affiche: "Timothée"
+  formes: ["Timothée"]
+  homonymes: []
+  description: "Disciple de Lystre, compagnon de Paul."
+- id: PERS:etienne
+  type: personne
+  nom_affiche: "Étienne"
+  formes: ["Étienne"]
+  homonymes: []
+  description: "Un des sept, lapidé à Jérusalem."
+- id: PERS:philippe-levangeliste
+  type: personne
+  nom_affiche: "Philippe l’évangéliste"
+  formes: ["Philippe"]
+  homonymes: [PERS:philippe-apotre]
+  description: "Un des sept, il annonce Jésus en Samarie."
+- id: PERS:jean-marc
+  type: personne
+  nom_affiche: "Jean, surnommé Marc"
+  formes: ["Jean", "Marc"]
+  homonymes: [PERS:jean-apotre, PERS:jean-baptiste, PERS:jean-le-sacrificateur]
+  description: "Compagnon de Barnabas et de Paul."
+- id: PERS:jean-le-sacrificateur
+  type: personne
+  nom_affiche: "Jean, de la famille des sacrificateurs"
+  formes: ["Jean"]
+  homonymes: [PERS:jean-apotre, PERS:jean-baptiste, PERS:jean-marc]
+  description: "Présent au sanhédrin avec Anne et Caïphe."
+- id: PERS:alexandre-le-sacrificateur
+  type: personne
+  nom_affiche: "Alexandre, de la famille des sacrificateurs"
+  formes: ["Alexandre"]
+  homonymes: [PERS:alexandre-dephese]
+  description: "Présent au sanhédrin avec Anne et Caïphe."
+- id: PERS:alexandre-dephese
+  type: personne
+  nom_affiche: "Alexandre, d’Éphèse"
+  formes: ["Alexandre"]
+  homonymes: [PERS:alexandre-le-sacrificateur]
+  description: "Juif poussé en avant pendant l’émeute d’Éphèse."
+- id: PERS:matthias
+  type: personne
+  nom_affiche: "Matthias"
+  formes: ["Matthias"]
+  homonymes: []
+  description: "Choisi par le sort pour remplacer Judas."
+- id: PERS:joseph-barsabbas
+  type: personne
+  nom_affiche: "Joseph, appelé Barsabbas"
+  formes: ["Joseph", "Barsabbas", "Justus"]
+  homonymes: [PERS:barnabas, PERS:joseph, PERS:justus]
+  description: "Présenté avec Matthias pour remplacer Judas."
+- id: PERS:marie-mere-de-marc
+  type: personne
+  nom_affiche: "Marie, mère de Jean-Marc"
+  formes: ["Marie"]
+  homonymes: [PERS:marie-mere-de-jesus]
+  description: "Les disciples prient dans sa maison."
+- id: PERS:ananias-mari-de-saphira
+  type: personne
+  nom_affiche: "Ananias, mari de Saphira"
+  formes: ["Ananias"]
+  homonymes: [PERS:ananias-de-damas, PERS:ananias-le-sacrificateur]
+  description: "Il ment sur le prix de son champ."
+- id: PERS:saphira
+  type: personne
+  nom_affiche: "Saphira"
+  formes: ["Saphira"]
+  homonymes: []
+  description: "Femme d’Ananias."
+- id: PERS:ananias-de-damas
+  type: personne
+  nom_affiche: "Ananias, de Damas"
+  formes: ["Ananias"]
+  homonymes: [PERS:ananias-le-sacrificateur, PERS:ananias-mari-de-saphira]
+  description: "Disciple envoyé vers Saul."
+- id: PERS:ananias-le-sacrificateur
+  type: personne
+  nom_affiche: "Ananias, le souverain sacrificateur"
+  formes: ["Ananias"]
+  homonymes: [PERS:ananias-de-damas, PERS:ananias-mari-de-saphira]
+  description: "Il accuse Paul devant Félix."
+- id: PERS:gamaliel
+  type: personne
+  nom_affiche: "Gamaliel"
+  formes: ["Gamaliel"]
+  homonymes: []
+  description: "Pharisien, docteur de la loi."
+- id: PERS:theudas
+  type: personne
+  nom_affiche: "Theudas"
+  formes: ["Theudas"]
+  homonymes: []
+  description: "Chef d’une révolte, cité par Gamaliel."
+- id: PERS:judas-le-galileen
+  type: personne
+  nom_affiche: "Judas le Galiléen"
+  formes: ["Judas"]
+  homonymes: [PERS:judas-de-damas, PERS:judas-iscariot]
+  description: "Chef d’une révolte, cité par Gamaliel."
+- id: PERS:judas-de-damas
+  type: personne
+  nom_affiche: "Judas, de Damas"
+  formes: ["Judas"]
+  homonymes: [PERS:judas-iscariot, PERS:judas-le-galileen]
+  description: "Saul loge dans sa maison."
+- id: PERS:prochore
+  type: personne
+  nom_affiche: "Prochore"
+  formes: ["Prochore"]
+  homonymes: []
+  description: "Un des sept."
+- id: PERS:nicanor
+  type: personne
+  nom_affiche: "Nicanor"
+  formes: ["Nicanor"]
+  homonymes: []
+  description: "Un des sept."
+- id: PERS:timon
+  type: personne
+  nom_affiche: "Timon"
+  formes: ["Timon"]
+  homonymes: []
+  description: "Un des sept."
+- id: PERS:parmenas
+  type: personne
+  nom_affiche: "Parménas"
+  formes: ["Parménas"]
+  homonymes: []
+  description: "Un des sept."
+- id: PERS:nicolas
+  type: personne
+  nom_affiche: "Nicolas"
+  formes: ["Nicolas"]
+  homonymes: []
+  description: "Un des sept, prosélyte d’Antioche."
+- id: PERS:joel
+  type: personne
+  nom_affiche: "Joël"
+  formes: ["Joël"]
+  homonymes: []
+  description: "Prophète cité par Pierre."
+- id: PERS:samuel
+  type: personne
+  nom_affiche: "Samuel"
+  formes: ["Samuel"]
+  homonymes: []
+  description: "Prophète."
+- id: PERS:josue
+  type: personne
+  nom_affiche: "Josué"
+  formes: ["Josué"]
+  homonymes: []
+  description: "Il conduit le peuple dans le pays promis."
+- id: PERS:saul-fils-de-kis
+  type: personne
+  nom_affiche: "Saül, fils de Kis"
+  formes: ["Saül"]
+  homonymes: []
+  description: "Premier roi d’Israël."
+- id: PERS:kis
+  type: personne
+  nom_affiche: "Kis"
+  formes: ["Kis"]
+  homonymes: []
+  description: "Père du roi Saül."
+- id: PERS:pharaon-de-moise
+  type: personne
+  nom_affiche: "Pharaon, au temps de Moïse"
+  formes: ["Pharaon"]
+  homonymes: [PERS:pharaon]
+  description: "Roi d’Égypte à l’époque de Moïse."
+- id: PERS:simon-le-magicien
+  type: personne
+  nom_affiche: "Simon le magicien"
+  formes: ["Simon"]
+  homonymes: [PERS:simon-le-cananite, PERS:simon-le-corroyeur, PERS:simon-pierre]
+  description: "Il pratique la magie en Samarie."
+- id: PERS:simon-le-corroyeur
+  type: personne
+  nom_affiche: "Simon le corroyeur"
+  formes: ["Simon"]
+  homonymes: [PERS:simon-le-cananite, PERS:simon-le-magicien, PERS:simon-pierre]
+  description: "Pierre loge chez lui à Joppé."
+- id: PERS:ethiopien
+  type: personne
+  nom_affiche: "l’Éthiopien"
+  formes: ["Éthiopien"]
+  homonymes: []
+  description: "Ministre de la reine Candace, baptisé par Philippe."
+- id: PERS:candace
+  type: personne
+  nom_affiche: "Candace"
+  formes: ["Candace"]
+  homonymes: []
+  description: "Reine d’Éthiopie."
+- id: PERS:enee
+  type: personne
+  nom_affiche: "Énée"
+  formes: ["Énée"]
+  homonymes: []
+  description: "Paralytique guéri à Lydde."
+- id: PERS:tabitha
+  type: personne
+  nom_affiche: "Tabitha (Dorcas)"
+  formes: ["Tabitha", "Dorcas"]
+  homonymes: []
+  description: "Femme disciple de Joppé."
+- id: PERS:corneille
+  type: personne
+  nom_affiche: "Corneille"
+  formes: ["Corneille"]
+  homonymes: []
+  description: "Centenier de Césarée."
+- id: PERS:agabus
+  type: personne
+  nom_affiche: "Agabus"
+  formes: ["Agabus"]
+  homonymes: []
+  description: "Prophète de Judée."
+- id: PERS:claude
+  type: personne
+  nom_affiche: "Claude"
+  formes: ["Claude"]
+  homonymes: [PERS:lysias]
+  description: "Empereur romain."
+- id: PERS:herode-agrippa
+  type: personne
+  nom_affiche: "Hérode (Agrippa)"
+  formes: ["Hérode"]
+  homonymes: [PERS:herode-antipas, PERS:herode-le-grand]
+  description: "Roi qui fait mourir Jacques et arrêter Pierre."
+- id: PERS:rhode
+  type: personne
+  nom_affiche: "Rhode"
+  formes: ["Rhode"]
+  homonymes: []
+  description: "Servante dans la maison de Marie."
+- id: PERS:blaste
+  type: personne
+  nom_affiche: "Blaste"
+  formes: ["Blaste"]
+  homonymes: []
+  description: "Chambellan du roi Hérode."
+- id: PERS:simeon-niger
+  type: personne
+  nom_affiche: "Siméon, appelé Niger"
+  formes: ["Siméon", "Niger"]
+  homonymes: []
+  description: "Un des prophètes et docteurs d’Antioche."
+- id: PERS:lucius
+  type: personne
+  nom_affiche: "Lucius de Cyrène"
+  formes: ["Lucius"]
+  homonymes: []
+  description: "Un des prophètes et docteurs d’Antioche."
+- id: PERS:manahen
+  type: personne
+  nom_affiche: "Manahen"
+  formes: ["Manahen"]
+  homonymes: []
+  description: "Un des prophètes et docteurs d’Antioche."
+- id: PERS:elymas
+  type: personne
+  nom_affiche: "Élymas (Bar-Jésus)"
+  formes: ["Élymas", "Bar-Jésus"]
+  homonymes: []
+  description: "Magicien de Paphos."
+- id: PERS:sergius-paulus
+  type: personne
+  nom_affiche: "Sergius Paulus"
+  formes: ["Sergius", "Paulus"]
+  homonymes: []
+  description: "Proconsul de Chypre."
+- id: PERS:jude-barsabas
+  type: personne
+  nom_affiche: "Jude, appelé Barsabas"
+  formes: ["Jude", "Barsabas"]
+  homonymes: [PERS:jude-fils-de-jacques]
+  description: "Envoyé à Antioche avec Silas."
+- id: PERS:lydie
+  type: personne
+  nom_affiche: "Lydie"
+  formes: ["Lydie"]
+  homonymes: []
+  description: "Marchande de pourpre, de Thyatire."
+- id: PERS:jason
+  type: personne
+  nom_affiche: "Jason"
+  formes: ["Jason"]
+  homonymes: []
+  description: "Il reçoit Paul et Silas à Thessalonique."
+- id: PERS:denys
+  type: personne
+  nom_affiche: "Denys l’aréopagite"
+  formes: ["Denys"]
+  homonymes: []
+  description: "Il croit après le discours de Paul à Athènes."
+- id: PERS:damaris
+  type: personne
+  nom_affiche: "Damaris"
+  formes: ["Damaris"]
+  homonymes: []
+  description: "Femme d’Athènes qui croit."
+- id: PERS:aquilas
+  type: personne
+  nom_affiche: "Aquilas"
+  formes: ["Aquilas"]
+  homonymes: []
+  description: "Juif du Pont, faiseur de tentes."
+- id: PERS:priscille
+  type: personne
+  nom_affiche: "Priscille"
+  formes: ["Priscille"]
+  homonymes: []
+  description: "Femme d’Aquilas."
+- id: PERS:justus
+  type: personne
+  nom_affiche: "Justus, de Corinthe"
+  formes: ["Justus"]
+  homonymes: [PERS:joseph-barsabbas]
+  description: "Paul entre dans sa maison, près de la synagogue."
+- id: PERS:crispus
+  type: personne
+  nom_affiche: "Crispus"
+  formes: ["Crispus"]
+  homonymes: []
+  description: "Chef de la synagogue de Corinthe."
+- id: PERS:gallion
+  type: personne
+  nom_affiche: "Gallion"
+  formes: ["Gallion"]
+  homonymes: []
+  description: "Proconsul de l’Achaïe."
+- id: PERS:sosthene
+  type: personne
+  nom_affiche: "Sosthène"
+  formes: ["Sosthène"]
+  homonymes: []
+  description: "Chef de la synagogue de Corinthe."
+- id: PERS:apollos
+  type: personne
+  nom_affiche: "Apollos"
+  formes: ["Apollos"]
+  homonymes: []
+  description: "Juif d’Alexandrie, homme éloquent."
+- id: PERS:tyrannus
+  type: personne
+  nom_affiche: "Tyrannus"
+  formes: ["Tyrannus"]
+  homonymes: []
+  description: "Paul enseigne dans son école à Éphèse."
+- id: PERS:sceva
+  type: personne
+  nom_affiche: "Scéva"
+  formes: ["Scéva"]
+  homonymes: []
+  description: "Père de sept exorcistes."
+- id: PERS:eraste
+  type: personne
+  nom_affiche: "Éraste"
+  formes: ["Éraste"]
+  homonymes: []
+  description: "Aide de Paul."
+- id: PERS:demetrius
+  type: personne
+  nom_affiche: "Démétrius"
+  formes: ["Démétrius"]
+  homonymes: []
+  description: "Orfèvre d’Éphèse."
+- id: PERS:gaius-de-macedoine
+  type: personne
+  nom_affiche: "Gaïus, de Macédoine"
+  formes: ["Gaïus"]
+  homonymes: [PERS:gaius-de-derbe]
+  description: "Compagnon de voyage de Paul."
+- id: PERS:gaius-de-derbe
+  type: personne
+  nom_affiche: "Gaïus, de Derbe"
+  formes: ["Gaïus"]
+  homonymes: [PERS:gaius-de-macedoine]
+  description: "Compagnon de voyage de Paul."
+- id: PERS:aristarque
+  type: personne
+  nom_affiche: "Aristarque"
+  formes: ["Aristarque"]
+  homonymes: []
+  description: "Macédonien de Thessalonique, compagnon de Paul."
+- id: PERS:sopater
+  type: personne
+  nom_affiche: "Sopater"
+  formes: ["Sopater"]
+  homonymes: []
+  description: "Compagnon de Paul, de Bérée."
+- id: PERS:pyrrhus
+  type: personne
+  nom_affiche: "Pyrrhus"
+  formes: ["Pyrrhus"]
+  homonymes: []
+  description: "Père de Sopater."
+- id: PERS:tychique
+  type: personne
+  nom_affiche: "Tychique"
+  formes: ["Tychique"]
+  homonymes: []
+  description: "Compagnon de Paul, d’Asie."
+- id: PERS:trophime
+  type: personne
+  nom_affiche: "Trophime"
+  formes: ["Trophime"]
+  homonymes: []
+  description: "Compagnon de Paul, d’Éphèse."
+- id: PERS:eutychus
+  type: personne
+  nom_affiche: "Eutychus"
+  formes: ["Eutychus"]
+  homonymes: []
+  description: "Jeune homme tombé d’une fenêtre à Troas."
+- id: PERS:mnason
+  type: personne
+  nom_affiche: "Mnason"
+  formes: ["Mnason"]
+  homonymes: []
+  description: "Disciple de Chypre qui loge Paul."
+- id: PERS:lysias
+  type: personne
+  nom_affiche: "Claude Lysias"
+  formes: ["Lysias", "Claude"]
+  homonymes: [PERS:claude]
+  description: "Tribun romain à Jérusalem."
+- id: PERS:felix
+  type: personne
+  nom_affiche: "Félix"
+  formes: ["Félix"]
+  homonymes: []
+  description: "Gouverneur romain à Césarée."
+- id: PERS:drusille
+  type: personne
+  nom_affiche: "Drusille"
+  formes: ["Drusille"]
+  homonymes: []
+  description: "Femme de Félix."
+- id: PERS:tertulle
+  type: personne
+  nom_affiche: "Tertulle"
+  formes: ["Tertulle"]
+  homonymes: []
+  description: "Orateur qui accuse Paul."
+- id: PERS:festus
+  type: personne
+  nom_affiche: "Porcius Festus"
+  formes: ["Festus", "Porcius"]
+  homonymes: []
+  description: "Gouverneur, successeur de Félix."
+- id: PERS:agrippa
+  type: personne
+  nom_affiche: "le roi Agrippa"
+  formes: ["Agrippa"]
+  homonymes: []
+  description: "Roi devant qui Paul se défend."
+- id: PERS:berenice
+  type: personne
+  nom_affiche: "Bérénice"
+  formes: ["Bérénice"]
+  homonymes: []
+  description: "Elle accompagne le roi Agrippa."
+- id: PERS:julius
+  type: personne
+  nom_affiche: "Julius"
+  formes: ["Julius"]
+  homonymes: []
+  description: "Centenier qui conduit Paul vers Rome."
+- id: PERS:publius
+  type: personne
+  nom_affiche: "Publius"
+  formes: ["Publius"]
+  homonymes: []
+  description: "Principal personnage de l’île de Malte."
+- id: LIEU:madian
+  type: lieu
+  nom_affiche: "le pays de Madian"
+  formes: ["Madian"]
+  homonymes: []
+  description: "Pays où Moïse se réfugie."
+- id: LIEU:cesaree
+  type: lieu
+  nom_affiche: "Césarée (au bord de la mer)"
+  formes: ["Césarée"]
+  homonymes: []
+  description: "Ville où résident les gouverneurs romains."
+- id: LIEU:hakeldama
+  type: lieu
+  nom_affiche: "Hakeldama"
+  formes: ["Hakeldama"]
+  homonymes: []
+  description: "« Champ du sang », près de Jérusalem."
+- id: LIEU:mer-rouge
+  type: lieu
+  nom_affiche: "la mer Rouge"
+  formes: ["Rouge"]
+  homonymes: []
+  description: "Mer traversée par Israël à la sortie d’Égypte."
+- id: LIEU:sinai
+  type: lieu
+  nom_affiche: "le Sinaï"
+  formes: ["Sinaï"]
+  homonymes: []
+  description: "Montagne où Dieu parle à Moïse."
+- id: LIEU:babylone
+  type: lieu
+  nom_affiche: "Babylone"
+  formes: ["Babylone"]
+  homonymes: []
+  description: "Grande ville de Mésopotamie."
+- id: LIEU:cappadoce
+  type: lieu
+  nom_affiche: "la Cappadoce"
+  formes: ["Cappadoce"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:pont
+  type: lieu
+  nom_affiche: "le Pont"
+  formes: ["Pont"]
+  homonymes: []
+  description: "Région au bord de la mer Noire."
+- id: LIEU:asie
+  type: lieu
+  nom_affiche: "l’Asie"
+  formes: ["Asie"]
+  homonymes: []
+  description: "Province romaine autour d’Éphèse."
+- id: LIEU:phrygie
+  type: lieu
+  nom_affiche: "la Phrygie"
+  formes: ["Phrygie"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:pamphylie
+  type: lieu
+  nom_affiche: "la Pamphylie"
+  formes: ["Pamphylie"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:libye
+  type: lieu
+  nom_affiche: "la Libye"
+  formes: ["Libye"]
+  homonymes: []
+  description: "Territoire voisin de Cyrène."
+- id: LIEU:rome
+  type: lieu
+  nom_affiche: "Rome"
+  formes: ["Rome"]
+  homonymes: []
+  description: "Capitale de l’empire romain."
+- id: LIEU:chypre
+  type: lieu
+  nom_affiche: "Chypre"
+  formes: ["Chypre"]
+  homonymes: []
+  description: "Île de la Méditerranée."
+- id: LIEU:antioche-de-syrie
+  type: lieu
+  nom_affiche: "Antioche (de Syrie)"
+  formes: ["Antioche"]
+  homonymes: [LIEU:antioche-de-pisidie]
+  description: "Ville où les disciples sont appelés chrétiens."
+- id: LIEU:antioche-de-pisidie
+  type: lieu
+  nom_affiche: "Antioche de Pisidie"
+  formes: ["Antioche"]
+  homonymes: [LIEU:antioche-de-syrie]
+  description: "Ville où Paul parle dans la synagogue."
+- id: LIEU:pisidie
+  type: lieu
+  nom_affiche: "la Pisidie"
+  formes: ["Pisidie"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:cilicie
+  type: lieu
+  nom_affiche: "la Cilicie"
+  formes: ["Cilicie"]
+  homonymes: []
+  description: "Région de la ville de Tarse."
+- id: LIEU:ethiopie
+  type: lieu
+  nom_affiche: "l’Éthiopie"
+  formes: ["Éthiopie"]
+  homonymes: []
+  description: "Pays de la reine Candace."
+- id: LIEU:azot
+  type: lieu
+  nom_affiche: "Azot"
+  formes: ["Azot"]
+  homonymes: []
+  description: "Ville où Philippe se trouve après le baptême."
+- id: LIEU:tarse
+  type: lieu
+  nom_affiche: "Tarse"
+  formes: ["Tarse"]
+  homonymes: []
+  description: "Ville de Cilicie, où Paul est né."
+- id: LIEU:lydde
+  type: lieu
+  nom_affiche: "Lydde"
+  formes: ["Lydde"]
+  homonymes: []
+  description: "Ville proche de Joppé."
+- id: LIEU:saron
+  type: lieu
+  nom_affiche: "le Saron"
+  formes: ["Saron"]
+  homonymes: []
+  description: "Plaine près de Lydde."
+- id: LIEU:joppe
+  type: lieu
+  nom_affiche: "Joppé"
+  formes: ["Joppé"]
+  homonymes: []
+  description: "Ville au bord de la mer."
+- id: LIEU:phenicie
+  type: lieu
+  nom_affiche: "la Phénicie"
+  formes: ["Phénicie"]
+  homonymes: []
+  description: "Région de Tyr et de Sidon."
+- id: LIEU:achaie
+  type: lieu
+  nom_affiche: "l’Achaïe"
+  formes: ["Achaïe"]
+  homonymes: []
+  description: "Province romaine de Corinthe."
+- id: LIEU:adramytte
+  type: lieu
+  nom_affiche: "Adramytte"
+  formes: ["Adramytte"]
+  homonymes: []
+  description: "Port d’Asie Mineure."
+- id: LIEU:adriatique
+  type: lieu
+  nom_affiche: "l’Adriatique"
+  formes: ["Adriatique"]
+  homonymes: []
+  description: "Mer où le navire de Paul dérive."
+- id: LIEU:alexandrie
+  type: lieu
+  nom_affiche: "Alexandrie"
+  formes: ["Alexandrie"]
+  homonymes: []
+  description: "Ville d’Égypte."
+- id: LIEU:amphipolis
+  type: lieu
+  nom_affiche: "Amphipolis"
+  formes: ["Amphipolis"]
+  homonymes: []
+  description: "Ville de Macédoine."
+- id: LIEU:antipatris
+  type: lieu
+  nom_affiche: "Antipatris"
+  formes: ["Antipatris"]
+  homonymes: []
+  description: "Étape entre Jérusalem et Césarée."
+- id: LIEU:apollonie
+  type: lieu
+  nom_affiche: "Apollonie"
+  formes: ["Apollonie"]
+  homonymes: []
+  description: "Ville de Macédoine."
+- id: LIEU:forum-dappius
+  type: lieu
+  nom_affiche: "le Forum d’Appius"
+  formes: ["Forum", "Appius"]
+  homonymes: []
+  description: "Étape sur la route de Rome."
+- id: LIEU:trois-tavernes
+  type: lieu
+  nom_affiche: "les Trois Tavernes"
+  formes: ["Tavernes"]
+  homonymes: []
+  description: "Étape sur la route de Rome."
+- id: LIEU:areopage
+  type: lieu
+  nom_affiche: "l’Aréopage"
+  formes: ["Aréopage"]
+  homonymes: []
+  description: "Lieu d’Athènes où Paul parle."
+- id: LIEU:assos
+  type: lieu
+  nom_affiche: "Assos"
+  formes: ["Assos"]
+  homonymes: []
+  description: "Port d’Asie Mineure."
+- id: LIEU:athenes
+  type: lieu
+  nom_affiche: "Athènes"
+  formes: ["Athènes"]
+  homonymes: []
+  description: "Ville de Grèce."
+- id: LIEU:attalie
+  type: lieu
+  nom_affiche: "Attalie"
+  formes: ["Attalie"]
+  homonymes: []
+  description: "Port de Pamphylie."
+- id: LIEU:bithynie
+  type: lieu
+  nom_affiche: "la Bithynie"
+  formes: ["Bithynie"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:beree
+  type: lieu
+  nom_affiche: "Bérée"
+  formes: ["Bérée"]
+  homonymes: []
+  description: "Ville de Macédoine."
+- id: LIEU:cenchrees
+  type: lieu
+  nom_affiche: "Cenchrées"
+  formes: ["Cenchrées"]
+  homonymes: []
+  description: "Port de Corinthe."
+- id: LIEU:chios
+  type: lieu
+  nom_affiche: "Chios"
+  formes: ["Chios"]
+  homonymes: []
+  description: "Île de la mer Égée."
+- id: LIEU:clauda
+  type: lieu
+  nom_affiche: "Clauda"
+  formes: ["Clauda"]
+  homonymes: []
+  description: "Petite île près de la Crète."
+- id: LIEU:cnide
+  type: lieu
+  nom_affiche: "Cnide"
+  formes: ["Cnide"]
+  homonymes: []
+  description: "Ville d’Asie Mineure."
+- id: LIEU:corinthe
+  type: lieu
+  nom_affiche: "Corinthe"
+  formes: ["Corinthe"]
+  homonymes: []
+  description: "Ville de Grèce."
+- id: LIEU:cos
+  type: lieu
+  nom_affiche: "Cos"
+  formes: ["Cos"]
+  homonymes: []
+  description: "Île de la mer Égée."
+- id: LIEU:crete
+  type: lieu
+  nom_affiche: "la Crète"
+  formes: ["Crète"]
+  homonymes: []
+  description: "Île de la Méditerranée."
+- id: LIEU:derbe
+  type: lieu
+  nom_affiche: "Derbe"
+  formes: ["Derbe"]
+  homonymes: []
+  description: "Ville de Lycaonie."
+- id: LIEU:galatie
+  type: lieu
+  nom_affiche: "la Galatie"
+  formes: ["Galatie"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:grece
+  type: lieu
+  nom_affiche: "la Grèce"
+  formes: ["Grèce"]
+  homonymes: []
+  description: "Pays où Paul séjourne trois mois."
+- id: LIEU:icone
+  type: lieu
+  nom_affiche: "Icone"
+  formes: ["Icone"]
+  homonymes: []
+  description: "Ville d’Asie Mineure."
+- id: LIEU:italie
+  type: lieu
+  nom_affiche: "l’Italie"
+  formes: ["Italie"]
+  homonymes: []
+  description: "Pays de Rome."
+- id: LIEU:lasee
+  type: lieu
+  nom_affiche: "Lasée"
+  formes: ["Lasée"]
+  homonymes: []
+  description: "Ville de Crète."
+- id: LIEU:lycaonie
+  type: lieu
+  nom_affiche: "la Lycaonie"
+  formes: ["Lycaonie"]
+  homonymes: []
+  description: "Région de Lystre et de Derbe."
+- id: LIEU:lycie
+  type: lieu
+  nom_affiche: "la Lycie"
+  formes: ["Lycie"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:lystre
+  type: lieu
+  nom_affiche: "Lystre"
+  formes: ["Lystre"]
+  homonymes: []
+  description: "Ville de Lycaonie."
+- id: LIEU:macedoine
+  type: lieu
+  nom_affiche: "la Macédoine"
+  formes: ["Macédoine"]
+  homonymes: []
+  description: "Province au nord de la Grèce."
+- id: LIEU:malte
+  type: lieu
+  nom_affiche: "Malte"
+  formes: ["Malte"]
+  homonymes: []
+  description: "Île où Paul fait naufrage."
+- id: LIEU:milet
+  type: lieu
+  nom_affiche: "Milet"
+  formes: ["Milet"]
+  homonymes: []
+  description: "Port d’Asie Mineure."
+- id: LIEU:myra
+  type: lieu
+  nom_affiche: "Myra"
+  formes: ["Myra"]
+  homonymes: []
+  description: "Port de Lycie."
+- id: LIEU:mysie
+  type: lieu
+  nom_affiche: "la Mysie"
+  formes: ["Mysie"]
+  homonymes: []
+  description: "Région d’Asie Mineure."
+- id: LIEU:mytilene
+  type: lieu
+  nom_affiche: "Mytilène"
+  formes: ["Mytilène"]
+  homonymes: []
+  description: "Ville d’une île de la mer Égée."
+- id: LIEU:neapolis
+  type: lieu
+  nom_affiche: "Néapolis"
+  formes: ["Néapolis"]
+  homonymes: []
+  description: "Port de Macédoine."
+- id: LIEU:paphos
+  type: lieu
+  nom_affiche: "Paphos"
+  formes: ["Paphos"]
+  homonymes: []
+  description: "Ville de Chypre."
+- id: LIEU:patara
+  type: lieu
+  nom_affiche: "Patara"
+  formes: ["Patara"]
+  homonymes: []
+  description: "Port de Lycie."
+- id: LIEU:perge
+  type: lieu
+  nom_affiche: "Perge"
+  formes: ["Perge"]
+  homonymes: []
+  description: "Ville de Pamphylie."
+- id: LIEU:philippes
+  type: lieu
+  nom_affiche: "Philippes"
+  formes: ["Philippes"]
+  homonymes: []
+  description: "Ville de Macédoine."
+- id: LIEU:phenix
+  type: lieu
+  nom_affiche: "Phénix"
+  formes: ["Phénix"]
+  homonymes: []
+  description: "Port de Crète."
+- id: LIEU:pouzzoles
+  type: lieu
+  nom_affiche: "Pouzzoles"
+  formes: ["Pouzzoles"]
+  homonymes: []
+  description: "Port d’Italie."
+- id: LIEU:ptolemais
+  type: lieu
+  nom_affiche: "Ptolémaïs"
+  formes: ["Ptolémaïs"]
+  homonymes: []
+  description: "Port au sud de Tyr."
+- id: LIEU:reggio
+  type: lieu
+  nom_affiche: "Reggio"
+  formes: ["Reggio"]
+  homonymes: []
+  description: "Port d’Italie."
+- id: LIEU:rhodes
+  type: lieu
+  nom_affiche: "Rhodes"
+  formes: ["Rhodes"]
+  homonymes: []
+  description: "Île de la mer Égée."
+- id: LIEU:salamine
+  type: lieu
+  nom_affiche: "Salamine"
+  formes: ["Salamine"]
+  homonymes: []
+  description: "Ville de Chypre."
+- id: LIEU:salmone
+  type: lieu
+  nom_affiche: "Salmone"
+  formes: ["Salmone"]
+  homonymes: []
+  description: "Cap de Crète."
+- id: LIEU:samos
+  type: lieu
+  nom_affiche: "Samos"
+  formes: ["Samos"]
+  homonymes: []
+  description: "Île de la mer Égée."
+- id: LIEU:samothrace
+  type: lieu
+  nom_affiche: "la Samothrace"
+  formes: ["Samothrace"]
+  homonymes: []
+  description: "Île de la mer Égée."
+- id: LIEU:syracuse
+  type: lieu
+  nom_affiche: "Syracuse"
+  formes: ["Syracuse"]
+  homonymes: []
+  description: "Ville de Sicile."
+- id: LIEU:syrte
+  type: lieu
+  nom_affiche: "la Syrte"
+  formes: ["Syrte"]
+  homonymes: []
+  description: "Bancs de sable près de la Libye."
+- id: LIEU:seleucie
+  type: lieu
+  nom_affiche: "Séleucie"
+  formes: ["Séleucie"]
+  homonymes: []
+  description: "Port d’Antioche de Syrie."
+- id: LIEU:thessalonique
+  type: lieu
+  nom_affiche: "Thessalonique"
+  formes: ["Thessalonique"]
+  homonymes: []
+  description: "Ville de Macédoine."
+- id: LIEU:thyatire
+  type: lieu
+  nom_affiche: "Thyatire"
+  formes: ["Thyatire"]
+  homonymes: []
+  description: "Ville de Lydie, la marchande de pourpre."
+- id: LIEU:troas
+  type: lieu
+  nom_affiche: "Troas"
+  formes: ["Troas"]
+  homonymes: []
+  description: "Port d’Asie Mineure."
+- id: LIEU:ephese
+  type: lieu
+  nom_affiche: "Éphèse"
+  formes: ["Éphèse"]
+  homonymes: []
+  description: "Grande ville de la province d’Asie."
+- id: PEUPLE:parthes
+  type: peuple
+  nom_affiche: "les Parthes"
+  formes: ["Parthes"]
+  homonymes: []
+  description: "Peuple présent à la Pentecôte."
+- id: PEUPLE:medes
+  type: peuple
+  nom_affiche: "les Mèdes"
+  formes: ["Mèdes"]
+  homonymes: []
+  description: "Peuple présent à la Pentecôte."
+- id: PEUPLE:elamites
+  type: peuple
+  nom_affiche: "les Élamites"
+  formes: ["Élamites"]
+  homonymes: []
+  description: "Peuple présent à la Pentecôte."
+- id: PEUPLE:cretois
+  type: peuple
+  nom_affiche: "les Crétois"
+  formes: ["Crétois"]
+  homonymes: []
+  description: "Habitants de la Crète."
+- id: PEUPLE:arabes
+  type: peuple
+  nom_affiche: "les Arabes"
+  formes: ["Arabes"]
+  homonymes: []
+  description: "Peuple présent à la Pentecôte."
+- id: PEUPLE:hellenistes
+  type: peuple
+  nom_affiche: "les Hellénistes"
+  formes: ["Hellénistes"]
+  homonymes: []
+  description: "Juifs de langue grecque."
+- id: PEUPLE:cyreneens
+  type: peuple
+  nom_affiche: "les Cyrénéens"
+  formes: ["Cyrénéens"]
+  homonymes: []
+  description: "Habitants de Cyrène."
+- id: PEUPLE:alexandrins
+  type: peuple
+  nom_affiche: "les Alexandrins"
+  formes: ["Alexandrins"]
+  homonymes: []
+  description: "Habitants d’Alexandrie."
+- id: PEUPLE:chaldeens
+  type: peuple
+  nom_affiche: "les Chaldéens"
+  formes: ["Chaldéens"]
+  homonymes: []
+  description: "Peuple du pays d’où sort Abraham."
+- id: PEUPLE:tyriens
+  type: peuple
+  nom_affiche: "les Tyriens"
+  formes: ["Tyriens"]
+  homonymes: []
+  description: "Habitants de Tyr."
+- id: PEUPLE:sidoniens
+  type: peuple
+  nom_affiche: "les Sidoniens"
+  formes: ["Sidoniens"]
+  homonymes: []
+  description: "Habitants de Sidon."
+- id: PEUPLE:atheniens
+  type: peuple
+  nom_affiche: "les Athéniens"
+  formes: ["Athéniens"]
+  homonymes: []
+  description: "Habitants d’Athènes."
+- id: PEUPLE:corinthiens
+  type: peuple
+  nom_affiche: "les Corinthiens"
+  formes: ["Corinthiens"]
+  homonymes: []
+  description: "Habitants de Corinthe."
+- id: PEUPLE:ephesiens
+  type: peuple
+  nom_affiche: "les Éphésiens"
+  formes: ["Éphésiens"]
+  homonymes: []
+  description: "Habitants d’Éphèse."
+- id: PEUPLE:macedoniens
+  type: peuple
+  nom_affiche: "les Macédoniens"
+  formes: ["Macédoniens", "Macédonien"]
+  homonymes: []
+  description: "Habitants de la Macédoine."
+- id: AUTRE:pentecote
+  type: autre
+  nom_affiche: "la Pentecôte"
+  formes: ["Pentecôte"]
+  homonymes: []
+  description: "Fête juive, cinquante jours après la Pâque."
+- id: AUTRE:moloch
+  type: autre
+  nom_affiche: "Moloch"
+  formes: ["Moloch"]
+  homonymes: []
+  description: "Faux dieu cité par Étienne."
+- id: AUTRE:remphan
+  type: autre
+  nom_affiche: "Remphan"
+  formes: ["Remphan"]
+  homonymes: []
+  description: "Faux dieu cité par Étienne."
+- id: AUTRE:jupiter
+  type: autre
+  nom_affiche: "Jupiter"
+  formes: ["Jupiter"]
+  homonymes: []
+  description: "Dieu des Romains et des Grecs."
+- id: AUTRE:mercure
+  type: autre
+  nom_affiche: "Mercure"
+  formes: ["Mercure"]
+  homonymes: []
+  description: "Dieu des Romains et des Grecs."
+- id: AUTRE:diane
+  type: autre
+  nom_affiche: "Diane"
+  formes: ["Diane"]
+  homonymes: []
+  description: "Déesse honorée à Éphèse."
+- id: AUTRE:dioscures
+  type: autre
+  nom_affiche: "les Dioscures"
+  formes: ["Dioscures"]
+  homonymes: []
+  description: "Enseigne d’un navire d’Alexandrie."
+- id: AUTRE:python
+  type: autre
+  nom_affiche: "l’esprit de Python"
+  formes: ["Python"]
+  homonymes: []
+  description: "Esprit de divination."
+- id: AUTRE:asiarques
+  type: autre
+  nom_affiche: "les Asiarques"
+  formes: ["Asiarques"]
+  homonymes: []
+  description: "Magistrats de la province d’Asie."
+- id: AUTRE:nazareens
+  type: autre
+  nom_affiche: "les Nazaréens"
+  formes: ["Nazaréens"]
+  homonymes: []
+  description: "Nom donné aux disciples par leurs accusateurs."
+- id: AUTRE:euraquilon
+  type: autre
+  nom_affiche: "l’Euraquilon"
+  formes: ["Euraquilon"]
+  homonymes: []
+  description: "Vent violent qui emporte le navire."

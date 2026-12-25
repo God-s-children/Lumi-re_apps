@@ -1,0 +1,330 @@
+# Événements des Actes (LUM-039).
+# Rédigés en autonomie à la demande d'Elie224 (2026-12-25) : libellés à relire,
+# puis seconde relecture. Libellés au présent, sans interprétation.
+# L'ordre est celui du récit.
+
+# --- Les débuts à Jérusalem (1 à 7) ---
+- id: EVT:actes-ascension
+  libelle: Jésus est enlevé au ciel devant les apôtres
+  sequence: actes-debuts-a-jerusalem
+  rang: 1
+  verset_cle: Acts.1.9
+  versets: [Acts.1.6, Acts.1.7, Acts.1.8, Acts.1.9, Acts.1.10, Acts.1.11]
+- id: EVT:actes-matthias
+  libelle: Matthias est choisi pour remplacer Judas
+  sequence: actes-debuts-a-jerusalem
+  rang: 2
+  verset_cle: Acts.1.26
+  versets: [Acts.1.15, Acts.1.16, Acts.1.17, Acts.1.18, Acts.1.19, Acts.1.20, Acts.1.21, Acts.1.22, Acts.1.23, Acts.1.24, Acts.1.25, Acts.1.26]
+- id: EVT:actes-pentecote
+  libelle: Le Saint-Esprit remplit les disciples à la Pentecôte
+  sequence: actes-debuts-a-jerusalem
+  rang: 3
+  verset_cle: Acts.2.4
+  versets: [Acts.2.1, Acts.2.2, Acts.2.3, Acts.2.4, Acts.2.5, Acts.2.6, Acts.2.7, Acts.2.8, Acts.2.9, Acts.2.10, Acts.2.11, Acts.2.12, Acts.2.13]
+- id: EVT:actes-trois-mille-baptemes
+  libelle: Environ trois mille personnes sont baptisées
+  sequence: actes-debuts-a-jerusalem
+  rang: 4
+  verset_cle: Acts.2.41
+  versets: [Acts.2.37, Acts.2.38, Acts.2.39, Acts.2.40, Acts.2.41]
+- id: EVT:actes-boiteux-du-temple
+  libelle: Pierre relève un boiteux à la porte du temple
+  sequence: actes-debuts-a-jerusalem
+  rang: 5
+  verset_cle: Acts.3.7
+  versets: [Acts.3.1, Acts.3.2, Acts.3.3, Acts.3.4, Acts.3.5, Acts.3.6, Acts.3.7, Acts.3.8, Acts.3.9, Acts.3.10]
+- id: EVT:actes-pierre-et-jean-arretes
+  libelle: Pierre et Jean sont jetés en prison
+  sequence: actes-debuts-a-jerusalem
+  rang: 6
+  verset_cle: Acts.4.3
+  versets: [Acts.4.1, Acts.4.2, Acts.4.3, Acts.4.4]
+- id: EVT:actes-ananias-et-saphira
+  libelle: Ananias et Saphira tombent morts
+  sequence: actes-debuts-a-jerusalem
+  rang: 7
+  verset_cle: Acts.5.5
+  versets: [Acts.5.1, Acts.5.2, Acts.5.3, Acts.5.4, Acts.5.5, Acts.5.6, Acts.5.7, Acts.5.8, Acts.5.9, Acts.5.10, Acts.5.11]
+- id: EVT:actes-apotres-delivres
+  libelle: Un ange ouvre les portes de la prison des apôtres
+  sequence: actes-debuts-a-jerusalem
+  rang: 8
+  verset_cle: Acts.5.19
+  versets: [Acts.5.17, Acts.5.18, Acts.5.19, Acts.5.20, Acts.5.21]
+- id: EVT:actes-gamaliel
+  libelle: Gamaliel conseille de laisser aller les apôtres
+  sequence: actes-debuts-a-jerusalem
+  rang: 9
+  verset_cle: Acts.5.38
+  versets: [Acts.5.34, Acts.5.35, Acts.5.36, Acts.5.37, Acts.5.38, Acts.5.39, Acts.5.40]
+- id: EVT:actes-les-sept
+  libelle: Sept hommes sont choisis pour servir aux tables
+  sequence: actes-debuts-a-jerusalem
+  rang: 10
+  verset_cle: Acts.6.5
+  versets: [Acts.6.1, Acts.6.2, Acts.6.3, Acts.6.4, Acts.6.5, Acts.6.6]
+- id: EVT:actes-mort-d-etienne
+  libelle: Étienne est lapidé
+  sequence: actes-debuts-a-jerusalem
+  rang: 11
+  verset_cle: Acts.7.59
+  versets: [Acts.7.54, Acts.7.55, Acts.7.56, Acts.7.57, Acts.7.58, Acts.7.59, Acts.7.60]
+
+# --- En Judée et en Samarie (8 à 12) ---
+- id: EVT:actes-philippe-en-samarie
+  libelle: Philippe annonce le Christ en Samarie
+  sequence: actes-judee-et-samarie
+  rang: 1
+  verset_cle: Acts.8.5
+  versets: [Acts.8.4, Acts.8.5, Acts.8.6, Acts.8.7, Acts.8.8, Acts.8.9, Acts.8.10, Acts.8.11, Acts.8.12, Acts.8.13]
+- id: EVT:actes-bapteme-de-l-ethiopien
+  libelle: Philippe baptise l’Éthiopien
+  sequence: actes-judee-et-samarie
+  rang: 2
+  verset_cle: Acts.8.38
+  versets: [Acts.8.26, Acts.8.27, Acts.8.28, Acts.8.29, Acts.8.30, Acts.8.31, Acts.8.32, Acts.8.33, Acts.8.34, Acts.8.35, Acts.8.36, Acts.8.37, Acts.8.38, Acts.8.39, Acts.8.40]
+- id: EVT:actes-saul-sur-le-chemin
+  libelle: Jésus apparaît à Saul près de Damas
+  sequence: actes-judee-et-samarie
+  rang: 3
+  verset_cle: Acts.9.4
+  versets: [Acts.9.1, Acts.9.2, Acts.9.3, Acts.9.4, Acts.9.5, Acts.9.6, Acts.9.7, Acts.9.8, Acts.9.9]
+- id: EVT:actes-saul-recouvre-la-vue
+  libelle: Saul recouvre la vue et est baptisé
+  sequence: actes-judee-et-samarie
+  rang: 4
+  verset_cle: Acts.9.18
+  versets: [Acts.9.10, Acts.9.11, Acts.9.12, Acts.9.13, Acts.9.14, Acts.9.15, Acts.9.16, Acts.9.17, Acts.9.18, Acts.9.19]
+- id: EVT:actes-saul-dans-la-corbeille
+  libelle: Saul s’échappe de Damas dans une corbeille
+  sequence: actes-judee-et-samarie
+  rang: 5
+  verset_cle: Acts.9.25
+  versets: [Acts.9.23, Acts.9.24, Acts.9.25]
+- id: EVT:actes-enee
+  libelle: Pierre guérit Énée à Lydde
+  sequence: actes-judee-et-samarie
+  rang: 6
+  verset_cle: Acts.9.34
+  versets: [Acts.9.32, Acts.9.33, Acts.9.34, Acts.9.35]
+- id: EVT:actes-tabitha
+  libelle: Pierre relève Tabitha à Joppé
+  sequence: actes-judee-et-samarie
+  rang: 7
+  verset_cle: Acts.9.40
+  versets: [Acts.9.36, Acts.9.37, Acts.9.38, Acts.9.39, Acts.9.40, Acts.9.41, Acts.9.42]
+- id: EVT:actes-vision-de-pierre
+  libelle: Pierre voit une grande nappe descendre du ciel
+  sequence: actes-judee-et-samarie
+  rang: 8
+  verset_cle: Acts.10.11
+  versets: [Acts.10.9, Acts.10.10, Acts.10.11, Acts.10.12, Acts.10.13, Acts.10.14, Acts.10.15, Acts.10.16]
+- id: EVT:actes-pierre-chez-corneille
+  libelle: Le Saint-Esprit descend sur ceux de chez Corneille
+  sequence: actes-judee-et-samarie
+  rang: 9
+  verset_cle: Acts.10.44
+  versets: [Acts.10.24, Acts.10.25, Acts.10.26, Acts.10.27, Acts.10.28, Acts.10.29, Acts.10.30, Acts.10.31, Acts.10.32, Acts.10.33, Acts.10.34, Acts.10.35, Acts.10.36, Acts.10.37, Acts.10.38, Acts.10.39, Acts.10.40, Acts.10.41, Acts.10.42, Acts.10.43, Acts.10.44, Acts.10.45, Acts.10.46, Acts.10.47, Acts.10.48]
+- id: EVT:actes-antioche
+  libelle: Les disciples sont appelés chrétiens à Antioche
+  sequence: actes-judee-et-samarie
+  rang: 10
+  verset_cle: Acts.11.26
+  versets: [Acts.11.19, Acts.11.20, Acts.11.21, Acts.11.22, Acts.11.23, Acts.11.24, Acts.11.25, Acts.11.26]
+- id: EVT:actes-mort-de-jacques
+  libelle: Hérode fait mourir Jacques, frère de Jean
+  sequence: actes-judee-et-samarie
+  rang: 11
+  verset_cle: Acts.12.2
+  versets: [Acts.12.1, Acts.12.2]
+- id: EVT:actes-pierre-delivre
+  libelle: Un ange fait sortir Pierre de la prison
+  sequence: actes-judee-et-samarie
+  rang: 12
+  verset_cle: Acts.12.7
+  versets: [Acts.12.3, Acts.12.4, Acts.12.5, Acts.12.6, Acts.12.7, Acts.12.8, Acts.12.9, Acts.12.10, Acts.12.11, Acts.12.12, Acts.12.13, Acts.12.14, Acts.12.15, Acts.12.16, Acts.12.17]
+- id: EVT:actes-mort-d-herode
+  libelle: Le roi Hérode expire
+  sequence: actes-judee-et-samarie
+  rang: 13
+  verset_cle: Acts.12.23
+  versets: [Acts.12.20, Acts.12.21, Acts.12.22, Acts.12.23]
+
+# --- Les voyages de Paul (13 à 21) ---
+- id: EVT:actes-envoi-en-mission
+  libelle: Barnabas et Saul partent d’Antioche
+  sequence: actes-voyages-de-paul
+  rang: 1
+  verset_cle: Acts.13.3
+  versets: [Acts.13.1, Acts.13.2, Acts.13.3, Acts.13.4]
+- id: EVT:actes-elymas
+  libelle: Le magicien Élymas devient aveugle
+  sequence: actes-voyages-de-paul
+  rang: 2
+  verset_cle: Acts.13.11
+  versets: [Acts.13.6, Acts.13.7, Acts.13.8, Acts.13.9, Acts.13.10, Acts.13.11, Acts.13.12]
+- id: EVT:actes-antioche-de-pisidie
+  libelle: Paul parle à la synagogue d’Antioche de Pisidie
+  sequence: actes-voyages-de-paul
+  rang: 3
+  verset_cle: Acts.13.16
+  versets: [Acts.13.14, Acts.13.15, Acts.13.16, Acts.13.17, Acts.13.18, Acts.13.19, Acts.13.20, Acts.13.21, Acts.13.22, Acts.13.23, Acts.13.24, Acts.13.25, Acts.13.26, Acts.13.27, Acts.13.28, Acts.13.29, Acts.13.30, Acts.13.31, Acts.13.32, Acts.13.33, Acts.13.34, Acts.13.35, Acts.13.36, Acts.13.37, Acts.13.38, Acts.13.39, Acts.13.40, Acts.13.41, Acts.13.42, Acts.13.43]
+- id: EVT:actes-lystre
+  libelle: La foule de Lystre prend Paul pour un dieu
+  sequence: actes-voyages-de-paul
+  rang: 4
+  verset_cle: Acts.14.11
+  versets: [Acts.14.8, Acts.14.9, Acts.14.10, Acts.14.11, Acts.14.12, Acts.14.13, Acts.14.14, Acts.14.15, Acts.14.16, Acts.14.17, Acts.14.18]
+- id: EVT:actes-paul-lapide
+  libelle: Paul est lapidé à Lystre et se relève
+  sequence: actes-voyages-de-paul
+  rang: 5
+  verset_cle: Acts.14.19
+  versets: [Acts.14.19, Acts.14.20]
+- id: EVT:actes-assemblee-de-jerusalem
+  libelle: Les apôtres se réunissent à Jérusalem
+  sequence: actes-voyages-de-paul
+  rang: 6
+  verset_cle: Acts.15.6
+  versets: [Acts.15.1, Acts.15.2, Acts.15.3, Acts.15.4, Acts.15.5, Acts.15.6, Acts.15.7, Acts.15.8, Acts.15.9, Acts.15.10, Acts.15.11, Acts.15.12, Acts.15.13, Acts.15.14, Acts.15.15, Acts.15.16, Acts.15.17, Acts.15.18, Acts.15.19, Acts.15.20, Acts.15.21]
+- id: EVT:actes-separation
+  libelle: Paul et Barnabas se séparent
+  sequence: actes-voyages-de-paul
+  rang: 7
+  verset_cle: Acts.15.39
+  versets: [Acts.15.36, Acts.15.37, Acts.15.38, Acts.15.39, Acts.15.40, Acts.15.41]
+- id: EVT:actes-timothee
+  libelle: Paul emmène Timothée avec lui
+  sequence: actes-voyages-de-paul
+  rang: 8
+  verset_cle: Acts.16.3
+  versets: [Acts.16.1, Acts.16.2, Acts.16.3]
+- id: EVT:actes-lydie
+  libelle: Lydie écoute Paul et est baptisée
+  sequence: actes-voyages-de-paul
+  rang: 9
+  verset_cle: Acts.16.15
+  versets: [Acts.16.13, Acts.16.14, Acts.16.15]
+- id: EVT:actes-prison-de-philippes
+  libelle: Un tremblement de terre ouvre la prison
+  sequence: actes-voyages-de-paul
+  rang: 10
+  verset_cle: Acts.16.26
+  versets: [Acts.16.19, Acts.16.20, Acts.16.21, Acts.16.22, Acts.16.23, Acts.16.24, Acts.16.25, Acts.16.26, Acts.16.27, Acts.16.28, Acts.16.29, Acts.16.30, Acts.16.31, Acts.16.32, Acts.16.33, Acts.16.34]
+- id: EVT:actes-athenes
+  libelle: Paul parle à l’Aréopage d’Athènes
+  sequence: actes-voyages-de-paul
+  rang: 11
+  verset_cle: Acts.17.22
+  versets: [Acts.17.16, Acts.17.17, Acts.17.18, Acts.17.19, Acts.17.20, Acts.17.21, Acts.17.22, Acts.17.23, Acts.17.24, Acts.17.25, Acts.17.26, Acts.17.27, Acts.17.28, Acts.17.29, Acts.17.30, Acts.17.31, Acts.17.32, Acts.17.33, Acts.17.34]
+- id: EVT:actes-corinthe
+  libelle: Paul travaille avec Aquilas et Priscille à Corinthe
+  sequence: actes-voyages-de-paul
+  rang: 12
+  verset_cle: Acts.18.3
+  versets: [Acts.18.1, Acts.18.2, Acts.18.3, Acts.18.4, Acts.18.5, Acts.18.6, Acts.18.7, Acts.18.8, Acts.18.9, Acts.18.10, Acts.18.11]
+- id: EVT:actes-ecole-de-tyrannus
+  libelle: Paul enseigne à Éphèse dans l’école de Tyrannus
+  sequence: actes-voyages-de-paul
+  rang: 13
+  verset_cle: Acts.19.9
+  versets: [Acts.19.8, Acts.19.9, Acts.19.10]
+- id: EVT:actes-emeute-d-ephese
+  libelle: Démétrius provoque une émeute à Éphèse
+  sequence: actes-voyages-de-paul
+  rang: 14
+  verset_cle: Acts.19.29
+  versets: [Acts.19.23, Acts.19.24, Acts.19.25, Acts.19.26, Acts.19.27, Acts.19.28, Acts.19.29, Acts.19.30, Acts.19.31, Acts.19.32, Acts.19.33, Acts.19.34, Acts.19.35, Acts.19.36, Acts.19.37, Acts.19.38, Acts.19.39, Acts.19.40]
+- id: EVT:actes-eutychus
+  libelle: Eutychus tombe d’une fenêtre et est ramené vivant
+  sequence: actes-voyages-de-paul
+  rang: 15
+  verset_cle: Acts.20.9
+  versets: [Acts.20.7, Acts.20.8, Acts.20.9, Acts.20.10, Acts.20.11, Acts.20.12]
+- id: EVT:actes-adieux-a-milet
+  libelle: Paul fait ses adieux aux anciens d’Éphèse
+  sequence: actes-voyages-de-paul
+  rang: 16
+  verset_cle: Acts.20.37
+  versets: [Acts.20.17, Acts.20.18, Acts.20.19, Acts.20.20, Acts.20.21, Acts.20.22, Acts.20.23, Acts.20.24, Acts.20.25, Acts.20.26, Acts.20.27, Acts.20.28, Acts.20.29, Acts.20.30, Acts.20.31, Acts.20.32, Acts.20.33, Acts.20.34, Acts.20.35, Acts.20.36, Acts.20.37, Acts.20.38]
+- id: EVT:actes-ceinture-d-agabus
+  libelle: Agabus se lie avec la ceinture de Paul
+  sequence: actes-voyages-de-paul
+  rang: 17
+  verset_cle: Acts.21.11
+  versets: [Acts.21.10, Acts.21.11, Acts.21.12, Acts.21.13, Acts.21.14]
+
+# --- Paul prisonnier (21 à 28) ---
+- id: EVT:actes-arrestation-de-paul
+  libelle: Paul est arrêté à Jérusalem
+  sequence: actes-paul-prisonnier
+  rang: 1
+  verset_cle: Acts.21.33
+  versets: [Acts.21.27, Acts.21.28, Acts.21.29, Acts.21.30, Acts.21.31, Acts.21.32, Acts.21.33, Acts.21.34, Acts.21.35, Acts.21.36]
+- id: EVT:actes-paul-parle-au-peuple
+  libelle: Paul parle au peuple sur les degrés de la forteresse
+  sequence: actes-paul-prisonnier
+  rang: 2
+  verset_cle: Acts.21.40
+  versets: [Acts.21.37, Acts.21.38, Acts.21.39, Acts.21.40, Acts.22.1, Acts.22.2, Acts.22.3, Acts.22.4, Acts.22.5, Acts.22.6, Acts.22.7, Acts.22.8, Acts.22.9, Acts.22.10, Acts.22.11, Acts.22.12, Acts.22.13, Acts.22.14, Acts.22.15, Acts.22.16, Acts.22.17, Acts.22.18, Acts.22.19, Acts.22.20, Acts.22.21]
+- id: EVT:actes-complot
+  libelle: Quarante hommes jurent de tuer Paul
+  sequence: actes-paul-prisonnier
+  rang: 3
+  verset_cle: Acts.23.13
+  versets: [Acts.23.12, Acts.23.13, Acts.23.14, Acts.23.15, Acts.23.16, Acts.23.17, Acts.23.18, Acts.23.19, Acts.23.20, Acts.23.21, Acts.23.22]
+- id: EVT:actes-vers-cesaree
+  libelle: Des soldats conduisent Paul à Césarée
+  sequence: actes-paul-prisonnier
+  rang: 4
+  verset_cle: Acts.23.31
+  versets: [Acts.23.23, Acts.23.24, Acts.23.25, Acts.23.26, Acts.23.27, Acts.23.28, Acts.23.29, Acts.23.30, Acts.23.31, Acts.23.32, Acts.23.33, Acts.23.34, Acts.23.35]
+- id: EVT:actes-felix
+  libelle: Paul se défend devant Félix
+  sequence: actes-paul-prisonnier
+  rang: 5
+  verset_cle: Acts.24.10
+  versets: [Acts.24.1, Acts.24.2, Acts.24.3, Acts.24.4, Acts.24.5, Acts.24.6, Acts.24.7, Acts.24.8, Acts.24.9, Acts.24.10, Acts.24.11, Acts.24.12, Acts.24.13, Acts.24.14, Acts.24.15, Acts.24.16, Acts.24.17, Acts.24.18, Acts.24.19, Acts.24.20, Acts.24.21, Acts.24.22, Acts.24.23]
+- id: EVT:actes-appel-a-cesar
+  libelle: Paul en appelle à César
+  sequence: actes-paul-prisonnier
+  rang: 6
+  verset_cle: Acts.25.11
+  versets: [Acts.25.6, Acts.25.7, Acts.25.8, Acts.25.9, Acts.25.10, Acts.25.11, Acts.25.12]
+- id: EVT:actes-agrippa
+  libelle: Paul se défend devant le roi Agrippa
+  sequence: actes-paul-prisonnier
+  rang: 7
+  verset_cle: Acts.26.1
+  versets: [Acts.25.23, Acts.25.24, Acts.25.25, Acts.25.26, Acts.25.27, Acts.26.1, Acts.26.2, Acts.26.3, Acts.26.4, Acts.26.5, Acts.26.6, Acts.26.7, Acts.26.8, Acts.26.9, Acts.26.10, Acts.26.11, Acts.26.12, Acts.26.13, Acts.26.14, Acts.26.15, Acts.26.16, Acts.26.17, Acts.26.18, Acts.26.19, Acts.26.20, Acts.26.21, Acts.26.22, Acts.26.23, Acts.26.24, Acts.26.25, Acts.26.26, Acts.26.27, Acts.26.28, Acts.26.29, Acts.26.30, Acts.26.31, Acts.26.32]
+- id: EVT:actes-tempete
+  libelle: Une tempête emporte le navire de Paul
+  sequence: actes-paul-prisonnier
+  rang: 8
+  verset_cle: Acts.27.15
+  versets: [Acts.27.13, Acts.27.14, Acts.27.15, Acts.27.16, Acts.27.17, Acts.27.18, Acts.27.19, Acts.27.20, Acts.27.21, Acts.27.22, Acts.27.23, Acts.27.24, Acts.27.25, Acts.27.26]
+- id: EVT:actes-naufrage
+  libelle: Le navire échoue et tous arrivent à terre
+  sequence: actes-paul-prisonnier
+  rang: 9
+  verset_cle: Acts.27.44
+  versets: [Acts.27.39, Acts.27.40, Acts.27.41, Acts.27.42, Acts.27.43, Acts.27.44]
+- id: EVT:actes-vipere
+  libelle: Une vipère s’attache à la main de Paul
+  sequence: actes-paul-prisonnier
+  rang: 10
+  verset_cle: Acts.28.3
+  versets: [Acts.28.1, Acts.28.2, Acts.28.3, Acts.28.4, Acts.28.5, Acts.28.6]
+- id: EVT:actes-arrivee-a-rome
+  libelle: Paul arrive à Rome
+  sequence: actes-paul-prisonnier
+  rang: 11
+  verset_cle: Acts.28.16
+  versets: [Acts.28.11, Acts.28.12, Acts.28.13, Acts.28.14, Acts.28.15, Acts.28.16]
+- id: EVT:actes-deux-ans-a-rome
+  libelle: Paul enseigne deux ans dans une maison à Rome
+  sequence: actes-paul-prisonnier
+  rang: 12
+  verset_cle: Acts.28.30
+  versets: [Acts.28.30, Acts.28.31]

@@ -1,0 +1,1629 @@
+# Mentions des entités (LUM-031), écrites par
+# `corpus_tools preannoter`. Les propositions restent au statut
+# « propose » jusqu’à la décision du relecteur, qui les passe à
+# « valide » ou « corrige » : une nouvelle exécution les garde.
+- {verset: Acts.1.1, forme: "Théophile", occurrence: 1, entite: PERS:theophile, statut: propose, confiance: 1.0}
+- {verset: Acts.1.1, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.2, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.1.3, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.1.4, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.1.4, forme: "Père", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.1.5, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.1.5, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.1.6, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.6, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.1.7, forme: "Père", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.1.8, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.1.8, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.1.8, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.1.8, forme: "Samarie", occurrence: 1, entite: LIEU:samarie, statut: propose, confiance: 1.0}
+- {verset: Acts.1.11, forme: "Galiléens", occurrence: 1, entite: PEUPLE:galileens, statut: propose, confiance: 1.0}
+- {verset: Acts.1.11, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.12, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.1.12, forme: "Jérusalem", occurrence: 2, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.1.13, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.1.13, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.1.13, forme: "Jacques", occurrence: 1, entite: PERS:jacques-fils-de-zebedee, statut: propose, confiance: 0.2}
+- {verset: Acts.1.13, forme: "André", occurrence: 1, entite: PERS:andre, statut: propose, confiance: 1.0}
+- {verset: Acts.1.13, forme: "Philippe", occurrence: 1, entite: PERS:philippe-apotre, statut: propose, confiance: 0.25}
+- {verset: Acts.1.13, forme: "Thomas", occurrence: 1, entite: PERS:thomas, statut: propose, confiance: 1.0}
+- {verset: Acts.1.13, forme: "Barthélemy", occurrence: 1, entite: PERS:barthelemy, statut: propose, confiance: 1.0}
+- {verset: Acts.1.13, forme: "Matthieu", occurrence: 1, entite: PERS:matthieu, statut: propose, confiance: 1.0}
+- {verset: Acts.1.13, forme: "Jacques", occurrence: 2, entite: PERS:jacques-fils-dalphee, statut: corrige}
+- {verset: Acts.1.13, forme: "Alphée", occurrence: 1, entite: PERS:alphee, statut: propose, confiance: 1.0}
+- {verset: Acts.1.13, forme: "Simon", occurrence: 1, entite: PERS:simon-le-cananite, statut: corrige}
+- {verset: Acts.1.13, forme: "Jude", occurrence: 1, entite: PERS:jude-fils-de-jacques, statut: corrige}
+- {verset: Acts.1.13, forme: "Jacques", occurrence: 3, entite: PERS:jacques-pere-de-jude, statut: corrige}
+- {verset: Acts.1.14, forme: "Marie", occurrence: 1, entite: PERS:marie-mere-de-jesus, statut: propose, confiance: 0.17}
+- {verset: Acts.1.14, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.14, forme: "Jésus", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.15, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.1.16, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.1.16, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.1.16, forme: "Judas", occurrence: 1, entite: PERS:judas-iscariot, statut: propose, confiance: 0.33}
+- {verset: Acts.1.16, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.19, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.1.19, forme: "Hakeldama", occurrence: 1, entite: LIEU:hakeldama, statut: propose, confiance: 1.0}
+- {verset: Acts.1.21, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.21, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.22, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.1.23, forme: "Joseph", occurrence: 1, entite: PERS:joseph-barsabbas, statut: corrige}
+- {verset: Acts.1.23, forme: "Barsabbas", occurrence: 1, entite: PERS:joseph-barsabbas, statut: propose, confiance: 1.0}
+- {verset: Acts.1.23, forme: "Justus", occurrence: 1, entite: PERS:joseph-barsabbas, statut: propose, confiance: 0.5}
+- {verset: Acts.1.23, forme: "Matthias", occurrence: 1, entite: PERS:matthias, statut: propose, confiance: 1.0}
+- {verset: Acts.1.24, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.1.25, forme: "Judas", occurrence: 1, entite: PERS:judas-iscariot, statut: propose, confiance: 0.33}
+- {verset: Acts.1.26, forme: "Matthias", occurrence: 1, entite: PERS:matthias, statut: propose, confiance: 1.0}
+- {verset: Acts.2.1, forme: "Pentecôte", occurrence: 1, entite: AUTRE:pentecote, statut: propose, confiance: 1.0}
+- {verset: Acts.2.4, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.2.4, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.2.5, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.2.5, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.2.7, forme: "Galiléens", occurrence: 1, entite: PEUPLE:galileens, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Parthes", occurrence: 1, entite: PEUPLE:parthes, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Mèdes", occurrence: 1, entite: PEUPLE:medes, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Élamites", occurrence: 1, entite: PEUPLE:elamites, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Mésopotamie", occurrence: 1, entite: LIEU:mesopotamie, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Cappadoce", occurrence: 1, entite: LIEU:cappadoce, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Pont", occurrence: 1, entite: LIEU:pont, statut: propose, confiance: 1.0}
+- {verset: Acts.2.9, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.2.10, forme: "Phrygie", occurrence: 1, entite: LIEU:phrygie, statut: propose, confiance: 1.0}
+- {verset: Acts.2.10, forme: "Pamphylie", occurrence: 1, entite: LIEU:pamphylie, statut: propose, confiance: 1.0}
+- {verset: Acts.2.10, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.2.10, forme: "Libye", occurrence: 1, entite: LIEU:libye, statut: propose, confiance: 1.0}
+- {verset: Acts.2.10, forme: "Cyrène", occurrence: 1, entite: LIEU:cyrene, statut: propose, confiance: 1.0}
+- {verset: Acts.2.10, forme: "Rome", occurrence: 1, entite: LIEU:rome, statut: propose, confiance: 1.0}
+- {verset: Acts.2.10, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.2.11, forme: "Crétois", occurrence: 1, entite: PEUPLE:cretois, statut: propose, confiance: 1.0}
+- {verset: Acts.2.11, forme: "Arabes", occurrence: 1, entite: PEUPLE:arabes, statut: propose, confiance: 1.0}
+- {verset: Acts.2.11, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.14, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.2.14, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.2.14, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.2.16, forme: "Joël", occurrence: 1, entite: PERS:joel, statut: propose, confiance: 1.0}
+- {verset: Acts.2.17, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.17, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.2.18, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.2.20, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.2.21, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.2.22, forme: "Israélites", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.2.22, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.2.22, forme: "Nazareth", occurrence: 1, entite: LIEU:nazareth, statut: propose, confiance: 1.0}
+- {verset: Acts.2.22, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.23, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.24, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.25, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.2.25, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.2.27, forme: "Saint", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.2.29, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.2.30, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.31, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.2.32, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.2.32, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.33, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.33, forme: "Père", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.33, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.2.34, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.2.34, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.2.34, forme: "Seigneur", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.2.36, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.2.36, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.36, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.2.36, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.2.36, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.2.37, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.2.38, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.2.38, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.2.38, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.2.39, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.2.39, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.47, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.2.47, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.3.1, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.3.1, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.3.3, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.3.3, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.3.4, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.3.4, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.3.6, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.3.6, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.3.6, forme: "Nazareth", occurrence: 1, entite: LIEU:nazareth, statut: propose, confiance: 1.0}
+- {verset: Acts.3.8, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.9, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.11, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.3.11, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.3.11, forme: "Salomon", occurrence: 1, entite: PERS:salomon, statut: propose, confiance: 1.0}
+- {verset: Acts.3.12, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.3.12, forme: "Israélites", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.3.13, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.13, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.3.13, forme: "Isaac", occurrence: 1, entite: PERS:isaac, statut: propose, confiance: 1.0}
+- {verset: Acts.3.13, forme: "Jacob", occurrence: 1, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.3.13, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.13, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.3.13, forme: "Pilate", occurrence: 1, entite: PERS:pilate, statut: propose, confiance: 1.0}
+- {verset: Acts.3.14, forme: "Saint", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.3.15, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.18, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.18, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.3.20, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.3.20, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.3.21, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.22, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.3.22, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.3.22, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.24, forme: "Samuel", occurrence: 1, entite: PERS:samuel, statut: propose, confiance: 1.0}
+- {verset: Acts.3.25, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.3.25, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.3.26, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.4.1, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.4.1, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.4.2, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.5, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.4.6, forme: "Anne", occurrence: 1, entite: PERS:anne-le-sacrificateur, statut: corrige}
+- {verset: Acts.4.6, forme: "Caïphe", occurrence: 1, entite: PERS:caiphe, statut: propose, confiance: 1.0}
+- {verset: Acts.4.6, forme: "Jean", occurrence: 1, entite: PERS:jean-le-sacrificateur, statut: corrige}
+- {verset: Acts.4.6, forme: "Alexandre", occurrence: 1, entite: PERS:alexandre-le-sacrificateur, statut: corrige}
+- {verset: Acts.4.7, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.4.7, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.4.8, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.4.8, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.4.8, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.4.10, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.4.10, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.4.10, forme: "Nazareth", occurrence: 1, entite: LIEU:nazareth, statut: propose, confiance: 1.0}
+- {verset: Acts.4.10, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.4.11, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.13, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.4.13, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.4.13, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.16, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.4.18, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.19, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.4.19, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.4.19, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.4.19, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.4.21, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.4.24, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.4.24, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.4.25, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.4.25, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.4.26, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.4.27, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.27, forme: "Hérode", occurrence: 1, entite: PERS:herode-antipas, statut: propose, confiance: 0.33}
+- {verset: Acts.4.27, forme: "Ponce", occurrence: 1, entite: PERS:pilate, statut: propose, confiance: 1.0}
+- {verset: Acts.4.27, forme: "Pilate", occurrence: 1, entite: PERS:pilate, statut: propose, confiance: 1.0}
+- {verset: Acts.4.27, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.4.29, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.4.30, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.31, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.4.31, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.4.33, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.33, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.4.36, forme: "Joseph", occurrence: 1, entite: PERS:barnabas, statut: corrige}
+- {verset: Acts.4.36, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.4.36, forme: "Lévite", occurrence: 1, entite: PEUPLE:levites, statut: propose, confiance: 1.0}
+- {verset: Acts.4.36, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.5.1, forme: "Ananias", occurrence: 1, entite: PERS:ananias-mari-de-saphira, statut: propose, confiance: 0.33}
+- {verset: Acts.5.1, forme: "Saphira", occurrence: 1, entite: PERS:saphira, statut: propose, confiance: 1.0}
+- {verset: Acts.5.3, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.5.3, forme: "Ananias", occurrence: 1, entite: PERS:ananias-mari-de-saphira, statut: propose, confiance: 0.33}
+- {verset: Acts.5.3, forme: "Satan", occurrence: 1, entite: AUTRE:satan, statut: propose, confiance: 1.0}
+- {verset: Acts.5.3, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.5.4, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.5.5, forme: "Ananias", occurrence: 1, entite: PERS:ananias-mari-de-saphira, statut: propose, confiance: 0.33}
+- {verset: Acts.5.8, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.5.9, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.5.9, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.5.9, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.5.12, forme: "Salomon", occurrence: 1, entite: PERS:salomon, statut: propose, confiance: 1.0}
+- {verset: Acts.5.14, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.5.15, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.5.16, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.5.19, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.5.21, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.5.28, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.5.29, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.5.29, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.5.30, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.5.30, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.5.31, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.5.31, forme: "Sauveur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.5.31, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.5.32, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.5.32, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.5.34, forme: "Gamaliel", occurrence: 1, entite: PERS:gamaliel, statut: propose, confiance: 1.0}
+- {verset: Acts.5.35, forme: "Israélites", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.5.36, forme: "Theudas", occurrence: 1, entite: PERS:theudas, statut: propose, confiance: 1.0}
+- {verset: Acts.5.37, forme: "Judas", occurrence: 1, entite: PERS:judas-le-galileen, statut: corrige}
+- {verset: Acts.5.37, forme: "Galiléen", occurrence: 1, entite: PEUPLE:galileens, statut: propose, confiance: 1.0}
+- {verset: Acts.5.39, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.5.39, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.5.40, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.5.41, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.5.42, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.6.1, forme: "Hellénistes", occurrence: 1, entite: PEUPLE:hellenistes, statut: propose, confiance: 1.0}
+- {verset: Acts.6.1, forme: "Hébreux", occurrence: 1, entite: PEUPLE:hebreux, statut: propose, confiance: 1.0}
+- {verset: Acts.6.2, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.6.3, forme: "Esprit-Saint", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Esprit-Saint", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.6.5, forme: "Prochore", occurrence: 1, entite: PERS:prochore, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Nicanor", occurrence: 1, entite: PERS:nicanor, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Timon", occurrence: 1, entite: PERS:timon, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Parménas", occurrence: 1, entite: PERS:parmenas, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Nicolas", occurrence: 1, entite: PERS:nicolas, statut: propose, confiance: 1.0}
+- {verset: Acts.6.5, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.6.7, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.6.7, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.6.8, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.6.9, forme: "Cyrénéens", occurrence: 1, entite: PEUPLE:cyreneens, statut: propose, confiance: 1.0}
+- {verset: Acts.6.9, forme: "Alexandrins", occurrence: 1, entite: PEUPLE:alexandrins, statut: propose, confiance: 1.0}
+- {verset: Acts.6.9, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.6.9, forme: "Cilicie", occurrence: 1, entite: LIEU:cilicie, statut: propose, confiance: 1.0}
+- {verset: Acts.6.9, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.6.10, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.6.11, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.6.11, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.6.14, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.6.14, forme: "Nazaréen", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.6.14, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.6.15, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.7.2, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.7.2, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.2, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.7.2, forme: "Mésopotamie", occurrence: 1, entite: LIEU:mesopotamie, statut: propose, confiance: 1.0}
+- {verset: Acts.7.2, forme: "Charran", occurrence: 1, entite: LIEU:charan, statut: propose, confiance: 1.0}
+- {verset: Acts.7.4, forme: "Chaldéens", occurrence: 1, entite: PEUPLE:chaldeens, statut: propose, confiance: 1.0}
+- {verset: Acts.7.4, forme: "Charran", occurrence: 1, entite: LIEU:charan, statut: propose, confiance: 1.0}
+- {verset: Acts.7.4, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.6, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.7, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.8, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.8, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.7.8, forme: "Abraham", occurrence: 2, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.7.8, forme: "Isaac", occurrence: 1, entite: PERS:isaac, statut: propose, confiance: 1.0}
+- {verset: Acts.7.8, forme: "Isaac", occurrence: 2, entite: PERS:isaac, statut: propose, confiance: 1.0}
+- {verset: Acts.7.8, forme: "Jacob", occurrence: 1, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.7.8, forme: "Jacob", occurrence: 2, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.7.9, forme: "Joseph", occurrence: 1, entite: PERS:joseph, statut: corrige}
+- {verset: Acts.7.9, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.10, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.10, forme: "Pharaon", occurrence: 1, entite: PERS:pharaon, statut: propose, confiance: 0.33}
+- {verset: Acts.7.10, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.10, forme: "Égypte", occurrence: 2, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.11, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.11, forme: "Canaan", occurrence: 1, entite: LIEU:canaan, statut: propose, confiance: 0.5}
+- {verset: Acts.7.12, forme: "Jacob", occurrence: 1, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.7.12, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.13, forme: "Joseph", occurrence: 1, entite: PERS:joseph, statut: corrige}
+- {verset: Acts.7.13, forme: "Pharaon", occurrence: 1, entite: PERS:pharaon, statut: propose, confiance: 0.33}
+- {verset: Acts.7.14, forme: "Joseph", occurrence: 1, entite: PERS:joseph, statut: corrige}
+- {verset: Acts.7.14, forme: "Jacob", occurrence: 1, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.7.15, forme: "Jacob", occurrence: 1, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.7.15, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.16, forme: "Sichem", occurrence: 1, entite: LIEU:sichem, statut: propose, confiance: 0.5}
+- {verset: Acts.7.16, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.7.16, forme: "Hémor", occurrence: 1, entite: PERS:hamor, statut: propose, confiance: 1.0}
+- {verset: Acts.7.16, forme: "Sichem", occurrence: 2, entite: PERS:sichem, statut: corrige}
+- {verset: Acts.7.17, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.17, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.7.17, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.18, forme: "Joseph", occurrence: 1, entite: PERS:joseph, statut: corrige}
+- {verset: Acts.7.20, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.20, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.21, forme: "Pharaon", occurrence: 1, entite: PERS:pharaon-de-moise, statut: corrige}
+- {verset: Acts.7.22, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.22, forme: "Égyptiens", occurrence: 1, entite: PEUPLE:egyptiens, statut: propose, confiance: 1.0}
+- {verset: Acts.7.23, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.7.24, forme: "Égyptien", occurrence: 1, entite: PEUPLE:egyptiens, statut: propose, confiance: 1.0}
+- {verset: Acts.7.25, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.28, forme: "Égyptien", occurrence: 1, entite: PEUPLE:egyptiens, statut: propose, confiance: 1.0}
+- {verset: Acts.7.29, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.29, forme: "Madian", occurrence: 1, entite: LIEU:madian, statut: corrige}
+- {verset: Acts.7.30, forme: "Sinaï", occurrence: 1, entite: LIEU:sinai, statut: propose, confiance: 1.0}
+- {verset: Acts.7.31, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.31, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.7.32, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.32, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.32, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.7.32, forme: "Isaac", occurrence: 1, entite: PERS:isaac, statut: propose, confiance: 1.0}
+- {verset: Acts.7.32, forme: "Jacob", occurrence: 1, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.7.32, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.33, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.7.34, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.34, forme: "Égypte", occurrence: 2, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.35, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.35, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.36, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.36, forme: "Égypte", occurrence: 2, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.36, forme: "Rouge", occurrence: 1, entite: LIEU:mer-rouge, statut: propose, confiance: 1.0}
+- {verset: Acts.7.37, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.37, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.7.37, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.38, forme: "Sinaï", occurrence: 1, entite: LIEU:sinai, statut: propose, confiance: 1.0}
+- {verset: Acts.7.39, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.40, forme: "Aaron", occurrence: 1, entite: PERS:aaron, statut: propose, confiance: 1.0}
+- {verset: Acts.7.40, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.40, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.7.42, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.42, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.7.43, forme: "Moloch", occurrence: 1, entite: AUTRE:moloch, statut: propose, confiance: 1.0}
+- {verset: Acts.7.43, forme: "Remphan", occurrence: 1, entite: AUTRE:remphan, statut: propose, confiance: 1.0}
+- {verset: Acts.7.43, forme: "Babylone", occurrence: 1, entite: LIEU:babylone, statut: propose, confiance: 1.0}
+- {verset: Acts.7.44, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.7.45, forme: "Josué", occurrence: 1, entite: PERS:josue, statut: propose, confiance: 1.0}
+- {verset: Acts.7.45, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.45, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.7.46, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.7.46, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.46, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.46, forme: "Jacob", occurrence: 1, entite: PERS:jacob, statut: propose, confiance: 1.0}
+- {verset: Acts.7.47, forme: "Salomon", occurrence: 1, entite: PERS:salomon, statut: propose, confiance: 1.0}
+- {verset: Acts.7.48, forme: "Très-Haut", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.49, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.7.51, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.7.55, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.7.55, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.7.55, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.55, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.7.55, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.56, forme: "Fils", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.7.56, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.7.58, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.7.59, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.7.59, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.7.59, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.7.60, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.8.1, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.8.1, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.8.1, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.8.1, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.8.1, forme: "Samarie", occurrence: 1, entite: LIEU:samarie, statut: propose, confiance: 1.0}
+- {verset: Acts.8.2, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.8.3, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.8.5, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.5, forme: "Samarie", occurrence: 1, entite: LIEU:samarie, statut: propose, confiance: 1.0}
+- {verset: Acts.8.5, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.8.6, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.9, forme: "Simon", occurrence: 1, entite: PERS:simon-le-magicien, statut: corrige}
+- {verset: Acts.8.9, forme: "Samarie", occurrence: 1, entite: LIEU:samarie, statut: propose, confiance: 1.0}
+- {verset: Acts.8.10, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.8.12, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.12, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.8.12, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.8.13, forme: "Simon", occurrence: 1, entite: PERS:simon-le-magicien, statut: corrige}
+- {verset: Acts.8.13, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.14, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.8.14, forme: "Samarie", occurrence: 1, entite: LIEU:samarie, statut: propose, confiance: 1.0}
+- {verset: Acts.8.14, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.8.14, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.8.14, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.8.15, forme: "Samaritains", occurrence: 1, entite: PEUPLE:samaritains, statut: propose, confiance: 1.0}
+- {verset: Acts.8.15, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.8.16, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.8.16, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.8.17, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.8.17, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.8.17, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.8.18, forme: "Simon", occurrence: 1, entite: PERS:simon-le-magicien, statut: corrige}
+- {verset: Acts.8.18, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.8.19, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.8.20, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.8.20, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.8.21, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.8.22, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.8.24, forme: "Simon", occurrence: 1, entite: PERS:simon-le-magicien, statut: corrige}
+- {verset: Acts.8.24, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.8.25, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.8.25, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.8.25, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.8.25, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.8.25, forme: "Samaritains", occurrence: 1, entite: PEUPLE:samaritains, statut: propose, confiance: 1.0}
+- {verset: Acts.8.26, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.8.26, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.26, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.8.26, forme: "Gaza", occurrence: 1, entite: LIEU:gaza, statut: propose, confiance: 1.0}
+- {verset: Acts.8.27, forme: "Éthiopien", occurrence: 1, entite: PERS:ethiopien, statut: propose, confiance: 1.0}
+- {verset: Acts.8.27, forme: "Candace", occurrence: 1, entite: PERS:candace, statut: propose, confiance: 1.0}
+- {verset: Acts.8.27, forme: "Éthiopie", occurrence: 1, entite: LIEU:ethiopie, statut: propose, confiance: 1.0}
+- {verset: Acts.8.27, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.8.28, forme: "Ésaïe", occurrence: 1, entite: PERS:esaie, statut: propose, confiance: 1.0}
+- {verset: Acts.8.29, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.8.29, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.30, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.30, forme: "Éthiopien", occurrence: 1, entite: PERS:ethiopien, statut: propose, confiance: 1.0}
+- {verset: Acts.8.30, forme: "Ésaïe", occurrence: 1, entite: PERS:esaie, statut: propose, confiance: 1.0}
+- {verset: Acts.8.31, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.34, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.35, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.35, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.8.37, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.37, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.8.37, forme: "Fils", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.8.37, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.8.38, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.38, forme: "Philippe", occurrence: 2, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.39, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.8.39, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.8.39, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.40, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.8.40, forme: "Azot", occurrence: 1, entite: LIEU:azot, statut: propose, confiance: 1.0}
+- {verset: Acts.8.40, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.9.1, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.1, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.2, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.2, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.9.3, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.4, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.4, forme: "Saul", occurrence: 2, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.5, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.5, forme: "Seigneur", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.5, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.6, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.6, forme: "Seigneur", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.8, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.8, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.10, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.10, forme: "Ananias", occurrence: 1, entite: PERS:ananias-de-damas, statut: corrige}
+- {verset: Acts.9.10, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.10, forme: "Ananias", occurrence: 2, entite: PERS:ananias-de-damas, statut: corrige}
+- {verset: Acts.9.10, forme: "Seigneur", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.11, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.11, forme: "Judas", occurrence: 1, entite: PERS:judas-de-damas, statut: corrige}
+- {verset: Acts.9.11, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.11, forme: "Tarse", occurrence: 1, entite: LIEU:tarse, statut: propose, confiance: 1.0}
+- {verset: Acts.9.12, forme: "Ananias", occurrence: 1, entite: PERS:ananias-de-damas, statut: corrige}
+- {verset: Acts.9.12, forme: "Ananias", occurrence: 2, entite: PERS:ananias-de-damas, statut: corrige}
+- {verset: Acts.9.13, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.13, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.9.15, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.15, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.9.17, forme: "Ananias", occurrence: 1, entite: PERS:ananias-de-damas, statut: corrige}
+- {verset: Acts.9.17, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.17, forme: "Saul", occurrence: 2, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.17, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.17, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.17, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.9.19, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.19, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.20, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.20, forme: "Fils", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.9.20, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.9.21, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.9.22, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.22, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.9.22, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.22, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.22, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.9.23, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.9.24, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.26, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.9.26, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.27, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.27, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.9.27, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.27, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.9.27, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.28, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.9.28, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.29, forme: "Hellénistes", occurrence: 1, entite: PEUPLE:hellenistes, statut: propose, confiance: 1.0}
+- {verset: Acts.9.30, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.9.30, forme: "Tarse", occurrence: 1, entite: LIEU:tarse, statut: propose, confiance: 1.0}
+- {verset: Acts.9.31, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.9.31, forme: "Galilée", occurrence: 1, entite: LIEU:galilee, statut: propose, confiance: 1.0}
+- {verset: Acts.9.31, forme: "Samarie", occurrence: 1, entite: LIEU:samarie, statut: propose, confiance: 1.0}
+- {verset: Acts.9.31, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.31, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.9.32, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.9.32, forme: "Lydde", occurrence: 1, entite: LIEU:lydde, statut: propose, confiance: 1.0}
+- {verset: Acts.9.33, forme: "Énée", occurrence: 1, entite: PERS:enee, statut: propose, confiance: 1.0}
+- {verset: Acts.9.34, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.9.34, forme: "Énée", occurrence: 1, entite: PERS:enee, statut: propose, confiance: 1.0}
+- {verset: Acts.9.34, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.9.35, forme: "Lydde", occurrence: 1, entite: LIEU:lydde, statut: propose, confiance: 1.0}
+- {verset: Acts.9.35, forme: "Saron", occurrence: 1, entite: LIEU:saron, statut: propose, confiance: 1.0}
+- {verset: Acts.9.35, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.36, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.9.36, forme: "Tabitha", occurrence: 1, entite: PERS:tabitha, statut: propose, confiance: 1.0}
+- {verset: Acts.9.36, forme: "Dorcas", occurrence: 1, entite: PERS:tabitha, statut: propose, confiance: 1.0}
+- {verset: Acts.9.38, forme: "Lydde", occurrence: 1, entite: LIEU:lydde, statut: propose, confiance: 1.0}
+- {verset: Acts.9.38, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.9.38, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.9.39, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.9.39, forme: "Dorcas", occurrence: 1, entite: PERS:tabitha, statut: propose, confiance: 1.0}
+- {verset: Acts.9.40, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.9.40, forme: "Tabitha", occurrence: 1, entite: PERS:tabitha, statut: propose, confiance: 1.0}
+- {verset: Acts.9.40, forme: "Pierre", occurrence: 2, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.9.42, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.9.42, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.9.43, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.9.43, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.9.43, forme: "Simon", occurrence: 1, entite: PERS:simon-le-corroyeur, statut: corrige}
+- {verset: Acts.10.1, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.10.1, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.2, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.2, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.3, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.3, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.4, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.5, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.10.5, forme: "Simon", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 0.11}
+- {verset: Acts.10.5, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.6, forme: "Simon", occurrence: 1, entite: PERS:simon-le-corroyeur, statut: corrige}
+- {verset: Acts.10.7, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.8, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.10.9, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.13, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.14, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.14, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.10.15, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.17, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.17, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.17, forme: "Simon", occurrence: 1, entite: PERS:simon-le-corroyeur, statut: corrige}
+- {verset: Acts.10.18, forme: "Simon", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 0.11}
+- {verset: Acts.10.18, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.19, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.19, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.10.21, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.22, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.22, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.22, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.10.23, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.23, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.10.24, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.10.24, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.25, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.25, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.26, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.28, forme: "Juif", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.10.28, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.30, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.31, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.10.31, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.32, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.10.32, forme: "Simon", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 0.11}
+- {verset: Acts.10.32, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.32, forme: "Simon", occurrence: 2, entite: PERS:simon-le-corroyeur, statut: corrige}
+- {verset: Acts.10.33, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.33, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.10.34, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.34, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.36, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.10.36, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.10.36, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.10.37, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.10.37, forme: "Galilée", occurrence: 1, entite: LIEU:galilee, statut: propose, confiance: 1.0}
+- {verset: Acts.10.37, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.10.38, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.38, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.10.38, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.10.38, forme: "Nazareth", occurrence: 1, entite: LIEU:nazareth, statut: propose, confiance: 1.0}
+- {verset: Acts.10.38, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.39, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.10.39, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.10.40, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.41, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.42, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.10.42, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.44, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.44, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.10.45, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.45, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.10.46, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.10.47, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.10.47, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.10.48, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.1, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.11.1, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.11.2, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.11.2, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.11.4, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.11.5, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.11.7, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.11.8, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.9, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.11.11, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.11.12, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.11.12, forme: "Corneille", occurrence: 1, entite: PERS:corneille, statut: propose, confiance: 1.0}
+- {verset: Acts.11.13, forme: "Joppé", occurrence: 1, entite: LIEU:joppe, statut: propose, confiance: 1.0}
+- {verset: Acts.11.13, forme: "Simon", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 0.11}
+- {verset: Acts.11.13, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.11.15, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.11.16, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.16, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.11.16, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.11.17, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.11.17, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.17, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.11.17, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.11.18, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.11.18, forme: "Dieu", occurrence: 2, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.11.19, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.11.19, forme: "Phénicie", occurrence: 1, entite: LIEU:phenicie, statut: propose, confiance: 1.0}
+- {verset: Acts.11.19, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.11.19, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.11.19, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.11.20, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.11.20, forme: "Cyrène", occurrence: 1, entite: LIEU:cyrene, statut: propose, confiance: 1.0}
+- {verset: Acts.11.20, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.11.20, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.11.20, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.20, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.21, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.21, forme: "Seigneur", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.22, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.11.22, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.11.22, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.11.23, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.11.23, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.24, forme: "Esprit-Saint", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.11.24, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.11.25, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.11.25, forme: "Tarse", occurrence: 1, entite: LIEU:tarse, statut: propose, confiance: 1.0}
+- {verset: Acts.11.25, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.11.26, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.11.26, forme: "Antioche", occurrence: 2, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.11.27, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.11.27, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.11.28, forme: "Agabus", occurrence: 1, entite: PERS:agabus, statut: propose, confiance: 1.0}
+- {verset: Acts.11.28, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.11.28, forme: "Claude", occurrence: 1, entite: PERS:claude, statut: propose, confiance: 0.5}
+- {verset: Acts.11.29, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.11.30, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.11.30, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.12.1, forme: "Hérode", occurrence: 1, entite: PERS:herode-agrippa, statut: corrige}
+- {verset: Acts.12.2, forme: "Jacques", occurrence: 1, entite: PERS:jacques-fils-de-zebedee, statut: propose, confiance: 0.2}
+- {verset: Acts.12.2, forme: "Jean", occurrence: 1, entite: PERS:jean-apotre, statut: corrige}
+- {verset: Acts.12.3, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.12.3, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.4, forme: "Pâque", occurrence: 1, entite: AUTRE:paque, statut: propose, confiance: 1.0}
+- {verset: Acts.12.5, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.5, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.12.6, forme: "Hérode", occurrence: 1, entite: PERS:herode-agrippa, statut: corrige}
+- {verset: Acts.12.6, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.7, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.12.7, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.9, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.10, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.11, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.11, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.12.11, forme: "Hérode", occurrence: 1, entite: PERS:herode-agrippa, statut: corrige}
+- {verset: Acts.12.12, forme: "Marie", occurrence: 1, entite: PERS:marie-mere-de-marc, statut: corrige}
+- {verset: Acts.12.12, forme: "Jean", occurrence: 1, entite: PERS:jean-marc, statut: corrige}
+- {verset: Acts.12.12, forme: "Marc", occurrence: 1, entite: PERS:jean-marc, statut: propose, confiance: 1.0}
+- {verset: Acts.12.13, forme: "Rhode", occurrence: 1, entite: PERS:rhode, statut: propose, confiance: 1.0}
+- {verset: Acts.12.14, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.14, forme: "Pierre", occurrence: 2, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.16, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.17, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.17, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.12.17, forme: "Jacques", occurrence: 1, entite: PERS:jacques-frere-de-jesus, statut: corrige}
+- {verset: Acts.12.18, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.12.19, forme: "Hérode", occurrence: 1, entite: PERS:herode-agrippa, statut: corrige}
+- {verset: Acts.12.19, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.12.19, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.12.20, forme: "Hérode", occurrence: 1, entite: PERS:herode-agrippa, statut: corrige}
+- {verset: Acts.12.20, forme: "Tyriens", occurrence: 1, entite: PEUPLE:tyriens, statut: propose, confiance: 1.0}
+- {verset: Acts.12.20, forme: "Sidoniens", occurrence: 1, entite: PEUPLE:sidoniens, statut: propose, confiance: 1.0}
+- {verset: Acts.12.20, forme: "Blaste", occurrence: 1, entite: PERS:blaste, statut: propose, confiance: 1.0}
+- {verset: Acts.12.21, forme: "Hérode", occurrence: 1, entite: PERS:herode-agrippa, statut: corrige}
+- {verset: Acts.12.23, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.12.23, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.12.24, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.12.25, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.12.25, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.12.25, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.12.25, forme: "Jean", occurrence: 1, entite: PERS:jean-marc, statut: corrige}
+- {verset: Acts.12.25, forme: "Marc", occurrence: 1, entite: PERS:jean-marc, statut: propose, confiance: 1.0}
+- {verset: Acts.13.1, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.13.1, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.1, forme: "Siméon", occurrence: 1, entite: PERS:simeon-niger, statut: corrige}
+- {verset: Acts.13.1, forme: "Niger", occurrence: 1, entite: PERS:simeon-niger, statut: propose, confiance: 1.0}
+- {verset: Acts.13.1, forme: "Lucius", occurrence: 1, entite: PERS:lucius, statut: propose, confiance: 1.0}
+- {verset: Acts.13.1, forme: "Cyrène", occurrence: 1, entite: LIEU:cyrene, statut: propose, confiance: 1.0}
+- {verset: Acts.13.1, forme: "Manahen", occurrence: 1, entite: PERS:manahen, statut: propose, confiance: 1.0}
+- {verset: Acts.13.1, forme: "Hérode", occurrence: 1, entite: PERS:herode-antipas, statut: propose, confiance: 0.33}
+- {verset: Acts.13.1, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.13.2, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.13.2, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.13.2, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.2, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.13.4, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.4, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.13.4, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.13.4, forme: "Séleucie", occurrence: 1, entite: LIEU:seleucie, statut: propose, confiance: 1.0}
+- {verset: Acts.13.4, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.13.5, forme: "Salamine", occurrence: 1, entite: LIEU:salamine, statut: propose, confiance: 1.0}
+- {verset: Acts.13.5, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.5, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.13.5, forme: "Jean", occurrence: 1, entite: PERS:jean-marc, statut: corrige}
+- {verset: Acts.13.6, forme: "Paphos", occurrence: 1, entite: LIEU:paphos, statut: propose, confiance: 1.0}
+- {verset: Acts.13.6, forme: "Bar-Jésus", occurrence: 1, entite: PERS:elymas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.7, forme: "Sergius", occurrence: 1, entite: PERS:sergius-paulus, statut: propose, confiance: 1.0}
+- {verset: Acts.13.7, forme: "Paulus", occurrence: 1, entite: PERS:sergius-paulus, statut: propose, confiance: 1.0}
+- {verset: Acts.13.7, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.7, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.13.7, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.8, forme: "Élymas", occurrence: 1, entite: PERS:elymas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.9, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.13.9, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.9, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.13.10, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.13.11, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.13.12, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.13.13, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.13, forme: "Paphos", occurrence: 1, entite: LIEU:paphos, statut: propose, confiance: 1.0}
+- {verset: Acts.13.13, forme: "Perge", occurrence: 1, entite: LIEU:perge, statut: propose, confiance: 1.0}
+- {verset: Acts.13.13, forme: "Pamphylie", occurrence: 1, entite: LIEU:pamphylie, statut: propose, confiance: 1.0}
+- {verset: Acts.13.13, forme: "Jean", occurrence: 1, entite: PERS:jean-marc, statut: corrige}
+- {verset: Acts.13.13, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.13.14, forme: "Perge", occurrence: 1, entite: LIEU:perge, statut: propose, confiance: 1.0}
+- {verset: Acts.13.14, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-pisidie, statut: corrige}
+- {verset: Acts.13.14, forme: "Pisidie", occurrence: 1, entite: LIEU:pisidie, statut: propose, confiance: 1.0}
+- {verset: Acts.13.16, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.16, forme: "Israélites", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.13.16, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.17, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.17, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.13.17, forme: "Égypte", occurrence: 1, entite: LIEU:egypte, statut: propose, confiance: 1.0}
+- {verset: Acts.13.19, forme: "Canaan", occurrence: 1, entite: LIEU:canaan, statut: propose, confiance: 0.5}
+- {verset: Acts.13.20, forme: "Samuel", occurrence: 1, entite: PERS:samuel, statut: propose, confiance: 1.0}
+- {verset: Acts.13.21, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.21, forme: "Saül", occurrence: 1, entite: PERS:saul-fils-de-kis, statut: corrige}
+- {verset: Acts.13.21, forme: "Kis", occurrence: 1, entite: PERS:kis, statut: propose, confiance: 1.0}
+- {verset: Acts.13.21, forme: "Benjamin", occurrence: 1, entite: PERS:benjamin, statut: propose, confiance: 1.0}
+- {verset: Acts.13.22, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.13.22, forme: "David", occurrence: 2, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.13.22, forme: "Isaï", occurrence: 1, entite: PERS:isai, statut: propose, confiance: 1.0}
+- {verset: Acts.13.23, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.13.23, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.23, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.13.23, forme: "Sauveur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.13.23, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.13.24, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.13.24, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.13.25, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.13.26, forme: "Abraham", occurrence: 1, entite: PERS:abraham, statut: propose, confiance: 1.0}
+- {verset: Acts.13.26, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.27, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.13.27, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.13.28, forme: "Pilate", occurrence: 1, entite: PERS:pilate, statut: propose, confiance: 1.0}
+- {verset: Acts.13.30, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.31, forme: "Galilée", occurrence: 1, entite: LIEU:galilee, statut: propose, confiance: 1.0}
+- {verset: Acts.13.31, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.13.33, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.33, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.13.33, forme: "Fils", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.13.34, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.13.35, forme: "Saint", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.13.36, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.13.36, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.37, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.39, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.13.43, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.13.43, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.43, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.43, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.44, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.45, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.13.45, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.46, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.46, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.46, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.13.47, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.13.48, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.13.49, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.13.50, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.13.50, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.50, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.51, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.13.51, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.13.51, forme: "Icone", occurrence: 1, entite: LIEU:icone, statut: propose, confiance: 1.0}
+- {verset: Acts.13.52, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.14.1, forme: "Icone", occurrence: 1, entite: LIEU:icone, statut: propose, confiance: 1.0}
+- {verset: Acts.14.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.1, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.14.1, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.14.1, forme: "Juifs", occurrence: 2, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.14.1, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.14.2, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.14.3, forme: "Icone", occurrence: 1, entite: LIEU:icone, statut: propose, confiance: 1.0}
+- {verset: Acts.14.3, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.14.4, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.14.5, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.14.6, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.6, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.14.6, forme: "Lycaonie", occurrence: 1, entite: LIEU:lycaonie, statut: propose, confiance: 1.0}
+- {verset: Acts.14.6, forme: "Lystre", occurrence: 1, entite: LIEU:lystre, statut: propose, confiance: 1.0}
+- {verset: Acts.14.6, forme: "Derbe", occurrence: 1, entite: LIEU:derbe, statut: propose, confiance: 1.0}
+- {verset: Acts.14.8, forme: "Lystre", occurrence: 1, entite: LIEU:lystre, statut: propose, confiance: 1.0}
+- {verset: Acts.14.9, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.9, forme: "Paul", occurrence: 2, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.11, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.12, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.14.12, forme: "Jupiter", occurrence: 1, entite: AUTRE:jupiter, statut: propose, confiance: 1.0}
+- {verset: Acts.14.12, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.12, forme: "Mercure", occurrence: 1, entite: AUTRE:mercure, statut: propose, confiance: 1.0}
+- {verset: Acts.14.13, forme: "Jupiter", occurrence: 1, entite: AUTRE:jupiter, statut: propose, confiance: 1.0}
+- {verset: Acts.14.14, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.14.14, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.15, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.14.16, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.14.19, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-pisidie, statut: corrige}
+- {verset: Acts.14.19, forme: "Icone", occurrence: 1, entite: LIEU:icone, statut: propose, confiance: 1.0}
+- {verset: Acts.14.19, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.14.19, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.14.20, forme: "Derbe", occurrence: 1, entite: LIEU:derbe, statut: propose, confiance: 1.0}
+- {verset: Acts.14.20, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.14.21, forme: "Lystre", occurrence: 1, entite: LIEU:lystre, statut: propose, confiance: 1.0}
+- {verset: Acts.14.21, forme: "Icone", occurrence: 1, entite: LIEU:icone, statut: propose, confiance: 1.0}
+- {verset: Acts.14.21, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-pisidie, statut: corrige}
+- {verset: Acts.14.22, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.14.23, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.14.24, forme: "Pisidie", occurrence: 1, entite: LIEU:pisidie, statut: propose, confiance: 1.0}
+- {verset: Acts.14.24, forme: "Pamphylie", occurrence: 1, entite: LIEU:pamphylie, statut: propose, confiance: 1.0}
+- {verset: Acts.14.25, forme: "Perge", occurrence: 1, entite: LIEU:perge, statut: propose, confiance: 1.0}
+- {verset: Acts.14.25, forme: "Attalie", occurrence: 1, entite: LIEU:attalie, statut: propose, confiance: 1.0}
+- {verset: Acts.14.26, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.14.26, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.14.27, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.1, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.15.1, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.15.2, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.2, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.2, forme: "Paul", occurrence: 2, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.2, forme: "Barnabas", occurrence: 2, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.2, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.15.3, forme: "Phénicie", occurrence: 1, entite: LIEU:phenicie, statut: propose, confiance: 1.0}
+- {verset: Acts.15.3, forme: "Samarie", occurrence: 1, entite: LIEU:samarie, statut: propose, confiance: 1.0}
+- {verset: Acts.15.4, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.15.4, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.5, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.15.7, forme: "Pierre", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 1.0}
+- {verset: Acts.15.7, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.8, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.8, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.15.10, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.11, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.15.11, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.15.12, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.12, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.12, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.13, forme: "Jacques", occurrence: 1, entite: PERS:jacques-frere-de-jesus, statut: corrige}
+- {verset: Acts.15.14, forme: "Simon", occurrence: 1, entite: PERS:simon-pierre, statut: propose, confiance: 0.11}
+- {verset: Acts.15.14, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.16, forme: "David", occurrence: 1, entite: PERS:david, statut: propose, confiance: 1.0}
+- {verset: Acts.15.17, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.15.17, forme: "Seigneur", occurrence: 2, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.15.19, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.15.21, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.15.22, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.15.22, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.22, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.22, forme: "Jude", occurrence: 1, entite: PERS:jude-barsabas, statut: corrige}
+- {verset: Acts.15.22, forme: "Barsabas", occurrence: 1, entite: PERS:jude-barsabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.22, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.23, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.15.23, forme: "Syrie", occurrence: 1, entite: LIEU:syrie, statut: propose, confiance: 1.0}
+- {verset: Acts.15.23, forme: "Cilicie", occurrence: 1, entite: LIEU:cilicie, statut: propose, confiance: 1.0}
+- {verset: Acts.15.25, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.25, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.26, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.15.26, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.15.27, forme: "Jude", occurrence: 1, entite: PERS:jude-barsabas, statut: corrige}
+- {verset: Acts.15.27, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.28, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.15.30, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.15.32, forme: "Jude", occurrence: 1, entite: PERS:jude-barsabas, statut: corrige}
+- {verset: Acts.15.32, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.34, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.35, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.35, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.35, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.15.35, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.15.36, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.36, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.36, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.15.37, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.37, forme: "Jean", occurrence: 1, entite: PERS:jean-marc, statut: corrige}
+- {verset: Acts.15.37, forme: "Marc", occurrence: 1, entite: PERS:jean-marc, statut: propose, confiance: 1.0}
+- {verset: Acts.15.38, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.38, forme: "Pamphylie", occurrence: 1, entite: LIEU:pamphylie, statut: propose, confiance: 1.0}
+- {verset: Acts.15.39, forme: "Barnabas", occurrence: 1, entite: PERS:barnabas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.39, forme: "Marc", occurrence: 1, entite: PERS:jean-marc, statut: propose, confiance: 1.0}
+- {verset: Acts.15.39, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.15.40, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.15.40, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.15.40, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.15.41, forme: "Syrie", occurrence: 1, entite: LIEU:syrie, statut: propose, confiance: 1.0}
+- {verset: Acts.15.41, forme: "Cilicie", occurrence: 1, entite: LIEU:cilicie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.1, forme: "Derbe", occurrence: 1, entite: LIEU:derbe, statut: propose, confiance: 1.0}
+- {verset: Acts.16.1, forme: "Lystre", occurrence: 1, entite: LIEU:lystre, statut: propose, confiance: 1.0}
+- {verset: Acts.16.1, forme: "Timothée", occurrence: 1, entite: PERS:timothee, statut: propose, confiance: 1.0}
+- {verset: Acts.16.2, forme: "Lystre", occurrence: 1, entite: LIEU:lystre, statut: propose, confiance: 1.0}
+- {verset: Acts.16.2, forme: "Icone", occurrence: 1, entite: LIEU:icone, statut: propose, confiance: 1.0}
+- {verset: Acts.16.3, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.3, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.16.4, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.16.6, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.16.6, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.6, forme: "Phrygie", occurrence: 1, entite: LIEU:phrygie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.6, forme: "Galatie", occurrence: 1, entite: LIEU:galatie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.7, forme: "Mysie", occurrence: 1, entite: LIEU:mysie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.7, forme: "Bithynie", occurrence: 1, entite: LIEU:bithynie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.7, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.16.7, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.16.8, forme: "Mysie", occurrence: 1, entite: LIEU:mysie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.8, forme: "Troas", occurrence: 1, entite: LIEU:troas, statut: propose, confiance: 1.0}
+- {verset: Acts.16.9, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.9, forme: "Macédonien", occurrence: 1, entite: PEUPLE:macedoniens, statut: propose, confiance: 1.0}
+- {verset: Acts.16.9, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.16.10, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.10, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.16.10, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.16.11, forme: "Troas", occurrence: 1, entite: LIEU:troas, statut: propose, confiance: 1.0}
+- {verset: Acts.16.11, forme: "Samothrace", occurrence: 1, entite: LIEU:samothrace, statut: propose, confiance: 1.0}
+- {verset: Acts.16.11, forme: "Néapolis", occurrence: 1, entite: LIEU:neapolis, statut: propose, confiance: 1.0}
+- {verset: Acts.16.12, forme: "Philippes", occurrence: 1, entite: LIEU:philippes, statut: propose, confiance: 1.0}
+- {verset: Acts.16.12, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.16.14, forme: "Lydie", occurrence: 1, entite: PERS:lydie, statut: propose, confiance: 1.0}
+- {verset: Acts.16.14, forme: "Thyatire", occurrence: 1, entite: LIEU:thyatire, statut: propose, confiance: 1.0}
+- {verset: Acts.16.14, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.16.14, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.16.14, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.15, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.16.16, forme: "Python", occurrence: 1, entite: AUTRE:python, statut: propose, confiance: 1.0}
+- {verset: Acts.16.17, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.17, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.16.17, forme: "Très-Haut", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.16.18, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.18, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.16.19, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.19, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.16.21, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.16.21, forme: "Romains", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.16.25, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.25, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.16.25, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.16.28, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.29, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.29, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.16.31, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.31, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.16.31, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.16.31, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.16.32, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.16.34, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.16.36, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.37, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.16.37, forme: "Romains", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.16.38, forme: "Romains", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.16.40, forme: "Lydie", occurrence: 1, entite: PERS:lydie, statut: propose, confiance: 1.0}
+- {verset: Acts.17.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.1, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.17.1, forme: "Amphipolis", occurrence: 1, entite: LIEU:amphipolis, statut: propose, confiance: 1.0}
+- {verset: Acts.17.1, forme: "Apollonie", occurrence: 1, entite: LIEU:apollonie, statut: propose, confiance: 1.0}
+- {verset: Acts.17.1, forme: "Thessalonique", occurrence: 1, entite: LIEU:thessalonique, statut: propose, confiance: 1.0}
+- {verset: Acts.17.1, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.17.2, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.3, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.17.3, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.17.3, forme: "Christ", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.17.4, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.4, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.17.4, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.17.4, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.17.5, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.17.5, forme: "Jason", occurrence: 1, entite: PERS:jason, statut: propose, confiance: 1.0}
+- {verset: Acts.17.5, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.5, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.17.6, forme: "Jason", occurrence: 1, entite: PERS:jason, statut: propose, confiance: 1.0}
+- {verset: Acts.17.6, forme: "Jason", occurrence: 2, entite: PERS:jason, statut: propose, confiance: 1.0}
+- {verset: Acts.17.7, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.17.7, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.17.9, forme: "Jason", occurrence: 1, entite: PERS:jason, statut: propose, confiance: 1.0}
+- {verset: Acts.17.10, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.10, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.17.10, forme: "Bérée", occurrence: 1, entite: LIEU:beree, statut: propose, confiance: 1.0}
+- {verset: Acts.17.10, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.17.11, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.17.11, forme: "Thessalonique", occurrence: 1, entite: LIEU:thessalonique, statut: propose, confiance: 1.0}
+- {verset: Acts.17.13, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.17.13, forme: "Thessalonique", occurrence: 1, entite: LIEU:thessalonique, statut: propose, confiance: 1.0}
+- {verset: Acts.17.13, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.13, forme: "Bérée", occurrence: 1, entite: LIEU:beree, statut: propose, confiance: 1.0}
+- {verset: Acts.17.13, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.17.14, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.14, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.17.14, forme: "Timothée", occurrence: 1, entite: PERS:timothee, statut: propose, confiance: 1.0}
+- {verset: Acts.17.14, forme: "Bérée", occurrence: 1, entite: LIEU:beree, statut: propose, confiance: 1.0}
+- {verset: Acts.17.15, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.15, forme: "Athènes", occurrence: 1, entite: LIEU:athenes, statut: propose, confiance: 1.0}
+- {verset: Acts.17.15, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.17.15, forme: "Timothée", occurrence: 1, entite: PERS:timothee, statut: propose, confiance: 1.0}
+- {verset: Acts.17.16, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.16, forme: "Athènes", occurrence: 1, entite: LIEU:athenes, statut: propose, confiance: 1.0}
+- {verset: Acts.17.17, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.17.17, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.17.18, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.17.19, forme: "Aréopage", occurrence: 1, entite: LIEU:areopage, statut: propose, confiance: 1.0}
+- {verset: Acts.17.21, forme: "Athéniens", occurrence: 1, entite: PEUPLE:atheniens, statut: propose, confiance: 1.0}
+- {verset: Acts.17.21, forme: "Athènes", occurrence: 1, entite: LIEU:athenes, statut: propose, confiance: 1.0}
+- {verset: Acts.17.22, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.22, forme: "Aréopage", occurrence: 1, entite: LIEU:areopage, statut: propose, confiance: 1.0}
+- {verset: Acts.17.22, forme: "Athéniens", occurrence: 1, entite: PEUPLE:atheniens, statut: propose, confiance: 1.0}
+- {verset: Acts.17.24, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.17.24, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.17.27, forme: "Seigneur", occurrence: 1, entite: PERS:dieu, statut: corrige}
+- {verset: Acts.17.29, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.17.30, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.17.33, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.17.34, forme: "Denys", occurrence: 1, entite: PERS:denys, statut: propose, confiance: 1.0}
+- {verset: Acts.17.34, forme: "Damaris", occurrence: 1, entite: PERS:damaris, statut: propose, confiance: 1.0}
+- {verset: Acts.18.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.1, forme: "Athènes", occurrence: 1, entite: LIEU:athenes, statut: propose, confiance: 1.0}
+- {verset: Acts.18.1, forme: "Corinthe", occurrence: 1, entite: LIEU:corinthe, statut: propose, confiance: 1.0}
+- {verset: Acts.18.2, forme: "Juif", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.2, forme: "Aquilas", occurrence: 1, entite: PERS:aquilas, statut: propose, confiance: 1.0}
+- {verset: Acts.18.2, forme: "Pont", occurrence: 1, entite: LIEU:pont, statut: propose, confiance: 1.0}
+- {verset: Acts.18.2, forme: "Italie", occurrence: 1, entite: LIEU:italie, statut: propose, confiance: 1.0}
+- {verset: Acts.18.2, forme: "Priscille", occurrence: 1, entite: PERS:priscille, statut: propose, confiance: 1.0}
+- {verset: Acts.18.2, forme: "Claude", occurrence: 1, entite: PERS:claude, statut: propose, confiance: 0.5}
+- {verset: Acts.18.2, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.2, forme: "Rome", occurrence: 1, entite: LIEU:rome, statut: propose, confiance: 1.0}
+- {verset: Acts.18.4, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.4, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.4, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.5, forme: "Silas", occurrence: 1, entite: PERS:silas, statut: propose, confiance: 1.0}
+- {verset: Acts.18.5, forme: "Timothée", occurrence: 1, entite: PERS:timothee, statut: propose, confiance: 1.0}
+- {verset: Acts.18.5, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.18.5, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.5, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.18.5, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.18.6, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.6, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.7, forme: "Justus", occurrence: 1, entite: PERS:justus, statut: corrige}
+- {verset: Acts.18.7, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.18.8, forme: "Crispus", occurrence: 1, entite: PERS:crispus, statut: propose, confiance: 1.0}
+- {verset: Acts.18.8, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.18.8, forme: "Corinthiens", occurrence: 1, entite: PEUPLE:corinthiens, statut: propose, confiance: 1.0}
+- {verset: Acts.18.8, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.9, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.18.9, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.11, forme: "Corinthiens", occurrence: 1, entite: PEUPLE:corinthiens, statut: propose, confiance: 1.0}
+- {verset: Acts.18.11, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.18.12, forme: "Gallion", occurrence: 1, entite: PERS:gallion, statut: propose, confiance: 1.0}
+- {verset: Acts.18.12, forme: "Achaïe", occurrence: 1, entite: LIEU:achaie, statut: propose, confiance: 1.0}
+- {verset: Acts.18.12, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.12, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.13, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.18.14, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.14, forme: "Gallion", occurrence: 1, entite: PERS:gallion, statut: propose, confiance: 1.0}
+- {verset: Acts.18.14, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.14, forme: "Juifs", occurrence: 2, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.17, forme: "Sosthène", occurrence: 1, entite: PERS:sosthene, statut: propose, confiance: 1.0}
+- {verset: Acts.18.17, forme: "Gallion", occurrence: 1, entite: PERS:gallion, statut: propose, confiance: 1.0}
+- {verset: Acts.18.18, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.18, forme: "Corinthe", occurrence: 1, entite: LIEU:corinthe, statut: propose, confiance: 1.0}
+- {verset: Acts.18.18, forme: "Syrie", occurrence: 1, entite: LIEU:syrie, statut: propose, confiance: 1.0}
+- {verset: Acts.18.18, forme: "Priscille", occurrence: 1, entite: PERS:priscille, statut: propose, confiance: 1.0}
+- {verset: Acts.18.18, forme: "Aquilas", occurrence: 1, entite: PERS:aquilas, statut: propose, confiance: 1.0}
+- {verset: Acts.18.18, forme: "Cenchrées", occurrence: 1, entite: LIEU:cenchrees, statut: propose, confiance: 1.0}
+- {verset: Acts.18.19, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.18.19, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.19, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.21, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.18.21, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.18.21, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.18.22, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.18.22, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.18.22, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.18.23, forme: "Antioche", occurrence: 1, entite: LIEU:antioche-de-syrie, statut: propose, confiance: 0.5}
+- {verset: Acts.18.23, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.18.23, forme: "Galatie", occurrence: 1, entite: LIEU:galatie, statut: propose, confiance: 1.0}
+- {verset: Acts.18.23, forme: "Phrygie", occurrence: 1, entite: LIEU:phrygie, statut: propose, confiance: 1.0}
+- {verset: Acts.18.24, forme: "Juif", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.24, forme: "Apollos", occurrence: 1, entite: PERS:apollos, statut: propose, confiance: 1.0}
+- {verset: Acts.18.24, forme: "Alexandrie", occurrence: 1, entite: LIEU:alexandrie, statut: propose, confiance: 1.0}
+- {verset: Acts.18.24, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.18.25, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.18.25, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.18.25, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.18.26, forme: "Aquilas", occurrence: 1, entite: PERS:aquilas, statut: propose, confiance: 1.0}
+- {verset: Acts.18.26, forme: "Priscille", occurrence: 1, entite: PERS:priscille, statut: propose, confiance: 1.0}
+- {verset: Acts.18.26, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.18.27, forme: "Achaïe", occurrence: 1, entite: LIEU:achaie, statut: propose, confiance: 1.0}
+- {verset: Acts.18.27, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.18.28, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.18.28, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.18.28, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.19.1, forme: "Apollos", occurrence: 1, entite: PERS:apollos, statut: propose, confiance: 1.0}
+- {verset: Acts.19.1, forme: "Corinthe", occurrence: 1, entite: LIEU:corinthe, statut: propose, confiance: 1.0}
+- {verset: Acts.19.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.1, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.19.1, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.19.2, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.19.2, forme: "Saint-Esprit", occurrence: 2, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.19.3, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.19.4, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.4, forme: "Jean", occurrence: 1, entite: PERS:jean-baptiste, statut: propose, confiance: 0.25}
+- {verset: Acts.19.4, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.5, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.5, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.6, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.6, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.19.8, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.8, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.19.9, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.9, forme: "Tyrannus", occurrence: 1, entite: PERS:tyrannus, statut: propose, confiance: 1.0}
+- {verset: Acts.19.10, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.19.10, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.19.10, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.19.10, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.11, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.19.11, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.13, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.13, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.13, forme: "Jésus", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.13, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.14, forme: "Scéva", occurrence: 1, entite: PERS:sceva, statut: propose, confiance: 1.0}
+- {verset: Acts.19.14, forme: "Juif", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.19.15, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.15, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.17, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.19.17, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.19.17, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.19.17, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.17, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.20, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.21, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.21, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.19.21, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.19.21, forme: "Achaïe", occurrence: 1, entite: LIEU:achaie, statut: propose, confiance: 1.0}
+- {verset: Acts.19.21, forme: "Rome", occurrence: 1, entite: LIEU:rome, statut: propose, confiance: 1.0}
+- {verset: Acts.19.22, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.19.22, forme: "Timothée", occurrence: 1, entite: PERS:timothee, statut: propose, confiance: 1.0}
+- {verset: Acts.19.22, forme: "Éraste", occurrence: 1, entite: PERS:eraste, statut: propose, confiance: 1.0}
+- {verset: Acts.19.22, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.19.23, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.19.24, forme: "Démétrius", occurrence: 1, entite: PERS:demetrius, statut: propose, confiance: 1.0}
+- {verset: Acts.19.24, forme: "Diane", occurrence: 1, entite: AUTRE:diane, statut: propose, confiance: 1.0}
+- {verset: Acts.19.26, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.19.26, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.19.26, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.27, forme: "Diane", occurrence: 1, entite: AUTRE:diane, statut: propose, confiance: 1.0}
+- {verset: Acts.19.27, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.19.28, forme: "Diane", occurrence: 1, entite: AUTRE:diane, statut: propose, confiance: 1.0}
+- {verset: Acts.19.28, forme: "Éphésiens", occurrence: 1, entite: PEUPLE:ephesiens, statut: propose, confiance: 1.0}
+- {verset: Acts.19.29, forme: "Gaïus", occurrence: 1, entite: PERS:gaius-de-macedoine, statut: propose, confiance: 0.5}
+- {verset: Acts.19.29, forme: "Aristarque", occurrence: 1, entite: PERS:aristarque, statut: propose, confiance: 1.0}
+- {verset: Acts.19.29, forme: "Macédoniens", occurrence: 1, entite: PEUPLE:macedoniens, statut: propose, confiance: 1.0}
+- {verset: Acts.19.29, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.30, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.19.31, forme: "Asiarques", occurrence: 1, entite: AUTRE:asiarques, statut: propose, confiance: 1.0}
+- {verset: Acts.19.33, forme: "Alexandre", occurrence: 1, entite: PERS:alexandre-dephese, statut: corrige}
+- {verset: Acts.19.33, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.19.33, forme: "Alexandre", occurrence: 2, entite: PERS:alexandre-dephese, statut: corrige}
+- {verset: Acts.19.34, forme: "Juif", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.19.34, forme: "Diane", occurrence: 1, entite: AUTRE:diane, statut: propose, confiance: 1.0}
+- {verset: Acts.19.34, forme: "Éphésiens", occurrence: 1, entite: PEUPLE:ephesiens, statut: propose, confiance: 1.0}
+- {verset: Acts.19.35, forme: "Éphésiens", occurrence: 1, entite: PEUPLE:ephesiens, statut: propose, confiance: 1.0}
+- {verset: Acts.19.35, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.19.35, forme: "Diane", occurrence: 1, entite: AUTRE:diane, statut: propose, confiance: 1.0}
+- {verset: Acts.19.38, forme: "Démétrius", occurrence: 1, entite: PERS:demetrius, statut: propose, confiance: 1.0}
+- {verset: Acts.20.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.20.1, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.20.3, forme: "Grèce", occurrence: 1, entite: LIEU:grece, statut: propose, confiance: 1.0}
+- {verset: Acts.20.3, forme: "Syrie", occurrence: 1, entite: LIEU:syrie, statut: propose, confiance: 1.0}
+- {verset: Acts.20.3, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.20.3, forme: "Macédoine", occurrence: 1, entite: LIEU:macedoine, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Sopater", occurrence: 1, entite: PERS:sopater, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Bérée", occurrence: 1, entite: LIEU:beree, statut: propose, confiance: 0.5}
+- {verset: Acts.20.4, forme: "Pyrrhus", occurrence: 1, entite: PERS:pyrrhus, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Aristarque", occurrence: 1, entite: PERS:aristarque, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Thessalonique", occurrence: 1, entite: LIEU:thessalonique, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Gaïus", occurrence: 1, entite: PERS:gaius-de-derbe, statut: corrige}
+- {verset: Acts.20.4, forme: "Derbe", occurrence: 1, entite: LIEU:derbe, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Timothée", occurrence: 1, entite: PERS:timothee, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Tychique", occurrence: 1, entite: PERS:tychique, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Trophime", occurrence: 1, entite: PERS:trophime, statut: propose, confiance: 1.0}
+- {verset: Acts.20.4, forme: "Asie", occurrence: 2, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.20.5, forme: "Troas", occurrence: 1, entite: LIEU:troas, statut: propose, confiance: 1.0}
+- {verset: Acts.20.6, forme: "Philippes", occurrence: 1, entite: LIEU:philippes, statut: propose, confiance: 1.0}
+- {verset: Acts.20.6, forme: "Troas", occurrence: 1, entite: LIEU:troas, statut: propose, confiance: 1.0}
+- {verset: Acts.20.7, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.20.9, forme: "Eutychus", occurrence: 1, entite: PERS:eutychus, statut: propose, confiance: 1.0}
+- {verset: Acts.20.9, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.20.10, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.20.13, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.20.13, forme: "Assos", occurrence: 1, entite: LIEU:assos, statut: propose, confiance: 1.0}
+- {verset: Acts.20.14, forme: "Assos", occurrence: 1, entite: LIEU:assos, statut: propose, confiance: 1.0}
+- {verset: Acts.20.14, forme: "Mytilène", occurrence: 1, entite: LIEU:mytilene, statut: propose, confiance: 1.0}
+- {verset: Acts.20.15, forme: "Chios", occurrence: 1, entite: LIEU:chios, statut: propose, confiance: 1.0}
+- {verset: Acts.20.15, forme: "Samos", occurrence: 1, entite: LIEU:samos, statut: propose, confiance: 1.0}
+- {verset: Acts.20.15, forme: "Milet", occurrence: 1, entite: LIEU:milet, statut: propose, confiance: 1.0}
+- {verset: Acts.20.16, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.20.16, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.20.16, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.20.16, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.20.16, forme: "Pentecôte", occurrence: 1, entite: AUTRE:pentecote, statut: propose, confiance: 1.0}
+- {verset: Acts.20.17, forme: "Milet", occurrence: 1, entite: LIEU:milet, statut: propose, confiance: 1.0}
+- {verset: Acts.20.17, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.20.17, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.20.18, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.20.19, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.20.19, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.20.21, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.20.21, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.20.21, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.20.21, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.20.21, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.20.22, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.20.22, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.20.23, forme: "Esprit-Saint", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.20.24, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.20.24, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.20.24, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.20.25, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.20.27, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.20.28, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.20.28, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.20.32, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.20.35, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.20.37, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.1, forme: "Cos", occurrence: 1, entite: LIEU:cos, statut: propose, confiance: 1.0}
+- {verset: Acts.21.1, forme: "Rhodes", occurrence: 1, entite: LIEU:rhodes, statut: propose, confiance: 1.0}
+- {verset: Acts.21.1, forme: "Patara", occurrence: 1, entite: LIEU:patara, statut: propose, confiance: 1.0}
+- {verset: Acts.21.2, forme: "Phénicie", occurrence: 1, entite: LIEU:phenicie, statut: propose, confiance: 1.0}
+- {verset: Acts.21.3, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.21.3, forme: "Syrie", occurrence: 1, entite: LIEU:syrie, statut: propose, confiance: 1.0}
+- {verset: Acts.21.3, forme: "Tyr", occurrence: 1, entite: LIEU:tyr, statut: propose, confiance: 1.0}
+- {verset: Acts.21.4, forme: "Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.21.4, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.4, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.21.7, forme: "Tyr", occurrence: 1, entite: LIEU:tyr, statut: propose, confiance: 1.0}
+- {verset: Acts.21.7, forme: "Ptolémaïs", occurrence: 1, entite: LIEU:ptolemais, statut: propose, confiance: 1.0}
+- {verset: Acts.21.8, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.21.8, forme: "Philippe", occurrence: 1, entite: PERS:philippe-levangeliste, statut: corrige}
+- {verset: Acts.21.10, forme: "Agabus", occurrence: 1, entite: PERS:agabus, statut: propose, confiance: 1.0}
+- {verset: Acts.21.10, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.21.11, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.11, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.21.11, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.21.11, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.21.12, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.12, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.21.13, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.21.13, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.21.13, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.21.14, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.21.15, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.21.16, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.21.16, forme: "Mnason", occurrence: 1, entite: PERS:mnason, statut: propose, confiance: 1.0}
+- {verset: Acts.21.16, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.21.17, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.21.18, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.18, forme: "Jacques", occurrence: 1, entite: PERS:jacques-frere-de-jesus, statut: corrige}
+- {verset: Acts.21.19, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.21.20, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.21.20, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.21.21, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.21.21, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.21.26, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.27, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.21.27, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.21.27, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.28, forme: "Israélites", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.21.28, forme: "Grecs", occurrence: 1, entite: PEUPLE:grecs, statut: propose, confiance: 1.0}
+- {verset: Acts.21.29, forme: "Trophime", occurrence: 1, entite: PERS:trophime, statut: propose, confiance: 1.0}
+- {verset: Acts.21.29, forme: "Éphèse", occurrence: 1, entite: LIEU:ephese, statut: propose, confiance: 1.0}
+- {verset: Acts.21.29, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.30, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.31, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.21.32, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.35, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.37, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.38, forme: "Égyptien", occurrence: 1, entite: PEUPLE:egyptiens, statut: propose, confiance: 1.0}
+- {verset: Acts.21.39, forme: "Juif", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.21.39, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.39, forme: "Tarse", occurrence: 1, entite: LIEU:tarse, statut: propose, confiance: 1.0}
+- {verset: Acts.21.39, forme: "Cilicie", occurrence: 1, entite: LIEU:cilicie, statut: propose, confiance: 1.0}
+- {verset: Acts.21.40, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.21.40, forme: "Paul", occurrence: 2, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.22.2, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.22.3, forme: "Juif", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.22.3, forme: "Tarse", occurrence: 1, entite: LIEU:tarse, statut: propose, confiance: 1.0}
+- {verset: Acts.22.3, forme: "Cilicie", occurrence: 1, entite: LIEU:cilicie, statut: propose, confiance: 1.0}
+- {verset: Acts.22.3, forme: "Gamaliel", occurrence: 1, entite: PERS:gamaliel, statut: propose, confiance: 1.0}
+- {verset: Acts.22.3, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.22.5, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.22.5, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.22.6, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.22.7, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.22.7, forme: "Saul", occurrence: 2, entite: PERS:paul, statut: corrige}
+- {verset: Acts.22.8, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.22.8, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.22.8, forme: "Nazareth", occurrence: 1, entite: LIEU:nazareth, statut: propose, confiance: 1.0}
+- {verset: Acts.22.9, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.22.10, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.22.10, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.22.11, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.22.12, forme: "Ananias", occurrence: 1, entite: PERS:ananias-de-damas, statut: corrige}
+- {verset: Acts.22.12, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.22.12, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.22.13, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.22.14, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.22.16, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.22.17, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.22.18, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.22.18, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.22.19, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.22.20, forme: "Étienne", occurrence: 1, entite: PERS:etienne, statut: propose, confiance: 1.0}
+- {verset: Acts.22.24, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.22.25, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.22.26, forme: "Romain", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.22.27, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.22.27, forme: "Romain", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.22.28, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.22.29, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.22.29, forme: "Romain", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.22.30, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.22.30, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.1, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.23.2, forme: "Ananias", occurrence: 1, entite: PERS:ananias-le-sacrificateur, statut: corrige}
+- {verset: Acts.23.3, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.3, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.23.4, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.23.5, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.6, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.10, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.11, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.23.11, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.11, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.23.11, forme: "Rome", occurrence: 1, entite: LIEU:rome, statut: propose, confiance: 1.0}
+- {verset: Acts.23.12, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.23.12, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.14, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.16, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.16, forme: "Paul", occurrence: 2, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.17, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.18, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.20, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.23.20, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.23, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.23.24, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.24, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.23.26, forme: "Claude", occurrence: 1, entite: PERS:lysias, statut: corrige}
+- {verset: Acts.23.26, forme: "Lysias", occurrence: 1, entite: PERS:lysias, statut: propose, confiance: 1.0}
+- {verset: Acts.23.26, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.23.27, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.23.27, forme: "Romain", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.23.30, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.23.31, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.31, forme: "Antipatris", occurrence: 1, entite: LIEU:antipatris, statut: propose, confiance: 1.0}
+- {verset: Acts.23.33, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.23.33, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.34, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.23.34, forme: "Cilicie", occurrence: 1, entite: LIEU:cilicie, statut: propose, confiance: 1.0}
+- {verset: Acts.23.35, forme: "Hérode", occurrence: 1, entite: PERS:herode-le-grand, statut: corrige}
+- {verset: Acts.24.1, forme: "Ananias", occurrence: 1, entite: PERS:ananias-le-sacrificateur, statut: corrige}
+- {verset: Acts.24.1, forme: "Tertulle", occurrence: 1, entite: PERS:tertulle, statut: propose, confiance: 1.0}
+- {verset: Acts.24.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.24.2, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.24.2, forme: "Tertulle", occurrence: 1, entite: PERS:tertulle, statut: propose, confiance: 1.0}
+- {verset: Acts.24.3, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.24.5, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.24.5, forme: "Nazaréens", occurrence: 1, entite: AUTRE:nazareens, statut: propose, confiance: 1.0}
+- {verset: Acts.24.7, forme: "Lysias", occurrence: 1, entite: PERS:lysias, statut: propose, confiance: 1.0}
+- {verset: Acts.24.9, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.24.10, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.24.11, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.24.14, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.24.15, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.24.16, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.24.18, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.24.18, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.24.22, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.24.22, forme: "Lysias", occurrence: 1, entite: PERS:lysias, statut: propose, confiance: 1.0}
+- {verset: Acts.24.23, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.24.24, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.24.24, forme: "Drusille", occurrence: 1, entite: PERS:drusille, statut: propose, confiance: 1.0}
+- {verset: Acts.24.24, forme: "Juive", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.24.24, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.24.24, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.24.25, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.24.25, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.24.26, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.24.27, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.24.27, forme: "Porcius", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.24.27, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.24.27, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.24.27, forme: "Félix", occurrence: 2, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.24.27, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.1, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.1, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.25.1, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.25.2, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.25.2, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.3, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.25.4, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.4, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.4, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.25.6, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.6, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.25.6, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.7, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.25.7, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.25.8, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.8, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.25.8, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.25.9, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.9, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.25.9, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.9, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.25.10, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.10, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.25.10, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.25.11, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.25.12, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.12, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.25.12, forme: "César", occurrence: 2, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.25.13, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.25.13, forme: "Bérénice", occurrence: 1, entite: PERS:berenice, statut: propose, confiance: 1.0}
+- {verset: Acts.25.13, forme: "Césarée", occurrence: 1, entite: LIEU:cesaree, statut: corrige}
+- {verset: Acts.25.13, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.14, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.14, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.14, forme: "Félix", occurrence: 1, entite: PERS:felix, statut: propose, confiance: 1.0}
+- {verset: Acts.25.15, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.25.15, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.25.16, forme: "Romains", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.25.19, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.25.19, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.20, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.25.21, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.21, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.25.22, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.25.22, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.22, forme: "Festus", occurrence: 2, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.23, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.25.23, forme: "Bérénice", occurrence: 1, entite: PERS:berenice, statut: propose, confiance: 1.0}
+- {verset: Acts.25.23, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.23, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.25.24, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.25.24, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.25.24, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.25.24, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.25.26, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.26.1, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.26.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.26.1, forme: "Paul", occurrence: 2, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.26.2, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.26.2, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.26.4, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.26.4, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.26.6, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.26.7, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.26.7, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.26.8, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.26.9, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.26.9, forme: "Nazareth", occurrence: 1, entite: LIEU:nazareth, statut: propose, confiance: 1.0}
+- {verset: Acts.26.10, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.26.12, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.26.14, forme: "Saul", occurrence: 1, entite: PERS:paul, statut: corrige}
+- {verset: Acts.26.14, forme: "Saul", occurrence: 2, entite: PERS:paul, statut: corrige}
+- {verset: Acts.26.15, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.26.15, forme: "Seigneur", occurrence: 2, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.26.15, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.26.18, forme: "Satan", occurrence: 1, entite: AUTRE:satan, statut: propose, confiance: 1.0}
+- {verset: Acts.26.18, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.26.19, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.26.20, forme: "Damas", occurrence: 1, entite: LIEU:damas, statut: propose, confiance: 1.0}
+- {verset: Acts.26.20, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.26.20, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.26.20, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.26.21, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.26.22, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.26.22, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.26.23, forme: "Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
+- {verset: Acts.26.24, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.26.24, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.26.25, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.26.25, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.26.27, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.26.28, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.26.28, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.26.29, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.26.29, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.26.30, forme: "Bérénice", occurrence: 1, entite: PERS:berenice, statut: propose, confiance: 1.0}
+- {verset: Acts.26.32, forme: "Agrippa", occurrence: 1, entite: PERS:agrippa, statut: propose, confiance: 1.0}
+- {verset: Acts.26.32, forme: "Festus", occurrence: 1, entite: PERS:festus, statut: propose, confiance: 1.0}
+- {verset: Acts.26.32, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.27.1, forme: "Italie", occurrence: 1, entite: LIEU:italie, statut: propose, confiance: 1.0}
+- {verset: Acts.27.1, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.1, forme: "Julius", occurrence: 1, entite: PERS:julius, statut: propose, confiance: 1.0}
+- {verset: Acts.27.2, forme: "Adramytte", occurrence: 1, entite: LIEU:adramytte, statut: propose, confiance: 1.0}
+- {verset: Acts.27.2, forme: "Asie", occurrence: 1, entite: LIEU:asie, statut: propose, confiance: 1.0}
+- {verset: Acts.27.2, forme: "Aristarque", occurrence: 1, entite: PERS:aristarque, statut: propose, confiance: 1.0}
+- {verset: Acts.27.2, forme: "Macédonien", occurrence: 1, entite: PEUPLE:macedoniens, statut: propose, confiance: 1.0}
+- {verset: Acts.27.2, forme: "Thessalonique", occurrence: 1, entite: LIEU:thessalonique, statut: propose, confiance: 1.0}
+- {verset: Acts.27.3, forme: "Sidon", occurrence: 1, entite: LIEU:sidon, statut: propose, confiance: 0.5}
+- {verset: Acts.27.3, forme: "Julius", occurrence: 1, entite: PERS:julius, statut: propose, confiance: 1.0}
+- {verset: Acts.27.3, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.4, forme: "Chypre", occurrence: 1, entite: LIEU:chypre, statut: propose, confiance: 1.0}
+- {verset: Acts.27.5, forme: "Cilicie", occurrence: 1, entite: LIEU:cilicie, statut: propose, confiance: 1.0}
+- {verset: Acts.27.5, forme: "Pamphylie", occurrence: 1, entite: LIEU:pamphylie, statut: propose, confiance: 1.0}
+- {verset: Acts.27.5, forme: "Myra", occurrence: 1, entite: LIEU:myra, statut: propose, confiance: 1.0}
+- {verset: Acts.27.5, forme: "Lycie", occurrence: 1, entite: LIEU:lycie, statut: propose, confiance: 1.0}
+- {verset: Acts.27.6, forme: "Alexandrie", occurrence: 1, entite: LIEU:alexandrie, statut: propose, confiance: 1.0}
+- {verset: Acts.27.6, forme: "Italie", occurrence: 1, entite: LIEU:italie, statut: propose, confiance: 1.0}
+- {verset: Acts.27.7, forme: "Cnide", occurrence: 1, entite: LIEU:cnide, statut: propose, confiance: 1.0}
+- {verset: Acts.27.7, forme: "Crète", occurrence: 1, entite: LIEU:crete, statut: propose, confiance: 1.0}
+- {verset: Acts.27.7, forme: "Salmone", occurrence: 1, entite: LIEU:salmone, statut: propose, confiance: 1.0}
+- {verset: Acts.27.8, forme: "Lasée", occurrence: 1, entite: LIEU:lasee, statut: propose, confiance: 1.0}
+- {verset: Acts.27.10, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.11, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.12, forme: "Phénix", occurrence: 1, entite: LIEU:phenix, statut: propose, confiance: 1.0}
+- {verset: Acts.27.12, forme: "Crète", occurrence: 1, entite: LIEU:crete, statut: propose, confiance: 1.0}
+- {verset: Acts.27.13, forme: "Crète", occurrence: 1, entite: LIEU:crete, statut: propose, confiance: 1.0}
+- {verset: Acts.27.14, forme: "Euraquilon", occurrence: 1, entite: AUTRE:euraquilon, statut: propose, confiance: 1.0}
+- {verset: Acts.27.16, forme: "Clauda", occurrence: 1, entite: LIEU:clauda, statut: propose, confiance: 1.0}
+- {verset: Acts.27.17, forme: "Syrte", occurrence: 1, entite: LIEU:syrte, statut: propose, confiance: 1.0}
+- {verset: Acts.27.21, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.21, forme: "Crète", occurrence: 1, entite: LIEU:crete, statut: propose, confiance: 1.0}
+- {verset: Acts.27.23, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.27.24, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.24, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.27.24, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.27.25, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.27.27, forme: "Adriatique", occurrence: 1, entite: LIEU:adriatique, statut: propose, confiance: 1.0}
+- {verset: Acts.27.31, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.33, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.27.35, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.27.43, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.1, forme: "Malte", occurrence: 1, entite: LIEU:malte, statut: propose, confiance: 1.0}
+- {verset: Acts.28.3, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.5, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.7, forme: "Publius", occurrence: 1, entite: PERS:publius, statut: propose, confiance: 1.0}
+- {verset: Acts.28.8, forme: "Publius", occurrence: 1, entite: PERS:publius, statut: propose, confiance: 1.0}
+- {verset: Acts.28.8, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.11, forme: "Alexandrie", occurrence: 1, entite: LIEU:alexandrie, statut: propose, confiance: 1.0}
+- {verset: Acts.28.11, forme: "Dioscures", occurrence: 1, entite: AUTRE:dioscures, statut: propose, confiance: 1.0}
+- {verset: Acts.28.12, forme: "Syracuse", occurrence: 1, entite: LIEU:syracuse, statut: propose, confiance: 1.0}
+- {verset: Acts.28.13, forme: "Reggio", occurrence: 1, entite: LIEU:reggio, statut: propose, confiance: 1.0}
+- {verset: Acts.28.13, forme: "Pouzzoles", occurrence: 1, entite: LIEU:pouzzoles, statut: propose, confiance: 1.0}
+- {verset: Acts.28.14, forme: "Rome", occurrence: 1, entite: LIEU:rome, statut: propose, confiance: 1.0}
+- {verset: Acts.28.15, forme: "Rome", occurrence: 1, entite: LIEU:rome, statut: propose, confiance: 1.0}
+- {verset: Acts.28.15, forme: "Forum", occurrence: 1, entite: LIEU:forum-dappius, statut: propose, confiance: 1.0}
+- {verset: Acts.28.15, forme: "Appius", occurrence: 1, entite: LIEU:forum-dappius, statut: propose, confiance: 1.0}
+- {verset: Acts.28.15, forme: "Tavernes", occurrence: 1, entite: LIEU:trois-tavernes, statut: propose, confiance: 1.0}
+- {verset: Acts.28.15, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.15, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.28.16, forme: "Rome", occurrence: 1, entite: LIEU:rome, statut: propose, confiance: 1.0}
+- {verset: Acts.28.16, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.17, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.17, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.28.17, forme: "Jérusalem", occurrence: 1, entite: LIEU:jerusalem, statut: propose, confiance: 1.0}
+- {verset: Acts.28.17, forme: "Romains", occurrence: 1, entite: PEUPLE:romains, statut: propose, confiance: 1.0}
+- {verset: Acts.28.19, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.28.19, forme: "César", occurrence: 1, entite: PERS:cesar, statut: propose, confiance: 1.0}
+- {verset: Acts.28.20, forme: "Israël", occurrence: 1, entite: PEUPLE:israel, statut: propose, confiance: 1.0}
+- {verset: Acts.28.21, forme: "Judée", occurrence: 1, entite: LIEU:judee, statut: propose, confiance: 1.0}
+- {verset: Acts.28.23, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.23, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.28.23, forme: "Moïse", occurrence: 1, entite: PERS:moise, statut: propose, confiance: 1.0}
+- {verset: Acts.28.23, forme: "Jésus", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.28.25, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.25, forme: "Saint-Esprit", occurrence: 1, entite: PERS:saint-esprit, statut: propose, confiance: 1.0}
+- {verset: Acts.28.25, forme: "Ésaïe", occurrence: 1, entite: PERS:esaie, statut: propose, confiance: 1.0}
+- {verset: Acts.28.28, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.28.29, forme: "Juifs", occurrence: 1, entite: PEUPLE:juifs, statut: propose, confiance: 1.0}
+- {verset: Acts.28.30, forme: "Paul", occurrence: 1, entite: PERS:paul, statut: propose, confiance: 1.0}
+- {verset: Acts.28.31, forme: "Dieu", occurrence: 1, entite: PERS:dieu, statut: propose, confiance: 1.0}
+- {verset: Acts.28.31, forme: "Seigneur", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 0.5}
+- {verset: Acts.28.31, forme: "Jésus-Christ", occurrence: 1, entite: PERS:jesus, statut: propose, confiance: 1.0}
