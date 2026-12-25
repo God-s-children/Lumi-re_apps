@@ -148,6 +148,21 @@ void main() {
       ('Gen.36.16', 'Édom'): 'LIEU:edom',
       ('Gen.14.5', 'Rephaïm'): 'PEUPLE:rephaim',
       ('Gen.48.20', 'Israël'): 'PEUPLE:israel',
+      ('Gen.47.27', 'Israël'): 'PEUPLE:israel',
+      ('Gen.49.24', 'Israël'): 'PERS:jacob',
+      ('Gen.12.15', 'Pharaon'): 'PERS:pharaon-d-abram',
+      ('Gen.12.20', 'Pharaon'): 'PERS:pharaon-d-abram',
+      ('Gen.41.1', 'Pharaon'): 'PERS:pharaon',
+      ('Gen.36.9', 'Édom'): 'PEUPLE:edom',
+      ('Gen.36.14', 'Koré'): 'PERS:kore',
+      ('Gen.36.16', 'Koré'): 'PERS:kore-chef-d-eliphaz',
+      ('Gen.36.25', 'Dischon'): 'PERS:dischon-fils-d-ana',
+      ('Gen.36.26', 'Dischon'): 'PERS:dischon',
+      ('Gen.36.40', 'Thimna'): 'PERS:thimna-chef',
+      ('Gen.36.41', 'Oholibama'): 'PERS:oholibama-chef',
+      ('Gen.36.25', 'Oholibama'): 'PERS:oholibama',
+      ('Gen.10.11', 'Hir'): 'LIEU:rehoboth-hir',
+      ('Gen.19.18', 'Seigneur'): 'PERS:dieu',
     };
     attendus.forEach((cle, entite) {
       final m = mention(cle.$1, cle.$2);

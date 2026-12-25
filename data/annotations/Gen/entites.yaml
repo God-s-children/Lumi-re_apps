@@ -702,10 +702,16 @@
   description: "Personne nommée dans la Genèse."
 - id: PERS:dischon
   type: personne
-  nom_affiche: "Dischon"
+  nom_affiche: "Dischon, fils de Séir"
   formes: ["Dischon"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:dischon-fils-d-ana]
+  description: "Chef des Horiens (Genèse 36:21)."
+- id: PERS:dischon-fils-d-ana
+  type: personne
+  nom_affiche: "Dischon, fils d’Ana"
+  formes: ["Dischon"]
+  homonymes: [PERS:dischon]
+  description: "Frère d’Oholibama (Genèse 36:25)."
 - id: PEUPLE:dodanim
   type: peuple
   nom_affiche: "Dodanim"
@@ -1016,12 +1022,6 @@
   type: lieu
   nom_affiche: "Hiddékel"
   formes: ["Hiddékel"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
-- id: LIEU:hir
-  type: lieu
-  nom_affiche: "Hir"
-  formes: ["Hir"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
 - id: PERS:hira
@@ -1434,10 +1434,16 @@
   description: "Lieu nommé dans la Genèse."
 - id: PERS:kore
   type: personne
-  nom_affiche: "Koré"
+  nom_affiche: "Koré, fils d’Ésaü"
   formes: ["Koré"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:kore-chef-d-eliphaz]
+  description: "Fils d’Ésaü et d’Oholibama (Genèse 36)."
+- id: PERS:kore-chef-d-eliphaz
+  type: personne
+  nom_affiche: "Koré, chef issu d’Éliphaz"
+  formes: ["Koré"]
+  homonymes: [PERS:kore]
+  description: "Chef issu d’Éliphaz (Genèse 36:16)."
 - id: PERS:kedar
   type: personne
   nom_affiche: "Kédar"
@@ -1892,8 +1898,14 @@
   type: personne
   nom_affiche: "Oholibama"
   formes: ["Oholibama"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:oholibama-chef]
+  description: "Fille d’Ana, femme d’Ésaü (Genèse 36)."
+- id: PERS:oholibama-chef
+  type: personne
+  nom_affiche: "Oholibama, chef d’Édom"
+  formes: ["Oholibama"]
+  homonymes: [PERS:oholibama]
+  description: "Chef issu d’Ésaü (Genèse 36:41)."
 - id: PERS:omar
   type: personne
   nom_affiche: "Omar"
@@ -1968,10 +1980,16 @@
   description: "Lieu nommé dans la Genèse."
 - id: PERS:pharaon
   type: personne
-  nom_affiche: "Pharaon"
+  nom_affiche: "Pharaon (Joseph)"
   formes: ["Pharaon"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:pharaon-d-abram]
+  description: "Roi d’Égypte au temps de Joseph (Genèse 37 à 50)."
+- id: PERS:pharaon-d-abram
+  type: personne
+  nom_affiche: "Pharaon (Abram)"
+  formes: ["Pharaon"]
+  homonymes: [PERS:pharaon]
+  description: "Roi d’Égypte au temps d’Abram (Genèse 12)."
 - id: PEUPLE:philistins
   type: peuple
   nom_affiche: "Philistins"
@@ -2083,7 +2101,7 @@
 - id: LIEU:rehoboth-hir
   type: lieu
   nom_affiche: "Rehoboth Hir"
-  formes: ["Rehoboth"]
+  formes: ["Rehoboth", "Hir"]
   homonymes: [LIEU:rehoboth, LIEU:rehoboth-du-fleuve]
   description: "Ville bâtie avec Ninive (Genèse 10:11)."
 - id: LIEU:rehoboth-du-fleuve
@@ -2456,13 +2474,19 @@
   type: personne
   nom_affiche: "Thimna"
   formes: ["Thimna"]
-  homonymes: [LIEU:thimna]
-  description: "Sœur de Lothan, concubine d’Éliphaz ; aussi le nom d’un chef d’Édom (Genèse 36)."
+  homonymes: [PERS:thimna-chef, LIEU:thimna]
+  description: "Sœur de Lothan, concubine d’Éliphaz (Genèse 36)."
+- id: PERS:thimna-chef
+  type: personne
+  nom_affiche: "Thimna, chef d’Édom"
+  formes: ["Thimna"]
+  homonymes: [PERS:thimna, LIEU:thimna]
+  description: "Chef issu d’Ésaü (Genèse 36:40)."
 - id: LIEU:thimna
   type: lieu
   nom_affiche: "Thimna (ville)"
   formes: ["Thimna"]
-  homonymes: [PERS:thimna]
+  homonymes: [PERS:thimna, PERS:thimna-chef]
   description: "Ville où Juda monte tondre ses brebis (Genèse 38)."
 - id: PERS:thola
   type: personne
@@ -2690,8 +2714,14 @@
   type: lieu
   nom_affiche: "Édom"
   formes: ["Édom"]
-  homonymes: [PERS:esau]
+  homonymes: [PERS:esau, PEUPLE:edom]
   description: "Pays d’Ésaü et de ses descendants."
+- id: PEUPLE:edom
+  type: peuple
+  nom_affiche: "Édom (peuple)"
+  formes: ["Édom"]
+  homonymes: [PERS:esau, LIEU:edom]
+  description: "Les descendants d’Ésaü, « père d’Édom » (Genèse 36:9)."
 - id: LIEU:egypte
   type: lieu
   nom_affiche: "Égypte"
@@ -2828,7 +2858,7 @@
   type: personne
   nom_affiche: "Ésaü"
   formes: ["Ésaü", "Édom"]
-  homonymes: [LIEU:edom]
+  homonymes: [LIEU:edom, PEUPLE:edom]
   description: "Fils d’Isaac et de Rebecca ; « Ésaü, c’est Édom » (Genèse 36:8)."
 - id: LIEU:esek
   type: lieu
