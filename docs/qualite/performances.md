@@ -72,6 +72,8 @@ Ce qui a changé :
 | Mémoire pendant une série (Genèse), émulateur | 121 Mo (PSS, sans la carte graphique) | |
 | Démarrage sur le POCO X5 5G | **à mesurer** | 1,5 s (3 s divisées par deux, Q6) |
 
+**LUM-171** : la base passe de 26,2 à 18,1 Mo (6,2 à 5,8 Mo compressée), soit environ 8 Mo de moins une fois installée, dès que le prochain corpus sera embarqué. La voix (LUM-154) ajoute environ 12 Mo à l'APK arm64 : le seuil de 50 Mo reste donc à décider.
+
 Les 55 Mo sont l'APK plus les 26 Mo de texte biblique que l'application décompresse au premier lancement. Pour repasser sous 50 Mo, première piste : sortir les symboles de débogage (`--split-debug-info`), avec la signature de LUM-105. Sinon, revoir le seuil.
 
 L'émulateur (Pixel, Android 36, x86_64) tourne sur un ordinateur rapide : il montre l'ordre de grandeur, pas le résultat du téléphone.
