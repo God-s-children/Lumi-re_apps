@@ -1,10 +1,10 @@
 # Marc : relecture des locuteurs (LUM-034)
 
-Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1 à 4 sont relues, et la partie 5 pour les chapitres 1 à 4. 5 paroles attribuées à Jésus par erreur et un morceau trop court (3:34) sont passés en partie 3. Il reste la partie 5, chapitres 5 à 16. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
+Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1 à 4 sont relues, et la partie 5 pour les chapitres 1 à 9. 5 paroles attribuées à Jésus par erreur et trois morceaux trop courts (3:34, 9:19, 9:39) sont passés en partie 3. Il reste la partie 5, chapitres 10 à 16. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
 
 Fichier relu : `data/annotations/Mark/locuteurs.yaml`. Une parole sert au patron « Qui a dit… ? » sauf si elle est dans la partie 3.
 
-- 347 paroles, dont 34 hors du patron QUI.
+- 347 paroles, dont 36 hors du patron QUI.
 - Le pré-annotateur avait proposé 401 morceaux ; ceux d’une même parole ont été réunis.
 
 ## 1. Locuteur changé
@@ -54,8 +54,10 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 8:24 | J’aperçois les hommes, mais j’en vois comme des arbres, et qui marchent. | locuteur réel : l’aveugle de Bethsaïda (pas d’entité) | ☑ |
 | 8:29 | Et vous, | morceau trop court | ☑ |
 | 9:17 | Maître, j’ai amené auprès de toi mon fils, qui est possédé d’un esprit muet. | locuteur réel : un homme de la foule (pas d’entité) | ☑ |
+| 9:19 | Race incrédule, | morceau trop court ; exclu à la seconde relecture | ☑ |
 | 9:24 | Je crois! Viens au secours de mon incrédulité! | locuteur réel : le père de l’enfant (pas d’entité) | ☑ |
 | 9:28 | Pourquoi n’avons-nous pu chasser cet esprit? | locuteur réel : les disciples (pas d’entité) ; corrigé à la seconde relecture | ☑ |
+| 9:39 | Ne l’en empêchez pas, | morceau trop court ; exclu à la seconde relecture | ☑ |
 | 10:7 | c’est pourquoi l’homme quittera son père et sa mère, et s’attachera à sa femme, | citation de la Genèse dite par Jésus | ☑ |
 | 10:20 | Maître, j’ai observé toutes ces choses dès ma jeunesse. | locuteur réel : l’homme riche (pas d’entité) | ☑ |
 | 10:35 | Maître, nous voudrions que tu fisses pour nous ce que nous te demanderons. | locuteur réel : Jacques et Jean, ensemble ; corrigé à la seconde relecture | ☑ |
@@ -97,7 +99,7 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 15:12 | Que voulez-vous donc que je fasse de celui que vous appelez le roi des Juifs? | Pilate | ☑ |
 | 15:14 | Quel mal a-t-il fait? | Pilate | ☑ |
 
-## 5. Paroles de Jésus (285)
+## 5. Paroles de Jésus (283)
 
 À vérifier : la parole est bien de Jésus, et elle commence et finit au bon endroit.
 
@@ -168,87 +170,85 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 4:35 | Passons à l’autre bord. | ☑ |
 | 4:39 | Silence! Tais-toi! | ☑ |
 | 4:40 | Pourquoi avez-vous ainsi peur? Comment n’avez-vous point de foi? | ☑ |
-| 5:8 | Sors de cet homme, esprit impur! | ☐ |
-| 5:9 | Quel est ton nom? | ☐ |
-| 5:19 | Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t’a fait, et comment il a eu pitié de toi. | ☐ |
-| 5:30 | Qui a touché mes vêtements? | ☐ |
-| 5:34 | Ma fille, ta foi t’a sauvée; va en paix, et sois guérie de ton mal. | ☐ |
-| 5:36 | Ne crains pas, crois seulement. | ☐ |
-| 5:39 | Pourquoi faites-vous du bruit, et pourquoi pleurez-vous? L’enfant n’est pas morte, mais elle dort. | ☐ |
-| 5:41 | Talitha koumi, | ☐ |
-| 6:4 | Un prophète n’est méprisé que dans sa patrie, parmi ses parents, et dans sa maison. | ☐ |
-| 6:10 | Dans quelque maison que vous entriez, restez-y jusqu’à ce que vous partiez de ce lieu. | ☐ |
-| 6:11 | Et, s’il y a quelque part des gens qui ne vous reçoivent ni ne vous écoutent, retirez-vous de là, et secouez la poussière de vos pieds, afin que cela leur serve de témoignage. | ☐ |
-| 6:31 | Venez à l’écart dans un lieu désert, et reposez-vous un peu. | ☐ |
-| 6:37 | Donnez-leur vous-mêmes à manger. | ☐ |
-| 6:38 | Combien avez-vous de pains? Allez voir. | ☐ |
-| 6:50 | Rassurez-vous, c’est moi, n’ayez pas peur! | ☐ |
-| 7:6 | Hypocrites, Ésaïe a bien prophétisé sur vous, ainsi qu’il est écrit: Ce peuple m’honore des lèvres, Mais son cœur est éloigné de moi. | ☐ |
-| 7:8 | Vous abandonnez le commandement de Dieu, et vous observez la tradition des hommes. | ☐ |
-| 7:9 | Vous anéantissez fort bien le commandement de Dieu, pour garder votre tradition. | ☐ |
-| 7:10 | Car Moïse a dit: Honore ton père et ta mère; et: Celui qui maudira son père ou sa mère sera puni de mort. | ☐ |
-| 7:11 | Mais vous, vous dites: Si un homme dit à son père ou à sa mère: Ce dont j’aurais pu t’assister est corban, c’est-à-dire, une offrande à Dieu, | ☐ |
-| 7:12 | vous ne le laissez plus rien faire pour son père ou pour sa mère, | ☐ |
-| 7:13 | annulant ainsi la parole de Dieu par votre tradition, que vous avez établie. Et vous faites beaucoup d’autres choses semblables. | ☐ |
-| 7:14 | Écoutez-moi tous, et comprenez. | ☐ |
-| 7:15 | Il n’est hors de l’homme rien qui, entrant en lui, puisse le souiller; mais ce qui sort de l’homme, c’est ce qui le souille. | ☐ |
-| 7:16 | Si quelqu’un a des oreilles pour entendre, qu’il entende. | ☐ |
-| 7:18 | Vous aussi, êtes-vous donc sans intelligence? Ne comprenez-vous pas que rien de ce qui du dehors entre dans l’homme ne peut le souiller? | ☐ |
-| 7:19 | Car cela n’entre pas dans son cœur, mais dans son ventre, puis s’en va dans les lieux secrets, qui purifient tous les aliments. | ☐ |
-| 7:20 | Ce qui sort de l’homme, c’est ce qui souille l’homme. | ☐ |
-| 7:21 | Car c’est du dedans, c’est du cœur des hommes, que sortent les mauvaises pensées, les adultères, les impudicités, les meurtres, | ☐ |
-| 7:22 | les vols, les cupidités, les méchancetés, la fraude, le dérèglement, le regard envieux, la calomnie, l’orgueil, la folie. | ☐ |
-| 7:23 | Toutes ces choses mauvaises sortent du dedans, et souillent l’homme. | ☐ |
-| 7:27 | Laisse d’abord les enfants se rassasier; car il n’est pas bien de prendre le pain des enfants, et de le jeter aux petits chiens. | ☐ |
-| 7:29 | à cause de cette parole, va, le démon est sorti de ta fille. | ☐ |
-| 7:34 | Éphphatha, | ☐ |
-| 8:2 | Je suis ému de compassion pour cette foule; car voilà trois jours qu’ils sont près de moi, et ils n’ont rien à manger. | ☐ |
-| 8:3 | Si je les renvoie chez eux à jeun, les forces leur manqueront en chemin; car quelques-uns d’entre eux sont venus de loin. | ☐ |
-| 8:5 | Combien avez-vous de pains? | ☐ |
-| 8:12 | Pourquoi cette génération demande-t-elle un signe? Je vous le dis en vérité, il ne sera point donné de signe à cette génération. | ☐ |
-| 8:15 | Gardez-vous avec soin du levain des pharisiens et du levain d’Hérode. | ☐ |
-| 8:17 | Pourquoi raisonnez-vous sur ce que vous n’avez pas de pains? Êtes-vous encore sans intelligence, et ne comprenez-vous pas? | ☐ |
-| 8:18 | Avez-vous le cœur endurci? Ayant des yeux, ne voyez-vous pas? Ayant des oreilles, n’entendez-vous pas? Et n’avez-vous point de mémoire? | ☐ |
-| 8:19 | Quand j’ai rompu les cinq pains pour les cinq mille hommes, combien de paniers pleins de morceaux avez-vous emportés? | ☐ |
-| 8:20 | Et quand j’ai rompu les sept pains pour les quatre mille hommes, combien de corbeilles pleines de morceaux avez-vous emportées? | ☐ |
-| 8:21 | Ne comprenez-vous pas encore? | ☐ |
-| 8:26 | N’entre pas au village. | ☐ |
-| 8:27 | Qui dit-on que je suis? | ☐ |
-| 8:29 | qui dites-vous que je suis? | ☐ |
-| 8:33 | Arrière de moi, Satan! Car tu ne conçois pas les choses de Dieu, tu n’as que des pensées humaines. | ☐ |
-| 8:34 | Si quelqu’un veut venir après moi, qu’il renonce à lui-même, qu’il se charge de sa croix, et qu’il me suive. | ☐ |
-| 8:35 | Car celui qui voudra sauver sa vie la perdra, mais celui qui perdra sa vie à cause de moi et de la bonne nouvelle la sauvera. | ☐ |
-| 8:36 | Et que sert-il à un homme de gagner tout le monde, s’il perd son âme? | ☐ |
-| 8:37 | Que donnerait un homme en échange de son âme? | ☐ |
-| 8:38 | Car quiconque aura honte de moi et de mes paroles au milieu de cette génération adultère et pécheresse, le Fils de l’homme aura aussi honte de lui, quand il viendra dans la gloire de son Père, avec les saints anges. | ☐ |
-| 9:1 | Je vous le dis en vérité, quelques-uns de ceux qui sont ici ne mourront point, qu’ils n’aient vu le royaume de Dieu venir avec puissance. | ☐ |
-| 9:12 | Élie viendra premièrement, et rétablira toutes choses. Et pourquoi est-il écrit du Fils de l’homme qu’il doit souffrir beaucoup et être méprisé? | ☐ |
-| 9:13 | Mais je vous dis qu’Élie est venu, et qu’ils l’ont traité comme ils ont voulu, selon qu’il est écrit de lui. | ☐ |
-| 9:16 | Sur quoi discutez-vous avec eux? | ☐ |
-| 9:19 | Race incrédule, | ☐ |
-| 9:19 | jusques à quand serai-je avec vous? Jusques à quand vous supporterai-je? Amenez-le-moi. | ☐ |
-| 9:21 | Combien y a-t-il de temps que cela lui arrive? | ☐ |
-| 9:23 | Si tu peux!… Tout est possible à celui qui croit. | ☐ |
-| 9:25 | Esprit muet et sourd, je te l’ordonne, sors de cet enfant, et n’y rentre plus. | ☐ |
-| 9:29 | Cette espèce-là ne peut sortir que par la prière. | ☐ |
-| 9:31 | Le Fils de l’homme sera livré entre les mains des hommes; ils le feront mourir, et, trois jours après qu’il aura été mis à mort, il ressuscitera. | ☐ |
-| 9:33 | De quoi discutiez-vous en chemin? | ☐ |
-| 9:35 | Si quelqu’un veut être le premier, il sera le dernier de tous et le serviteur de tous. | ☐ |
-| 9:37 | Quiconque reçoit en mon nom un de ces petits enfants me reçoit moi-même; et quiconque me reçoit, reçoit non pas moi, mais celui qui m’a envoyé. | ☐ |
-| 9:39 | Ne l’en empêchez pas, | ☐ |
-| 9:39 | car il n’est personne qui, faisant un miracle en mon nom, puisse aussitôt après parler mal de moi. | ☐ |
-| 9:40 | Qui n’est pas contre nous est pour nous. | ☐ |
-| 9:41 | Et quiconque vous donnera à boire un verre d’eau en mon nom, parce que vous appartenez à Christ, je vous le dis en vérité, il ne perdra point sa récompense. | ☐ |
-| 9:42 | Mais, si quelqu’un scandalisait un de ces petits qui croient, il vaudrait mieux pour lui qu’on lui mît au cou une grosse meule de moulin, et qu’on le jetât dans la mer. | ☐ |
-| 9:43 | Si ta main est pour toi une occasion de chute, coupe-la; mieux vaut pour toi entrer manchot dans la vie, | ☐ |
-| 9:44 | que d’avoir les deux mains et d’aller dans la géhenne, dans le feu qui ne s’éteint point. | ☐ |
-| 9:45 | Si ton pied est pour toi une occasion de chute, coupe-le; mieux vaut pour toi entrer boiteux dans la vie, | ☐ |
-| 9:46 | que d’avoir les deux pieds et d’être jeté dans la géhenne, dans le feu qui ne s’éteint point. | ☐ |
-| 9:47 | Et si ton œil est pour toi une occasion de chute, arrache-le; mieux vaut pour toi entrer dans le royaume de Dieu n’ayant qu’un œil, que d’avoir deux yeux et d’être jeté dans la géhenne, | ☐ |
-| 9:48 | où leur ver ne meurt point, et où le feu ne s’éteint point. | ☐ |
-| 9:49 | Car tout homme sera salé de feu. | ☐ |
-| 9:50 | Le sel est une bonne chose; mais si le sel devient sans saveur, avec quoi l’assaisonnerez-vous? | ☐ |
-| 9:51 | Ayez du sel en vous-mêmes, et soyez en paix les uns avec les autres. | ☐ |
+| 5:8 | Sors de cet homme, esprit impur! | ☑ |
+| 5:9 | Quel est ton nom? | ☑ |
+| 5:19 | Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t’a fait, et comment il a eu pitié de toi. | ☑ |
+| 5:30 | Qui a touché mes vêtements? | ☑ |
+| 5:34 | Ma fille, ta foi t’a sauvée; va en paix, et sois guérie de ton mal. | ☑ |
+| 5:36 | Ne crains pas, crois seulement. | ☑ |
+| 5:39 | Pourquoi faites-vous du bruit, et pourquoi pleurez-vous? L’enfant n’est pas morte, mais elle dort. | ☑ |
+| 5:41 | Talitha koumi, | ☑ |
+| 6:4 | Un prophète n’est méprisé que dans sa patrie, parmi ses parents, et dans sa maison. | ☑ |
+| 6:10 | Dans quelque maison que vous entriez, restez-y jusqu’à ce que vous partiez de ce lieu. | ☑ |
+| 6:11 | Et, s’il y a quelque part des gens qui ne vous reçoivent ni ne vous écoutent, retirez-vous de là, et secouez la poussière de vos pieds, afin que cela leur serve de témoignage. | ☑ |
+| 6:31 | Venez à l’écart dans un lieu désert, et reposez-vous un peu. | ☑ |
+| 6:37 | Donnez-leur vous-mêmes à manger. | ☑ |
+| 6:38 | Combien avez-vous de pains? Allez voir. | ☑ |
+| 6:50 | Rassurez-vous, c’est moi, n’ayez pas peur! | ☑ |
+| 7:6 | Hypocrites, Ésaïe a bien prophétisé sur vous, ainsi qu’il est écrit: Ce peuple m’honore des lèvres, Mais son cœur est éloigné de moi. | ☑ |
+| 7:8 | Vous abandonnez le commandement de Dieu, et vous observez la tradition des hommes. | ☑ |
+| 7:9 | Vous anéantissez fort bien le commandement de Dieu, pour garder votre tradition. | ☑ |
+| 7:10 | Car Moïse a dit: Honore ton père et ta mère; et: Celui qui maudira son père ou sa mère sera puni de mort. | ☑ |
+| 7:11 | Mais vous, vous dites: Si un homme dit à son père ou à sa mère: Ce dont j’aurais pu t’assister est corban, c’est-à-dire, une offrande à Dieu, | ☑ |
+| 7:12 | vous ne le laissez plus rien faire pour son père ou pour sa mère, | ☑ |
+| 7:13 | annulant ainsi la parole de Dieu par votre tradition, que vous avez établie. Et vous faites beaucoup d’autres choses semblables. | ☑ |
+| 7:14 | Écoutez-moi tous, et comprenez. | ☑ |
+| 7:15 | Il n’est hors de l’homme rien qui, entrant en lui, puisse le souiller; mais ce qui sort de l’homme, c’est ce qui le souille. | ☑ |
+| 7:16 | Si quelqu’un a des oreilles pour entendre, qu’il entende. | ☑ |
+| 7:18 | Vous aussi, êtes-vous donc sans intelligence? Ne comprenez-vous pas que rien de ce qui du dehors entre dans l’homme ne peut le souiller? | ☑ |
+| 7:19 | Car cela n’entre pas dans son cœur, mais dans son ventre, puis s’en va dans les lieux secrets, qui purifient tous les aliments. | ☑ |
+| 7:20 | Ce qui sort de l’homme, c’est ce qui souille l’homme. | ☑ |
+| 7:21 | Car c’est du dedans, c’est du cœur des hommes, que sortent les mauvaises pensées, les adultères, les impudicités, les meurtres, | ☑ |
+| 7:22 | les vols, les cupidités, les méchancetés, la fraude, le dérèglement, le regard envieux, la calomnie, l’orgueil, la folie. | ☑ |
+| 7:23 | Toutes ces choses mauvaises sortent du dedans, et souillent l’homme. | ☑ |
+| 7:27 | Laisse d’abord les enfants se rassasier; car il n’est pas bien de prendre le pain des enfants, et de le jeter aux petits chiens. | ☑ |
+| 7:29 | à cause de cette parole, va, le démon est sorti de ta fille. | ☑ |
+| 7:34 | Éphphatha, | ☑ |
+| 8:2 | Je suis ému de compassion pour cette foule; car voilà trois jours qu’ils sont près de moi, et ils n’ont rien à manger. | ☑ |
+| 8:3 | Si je les renvoie chez eux à jeun, les forces leur manqueront en chemin; car quelques-uns d’entre eux sont venus de loin. | ☑ |
+| 8:5 | Combien avez-vous de pains? | ☑ |
+| 8:12 | Pourquoi cette génération demande-t-elle un signe? Je vous le dis en vérité, il ne sera point donné de signe à cette génération. | ☑ |
+| 8:15 | Gardez-vous avec soin du levain des pharisiens et du levain d’Hérode. | ☑ |
+| 8:17 | Pourquoi raisonnez-vous sur ce que vous n’avez pas de pains? Êtes-vous encore sans intelligence, et ne comprenez-vous pas? | ☑ |
+| 8:18 | Avez-vous le cœur endurci? Ayant des yeux, ne voyez-vous pas? Ayant des oreilles, n’entendez-vous pas? Et n’avez-vous point de mémoire? | ☑ |
+| 8:19 | Quand j’ai rompu les cinq pains pour les cinq mille hommes, combien de paniers pleins de morceaux avez-vous emportés? | ☑ |
+| 8:20 | Et quand j’ai rompu les sept pains pour les quatre mille hommes, combien de corbeilles pleines de morceaux avez-vous emportées? | ☑ |
+| 8:21 | Ne comprenez-vous pas encore? | ☑ |
+| 8:26 | N’entre pas au village. | ☑ |
+| 8:27 | Qui dit-on que je suis? | ☑ |
+| 8:29 | qui dites-vous que je suis? | ☑ |
+| 8:33 | Arrière de moi, Satan! Car tu ne conçois pas les choses de Dieu, tu n’as que des pensées humaines. | ☑ |
+| 8:34 | Si quelqu’un veut venir après moi, qu’il renonce à lui-même, qu’il se charge de sa croix, et qu’il me suive. | ☑ |
+| 8:35 | Car celui qui voudra sauver sa vie la perdra, mais celui qui perdra sa vie à cause de moi et de la bonne nouvelle la sauvera. | ☑ |
+| 8:36 | Et que sert-il à un homme de gagner tout le monde, s’il perd son âme? | ☑ |
+| 8:37 | Que donnerait un homme en échange de son âme? | ☑ |
+| 8:38 | Car quiconque aura honte de moi et de mes paroles au milieu de cette génération adultère et pécheresse, le Fils de l’homme aura aussi honte de lui, quand il viendra dans la gloire de son Père, avec les saints anges. | ☑ |
+| 9:1 | Je vous le dis en vérité, quelques-uns de ceux qui sont ici ne mourront point, qu’ils n’aient vu le royaume de Dieu venir avec puissance. | ☑ |
+| 9:12 | Élie viendra premièrement, et rétablira toutes choses. Et pourquoi est-il écrit du Fils de l’homme qu’il doit souffrir beaucoup et être méprisé? | ☑ |
+| 9:13 | Mais je vous dis qu’Élie est venu, et qu’ils l’ont traité comme ils ont voulu, selon qu’il est écrit de lui. | ☑ |
+| 9:16 | Sur quoi discutez-vous avec eux? | ☑ |
+| 9:19 | jusques à quand serai-je avec vous? Jusques à quand vous supporterai-je? Amenez-le-moi. | ☑ |
+| 9:21 | Combien y a-t-il de temps que cela lui arrive? | ☑ |
+| 9:23 | Si tu peux!… Tout est possible à celui qui croit. | ☑ |
+| 9:25 | Esprit muet et sourd, je te l’ordonne, sors de cet enfant, et n’y rentre plus. | ☑ |
+| 9:29 | Cette espèce-là ne peut sortir que par la prière. | ☑ |
+| 9:31 | Le Fils de l’homme sera livré entre les mains des hommes; ils le feront mourir, et, trois jours après qu’il aura été mis à mort, il ressuscitera. | ☑ |
+| 9:33 | De quoi discutiez-vous en chemin? | ☑ |
+| 9:35 | Si quelqu’un veut être le premier, il sera le dernier de tous et le serviteur de tous. | ☑ |
+| 9:37 | Quiconque reçoit en mon nom un de ces petits enfants me reçoit moi-même; et quiconque me reçoit, reçoit non pas moi, mais celui qui m’a envoyé. | ☑ |
+| 9:39 | car il n’est personne qui, faisant un miracle en mon nom, puisse aussitôt après parler mal de moi. | ☑ |
+| 9:40 | Qui n’est pas contre nous est pour nous. | ☑ |
+| 9:41 | Et quiconque vous donnera à boire un verre d’eau en mon nom, parce que vous appartenez à Christ, je vous le dis en vérité, il ne perdra point sa récompense. | ☑ |
+| 9:42 | Mais, si quelqu’un scandalisait un de ces petits qui croient, il vaudrait mieux pour lui qu’on lui mît au cou une grosse meule de moulin, et qu’on le jetât dans la mer. | ☑ |
+| 9:43 | Si ta main est pour toi une occasion de chute, coupe-la; mieux vaut pour toi entrer manchot dans la vie, | ☑ |
+| 9:44 | que d’avoir les deux mains et d’aller dans la géhenne, dans le feu qui ne s’éteint point. | ☑ |
+| 9:45 | Si ton pied est pour toi une occasion de chute, coupe-le; mieux vaut pour toi entrer boiteux dans la vie, | ☑ |
+| 9:46 | que d’avoir les deux pieds et d’être jeté dans la géhenne, dans le feu qui ne s’éteint point. | ☑ |
+| 9:47 | Et si ton œil est pour toi une occasion de chute, arrache-le; mieux vaut pour toi entrer dans le royaume de Dieu n’ayant qu’un œil, que d’avoir deux yeux et d’être jeté dans la géhenne, | ☑ |
+| 9:48 | où leur ver ne meurt point, et où le feu ne s’éteint point. | ☑ |
+| 9:49 | Car tout homme sera salé de feu. | ☑ |
+| 9:50 | Le sel est une bonne chose; mais si le sel devient sans saveur, avec quoi l’assaisonnerez-vous? | ☑ |
+| 9:51 | Ayez du sel en vous-mêmes, et soyez en paix les uns avec les autres. | ☑ |
 | 10:3 | Que vous a prescrit Moïse? | ☐ |
 | 10:5 | C’est à cause de la dureté de votre cœur que Moïse vous a donné ce précepte. | ☐ |
 | 10:6 | Mais au commencement de la création, Dieu fit l’homme et la femme; | ☐ |
