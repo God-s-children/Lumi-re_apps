@@ -1,6 +1,8 @@
 import 'package:domain/domain.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lumiere/l10n/gen/app_localizations.dart';
+import 'package:lumiere/ui/partie/discussion.dart';
+import 'package:lumiere/ui/partie/temps_restant.dart';
 import 'package:lumiere/ui/screens/ecran_partie.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -37,8 +39,12 @@ void main() {
     normalizedText: 'au commencement dieu crea les cieux et la terre',
   );
 
-  Future<void> monter(WidgetTester tester, Widget ecran) async {
-    tester.view.physicalSize = const Size(1080, 2400);
+  Future<void> monter(
+    WidgetTester tester,
+    Widget ecran, {
+    Size taille = const Size(540, 1200),
+  }) async {
+    tester.view.physicalSize = taille * 2;
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(
@@ -80,6 +86,43 @@ void main() {
     await tester.pump();
     expect(envoyee, isA<ChoiceUserAnswer>());
     expect((envoyee! as ChoiceUserAnswer).choiceIndex, 1);
+  });
+
+  testWidgets('petit téléphone, texte à 200 %, discussion ouverte : le temps '
+      'restant tient et le lecteur d\'écran le dit en entier (LUM-169)', (
+    tester,
+  ) async {
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    final saisie = TextEditingController();
+    addTearDown(saisie.dispose);
+    for (final phase in [PhasePartie.question, PhasePartie.envoyee]) {
+      await monter(
+        tester,
+        EcranPartie(
+          phase: phase,
+          nomLivre: 'Genèse',
+          question: question,
+          versets: const {'Gen.1.1': verset},
+          temps: const TempsRestant(duree: Duration(seconds: 20)),
+          discussion: Discussion(
+            messages: const [],
+            moi: 'anne',
+            saisie: saisie,
+            onEnvoyer: () {},
+            ouverte: false,
+            envoi: false,
+          ),
+          onQuitter: () {},
+          onLivres: () {},
+        ),
+        taille: const Size(320, 568),
+      );
+      expect(tester.takeException(), isNull);
+      expect(find.text('Il reste 20 s'), findsOneWidget);
+      expect(find.bySemanticsLabel('Il reste 20 secondes'), findsOneWidget);
+      await tester.pumpWidget(const SizedBox());
+    }
   });
 
   testWidgets('après l\'envoi, la bonne réponse n\'apparaît pas', (

@@ -828,7 +828,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aProposConfidentialiteTexte =>
-      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Les messages écrits pendant une partie passent par le serveur et n\'y sont pas gardés. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.';
+      'Lumière s\'utilise sans compte : la progression reste sur l\'appareil. Si vous choisissez une connexion Google, le serveur enregistre l\'adresse électronique, l\'identifiant Google et les événements de jeu, uniquement pour retrouver la progression sur vos autres appareils. Hébergement prévu : Oracle Cloud, dans l\'Union européenne. Conservation jusqu\'à la suppression du compte, puis 30 jours dans les sauvegardes. Si vous jouez à plusieurs, votre prénom est montré aux joueurs de la même partie. Les messages écrits pendant une partie passent par le serveur et n\'y sont pas gardés. Si vous parlez au micro, votre voix va directement aux appareils des autres joueurs : elle ne passe pas par le serveur et n\'est jamais enregistrée. Ces appareils voient alors l\'adresse IP les uns des autres. Vos camarades et les comptes que vous bloquez sont enregistrés avec votre compte. Vous pouvez exporter ou supprimer ces données depuis l\'écran Compte. Les rapports de plantage, s\'ils sont activés, sont envoyés au service Sentry et ne contiennent ni texte saisi, ni identifiant de profil, ni adresse IP. Les vidéos sont jouées par YouTube (Google), qui reçoit votre adresse IP seulement quand vous en lancez une.';
 
   @override
   String get compteAnnuler => 'Annuler';
@@ -1254,7 +1254,27 @@ class AppLocalizationsFr extends AppLocalizations {
       'Vous avez été absent plus d\'une minute. Les autres joueurs finissent la partie.';
 
   @override
-  String get partieNonEnvoyee => 'Votre réponse n\'est pas partie. Réessayez.';
+  String get partieNonEnvoyee =>
+      'Le serveur n\'a pas confirmé votre réponse. Vérifiez votre connexion, puis réessayez.';
+
+  @override
+  String partieTempsRestant(int secondes) {
+    return 'Il reste $secondes s';
+  }
+
+  @override
+  String partieTempsRestantLu(int secondes) {
+    String _temp0 = intl.Intl.pluralLogic(
+      secondes,
+      locale: localeName,
+      other: 'Il reste $secondes secondes',
+      one: 'Il reste 1 seconde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get partieTempsEcoule => 'Temps écoulé';
 
   @override
   String get partieSeul => 'Vous êtes seul. La partie s\'arrête.';
@@ -1288,4 +1308,17 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get discussionNonEnvoye => 'Le message n\'est pas parti. Réessayez.';
+
+  @override
+  String get voixParler => 'Maintenir pour parler';
+
+  @override
+  String get voixConnexion => 'Connexion…';
+
+  @override
+  String get voixParle => 'On vous entend';
+
+  @override
+  String get voixIndisponible =>
+      'Le micro est désactivé. La discussion écrite reste disponible.';
 }

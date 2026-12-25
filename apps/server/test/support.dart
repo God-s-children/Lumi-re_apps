@@ -37,13 +37,15 @@ Future<MagasinPostgres> magasinMigre(Connection connexion) async {
   return magasin;
 }
 
-ConfigServeur configTest() => const ConfigServeur(
+ConfigServeur configTest({String dossierSuppressions = ''}) => ConfigServeur(
   databaseUrl: urlLocale,
   googleWebClientId: 'client-web-test',
   jwtSecret: 'secret-de-test-uniquement',
   origineAutorisee: 'http://localhost:7357',
   dsnSentry: '',
   version: 'test',
+  secretComptes: 'secret-des-comptes-de-test',
+  dossierSuppressions: dossierSuppressions,
 );
 
 Future<Response> appel(
@@ -98,8 +100,9 @@ ApiLumiere apiDeTest({
   DateTime Function()? maintenant,
   TirerSerie? tirer,
   Duration pauseCloture = Duration.zero,
+  String dossierSuppressions = '',
 }) => ApiLumiere(
-  config: configTest(),
+  config: configTest(dossierSuppressions: dossierSuppressions),
   magasin: magasin,
   google: google,
   journal: journal,

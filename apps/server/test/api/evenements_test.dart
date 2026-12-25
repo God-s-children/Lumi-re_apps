@@ -339,7 +339,8 @@ void main() {
     expect(avant, isA<String>());
     expect(await lue(), avant);
     // Un autre démarrage de l'API, sur la même base.
-    expect(await MagasinPostgres(connexion).identifiantBase(), avant);
+    final base = await magasin.identifiantBase();
+    expect(await MagasinPostgres(connexion).identifiantBase(), base);
 
     // Restaurer, c'est toujours remplir une base neuve.
     const neuve = 'essai_restauration';
@@ -347,7 +348,7 @@ void main() {
     await connexion.execute('CREATE DATABASE $neuve');
     final autre = await ouvrirPostgres(base: neuve);
     try {
-      expect(await MagasinPostgres(autre).identifiantBase(), isNot(avant));
+      expect(await MagasinPostgres(autre).identifiantBase(), isNot(base));
     } finally {
       await autre.close();
       await connexion.execute('DROP DATABASE $neuve');

@@ -12,6 +12,62 @@
 
 ---
 
+## 25 décembre 2026 — Djo145 (Dev B) : le bouton « Maintenir pour parler » (LUM-154b)
+
+**Fait (branche `lum-154-voix-application`, depuis `main` ; a besoin du serveur de LUM-154a)**
+- Sous la discussion écrite : on maintient, on parle, on relâche. 30 secondes au plus. Au clavier : Espace ou Entrée. Au lecteur d'écran : un toucher ouvre, le suivant coupe.
+- Le micro n'est ouvert que pendant l'appui. L'autorisation est demandée au premier appui, jamais au lancement.
+- Une question qui commence, un joueur qui part ou une coupure du réseau ferment le micro et les liaisons. L'application mise en arrière-plan ferme le micro.
+- Micro refusé ou liaison impossible : la phrase prévue remplace le bouton, l'écrit reste. Une liaison impossible se retente à la correction suivante.
+- Pas de voix dans une partie ouverte à tous, ni avec un joueur qu'on a bloqué : bloquer pendant la partie coupe la liaison aussitôt (relecture d'Elie).
+- Nouvelle dépendance : `flutter_webrtc` (MIT). Le texte de confidentialité dit que la voix va d'un appareil à l'autre et montre l'adresse IP.
+
+**Comment** : `lib/partie/voix.dart` décide (testé avec une doublure), `lib/partie/moteur_webrtc.dart` parle à WebRTC. Chacun ouvre sa propre liaison pour parler : pas de renégociation. La description part avec tous ses chemins, donc le message `candidat` du serveur ne sert pas encore.
+
+**Essayé** : dans Chrome, avec le vrai WebRTC et un micro factice, deux joueurs dans la même page. Le son passe dans les deux sens, relâcher éteint le micro, la question ferme tout. Première liaison : environ 3 secondes ; les suivantes sont immédiates.
+
+**À décider à deux : le serveur STUN.** Sans lui, la voix ne marche qu'entre appareils du même réseau Wi-Fi. L'adresse se donne à la construction (`--dart-define=STUN=stun:…`). Un STUN public et gratuit existe chez Google, mais il verrait l'adresse IP des joueurs ; un petit STUN sur notre serveur l'éviterait.
+
+**Poids** : l'application Android (arm64) passe à 43 Mo, dont 12 Mo pour WebRTC ; environ 25 Mo à télécharger, dont 6 pour WebRTC. La limite est de 50 Mo une fois installée, et la base biblique décompressée (25 Mo) s'y ajoute sur le téléphone : à mesurer sur un appareil (LUM-112).
+
+**Reste** : l'essai entre deux vrais appareils. Le ticket reste ouvert.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : temps restant et réponse non confirmée (LUM-169)
+
+**Fait (branche `lum-169-temps-restant`, depuis `main`)**
+- Pendant une partie, « Il reste 14 s » se voit au-dessus de la question, puis de l'attente. Le serveur envoie la durée restante (`resteMs`) : l'horloge du téléphone ne compte pas.
+- Le message `question` dit aussi qui a répondu (`repondu`, sans dire si c'est juste). Un joueur qui revient après avoir répondu voit « Réponse envoyée ».
+- Une réponse déjà comptée peut être renvoyée, même après la clôture : ni « trop tard », ni changement de score.
+- Sans confirmation au bout de 8 secondes, l'écran le dit et on peut renvoyer.
+- Une question arrivée en retard n'efface plus sa correction.
+
+**Compatibilité** : l'ancienne application ignore ces champs. La nouvelle, avec l'ancien serveur, n'affiche pas le temps.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : une rafale de messages ne charge plus la base (LUM-168)
+
+**Fait (branche `lum-168-rafale-presence`, depuis `main`)**, d'après la relecture de #291 par Elie
+- Pendant une partie, la présence d'un joueur est notée au plus une fois toutes les 5 secondes. L'application envoie son signal toutes les 20 secondes et l'absence se compte à 60 : rien ne change pour les joueurs.
+
+**Reste** : un message écrit lit encore la base avant sa propre limite de débit. À reprendre après la fusion de #291, qui modifie ces lignes.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : comptes récents et supprimés après une panne (LUM-167)
+
+**Fait (branche `lum-167-comptes-apres-panne`, depuis `main`)**, les deux points « à régler avant la mise en service » du runbook
+- L'identifiant d'un nouveau compte se calcule (HMAC de l'identifiant Google, idée d'Elie). Recréé après une panne, il est le même, et ses appareils le reconnaissent.
+- Chaque suppression s'écrit d'abord hors de la base : identifiant interne et date, un fichier par jour, gardés 30 jours. Si l'écriture échoue, le compte n'est pas supprimé et la personne peut réessayer.
+- `exploitation/resupprimer.sh` retire ces comptes après une restauration. Un compte recréé depuis reste. La CI le joue.
+- La `base` rendue aux appareils dépend maintenant aussi du compte : supprimé puis recréé, ses autres appareils renvoient leurs réponses. L'application ne change pas.
+
+**À la mise en service** : une nouvelle variable obligatoire, `SECRET_COMPTES`, à ranger dans le coffre et à ne jamais changer. Voir `docs/runbooks/serveur.md`.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la discussion écrite a une limite avant la base (LUM-170)
 
 **Fait (branche `lum-170-debit-discussion`, depuis `main`)**, suite de la remarque d'Elie sur #291

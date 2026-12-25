@@ -10,14 +10,18 @@ import 'package:web_socket_channel/web_socket_channel.dart';
 
 import '../../data/livres_provisoires.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../../partie/moteur_webrtc.dart';
 import '../../partie/question_partie.dart';
+import '../../partie/voix.dart';
 import '../../providers/couche_donnees.dart';
+import '../../sync/client_camarades.dart';
 import '../../sync/client_salon.dart';
 import '../../sync/session_compte.dart';
 import '../../sync/synchroniseur.dart';
 import '../question/vue_question.dart';
 import '../camarades/camarades.dart';
 import '../partie/discussion.dart';
+import '../partie/temps_restant.dart';
 import 'ecran_partie.dart';
 import 'ecran_salon.dart';
 import 'parties_ouvertes.dart';
@@ -206,11 +210,57 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   final List<MessageSalon> _messages = [];
   Timer? _envoi;
   String? _erreurMessage;
+  late final VoixPartie _voix;
+  late final AppLifecycleListener _veille;
 
   @override
   void initState() {
     super.initState();
+    _voix = VoixPartie(
+      moteur: ref.read(moteurVoixProvider),
+      envoyer: (message) => _canal?.sink.add(jsonEncode(message)),
+    );
+    // L'application n'est plus devant : le micro se ferme.
+    _veille = AppLifecycleListener(onInactive: _voix.relacher);
+    // Un joueur bloqué pendant la partie : la voix ne passe pas par le
+    // serveur, c'est donc ici qu'elle se coupe.
+    ref.listenManual(camaradesProvider, (_, _) => _majVoix());
     _ouvrir();
+  }
+
+  /// La voix suit la salle et la question, quel que soit le message reçu.
+  @override
+  void setState(VoidCallback fn) {
+    super.setState(fn);
+    _majVoix();
+  }
+
+  void _majVoix() {
+    final moi = ref.read(sessionCompteProvider).compteId;
+    final bloques = {
+      for (final joueur
+          in ref.read(camaradesProvider).value?.bloques ?? const [])
+        joueur.compteId,
+    };
+    _voix.mettreAJour(
+      ouverte: _discussionOuverte && !_annulee && !_seul,
+      autres: {
+        if (_salle case {
+          'libre': != true,
+          'presents': final List<Object?> presents,
+        })
+          for (final joueur in presents)
+            if (joueur case {'compteId': final String id}
+                when id != moi && !bloques.contains(id))
+              id,
+      },
+    );
+  }
+
+  bool get _discussionOuverte {
+    final jeu = _jeu;
+    if (jeu == null) return _salle?['statut'] == 'attente';
+    return jeu['type'] != 'question';
   }
 
   ClientSalon _client() => ref.read(clientSalonProvider);
@@ -278,6 +328,14 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           _recevoir(message);
           return;
         }
+        if (const {
+          'offre',
+          'reponse',
+          'voix_finie',
+        }.contains(message['type'])) {
+          _voix.recevoir(message);
+          return;
+        }
         if (message['type'] == 'refus') {
           _finEnvoi(erreur: _refus('${message['erreur']}'));
           return;
@@ -307,6 +365,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
 
   void _coupure() {
     if (_ferme || _annulee || _finie || !mounted) return;
+    // Pour les autres, ce joueur est parti : sa voix aussi.
+    _voix.couper();
     setState(() => _erreur = AppLocalizations.of(context).jouerListeFigee);
     // Tant que le canal ne donne rien, on attend de plus en plus : des
     // reprises sans fin useraient les requêtes permises par le serveur.
@@ -373,16 +433,14 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   /// inconnus (LUM-161). Le serveur le refuse aussi.
   Widget? _discussion(SessionCompte session) {
     final salle = _salle;
-    final jeu = _jeu;
     if (salle == null || salle['libre'] == true) return null;
     return Discussion(
       messages: _messages,
       moi: session.compteId ?? '',
       saisie: _saisie,
       onEnvoyer: _envoyer,
-      ouverte: jeu == null
-          ? salle['statut'] == 'attente'
-          : jeu['type'] != 'question',
+      ouverte: _discussionOuverte,
+      voix: _voix,
       envoi: _envoi != null,
       erreur: _erreurMessage,
     );
@@ -390,8 +448,20 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
 
   void _appliquerJeu(Map<String, Object?> jeu) {
     final index = (jeu['index'] as num?)?.toInt();
-    if (jeu['type'] == 'question' && index != _indexEnvoye) {
-      _envoyee = false;
+    if (jeu['type'] == 'question') {
+      // Un message en retard : la correction de cette question est déjà là.
+      if (_jeu case {'type': 'cloture', 'index': final num close}
+          when close == index) {
+        return;
+      }
+      final moi = ref.read(sessionCompteProvider).compteId;
+      if (jeu case {'repondu': final List<Object?> repondu}
+          when repondu.contains(moi)) {
+        _envoyee = true;
+        _indexEnvoye = index;
+      } else if (index != _indexEnvoye) {
+        _envoyee = false;
+      }
     }
     _jeu = jeu;
   }
@@ -418,6 +488,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
   @override
   void dispose() {
     _ferme = true;
+    _veille.dispose();
+    _voix.dispose();
     _presence?.cancel();
     _reprise?.cancel();
     _envoi?.cancel();
@@ -545,6 +617,13 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     return EcranPartie(
       phase: phase,
       discussion: _discussion(session),
+      temps: switch (jeu) {
+        {'type': 'question', 'resteMs': final num reste} => TempsRestant(
+          key: ObjectKey(jeu),
+          duree: Duration(milliseconds: reste.toInt()),
+        ),
+        _ => null,
+      },
       nomLivre: nomsCourtsProvisoires[livre] ?? livre,
       question: questionDuJeu(jeu),
       position: ((jeu?['index'] as num?)?.toInt() ?? 0) + 1,
@@ -565,11 +644,13 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
         final l10n = AppLocalizations.of(context);
         final index = (jeu?['index'] as num?)?.toInt() ?? 0;
         try {
-          final recu = await _client().repondre(
-            code: widget.code,
-            index: index,
-            reponse: Map<String, Object?>.from(reponse.toJson()),
-          );
+          final recu = await _client()
+              .repondre(
+                code: widget.code,
+                index: index,
+                reponse: Map<String, Object?>.from(reponse.toJson()),
+              )
+              .timeout(const Duration(seconds: 8));
           if (!mounted) return;
           setState(() {
             _envoyee = true;
@@ -592,6 +673,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           );
           throw const ReponseNonEnvoyee();
         } on Object {
+          // Le canal direct a déjà dit que la réponse est arrivée.
+          if (_indexEnvoye == index) return;
           messages.showSnackBar(SnackBar(content: Text(l10n.partieNonEnvoyee)));
           throw const ReponseNonEnvoyee();
         }
