@@ -1,6 +1,6 @@
 # Matrice d'appareils et de navigateurs (LUM-111)
 
-Le même parcours sur chaque cible. Une anomalie = un ticket. Dernier passage : 24 décembre 2026.
+Le même parcours sur chaque cible. Une anomalie = un ticket. Dernier passage : 25 décembre 2026, sur `main` (62c8acc).
 
 ## Résultats
 
@@ -19,7 +19,7 @@ Le même parcours sur chaque cible. Une anomalie = un ticket. Dernier passage : 
 | Android récent | À faire | |
 | Tablette Android | À faire | |
 
-Firefox et WebKit sont les versions fournies avec Playwright 1.66.1. La version essayée réunit `main` et les PR #257, #258, #259, #261, #263, #265, #266 et #268 : à repasser une fois tout fusionné.
+Firefox et WebKit sont les versions fournies avec Playwright 1.66.1. Les résultats du tableau datent du 24 décembre ; le passage du 25, une fois tout fusionné, est décrit plus bas.
 
 ## Parcours
 
@@ -33,14 +33,25 @@ Firefox et WebKit sont les versions fournies avec Playwright 1.66.1. La version 
 8. Vidéo d'un chapitre.
 9. Second onglet : « Lumière est ouverte dans un autre onglet ».
 
-**Les 66 livres** : dans Chrome (390 × 844), une série commence dans chacun et sa première question s'affiche. Les séries n'ont pas été jouées jusqu'au bout, sauf dans Marc.
+## Passage du 25 décembre : le scénario de LUM-094
 
-**Reste à jouer pour #99** (le scénario de LUM-094, étendu aux 66 livres), sur toutes les cibles :
+Version Web optimisée de `main`, taille téléphone (390 × 844), jouée par un script à travers l'arbre d'accessibilité.
 
-- une série avec au moins 5 erreurs, puis la révision proposée le lendemain ;
-- la hausse du pourcentage du livre ;
-- les 7 types de questions ;
-- des séries jouées jusqu'au bout dans les autres livres que Marc.
+| Étape | Chromium | Firefox | WebKit |
+| --- | --- | --- | --- |
+| Série de Marc jusqu'au bout, 9 erreurs sur 10 | Réussi | Réussi | Réussi |
+| Page rechargée à la question 4 : même question | Réussi | Réussi | Réussi |
+| Bilan, et pourcentage de Marc de 0 à 1 % | Réussi | Réussi | Réussi |
+| Le lendemain : 9 versets à revoir, révision jouée jusqu'au bout | Réussi | Réussi | Réussi |
+| Types de questions vus | 6 sur 7 | 6 sur 7 | 6 sur 7 |
+
+- **Les 66 livres** : dans Chromium, une série jouée jusqu'au bout et son bilan dans chacun. Aucune erreur.
+- **« Le lendemain »** : l'horloge du navigateur est avancée de 26 heures.
+- **Types de questions** : obtenus en imposant la ligne de la grille dans les outils de test, au niveau 1 de Marc.
+- **Le type manquant est « remettre dans l'ordre »** : le niveau 1 de Marc n'a pas assez d'événements d'une même séquence (voir #229). Il est couvert par `question_ordre_test.dart`, pas encore vu dans ces navigateurs.
+- **Pas rejoués ce jour-là** : la Bible, le mode nuit, la vidéo et le second onglet.
+
+**Reste à jouer pour #99** : les cibles « À faire » du tableau, et une question « remettre dans l'ordre » dans chaque navigateur.
 
 ## Différences entre navigateurs
 

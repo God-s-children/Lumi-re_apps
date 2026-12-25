@@ -1,5 +1,13 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
+
+**Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
+
+**Reste (le ticket reste ouvert)** : Edge, Safari, les vrais téléphones et tablettes, et une question « remettre dans l'ordre » dans chaque navigateur.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : une base biblique plus légère (LUM-171)
 
 **Fait (branche `lum-171-corpus-compact`, depuis `main`)**
