@@ -7,11 +7,14 @@
 - L'appareil retient cette valeur. Si elle change, il oublie ce qu'il croyait envoyé, remet son curseur à zéro et renvoie tout. Le serveur ignore ce qu'il a déjà.
 - Un appareil d'avant ce ticket retient la première valeur vue, sans rien renvoyer.
 
+**À savoir** : le jeton de connexion change à chaque renouvellement. Un appareil dont le jeton a été renouvelé depuis la sauvegarde passe à « Non connecté » et n'envoie rien avant que le joueur se reconnecte (essayé par Elie224). Rien n'est perdu sur l'appareil. Le guide du serveur le dit.
+
 **Vérifié** : `evenements_test.dart` (une vraie seconde base PostgreSQL), `deux_appareils_test.dart` (restauration, numéros remontés par un autre appareil, coupure pendant le renvoi), parcours de bout en bout contre l'API.
 
 **Reste, avant la mise en service** (noté dans `docs/runbooks/serveur.md`)
 - Savoir quels comptes ont été supprimés depuis la sauvegarde.
-- Un compte créé depuis la sauvegarde revient avec un autre identifiant : son appareil croit à un autre compte.
+- Un compte créé depuis la sauvegarde revient avec un autre identifiant : son appareil croit à un autre compte. Piste d'Elie224 : calculer l'identifiant à partir du compte Google et d'un secret du serveur.
+- Un message visible pour demander de se reconnecter : « Non connecté » ne s'affiche que dans Compte et Paramètres.
 
 ---
 
