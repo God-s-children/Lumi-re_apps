@@ -48,15 +48,20 @@ void main() {
     },
   );
 
-  test('un événement d\'une version plus récente ne bloque pas les autres, et '
-      'sera redemandé', () {
-    final inconnu = {...reponse('x').toJson(), 'type': 'type_futur'};
-    journal
-      ..ajouterRecus([reponse('d').toJson()], 5)
-      ..ajouterRecus([inconnu, reponse('e').toJson()], 7)
-      ..ajouterRecus([reponse('f').toJson()], 8);
-    expect(journal.recus.map((e) => e.eventId), ['d', 'e', 'f']);
-    expect(journal.dernierSeqRecu, 8, reason: 'la réception va au bout');
-    expect(journal.seqAGarder, 5, reason: 'on repartira avant l\'inconnu');
-  });
+  for (final (quoi, champ) in [
+    ('un événement', {'type': 'type_futur'}),
+    ('une réponse à un patron', {'pattern_id': 'verse_ending'}),
+  ]) {
+    test('$quoi d\'une version plus récente ne bloque pas les autres, et '
+        'sera redemandé', () {
+      final inconnu = {...reponse('x').toJson(), ...champ};
+      journal
+        ..ajouterRecus([reponse('d').toJson()], 5)
+        ..ajouterRecus([inconnu, reponse('e').toJson()], 7)
+        ..ajouterRecus([reponse('f').toJson()], 8);
+      expect(journal.recus.map((e) => e.eventId), ['d', 'e', 'f']);
+      expect(journal.dernierSeqRecu, 8, reason: 'la réception va au bout');
+      expect(journal.seqAGarder, 5, reason: 'on repartira avant l\'inconnu');
+    });
+  }
 }

@@ -43,7 +43,11 @@ Question questionDepuisPublique(
   };
   return Question(
     fingerprint: 'partie-$index',
-    patternId: PatternId.values.byName('${publique['patternId']}'),
+    // Un patron d'une version plus récente (D26) : l'écran ne se sert que du
+    // mode de réponse, la question se joue quand même.
+    patternId:
+        PatternId.values.asNameMap()['${publique['patternId']}'] ??
+        PatternId.chapter,
     gridRow: (publique['gridRow'] as num?)?.toInt() ?? 1,
     prompt: '${publique['prompt'] ?? ''}',
     passage: passage,

@@ -5,6 +5,7 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:archive/archive.dart';
+import 'package:crypto/crypto.dart';
 import 'package:domain/domain.dart';
 import 'package:domain/testing/testing.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -147,6 +148,23 @@ void main() {
   test('une version inconnue est refusée, et le dit', () {
     final futur = modifier(exporter(journal), (d) => d['format'] = 2);
     expect(() => lireSauvegarde(futur), refus(MotifRefus.versionInconnue));
+  });
+
+  test('une sauvegarde intacte avec un patron plus récent demande la mise à '
+      'jour, sans rien écrire', () async {
+    final evenements = [
+      {...reponse(1).toJson(), 'pattern_id': 'verse_ending'},
+    ];
+    final futur = modifier(exporter([reponse(1)]), (d) {
+      d['events'] = evenements;
+      d['sha256'] = '${sha256.convert(utf8.encode(jsonEncode(evenements)))}';
+    });
+    final arrivee = InMemoryEventStore();
+    await expectLater(
+      importerSauvegarde(futur, arrivee),
+      refus(MotifRefus.versionInconnue),
+    );
+    expect(await arrivee.all(), isEmpty);
   });
 
   test('le nom du fichier porte la date', () {
