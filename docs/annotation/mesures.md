@@ -8,13 +8,13 @@ La première relecture est consignée dans `docs/PASSATION.md` (12 décembre 202
 
 | Type | Propositions | Retenues | Taux |
 | --- | --- | --- | --- |
-| Locuteurs | 401 | 347 (249 validées telles quelles, 98 corrigées) | 249/401 acceptées sans correction, soit 62 % ; 347/401 gardées, soit 86 % |
+| Locuteurs | 401 | 347 (239 validées telles quelles, 108 corrigées) | 239/401 acceptées sans correction, soit 60 % ; 347/401 gardées, soit 86 % |
 | Mentions | 577 | 577 (572 validées telles quelles, 5 corrigées) | 572/577 acceptées sans correction, soit 99 %. Les 5 écarts sont `Seigneur` proposé `PERS:jesus` et relu `PERS:dieu` (Marc 1:3, 5:19, 11:9, 12:11, 13:20). Mesure du 22 décembre 2026, contre la première relecture ; la seconde n’est pas encore consignée. |
 | Événements | — | 77 en base | — |
 | Péricopes | — | 90 en base | première relecture faite, seconde non faite |
 | Versets sensibles | — | 31 | — |
 
-54 propositions de locuteurs ne sont pas gardées (401 − 347). 28 paroles gardées portent `exclu_qui` et ne vont pas en base.
+54 propositions de locuteurs ne sont pas gardées (401 − 347). 38 paroles gardées portent `exclu_qui` et ne vont pas en base.
 
 ## Genèse
 
