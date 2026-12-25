@@ -1,5 +1,22 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : l'application prête pour les nouveaux patrons (LUM-229, D26)
+
+**Fait (branche `lum-229-application`, depuis `main`)**
+- Partie à plusieurs : une question d'un patron inconnu, posée par une version plus récente, se joue avec son mode de réponse au lieu de faire échouer l'écran.
+- Import d'une sauvegarde intacte qui contient un patron inconnu : le message demande de mettre l'application à jour, et ne dit plus que le fichier est abîmé.
+
+**Déjà bon, maintenant testé**
+- Synchronisation : une réponse à un patron inconnu n'est pas perdue. L'appareil la redemande jusqu'à sa mise à jour. En attendant, elle ne compte pas dans la progression affichée.
+- Des versets entiers comme choix se lisent et se touchent sur un petit téléphone, texte à 200 %.
+
+**Ordre de mise en service** (relecture d'Elie : dans une partie, c'est le serveur qui tire les questions)
+1. Publier l'application avec #290, et laisser aux joueurs le temps de la mettre à jour.
+2. Mettre à jour le serveur avec les nouveaux patrons.
+3. Publier l'application qui crée elle-même ces questions. Avant l'étape 2, le serveur refuserait leurs réponses ; elles resteraient sur l'appareil et repartiraient à une ouverture suivante.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : dire que le compte est déconnecté (LUM-166)
 
 **Fait (branche `lum-166-session-perdue`, depuis `main`)**

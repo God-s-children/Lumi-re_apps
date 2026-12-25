@@ -94,7 +94,9 @@ List<JournalEvent> lireSauvegarde(Uint8List octets) {
         JournalEvent.fromJson(Map<String, dynamic>.from(e as Map)),
     ];
   } on Object {
-    throw const SauvegardeRefusee(MotifRefus.illisible);
+    // L'empreinte est bonne, donc le fichier est intact : il contient ce
+    // qu'une version plus récente a écrit (un nouveau patron, D26).
+    throw const SauvegardeRefusee(MotifRefus.versionInconnue);
   }
 }
 
