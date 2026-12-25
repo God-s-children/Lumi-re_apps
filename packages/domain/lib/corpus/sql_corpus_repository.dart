@@ -319,8 +319,32 @@ class SqlCorpusRepository implements CorpusRepository {
     verseId: r['verse_id'] as String,
     eligible: r['eligible'] == 1,
     exclusionReason: r['exclusion_reason'] as String?,
-    maskableWords: [
-      for (final m in jsonDecode(r['maskable_json'] as String) as List<dynamic>)
+    maskableWords: _maskableWords(
+      jsonDecode(r['maskable_json'] as String) as List<dynamic>,
+    ),
+    notoriety: (r['notoriety'] as num).toDouble(),
+    difficulty: (r['difficulty'] as num).toDouble(),
+    level: r['level'] as int?,
+    sensitiveOutOfContext: r['sensitive'] == 1,
+  );
+
+  /// Quatre entiers par mot (LUM-171), ou un objet par mot dans un corpus
+  /// construit avant.
+  static List<MaskableWord> _maskableWords(List<dynamic> json) => [
+    if (json.isNotEmpty && json.first is int)
+      for (var i = 0; i + 3 < json.length; i += 4)
+        MaskableWord(
+          start: json[i] as int,
+          end: json[i + 1] as int,
+          category: switch (json[i + 2]) {
+            1 => MaskableCategory.properName,
+            2 => MaskableCategory.divineTitle,
+            _ => MaskableCategory.other,
+          },
+          score: (json[i + 3] as int) / 100,
+        )
+    else
+      for (final m in json)
         if (m case {
           'd': final int d,
           'f': final int f,
@@ -337,10 +361,5 @@ class SqlCorpusRepository implements CorpusRepository {
             },
             score: s.toDouble(),
           ),
-    ],
-    notoriety: (r['notoriety'] as num).toDouble(),
-    difficulty: (r['difficulty'] as num).toDouble(),
-    level: r['level'] as int?,
-    sensitiveOutOfContext: r['sensitive'] == 1,
-  );
+  ];
 }
