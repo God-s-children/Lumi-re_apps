@@ -1,12 +1,14 @@
 # Événements de Matthieu (LUM-039).
-# Rédigés en autonomie à la demande d'Elie224 (2026-12-25) : libellés à relire,
-# puis seconde relecture. Libellés au présent, sans interprétation.
-# L'ordre est celui du récit de Matthieu, qui diffère de Marc et de Luc :
-# le livre a donc ses propres séquences.
+# Rédigés puis relus en autonomie à la demande d'Elie224 (2026-12-25). Première
+# relecture humaine : à faire. Libellés au présent, sans interprétation.
+# L'ordre est celui du récit de Matthieu. La question ne nomme pas le livre : un
+# événement que Marc ou Luc place à un autre moment n'est donc pas repris
+# (paralytique, appel de Matthieu, question de Jean-Baptiste, main sèche,
+# paraboles au bord de la mer, figuier).
 
 # --- La naissance et l’enfance (1 et 2) ---
 - id: EVT:matt-songe-de-joseph
-  libelle: Un ange parle à Joseph en songe
+  libelle: Un ange dit à Joseph de prendre Marie avec lui
   sequence: matt-naissance
   rang: 1
   verset_cle: Matt.1.20
@@ -36,7 +38,7 @@
   verset_cle: Matt.2.23
   versets: [Matt.2.19, Matt.2.20, Matt.2.21, Matt.2.22, Matt.2.23]
 
-# --- En Galilée (3 à 13) ---
+# --- En Galilée (3 à 10) ---
 - id: EVT:matt-bapteme
   libelle: Jésus est baptisé dans le Jourdain
   sequence: matt-en-galilee
@@ -79,48 +81,19 @@
   rang: 7
   verset_cle: Matt.8.32
   versets: [Matt.8.28, Matt.8.29, Matt.8.30, Matt.8.31, Matt.8.32, Matt.8.33, Matt.8.34]
-- id: EVT:matt-paralytique
-  libelle: Jésus guérit un paralytique dans sa ville
+- id: EVT:matt-fille-du-chef
+  libelle: Jésus ramène à la vie la fille d’un chef
   sequence: matt-en-galilee
   rang: 8
-  verset_cle: Matt.9.6
-  versets: [Matt.9.1, Matt.9.2, Matt.9.3, Matt.9.4, Matt.9.5, Matt.9.6, Matt.9.7, Matt.9.8]
-- id: EVT:matt-appel-de-matthieu
-  libelle: Jésus appelle Matthieu au lieu des péages
-  sequence: matt-en-galilee
-  rang: 9
-  verset_cle: Matt.9.9
-  versets: [Matt.9.9, Matt.9.10, Matt.9.11, Matt.9.12, Matt.9.13]
-- id: EVT:matt-fille-du-chef
-  libelle: Jésus relève la fille d’un chef
-  sequence: matt-en-galilee
-  rang: 10
   verset_cle: Matt.9.25
   versets: [Matt.9.18, Matt.9.19, Matt.9.20, Matt.9.21, Matt.9.22, Matt.9.23, Matt.9.24, Matt.9.25, Matt.9.26]
 - id: EVT:matt-envoi-des-douze
   libelle: Jésus envoie les douze disciples
   sequence: matt-en-galilee
-  rang: 11
+  rang: 9
   verset_cle: Matt.10.5
   versets: [Matt.10.1, Matt.10.2, Matt.10.3, Matt.10.4, Matt.10.5, Matt.10.6, Matt.10.7, Matt.10.8, Matt.10.9, Matt.10.10, Matt.10.11, Matt.10.12, Matt.10.13, Matt.10.14, Matt.10.15, Matt.10.16, Matt.10.17, Matt.10.18, Matt.10.19, Matt.10.20, Matt.10.21, Matt.10.22, Matt.10.23, Matt.10.24, Matt.10.25, Matt.10.26, Matt.10.27, Matt.10.28, Matt.10.29, Matt.10.30, Matt.10.31, Matt.10.32, Matt.10.33, Matt.10.34, Matt.10.35, Matt.10.36, Matt.10.37, Matt.10.38, Matt.10.39, Matt.10.40, Matt.10.41, Matt.10.42]
-- id: EVT:matt-question-de-jean
-  libelle: Jean-Baptiste interroge Jésus depuis sa prison
-  sequence: matt-en-galilee
-  rang: 12
-  verset_cle: Matt.11.2
-  versets: [Matt.11.2, Matt.11.3, Matt.11.4, Matt.11.5, Matt.11.6]
-- id: EVT:matt-main-seche
-  libelle: Jésus guérit un homme à la main sèche
-  sequence: matt-en-galilee
-  rang: 13
-  verset_cle: Matt.12.13
-  versets: [Matt.12.9, Matt.12.10, Matt.12.11, Matt.12.12, Matt.12.13, Matt.12.14]
-- id: EVT:matt-paraboles
-  libelle: Jésus enseigne en paraboles depuis une barque
-  sequence: matt-en-galilee
-  rang: 14
-  verset_cle: Matt.13.2
-  versets: [Matt.13.1, Matt.13.2, Matt.13.3, Matt.13.4, Matt.13.5, Matt.13.6, Matt.13.7, Matt.13.8, Matt.13.9, Matt.13.10, Matt.13.11, Matt.13.12, Matt.13.13, Matt.13.14, Matt.13.15, Matt.13.16, Matt.13.17, Matt.13.18, Matt.13.19, Matt.13.20, Matt.13.21, Matt.13.22, Matt.13.23, Matt.13.24, Matt.13.25, Matt.13.26, Matt.13.27, Matt.13.28, Matt.13.29, Matt.13.30, Matt.13.31, Matt.13.32, Matt.13.33, Matt.13.34, Matt.13.35, Matt.13.36, Matt.13.37, Matt.13.38, Matt.13.39, Matt.13.40, Matt.13.41, Matt.13.42, Matt.13.43, Matt.13.44, Matt.13.45, Matt.13.46, Matt.13.47, Matt.13.48, Matt.13.49, Matt.13.50, Matt.13.51, Matt.13.52]
+
 
 # --- De la Galilée à Jérusalem (14 à 20) ---
 - id: EVT:matt-mort-de-jean
@@ -209,88 +182,82 @@
   rang: 2
   verset_cle: Matt.21.12
   versets: [Matt.21.12, Matt.21.13, Matt.21.14, Matt.21.15, Matt.21.16, Matt.21.17]
-- id: EVT:matt-figuier
-  libelle: Le figuier sans fruit sèche
+- id: EVT:matt-parfum
+  libelle: Chez Simon le lépreux, une femme parfume Jésus
   sequence: matt-derniers-jours
   rang: 3
-  verset_cle: Matt.21.19
-  versets: [Matt.21.18, Matt.21.19, Matt.21.20, Matt.21.21, Matt.21.22]
-- id: EVT:matt-parfum
-  libelle: Une femme répand du parfum sur la tête de Jésus
-  sequence: matt-derniers-jours
-  rang: 4
   verset_cle: Matt.26.7
   versets: [Matt.26.6, Matt.26.7, Matt.26.8, Matt.26.9, Matt.26.10, Matt.26.11, Matt.26.12, Matt.26.13]
 - id: EVT:matt-trente-pieces
   libelle: Judas reçoit trente pièces d’argent
   sequence: matt-derniers-jours
-  rang: 5
+  rang: 4
   verset_cle: Matt.26.15
   versets: [Matt.26.14, Matt.26.15, Matt.26.16]
 - id: EVT:matt-repas-de-la-paque
   libelle: Jésus partage le pain et la coupe
   sequence: matt-derniers-jours
-  rang: 6
+  rang: 5
   verset_cle: Matt.26.26
   versets: [Matt.26.20, Matt.26.21, Matt.26.22, Matt.26.23, Matt.26.24, Matt.26.25, Matt.26.26, Matt.26.27, Matt.26.28, Matt.26.29, Matt.26.30]
 - id: EVT:matt-gethsemane
   libelle: Jésus prie à Gethsémané
   sequence: matt-derniers-jours
-  rang: 7
+  rang: 6
   verset_cle: Matt.26.39
   versets: [Matt.26.36, Matt.26.37, Matt.26.38, Matt.26.39, Matt.26.40, Matt.26.41, Matt.26.42, Matt.26.43, Matt.26.44, Matt.26.45, Matt.26.46]
 - id: EVT:matt-arrestation
   libelle: Jésus est arrêté
   sequence: matt-derniers-jours
-  rang: 8
+  rang: 7
   verset_cle: Matt.26.50
   versets: [Matt.26.47, Matt.26.48, Matt.26.49, Matt.26.50, Matt.26.51, Matt.26.52, Matt.26.53, Matt.26.54, Matt.26.55, Matt.26.56]
 - id: EVT:matt-sanhedrin
   libelle: Jésus est jugé chez Caïphe
   sequence: matt-derniers-jours
-  rang: 9
+  rang: 8
   verset_cle: Matt.26.57
   versets: [Matt.26.57, Matt.26.58, Matt.26.59, Matt.26.60, Matt.26.61, Matt.26.62, Matt.26.63, Matt.26.64, Matt.26.65, Matt.26.66, Matt.26.67, Matt.26.68]
 - id: EVT:matt-reniement
   libelle: Pierre renie Jésus trois fois
   sequence: matt-derniers-jours
-  rang: 10
+  rang: 9
   verset_cle: Matt.26.74
   versets: [Matt.26.69, Matt.26.70, Matt.26.71, Matt.26.72, Matt.26.73, Matt.26.74, Matt.26.75]
 - id: EVT:matt-mort-de-judas
   libelle: Judas jette les pièces d’argent et se pend
   sequence: matt-derniers-jours
-  rang: 11
+  rang: 10
   verset_cle: Matt.27.5
   versets: [Matt.27.3, Matt.27.4, Matt.27.5, Matt.27.6, Matt.27.7, Matt.27.8, Matt.27.9, Matt.27.10]
 - id: EVT:matt-pilate
   libelle: Pilate se lave les mains devant la foule
   sequence: matt-derniers-jours
-  rang: 12
+  rang: 11
   verset_cle: Matt.27.24
   versets: [Matt.27.11, Matt.27.12, Matt.27.13, Matt.27.14, Matt.27.15, Matt.27.16, Matt.27.17, Matt.27.18, Matt.27.19, Matt.27.20, Matt.27.21, Matt.27.22, Matt.27.23, Matt.27.24, Matt.27.25, Matt.27.26]
 - id: EVT:matt-crucifixion
   libelle: Jésus est crucifié à Golgotha
   sequence: matt-derniers-jours
-  rang: 13
+  rang: 12
   verset_cle: Matt.27.35
   versets: [Matt.27.32, Matt.27.33, Matt.27.34, Matt.27.35, Matt.27.36, Matt.27.37, Matt.27.38, Matt.27.39, Matt.27.40, Matt.27.41, Matt.27.42, Matt.27.43, Matt.27.44]
 - id: EVT:matt-mort-de-jesus
   libelle: Jésus meurt et le voile du temple se déchire
   sequence: matt-derniers-jours
-  rang: 14
+  rang: 13
   verset_cle: Matt.27.50
   versets: [Matt.27.45, Matt.27.46, Matt.27.47, Matt.27.48, Matt.27.49, Matt.27.50, Matt.27.51, Matt.27.52, Matt.27.53, Matt.27.54, Matt.27.55, Matt.27.56]
 - id: EVT:matt-mise-au-tombeau
   libelle: Joseph d’Arimathée dépose Jésus dans son sépulcre
   sequence: matt-derniers-jours
-  rang: 15
+  rang: 14
   verset_cle: Matt.27.60
   versets: [Matt.27.57, Matt.27.58, Matt.27.59, Matt.27.60, Matt.27.61]
 - id: EVT:matt-sepulcre-garde
   libelle: Des gardes surveillent le sépulcre
   sequence: matt-derniers-jours
-  rang: 16
+  rang: 15
   verset_cle: Matt.27.66
   versets: [Matt.27.62, Matt.27.63, Matt.27.64, Matt.27.65, Matt.27.66]
 
