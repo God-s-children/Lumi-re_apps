@@ -1,6 +1,6 @@
 # Événements de la Genèse (LUM-038).
-# Rédigés en autonomie à la demande d'Elie224 (2026-12-25) : libellés à relire,
-# puis seconde relecture. Libellés au présent, sans interprétation.
+# Première relecture : Elie224, 2026-12-25 (rédigés en autonomie, changements
+# décidés par Elie224). Seconde relecture : à faire. Libellés au présent, sans interprétation.
 # Quatre faits sont dans une séquence à part ou absents, car leur place dans le
 # temps n'est pas certaine : Isaac à Guérar (26), Ketura (25:1), Juda et
 # Tamar (38), Ruben et Bilha (35:22).
@@ -59,13 +59,13 @@
   sequence: origines
   rang: 9
   verset_cle: Gen.7.7
-  versets: [Gen.7.1, Gen.7.2, Gen.7.3, Gen.7.4, Gen.7.5, Gen.7.6, Gen.7.7, Gen.7.8, Gen.7.9]
+  versets: [Gen.7.1, Gen.7.2, Gen.7.3, Gen.7.4, Gen.7.5, Gen.7.6, Gen.7.7, Gen.7.8, Gen.7.9, Gen.7.13, Gen.7.14, Gen.7.15, Gen.7.16]
 - id: EVT:deluge
   libelle: Les eaux du déluge couvrent la terre
   sequence: origines
   rang: 10
   verset_cle: Gen.7.19
-  versets: [Gen.7.10, Gen.7.11, Gen.7.12, Gen.7.13, Gen.7.14, Gen.7.15, Gen.7.16, Gen.7.17, Gen.7.18, Gen.7.19, Gen.7.20, Gen.7.21, Gen.7.22, Gen.7.23, Gen.7.24]
+  versets: [Gen.7.10, Gen.7.11, Gen.7.12, Gen.7.17, Gen.7.18, Gen.7.19, Gen.7.20, Gen.7.21, Gen.7.22, Gen.7.23, Gen.7.24]
 - id: EVT:arche-sur-ararat
   libelle: L’arche s’arrête sur les montagnes d’Ararat
   sequence: origines
@@ -135,10 +135,10 @@
   verset_cle: Gen.14.19
   versets: [Gen.14.18, Gen.14.19, Gen.14.20]
 - id: EVT:alliance-abram
-  libelle: Dieu fait alliance avec Abram
+  libelle: Dieu promet à Abram une postérité nombreuse comme les étoiles
   sequence: abraham
   rang: 6
-  verset_cle: Gen.15.18
+  verset_cle: Gen.15.5
   versets: [Gen.15.1, Gen.15.2, Gen.15.3, Gen.15.4, Gen.15.5, Gen.15.6, Gen.15.7, Gen.15.8, Gen.15.9, Gen.15.10, Gen.15.11, Gen.15.12, Gen.15.13, Gen.15.14, Gen.15.15, Gen.15.16, Gen.15.17, Gen.15.18, Gen.15.19, Gen.15.20, Gen.15.21]
 - id: EVT:naissance-ismael
   libelle: Agar enfante Ismaël
@@ -159,10 +159,10 @@
   verset_cle: Gen.17.26
   versets: [Gen.17.23, Gen.17.24, Gen.17.25, Gen.17.26, Gen.17.27]
 - id: EVT:visiteurs-de-mamre
-  libelle: Trois visiteurs annoncent un fils à Abraham et Sara
+  libelle: Abraham reçoit trois visiteurs à Mamré
   sequence: abraham
   rang: 10
-  verset_cle: Gen.18.10
+  verset_cle: Gen.18.2
   versets: [Gen.18.1, Gen.18.2, Gen.18.3, Gen.18.4, Gen.18.5, Gen.18.6, Gen.18.7, Gen.18.8, Gen.18.9, Gen.18.10, Gen.18.11, Gen.18.12, Gen.18.13, Gen.18.14, Gen.18.15]
 - id: EVT:intercession-sodome
   libelle: Abraham plaide pour la ville de Sodome
@@ -319,7 +319,7 @@
   verset_cle: Gen.31.44
   versets: [Gen.31.43, Gen.31.44, Gen.31.45, Gen.31.46, Gen.31.47, Gen.31.48, Gen.31.49, Gen.31.50, Gen.31.51, Gen.31.52, Gen.31.53, Gen.31.54]
 - id: EVT:lutte-de-jacob
-  libelle: Jacob lutte toute la nuit et reçoit le nom d’Israël
+  libelle: Jacob lutte jusqu’à l’aurore et reçoit le nom d’Israël
   sequence: jacob
   rang: 12
   verset_cle: Gen.32.28
