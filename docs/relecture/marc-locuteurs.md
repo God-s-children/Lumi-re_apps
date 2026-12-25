@@ -1,10 +1,10 @@
 # Marc : relecture des locuteurs (LUM-034)
 
-Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1 à 4 sont relues, et la partie 5 pour les chapitres 1 à 12. 5 paroles attribuées à Jésus par erreur et quatre morceaux trop courts (3:34, 9:19, 9:39, 10:49) sont passés en partie 3. Il reste la partie 5, chapitres 13 à 16. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
+Première relecture faite le 12 décembre 2026 par Djo145. **Seconde relecture faite le 25 décembre 2026 par Elie224** : les 347 paroles sont relues. 5 paroles attribuées à Jésus par erreur et cinq morceaux trop courts (3:34, 9:19, 9:39, 10:49, 15:2) sont passés en partie 3.
 
 Fichier relu : `data/annotations/Mark/locuteurs.yaml`. Une parole sert au patron « Qui a dit… ? » sauf si elle est dans la partie 3.
 
-- 347 paroles, dont 37 hors du patron QUI.
+- 347 paroles, dont 38 hors du patron QUI.
 - Le pré-annotateur avait proposé 401 morceaux ; ceux d’une même parole ont été réunis.
 
 ## 1. Locuteur changé
@@ -75,6 +75,7 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 14:63 | Qu’avons-nous encore besoin de témoins? | locuteur réel : le souverain sacrificateur (pas d’entité) | ☑ |
 | 14:65 | Devine! | locuteur réel : quelques-uns (pas d’entité) | ☑ |
 | 14:67 | Toi aussi, tu étais avec Jésus de Nazareth. | locuteur réel : une servante du souverain sacrificateur (pas d’entité) | ☑ |
+| 15:2 | Tu le dis. | morceau trop court ; exclu à la seconde relecture | ☑ |
 | 15:36 | Laissez, voyons si Élie viendra le descendre. | locuteur réel : l’un des assistants (pas d’entité) | ☑ |
 | 15:39 | Assurément, cet homme était Fils de Dieu. | locuteur réel : le centenier (pas d’entité) | ☑ |
 
@@ -100,7 +101,7 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 15:12 | Que voulez-vous donc que je fasse de celui que vous appelez le roi des Juifs? | Pilate | ☑ |
 | 15:14 | Quel mal a-t-il fait? | Pilate | ☑ |
 
-## 5. Paroles de Jésus (282)
+## 5. Paroles de Jésus (281)
 
 À vérifier : la parole est bien de Jésus, et elle commence et finit au bon endroit.
 
@@ -321,71 +322,70 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 12:40 | qui dévorent les maisons des veuves, et qui font pour l’apparence de longues prières. Ils seront jugés plus sévèrement. | ☑ |
 | 12:43 | Je vous le dis en vérité, cette pauvre veuve a donné plus qu’aucun de ceux qui ont mis dans le tronc; | ☑ |
 | 12:44 | car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu’elle possédait, tout ce qu’elle avait pour vivre. | ☑ |
-| 13:2 | Vois-tu ces grandes constructions? Il ne restera pas pierre sur pierre qui ne soit renversée. | ☐ |
-| 13:5 | Prenez garde que personne ne vous séduise. | ☐ |
-| 13:6 | Car plusieurs viendront sous mon nom, disant; C’est moi. Et ils séduiront beaucoup de gens. | ☐ |
-| 13:7 | Quand vous entendrez parler de guerres et de bruits de guerres, ne soyez pas troublés, car il faut que ces choses arrivent. Mais ce ne sera pas encore la fin. | ☐ |
-| 13:8 | Une nation s’élèvera contre une nation, et un royaume contre un royaume; il y aura des tremblements de terre en divers lieux, il y aura des famines. Ce ne sera que le commencement des douleurs. | ☐ |
-| 13:9 | Prenez garde à vous-mêmes. On vous livrera aux tribunaux, et vous serez battus de verges dans les synagogues; vous comparaîtrez devant des gouverneurs et devant des rois, à cause de moi, pour leur servir de témoignage. | ☐ |
-| 13:10 | Il faut premièrement que la bonne nouvelle soit prêchée à toutes les nations. | ☐ |
-| 13:11 | Quand on vous emmènera pour vous livrer, ne vous inquiétez pas d’avance de ce que vous aurez à dire, mais dites ce qui vous sera donné à l’heure même; car ce n’est pas vous qui parlerez, mais l’Esprit-Saint. | ☐ |
-| 13:12 | Le frère livrera son frère à la mort, et le père son enfant; les enfants se soulèveront contre leurs parents, et les feront mourir. | ☐ |
-| 13:13 | Vous serez haïs de tous, à cause de mon nom, mais celui qui persévérera jusqu’à la fin sera sauvé. | ☐ |
-| 13:14 | Lorsque vous verrez l’abomination de la désolation établie là où elle ne doit pas être, que celui qui lit fasse attention, alors, que ceux qui seront en Judée fuient dans les montagnes; | ☐ |
-| 13:15 | que celui qui sera sur le toit ne descende pas et n’entre pas pour prendre quelque chose dans sa maison; | ☐ |
-| 13:16 | et que celui qui sera dans les champs ne retourne pas en arrière pour prendre son manteau. | ☐ |
-| 13:17 | Malheur aux femmes qui seront enceintes et à celles qui allaiteront en ces jours-là! | ☐ |
-| 13:18 | Priez pour que ces choses n’arrivent pas en hiver. | ☐ |
-| 13:19 | Car la détresse, en ces jours, sera telle qu’il n’y en a point eu de semblable depuis le commencement du monde que Dieu a créé jusqu’à présent, et qu’il n’y en aura jamais. | ☐ |
-| 13:20 | Et, si le Seigneur n’avait abrégé ces jours, personne ne serait sauvé; mais il les a abrégés, à cause des élus qu’il a choisis. | ☐ |
-| 13:21 | Si quelqu’un vous dit alors: Le Christ est ici, ou: Il est là, ne le croyez pas. | ☐ |
-| 13:22 | Car il s’élèvera de faux Christs et de faux prophètes; ils feront des prodiges et des miracles pour séduire les élus, s’il était possible. | ☐ |
-| 13:23 | Soyez sur vos gardes: je vous ai tout annoncé d’avance. | ☐ |
-| 13:24 | Mais dans ces jours, après cette détresse, le soleil s’obscurcira, la lune ne donnera plus sa lumière, | ☐ |
-| 13:25 | les étoiles tomberont du ciel, et les puissances qui sont dans les cieux seront ébranlées. | ☐ |
-| 13:26 | Alors on verra le Fils de l’homme venant sur les nuées avec une grande puissance et avec gloire. | ☐ |
-| 13:27 | Alors il enverra les anges, et il rassemblera les élus des quatre vents, de l’extrémité de la terre jusqu’à l’extrémité du ciel. | ☐ |
-| 13:28 | Instruisez-vous par une comparaison tirée du figuier. Dès que ses branches deviennent tendres, et que les feuilles poussent, vous connaissez que l’été est proche. | ☐ |
-| 13:29 | De même, quand vous verrez ces choses arriver, sachez que le Fils de l’homme est proche, à la porte. | ☐ |
-| 13:30 | Je vous le dis en vérité, cette génération ne passera point, que tout cela n’arrive. | ☐ |
-| 13:31 | Le ciel et la terre passeront, mais mes paroles ne passeront point. | ☐ |
-| 13:32 | Pour ce qui est du jour ou de l’heure, personne ne le sait, ni les anges dans le ciel, ni le Fils, mais le Père seul. | ☐ |
-| 13:33 | Prenez garde, veillez et priez; car vous ne savez quand ce temps viendra. | ☐ |
-| 13:34 | Il en sera comme d’un homme qui, partant pour un voyage, laisse sa maison, remet l’autorité à ses serviteurs, indique à chacun sa tâche, et ordonne au portier de veiller. | ☐ |
-| 13:35 | Veillez donc, car vous ne savez quand viendra le maître de la maison, ou le soir, ou au milieu de la nuit, ou au chant du coq, ou le matin; | ☐ |
-| 13:36 | craignez qu’il ne vous trouve endormis, à son arrivée soudaine. | ☐ |
-| 13:37 | Ce que je vous dis, je le dis à tous: Veillez. | ☐ |
-| 14:6 | Laissez-la. Pourquoi lui faites-vous de la peine? Elle a fait une bonne action à mon égard; | ☐ |
-| 14:7 | car vous avez toujours les pauvres avec vous, et vous pouvez leur faire du bien quand vous voulez, mais vous ne m’avez pas toujours. | ☐ |
-| 14:8 | Elle a fait ce qu’elle a pu; elle a d’avance embaumé mon corps pour la sépulture. | ☐ |
-| 14:9 | Je vous le dis en vérité, partout où la bonne nouvelle sera prêchée, dans le monde entier, on racontera aussi en mémoire de cette femme ce qu’elle a fait. | ☐ |
-| 14:13 | Allez à la ville; vous rencontrerez un homme portant une cruche d’eau, suivez-le. | ☐ |
-| 14:14 | Quelque part qu’il entre, dites au maître de la maison: Le maître dit: Où est le lieu où je mangerai la Pâque avec mes disciples? | ☐ |
-| 14:15 | Et il vous montrera une grande chambre haute, meublée et toute prête: c’est là que vous nous préparerez la Pâque. | ☐ |
-| 14:18 | Je vous le dis en vérité, l’un de vous, qui mange avec moi, me livrera. | ☐ |
-| 14:20 | C’est l’un des douze, qui met avec moi la main dans le plat. | ☐ |
-| 14:21 | Le Fils de l’homme s’en va selon ce qui est écrit de lui. Mais malheur à l’homme par qui le Fils de l’homme est livré! Mieux vaudrait pour cet homme qu’il ne fût pas né. | ☐ |
-| 14:22 | Prenez, ceci est mon corps. | ☐ |
-| 14:24 | Ceci est mon sang, le sang de l’alliance, qui est répandu pour plusieurs. | ☐ |
-| 14:25 | Je vous le dis en vérité, je ne boirai plus jamais du fruit de la vigne, jusqu’au jour où je le boirai nouveau dans le royaume de Dieu. | ☐ |
-| 14:27 | Vous serez tous scandalisés; car il est écrit: Je frapperai le berger, et les brebis seront dispersées. | ☐ |
-| 14:28 | Mais, après que je serai ressuscité, je vous précéderai en Galilée. | ☐ |
-| 14:30 | Je te le dis en vérité, toi, aujourd’hui, cette nuit même, avant que le coq chante deux fois, tu me renieras trois fois. | ☐ |
-| 14:32 | Asseyez-vous ici, pendant que je prierai. | ☐ |
-| 14:34 | Mon âme est triste jusqu’à la mort; restez ici, et veillez. | ☐ |
-| 14:36 | Abba, Père, toutes choses te sont possibles, éloigne de moi cette coupe! Toutefois, non pas ce que je veux, mais ce que tu veux. | ☐ |
-| 14:37 | Simon, tu dors! Tu n’as pu veiller une heure! | ☐ |
-| 14:38 | Veillez et priez, afin que vous ne tombiez pas en tentation; l’esprit est bien disposé, mais la chair est faible. | ☐ |
-| 14:41 | Dormez maintenant, et reposez-vous! C’est assez! L’heure est venue; voici, le Fils de l’homme est livré aux mains des pécheurs. | ☐ |
-| 14:42 | Levez-vous, allons; voici, celui qui me livre s’approche. | ☐ |
-| 14:48 | Vous êtes venus, comme après un brigand, avec des épées et des bâtons, pour vous emparer de moi. | ☐ |
-| 14:49 | J’étais tous les jours parmi vous, enseignant dans le temple, et vous ne m’avez pas saisi. Mais c’est afin que les Écritures soient accomplies. | ☐ |
-| 14:62 | Je le suis. Et vous verrez le Fils de l’homme assis à la droite de la puissance de Dieu, et venant sur les nuées du ciel. | ☐ |
-| 14:72 | Avant que le coq chante deux fois, tu me renieras trois fois. | ☐ |
-| 15:2 | Tu le dis. | ☐ |
-| 15:34 | Éloï, Éloï, lama sabachthani? | ☐ |
-| 16:15 | Allez par tout le monde, et prêchez la bonne nouvelle à toute la création. | ☐ |
-| 16:16 | Celui qui croira et qui sera baptisé sera sauvé, mais celui qui ne croira pas sera condamné. | ☐ |
-| 16:17 | Voici les miracles qui accompagneront ceux qui auront cru: en mon nom, ils chasseront les démons; ils parleront de nouvelles langues; | ☐ |
-| 16:18 | ils saisiront des serpents; s’ils boivent quelque breuvage mortel, il ne leur fera point de mal; ils imposeront les mains aux malades, et les malades, seront guéris. | ☐ |
+| 13:2 | Vois-tu ces grandes constructions? Il ne restera pas pierre sur pierre qui ne soit renversée. | ☑ |
+| 13:5 | Prenez garde que personne ne vous séduise. | ☑ |
+| 13:6 | Car plusieurs viendront sous mon nom, disant; C’est moi. Et ils séduiront beaucoup de gens. | ☑ |
+| 13:7 | Quand vous entendrez parler de guerres et de bruits de guerres, ne soyez pas troublés, car il faut que ces choses arrivent. Mais ce ne sera pas encore la fin. | ☑ |
+| 13:8 | Une nation s’élèvera contre une nation, et un royaume contre un royaume; il y aura des tremblements de terre en divers lieux, il y aura des famines. Ce ne sera que le commencement des douleurs. | ☑ |
+| 13:9 | Prenez garde à vous-mêmes. On vous livrera aux tribunaux, et vous serez battus de verges dans les synagogues; vous comparaîtrez devant des gouverneurs et devant des rois, à cause de moi, pour leur servir de témoignage. | ☑ |
+| 13:10 | Il faut premièrement que la bonne nouvelle soit prêchée à toutes les nations. | ☑ |
+| 13:11 | Quand on vous emmènera pour vous livrer, ne vous inquiétez pas d’avance de ce que vous aurez à dire, mais dites ce qui vous sera donné à l’heure même; car ce n’est pas vous qui parlerez, mais l’Esprit-Saint. | ☑ |
+| 13:12 | Le frère livrera son frère à la mort, et le père son enfant; les enfants se soulèveront contre leurs parents, et les feront mourir. | ☑ |
+| 13:13 | Vous serez haïs de tous, à cause de mon nom, mais celui qui persévérera jusqu’à la fin sera sauvé. | ☑ |
+| 13:14 | Lorsque vous verrez l’abomination de la désolation établie là où elle ne doit pas être, que celui qui lit fasse attention, alors, que ceux qui seront en Judée fuient dans les montagnes; | ☑ |
+| 13:15 | que celui qui sera sur le toit ne descende pas et n’entre pas pour prendre quelque chose dans sa maison; | ☑ |
+| 13:16 | et que celui qui sera dans les champs ne retourne pas en arrière pour prendre son manteau. | ☑ |
+| 13:17 | Malheur aux femmes qui seront enceintes et à celles qui allaiteront en ces jours-là! | ☑ |
+| 13:18 | Priez pour que ces choses n’arrivent pas en hiver. | ☑ |
+| 13:19 | Car la détresse, en ces jours, sera telle qu’il n’y en a point eu de semblable depuis le commencement du monde que Dieu a créé jusqu’à présent, et qu’il n’y en aura jamais. | ☑ |
+| 13:20 | Et, si le Seigneur n’avait abrégé ces jours, personne ne serait sauvé; mais il les a abrégés, à cause des élus qu’il a choisis. | ☑ |
+| 13:21 | Si quelqu’un vous dit alors: Le Christ est ici, ou: Il est là, ne le croyez pas. | ☑ |
+| 13:22 | Car il s’élèvera de faux Christs et de faux prophètes; ils feront des prodiges et des miracles pour séduire les élus, s’il était possible. | ☑ |
+| 13:23 | Soyez sur vos gardes: je vous ai tout annoncé d’avance. | ☑ |
+| 13:24 | Mais dans ces jours, après cette détresse, le soleil s’obscurcira, la lune ne donnera plus sa lumière, | ☑ |
+| 13:25 | les étoiles tomberont du ciel, et les puissances qui sont dans les cieux seront ébranlées. | ☑ |
+| 13:26 | Alors on verra le Fils de l’homme venant sur les nuées avec une grande puissance et avec gloire. | ☑ |
+| 13:27 | Alors il enverra les anges, et il rassemblera les élus des quatre vents, de l’extrémité de la terre jusqu’à l’extrémité du ciel. | ☑ |
+| 13:28 | Instruisez-vous par une comparaison tirée du figuier. Dès que ses branches deviennent tendres, et que les feuilles poussent, vous connaissez que l’été est proche. | ☑ |
+| 13:29 | De même, quand vous verrez ces choses arriver, sachez que le Fils de l’homme est proche, à la porte. | ☑ |
+| 13:30 | Je vous le dis en vérité, cette génération ne passera point, que tout cela n’arrive. | ☑ |
+| 13:31 | Le ciel et la terre passeront, mais mes paroles ne passeront point. | ☑ |
+| 13:32 | Pour ce qui est du jour ou de l’heure, personne ne le sait, ni les anges dans le ciel, ni le Fils, mais le Père seul. | ☑ |
+| 13:33 | Prenez garde, veillez et priez; car vous ne savez quand ce temps viendra. | ☑ |
+| 13:34 | Il en sera comme d’un homme qui, partant pour un voyage, laisse sa maison, remet l’autorité à ses serviteurs, indique à chacun sa tâche, et ordonne au portier de veiller. | ☑ |
+| 13:35 | Veillez donc, car vous ne savez quand viendra le maître de la maison, ou le soir, ou au milieu de la nuit, ou au chant du coq, ou le matin; | ☑ |
+| 13:36 | craignez qu’il ne vous trouve endormis, à son arrivée soudaine. | ☑ |
+| 13:37 | Ce que je vous dis, je le dis à tous: Veillez. | ☑ |
+| 14:6 | Laissez-la. Pourquoi lui faites-vous de la peine? Elle a fait une bonne action à mon égard; | ☑ |
+| 14:7 | car vous avez toujours les pauvres avec vous, et vous pouvez leur faire du bien quand vous voulez, mais vous ne m’avez pas toujours. | ☑ |
+| 14:8 | Elle a fait ce qu’elle a pu; elle a d’avance embaumé mon corps pour la sépulture. | ☑ |
+| 14:9 | Je vous le dis en vérité, partout où la bonne nouvelle sera prêchée, dans le monde entier, on racontera aussi en mémoire de cette femme ce qu’elle a fait. | ☑ |
+| 14:13 | Allez à la ville; vous rencontrerez un homme portant une cruche d’eau, suivez-le. | ☑ |
+| 14:14 | Quelque part qu’il entre, dites au maître de la maison: Le maître dit: Où est le lieu où je mangerai la Pâque avec mes disciples? | ☑ |
+| 14:15 | Et il vous montrera une grande chambre haute, meublée et toute prête: c’est là que vous nous préparerez la Pâque. | ☑ |
+| 14:18 | Je vous le dis en vérité, l’un de vous, qui mange avec moi, me livrera. | ☑ |
+| 14:20 | C’est l’un des douze, qui met avec moi la main dans le plat. | ☑ |
+| 14:21 | Le Fils de l’homme s’en va selon ce qui est écrit de lui. Mais malheur à l’homme par qui le Fils de l’homme est livré! Mieux vaudrait pour cet homme qu’il ne fût pas né. | ☑ |
+| 14:22 | Prenez, ceci est mon corps. | ☑ |
+| 14:24 | Ceci est mon sang, le sang de l’alliance, qui est répandu pour plusieurs. | ☑ |
+| 14:25 | Je vous le dis en vérité, je ne boirai plus jamais du fruit de la vigne, jusqu’au jour où je le boirai nouveau dans le royaume de Dieu. | ☑ |
+| 14:27 | Vous serez tous scandalisés; car il est écrit: Je frapperai le berger, et les brebis seront dispersées. | ☑ |
+| 14:28 | Mais, après que je serai ressuscité, je vous précéderai en Galilée. | ☑ |
+| 14:30 | Je te le dis en vérité, toi, aujourd’hui, cette nuit même, avant que le coq chante deux fois, tu me renieras trois fois. | ☑ |
+| 14:32 | Asseyez-vous ici, pendant que je prierai. | ☑ |
+| 14:34 | Mon âme est triste jusqu’à la mort; restez ici, et veillez. | ☑ |
+| 14:36 | Abba, Père, toutes choses te sont possibles, éloigne de moi cette coupe! Toutefois, non pas ce que je veux, mais ce que tu veux. | ☑ |
+| 14:37 | Simon, tu dors! Tu n’as pu veiller une heure! | ☑ |
+| 14:38 | Veillez et priez, afin que vous ne tombiez pas en tentation; l’esprit est bien disposé, mais la chair est faible. | ☑ |
+| 14:41 | Dormez maintenant, et reposez-vous! C’est assez! L’heure est venue; voici, le Fils de l’homme est livré aux mains des pécheurs. | ☑ |
+| 14:42 | Levez-vous, allons; voici, celui qui me livre s’approche. | ☑ |
+| 14:48 | Vous êtes venus, comme après un brigand, avec des épées et des bâtons, pour vous emparer de moi. | ☑ |
+| 14:49 | J’étais tous les jours parmi vous, enseignant dans le temple, et vous ne m’avez pas saisi. Mais c’est afin que les Écritures soient accomplies. | ☑ |
+| 14:62 | Je le suis. Et vous verrez le Fils de l’homme assis à la droite de la puissance de Dieu, et venant sur les nuées du ciel. | ☑ |
+| 14:72 | Avant que le coq chante deux fois, tu me renieras trois fois. | ☑ |
+| 15:34 | Éloï, Éloï, lama sabachthani? | ☑ |
+| 16:15 | Allez par tout le monde, et prêchez la bonne nouvelle à toute la création. | ☑ |
+| 16:16 | Celui qui croira et qui sera baptisé sera sauvé, mais celui qui ne croira pas sera condamné. | ☑ |
+| 16:17 | Voici les miracles qui accompagneront ceux qui auront cru: en mon nom, ils chasseront les démons; ils parleront de nouvelles langues; | ☑ |
+| 16:18 | ils saisiront des serpents; s’ils boivent quelque breuvage mortel, il ne leur fera point de mal; ils imposeront les mains aux malades, et les malades, seront guéris. | ☑ |
 

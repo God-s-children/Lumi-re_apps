@@ -1,6 +1,6 @@
 # Locuteurs de Marc (LUM-032, relus pour LUM-034).
-# Première relecture : 12 décembre 2026. Seconde relecture : commencée le
-# 25 décembre 2026 ; reste à finir : paroles de Jésus, chapitres 13 à 16.
+# Première relecture : 12 décembre 2026. Seconde relecture :
+# 25 décembre 2026 (Elie224).
 #
 # - « valide » : la proposition du pré-annotateur est juste telle quelle.
 # - « corrige » : le relecteur a changé le locuteur ou les positions, réuni
@@ -346,7 +346,7 @@
 - {verset: Mark.14.71, debut: 55, fin: 100, entite: PERS:simon-pierre, statut: corrige}  # ajoutée — Je ne connais pas cet homme dont vous parlez.
 - {verset: Mark.14.72, debut: 107, fin: 168, entite: PERS:jesus, statut: corrige, confiance: 0.95}  # Avant que le coq chante deux fois, tu me renieras trois foi…
 - {verset: Mark.15.2, debut: 21, fin: 44, entite: PERS:pilate, statut: corrige}  # ajoutée — Es-tu le roi des Juifs?
-- {verset: Mark.15.2, debut: 65, fin: 75, entite: PERS:jesus, statut: valide, confiance: 0.95}  # Tu le dis.
+- {verset: Mark.15.2, debut: 65, fin: 75, entite: PERS:jesus, statut: corrige, exclu_qui: true, confiance: 0.95}  # morceau trop court — Tu le dis.
 - {verset: Mark.15.4, debut: 32, fin: 93, entite: PERS:pilate, statut: corrige}  # ajoutée — Ne réponds-tu rien? Vois de combien de choses ils t’accusen…
 - {verset: Mark.15.9, debut: 22, fin: 71, entite: PERS:pilate, statut: valide, confiance: 0.9}  # Voulez-vous que je vous relâche le roi des Juifs?
 - {verset: Mark.15.12, debut: 39, fin: 116, entite: PERS:pilate, statut: valide, confiance: 0.7}  # Que voulez-vous donc que je fasse de celui que vous appelez…
