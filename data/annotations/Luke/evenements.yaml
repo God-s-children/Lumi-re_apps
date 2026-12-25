@@ -1,8 +1,9 @@
 # Événements de Luc (LUM-039).
-# Rédigés en autonomie à la demande d'Elie224 (2026-12-25) : libellés à relire,
-# puis seconde relecture. Libellés au présent, sans interprétation.
-# L'ordre est celui du récit de Luc. Il diffère de celui de Marc sur quelques
-# points (Nazareth, l'appel de Simon) : chaque livre a donc ses séquences.
+# Rédigés en autonomie, puis relus avec Elie224 (2026-12-25). Seconde
+# relecture : à faire. Libellés au présent, sans interprétation.
+# L'ordre est celui du récit de Luc. La question ne nomme pas le livre : un
+# événement que Marc place à un autre moment n'est donc pas repris (rejet à
+# Nazareth, 4:16-30) ou précise le moment (sanhédrin, « au matin »).
 
 # --- Naissance et enfance (1 et 2) ---
 - id: EVT:luc-annonce-a-zacharie
@@ -79,130 +80,124 @@
   rang: 3
   verset_cle: Luke.4.2
   versets: [Luke.4.1, Luke.4.2, Luke.4.3, Luke.4.4, Luke.4.5, Luke.4.6, Luke.4.7, Luke.4.8, Luke.4.9, Luke.4.10, Luke.4.11, Luke.4.12, Luke.4.13]
-- id: EVT:luc-rejet-a-nazareth
-  libelle: Les gens de Nazareth chassent Jésus de la ville
-  sequence: luc-ministere-en-galilee
-  rang: 4
-  verset_cle: Luke.4.29
-  versets: [Luke.4.16, Luke.4.17, Luke.4.18, Luke.4.19, Luke.4.20, Luke.4.21, Luke.4.22, Luke.4.23, Luke.4.24, Luke.4.25, Luke.4.26, Luke.4.27, Luke.4.28, Luke.4.29, Luke.4.30]
 - id: EVT:luc-demoniaque-capernaum
   libelle: Jésus délivre un homme possédé à Capernaüm
   sequence: luc-ministere-en-galilee
-  rang: 5
+  rang: 4
   verset_cle: Luke.4.35
   versets: [Luke.4.31, Luke.4.32, Luke.4.33, Luke.4.34, Luke.4.35, Luke.4.36, Luke.4.37]
 - id: EVT:luc-belle-mere-de-simon
   libelle: Jésus guérit la belle-mère de Simon
   sequence: luc-ministere-en-galilee
-  rang: 6
+  rang: 5
   verset_cle: Luke.4.39
   versets: [Luke.4.38, Luke.4.39]
 - id: EVT:luc-peche-abondante
   libelle: Simon prend une grande quantité de poissons
   sequence: luc-ministere-en-galilee
-  rang: 7
+  rang: 6
   verset_cle: Luke.5.6
   versets: [Luke.5.1, Luke.5.2, Luke.5.3, Luke.5.4, Luke.5.5, Luke.5.6, Luke.5.7, Luke.5.8, Luke.5.9, Luke.5.10, Luke.5.11]
 - id: EVT:luc-guerison-du-lepreux
   libelle: Jésus guérit un homme couvert de lèpre
   sequence: luc-ministere-en-galilee
-  rang: 8
+  rang: 7
   verset_cle: Luke.5.13
   versets: [Luke.5.12, Luke.5.13, Luke.5.14]
 - id: EVT:luc-guerison-du-paralytique
   libelle: Jésus guérit un paralytique descendu par le toit
   sequence: luc-ministere-en-galilee
-  rang: 9
+  rang: 8
   verset_cle: Luke.5.24
   versets: [Luke.5.17, Luke.5.18, Luke.5.19, Luke.5.20, Luke.5.21, Luke.5.22, Luke.5.23, Luke.5.24, Luke.5.25, Luke.5.26]
 - id: EVT:luc-appel-de-levi
   libelle: Jésus appelle Lévi, un publicain
   sequence: luc-ministere-en-galilee
-  rang: 10
+  rang: 9
   verset_cle: Luke.5.27
   versets: [Luke.5.27, Luke.5.28, Luke.5.29]
 - id: EVT:luc-main-seche
   libelle: Jésus guérit la main sèche d’un homme
   sequence: luc-ministere-en-galilee
-  rang: 11
+  rang: 10
   verset_cle: Luke.6.10
   versets: [Luke.6.6, Luke.6.7, Luke.6.8, Luke.6.9, Luke.6.10, Luke.6.11]
 - id: EVT:luc-choix-des-douze
   libelle: Jésus choisit les douze apôtres
   sequence: luc-ministere-en-galilee
-  rang: 12
+  rang: 11
   verset_cle: Luke.6.13
   versets: [Luke.6.12, Luke.6.13, Luke.6.14, Luke.6.15, Luke.6.16]
 - id: EVT:luc-serviteur-du-centenier
   libelle: Jésus guérit le serviteur d’un centenier
   sequence: luc-ministere-en-galilee
-  rang: 13
+  rang: 12
   verset_cle: Luke.7.10
   versets: [Luke.7.1, Luke.7.2, Luke.7.3, Luke.7.4, Luke.7.5, Luke.7.6, Luke.7.7, Luke.7.8, Luke.7.9, Luke.7.10]
 - id: EVT:luc-veuve-de-nain
   libelle: Jésus relève le fils de la veuve de Naïn
   sequence: luc-ministere-en-galilee
-  rang: 14
+  rang: 13
   verset_cle: Luke.7.14
   versets: [Luke.7.11, Luke.7.12, Luke.7.13, Luke.7.14, Luke.7.15, Luke.7.16, Luke.7.17]
 - id: EVT:luc-envoyes-de-jean
   libelle: Jean-Baptiste envoie deux disciples vers Jésus
   sequence: luc-ministere-en-galilee
-  rang: 15
+  rang: 14
   verset_cle: Luke.7.19
   versets: [Luke.7.18, Luke.7.19, Luke.7.20, Luke.7.21, Luke.7.22, Luke.7.23]
 - id: EVT:luc-femme-au-parfum
-  libelle: Une femme verse du parfum sur les pieds de Jésus
+  libelle: Une femme pécheresse verse du parfum sur les pieds de Jésus
   sequence: luc-ministere-en-galilee
-  rang: 16
+  rang: 15
   verset_cle: Luke.7.38
   versets: [Luke.7.36, Luke.7.37, Luke.7.38, Luke.7.39, Luke.7.40, Luke.7.41, Luke.7.42, Luke.7.43, Luke.7.44, Luke.7.45, Luke.7.46, Luke.7.47, Luke.7.48, Luke.7.49, Luke.7.50]
 - id: EVT:luc-parabole-du-semeur
   libelle: Jésus dit la parabole du semeur
   sequence: luc-ministere-en-galilee
-  rang: 17
+  rang: 16
   verset_cle: Luke.8.5
   versets: [Luke.8.4, Luke.8.5, Luke.8.6, Luke.8.7, Luke.8.8]
 - id: EVT:luc-tempete-apaisee
   libelle: Jésus apaise la tempête sur le lac
   sequence: luc-ministere-en-galilee
-  rang: 18
+  rang: 17
   verset_cle: Luke.8.24
   versets: [Luke.8.22, Luke.8.23, Luke.8.24, Luke.8.25]
 - id: EVT:luc-legion
-  libelle: Jésus délivre l’homme possédé par Légion
+  libelle: Jésus délivre un homme possédé au pays des Géraséniens
   sequence: luc-ministere-en-galilee
-  rang: 19
+  rang: 18
   verset_cle: Luke.8.33
   versets: [Luke.8.26, Luke.8.27, Luke.8.28, Luke.8.29, Luke.8.30, Luke.8.31, Luke.8.32, Luke.8.33, Luke.8.34, Luke.8.35, Luke.8.36, Luke.8.37, Luke.8.38, Luke.8.39]
 - id: EVT:luc-fille-de-jairus
   libelle: Jésus rend la vie à la fille de Jaïrus
   sequence: luc-ministere-en-galilee
-  rang: 20
+  rang: 19
   verset_cle: Luke.8.54
   versets: [Luke.8.49, Luke.8.50, Luke.8.51, Luke.8.52, Luke.8.53, Luke.8.54, Luke.8.55, Luke.8.56]
 - id: EVT:luc-mission-des-douze
   libelle: Jésus envoie les douze prêcher et guérir
   sequence: luc-ministere-en-galilee
-  rang: 21
+  rang: 20
   verset_cle: Luke.9.2
   versets: [Luke.9.1, Luke.9.2, Luke.9.3, Luke.9.4, Luke.9.5, Luke.9.6]
 - id: EVT:luc-multiplication-des-pains
   libelle: Jésus nourrit cinq mille hommes
   sequence: luc-ministere-en-galilee
-  rang: 22
+  rang: 21
   verset_cle: Luke.9.16
   versets: [Luke.9.12, Luke.9.13, Luke.9.14, Luke.9.15, Luke.9.16, Luke.9.17]
 - id: EVT:luc-confession-de-pierre
   libelle: Pierre dit que Jésus est le Christ de Dieu
   sequence: luc-ministere-en-galilee
-  rang: 23
+  rang: 22
   verset_cle: Luke.9.20
   versets: [Luke.9.18, Luke.9.19, Luke.9.20]
 - id: EVT:luc-transfiguration
   libelle: Moïse et Élie apparaissent avec Jésus sur la montagne
   sequence: luc-ministere-en-galilee
-  rang: 24
+  rang: 23
   verset_cle: Luke.9.30
   versets: [Luke.9.28, Luke.9.29, Luke.9.30, Luke.9.31, Luke.9.32, Luke.9.33, Luke.9.34, Luke.9.35, Luke.9.36]
 
@@ -324,7 +319,7 @@
   verset_cle: Luke.22.60
   versets: [Luke.22.55, Luke.22.56, Luke.22.57, Luke.22.58, Luke.22.59, Luke.22.60, Luke.22.61, Luke.22.62]
 - id: EVT:luc-sanhedrin
-  libelle: Jésus est amené devant le sanhédrin
+  libelle: "Au matin, Jésus est amené devant le sanhédrin"
   sequence: luc-jerusalem-et-passion
   rang: 10
   verset_cle: Luke.22.66
@@ -354,7 +349,7 @@
   verset_cle: Luke.23.46
   versets: [Luke.23.44, Luke.23.45, Luke.23.46, Luke.23.47, Luke.23.48, Luke.23.49]
 - id: EVT:luc-mise-au-tombeau
-  libelle: Joseph d’Arimathée dépose le corps de Jésus
+  libelle: Joseph d’Arimathée met Jésus dans un sépulcre
   sequence: luc-jerusalem-et-passion
   rang: 15
   verset_cle: Luke.23.53
@@ -380,7 +375,7 @@
   verset_cle: Luke.24.15
   versets: [Luke.24.13, Luke.24.14, Luke.24.15, Luke.24.16, Luke.24.17, Luke.24.18, Luke.24.19, Luke.24.20, Luke.24.21, Luke.24.22, Luke.24.23, Luke.24.24, Luke.24.25, Luke.24.26, Luke.24.27, Luke.24.28, Luke.24.29]
 - id: EVT:luc-pain-rompu-a-emmaus
-  libelle: Les deux disciples reconnaissent Jésus
+  libelle: Les deux disciples d’Émmaüs reconnaissent Jésus
   sequence: luc-resurrection
   rang: 4
   verset_cle: Luke.24.31
