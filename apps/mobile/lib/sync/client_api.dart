@@ -53,6 +53,7 @@ PageRecue lirePage(int statut, String corps) {
     ],
     prochainSeq: json['prochainSeq'] as int,
     encore: json['encore'] == true,
+    base: json['base'] as String?,
   );
 }
 

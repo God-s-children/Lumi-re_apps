@@ -27,11 +27,15 @@ class PageRecue {
     required this.evenements,
     required this.prochainSeq,
     required this.encore,
+    this.base,
   });
 
   final List<Map<String, Object?>> evenements;
   final int prochainSeq;
   final bool encore;
+
+  /// Identifie la base du serveur. Il change quand elle est restaurée.
+  final String? base;
 }
 
 /// Le serveur, vu par l'application. Les tests en fournissent un faux.
@@ -58,7 +62,15 @@ abstract class JournalSync {
   /// Ils ne sont pas sur le compte : ce ne sont pas des événements synchronisés.
   void ecarterRefuses(Iterable<String> ids);
   void ajouterRecus(List<Map<String, Object?>> evenements, int prochainSeq);
+
+  /// Oublie ce qui a été envoyé et reçu : la base du serveur a été restaurée
+  /// (LUM-165), il lui manque peut-être des réponses. Il ignore celles qu'il
+  /// a déjà.
+  void toutRenvoyer();
   int get dernierSeqRecu;
+
+  /// La base du serveur au dernier échange, `null` avant le premier.
+  String? base;
   int get nombre;
 }
 
@@ -137,7 +149,7 @@ class ServiceSync {
     return etat.indicateur;
   }
 
-  Future<void> _cycle() async {
+  Future<void> _cycle({bool reprise = false}) async {
     final attente = [
       for (final evenement in journal.nonSynchronises())
         if (!etat.reportes.contains(evenement['event_id'])) evenement,
@@ -183,6 +195,15 @@ class ServiceSync {
     }
     while (true) {
       final page = await client.recevoir(journal.dernierSeqRecu);
+      final connue = journal.base;
+      if (page.base != null && page.base != connue) {
+        if (reprise) throw StateError('la base change sans cesse');
+        journal.base = page.base;
+        if (connue != null) {
+          journal.toutRenvoyer();
+          return _cycle(reprise: true);
+        }
+      }
       journal.ajouterRecus(page.evenements, page.prochainSeq);
       if (!page.encore) break;
     }
@@ -210,6 +231,8 @@ class JournalSyncMemoire implements JournalSync {
   final Set<String> refuses = {};
   @override
   int dernierSeqRecu = 0;
+  @override
+  String? base;
 
   void ajouterLocal(Map<String, Object?> evenement) =>
       evenements.add(evenement);
@@ -230,6 +253,12 @@ class JournalSyncMemoire implements JournalSync {
 
   @override
   void ecarterRefuses(Iterable<String> ids) => refuses.addAll(ids);
+
+  @override
+  void toutRenvoyer() {
+    synchronises.clear();
+    dernierSeqRecu = 0;
+  }
 
   @override
   void ajouterRecus(List<Map<String, Object?>> recus, int prochainSeq) {

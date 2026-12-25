@@ -10,6 +10,7 @@ class JournalAEnvoyer implements JournalSync {
     required this.synchronises,
     required this.refuses,
     required this.dernierSeqRecu,
+    this.base,
   }) : _evenements = [
          for (final e in locaux) Map<String, Object?>.from(e.toJson()),
        ],
@@ -27,6 +28,8 @@ class JournalAEnvoyer implements JournalSync {
 
   @override
   int dernierSeqRecu;
+  @override
+  String? base;
 
   /// Le numéro à retenir pour la prochaine fois. Un événement écrit par une
   /// version plus récente de l'application est illisible ici : on s'arrête
@@ -49,6 +52,13 @@ class JournalAEnvoyer implements JournalSync {
 
   @override
   void ecarterRefuses(Iterable<String> ids) => refuses.addAll(ids);
+
+  @override
+  void toutRenvoyer() {
+    synchronises.clear();
+    dernierSeqRecu = 0;
+    _seqAvantIllisible = null;
+  }
 
   @override
   void ajouterRecus(List<Map<String, Object?>> nouveaux, int prochainSeq) {
