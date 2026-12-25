@@ -1,5 +1,15 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : notre propre serveur STUN (LUM-172)
+
+**Fait (branche `lum-172-stun`, depuis `main`)**, choix fait à deux dans #292 : pas de serveur de Google
+- Service `stun` dans `docker-compose.prod.yml` (coturn, `--stun-only`, UDP 3478). Il ne relaie rien et n'écrit pas les adresses des joueurs.
+- Le site reçoit son adresse par la variable GitHub `STUN`. Vide aujourd'hui : rien ne change.
+
+**Essayé** : en local, le serveur rend au client sa vraie adresse. **Reste** : ouvrir le port, le DNS et l'essai entre deux réseaux, quand l'instance existera (`docs/runbooks/serveur.md`).
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : le bouton « Maintenir pour parler » (LUM-154b)
 
 **Fait (branche `lum-154-voix-application`, depuis `main` ; a besoin du serveur de LUM-154a)**
