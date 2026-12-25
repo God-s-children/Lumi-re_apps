@@ -325,6 +325,21 @@ class MagasinPostgres {
     );
   }
 
+  String? _base;
+
+  /// Ce qui distingue cette base d'une autre (LUM-165). PostgreSQL donne un
+  /// numéro neuf à chaque installation, et à chaque base créée : après une
+  /// restauration, la réponse change sans que personne ait à y penser.
+  Future<String> identifiantBase() async {
+    if (_base case final String connu) return connu;
+    final lignes = await _connexion.execute(
+      "SELECT md5(system_identifier || '-' || "
+      '(SELECT oid FROM pg_database WHERE datname = current_database())) '
+      'AS base FROM pg_control_system()',
+    );
+    return _base = lignes.first.toColumnMap()['base']! as String;
+  }
+
   Future<PageEvenements> evenementsDepuis({
     required String userId,
     required int depuis,
