@@ -9,6 +9,7 @@ class EcranCompte extends StatelessWidget {
   const EcranCompte({
     super.key,
     this.connecte = false,
+    this.aReconnecter = false,
     this.autreCompte = false,
     this.reponsesAjoutees,
     this.indicateur,
@@ -24,6 +25,9 @@ class EcranCompte extends StatelessWidget {
   });
 
   final bool connecte;
+
+  /// Le serveur a fermé la session : l'écran dit pourquoi se reconnecter.
+  final bool aReconnecter;
   final bool autreCompte;
   final int? reponsesAjoutees;
   final String? indicateur;
@@ -54,7 +58,11 @@ class EcranCompte extends StatelessWidget {
         children: [
           Text(indicateur ?? l10n.compteIndicateurNonConnecte),
           const SizedBox(height: 12),
-          Text(l10n.compteExplication),
+          Text(
+            aReconnecter && !autreCompte
+                ? l10n.compteAReconnecter
+                : l10n.compteExplication,
+          ),
           const SizedBox(height: 16),
           if (!connecte && !autreCompte) ...[
             FilledButton(

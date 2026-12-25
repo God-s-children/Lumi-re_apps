@@ -5,6 +5,7 @@ import '../../app/theme.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../accueil/scene_accueil.dart';
 import '../widgets/acces_revision.dart';
+import '../widgets/bandeau_reconnexion.dart';
 import '../widgets/bandeau_stockage.dart';
 import '../widgets/largeur_lisible.dart';
 
@@ -153,6 +154,7 @@ class _EcranAccueilState extends State<EcranAccueil>
     final actions = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        const BandeauReconnexion(),
         const AccesRevision(),
         if (large)
           Row(
