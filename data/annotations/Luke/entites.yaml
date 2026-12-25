@@ -146,12 +146,6 @@
   formes: ["Lévi"]
   homonymes: [PERS:levi-fils-de-melchi, PERS:levi-fils-de-simeon]
   description: "Collecteur d’impôts, fils d’Alphée."
-- id: PERS:jude
-  type: personne
-  nom_affiche: "Jude"
-  formes: ["Jude"]
-  homonymes: []
-  description: "Frère de Jésus (Marc 6:3)."
 - id: PERS:herode-antipas
   type: personne
   nom_affiche: "Hérode Antipas"
@@ -1081,7 +1075,7 @@
   nom_affiche: "Siloé"
   formes: ["Siloé"]
   homonymes: []
-  description: "Quartier de Jérusalem où une tour est tombée."
+  description: "Lieu de Jérusalem, connu pour sa tour et son réservoir."
 - id: LIEU:samarie
   type: lieu
   nom_affiche: "la Samarie"
@@ -1130,3 +1124,9 @@
   formes: ["Mamon"]
   homonymes: []
   description: "Nom donné à la richesse."
+- id: PERS:jude-fils-de-jacques
+  type: personne
+  nom_affiche: "Jude, fils de Jacques"
+  formes: ["Jude"]
+  homonymes: []
+  description: "Un des douze apôtres."
