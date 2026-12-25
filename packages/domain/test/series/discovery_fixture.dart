@@ -96,7 +96,10 @@ InMemoryCorpus discoveryCorpus({
 
   var lex = 0;
   String nextWord() {
-    final w = _lexicon[lex % _lexicon.length];
+    // Un mot n'apparaît qu'une fois dans le livre : sinon il serait
+    // visible dans les versets de contexte et jamais masqué (#229).
+    final tour = lex ~/ _lexicon.length;
+    final w = '${_lexicon[lex % _lexicon.length]}${tour == 0 ? '' : tour}';
     lex++;
     return w;
   }

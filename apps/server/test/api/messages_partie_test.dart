@@ -291,6 +291,22 @@ void main() {
     expect(chezPaul.messages, isEmpty);
   });
 
+  test(
+    'une rafale de messages refusés s\'arrête avant la base (LUM-170)',
+    () async {
+      final anne = await connecter('Anne');
+      final code = await creer(anne, 3, libre: true);
+      final chezAnne = await brancher(anne, code);
+      for (var i = 0; i < 70; i++) {
+        chezAnne.ecrire('message $i');
+      }
+      await attendre(() => chezAnne.refus.length == 70, 'les refus');
+      // `fermee` demande de lire la salle, `debit` non.
+      expect(chezAnne.refus.where((e) => e == 'fermee'), hasLength(60));
+      expect(chezAnne.refus.where((e) => e == 'debit'), hasLength(10));
+    },
+  );
+
   test('un blocage en cours de partie coupe les messages entre les deux, '
       'pas ceux des autres', () async {
     final anne = await connecter('Anne');
