@@ -1,5 +1,14 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : suites des relectures d'Elie (LUM-154, LUM-167, LUM-169)
+
+**Fait (branche `lum-154-confidentialite`, depuis `main`)**
+- Texte de confidentialité : l'adresse IP est montrée dès qu'un joueur parle, même chez ceux qui ne parlent pas. L'ancien texte laissait croire le contraire.
+- Réponse non confirmée : le message dit que, si la première est arrivée, c'est elle qui compte.
+- Runbook : le cas d'une suppression notée mais échouée dans la base.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : le bouton « Maintenir pour parler » (LUM-154b)
 
 **Fait (branche `lum-154-voix-application`, depuis `main` ; a besoin du serveur de LUM-154a)**
