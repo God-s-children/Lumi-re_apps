@@ -1,6 +1,6 @@
 # D26 · Des questions qui demandent de connaître le texte
 
-- **Statut** : Proposée (par Elie224 le 24 décembre 2026), à valider par Djo145
+- **Statut** : Acceptée (proposée par Elie224 le 24 décembre 2026, validée par Djo145 le 25 décembre 2026 dans la PR #276)
 - **Tickets concernés** : LUM-229 (#229), et en conséquence LUM-024, LUM-043, LUM-044, LUM-050, LUM-052, LUM-065
 - **Source** : #229 ; complète D24, respecte D15 (aucune IA)
 
