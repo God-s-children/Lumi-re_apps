@@ -400,6 +400,16 @@ class AppLocalizationsFr extends AppLocalizations {
   String get erreurRecharger => 'Recharger la page';
 
   @override
+  String get bandeauReconnexion =>
+      'Votre compte est déconnecté : vos nouvelles réponses restent sur cet appareil.';
+
+  @override
+  String get bandeauReconnexionAction => 'Se reconnecter';
+
+  @override
+  String get bandeauReconnexionPlusTard => 'Plus tard';
+
+  @override
   String get bandeauStockage =>
       'Votre navigateur peut effacer vos données de Lumière s\'il manque de place. Pensez à exporter une sauvegarde depuis les paramètres.';
 
@@ -822,6 +832,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get compteAnnuler => 'Annuler';
+
+  @override
+  String get compteAReconnecter =>
+      'Votre session a pris fin. Reconnectez-vous au même compte pour reprendre la sauvegarde. Rien n\'est perdu sur cet appareil.';
 
   @override
   String get compteAutre =>
