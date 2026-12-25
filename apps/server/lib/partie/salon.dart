@@ -13,9 +13,21 @@ class SalonDirect {
   void retirer(String code, WebSocketChannel canal) {
     final presents = _canaux[code];
     if (presents == null) return;
+    final partis = {
+      for (final presence in presents)
+        if (identical(presence.canal, canal)) presence.compteId,
+    };
     presents.removeWhere((presence) => identical(presence.canal, canal));
     if (presents.isEmpty) _canaux.remove(code);
+    for (final compteId in partis) {
+      if (!present(code, compteId)) _finirVoix(code, compteId);
+    }
   }
+
+  /// Les autres coupent la voix d'un joueur dont le dernier canal s'est
+  /// fermé (LUM-154).
+  void _finirVoix(String code, String compteId) =>
+      diffuser(code, {'type': 'voix_finie', 'compteId': compteId});
 
   bool present(String code, String compteId) =>
       _canaux[code]?.any((presence) => presence.compteId == compteId) ?? false;
@@ -33,6 +45,15 @@ class SalonDirect {
     if (presents.isEmpty) _canaux.remove(code);
     for (final presence in partis) {
       presence.canal.sink.close();
+    }
+    if (partis.isNotEmpty) _finirVoix(code, compteId);
+  }
+
+  /// Envoie [message] à un seul joueur de la salle.
+  void envoyer(String code, String compteId, Map<String, Object?> message) {
+    final texte = jsonEncode(message);
+    for (final presence in [...?_canaux[code]]) {
+      if (presence.compteId == compteId) presence.canal.sink.add(texte);
     }
   }
 

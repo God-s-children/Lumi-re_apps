@@ -13,6 +13,38 @@
 
 ---
 
+## 25 décembre 2026 — Djo145 (Dev B) : la mise en relation des voix, côté serveur (LUM-154a)
+
+**Fait (branche `lum-154-voix-serveur`, depuis `main`)**
+- Le canal direct d'une salle relaie `offre`, `reponse` et `candidat`, chacun au seul joueur visé. L'application envoie `{type, a, donnees}` ; l'autre reçoit `{type, de, donnees}`. `donnees` est l'objet WebRTC, transmis tel quel.
+- `voix_finie` (`compteId`) part aux autres quand un joueur quitte ou perd son dernier canal.
+- Un refus arrive en `voix_refus` (`erreur`, `message`), à part des refus de la discussion écrite.
+- Pendant une question, une nouvelle offre est refusée ; une liaison commencée finit de s'établir. Couper le micro revient à l'application (154b).
+- Rien n'est écrit en base ni dans les journaux ; un test cherche dans toutes les tables.
+
+**Choix de sécurité** : une liaison directe montre à chacun l'adresse IP de l'autre. Le serveur ne la relaie donc jamais dans une partie ouverte à tous, ni entre deux joueurs dont l'un a bloqué l'autre. Un joueur bloqué paraît seulement « pas joignable ».
+
+**Reste (154b)** : le bouton « Parler », l'autorisation du micro et l'essai sur deux appareils. Le ticket reste ouvert.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : l'application prête pour les nouveaux patrons (LUM-229, D26)
+
+**Fait (branche `lum-229-application`, depuis `main`)**
+- Partie à plusieurs : une question d'un patron inconnu, posée par une version plus récente, se joue avec son mode de réponse au lieu de faire échouer l'écran.
+- Import d'une sauvegarde intacte qui contient un patron inconnu : le message demande de mettre l'application à jour, et ne dit plus que le fichier est abîmé.
+
+**Déjà bon, maintenant testé**
+- Synchronisation : une réponse à un patron inconnu n'est pas perdue. L'appareil la redemande jusqu'à sa mise à jour. En attendant, elle ne compte pas dans la progression affichée.
+- Des versets entiers comme choix se lisent et se touchent sur un petit téléphone, texte à 200 %.
+
+**Ordre de mise en service** (relecture d'Elie : dans une partie, c'est le serveur qui tire les questions)
+1. Publier l'application avec #290, et laisser aux joueurs le temps de la mettre à jour.
+2. Mettre à jour le serveur avec les nouveaux patrons.
+3. Publier l'application qui crée elle-même ces questions. Avant l'étape 2, le serveur refuserait leurs réponses ; elles resteraient sur l'appareil et repartiraient à une ouverture suivante.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : dire que le compte est déconnecté (LUM-166)
 
 **Fait (branche `lum-166-session-perdue`, depuis `main`)**
