@@ -436,16 +436,10 @@
   formes: ["Ben-Ammi"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:ben-oni
-  type: personne
-  nom_affiche: "Ben-Oni"
-  formes: ["Ben-Oni"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
 - id: PERS:benjamin
   type: personne
   nom_affiche: "Benjamin"
-  formes: ["Benjamin"]
+  formes: ["Benjamin", "Ben-Oni"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
 - id: PERS:beria
@@ -562,16 +556,10 @@
   formes: ["Canaan"]
   homonymes: [LIEU:canaan]
   description: "Fils de Cham (Genèse 9:18-27, 10:6, 10:15)."
-- id: PEUPLE:cananeenne
-  type: peuple
-  nom_affiche: "Cananéenne"
-  formes: ["Cananéenne"]
-  homonymes: []
-  description: "Peuple nommé dans la Genèse."
 - id: PEUPLE:cananeens
   type: peuple
   nom_affiche: "Cananéens"
-  formes: ["Cananéens", "Cananéen"]
+  formes: ["Cananéens", "Cananéen", "Cananéenne"]
   homonymes: []
   description: "Peuple nommé dans la Genèse."
 - id: PEUPLE:caphtorim
@@ -1075,7 +1063,7 @@
 - id: PEUPLE:hebreux
   type: peuple
   nom_affiche: "Hébreux"
-  formes: ["Hébreux"]
+  formes: ["Hébreux", "Hébreu"]
   homonymes: []
   description: "Peuple nommé dans la Genèse."
 - id: LIEU:hebron
@@ -1315,7 +1303,7 @@
 - id: PERS:joseph
   type: personne
   nom_affiche: "Joseph"
-  formes: ["Joseph"]
+  formes: ["Joseph", "Tsaphnath-Paenéach"]
   homonymes: []
   description: "Fils de Jacob et de Rachel."
 - id: LIEU:jourdain
@@ -1420,12 +1408,12 @@
   formes: ["Kirjath-Arba"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: LIEU:kittim
-  type: lieu
+- id: PEUPLE:kittim
+  type: peuple
   nom_affiche: "Kittim"
   formes: ["Kittim"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Peuple issu de Javan (Genèse 10:4)."
 - id: PERS:kore
   type: personne
   nom_affiche: "Koré, fils d’Ésaü"
@@ -1558,17 +1546,11 @@
   formes: ["Madaï"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:madian
-  type: lieu
-  nom_affiche: "Madian"
-  formes: ["Madian"]
-  homonymes: [PERS:madian]
-  description: "Pays de Madian (Genèse 36:35)."
 - id: PERS:madian
   type: personne
   nom_affiche: "Madian, fils de Ketura"
   formes: ["Madian"]
-  homonymes: [LIEU:madian]
+  homonymes: [PEUPLE:madianite]
   description: "Fils d’Abraham et de Ketura (Genèse 25:2, 25:4)."
 - id: PERS:magdiel
   type: personne
@@ -1576,12 +1558,12 @@
   formes: ["Magdiel"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:magog
-  type: lieu
+- id: PERS:magog
+  type: personne
   nom_affiche: "Magog"
   formes: ["Magog"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils de Japhet (Genèse 10:2)."
 - id: PERS:mahalaleel
   type: personne
   nom_affiche: "Mahalaleel"
@@ -1852,12 +1834,12 @@
   formes: ["Nephthali"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:nimrod
-  type: lieu
+- id: PERS:nimrod
+  type: personne
   nom_affiche: "Nimrod"
   formes: ["Nimrod"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils de Cusch, vaillant chasseur (Genèse 10)."
 - id: LIEU:ninive
   type: lieu
   nom_affiche: "Ninive"
@@ -1924,22 +1906,16 @@
   formes: ["Onan"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:ophir
-  type: lieu
+- id: PERS:ophir
+  type: personne
   nom_affiche: "Ophir"
   formes: ["Ophir"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
-- id: LIEU:paddan
-  type: lieu
-  nom_affiche: "Paddan"
-  formes: ["Paddan"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils de Jokthan (Genèse 10:29)."
 - id: LIEU:paddan-aram
   type: lieu
   nom_affiche: "Paddan-Aram"
-  formes: ["Paddan-Aram"]
+  formes: ["Paddan-Aram", "Paddan"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
 - id: PERS:pallu
@@ -1993,13 +1969,7 @@
 - id: PEUPLE:pheresiens
   type: peuple
   nom_affiche: "Phérésiens"
-  formes: ["Phérésiens"]
-  homonymes: []
-  description: "Peuple nommé dans la Genèse."
-- id: PEUPLE:phereziens
-  type: peuple
-  nom_affiche: "Phéréziens"
-  formes: ["Phéréziens"]
+  formes: ["Phérésiens", "Phéréziens"]
   homonymes: []
   description: "Peuple nommé dans la Genèse."
 - id: PERS:picol
@@ -2458,12 +2428,12 @@
   formes: ["Tamar"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:tarsis
-  type: lieu
+- id: PERS:tarsis
+  type: personne
   nom_affiche: "Tarsis"
   formes: ["Tarsis"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils de Javan (Genèse 10:4)."
 - id: PERS:thimna
   type: personne
   nom_affiche: "Thimna"
@@ -2494,12 +2464,12 @@
   formes: ["Thébach"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:thema
-  type: lieu
+- id: PERS:thema
+  type: personne
   nom_affiche: "Théma"
   formes: ["Théma"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils d’Ismaël (Genèse 25:15)."
 - id: PERS:theman
   type: personne
   nom_affiche: "Théman"
@@ -2528,12 +2498,6 @@
   type: personne
   nom_affiche: "Togarma"
   formes: ["Togarma"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
-- id: PERS:tsaphnath-paeneach
-  type: personne
-  nom_affiche: "Tsaphnath-Paenéach"
-  formes: ["Tsaphnath-Paenéach"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
 - id: LIEU:tseboim
@@ -2650,12 +2614,6 @@
   formes: ["Zabulon"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PERS:zarach
-  type: personne
-  nom_affiche: "Zarach"
-  formes: ["Zarach"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
 - id: PERS:zilpa
   type: personne
   nom_affiche: "Zilpa"
@@ -2689,15 +2647,15 @@
 - id: PERS:zerach-fils-de-juda
   type: personne
   nom_affiche: "Zérach, fils de Juda"
-  formes: ["Zérach"]
+  formes: ["Zérach", "Zarach"]
   homonymes: [PERS:zerach-fils-de-reuel, PERS:zerach-de-botsra]
   description: "Fils de Juda et de Tamar (Genèse 38:30)."
-- id: LIEU:ebal
-  type: lieu
+- id: PERS:ebal
+  type: personne
   nom_affiche: "Ébal"
   formes: ["Ébal"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils de Schobal (Genèse 36:23)."
 - id: LIEU:eden
   type: lieu
   nom_affiche: "Éden"
@@ -2722,22 +2680,10 @@
   formes: ["Égypte", "Egypte"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: PEUPLE:egyptien
-  type: peuple
-  nom_affiche: "Égyptien"
-  formes: ["Égyptien"]
-  homonymes: []
-  description: "Peuple nommé dans la Genèse."
-- id: PEUPLE:egyptienne
-  type: peuple
-  nom_affiche: "Égyptienne"
-  formes: ["Égyptienne", "Égyptiennes"]
-  homonymes: []
-  description: "Peuple nommé dans la Genèse."
 - id: PEUPLE:egyptiens
   type: peuple
   nom_affiche: "Égyptiens"
-  formes: ["Égyptiens"]
+  formes: ["Égyptiens", "Égyptienne", "Égyptien"]
   homonymes: []
   description: "Peuple nommé dans la Genèse."
 - id: PERS:ehi
@@ -2812,6 +2758,12 @@
   formes: ["Énosch"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
+- id: PERS:epha
+  type: personne
+  nom_affiche: "Épha"
+  formes: ["Épha"]
+  homonymes: []
+  description: "Fils de Madian (Genèse 25:4)."
 - id: PERS:epher
   type: personne
   nom_affiche: "Épher"
@@ -2887,8 +2839,8 @@
 - id: PEUPLE:madianite
   type: peuple
   nom_affiche: "Madianites"
-  formes: ["Madianite", "Madianites"]
-  homonymes: []
+  formes: ["Madianite", "Madianites", "Madian"]
+  homonymes: [PERS:madian]
   description: "Peuple de Madian."
 - id: PEUPLE:arkien
   type: peuple
