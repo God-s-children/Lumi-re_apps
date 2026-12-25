@@ -1,5 +1,27 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : le bouton « Maintenir pour parler » (LUM-154b)
+
+**Fait (branche `lum-154-voix-application`, depuis `main` ; a besoin du serveur de LUM-154a)**
+- Sous la discussion écrite : on maintient, on parle, on relâche. 30 secondes au plus. Au clavier : Espace ou Entrée. Au lecteur d'écran : un toucher ouvre, le suivant coupe.
+- Le micro n'est ouvert que pendant l'appui. L'autorisation est demandée au premier appui, jamais au lancement.
+- Une question qui commence, un joueur qui part ou une coupure du réseau ferment le micro et les liaisons. L'application mise en arrière-plan ferme le micro.
+- Micro refusé ou liaison impossible : la phrase prévue remplace le bouton, l'écrit reste. Une liaison impossible se retente à la correction suivante.
+- Pas de voix dans une partie ouverte à tous.
+- Nouvelle dépendance : `flutter_webrtc` (MIT). Le texte de confidentialité dit que la voix va d'un appareil à l'autre et montre l'adresse IP.
+
+**Comment** : `lib/partie/voix.dart` décide (testé avec une doublure), `lib/partie/moteur_webrtc.dart` parle à WebRTC. Chacun ouvre sa propre liaison pour parler : pas de renégociation. La description part avec tous ses chemins, donc le message `candidat` du serveur ne sert pas encore.
+
+**Essayé** : dans Chrome, avec le vrai WebRTC et un micro factice, deux joueurs dans la même page. Le son passe dans les deux sens, relâcher éteint le micro, la question ferme tout. Première liaison : environ 3 secondes ; les suivantes sont immédiates.
+
+**À décider à deux : le serveur STUN.** Sans lui, la voix ne marche qu'entre appareils du même réseau Wi-Fi. L'adresse se donne à la construction (`--dart-define=STUN=stun:…`). Un STUN public et gratuit existe chez Google, mais il verrait l'adresse IP des joueurs ; un petit STUN sur notre serveur l'éviterait.
+
+**Poids** : l'application Android (arm64) passe à 43 Mo, dont 12 Mo pour WebRTC ; environ 25 Mo à télécharger, dont 6 pour WebRTC. La limite est de 50 Mo une fois installée, et la base biblique décompressée (25 Mo) s'y ajoute sur le téléphone : à mesurer sur un appareil (LUM-112).
+
+**Reste** : l'essai entre deux vrais appareils. Le ticket reste ouvert.
+
+---
+
 ## 24 décembre 2026 — Djo145 (Dev B) : tout renvoyer après une restauration (LUM-165)
 
 **Fait (branche `lum-165-base-restauree`)**
