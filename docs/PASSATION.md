@@ -15,6 +15,32 @@
 
 ---
 
+## 25 décembre 2026 — Djo145 (Dev B) : l'application prête pour les nouveaux patrons (LUM-229, D26)
+
+**Fait (branche `lum-229-application`, depuis `main`)**
+- Partie à plusieurs : une question d'un patron inconnu, posée par une version plus récente, se joue avec son mode de réponse au lieu de faire échouer l'écran.
+- Import d'une sauvegarde intacte qui contient un patron inconnu : le message demande de mettre l'application à jour, et ne dit plus que le fichier est abîmé.
+
+**Déjà bon, maintenant testé**
+- Synchronisation : une réponse à un patron inconnu n'est pas perdue. L'appareil la redemande jusqu'à sa mise à jour. En attendant, elle ne compte pas dans la progression affichée.
+- Des versets entiers comme choix se lisent et se touchent sur un petit téléphone, texte à 200 %.
+
+**À savoir pour la mise en service** : déployer le serveur **avant** l'application. Un serveur trop ancien refuse les réponses aux nouveaux patrons ; elles restent sur l'appareil et repartent à une ouverture suivante.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : dire que le compte est déconnecté (LUM-166)
+
+**Fait (branche `lum-166-session-perdue`, depuis `main`)**
+- `SessionCompte.aReconnecter` : le serveur a fermé la session (jeton expiré ou révoqué, sauvegarde restaurée), sans que le joueur l'ait demandé.
+- Sur l'accueil, un bandeau le dit et mène à l'écran Compte. « Plus tard » le ferme jusqu'au prochain démarrage ou à la prochaine coupure.
+- L'écran Compte explique pourquoi se reconnecter, au même compte.
+- Rien pour quelqu'un qui n'a jamais eu de compte, ni après une déconnexion choisie.
+
+**Vérifié** : `bandeau_reconnexion_test.dart` (refus du serveur, « Plus tard », déconnexion choisie, petit téléphone à 200 %, jour et nuit).
+
+---
+
 ## 24 décembre 2026 — Djo145 (Dev B) : tout renvoyer après une restauration (LUM-165)
 
 **Fait (branche `lum-165-base-restauree`)**
