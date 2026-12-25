@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : la mise en relation des voix, côté serveur (LUM-154a)
+
+**Fait (branche `lum-154-voix-serveur`, depuis `main`)**
+- Le canal direct d'une salle relaie `offre`, `reponse` et `candidat`, chacun au seul joueur visé. L'application envoie `{type, a, donnees}` ; l'autre reçoit `{type, de, donnees}`. `donnees` est l'objet WebRTC, transmis tel quel.
+- `voix_finie` (`compteId`) part aux autres quand un joueur quitte ou perd son dernier canal.
+- Un refus arrive en `voix_refus` (`erreur`, `message`), à part des refus de la discussion écrite.
+- Pendant une question, une nouvelle offre est refusée ; une liaison commencée finit de s'établir. Couper le micro revient à l'application (154b).
+- Rien n'est écrit en base ni dans les journaux ; un test cherche dans toutes les tables.
+
+**Choix de sécurité** : une liaison directe montre à chacun l'adresse IP de l'autre. Le serveur ne la relaie donc jamais dans une partie ouverte à tous, ni entre deux joueurs dont l'un a bloqué l'autre. Un joueur bloqué paraît seulement « pas joignable ».
+
+**Reste (154b)** : le bouton « Parler », l'autorisation du micro et l'essai sur deux appareils. Le ticket reste ouvert.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : l'application prête pour les nouveaux patrons (LUM-229, D26)
 
 **Fait (branche `lum-229-application`, depuis `main`)**
