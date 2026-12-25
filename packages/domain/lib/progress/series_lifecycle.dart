@@ -3,7 +3,6 @@
 library;
 
 import '../model/journal.dart';
-import '../model/question.dart';
 import '../model/series.dart';
 import 'user_state.dart';
 
@@ -130,16 +129,6 @@ class ResetConfirmation {
 
   /// Annule la demande.
   ResetConfirmation cancel() => const ResetConfirmation.none();
-}
-
-/// Les questions de [series] encore sans réponse dans le journal, dans
-/// l'ordre de la série.
-List<Question> unansweredQuestions(Series series, BookState state) {
-  final answered = state.series[series.id]?.answers ?? const {};
-  return [
-    for (final q in series.questions)
-      if (!answered.containsKey(q.fingerprint)) q,
-  ];
 }
 
 /// L'indice de la première question sans réponse, pour reprendre une

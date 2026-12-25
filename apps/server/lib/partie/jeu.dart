@@ -29,7 +29,7 @@ class JeuPartie {
     required this.maintenant,
     VersetsDe? versets,
     AnswerValidator? validateur,
-    this.pauseCloture = const Duration(seconds: 3),
+    this.pauseCloture = const Duration(seconds: 8),
     this.signalerErreur,
   }) : versets = versets ?? ((_) async => const []),
        validateur =

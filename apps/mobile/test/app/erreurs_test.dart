@@ -31,7 +31,7 @@ void main() {
     await tester.tap(find.text("Revenir à l'accueil"));
     await tester.pumpAndSettle();
     expect(conteneur.read(erreurGlobaleProvider), isNull);
-    expect(find.text('Choisir un livre'), findsOneWidget);
+    expect(find.text('Faire un quiz'), findsOneWidget);
   });
 
   test('installerGestionErreurs relaie les erreurs de Flutter', () async {

@@ -7,6 +7,15 @@ import '../series/discovery_fixture.dart';
 /// partie en direct (LUM-151, LUM-152) auront leurs propres tests côté
 /// serveur.
 void main() {
+  test('un message tient sur une ligne, et sans rien de visible il est vide '
+      '(LUM-153)', () {
+    expect(nettoyerMessage('  Bonjour\n\tà tous !  '), 'Bonjour à tous !');
+    expect(nettoyerMessage('🙏🏾'), '🙏🏾');
+    expect(nettoyerMessage(' \n\u200b\u00a0 '), '');
+    // Un nom écrit à l'envers pour se faire passer pour un autre.
+    expect(nettoyerMessage('a\u202eb\u2066c'), 'abc');
+  });
+
   final validateur = LexicalAnswerValidator(ProperNameLexicon(const []));
 
   Question choix(int rang) => Question(

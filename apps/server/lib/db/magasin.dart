@@ -3,6 +3,8 @@ import 'dart:typed_data';
 
 import 'package:postgres/postgres.dart';
 
+part 'camarades.dart';
+
 /// Un utilisateur du serveur.
 class Utilisateur {
   const Utilisateur({
@@ -267,17 +269,6 @@ class MagasinPostgres {
     );
   }
 
-  Future<int> compterJetonsActifs(String deviceId) async {
-    final lignes = await _connexion.execute(
-      Sql.named(
-        'SELECT COUNT(*) AS n FROM refresh_tokens '
-        'WHERE device_id = @device::uuid AND revoked_at IS NULL',
-      ),
-      parameters: {'device': deviceId},
-    );
-    return _entier(lignes.first.toColumnMap()['n']);
-  }
-
   Future<ResultatEnvoi> insererEvenements({
     required String userId,
     required List<Map<String, Object?>> evenements,
@@ -404,7 +395,9 @@ class MagasinPostgres {
       parameters: {'id': userId},
     );
     final ligne = utilisateur.first.toColumnMap();
+    final camarades = (await camaradesDe(userId))['camarades']!;
     return {
+      'camarades': [for (final camarade in camarades) camarade['nom']],
       'utilisateur': {
         'id': '${ligne['id']}',
         'googleSub': ligne['google_sub'],
@@ -476,14 +469,15 @@ class MagasinPostgres {
     required int graine,
     required DateTime creeeLe,
     required DateTime expireLe,
+    bool libre = false,
   }) async {
     await _connexion.runTx((session) async {
       await session.execute(
         Sql.named(
           'INSERT INTO salles '
-          '(id, code, hote_id, livre, niveau, places, statut, graine, creee_le, expire_le) '
+          '(id, code, hote_id, livre, niveau, places, statut, graine, creee_le, expire_le, libre) '
           'VALUES (@id::uuid, @code, @hote::uuid, @livre, @niveau, @places, '
-          "'attente', @graine, @creee, @expire)",
+          "'attente', @graine, @creee, @expire, @libre)",
         ),
         parameters: {
           'id': id,
@@ -495,6 +489,7 @@ class MagasinPostgres {
           'graine': graine,
           'creee': creeeLe.toUtc(),
           'expire': expireLe.toUtc(),
+          'libre': libre,
         },
       );
       await session.execute(
@@ -522,6 +517,36 @@ class MagasinPostgres {
   Future<Salle?> salleParCode(String code, {Session? session}) =>
       _salleParCode(session ?? _connexion, code);
 
+  /// Salles ouvertes à tous qui attendent encore quelqu'un, de la plus
+  /// ancienne à la plus récente, avec leur nombre de joueurs. Sans celles où
+  /// [compte] ne pourrait pas entrer, à cause d'un blocage (LUM-155).
+  Future<List<({Salle salle, int joueurs})>> sallesLibres(
+    DateTime quand, {
+    required String compte,
+  }) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT s.*, COUNT(j.compte_id) AS joueurs '
+        'FROM salles s JOIN salle_joueurs j ON j.salle_id = s.id '
+        "WHERE s.libre AND s.statut = 'attente' AND s.expire_le > @quand "
+        'AND NOT EXISTS (SELECT 1 FROM salle_joueurs x JOIN blocages b '
+        'ON (b.bloqueur = x.compte_id AND b.bloque = @compte::uuid) '
+        'OR (b.bloque = x.compte_id AND b.bloqueur = @compte::uuid) '
+        'WHERE x.salle_id = s.id) '
+        'GROUP BY s.id HAVING COUNT(j.compte_id) < s.places '
+        'ORDER BY s.creee_le',
+      ),
+      parameters: {'quand': quand.toUtc(), 'compte': compte},
+    );
+    return [
+      for (final ligne in lignes)
+        (
+          salle: _salle(ligne.toColumnMap()),
+          joueurs: _entier(ligne.toColumnMap()['joueurs']),
+        ),
+    ];
+  }
+
   /// Verrouille la salle le temps de [action], pour que deux arrivées
   /// simultanées ne prennent pas la même dernière place.
   Future<T?> avecSalleVerrouillee<T>(
@@ -543,7 +568,7 @@ class MagasinPostgres {
     final lignes = await session.execute(
       Sql.named(
         'SELECT id, code, hote_id, livre, niveau, places, statut, graine, '
-        'creee_le, expire_le, question_index, question_ouverte_le, phase '
+        'creee_le, expire_le, libre, question_index, question_ouverte_le, phase '
         'FROM salles WHERE code = @code '
         "AND statut IN ('attente', 'enCours', 'annulee', 'terminee') "
         'ORDER BY creee_le DESC LIMIT 1${verrou ? ' FOR UPDATE' : ''}',
@@ -878,6 +903,7 @@ class MagasinPostgres {
     graine: _entier(ligne['graine']),
     creeeLe: _date(ligne['creee_le']),
     expireLe: _date(ligne['expire_le']),
+    libre: ligne['libre'] == true,
     questionIndex: ligne['question_index'] == null
         ? null
         : _entier(ligne['question_index']),
@@ -901,6 +927,7 @@ class Salle {
     required this.graine,
     required this.creeeLe,
     required this.expireLe,
+    this.libre = false,
     this.questionIndex,
     this.questionOuverteLe,
     this.phase,
@@ -916,6 +943,9 @@ class Salle {
   final int graine;
   final DateTime creeeLe;
   final DateTime expireLe;
+
+  /// Ouverte à tous : visible dans la liste des parties ouvertes.
+  final bool libre;
   final int? questionIndex;
   final DateTime? questionOuverteLe;
   final String? phase;
@@ -931,6 +961,7 @@ class Salle {
     graine: graine,
     creeeLe: creeeLe,
     expireLe: expireLe,
+    libre: libre,
     questionIndex: questionIndex,
     questionOuverteLe: questionOuverteLe,
     phase: phase,

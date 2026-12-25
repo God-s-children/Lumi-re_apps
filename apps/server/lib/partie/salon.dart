@@ -17,6 +17,9 @@ class SalonDirect {
     if (presents.isEmpty) _canaux.remove(code);
   }
 
+  bool present(String code, String compteId) =>
+      _canaux[code]?.any((presence) => presence.compteId == compteId) ?? false;
+
   /// Ferme les canaux d'un joueur qui quitte, pour qu'il ne reçoive plus
   /// la liste des présents.
   void fermerCompte(String code, String compteId) {
@@ -33,11 +36,17 @@ class SalonDirect {
     }
   }
 
-  void diffuser(String code, Map<String, Object?> message) {
+  /// Envoie [message] à la salle, [sauf] à ces comptes.
+  void diffuser(
+    String code,
+    Map<String, Object?> message, {
+    Set<String> sauf = const {},
+  }) {
     final texte = jsonEncode(message);
     final presents = _canaux[code];
     if (presents == null) return;
     for (final presence in [...presents]) {
+      if (sauf.contains(presence.compteId)) continue;
       presence.canal.sink.add(texte);
     }
   }

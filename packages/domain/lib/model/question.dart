@@ -55,10 +55,6 @@ enum PatternId {
 
   /// Vrai si le passage contient des trous.
   bool get hasBlanks => this == fillBlankChoice || this == fillBlankTyped;
-
-  /// Vrai si le patron demande les annotations manuelles (palier B).
-  bool get requiresTierB =>
-      this == episode || this == order || this == who || this == trueFalse;
 }
 
 /// La façon de répondre, qui décide de l'écran de question.
