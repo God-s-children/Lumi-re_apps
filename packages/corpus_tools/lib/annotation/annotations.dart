@@ -257,6 +257,16 @@ class _Controle {
         ),
       );
     }
+    final dansLeCorpus = contenu['dans_le_corpus'];
+    if (dansLeCorpus != null && dansLeCorpus is! bool) {
+      erreurs.add(
+        ErreurAnnotation(
+          _nom(f),
+          null,
+          '« dans_le_corpus » doit valoir true ou false',
+        ),
+      );
+    }
     termine = statut == 'termine';
   }
 

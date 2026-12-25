@@ -118,6 +118,74 @@ void main() {
     expect(mention('Gen.46.21', 'Béla').entite, 'PERS:bela-fils-de-benjamin');
   });
 
+  test('« On » n’est la ville que dans « prêtre d’On »', () {
+    final villes = [
+      for (final m in resultat.propositions)
+        if (m.forme == 'On') m.verset,
+    ];
+    expect(villes, ['Gen.41.45', 'Gen.41.50', 'Gen.46.20']);
+  });
+
+  test('« Fils de Ruben » en tête de liste n’est pas un titre', () {
+    expect(resultat.propositions.where((m) => m.forme == 'Fils'), isEmpty);
+  });
+
+  test('homonymes trouvés à la première relecture', () {
+    const attendus = {
+      ('Gen.36.12', 'Thimna'): 'PERS:thimna',
+      ('Gen.38.12', 'Thimna'): 'LIEU:thimna',
+      ('Gen.10.22', 'Élam'): 'PERS:elam',
+      ('Gen.14.1', 'Élam'): 'LIEU:elam',
+      ('Gen.11.16', 'Héber'): 'PERS:heber',
+      ('Gen.46.17', 'Héber'): 'PERS:heber-fils-de-beria',
+      ('Gen.23.8', 'Tsochar'): 'PERS:tsochar',
+      ('Gen.46.10', 'Tsochar'): 'PERS:tsochar-fils-de-simeon',
+      ('Gen.36.2', 'Élon'): 'PERS:elon',
+      ('Gen.46.14', 'Élon'): 'PERS:elon-fils-de-zabulon',
+      ('Gen.10.11', 'Rehoboth'): 'LIEU:rehoboth-hir',
+      ('Gen.26.22', 'Rehoboth'): 'LIEU:rehoboth',
+      ('Gen.36.37', 'Rehoboth'): 'LIEU:rehoboth-du-fleuve',
+      ('Gen.36.11', 'Théman'): 'PERS:theman',
+      ('Gen.36.12', 'Amalek'): 'PERS:amalek',
+      ('Gen.25.30', 'Édom'): 'PERS:esau',
+      ('Gen.36.8', 'Édom'): 'PERS:esau',
+      ('Gen.36.16', 'Édom'): 'LIEU:edom',
+      ('Gen.14.5', 'Rephaïm'): 'PEUPLE:rephaim',
+      ('Gen.48.20', 'Israël'): 'PEUPLE:israel',
+      ('Gen.10.8', 'Nimrod'): 'PERS:nimrod',
+      ('Gen.10.4', 'Tarsis'): 'PERS:tarsis',
+      ('Gen.10.4', 'Kittim'): 'PEUPLE:kittim',
+      ('Gen.25.2', 'Madian'): 'PERS:madian',
+      ('Gen.36.35', 'Madian'): 'PEUPLE:madianite',
+      ('Gen.39.1', 'Égyptien'): 'PEUPLE:egyptiens',
+      ('Gen.46.12', 'Zarach'): 'PERS:zerach-fils-de-juda',
+      ('Gen.41.45', 'Tsaphnath-Paenéach'): 'PERS:joseph',
+      ('Gen.35.18', 'Ben-Oni'): 'PERS:benjamin',
+      ('Gen.14.13', 'Hébreu'): 'PEUPLE:hebreux',
+      ('Gen.25.4', 'Épha'): 'PERS:epha',
+      ('Gen.47.27', 'Israël'): 'PEUPLE:israel',
+      ('Gen.49.24', 'Israël'): 'PERS:jacob',
+      ('Gen.12.15', 'Pharaon'): 'PERS:pharaon-d-abram',
+      ('Gen.12.20', 'Pharaon'): 'PERS:pharaon-d-abram',
+      ('Gen.41.1', 'Pharaon'): 'PERS:pharaon',
+      ('Gen.36.9', 'Édom'): 'PEUPLE:edom',
+      ('Gen.36.14', 'Koré'): 'PERS:kore',
+      ('Gen.36.16', 'Koré'): 'PERS:kore-chef-d-eliphaz',
+      ('Gen.36.25', 'Dischon'): 'PERS:dischon-fils-d-ana',
+      ('Gen.36.26', 'Dischon'): 'PERS:dischon',
+      ('Gen.36.40', 'Thimna'): 'PERS:thimna-chef',
+      ('Gen.36.41', 'Oholibama'): 'PERS:oholibama-chef',
+      ('Gen.36.25', 'Oholibama'): 'PERS:oholibama',
+      ('Gen.10.11', 'Hir'): 'LIEU:rehoboth-hir',
+      ('Gen.19.18', 'Seigneur'): 'PERS:dieu',
+    };
+    attendus.forEach((cle, entite) {
+      final m = mention(cle.$1, cle.$2);
+      expect(m.entite, entite, reason: '$cle');
+      expect(m.aVerifier, isFalse, reason: '$cle');
+    });
+  });
+
   test(
     'la sortie passe le contrôle des annotations, livre encore en cours',
     () {

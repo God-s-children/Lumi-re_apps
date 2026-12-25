@@ -302,6 +302,12 @@ void main() {
     expect(controler({'livre.yaml': 'livre: Mark\nstatut: fini\n'}), [
       contains('« statut » doit valoir en_cours ou termine'),
     ]);
+    expect(
+      controler({
+        'livre.yaml': 'livre: Mark\nstatut: en_cours\ndans_le_corpus: non\n',
+      }),
+      [contains('« dans_le_corpus » doit valoir true ou false')],
+    );
   });
 
   test('YAML illisible et fichier qui n’est pas une liste', () {

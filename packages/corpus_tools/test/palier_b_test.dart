@@ -62,4 +62,60 @@ void main() {
     expect(parole['debut'], 21);
     expect(parole['fin'], 155);
   });
+
+  test('dans_le_corpus: false retient un livre, sans effet sur les autres', () {
+    final racine = trouverRacine(Directory.current);
+    final exemple = Directory(
+      p.join(racine.path, 'docs', 'annotation', 'exemple', 'Mark'),
+    );
+    final tmp = Directory.systemTemp.createTempSync('palier_b_retenu');
+    addTearDown(() => tmp.deleteSync(recursive: true));
+    final copie = Directory(p.join(tmp.path, 'Mark'))..createSync();
+    for (final f in exemple.listSync().whereType<File>()) {
+      f.copySync(p.join(copie.path, p.basename(f.path)));
+    }
+    final livre = File(p.join(copie.path, 'livre.yaml'));
+    final contenu = livre.readAsStringSync();
+
+    int entites(String ajout) {
+      livre.writeAsStringSync('$contenu\n$ajout');
+      final db = sqlite3.openInMemory()
+        ..execute('CREATE TABLE entities (a, b, c, d)');
+      try {
+        insererPalierB(
+          db,
+          dossierAnnotations: tmp,
+          textes: const {},
+          ords: const {},
+        );
+        return db.select('SELECT COUNT(*) AS n FROM entities').single['n']
+            as int;
+      } finally {
+        db.close();
+      }
+    }
+
+    expect(entites(''), 11);
+    expect(entites('dans_le_corpus: true\n'), 11);
+    expect(entites('dans_le_corpus: false\n'), 0);
+    expect(() => entites('dans_le_corpus: non\n'), throwsFormatException);
+  });
+
+  test('un livre du corpus a ses versets sensibles relevés', () {
+    final annotations = Directory(
+      p.join(trouverRacine(Directory.current).path, 'data', 'annotations'),
+    );
+    for (final dossier in annotations.listSync().whereType<Directory>()) {
+      final livre = File(p.join(dossier.path, 'livre.yaml'));
+      final retenu = livre.readAsStringSync().contains(
+        '\ndans_le_corpus: false',
+      );
+      final sensibles = File(p.join(dossier.path, 'sensibles.yaml'));
+      expect(
+        retenu || sensibles.existsSync(),
+        isTrue,
+        reason: p.basename(dossier.path),
+      );
+    }
+  });
 }

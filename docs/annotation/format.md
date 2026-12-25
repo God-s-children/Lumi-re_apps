@@ -26,6 +26,7 @@ Chaque fichier, sauf `livre.yaml`, est une **liste** d'entrées YAML. Un fichier
 | --- | --- | --- |
 | `livre` | code OSIS | doit être égal au nom du dossier |
 | `statut` | `en_cours` ou `termine` | un livre `termine` ne doit plus contenir de proposition non relue, et ses péricopes doivent couvrir tout le livre |
+| `dans_le_corpus` | `true` (par défaut) ou `false` | `false` retient le livre : ses annotations n'entrent pas dans `corpus.sqlite`, donc aucune question « qui », « vrai ou faux », épisode ou ordre n'est posée dessus |
 
 ## `entites.yaml`
 
