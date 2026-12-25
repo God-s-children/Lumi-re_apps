@@ -14,7 +14,7 @@ L'instance Oracle Cloud n'est pas créée. La région, la carte bancaire et l'al
 1. Région UE, choisie une fois pour toutes. Ampere A1 dans les limites gratuites, IP publique réservée.
 2. Alerte budgétaire à 1 €, courriel aux deux développeurs.
 3. Enregistrement DNS `A` de `api.<domaine>` vers cette IP.
-4. Copier `docker-compose.prod.yml` et `Caddyfile`. Renseigner `.env` (`API_DOMAIN`, `POSTGRES_USER`, `DATABASE_URL`, `GOOGLE_WEB_CLIENT_ID`, `JWT_SECRET`, `ALLOWED_ORIGIN`, `SENTRY_DSN`, `POSTGRES_PASSWORD`). `API_TAG` y est écrit par le déploiement ; pour un premier démarrage à la main, l'ajouter. `.env` doit finir par un retour à la ligne.
+4. Copier `docker-compose.prod.yml` et `Caddyfile`. Renseigner `.env` (`API_DOMAIN`, `POSTGRES_USER`, `DATABASE_URL`, `GOOGLE_WEB_CLIENT_ID`, `JWT_SECRET`, `SECRET_COMPTES`, `ALLOWED_ORIGIN`, `SENTRY_DSN`, `POSTGRES_PASSWORD`). **Ranger `SECRET_COMPTES` dans le coffre des deux développeurs** : sans lui, les comptes recréés après une panne changent d'identifiant. Créer le dossier où l'API note les comptes supprimés : `sudo install -d -o 65534 -g lumiere -m 2770 /opt/lumiere/suppressions`. `API_TAG` y est écrit par le déploiement ; pour un premier démarrage à la main, l'ajouter. `.env` doit finir par un retour à la ligne.
 5. `docker compose -f docker-compose.prod.yml up -d`, puis `curl -f https://api.<domaine>/v1/sante`.
 6. PostgreSQL ne publie aucun port. `nmap -p 5432` doit le montrer fermé.
 
@@ -31,7 +31,7 @@ Dans `/opt/lumiere/.env`, remettre l'étiquette précédente : `API_TAG=server-v
 1. **Sur un poste, pas sur le serveur** : `age-keygen -o lumiere-sauvegarde.txt`. Ranger ce fichier dans le coffre de mots de passe des **deux** développeurs. Sans lui, aucune sauvegarde ne se relit. Noter la clé publique (`age1…`).
 2. Stockage : un espace **privé** hors de l'instance, qui **garde les versions effacées** ou bloque l'effacement pendant 30 jours. Le script efface les copies trop vieilles : quelqu'un qui pirate le serveur pourrait donc aussi les effacer toutes. Le compte utilisé par `rclone` ne doit pas pouvoir retirer cette protection. Vérifier ce qui est gratuit le jour même.
 3. Sur le serveur : `sudo apt install age rclone`, puis `rclone config` pour cet espace, avec l'utilisateur `lumiere`. Il doit pouvoir lancer `docker`.
-4. `sudo install -d -o lumiere -m 700 /var/backups/lumiere`, et copier le script dans `/opt/lumiere/`.
+4. `sudo install -d -o lumiere -m 700 /var/backups/lumiere`, et copier `sauvegarder.sh` et `resupprimer.sh` dans `/opt/lumiere/`.
 5. Créer un contrôle gratuit chez un service qui prévient **quand un signal manque** (healthchecks.io, par exemple) : un signal par jour, courriel aux deux développeurs.
 6. Écrire `/opt/lumiere/sauvegarde.env`, en droits `600` :
 
@@ -45,6 +45,12 @@ Dans `/opt/lumiere/.env`, remettre l'étiquette précédente : `API_TAG=server-v
 
    ```
    17 3 * * * bash -c 'set -a; . /opt/lumiere/sauvegarde.env; exec /opt/lumiere/sauvegarder.sh' >> /var/backups/lumiere/journal.txt 2>&1
+   ```
+
+   Et la liste des comptes supprimés, copiée plus souvent (LUM-167) :
+
+   ```
+   */5 * * * * bash -c 'set -a; . /opt/lumiere/sauvegarde.env; exec rclone copy /opt/lumiere/suppressions "$DISTANT/suppressions"'
    ```
 
 8. La lancer une fois à la main, vérifier que les deux fichiers sont arrivés, puis arrêter la tâche un jour pour voir le courriel d'alerte arriver.
@@ -66,8 +72,16 @@ Le script restaure dans un PostgreSQL jetable, sans réseau, et compare le nombr
 1. Recréer l'instance (plus haut), sans démarrer l'API : `docker compose -f docker-compose.prod.yml up -d postgres`. Toujours restaurer dans une **base neuve** : c'est ce qui fait changer l'identifiant que les appareils surveillent (LUM-165). Sur un serveur gardé, arrêter l'API, puis `DROP DATABASE lumiere` et `CREATE DATABASE lumiere`.
 2. Déchiffrer **depuis un poste**, sans copier la clé sur le serveur :
    `age -d -i lumiere-sauvegarde.txt lumiere-<date>.dump.age | ssh lumiere@<serveur> 'docker exec -i $(docker ps -q --filter label=com.docker.compose.service=postgres) sh -c "pg_restore -U \$POSTGRES_USER -d lumiere --no-owner --exit-on-error"'`
-3. Démarrer le reste, vérifier `/v1/sante`. Ce qui a été joué depuis la sauvegarde n'est plus sur le serveur, mais reste sur les appareils (LUM-165). Un appareil dont le jeton n'a pas changé depuis la sauvegarde renvoie tout seul à son prochain passage. Les autres, donc la plupart de ceux utilisés depuis, passent à « Non connecté » : **prévenir les joueurs qu'ils doivent se reconnecter** pour que leurs réponses repartent. Rien n'est perdu sur l'appareil en attendant. Un compte créé depuis la sauvegarde n'y est plus : il est recréé avec un autre identifiant, et son appareil refuse la fusion. **À régler avant la mise en service.**
-4. Une sauvegarde peut contenir un compte supprimé depuis : le supprimer de nouveau. **À régler avant la mise en service** : aujourd'hui, rien ne dit lesquels. Il faut garder, hors de la base, la liste des identifiants supprimés depuis 30 jours (l'identifiant interne et la date, sans adresse ni prénom).
+3. Démarrer le reste, vérifier `/v1/sante`. Ce qui a été joué depuis la sauvegarde n'est plus sur le serveur, mais reste sur les appareils (LUM-165). Un appareil dont le jeton n'a pas changé depuis la sauvegarde renvoie tout seul à son prochain passage. Les autres, donc la plupart de ceux utilisés depuis, passent à « Non connecté » : **prévenir les joueurs qu'ils doivent se reconnecter** pour que leurs réponses repartent. Rien n'est perdu sur l'appareil en attendant. Un compte créé depuis la sauvegarde n'y est plus : à la reconnexion, il est recréé avec le même identifiant, si `SECRET_COMPTES` n'a pas changé.
+
+**Entre les étapes 2 et 3**, avant de démarrer l'API, supprimer de nouveau les comptes supprimés depuis la sauvegarde. Sur le serveur, depuis un dossier vide, avec `DISTANT` comme dans `sauvegarde.env` :
+
+```
+rclone copy "$DISTANT/suppressions" .
+CONTENEUR=$(docker ps -q --filter label=com.docker.compose.service=postgres) /opt/lumiere/resupprimer.sh .
+```
+
+Le script affiche `DELETE` et le nombre de comptes retirés. Un compte recréé après sa suppression reste. La liste est copiée toutes les 5 minutes : si l'instance entière est perdue, une suppression des 5 dernières minutes peut manquer.
 
 ## Surveillance
 
@@ -78,6 +92,7 @@ Un service gratuit appelle `https://api.<domaine>/v1/sante` toutes les 5 minutes
 | Secret | Comment | Effet |
 | --- | --- | --- |
 | `JWT_SECRET` | nouvelle valeur dans `.env`, puis `up -d` | les jetons d'accès (15 minutes) sont refusés, les applications les rafraîchissent seules |
+| `SECRET_COMPTES` | **ne jamais le changer** | les comptes existants gardent leur identifiant, mais un compte à recréer après une panne en aurait un autre |
 | `POSTGRES_PASSWORD` | `ALTER USER … PASSWORD`, puis `.env` (aussi dans `DATABASE_URL`), puis `up -d` | courte coupure |
 | Clé `age` | nouvelle paire, nouvelle `CLE_PUBLIQUE` | garder l'ancienne clé privée 30 jours, pour les sauvegardes déjà faites |
 | Clé SSH de déploiement | nouvelle clé dans `authorized_keys` et dans les secrets GitHub, retirer l'ancienne | aucun |

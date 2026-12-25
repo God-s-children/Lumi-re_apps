@@ -340,6 +340,21 @@ class MagasinPostgres {
     return _base = lignes.first.toColumnMap()['base']! as String;
   }
 
+  /// La base vue par un compte. Elle change aussi quand le compte est
+  /// supprimé puis recréé sous le même identifiant (LUM-167) : ses autres
+  /// appareils renvoient alors leurs réponses.
+  Future<String> basePour(String userId) async {
+    final lignes = await _connexion.execute(
+      Sql.named(
+        'SELECT md5(@base::text || extract(epoch FROM created_at)) AS base '
+        'FROM users WHERE id = @id::uuid',
+      ),
+      parameters: {'base': await identifiantBase(), 'id': userId},
+    );
+    if (lignes.isEmpty) return identifiantBase();
+    return lignes.first.toColumnMap()['base']! as String;
+  }
+
   Future<PageEvenements> evenementsDepuis({
     required String userId,
     required int depuis,

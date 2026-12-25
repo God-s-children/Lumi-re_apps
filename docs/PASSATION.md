@@ -1,5 +1,17 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : comptes récents et supprimés après une panne (LUM-167)
+
+**Fait (branche `lum-167-comptes-apres-panne`, depuis `main`)**, les deux points « à régler avant la mise en service » du runbook
+- L'identifiant d'un nouveau compte se calcule (HMAC de l'identifiant Google, idée d'Elie). Recréé après une panne, il est le même, et ses appareils le reconnaissent.
+- Chaque suppression s'écrit d'abord hors de la base : identifiant interne et date, un fichier par jour, gardés 30 jours. Si l'écriture échoue, le compte n'est pas supprimé et la personne peut réessayer.
+- `exploitation/resupprimer.sh` retire ces comptes après une restauration. Un compte recréé depuis reste. La CI le joue.
+- La `base` rendue aux appareils dépend maintenant aussi du compte : supprimé puis recréé, ses autres appareils renvoient leurs réponses. L'application ne change pas.
+
+**À la mise en service** : une nouvelle variable obligatoire, `SECRET_COMPTES`, à ranger dans le coffre et à ne jamais changer. Voir `docs/runbooks/serveur.md`.
+
+---
+
 ## 24 décembre 2026 — Djo145 (Dev B) : tout renvoyer après une restauration (LUM-165)
 
 **Fait (branche `lum-165-base-restauree`)**
