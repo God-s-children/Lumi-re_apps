@@ -42,6 +42,10 @@ class SessionCompte {
 
   bool get connecte => compteId != null && accessToken.isNotEmpty;
 
+  /// Le serveur a fermé la session, sans que le joueur l'ait demandé : rien ne
+  /// part plus avant une reconnexion (LUM-166).
+  bool get aReconnecter => compteId != null && accessToken.isEmpty;
+
   static const deconnecte = SessionCompte();
 
   SessionCompte copyWith({

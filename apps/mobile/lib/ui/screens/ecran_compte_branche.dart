@@ -21,6 +21,7 @@ class EcranCompteBranche extends ConsumerWidget {
     final session = ref.watch(sessionCompteProvider);
     return EcranCompte(
       connecte: session.connecte,
+      aReconnecter: session.aReconnecter,
       autreCompte: session.autreCompte,
       reponsesAjoutees: session.reponsesAjoutees,
       indicateur: session.indicateur,
