@@ -876,7 +876,7 @@ class ApiLumiere {
               }),
             );
           }
-          if (id != null) unawaited(_discuter(canal, code, id, brut));
+          if (id != null) unawaited(_recevoirDirect(canal, code, id, brut));
           return;
         }
         if (deja != null) return;
@@ -893,36 +893,137 @@ class ApiLumiere {
     );
   }
 
+  /// Un message du canal direct : la discussion écrite, ou la mise en
+  /// relation des voix.
+  Future<void> _recevoirDirect(
+    WebSocketChannel canal,
+    String code,
+    String compteId,
+    Object? brut,
+  ) async {
+    if (brut is! String || brut.length > _tailleMaxVoix) return;
+    final Object? lu;
+    try {
+      lu = jsonDecode(brut);
+    } on FormatException {
+      return;
+    }
+    if (lu is! Map) return;
+    if (lu['type'] == 'message') {
+      return _discuter(canal, code, compteId, lu, brut.length);
+    }
+    if (const {'offre', 'reponse', 'candidat'}.contains(lu['type'])) {
+      return _relierVoix(canal, code, compteId, lu);
+    }
+  }
+
+  /// Une description WebRTC de voix seule fait quelques milliers de
+  /// caractères.
+  static const _tailleMaxVoix = 16000;
+
+  void _refuserDirect(
+    WebSocketChannel canal,
+    String type,
+    String erreur,
+    String texte,
+  ) {
+    try {
+      canal.sink.add(
+        jsonEncode({'type': type, 'erreur': erreur, 'message': texte}),
+      );
+    } on StateError {
+      // Le canal vient de se fermer : plus personne à prévenir.
+    }
+  }
+
+  /// Transmet au joueur `a` de la même salle de quoi ouvrir une liaison
+  /// directe entre les deux appareils (LUM-154). Le serveur ne reçoit jamais
+  /// la voix, et ne garde rien de ces messages.
+  ///
+  /// La liaison montre à chacun l'adresse IP de l'autre : jamais entre
+  /// inconnus, ni entre deux joueurs dont l'un a bloqué l'autre.
+  Future<void> _relierVoix(
+    WebSocketChannel canal,
+    String code,
+    String compteId,
+    Map<Object?, Object?> lu,
+  ) async {
+    void refuser(String erreur, String texte) =>
+        _refuserDirect(canal, 'voix_refus', erreur, texte);
+    try {
+      final a = lu['a'];
+      final donnees = lu['donnees'];
+      if (a is! String || a == compteId || donnees is! Map) {
+        return refuser('requete', 'a et donnees sont requis.');
+      }
+      // Avant la base : une rafale ne doit pas la charger.
+      if (!limiteur.autoriser(
+        'voix:$compteId',
+        maximum: 300,
+        fenetre: const Duration(minutes: 1),
+      )) {
+        return refuser('debit', 'Trop de messages. Attendez un peu.');
+      }
+      final salle = await magasin.salleParCode(code);
+      final presents = salle == null
+          ? const <String>{}
+          : {
+              for (final j in await magasin.joueursDe(salle.id))
+                if (!j.parti) j.compteId,
+            };
+      if (salle == null || !presents.contains(compteId)) {
+        return refuser('interdit', 'Vous n\'êtes pas dans cette salle.');
+      }
+      if (salle.libre) {
+        return refuser('fermee', 'Pas de voix dans une partie ouverte.');
+      }
+      if (salle.statut == 'annulee') {
+        return refuser('annulee', 'La partie a été annulée');
+      }
+      // Une liaison commencée peut finir de s'établir pendant une question :
+      // c'est l'appareil qui coupe le micro.
+      if (lu['type'] == 'offre' &&
+          salle.statut == 'enCours' &&
+          salle.phase != 'cloture') {
+        return refuser(
+          'question_en_cours',
+          'La discussion reprend après la correction.',
+        );
+      }
+      // Absent, parti ou bloqué : la même réponse, pour que le blocage ne se
+      // voie pas.
+      if (!presents.contains(a) ||
+          !salon.present(code, a) ||
+          (await magasin.bloquesAvec(compteId)).contains(a)) {
+        return refuser('absent', 'Ce joueur n\'est pas joignable.');
+      }
+      salon.envoyer(code, a, {
+        'type': lu['type'],
+        'de': compteId,
+        'donnees': donnees,
+      });
+    } on Object catch (erreur) {
+      signalerErreur?.call(erreur);
+      refuser('erreur', 'La voix n\'a pas pu être reliée.');
+    }
+  }
+
   /// Relaie un message écrit aux joueurs de la salle (LUM-153). Il n'est
   /// gardé nulle part : ni table, ni mémoire, ni journal.
   Future<void> _discuter(
     WebSocketChannel canal,
     String code,
     String compteId,
-    Object? brut,
+    Map<Object?, Object?> lu,
+    int taille,
   ) async {
-    void refuser(String erreur, String texte) {
-      try {
-        canal.sink.add(
-          jsonEncode({'type': 'refus', 'erreur': erreur, 'message': texte}),
-        );
-      } on StateError {
-        // Le canal vient de se fermer : plus personne à prévenir.
-      }
-    }
+    void refuser(String erreur, String texte) =>
+        _refuserDirect(canal, 'refus', erreur, texte);
 
     const tropLong = 'Un message fait au plus $longueurMaxMessage caractères.';
     try {
       // Bien plus que 200 caractères une fois écrits en JSON.
-      if (brut is! String) return;
-      if (brut.length > 4000) return refuser('trop_long', tropLong);
-      final Object? lu;
-      try {
-        lu = jsonDecode(brut);
-      } on FormatException {
-        return;
-      }
-      if (lu is! Map || lu['type'] != 'message') return;
+      if (taille > 4000) return refuser('trop_long', tropLong);
       final texte = nettoyerMessage('${lu['texte'] ?? ''}');
       if (texte.isEmpty) return refuser('vide', 'Le message est vide.');
       if (texte.runes.length > longueurMaxMessage) {
