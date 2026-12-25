@@ -73,6 +73,18 @@ bool _debutDePhrase(String texte, int position) {
   return i < 0 || _finsDePhrase.contains(texte[i]);
 }
 
+/// Vrai si [m] est un mot vide plutôt qu'un nom : en tête de phrase, ou écrit
+/// exactement comme un mot vide sans élision devant. « On » est le pronom,
+/// même en tête de vers après une virgule, sauf dans « prêtre d’On ».
+bool _estMotVide(String texte, RegExpMatch m, Set<String> motsVides) {
+  final forme = m.group(0)!;
+  final n = normaliser(forme);
+  if (!motsVides.contains(n)) return false;
+  if (_debutDePhrase(texte, m.start)) return true;
+  final avant = m.start == 0 ? '' : texte[m.start - 1];
+  return forme.toLowerCase() == n && avant != '’' && avant != "'";
+}
+
 /// Une entité et les formes qui peuvent la désigner.
 typedef EntiteFormes = (String id, List<String> formes);
 
@@ -264,8 +276,8 @@ class ResultatPreannotation {
 /// Pré-annote les [versets] d'un livre (identifiant et texte, dans l'ordre).
 ///
 /// [motsVides] : si fourni, une forme du lexique dont la normalisation est
-/// un mot vide et qui commence une phrase (ex. pronom « On ») n'est pas
-/// traitée comme mention.
+/// un mot vide (ex. pronom « On ») n'est pas traitée comme mention, même si
+/// une entité porte cette forme.
 ResultatPreannotation preannoter({
   required List<(String, String)> versets,
   required List<EntiteFormes> entites,
@@ -328,16 +340,14 @@ ResultatPreannotation preannoter({
       final forme = m.group(0)!;
       final candidates = parForme[forme];
       if (candidates == null) {
-        if (formesLexique.contains(forme)) {
-          final n = normaliser(forme);
-          if (motsVides.contains(n) && _debutDePhrase(texte, m.start)) {
-            continue;
-          }
+        if (formesLexique.contains(forme) &&
+            !_estMotVide(texte, m, motsVides)) {
           sansEntite.add((id, forme));
         }
         continue;
       }
       final occurrence = occurrences[forme] = (occurrences[forme] ?? 0) + 1;
+      if (_estMotVide(texte, m, motsVides)) continue;
       final scores = {for (final c in candidates) c: 0};
       if (candidates.length > 1) {
         for (final r in reglesParForme[forme] ?? const <Regle>[]) {

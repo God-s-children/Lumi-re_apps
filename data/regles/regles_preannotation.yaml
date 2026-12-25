@@ -135,6 +135,7 @@
 - {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "tribus d’"}
 - {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "en "}
 - {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, precede_de: "dans "}
+- {livre: Gen, forme: Israël, entite: PEUPLE:israel, poids: 500, suivi_de: " bénira"}
 
 # ---------- Genèse : autres homonymes, personne ou lieu ----------
 # Une seule candidate donnait une confiance de 1,0 à la mauvaise lecture.
@@ -236,3 +237,24 @@
 - {livre: Gen, forme: Ana, entite: PERS:ana-fils-de-seir, poids: 100, mots: [Séir, chefs, Horiens]}
 - {livre: Gen, forme: Hetsron, entite: PERS:hetsron-fils-de-ruben, poids: 100, mots: [Ruben, Pallu, Carmi]}
 - {livre: Gen, forme: Hetsron, entite: PERS:hetsron-fils-de-perets, poids: 100, mots: [Pérets, Hamul, Juda]}
+
+# Première relecture (décembre 2026) : homonymes manqués au premier passage.
+- {livre: Gen, forme: Thimna, entite: PERS:thimna, poids: 100, mots: [Éliphaz, Lothan, Alva]}
+- {livre: Gen, forme: Thimna, entite: LIEU:thimna, poids: 100, mots: [Juda, Tamar, Énaïm, brebis]}
+- {livre: Gen, forme: Élam, entite: PERS:elam, poids: 100, mots: [Sem, Lud]}
+- {livre: Gen, forme: Élam, entite: LIEU:elam, poids: 100, precede_de: "roi d’"}
+- {livre: Gen, forme: Héber, entite: PERS:heber, poids: 100, mots: [Japhet, Schélach, Péleg]}
+- {livre: Gen, forme: Héber, entite: PERS:heber-fils-de-beria, poids: 100, mots: [Beria]}
+- {livre: Gen, forme: Tsochar, entite: PERS:tsochar, poids: 100, mots: [Éphron]}
+- {livre: Gen, forme: Tsochar, entite: PERS:tsochar-fils-de-simeon, poids: 100, mots: [Siméon]}
+- {livre: Gen, forme: Élon, entite: PERS:elon, poids: 100, suivi_de: ", le Héthien"}
+- {livre: Gen, forme: Élon, entite: PERS:elon-fils-de-zabulon, poids: 100, mots: [Zabulon]}
+- {livre: Gen, forme: Rehoboth, entite: LIEU:rehoboth, poids: 100, precede_de: "l’appela "}
+- {livre: Gen, forme: Rehoboth, entite: LIEU:rehoboth-hir, poids: 100, suivi_de: " Hir"}
+- {livre: Gen, forme: Rehoboth, entite: LIEU:rehoboth-du-fleuve, poids: 100, suivi_de: " sur le fleuve"}
+
+# Édom : le pays, ou Ésaü lui-même (« Ésaü, c’est Édom »).
+- {livre: Gen, forme: Édom, entite: PERS:esau, poids: 200, precede_de: "le nom d’"}
+- {livre: Gen, forme: Édom, entite: PERS:esau, poids: 200, precede_de: "c’est "}
+- {livre: Gen, forme: Édom, entite: PERS:esau, poids: 200, precede_de: "qui est "}
+- {livre: Gen, forme: Édom, entite: LIEU:edom, poids: 10, toujours: true}

@@ -208,12 +208,12 @@
   formes: ["Alvan"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: PEUPLE:amalek
-  type: peuple
+- id: PERS:amalek
+  type: personne
   nom_affiche: "Amalek"
   formes: ["Amalek"]
   homonymes: []
-  description: "Peuple nommé dans la Genèse."
+  description: "Fils d’Éliphaz et de Thimna (Genèse 36)."
 - id: PEUPLE:amalecites
   type: peuple
   nom_affiche: "Amalécites"
@@ -1068,10 +1068,16 @@
   description: "Personne nommée dans la Genèse."
 - id: PERS:heber
   type: personne
-  nom_affiche: "Héber"
+  nom_affiche: "Héber, fils de Schélach"
   formes: ["Héber"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:heber-fils-de-beria]
+  description: "Fils de Schélach, père de Péleg, ancêtre d’Abraham (Genèse 10 et 11)."
+- id: PERS:heber-fils-de-beria
+  type: personne
+  nom_affiche: "Héber, fils de Beria"
+  formes: ["Héber"]
+  homonymes: [PERS:heber]
+  description: "Petit-fils d’Aser (Genèse 46:17)."
 - id: PEUPLE:hebreux
   type: peuple
   nom_affiche: "Hébreux"
@@ -2070,22 +2076,34 @@
   description: "Personne nommée dans la Genèse."
 - id: LIEU:rehoboth
   type: lieu
-  nom_affiche: "Rehoboth"
+  nom_affiche: "Rehoboth (puits)"
   formes: ["Rehoboth"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [LIEU:rehoboth-hir, LIEU:rehoboth-du-fleuve]
+  description: "Puits creusé par les serviteurs d’Isaac (Genèse 26:22)."
+- id: LIEU:rehoboth-hir
+  type: lieu
+  nom_affiche: "Rehoboth Hir"
+  formes: ["Rehoboth"]
+  homonymes: [LIEU:rehoboth, LIEU:rehoboth-du-fleuve]
+  description: "Ville bâtie avec Ninive (Genèse 10:11)."
+- id: LIEU:rehoboth-du-fleuve
+  type: lieu
+  nom_affiche: "Rehoboth sur le fleuve"
+  formes: ["Rehoboth"]
+  homonymes: [LIEU:rehoboth, LIEU:rehoboth-hir]
+  description: "Ville du roi Saül (Genèse 36:37)."
 - id: PERS:rehu
   type: personne
   nom_affiche: "Rehu"
   formes: ["Rehu"]
   homonymes: []
   description: "Personne nommée dans la Genèse."
-- id: LIEU:rephaim
-  type: lieu
+- id: PEUPLE:rephaim
+  type: peuple
   nom_affiche: "Rephaïm"
   formes: ["Rephaïm"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Peuple nommé dans la Genèse."
 - id: PERS:riphat
   type: personne
   nom_affiche: "Riphat"
@@ -2438,8 +2456,14 @@
   type: personne
   nom_affiche: "Thimna"
   formes: ["Thimna"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [LIEU:thimna]
+  description: "Sœur de Lothan, concubine d’Éliphaz ; aussi le nom d’un chef d’Édom (Genèse 36)."
+- id: LIEU:thimna
+  type: lieu
+  nom_affiche: "Thimna (ville)"
+  formes: ["Thimna"]
+  homonymes: [PERS:thimna]
+  description: "Ville où Juda monte tondre ses brebis (Genèse 38)."
 - id: PERS:thola
   type: personne
   nom_affiche: "Thola"
@@ -2458,12 +2482,12 @@
   formes: ["Théma"]
   homonymes: []
   description: "Lieu nommé dans la Genèse."
-- id: LIEU:theman
-  type: lieu
+- id: PERS:theman
+  type: personne
   nom_affiche: "Théman"
   formes: ["Théman"]
   homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  description: "Fils d’Éliphaz, chef d’Édom (Genèse 36)."
 - id: PEUPLE:themanites
   type: peuple
   nom_affiche: "Thémanites"
@@ -2538,10 +2562,16 @@
   description: "Lieu nommé dans la Genèse."
 - id: PERS:tsochar
   type: personne
-  nom_affiche: "Tsochar"
+  nom_affiche: "Tsochar, père d’Éphron"
   formes: ["Tsochar"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:tsochar-fils-de-simeon]
+  description: "Le Héthien, père d’Éphron (Genèse 23 et 25)."
+- id: PERS:tsochar-fils-de-simeon
+  type: personne
+  nom_affiche: "Tsochar, fils de Siméon"
+  formes: ["Tsochar"]
+  homonymes: [PERS:tsochar]
+  description: "Fils de Siméon (Genèse 46:10)."
 - id: PERS:tubal
   type: personne
   nom_affiche: "Tubal"
@@ -2660,8 +2690,8 @@
   type: lieu
   nom_affiche: "Édom"
   formes: ["Édom"]
-  homonymes: []
-  description: "Lieu nommé dans la Genèse."
+  homonymes: [PERS:esau]
+  description: "Pays d’Ésaü et de ses descendants."
 - id: LIEU:egypte
   type: lieu
   nom_affiche: "Égypte"
@@ -2700,10 +2730,16 @@
   description: "Personne nommée dans la Genèse."
 - id: PERS:elam
   type: personne
-  nom_affiche: "Élam"
+  nom_affiche: "Élam, fils de Sem"
   formes: ["Élam"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [LIEU:elam]
+  description: "Fils de Sem (Genèse 10)."
+- id: LIEU:elam
+  type: lieu
+  nom_affiche: "Élam (pays)"
+  formes: ["Élam"]
+  homonymes: [PERS:elam]
+  description: "Pays du roi Kedorlaomer (Genèse 14)."
 - id: PERS:eliphaz
   type: personne
   nom_affiche: "Éliphaz"
@@ -2724,10 +2760,16 @@
   description: "Personne nommée dans la Genèse."
 - id: PERS:elon
   type: personne
-  nom_affiche: "Élon"
+  nom_affiche: "Élon, le Héthien"
   formes: ["Élon"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  homonymes: [PERS:elon-fils-de-zabulon]
+  description: "Beau-père d’Ésaü (Genèse 26 et 36)."
+- id: PERS:elon-fils-de-zabulon
+  type: personne
+  nom_affiche: "Élon, fils de Zabulon"
+  formes: ["Élon"]
+  homonymes: [PERS:elon]
+  description: "Fils de Zabulon (Genèse 46:14)."
 - id: PEUPLE:emim
   type: peuple
   nom_affiche: "Émim"
@@ -2785,9 +2827,9 @@
 - id: PERS:esau
   type: personne
   nom_affiche: "Ésaü"
-  formes: ["Ésaü"]
-  homonymes: []
-  description: "Personne nommée dans la Genèse."
+  formes: ["Ésaü", "Édom"]
+  homonymes: [LIEU:edom]
+  description: "Fils d’Isaac et de Rebecca ; « Ésaü, c’est Édom » (Genèse 36:8)."
 - id: LIEU:esek
   type: lieu
   nom_affiche: "Ések"

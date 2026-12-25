@@ -176,6 +176,7 @@ void _preannoter(String livre) {
       File(p.join(racine.path, 'data', 'regles', 'regles_preannotation.yaml')),
       livre: livre,
     ),
+    motsVides: lexiques.motsVides,
   );
   final fichierMentions = File(p.join(dossierLivre.path, 'mentions.yaml'));
   final existantes = <YamlMap>[
