@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : l'application prête pour les nouveaux patrons (LUM-229, D26)
+
+**Fait (branche `lum-229-application`, depuis `main`)**
+- Partie à plusieurs : une question d'un patron inconnu, posée par une version plus récente, se joue avec son mode de réponse au lieu de faire échouer l'écran.
+- Import d'une sauvegarde intacte qui contient un patron inconnu : le message demande de mettre l'application à jour, et ne dit plus que le fichier est abîmé.
+
+**Déjà bon, maintenant testé**
+- Synchronisation : une réponse à un patron inconnu n'est pas perdue. L'appareil la redemande jusqu'à sa mise à jour. En attendant, elle ne compte pas dans la progression affichée.
+- Des versets entiers comme choix se lisent et se touchent sur un petit téléphone, texte à 200 %.
+
+**À savoir pour la mise en service** : déployer le serveur **avant** l'application. Un serveur trop ancien refuse les réponses aux nouveaux patrons ; elles restent sur l'appareil et repartent à une ouverture suivante.
+
+---
+
 ## 24 décembre 2026 — Djo145 (Dev B) : tout renvoyer après une restauration (LUM-165)
 
 **Fait (branche `lum-165-base-restauree`)**
