@@ -1,5 +1,12 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : la discussion écrite a une limite avant la base (LUM-170)
+
+**Fait (branche `lum-170-debit-discussion`, depuis `main`)**, suite de la remarque d'Elie sur #291
+- Au-delà de 60 messages par minute, refusés compris, le serveur répond « Trop de messages » sans lire la base. La limite visible, 10 messages transmis par minute, ne change pas.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la mise en relation des voix, côté serveur (LUM-154a)
 
 **Fait (branche `lum-154-voix-serveur`, depuis `main`)**
