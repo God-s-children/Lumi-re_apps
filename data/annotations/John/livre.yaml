@@ -1,14 +1,14 @@
 # État de l'annotation de Jean (LUM-039).
-# Tout le livre (mentions, sensibles, péricopes, locuteurs, événements) a été
-# préparé en autonomie à la demande d'Elie224, 2026-12-25 : première relecture
-# à faire, puis seconde. « corrige » marque un choix fait pendant cette
-# préparation, pas encore validé par un relecteur.
-# Jean reste hors du corpus tant que ces relectures ne sont pas faites :
-# retirer « dans_le_corpus: false » quand il est prêt.
+# Tout le livre a été préparé en autonomie à la demande d'Elie224, 2026-12-25.
+# Première relecture de tout le livre faite avec Elie224. Les noms ambigus ont
+# été revus un par un ; les autres, par nom et par personne, sans relire chaque
+# phrase. Les longs discours de Jésus n'ont pas été relus phrase par phrase.
+# Seconde relecture : à faire pour tout le livre.
+# Jean reste hors du corpus d'ici là : retirer « dans_le_corpus: false » ensuite.
 livre: John
 statut: en_cours
 dans_le_corpus: false
 relecture_mentions:
-  premiere: null
-  date_premiere: null
+  premiere: Elie224
+  date_premiere: 2026-12-25
   seconde: null
