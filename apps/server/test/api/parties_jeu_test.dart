@@ -317,6 +317,45 @@ void main() {
     expect((await corpsDe(tard))['erreur'], 'absent');
   });
 
+  test('une rafale de messages ne note la présence qu\'une fois en 5 s '
+      '(LUM-168)', () async {
+    final api = apiDeTest(
+      magasin: magasin,
+      google: VerificateurGoogle(
+        clePubliquePem: clePubliqueTest,
+        audience: 'client-web-test',
+      ),
+      maintenant: () => maintenant,
+    );
+    handler = api.handler;
+    final anne = await connecter('a10', 'Anne');
+    final code = await sallePleine([anne, await connecter('p10', 'Paul')]);
+    final salle = (await magasin.salleParCode(code))!;
+    final [un, deux] = [
+      for (final joueur in await magasin.joueursDe(salle.id)) joueur.compteId,
+    ];
+    Future<JoueurSalle> joueur(String id) async =>
+        (await magasin.joueursDe(salle.id)).firstWhere((j) => j.compteId == id);
+    final debut = maintenant;
+    DateTime apres(int secondes) => debut.add(Duration(seconds: secondes));
+
+    maintenant = apres(10);
+    await api.jeu.vu(code, un);
+    maintenant = apres(14);
+    await api.jeu.vu(code, un);
+    await api.jeu.vu(code, deux);
+    expect((await joueur(un)).vuLe, apres(10));
+    expect((await joueur(deux)).vuLe, apres(14));
+    maintenant = apres(15);
+    await api.jeu.vu(code, un);
+    expect((await joueur(un)).vuLe, apres(15));
+
+    // L'absence reste constatée au premier message d'un joueur revenu tard.
+    maintenant = apres(75);
+    await api.jeu.vu(code, un);
+    expect((await joueur(un)).absent, isTrue);
+  });
+
   test('une partie abîmée ne bloque pas les autres, et se signale une seule '
       'fois', () async {
     final erreurs = <Object>[];

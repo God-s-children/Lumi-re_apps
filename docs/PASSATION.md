@@ -13,6 +13,34 @@
 
 ---
 
+## 25 décembre 2026 — Djo145 (Dev B) : une rafale de messages ne charge plus la base (LUM-168)
+
+**Fait (branche `lum-168-rafale-presence`, depuis `main`)**, d'après la relecture de #291 par Elie
+- Pendant une partie, la présence d'un joueur est notée au plus une fois toutes les 5 secondes. L'application envoie son signal toutes les 20 secondes et l'absence se compte à 60 : rien ne change pour les joueurs.
+
+**Reste** : un message écrit lit encore la base avant sa propre limite de débit. À reprendre après la fusion de #291, qui modifie ces lignes.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : comptes récents et supprimés après une panne (LUM-167)
+
+**Fait (branche `lum-167-comptes-apres-panne`, depuis `main`)**, les deux points « à régler avant la mise en service » du runbook
+- L'identifiant d'un nouveau compte se calcule (HMAC de l'identifiant Google, idée d'Elie). Recréé après une panne, il est le même, et ses appareils le reconnaissent.
+- Chaque suppression s'écrit d'abord hors de la base : identifiant interne et date, un fichier par jour, gardés 30 jours. Si l'écriture échoue, le compte n'est pas supprimé et la personne peut réessayer.
+- `exploitation/resupprimer.sh` retire ces comptes après une restauration. Un compte recréé depuis reste. La CI le joue.
+- La `base` rendue aux appareils dépend maintenant aussi du compte : supprimé puis recréé, ses autres appareils renvoient leurs réponses. L'application ne change pas.
+
+**À la mise en service** : une nouvelle variable obligatoire, `SECRET_COMPTES`, à ranger dans le coffre et à ne jamais changer. Voir `docs/runbooks/serveur.md`.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : la discussion écrite a une limite avant la base (LUM-170)
+
+**Fait (branche `lum-170-debit-discussion`, depuis `main`)**, suite de la remarque d'Elie sur #291
+- Au-delà de 60 messages par minute, refusés compris, le serveur répond « Trop de messages » sans lire la base. La limite visible, 10 messages transmis par minute, ne change pas.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la mise en relation des voix, côté serveur (LUM-154a)
 
 **Fait (branche `lum-154-voix-serveur`, depuis `main`)**
@@ -72,6 +100,20 @@
 - Savoir quels comptes ont été supprimés depuis la sauvegarde.
 - Un compte créé depuis la sauvegarde revient avec un autre identifiant : son appareil croit à un autre compte. Piste d'Elie224 : calculer l'identifiant à partir du compte Google et d'un secret du serveur.
 - Un message visible pour demander de se reconnecter : « Non connecté » ne s'affiche que dans Compte et Paramètres.
+## 24 décembre 2026 — Elie224 (Dev A) : mots de savoir dans les versets à trou (LUM-229, première partie)
+
+**Fait (branche `lum-229-mots-de-savoir`, `main` fusionné)**
+- Un trou ne porte plus sur un mot écrit ailleurs dans le verset ou le contexte affiché, ni sur un mot banal (« dit », « fait », « ô »…), ni sur une forme élidée.
+- Les mauvais choix s'accordent avec le mot à gauche (élision, singulier ou pluriel) et ne répètent pas un mot. Si la catégorie en offre trop peu (« l'Éternel »), ils sont complétés par une autre, de même casse initiale.
+- Les formes normalisées ne sont calculées qu'une fois par série : préparation environ deux fois plus rapide que sur `main` pour les Psaumes, la Genèse et Marc, au niveau 1 (sur un PC).
+- Générateur en version 5, questions de référence refaites. `tool/echantillon_quiz.dart` écrit l'échantillon à trou de tout le corpus.
+
+**Vérifié** : 12 098 questions à trou sur le corpus 0.2.1, avant et après. Défauts mesurés à 0, autant de questions par patron, aucun niveau sans série. `mots_de_savoir_test.dart`.
+
+**Reste (le ticket reste ouvert)**
+- Des verbes sont encore masqués ou proposés : le corpus ne dit pas la nature d'un mot.
+- D26 à décider ensemble : suite du verset, verset suivant, répartition des patrons.
+- « Qui a dit » : nom visible dans le verset, et trop de réponses « Jésus ».
 
 ---
 

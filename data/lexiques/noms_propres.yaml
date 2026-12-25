@@ -17,6 +17,10 @@
 #   début de phrase, ou formes regroupées (accents, singulier et pluriel).
 # - « type » est le type principal : un même nom peut désigner une personne,
 #   une tribu et un pays (Juda). LUM-031 distingue ensuite les entités.
+#   Règle (Elie224, 25 décembre 2026) : le sens le plus fréquent dans la
+#   Bible ; rien ne change si l’écart est d’un seul emploi (Églon, Havila).
+#   Exceptions : Uts reste un lieu (le pays de Job) ; les tribus gardent le
+#   type de leur ancêtre, sauf Juda et Éphraïm, classés « lieu ».
 # - Les titres divins sont dans titres_divins.txt ; les anges et Satan sont
 #   ici, de type « autre ».
 #
@@ -531,7 +535,7 @@ noms:
     occurrences: 72
     note: "indices : personne 41, lieu 18.5"
   - canonique: "Dedan"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 12
@@ -989,7 +993,7 @@ noms:
     livre: Gen
     occurrences: 1
   - canonique: "Javan"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 12
@@ -1195,7 +1199,7 @@ noms:
     occurrences: 40
     note: "indices : personne 39, lieu 1.75"
   - canonique: "Kédar"
-    type: personne
+    type: peuple
     variantes: []
     livre: Gen
     occurrences: 12
@@ -1253,7 +1257,7 @@ noms:
     occurrences: 7
     note: "indices : personne 3"
   - canonique: "Lud"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 6
@@ -1379,7 +1383,7 @@ noms:
     livre: Gen
     occurrences: 2
   - canonique: "Massa"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 7
@@ -1497,12 +1501,12 @@ noms:
     livre: Gen
     occurrences: 1
   - canonique: "Méscha"
-    type: lieu
+    type: personne
     variantes: []
     livre: Gen
     occurrences: 4
   - canonique: "Méschec"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 9
@@ -1561,7 +1565,7 @@ noms:
     livre: Gen
     occurrences: 52
   - canonique: "Nimrod"
-    type: lieu
+    type: personne
     variantes: []
     livre: Gen
     occurrences: 4
@@ -1721,7 +1725,7 @@ noms:
     livre: Gen
     occurrences: 3
   - canonique: "Puth"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 7
@@ -1775,7 +1779,7 @@ noms:
     livre: Gen
     occurrences: 5
   - canonique: "Rephaïm"
-    type: lieu
+    type: peuple
     variantes: []
     livre: Gen
     occurrences: 18
@@ -1786,7 +1790,7 @@ noms:
     livre: Gen
     occurrences: 1
   - canonique: "Rosch"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 4
@@ -2077,7 +2081,7 @@ noms:
     occurrences: 27
     note: "indices : lieu 7.5"
   - canonique: "Thimna"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 17
@@ -2175,7 +2179,7 @@ noms:
     occurrences: 5
     note: "indices : personne 4"
   - canonique: "Tubal"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 8
@@ -2292,7 +2296,7 @@ noms:
     occurrences: 15
     note: "indices : personne 17, lieu 1.75"
   - canonique: "Élam"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 29
@@ -2850,7 +2854,7 @@ noms:
     occurrences: 5
     note: "indices : personne 10, lieu 1.25"
   - canonique: "Ammon"
-    type: lieu
+    type: peuple
     variantes: []
     livre: Num
     occurrences: 97
@@ -3799,7 +3803,7 @@ noms:
     occurrences: 1
     note: "indices : personne 2"
   - canonique: "Rehob"
-    type: personne
+    type: lieu
     variantes: []
     livre: Num
     occurrences: 10
@@ -5028,7 +5032,7 @@ noms:
     livre: Josh
     occurrences: 1
   - canonique: "Eschthemoa"
-    type: personne
+    type: lieu
     variantes: []
     livre: Josh
     occurrences: 5
@@ -5063,7 +5067,7 @@ noms:
     occurrences: 4
     note: "indices : lieu 4"
   - canonique: "Guedor"
-    type: personne
+    type: lieu
     variantes: []
     livre: Josh
     occurrences: 7
@@ -5248,7 +5252,7 @@ noms:
     livre: Josh
     occurrences: 1
   - canonique: "Hosa"
-    type: lieu
+    type: personne
     variantes: []
     livre: Josh
     occurrences: 6
@@ -5612,7 +5616,7 @@ noms:
     livre: Josh
     occurrences: 1
   - canonique: "Madmanna"
-    type: personne
+    type: lieu
     variantes: []
     livre: Josh
     occurrences: 2
@@ -5818,7 +5822,7 @@ noms:
     occurrences: 1
     note: "indices : lieu 6"
   - canonique: "Rimmon"
-    type: personne
+    type: lieu
     variantes: []
     livre: Josh
     occurrences: 14
@@ -5918,7 +5922,7 @@ noms:
     occurrences: 37
     note: "indices : personne 4, lieu 8"
   - canonique: "Soco"
-    type: personne
+    type: lieu
     variantes: []
     livre: Josh
     occurrences: 8
@@ -6073,7 +6077,7 @@ noms:
     livre: Josh
     occurrences: 1
   - canonique: "Éder"
-    type: lieu
+    type: personne
     variantes: []
     livre: Josh
     occurrences: 4
@@ -6179,7 +6183,7 @@ noms:
     occurrences: 65
     note: "divinité ; indices : personne 2, lieu 12.25 (revue #142)"
   - canonique: "Baal-Berith"
-    type: lieu
+    type: autre
     variantes: []
     livre: Judg
     occurrences: 2
@@ -6876,7 +6880,7 @@ noms:
     livre: 1Sam
     occurrences: 6
   - canonique: "Gallim"
-    type: personne
+    type: lieu
     variantes: []
     livre: 1Sam
     occurrences: 2
@@ -7043,7 +7047,7 @@ noms:
     livre: 1Sam
     occurrences: 4
   - canonique: "Philistin"
-    type: personne
+    type: peuple
     variantes: []
     livre: 1Sam
     occurrences: 33
@@ -7540,7 +7544,7 @@ noms:
     occurrences: 23
     note: "indices : personne 13, lieu 1.5"
   - canonique: "Huscha"
-    type: personne
+    type: lieu
     variantes: []
     livre: 2Sam
     occurrences: 2
@@ -7748,7 +7752,7 @@ noms:
     livre: 2Sam
     occurrences: 2
   - canonique: "Rapha"
-    type: lieu
+    type: personne
     variantes: []
     livre: 2Sam
     occurrences: 10
@@ -7857,7 +7861,7 @@ noms:
     occurrences: 1
     note: "indices : peuple 3"
   - canonique: "Tekoa"
-    type: personne
+    type: lieu
     variantes: []
     livre: 2Sam
     occurrences: 11
@@ -8551,7 +8555,7 @@ noms:
     occurrences: 1
     note: "indices : lieu 4.25"
   - canonique: "Baal-Zebub"
-    type: lieu
+    type: autre
     variantes: []
     livre: 2Kgs
     occurrences: 4
@@ -10710,7 +10714,7 @@ noms:
     occurrences: 1
     note: "indices : peuple 3"
   - canonique: "Kehila"
-    type: personne
+    type: lieu
     variantes: []
     livre: 1Chr
     occurrences: 1
@@ -10790,7 +10794,7 @@ noms:
     livre: 1Chr
     occurrences: 1
   - canonique: "Lod"
-    type: personne
+    type: lieu
     variantes: []
     livre: 1Chr
     occurrences: 4
@@ -10823,7 +10827,7 @@ noms:
     livre: 1Chr
     occurrences: 1
   - canonique: "Macbéna"
-    type: personne
+    type: lieu
     variantes: []
     livre: 1Chr
     occurrences: 1
@@ -11835,7 +11839,7 @@ noms:
     livre: 1Chr
     occurrences: 2
   - canonique: "Uzzen-Schééra"
-    type: personne
+    type: lieu
     variantes: []
     livre: 1Chr
     occurrences: 1
@@ -12343,7 +12347,7 @@ noms:
     livre: Ezra
     occurrences: 2
   - canonique: "Ariel"
-    type: personne
+    type: lieu
     variantes: []
     livre: Ezra
     occurrences: 6
@@ -12703,7 +12707,7 @@ noms:
     livre: Ezra
     occurrences: 1
   - canonique: "Magbisch"
-    type: personne
+    type: lieu
     variantes: []
     livre: Ezra
     occurrences: 1
@@ -12905,7 +12909,7 @@ noms:
     livre: Ezra
     occurrences: 8
   - canonique: "Senaa"
-    type: personne
+    type: lieu
     variantes: []
     livre: Ezra
     occurrences: 3
@@ -13306,7 +13310,7 @@ noms:
     occurrences: 1
     note: "indices : personne 3"
   - canonique: "Jéschua"
-    type: personne
+    type: lieu
     variantes: []
     livre: Neh
     occurrences: 1
@@ -15318,7 +15322,7 @@ noms:
     livre: Luke
     occurrences: 1
   - canonique: "Trachonite"
-    type: peuple
+    type: lieu
     variantes: []
     livre: Luke
     occurrences: 1
@@ -16288,7 +16292,7 @@ noms:
     livre: Acts
     occurrences: 3
   - canonique: "Étienne"
-    type: peuple
+    type: personne
     variantes: []
     livre: Acts
     occurrences: 10
@@ -16315,7 +16319,7 @@ noms:
     livre: Rom
     occurrences: 1
   - canonique: "Asyncrite"
-    type: peuple
+    type: personne
     variantes: []
     livre: Rom
     occurrences: 1
@@ -16426,7 +16430,7 @@ noms:
     livre: Rom
     occurrences: 1
   - canonique: "Urbain"
-    type: peuple
+    type: personne
     variantes: []
     livre: Rom
     occurrences: 1
@@ -16487,7 +16491,7 @@ noms:
     livre: 2Cor
     occurrences: 2
   - canonique: "Silvain"
-    type: peuple
+    type: personne
     variantes: []
     livre: 2Cor
     occurrences: 4
@@ -16521,7 +16525,7 @@ noms:
     livre: Phil
     occurrences: 1
   - canonique: "Épaphrodite"
-    type: peuple
+    type: personne
     variantes: []
     livre: Phil
     occurrences: 2
@@ -17499,6 +17503,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Jusque"
     raison: "mot vide"
+  - forme: "Juste"
+    raison: "mot ordinaire : désigne aussi « le livre du Juste » (Josh 10:13, 2Sam 1:18) ; tranché le 25 décembre 2026"
   - forme: "Justice"
     raison: "nom commun en tête de vers (407 fois en minuscule)"
   - forme: "L"
@@ -17573,6 +17579,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Maison"
     raison: "nom commun en tête de vers (1942 fois en minuscule)"
+  - forme: "Maître"
+    raison: "mot ordinaire : dans Marc, c’est une façon de s’adresser à Jésus, sans entité ; tranché le 25 décembre 2026"
   - forme: "Malgré"
     raison: "mot commun en tête de phrase ou de vers (Deutéronome), pas un nom"
   - forme: "Malheureusement"
@@ -17735,6 +17743,8 @@ rejetes:
     raison: "mot commun en tête de phrase ou de vers (Exode), pas un nom"
   - forme: "Parmi"
     raison: "mot vide"
+  - forme: "Parole"
+    raison: "mot ordinaire : aussi « Parole de l’homme… » (Num 24:3, 2Sam 23:1) ; tranché le 25 décembre 2026"
   - forme: "Partout"
     raison: "nom commun en tête de vers (39 fois en minuscule)"
   - forme: "Parvenir"
@@ -17897,6 +17907,8 @@ rejetes:
     raison: "mot vide"
   - forme: "Puisque"
     raison: "mot vide"
+  - forme: "Puissant"
+    raison: "mot ordinaire : aussi « Puissant et innombrable » (Joel 1:6) ; tranché le 25 décembre 2026"
   - forme: "Punis"
     raison: "nom commun en tête de vers (19 fois en minuscule)"
   - forme: "Périssent"
@@ -18381,22 +18393,5 @@ rejetes:
     raison: "nom commun avec majuscule de respect"
   - forme: "Œuvre"
     raison: "nom commun en tête de vers (157 fois en minuscule)"
-a_trancher:
-  - forme: "Agneau"
-    question: "« l’Agneau » (Apocalypse) : titre divin ?"
-  - forme: "Fort"
-    question: "« le Fort » : titre divin ?"
-  - forme: "Juste"
-    question: "« le Juste » : titre divin ?"
-  - forme: "Maître"
-    question: "« Maître » (Jésus) : titre divin ?"
-  - forme: "Oint"
-    question: "« son Oint » : titre divin ?"
-  - forme: "Parole"
-    question: "« la Parole » (Jean 1) : titre divin ?"
-  - forme: "Puissant"
-    question: "« le Puissant de Jacob » : titre divin ?"
-  - forme: "Rocher"
-    question: "« mon Rocher » : titre divin ?"
-  - forme: "Roi"
-    question: "« le Roi » : titre divin ?"
+# Les neuf derniers cas sont tranchés par Elie224 le 25 décembre 2026.
+a_trancher: []
