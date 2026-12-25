@@ -1,5 +1,13 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : brouillon du kit des testeurs (LUM-115)
+
+**Fait (branche `lum-115-kit-testeurs`, depuis `main`)** : `docs/beta/kit-testeurs.md` contient les instructions Android et Web, la liste de tâches, un texte pour chacun des 12 canaux et les questions du formulaire de retour. Rien n'est publié.
+
+**Reste (le ticket reste ouvert)** : la relecture à deux, le formulaire à créer, les quatre liens à remplir (LUM-120, LUM-121), l'AAB signé `v0.9.0` (LUM-105) et l'essai du kit de bout en bout. Relire les règles de chaque communauté le jour de l'envoi.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : une base biblique plus légère (LUM-171)
 
 **Fait (branche `lum-171-corpus-compact`, depuis `main`)**
