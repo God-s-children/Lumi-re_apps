@@ -1,5 +1,17 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : dire que le compte est déconnecté (LUM-166)
+
+**Fait (branche `lum-166-session-perdue`, depuis `main`)**
+- `SessionCompte.aReconnecter` : le serveur a fermé la session (jeton expiré ou révoqué, sauvegarde restaurée), sans que le joueur l'ait demandé.
+- Sur l'accueil, un bandeau le dit et mène à l'écran Compte. « Plus tard » le ferme jusqu'au prochain démarrage ou à la prochaine coupure.
+- L'écran Compte explique pourquoi se reconnecter, au même compte.
+- Rien pour quelqu'un qui n'a jamais eu de compte, ni après une déconnexion choisie.
+
+**Vérifié** : `bandeau_reconnexion_test.dart` (refus du serveur, « Plus tard », déconnexion choisie, petit téléphone à 200 %, jour et nuit).
+
+---
+
 ## 24 décembre 2026 — Djo145 (Dev B) : tout renvoyer après une restauration (LUM-165)
 
 **Fait (branche `lum-165-base-restauree`)**

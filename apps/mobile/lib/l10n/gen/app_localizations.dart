@@ -706,6 +706,24 @@ abstract class AppLocalizations {
   /// **'Recharger la page'**
   String get erreurRecharger;
 
+  /// No description provided for @bandeauReconnexion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre compte est déconnecté : vos nouvelles réponses restent sur cet appareil.'**
+  String get bandeauReconnexion;
+
+  /// No description provided for @bandeauReconnexionAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se reconnecter'**
+  String get bandeauReconnexionAction;
+
+  /// No description provided for @bandeauReconnexionPlusTard.
+  ///
+  /// In fr, this message translates to:
+  /// **'Plus tard'**
+  String get bandeauReconnexionPlusTard;
+
   /// No description provided for @bandeauStockage.
   ///
   /// In fr, this message translates to:
@@ -1293,6 +1311,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Annuler'**
   String get compteAnnuler;
+
+  /// No description provided for @compteAReconnecter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre session a pris fin. Reconnectez-vous au même compte pour reprendre la sauvegarde. Rien n\'est perdu sur cet appareil.'**
+  String get compteAReconnecter;
 
   /// No description provided for @compteAutre.
   ///
