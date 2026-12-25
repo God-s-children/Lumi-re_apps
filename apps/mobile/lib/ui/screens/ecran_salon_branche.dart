@@ -18,6 +18,7 @@ import '../../sync/synchroniseur.dart';
 import '../question/vue_question.dart';
 import '../camarades/camarades.dart';
 import '../partie/discussion.dart';
+import '../partie/temps_restant.dart';
 import 'ecran_partie.dart';
 import 'ecran_salon.dart';
 import 'parties_ouvertes.dart';
@@ -390,8 +391,20 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
 
   void _appliquerJeu(Map<String, Object?> jeu) {
     final index = (jeu['index'] as num?)?.toInt();
-    if (jeu['type'] == 'question' && index != _indexEnvoye) {
-      _envoyee = false;
+    if (jeu['type'] == 'question') {
+      // Un message en retard : la correction de cette question est déjà là.
+      if (_jeu case {'type': 'cloture', 'index': final num close}
+          when close == index) {
+        return;
+      }
+      final moi = ref.read(sessionCompteProvider).compteId;
+      if (jeu case {'repondu': final List<Object?> repondu}
+          when repondu.contains(moi)) {
+        _envoyee = true;
+        _indexEnvoye = index;
+      } else if (index != _indexEnvoye) {
+        _envoyee = false;
+      }
     }
     _jeu = jeu;
   }
@@ -545,6 +558,13 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
     return EcranPartie(
       phase: phase,
       discussion: _discussion(session),
+      temps: switch (jeu) {
+        {'type': 'question', 'resteMs': final num reste} => TempsRestant(
+          key: ObjectKey(jeu),
+          duree: Duration(milliseconds: reste.toInt()),
+        ),
+        _ => null,
+      },
       nomLivre: nomsCourtsProvisoires[livre] ?? livre,
       question: questionDuJeu(jeu),
       position: ((jeu?['index'] as num?)?.toInt() ?? 0) + 1,
@@ -565,11 +585,13 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
         final l10n = AppLocalizations.of(context);
         final index = (jeu?['index'] as num?)?.toInt() ?? 0;
         try {
-          final recu = await _client().repondre(
-            code: widget.code,
-            index: index,
-            reponse: Map<String, Object?>.from(reponse.toJson()),
-          );
+          final recu = await _client()
+              .repondre(
+                code: widget.code,
+                index: index,
+                reponse: Map<String, Object?>.from(reponse.toJson()),
+              )
+              .timeout(const Duration(seconds: 8));
           if (!mounted) return;
           setState(() {
             _envoyee = true;
@@ -592,6 +614,8 @@ class _EcranAttenteBrancheState extends ConsumerState<EcranAttenteBranche> {
           );
           throw const ReponseNonEnvoyee();
         } on Object {
+          // Le canal direct a déjà dit que la réponse est arrivée.
+          if (_indexEnvoye == index) return;
           messages.showSnackBar(SnackBar(content: Text(l10n.partieNonEnvoyee)));
           throw const ReponseNonEnvoyee();
         }

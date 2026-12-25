@@ -764,6 +764,25 @@ class MagasinPostgres {
     return resultat.affectedRows > 0;
   }
 
+  /// Vrai si ce joueur a envoyé une réponse. La ligne écrite à la clôture
+  /// pour un joueur sans réponse ne compte pas.
+  Future<bool> aRepondu(
+    String salleId,
+    int index,
+    String compteId, {
+    Session? session,
+  }) async {
+    final lignes = await (session ?? _connexion).execute(
+      Sql.named(
+        'SELECT 1 FROM salle_reponses WHERE salle_id = @salle::uuid '
+        'AND question_index = @index AND compte_id = @compte::uuid '
+        'AND reponse IS NOT NULL',
+      ),
+      parameters: {'salle': salleId, 'index': index, 'compte': compteId},
+    );
+    return lignes.isNotEmpty;
+  }
+
   Future<List<ReponseSalle>> reponsesDe(
     String salleId,
     int index, {

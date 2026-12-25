@@ -1,5 +1,18 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : temps restant et réponse non confirmée (LUM-169)
+
+**Fait (branche `lum-169-temps-restant`, depuis `main`)**
+- Pendant une partie, « Il reste 14 s » se voit au-dessus de la question, puis de l'attente. Le serveur envoie la durée restante (`resteMs`) : l'horloge du téléphone ne compte pas.
+- Le message `question` dit aussi qui a répondu (`repondu`, sans dire si c'est juste). Un joueur qui revient après avoir répondu voit « Réponse envoyée ».
+- Une réponse déjà comptée peut être renvoyée, même après la clôture : ni « trop tard », ni changement de score.
+- Sans confirmation au bout de 8 secondes, l'écran le dit et on peut renvoyer.
+- Une question arrivée en retard n'efface plus sa correction.
+
+**Compatibilité** : l'ancienne application ignore ces champs. La nouvelle, avec l'ancien serveur, n'affiche pas le temps.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : dire que le compte est déconnecté (LUM-166)
 
 **Fait (branche `lum-166-session-perdue`, depuis `main`)**

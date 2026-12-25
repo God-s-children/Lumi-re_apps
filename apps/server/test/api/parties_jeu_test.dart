@@ -196,6 +196,41 @@ void main() {
     expect(scores['type'], 'question');
   });
 
+  test('la question dit le temps restant et qui a répondu ; une réponse '
+      'renvoyée après la clôture n\'est pas refusée (LUM-169)', () async {
+    final anne = await connecter('a11', 'Anne');
+    final paul = await connecter('p11', 'Paul');
+    final code = await sallePleine([anne, paul]);
+    Future<Map<Object?, Object?>> question(Map<String, Object?> jeton) async =>
+        (await lire(jeton, code))['jeu']! as Map;
+    final avant = await question(anne);
+    expect(avant['resteMs'], avant['tempsMs']);
+    expect(avant['repondu'], isEmpty);
+
+    maintenant = maintenant.add(const Duration(seconds: 7));
+    await repondre(anne, code, 0, juste(0));
+    final apres = await question(paul);
+    expect(apres['resteMs'], (apres['tempsMs']! as int) - 7000);
+    expect(apres['repondu'], hasLength(1));
+
+    maintenant = maintenant.add(const Duration(seconds: 46));
+    Future<int> renvoyer(Map<String, Object?> jeton) async => (await appel(
+      handler,
+      'POST',
+      '/v1/parties/$code/reponse',
+      corps: {'index': 0, 'reponse': faux(0)},
+      entetes: auth(jeton),
+    )).statusCode;
+    expect(await renvoyer(anne), 200);
+    // Paul n'avait rien envoyé.
+    expect(await renvoyer(paul), 409);
+    final jeu = (await question(anne))['jeu']! as Map;
+    expect(
+      [for (final ligne in jeu['scores']! as List) (ligne as Map)['score']],
+      [1, 0],
+    );
+  });
+
   test('le temps écoulé donne zéro', () async {
     final anne = await connecter('a3', 'Anne');
     final paul = await connecter('p3', 'Paul');

@@ -1254,7 +1254,27 @@ class AppLocalizationsFr extends AppLocalizations {
       'Vous avez été absent plus d\'une minute. Les autres joueurs finissent la partie.';
 
   @override
-  String get partieNonEnvoyee => 'Votre réponse n\'est pas partie. Réessayez.';
+  String get partieNonEnvoyee =>
+      'Le serveur n\'a pas confirmé votre réponse. Vérifiez votre connexion, puis réessayez.';
+
+  @override
+  String partieTempsRestant(int secondes) {
+    return 'Il reste $secondes s';
+  }
+
+  @override
+  String partieTempsRestantLu(int secondes) {
+    String _temp0 = intl.Intl.pluralLogic(
+      secondes,
+      locale: localeName,
+      other: 'Il reste $secondes secondes',
+      one: 'Il reste 1 seconde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get partieTempsEcoule => 'Temps écoulé';
 
   @override
   String get partieSeul => 'Vous êtes seul. La partie s\'arrête.';

@@ -150,6 +150,16 @@ class JeuPartie {
     await magasin.avecSalleVerrouillee(code, (session, salle) async {
       await _echeancesVerrouillees(session, salle);
       final actuelle = await _relire(session, code) ?? salle;
+      // Renvoyée après une coupure, une réponse déjà comptée n'est pas « trop
+      // tard » (LUM-169).
+      if (await magasin.aRepondu(
+        actuelle.id,
+        index,
+        compteId,
+        session: session,
+      )) {
+        return;
+      }
       final joueursAvant = await magasin.joueursDe(
         actuelle.id,
         session: session,
@@ -455,12 +465,20 @@ class JeuPartie {
     );
     final ouverte = salle.questionOuverteLe ?? maintenant().toUtc();
     final duree = tempsImparti(question.patternId);
+    final fin = ouverte.add(duree);
+    final reste = fin.difference(maintenant().toUtc()).inMilliseconds;
     return {
       'type': 'question',
       'index': index,
       'question': questionPublique(question),
       'tempsMs': duree.inMilliseconds,
-      'finLe': ouverte.add(duree).toIso8601String(),
+      'finLe': fin.toIso8601String(),
+      // L'horloge d'un téléphone peut être fausse : il compte à partir d'ici.
+      'resteMs': reste < 0 ? 0 : reste,
+      'repondu': [
+        for (final reponse in await magasin.reponsesDe(salle.id, index))
+          reponse.compteId,
+      ],
       'jeu': await etatJeu(salle),
     };
   }

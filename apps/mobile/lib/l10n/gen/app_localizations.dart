@@ -1969,8 +1969,26 @@ abstract class AppLocalizations {
   /// No description provided for @partieNonEnvoyee.
   ///
   /// In fr, this message translates to:
-  /// **'Votre réponse n\'est pas partie. Réessayez.'**
+  /// **'Le serveur n\'a pas confirmé votre réponse. Vérifiez votre connexion, puis réessayez.'**
   String get partieNonEnvoyee;
+
+  /// No description provided for @partieTempsRestant.
+  ///
+  /// In fr, this message translates to:
+  /// **'Il reste {secondes} s'**
+  String partieTempsRestant(int secondes);
+
+  /// No description provided for @partieTempsRestantLu.
+  ///
+  /// In fr, this message translates to:
+  /// **'{secondes, plural, =1{Il reste 1 seconde} other{Il reste {secondes} secondes}}'**
+  String partieTempsRestantLu(int secondes);
+
+  /// No description provided for @partieTempsEcoule.
+  ///
+  /// In fr, this message translates to:
+  /// **'Temps écoulé'**
+  String get partieTempsEcoule;
 
   /// No description provided for @partieSeul.
   ///
