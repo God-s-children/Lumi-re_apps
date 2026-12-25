@@ -1,6 +1,6 @@
 # Locuteurs de Marc (LUM-032, relus pour LUM-034).
 # Première relecture : 12 décembre 2026. Seconde relecture : commencée le
-# 25 décembre 2026 (paroles d'un autre que Jésus) ; reste à finir.
+# 25 décembre 2026 ; reste à finir : paroles de Jésus, chapitres 5 à 16.
 #
 # - « valide » : la proposition du pré-annotateur est juste telle quelle.
 # - « corrige » : le relecteur a changé le locuteur ou les positions, réuni
@@ -51,7 +51,7 @@
 - {verset: Mark.3.32, debut: 52, fin: 109, entite: PERS:jesus, statut: corrige, exclu_qui: true, confiance: 0.5}  # locuteur réel : la foule (« on lui dit ») (pas d’entité) — Voici, ta mère et tes frères sont dehors et te demandent.
 - {verset: Mark.3.33, debut: 16, fin: 56, entite: PERS:jesus, statut: valide, confiance: 0.95}  # Qui est ma mère, et qui sont mes frères?
 - {verset: Mark.3.34, debut: 72, fin: 78, entite: PERS:jesus, statut: corrige, exclu_qui: true, confiance: 0.95}  # morceau trop court — Voici,
-- {verset: Mark.3.34, debut: 87, fin: 109, entite: PERS:jesus, statut: valide, confiance: 0.95}  # ma mère et mes frères.
+- {verset: Mark.3.34, debut: 87, fin: 109, entite: PERS:jesus, statut: corrige, exclu_qui: true, confiance: 0.95}  # morceau trop court — ma mère et mes frères.
 - {verset: Mark.3.35, debut: 0, fin: 84, entite: PERS:jesus, statut: valide, confiance: 0.95}  # Car, quiconque fait la volonté de Dieu, celui-là est mon fr…
 - {verset: Mark.4.3, debut: 0, fin: 37, entite: PERS:jesus, statut: valide, confiance: 0.95}  # Écoutez. Un semeur sortit pour semer.
 - {verset: Mark.4.4, debut: 0, fin: 104, entite: PERS:jesus, statut: valide, confiance: 0.95}  # Comme il semait, une partie de la semence tomba le long du …

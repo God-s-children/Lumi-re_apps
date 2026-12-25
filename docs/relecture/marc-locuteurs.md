@@ -1,10 +1,10 @@
 # Marc : relecture des locuteurs (LUM-034)
 
-Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1, 2 et 4 sont relues, et 5 paroles attribuées à Jésus par erreur sont passées en partie 3. Il reste les 28 autres de la partie 3 et la partie 5. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
+Première relecture faite le 12 décembre 2026. **Seconde relecture commencée le 25 décembre 2026 par Elie224** : les parties 1 à 4 sont relues, et la partie 5 pour les chapitres 1 à 4. 5 paroles attribuées à Jésus par erreur et un morceau trop court (3:34) sont passés en partie 3. Il reste la partie 5, chapitres 5 à 16. Pour continuer : lire ce document avec une Bible Segond 1910 ouverte, cocher ce qui est juste et noter ce qui est faux.
 
 Fichier relu : `data/annotations/Mark/locuteurs.yaml`. Une parole sert au patron « Qui a dit… ? » sauf si elle est dans la partie 3.
 
-- 347 paroles, dont 33 hors du patron QUI.
+- 347 paroles, dont 34 hors du patron QUI.
 - Le pré-annotateur avait proposé 401 morceaux ; ceux d’une même parole ont été réunis.
 
 ## 1. Locuteur changé
@@ -40,39 +40,40 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 
 | Marc | Parole | Raison | OK ? |
 | --- | --- | --- | --- |
-| 2:11 | Je te l’ordonne, | morceau trop court | ☐ |
-| 2:12 | Nous n’avons jamais rien vu de pareil. | locuteur réel : la foule (pas d’entité) | ☐ |
+| 2:11 | Je te l’ordonne, | morceau trop court | ☑ |
+| 2:12 | Nous n’avons jamais rien vu de pareil. | locuteur réel : la foule (pas d’entité) | ☑ |
 | 3:30 | Il est possédé d’un esprit impur. | locuteur réel : les scribes (« ils disaient ») (pas d’entité) ; corrigé à la seconde relecture | ☑ |
-| 3:32 | Voici, ta mère et tes frères sont dehors et te demandent. | locuteur réel : la foule (« on lui dit ») (pas d’entité) | ☐ |
-| 3:34 | Voici, | morceau trop court | ☐ |
-| 5:7 | Qu’y a-t-il entre moi et toi, Jésus, Fils du Dieu Très-Haut? Je t’en conjure au nom de Dieu, ne me tourmente pas. | locuteur réel : l’homme possédé (pas d’entité) | ☐ |
-| 5:28 | Si je puis seulement toucher ses vêtements, je serai guérie. | locuteur réel : la femme malade (pas d’entité) | ☐ |
-| 6:24 | Que demanderai-je? | locuteur réel : la fille d’Hérodias (pas d’entité) | ☐ |
-| 7:7 | C’est en vain qu’ils m’honorent, En donnant des préceptes qui sont des commandements d’hommes. | citation d’Ésaïe dite par Jésus | ☐ |
-| 7:34 | ouvre-toi. | traduction donnée par le récit | ☐ |
-| 8:24 | J’aperçois les hommes, mais j’en vois comme des arbres, et qui marchent. | locuteur réel : l’aveugle de Bethsaïda (pas d’entité) | ☐ |
-| 8:29 | Et vous, | morceau trop court | ☐ |
-| 9:17 | Maître, j’ai amené auprès de toi mon fils, qui est possédé d’un esprit muet. | locuteur réel : un homme de la foule (pas d’entité) | ☐ |
-| 9:24 | Je crois! Viens au secours de mon incrédulité! | locuteur réel : le père de l’enfant (pas d’entité) | ☐ |
+| 3:32 | Voici, ta mère et tes frères sont dehors et te demandent. | locuteur réel : la foule (« on lui dit ») (pas d’entité) | ☑ |
+| 3:34 | Voici, | morceau trop court | ☑ |
+| 3:34 | ma mère et mes frères. | morceau trop court ; exclu à la seconde relecture | ☑ |
+| 5:7 | Qu’y a-t-il entre moi et toi, Jésus, Fils du Dieu Très-Haut? Je t’en conjure au nom de Dieu, ne me tourmente pas. | locuteur réel : l’homme possédé (pas d’entité) | ☑ |
+| 5:28 | Si je puis seulement toucher ses vêtements, je serai guérie. | locuteur réel : la femme malade (pas d’entité) | ☑ |
+| 6:24 | Que demanderai-je? | locuteur réel : la fille d’Hérodias (pas d’entité) | ☑ |
+| 7:7 | C’est en vain qu’ils m’honorent, En donnant des préceptes qui sont des commandements d’hommes. | citation d’Ésaïe dite par Jésus | ☑ |
+| 7:34 | ouvre-toi. | traduction donnée par le récit | ☑ |
+| 8:24 | J’aperçois les hommes, mais j’en vois comme des arbres, et qui marchent. | locuteur réel : l’aveugle de Bethsaïda (pas d’entité) | ☑ |
+| 8:29 | Et vous, | morceau trop court | ☑ |
+| 9:17 | Maître, j’ai amené auprès de toi mon fils, qui est possédé d’un esprit muet. | locuteur réel : un homme de la foule (pas d’entité) | ☑ |
+| 9:24 | Je crois! Viens au secours de mon incrédulité! | locuteur réel : le père de l’enfant (pas d’entité) | ☑ |
 | 9:28 | Pourquoi n’avons-nous pu chasser cet esprit? | locuteur réel : les disciples (pas d’entité) ; corrigé à la seconde relecture | ☑ |
-| 10:7 | c’est pourquoi l’homme quittera son père et sa mère, et s’attachera à sa femme, | citation de la Genèse dite par Jésus | ☐ |
-| 10:20 | Maître, j’ai observé toutes ces choses dès ma jeunesse. | locuteur réel : l’homme riche (pas d’entité) | ☐ |
+| 10:7 | c’est pourquoi l’homme quittera son père et sa mère, et s’attachera à sa femme, | citation de la Genèse dite par Jésus | ☑ |
+| 10:20 | Maître, j’ai observé toutes ces choses dès ma jeunesse. | locuteur réel : l’homme riche (pas d’entité) | ☑ |
 | 10:35 | Maître, nous voudrions que tu fisses pour nous ce que nous te demanderons. | locuteur réel : Jacques et Jean, ensemble ; corrigé à la seconde relecture | ☑ |
-| 10:49 | Prends courage, lève-toi, il t’appelle. | locuteur réel : la foule (pas d’entité) | ☐ |
+| 10:49 | Prends courage, lève-toi, il t’appelle. | locuteur réel : la foule (pas d’entité) | ☑ |
 | 11:9 | Hosanna! Béni soit celui qui vient au nom du Seigneur! | locuteur réel : la foule (pas d’entité) ; corrigé à la seconde relecture | ☑ |
-| 12:11 | C’est par la volonté du Seigneur qu’elle l’est devenue, Et c’est un prodige à nos yeux? | citation du Psaume 118 dite par Jésus | ☐ |
-| 12:28 | Quel est le premier de tous les commandements? | locuteur réel : un scribe (pas d’entité) | ☐ |
-| 12:30 | et: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, de toute ta pensée, et de toute ta force. | citation du Deutéronome dite par Jésus | ☐ |
-| 12:32 | Bien, maître; tu as dit avec vérité que Dieu est unique, et qu’il n’y en a point d’autre que lui, | locuteur réel : un scribe (pas d’entité) | ☐ |
-| 13:1 | Maître, regarde quelles pierres, et quelles constructions! | locuteur réel : un disciple (pas d’entité) | ☐ |
+| 12:11 | C’est par la volonté du Seigneur qu’elle l’est devenue, Et c’est un prodige à nos yeux? | citation du Psaume 118 dite par Jésus | ☑ |
+| 12:28 | Quel est le premier de tous les commandements? | locuteur réel : un scribe (pas d’entité) | ☑ |
+| 12:30 | et: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, de toute ta pensée, et de toute ta force. | citation du Deutéronome dite par Jésus | ☑ |
+| 12:32 | Bien, maître; tu as dit avec vérité que Dieu est unique, et qu’il n’y en a point d’autre que lui, | locuteur réel : un scribe (pas d’entité) | ☑ |
+| 13:1 | Maître, regarde quelles pierres, et quelles constructions! | locuteur réel : un disciple (pas d’entité) | ☑ |
 | 14:12 | Où veux-tu que nous allions te préparer la Pâque? | locuteur réel : les disciples (pas d’entité) ; corrigé à la seconde relecture | ☑ |
-| 14:45 | Rabbi! | trop court : Pierre dit aussi « Rabbi » | ☐ |
-| 14:61 | Es-tu le Christ, le Fils du Dieu béni? | locuteur réel : le souverain sacrificateur (pas d’entité) | ☐ |
-| 14:63 | Qu’avons-nous encore besoin de témoins? | locuteur réel : le souverain sacrificateur (pas d’entité) | ☐ |
-| 14:65 | Devine! | locuteur réel : quelques-uns (pas d’entité) | ☐ |
-| 14:67 | Toi aussi, tu étais avec Jésus de Nazareth. | locuteur réel : une servante du souverain sacrificateur (pas d’entité) | ☐ |
-| 15:36 | Laissez, voyons si Élie viendra le descendre. | locuteur réel : l’un des assistants (pas d’entité) | ☐ |
-| 15:39 | Assurément, cet homme était Fils de Dieu. | locuteur réel : le centenier (pas d’entité) | ☐ |
+| 14:45 | Rabbi! | trop court : Pierre dit aussi « Rabbi » | ☑ |
+| 14:61 | Es-tu le Christ, le Fils du Dieu béni? | locuteur réel : le souverain sacrificateur (pas d’entité) | ☑ |
+| 14:63 | Qu’avons-nous encore besoin de témoins? | locuteur réel : le souverain sacrificateur (pas d’entité) | ☑ |
+| 14:65 | Devine! | locuteur réel : quelques-uns (pas d’entité) | ☑ |
+| 14:67 | Toi aussi, tu étais avec Jésus de Nazareth. | locuteur réel : une servante du souverain sacrificateur (pas d’entité) | ☑ |
+| 15:36 | Laissez, voyons si Élie viendra le descendre. | locuteur réel : l’un des assistants (pas d’entité) | ☑ |
+| 15:39 | Assurément, cet homme était Fils de Dieu. | locuteur réel : le centenier (pas d’entité) | ☑ |
 
 ## 4. Paroles d’un autre locuteur que Jésus, proposition confirmée
 
@@ -96,78 +97,77 @@ Le locuteur n’a pas d’entité (foule, scribe, personne sans nom), ou la paro
 | 15:12 | Que voulez-vous donc que je fasse de celui que vous appelez le roi des Juifs? | Pilate | ☑ |
 | 15:14 | Quel mal a-t-il fait? | Pilate | ☑ |
 
-## 5. Paroles de Jésus (286)
+## 5. Paroles de Jésus (285)
 
 À vérifier : la parole est bien de Jésus, et elle commence et finit au bon endroit.
 
 | Marc | Parole | OK ? |
 | --- | --- | --- |
-| 1:15 | Le temps est accompli, et le royaume de Dieu est proche. Repentez-vous, et croyez à la bonne nouvelle. | ☐ |
-| 1:17 | Suivez-moi, et je vous ferai pêcheurs d’hommes. | ☐ |
-| 1:25 | Tais-toi, et sors de cet homme. | ☐ |
-| 1:38 | Allons ailleurs, dans les bourgades voisines, afin que j’y prêche aussi; car c’est pour cela que je suis sorti. | ☐ |
-| 1:41 | Je le veux, sois pur. | ☐ |
-| 1:44 | Garde-toi de rien dire à personne; mais va te montrer au sacrificateur, et offre pour ta purification ce que Moïse a prescrit, afin que cela leur serve de témoignage. | ☐ |
-| 2:5 | Mon enfant, tes péchés sont pardonnés. | ☐ |
-| 2:8 | Pourquoi avez-vous de telles pensées dans vos cœurs? | ☐ |
-| 2:9 | Lequel est le plus aisé, de dire au paralytique: Tes péchés sont pardonnés, ou de dire: Lève-toi, prends ton lit, et marche? | ☐ |
-| 2:10 | Or, afin que vous sachiez que le Fils de l’homme a sur la terre le pouvoir de pardonner les péchés: | ☐ |
-| 2:11 | lève-toi, prends ton lit, et va dans ta maison. | ☐ |
-| 2:14 | Suis-moi. | ☐ |
-| 2:17 | Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades. Je ne suis pas venu appeler des justes, mais des pécheurs. | ☐ |
-| 2:19 | Les amis de l’époux peuvent-ils jeûner pendant que l’époux est avec eux? Aussi longtemps qu’ils ont avec eux l’époux, ils ne peuvent jeûner. | ☐ |
-| 2:20 | Les jours viendront où l’époux leur sera enlevé, et alors ils jeûneront en ce jour-là. | ☐ |
-| 2:21 | Personne ne coud une pièce de drap neuf à un vieil habit; autrement, la pièce de drap neuf emporterait une partie du vieux, et la déchirure serait pire. | ☐ |
-| 2:22 | Et personne ne met du vin nouveau dans de vieilles outres; autrement, le vin fait rompre les outres, et le vin et les outres sont perdus; mais il faut mettre le vin nouveau dans des outres neuves. | ☐ |
-| 2:25 | N’avez-vous jamais lu ce que fit David, lorsqu’il fut dans la nécessité et qu’il eut faim, lui et ceux qui étaient avec lui; | ☐ |
-| 2:26 | comment il entra dans la maison de Dieu, du temps du souverain sacrificateur Abiathar, et mangea les pains de proposition, qu’il n’est permis qu’aux sacrificateurs de manger, et en donna même à ceux qui étaient avec lui! | ☐ |
-| 2:27 | Le sabbat a été fait pour l’homme, et non l’homme pour le sabbat, | ☐ |
-| 2:28 | de sorte que le Fils de l’homme est maître même du sabbat. | ☐ |
-| 3:3 | Lève-toi, là au milieu. | ☐ |
-| 3:4 | Est-il permis, le jour du sabbat, de faire du bien ou de faire du mal, de sauver une personne ou de la tuer? | ☐ |
-| 3:5 | Étends ta main. | ☐ |
-| 3:23 | Comment Satan peut-il chasser Satan? | ☐ |
-| 3:24 | Si un royaume est divisé contre lui-même, ce royaume ne peut subsister; | ☐ |
-| 3:25 | et si une maison est divisée contre elle-même, cette maison ne peut subsister. | ☐ |
-| 3:26 | Si donc Satan se révolte contre lui-même, il est divisé, et il ne peut subsister, mais c’en est fait de lui. | ☐ |
-| 3:27 | Personne ne peut entrer dans la maison d’un homme fort et piller ses biens, sans avoir auparavant lié cet homme fort; alors il pillera sa maison. | ☐ |
-| 3:28 | Je vous le dis en vérité, tous les péchés seront pardonnés aux fils des hommes, et les blasphèmes qu’ils auront proférés; | ☐ |
-| 3:29 | mais quiconque blasphémera contre le Saint-Esprit n’obtiendra jamais de pardon: il est coupable d’un péché éternel. | ☐ |
-| 3:33 | Qui est ma mère, et qui sont mes frères? | ☐ |
-| 3:34 | ma mère et mes frères. | ☐ |
-| 3:35 | Car, quiconque fait la volonté de Dieu, celui-là est mon frère, ma sœur, et ma mère. | ☐ |
-| 4:3 | Écoutez. Un semeur sortit pour semer. | ☐ |
-| 4:4 | Comme il semait, une partie de la semence tomba le long du chemin: les oiseaux vinrent, et la mangèrent. | ☐ |
-| 4:5 | Une autre partie tomba dans un endroit pierreux, où elle n’avait pas beaucoup de terre; elle leva aussitôt, parce qu’elle ne trouva pas un sol profond; | ☐ |
-| 4:6 | mais, quand le soleil parut, elle fut brûlée et sécha, faute de racines. | ☐ |
-| 4:7 | Une autre partie tomba parmi les épines: les épines montèrent, et l’étouffèrent, et elle ne donna point de fruit. | ☐ |
-| 4:8 | Une autre partie tomba dans la bonne terre: elle donna du fruit qui montait et croissait, et elle rapporta trente, soixante, et cent pour un. | ☐ |
-| 4:9 | Que celui qui a des oreilles pour entendre entende. | ☐ |
-| 4:11 | C’est à vous qu’a été donné le mystère du royaume de Dieu; mais pour ceux qui sont dehors tout se passe en paraboles, | ☐ |
-| 4:12 | afin qu’en voyant ils voient et n’aperçoivent point, et qu’en entendant ils entendent et ne comprennent point, de peur qu’ils ne se convertissent, et que les péchés ne leur soient pardonnés. | ☐ |
-| 4:13 | Vous ne comprenez pas cette parabole? Comment donc comprendrez-vous toutes les paraboles? | ☐ |
-| 4:14 | Le semeur sème la parole. | ☐ |
-| 4:15 | Les uns sont le long du chemin, où la parole est semée; quand ils l’ont entendue, aussitôt Satan vient et enlève la parole qui a été semée en eux. | ☐ |
-| 4:16 | Les autres, pareillement, reçoivent la semence dans les endroits pierreux; quand ils entendent la parole, ils la reçoivent d’abord avec joie; | ☐ |
-| 4:17 | mais ils n’ont pas de racine en eux-mêmes, ils manquent de persistance, et, dès que survient une tribulation ou une persécution à cause de la parole, ils y trouvent une occasion de chute. | ☐ |
-| 4:18 | D’autres reçoivent la semence parmi les épines; ce sont ceux qui entendent la parole, | ☐ |
-| 4:19 | mais en qui les soucis du siècle, la séduction des richesses et l’invasion des autres convoitises, étouffent la parole, et la rendent infructueuse. | ☐ |
-| 4:20 | D’autres reçoivent la semence dans la bonne terre; ce sont ceux qui entendent la parole, la reçoivent, et portent du fruit, trente, soixante, et cent pour un. | ☐ |
-| 4:21 | Apporte-t-on la lampe pour la mettre sous le boisseau, ou sous le lit? N’est-ce pas pour la mettre sur le chandelier? | ☐ |
-| 4:22 | Car il n’est rien de caché qui ne doive être découvert, rien de secret qui ne doive être mis au jour. | ☐ |
-| 4:23 | Si quelqu’un a des oreilles pour entendre, qu’il entende. | ☐ |
-| 4:24 | Prenez garde à ce que vous entendez. On vous mesurera avec la mesure dont vous vous serez servis, et on y ajoutera pour vous. | ☐ |
-| 4:25 | Car on donnera à celui qui a; mais à celui qui n’a pas on ôtera même ce qu’il a. | ☐ |
-| 4:26 | Il en est du royaume de Dieu comme quand un homme jette de la semence en terre; | ☐ |
-| 4:27 | qu’il dorme ou qu’il veille, nuit et jour, la semence germe et croît sans qu’il sache comment. | ☐ |
-| 4:28 | La terre produit d’elle-même, d’abord l’herbe, puis l’épi, puis le grain tout formé dans l’épi; | ☐ |
-| 4:29 | et, dès que le fruit est mûr, on y met la faucille, car la moisson est là. | ☐ |
-| 4:30 | A quoi comparerons-nous le royaume de Dieu, ou par quelle parabole le représenterons-nous? | ☐ |
-| 4:31 | Il est semblable à un grain de sénevé, qui, lorsqu’on le sème en terre, est la plus petite de toutes les semences qui sont sur la terre; | ☐ |
-| 4:32 | mais, lorsqu’il a été semé, il monte, devient plus grand que tous les légumes, et pousse de grandes branches, en sorte que les oiseaux du ciel peuvent habiter sous son ombre. | ☐ |
-| 4:35 | Passons à l’autre bord. | ☐ |
-| 4:39 | Silence! Tais-toi! | ☐ |
-| 4:40 | Pourquoi avez-vous ainsi peur? Comment n’avez-vous point de foi? | ☐ |
+| 1:15 | Le temps est accompli, et le royaume de Dieu est proche. Repentez-vous, et croyez à la bonne nouvelle. | ☑ |
+| 1:17 | Suivez-moi, et je vous ferai pêcheurs d’hommes. | ☑ |
+| 1:25 | Tais-toi, et sors de cet homme. | ☑ |
+| 1:38 | Allons ailleurs, dans les bourgades voisines, afin que j’y prêche aussi; car c’est pour cela que je suis sorti. | ☑ |
+| 1:41 | Je le veux, sois pur. | ☑ |
+| 1:44 | Garde-toi de rien dire à personne; mais va te montrer au sacrificateur, et offre pour ta purification ce que Moïse a prescrit, afin que cela leur serve de témoignage. | ☑ |
+| 2:5 | Mon enfant, tes péchés sont pardonnés. | ☑ |
+| 2:8 | Pourquoi avez-vous de telles pensées dans vos cœurs? | ☑ |
+| 2:9 | Lequel est le plus aisé, de dire au paralytique: Tes péchés sont pardonnés, ou de dire: Lève-toi, prends ton lit, et marche? | ☑ |
+| 2:10 | Or, afin que vous sachiez que le Fils de l’homme a sur la terre le pouvoir de pardonner les péchés: | ☑ |
+| 2:11 | lève-toi, prends ton lit, et va dans ta maison. | ☑ |
+| 2:14 | Suis-moi. | ☑ |
+| 2:17 | Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades. Je ne suis pas venu appeler des justes, mais des pécheurs. | ☑ |
+| 2:19 | Les amis de l’époux peuvent-ils jeûner pendant que l’époux est avec eux? Aussi longtemps qu’ils ont avec eux l’époux, ils ne peuvent jeûner. | ☑ |
+| 2:20 | Les jours viendront où l’époux leur sera enlevé, et alors ils jeûneront en ce jour-là. | ☑ |
+| 2:21 | Personne ne coud une pièce de drap neuf à un vieil habit; autrement, la pièce de drap neuf emporterait une partie du vieux, et la déchirure serait pire. | ☑ |
+| 2:22 | Et personne ne met du vin nouveau dans de vieilles outres; autrement, le vin fait rompre les outres, et le vin et les outres sont perdus; mais il faut mettre le vin nouveau dans des outres neuves. | ☑ |
+| 2:25 | N’avez-vous jamais lu ce que fit David, lorsqu’il fut dans la nécessité et qu’il eut faim, lui et ceux qui étaient avec lui; | ☑ |
+| 2:26 | comment il entra dans la maison de Dieu, du temps du souverain sacrificateur Abiathar, et mangea les pains de proposition, qu’il n’est permis qu’aux sacrificateurs de manger, et en donna même à ceux qui étaient avec lui! | ☑ |
+| 2:27 | Le sabbat a été fait pour l’homme, et non l’homme pour le sabbat, | ☑ |
+| 2:28 | de sorte que le Fils de l’homme est maître même du sabbat. | ☑ |
+| 3:3 | Lève-toi, là au milieu. | ☑ |
+| 3:4 | Est-il permis, le jour du sabbat, de faire du bien ou de faire du mal, de sauver une personne ou de la tuer? | ☑ |
+| 3:5 | Étends ta main. | ☑ |
+| 3:23 | Comment Satan peut-il chasser Satan? | ☑ |
+| 3:24 | Si un royaume est divisé contre lui-même, ce royaume ne peut subsister; | ☑ |
+| 3:25 | et si une maison est divisée contre elle-même, cette maison ne peut subsister. | ☑ |
+| 3:26 | Si donc Satan se révolte contre lui-même, il est divisé, et il ne peut subsister, mais c’en est fait de lui. | ☑ |
+| 3:27 | Personne ne peut entrer dans la maison d’un homme fort et piller ses biens, sans avoir auparavant lié cet homme fort; alors il pillera sa maison. | ☑ |
+| 3:28 | Je vous le dis en vérité, tous les péchés seront pardonnés aux fils des hommes, et les blasphèmes qu’ils auront proférés; | ☑ |
+| 3:29 | mais quiconque blasphémera contre le Saint-Esprit n’obtiendra jamais de pardon: il est coupable d’un péché éternel. | ☑ |
+| 3:33 | Qui est ma mère, et qui sont mes frères? | ☑ |
+| 3:35 | Car, quiconque fait la volonté de Dieu, celui-là est mon frère, ma sœur, et ma mère. | ☑ |
+| 4:3 | Écoutez. Un semeur sortit pour semer. | ☑ |
+| 4:4 | Comme il semait, une partie de la semence tomba le long du chemin: les oiseaux vinrent, et la mangèrent. | ☑ |
+| 4:5 | Une autre partie tomba dans un endroit pierreux, où elle n’avait pas beaucoup de terre; elle leva aussitôt, parce qu’elle ne trouva pas un sol profond; | ☑ |
+| 4:6 | mais, quand le soleil parut, elle fut brûlée et sécha, faute de racines. | ☑ |
+| 4:7 | Une autre partie tomba parmi les épines: les épines montèrent, et l’étouffèrent, et elle ne donna point de fruit. | ☑ |
+| 4:8 | Une autre partie tomba dans la bonne terre: elle donna du fruit qui montait et croissait, et elle rapporta trente, soixante, et cent pour un. | ☑ |
+| 4:9 | Que celui qui a des oreilles pour entendre entende. | ☑ |
+| 4:11 | C’est à vous qu’a été donné le mystère du royaume de Dieu; mais pour ceux qui sont dehors tout se passe en paraboles, | ☑ |
+| 4:12 | afin qu’en voyant ils voient et n’aperçoivent point, et qu’en entendant ils entendent et ne comprennent point, de peur qu’ils ne se convertissent, et que les péchés ne leur soient pardonnés. | ☑ |
+| 4:13 | Vous ne comprenez pas cette parabole? Comment donc comprendrez-vous toutes les paraboles? | ☑ |
+| 4:14 | Le semeur sème la parole. | ☑ |
+| 4:15 | Les uns sont le long du chemin, où la parole est semée; quand ils l’ont entendue, aussitôt Satan vient et enlève la parole qui a été semée en eux. | ☑ |
+| 4:16 | Les autres, pareillement, reçoivent la semence dans les endroits pierreux; quand ils entendent la parole, ils la reçoivent d’abord avec joie; | ☑ |
+| 4:17 | mais ils n’ont pas de racine en eux-mêmes, ils manquent de persistance, et, dès que survient une tribulation ou une persécution à cause de la parole, ils y trouvent une occasion de chute. | ☑ |
+| 4:18 | D’autres reçoivent la semence parmi les épines; ce sont ceux qui entendent la parole, | ☑ |
+| 4:19 | mais en qui les soucis du siècle, la séduction des richesses et l’invasion des autres convoitises, étouffent la parole, et la rendent infructueuse. | ☑ |
+| 4:20 | D’autres reçoivent la semence dans la bonne terre; ce sont ceux qui entendent la parole, la reçoivent, et portent du fruit, trente, soixante, et cent pour un. | ☑ |
+| 4:21 | Apporte-t-on la lampe pour la mettre sous le boisseau, ou sous le lit? N’est-ce pas pour la mettre sur le chandelier? | ☑ |
+| 4:22 | Car il n’est rien de caché qui ne doive être découvert, rien de secret qui ne doive être mis au jour. | ☑ |
+| 4:23 | Si quelqu’un a des oreilles pour entendre, qu’il entende. | ☑ |
+| 4:24 | Prenez garde à ce que vous entendez. On vous mesurera avec la mesure dont vous vous serez servis, et on y ajoutera pour vous. | ☑ |
+| 4:25 | Car on donnera à celui qui a; mais à celui qui n’a pas on ôtera même ce qu’il a. | ☑ |
+| 4:26 | Il en est du royaume de Dieu comme quand un homme jette de la semence en terre; | ☑ |
+| 4:27 | qu’il dorme ou qu’il veille, nuit et jour, la semence germe et croît sans qu’il sache comment. | ☑ |
+| 4:28 | La terre produit d’elle-même, d’abord l’herbe, puis l’épi, puis le grain tout formé dans l’épi; | ☑ |
+| 4:29 | et, dès que le fruit est mûr, on y met la faucille, car la moisson est là. | ☑ |
+| 4:30 | A quoi comparerons-nous le royaume de Dieu, ou par quelle parabole le représenterons-nous? | ☑ |
+| 4:31 | Il est semblable à un grain de sénevé, qui, lorsqu’on le sème en terre, est la plus petite de toutes les semences qui sont sur la terre; | ☑ |
+| 4:32 | mais, lorsqu’il a été semé, il monte, devient plus grand que tous les légumes, et pousse de grandes branches, en sorte que les oiseaux du ciel peuvent habiter sous son ombre. | ☑ |
+| 4:35 | Passons à l’autre bord. | ☑ |
+| 4:39 | Silence! Tais-toi! | ☑ |
+| 4:40 | Pourquoi avez-vous ainsi peur? Comment n’avez-vous point de foi? | ☑ |
 | 5:8 | Sors de cet homme, esprit impur! | ☐ |
 | 5:9 | Quel est ton nom? | ☐ |
 | 5:19 | Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t’a fait, et comment il a eu pitié de toi. | ☐ |
