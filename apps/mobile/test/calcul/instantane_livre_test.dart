@@ -28,6 +28,9 @@ void main() {
         await instantane.pericopes('Mark'),
         await corpus.pericopes('Mark'),
       );
+      final noms = await corpus.properNames();
+      expect(noms, isNotEmpty);
+      expect(await instantane.properNames(), noms);
 
       final chapitres = await corpus.chapters('Mark');
       expect(chapitres, isNotEmpty);
@@ -70,8 +73,8 @@ void main() {
     final corpus = CorpusCompte((await ouvrirDonnees()).corpus);
     await chargerInstantane(corpus, 'Mark');
     // Une lecture pour le manifeste, le livre, les chapitres, les
-    // allocations, chaque chapitre, chaque niveau, le palier B (5), et
-    // une par verset hors niveau.
+    // allocations, chaque chapitre, chaque niveau, le palier B (5), les
+    // noms propres, et une par verset hors niveau.
     final chapitres = await corpus.chapters('Mark');
     final niveaux = await corpus.levelAllocations('Mark');
     final horsNiveau = [
@@ -79,7 +82,7 @@ void main() {
         for (final v in await corpus.chapterVerses('Mark', c.number))
           if ((await corpus.annotation(v.id))?.level == null) v,
     ].length;
-    final plafond = 4 + chapitres.length + niveaux.length + 5 + horsNiveau;
+    final plafond = 4 + chapitres.length + niveaux.length + 6 + horsNiveau;
     final avant = corpus.lectures;
     await chargerInstantane(corpus, 'Mark');
     expect(corpus.lectures - avant, lessThanOrEqualTo(plafond));

@@ -339,6 +339,7 @@ class SqlCorpusRepository implements CorpusRepository {
           category: switch (json[i + 2]) {
             1 => MaskableCategory.properName,
             2 => MaskableCategory.divineTitle,
+            3 => MaskableCategory.number,
             _ => MaskableCategory.other,
           },
           score: (json[i + 3] as int) / 100,

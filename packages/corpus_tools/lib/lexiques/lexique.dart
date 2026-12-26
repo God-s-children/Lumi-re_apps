@@ -29,3 +29,24 @@ Set<String> lireLexique(File fichier) {
   }
   return mots;
 }
+
+/// Lit une liste de formes exactes, en minuscules et avec leurs accents
+/// (`noms_communs.txt`, `nombres.txt`) : un mot par ligne, sans doublon. Les
+/// lignes vides ou qui commencent par « # » sont ignorées.
+Set<String> lireFormes(File fichier) {
+  final formes = <String>{};
+  final vues = <String>{};
+  for (final ligne in fichier.readAsLinesSync()) {
+    final forme = ligne.trim();
+    if (forme.isEmpty || forme.startsWith('#')) continue;
+    final nue = forme.startsWith('*') ? forme.substring(1) : forme;
+    if (nue.isEmpty || nue != nue.toLowerCase() || nue.contains(' ')) {
+      throw FormatException('${fichier.path} : « $forme » est mal écrit');
+    }
+    if (!vues.add(nue)) {
+      throw FormatException('${fichier.path} : « $nue » est en double');
+    }
+    formes.add(forme);
+  }
+  return formes;
+}

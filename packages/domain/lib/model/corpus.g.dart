@@ -103,6 +103,7 @@ const _$MaskableCategoryEnumMap = {
   MaskableCategory.properName: 'proper_name',
   MaskableCategory.divineTitle: 'divine_title',
   MaskableCategory.other: 'other',
+  MaskableCategory.number: 'number',
 };
 
 _VerseAnnotation _$VerseAnnotationFromJson(Map<String, dynamic> json) =>
