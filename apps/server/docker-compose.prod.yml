@@ -24,6 +24,25 @@ services:
     depends_on:
       - postgres
     mem_limit: 256m
+  # Dit à un téléphone son adresse publique, pour que la voix passe hors d'un
+  # même Wi-Fi (LUM-172). La voix ne passe pas ici : ni relais, ni compte.
+  # Réseau de l'hôte : derrière un port publié, il pourrait voir l'adresse de
+  # Docker au lieu de celle du joueur. Ne pas ajouter `--verbose` : les journaux
+  # montreraient les adresses des joueurs.
+  stun:
+    image: coturn/coturn:4.7.0
+    restart: unless-stopped
+    network_mode: host
+    command:
+      - -n
+      - --stun-only
+      - --listening-port=3478
+      - --no-tcp
+      - --no-tls
+      - --no-dtls
+      - --no-cli
+      - --log-file=stdout
+    mem_limit: 64m
   postgres:
     image: postgres:16.11
     restart: unless-stopped
