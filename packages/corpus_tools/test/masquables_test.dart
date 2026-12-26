@@ -72,6 +72,15 @@ void main() {
     expect(formes('Porte cela.'), isEmpty);
   });
 
+  test('ni participe, ni adjectif de même forme qu’un nom', () {
+    expect(formes('Nous avons péché.'), isEmpty);
+    expect(formes('Il a commis un péché.'), ['péché']);
+    expect(formes('Vint une foule armée.'), ['foule']);
+    expect(formes('Ils levèrent une armée.'), ['armée']);
+    expect(formes('Ses fardeaux ne sont pas pénibles.'), ['fardeaux']);
+    expect(formes('Elle était enceinte.'), isEmpty);
+  });
+
   test('pas de nom commun en tête de phrase : la majuscule le trahirait', () {
     expect(formes('Pêcheurs et barques.'), ['barques']);
   });
