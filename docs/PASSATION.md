@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : le déploiement du serveur peut marcher (LUM-148)
+
+**Fait (branche `lum-148-deploiement`, depuis `main`)** : `server.yml` n'avait jamais tourné, et aurait échoué.
+- Les tests installaient Dart sans Flutter, l'image ARM64 était construite sur une machine Intel sans émulateur, et le contrôle final n'attendait pas le démarrage.
+- `deployer.sh` met une version en service, vérifie que c'est bien elle qui répond, et remet la précédente sinon. Il sert aussi au retour arrière.
+- `essai_deploiement.sh` essaie la vraie pile de production sur une machine ARM64 : démarrage, mise à jour, retour arrière, version cassée, port 5432 fermé. Il tourne à chaque pull request qui touche au déploiement.
+- Le guide du serveur donne les secrets à créer et la connexion à `ghcr.io`.
+
+**À trancher à deux** : le port 22 réservé aux deux développeurs (LUM-141) empêche GitHub de se connecter en SSH.
+
+**Reste (le ticket reste ouvert)** : l'instance (LUM-141), le domaine (LUM-108) et un vrai déploiement.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
 
 **Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
