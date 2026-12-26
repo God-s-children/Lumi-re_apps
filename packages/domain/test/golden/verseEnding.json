@@ -1,0 +1,4942 @@
+{
+  "generatorVersion": "6",
+  "patternId": "verseEnding",
+  "bookId": "Demo",
+  "entries": [
+    {
+      "seed": 1,
+      "gridRow": 2,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "976d55d18c6b23044f03250ff4b84dc6",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 1,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 2,
+      "gridRow": 3,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "b6308dc8877628de9befccf59928f6de",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil1 près du pierre1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 2,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 3,
+      "gridRow": 1,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "72803e4c061492e20fc9f13bf26cbdea",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 3,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 4,
+      "gridRow": 2,
+      "verseId": "Demo.1.5",
+      "question": {
+        "fingerprint": "e5939ffd507cb27588e1ca5d133ddf67",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison2 et le chemin2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile1 près du filet1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 4,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 5,
+      "gridRow": 3,
+      "verseId": "Demo.1.6",
+      "question": {
+        "fingerprint": "e26b720b93a7c81cb9c438ee3aef02cf",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis2 et le berger2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau2 près du olive2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 5,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 6,
+      "gridRow": 1,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "209112432f7d4e71679d2701a21ddfb3",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le voile1 près du filet1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 6,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 7,
+      "gridRow": 2,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "a00d471b32cfe6063dfee6b27345f98b",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 7,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 8,
+      "gridRow": 3,
+      "verseId": "Demo.2.2",
+      "question": {
+        "fingerprint": "079339b427f6df7ada18e39035de322c",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin et le ble, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 8,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 9,
+      "gridRow": 1,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "b0ae139ff5eab556ee434f8234dff4a7",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 9,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 10,
+      "gridRow": 2,
+      "verseId": "Demo.2.4",
+      "question": {
+        "fingerprint": "3f76b9a50e573fb4eb2ba53a9d22df59",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin1 et le ble1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 10,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 11,
+      "gridRow": 3,
+      "verseId": "Demo.2.5",
+      "question": {
+        "fingerprint": "36439a7c88cea21a5be114d1003c3e9b",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage2 et le fleuve2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 11,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 12,
+      "gridRow": 1,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "fdb2a3653f206048c2e3fe30f3704e5f",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 12,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 13,
+      "gridRow": 2,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "f27d5a2f18bb3f3485174d3b4771cb81",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil1 près du pierre1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 13,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 14,
+      "gridRow": 3,
+      "verseId": "Demo.3.1",
+      "question": {
+        "fingerprint": "6067997a7818ca00c4818fb907dc04c2",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable et le montagne, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 14,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 15,
+      "gridRow": 1,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "0d835c5eb6c62abeeb9e6b2117d0e76d",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 15,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 16,
+      "gridRow": 2,
+      "verseId": "Demo.3.3",
+      "question": {
+        "fingerprint": "3331bccb86e2043b47e261616e4c2f9f",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable1 et le montagne1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee1 près du jardin1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 16,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 17,
+      "gridRow": 3,
+      "verseId": "Demo.3.4",
+      "question": {
+        "fingerprint": "23d2724fa9d7d7e7bdf7d3e348ea192a",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait1 et le farine1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel1 près du encens1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 17,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 18,
+      "gridRow": 1,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "fc35651cc494ebe9cc7153f5ca4035d0",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 18,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 19,
+      "gridRow": 2,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "1fc0a6e04fb29ff1f7733cd64d4ff817",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 19,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 20,
+      "gridRow": 3,
+      "verseId": "Demo.3.7",
+      "question": {
+        "fingerprint": "ed4e21109098e3e2a3f4d8e092e52eec",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable3 et le montagne3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 20,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 21,
+      "gridRow": 1,
+      "verseId": "Demo.4.1",
+      "question": {
+        "fingerprint": "b85401727f6a1b79b70068513719d50b",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte et le lampe, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 21,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 22,
+      "gridRow": 2,
+      "verseId": "Demo.4.2",
+      "question": {
+        "fingerprint": "e2c60b1a8ca170c1978a72af948421cd",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin et le sceptre, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 22,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 23,
+      "gridRow": 3,
+      "verseId": "Demo.4.3",
+      "question": {
+        "fingerprint": "df232201214c9c3126117fe892ce1954",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte1 et le lampe1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 23,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 24,
+      "gridRow": 1,
+      "verseId": "Demo.4.4",
+      "question": {
+        "fingerprint": "a58ad885654cce847ea53baee3719047",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin1 et le sceptre1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 24,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 25,
+      "gridRow": 2,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "2fdc849ab7969e6a1c03134dfa90cb0b",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table2 près du pain2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque près du sandale dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 25,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 26,
+      "gridRow": 3,
+      "verseId": "Demo.4.6",
+      "question": {
+        "fingerprint": "bf7c083ff32ca696d23466aa6ac5f5d3",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin2 et le sceptre2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table3 près du pain3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 26,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 27,
+      "gridRow": 1,
+      "verseId": "Demo.4.7",
+      "question": {
+        "fingerprint": "76dc2529e90d19e5dc9fb0db330e03db",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte3 et le lampe3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table3 près du pain3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque près du sandale dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 27,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 28,
+      "gridRow": 2,
+      "verseId": "Demo.5.1",
+      "question": {
+        "fingerprint": "a0ab5f01a35763b44a2586da095e0c2e",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le fruit et le arbre, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table2 près du pain2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 28,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 29,
+      "gridRow": 3,
+      "verseId": "Demo.5.2",
+      "question": {
+        "fingerprint": "ce55600d5c08937b6228ffd142eda980",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le epee et le bouclier, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque près du sandale dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 29,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 30,
+      "gridRow": 1,
+      "verseId": "Demo.5.3",
+      "question": {
+        "fingerprint": "2b5312b41008f855dec93cec66e744ff",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le fruit1 et le arbre1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 30,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 31,
+      "gridRow": 2,
+      "verseId": "Demo.5.4",
+      "question": {
+        "fingerprint": "90996d860df7c78f3a71e22828407f21",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le epee1 et le bouclier1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 31,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 32,
+      "gridRow": 3,
+      "verseId": "Demo.5.5",
+      "question": {
+        "fingerprint": "1383de4113dc1de352a3be2a0b683f81",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le fruit2 et le arbre2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le voile près du filet dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 32,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 33,
+      "gridRow": 1,
+      "verseId": "Demo.5.6",
+      "question": {
+        "fingerprint": "c1f821e2ed2108f01e3791b1409da0a4",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le epee2 et le bouclier2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 33,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 34,
+      "gridRow": 2,
+      "verseId": "Demo.6.1",
+      "question": {
+        "fingerprint": "fd4401170ef9ad693e0762c2ec95856e",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le navire et le ancre, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table3 près du pain3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile près du filet dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 34,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 35,
+      "gridRow": 3,
+      "verseId": "Demo.6.2",
+      "question": {
+        "fingerprint": "93db1e351da7cf55fe0cf40c742c3fb6",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture et le manteau, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 35,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 36,
+      "gridRow": 1,
+      "verseId": "Demo.6.3",
+      "question": {
+        "fingerprint": "7a4be9249dc302665a8fadb414ca324d",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le navire1 et le ancre1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile1 près du filet1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table3 près du pain3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 36,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 37,
+      "gridRow": 2,
+      "verseId": "Demo.6.4",
+      "question": {
+        "fingerprint": "8809fff0be588ac5149c7218499e4fc9",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture1 et le manteau1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique1 près du anneau1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 37,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 38,
+      "gridRow": 3,
+      "verseId": "Demo.6.5",
+      "question": {
+        "fingerprint": "20afa091b34fdb5bedaffdeca4c10c28",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le navire2 et le ancre2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 38,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 39,
+      "gridRow": 1,
+      "verseId": "Demo.6.6",
+      "question": {
+        "fingerprint": "109edb79b1bb77152867766eb044cdb9",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture2 et le manteau2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 39,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 40,
+      "gridRow": 2,
+      "verseId": "Demo.1.1",
+      "question": {
+        "fingerprint": "ce0534e19c8d1670837182ab47fa90ab",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison et le chemin, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 40,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 41,
+      "gridRow": 3,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "976d55d18c6b23044f03250ff4b84dc6",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 41,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 42,
+      "gridRow": 1,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "b6308dc8877628de9befccf59928f6de",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil1 près du pierre1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 42,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 43,
+      "gridRow": 2,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "72803e4c061492e20fc9f13bf26cbdea",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 43,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 44,
+      "gridRow": 3,
+      "verseId": "Demo.1.5",
+      "question": {
+        "fingerprint": "e5939ffd507cb27588e1ca5d133ddf67",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison2 et le chemin2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil1 près du pierre1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 44,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 45,
+      "gridRow": 1,
+      "verseId": "Demo.1.6",
+      "question": {
+        "fingerprint": "e26b720b93a7c81cb9c438ee3aef02cf",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis2 et le berger2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le troupeau2 près du olive2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique1 près du anneau1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 45,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 46,
+      "gridRow": 2,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "209112432f7d4e71679d2701a21ddfb3",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque près du sandale dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 46,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 47,
+      "gridRow": 3,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "a00d471b32cfe6063dfee6b27345f98b",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 47,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 48,
+      "gridRow": 1,
+      "verseId": "Demo.2.2",
+      "question": {
+        "fingerprint": "079339b427f6df7ada18e39035de322c",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin et le ble, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque près du sandale dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 48,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 49,
+      "gridRow": 2,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "b0ae139ff5eab556ee434f8234dff4a7",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee1 près du jardin1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 49,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 50,
+      "gridRow": 3,
+      "verseId": "Demo.2.4",
+      "question": {
+        "fingerprint": "3f76b9a50e573fb4eb2ba53a9d22df59",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin1 et le ble1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 50,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 51,
+      "gridRow": 1,
+      "verseId": "Demo.2.5",
+      "question": {
+        "fingerprint": "36439a7c88cea21a5be114d1003c3e9b",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage2 et le fleuve2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee1 près du jardin1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 51,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 52,
+      "gridRow": 2,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "fdb2a3653f206048c2e3fe30f3704e5f",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 52,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 53,
+      "gridRow": 3,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "f27d5a2f18bb3f3485174d3b4771cb81",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 53,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 54,
+      "gridRow": 1,
+      "verseId": "Demo.3.1",
+      "question": {
+        "fingerprint": "6067997a7818ca00c4818fb907dc04c2",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable et le montagne, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le voile près du filet dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 54,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 55,
+      "gridRow": 2,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "0d835c5eb6c62abeeb9e6b2117d0e76d",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique1 près du anneau1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 55,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 56,
+      "gridRow": 3,
+      "verseId": "Demo.3.3",
+      "question": {
+        "fingerprint": "3331bccb86e2043b47e261616e4c2f9f",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable1 et le montagne1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel1 près du encens1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee1 près du jardin1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 56,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 57,
+      "gridRow": 1,
+      "verseId": "Demo.3.4",
+      "question": {
+        "fingerprint": "23d2724fa9d7d7e7bdf7d3e348ea192a",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait1 et le farine1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel1 près du encens1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 57,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 58,
+      "gridRow": 2,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "fc35651cc494ebe9cc7153f5ca4035d0",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee1 près du jardin1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 58,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 59,
+      "gridRow": 3,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "1fc0a6e04fb29ff1f7733cd64d4ff817",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le voile1 près du filet1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 59,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 60,
+      "gridRow": 1,
+      "verseId": "Demo.3.7",
+      "question": {
+        "fingerprint": "ed4e21109098e3e2a3f4d8e092e52eec",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable3 et le montagne3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 60,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 61,
+      "gridRow": 2,
+      "verseId": "Demo.4.1",
+      "question": {
+        "fingerprint": "b85401727f6a1b79b70068513719d50b",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte et le lampe, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 61,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 62,
+      "gridRow": 3,
+      "verseId": "Demo.4.2",
+      "question": {
+        "fingerprint": "e2c60b1a8ca170c1978a72af948421cd",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin et le sceptre, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 62,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 63,
+      "gridRow": 1,
+      "verseId": "Demo.4.3",
+      "question": {
+        "fingerprint": "df232201214c9c3126117fe892ce1954",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte1 et le lampe1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau2 près du olive2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 63,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 64,
+      "gridRow": 2,
+      "verseId": "Demo.4.4",
+      "question": {
+        "fingerprint": "a58ad885654cce847ea53baee3719047",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin1 et le sceptre1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table1 près du pain1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 64,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 65,
+      "gridRow": 3,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "2fdc849ab7969e6a1c03134dfa90cb0b",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table2 près du pain2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 65,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 66,
+      "gridRow": 1,
+      "verseId": "Demo.4.6",
+      "question": {
+        "fingerprint": "bf7c083ff32ca696d23466aa6ac5f5d3",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin2 et le sceptre2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 66,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 67,
+      "gridRow": 2,
+      "verseId": "Demo.4.7",
+      "question": {
+        "fingerprint": "76dc2529e90d19e5dc9fb0db330e03db",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le porte3 et le lampe3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile près du filet dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table3 près du pain3 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 67,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 68,
+      "gridRow": 3,
+      "verseId": "Demo.5.1",
+      "question": {
+        "fingerprint": "a0ab5f01a35763b44a2586da095e0c2e",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le fruit et le arbre, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 68,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 69,
+      "gridRow": 1,
+      "verseId": "Demo.5.2",
+      "question": {
+        "fingerprint": "ce55600d5c08937b6228ffd142eda980",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le epee et le bouclier, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le casque près du sandale dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique1 près du anneau1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 69,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 70,
+      "gridRow": 2,
+      "verseId": "Demo.5.3",
+      "question": {
+        "fingerprint": "2b5312b41008f855dec93cec66e744ff",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le fruit1 et le arbre1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile1 près du filet1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 70,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 71,
+      "gridRow": 3,
+      "verseId": "Demo.5.4",
+      "question": {
+        "fingerprint": "90996d860df7c78f3a71e22828407f21",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le epee1 et le bouclier1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 71,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 72,
+      "gridRow": 1,
+      "verseId": "Demo.5.5",
+      "question": {
+        "fingerprint": "1383de4113dc1de352a3be2a0b683f81",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le fruit2 et le arbre2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 72,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 73,
+      "gridRow": 2,
+      "verseId": "Demo.5.6",
+      "question": {
+        "fingerprint": "c1f821e2ed2108f01e3791b1409da0a4",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le epee2 et le bouclier2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le casque2 près du sandale2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table2 près du pain2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le casque près du sandale dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 73,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 74,
+      "gridRow": 3,
+      "verseId": "Demo.6.1",
+      "question": {
+        "fingerprint": "fd4401170ef9ad693e0762c2ec95856e",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le navire et le ancre, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique1 près du anneau1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile près du filet dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile1 près du filet1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 74,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 75,
+      "gridRow": 1,
+      "verseId": "Demo.6.2",
+      "question": {
+        "fingerprint": "93db1e351da7cf55fe0cf40c742c3fb6",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture et le manteau, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le tunique près du anneau dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 75,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 76,
+      "gridRow": 2,
+      "verseId": "Demo.6.3",
+      "question": {
+        "fingerprint": "7a4be9249dc302665a8fadb414ca324d",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le navire1 et le ancre1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table2 près du pain2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile1 près du filet1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 76,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 77,
+      "gridRow": 3,
+      "verseId": "Demo.6.4",
+      "question": {
+        "fingerprint": "8809fff0be588ac5149c7218499e4fc9",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture1 et le manteau1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique1 près du anneau1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 77,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 78,
+      "gridRow": 1,
+      "verseId": "Demo.6.5",
+      "question": {
+        "fingerprint": "20afa091b34fdb5bedaffdeca4c10c28",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le navire2 et le ancre2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 78,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 79,
+      "gridRow": 2,
+      "verseId": "Demo.6.6",
+      "question": {
+        "fingerprint": "109edb79b1bb77152867766eb044cdb9",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture2 et le manteau2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique2 près du anneau2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 79,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 80,
+      "gridRow": 3,
+      "verseId": "Demo.1.1",
+      "question": {
+        "fingerprint": "ce0534e19c8d1670837182ab47fa90ab",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison et le chemin, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 80,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 81,
+      "gridRow": 1,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "976d55d18c6b23044f03250ff4b84dc6",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 81,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 82,
+      "gridRow": 2,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "b6308dc8877628de9befccf59928f6de",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le table2 près du pain2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil1 près du pierre1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 82,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 83,
+      "gridRow": 3,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "72803e4c061492e20fc9f13bf26cbdea",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel1 près du encens1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 83,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 84,
+      "gridRow": 1,
+      "verseId": "Demo.1.5",
+      "question": {
+        "fingerprint": "e5939ffd507cb27588e1ca5d133ddf67",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison2 et le chemin2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 84,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 85,
+      "gridRow": 2,
+      "verseId": "Demo.1.6",
+      "question": {
+        "fingerprint": "e26b720b93a7c81cb9c438ee3aef02cf",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le brebis2 et le berger2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne près du armure dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau2 près du olive2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 85,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 86,
+      "gridRow": 3,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "209112432f7d4e71679d2701a21ddfb3",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le soleil1 près du pierre1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil3 près du pierre3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 86,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 87,
+      "gridRow": 1,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "a00d471b32cfe6063dfee6b27345f98b",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple près du huile dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 87,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 88,
+      "gridRow": 2,
+      "verseId": "Demo.2.2",
+      "question": {
+        "fingerprint": "079339b427f6df7ada18e39035de322c",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin et le ble, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le tunique1 près du anneau1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table près du pain dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher2 près du source2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 88,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 89,
+      "gridRow": 3,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "b0ae139ff5eab556ee434f8234dff4a7",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le rocher près du source dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple1 près du huile1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 89,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 90,
+      "gridRow": 1,
+      "verseId": "Demo.2.4",
+      "question": {
+        "fingerprint": "3f76b9a50e573fb4eb2ba53a9d22df59",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin1 et le ble1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau près du olive dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 90,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 91,
+      "gridRow": 2,
+      "verseId": "Demo.2.5",
+      "question": {
+        "fingerprint": "36439a7c88cea21a5be114d1003c3e9b",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage2 et le fleuve2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le rocher1 près du source1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le table3 près du pain3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 91,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 92,
+      "gridRow": 3,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "fdb2a3653f206048c2e3fe30f3704e5f",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le casque1 près du sandale1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil près du pierre dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge2 près du miel2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 92,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 93,
+      "gridRow": 1,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "f27d5a2f18bb3f3485174d3b4771cb81",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee1 près du jardin1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 93,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 94,
+      "gridRow": 2,
+      "verseId": "Demo.3.1",
+      "question": {
+        "fingerprint": "6067997a7818ca00c4818fb907dc04c2",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable et le montagne, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le voile2 près du filet2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee près du jardin dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil1 près du pierre1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 94,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 95,
+      "gridRow": 3,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "0d835c5eb6c62abeeb9e6b2117d0e76d",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau2 près du olive2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 95,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 96,
+      "gridRow": 1,
+      "verseId": "Demo.3.3",
+      "question": {
+        "fingerprint": "3331bccb86e2043b47e261616e4c2f9f",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable1 et le montagne1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le vallee1 près du jardin1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge1 près du miel1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 96,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 97,
+      "gridRow": 2,
+      "verseId": "Demo.3.4",
+      "question": {
+        "fingerprint": "23d2724fa9d7d7e7bdf7d3e348ea192a",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait1 et le farine1, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le sel1 près du encens1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le soleil2 près du pierre2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le voile près du filet dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau2 près du olive2 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 97,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 98,
+      "gridRow": 3,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "fc35651cc494ebe9cc7153f5ca4035d0",
+        "pattern_id": "verse_ending",
+        "grid_row": 3,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le temple3 près du huile3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le couronne1 près du armure1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee2 près du jardin2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel près du encens dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 98,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 99,
+      "gridRow": 1,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "1fc0a6e04fb29ff1f7733cd64d4ff817",
+        "pattern_id": "verse_ending",
+        "grid_row": 1,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le temple2 près du huile2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel2 près du encens2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le sel1 près du encens1 dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 99,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    },
+    {
+      "seed": 100,
+      "gridRow": 2,
+      "verseId": "Demo.3.7",
+      "question": {
+        "fingerprint": "ed4e21109098e3e2a3f4d8e092e52eec",
+        "pattern_id": "verse_ending",
+        "grid_row": 2,
+        "prompt": "Comment ce verset se termine-t-il ?",
+        "passage": [
+          {
+            "text": "Voici le sable3 et le montagne3, ",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "avec le couronne2 près du armure2 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le troupeau1 près du olive1 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le vallee3 près du jardin3 dans le récit."
+              ]
+            },
+            {
+              "parts": [
+                "avec le orge près du miel dans le récit."
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 100,
+        "generator_version": "6",
+        "corpus_version": "discovery-fixture-1"
+      }
+    }
+  ]
+}

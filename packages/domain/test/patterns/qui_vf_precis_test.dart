@@ -238,6 +238,104 @@ void main() {
       expect(q.prompt, 'Qui est désigné par « Jean » dans ce verset ?');
     });
 
+    test('le mot est dans le nom de la réponse : un autre choix le '
+        'contient aussi (#229)', () {
+      for (var seed = 0; seed < 40; seed++) {
+        final q = generateWho(
+          verse: v14,
+          kind: WhoKind.mention,
+          correct: jeanBaptiste,
+          bookOccurrences: occurrences,
+          gridRow: 1,
+          seed: seed,
+          corpusVersion: 't',
+          start: 0,
+          end: 3,
+        )!;
+        final choix = (q.answerKey as ChoiceAnswerKey).choices.map(
+          (c) => c.label,
+        );
+        expect(choix, contains('Jean, fils de Zébédée'));
+      }
+    });
+
+    test('pluriel et précision : ce qui compte comme le même nom (#229)', () {
+      const galileens = Entity(
+        id: 'PEUPLE:galileens',
+        type: 'PEUPLE',
+        displayName: 'les Galiléens',
+      );
+      const jonas = Entity(
+        id: 'PERS:jonas-pere-de-pierre',
+        type: 'PERS',
+        displayName: 'Jonas, père de Simon Pierre',
+      );
+      expect(formInName('Galiléen', galileens), isTrue);
+      const juda = Entity(id: 'PERS:juda', type: 'PERS', displayName: 'Juda');
+      expect(isNamesake('Judas', juda), isFalse);
+      expect(isNamesake('Simon', jonas), isFalse);
+      expect(isNamesake('Simon', pierre), isTrue);
+    });
+
+    test('aucun homonyme dans le livre : ni « Qui… », ni vrai/faux (#229)', () {
+      final sansHomonyme = [
+        for (final o in occurrences)
+          if (o.entity.id != jeanApotre.id) o,
+      ];
+      for (var seed = 0; seed < 20; seed++) {
+        expect(
+          generateWho(
+            verse: v14,
+            kind: WhoKind.mention,
+            correct: jeanBaptiste,
+            bookOccurrences: sansHomonyme,
+            gridRow: 1,
+            seed: seed,
+            corpusVersion: 't',
+            start: 0,
+            end: 3,
+          ),
+          isNull,
+        );
+        expect(
+          generateTrueFalse(
+            verse: v14,
+            sensitiveOutOfContext: false,
+            subject: TrueFalseSubject.mention,
+            correct: jeanBaptiste,
+            bookOccurrences: sansHomonyme,
+            gridRow: 5,
+            seed: seed,
+            corpusVersion: 't',
+            start: 0,
+            end: 3,
+          ),
+          isNull,
+        );
+      }
+    });
+
+    test('vrai/faux : l’affirmation fausse nomme un homonyme (#229)', () {
+      final faux = <String>{};
+      for (var seed = 0; seed < 40; seed++) {
+        final q = generateTrueFalse(
+          verse: v14,
+          sensitiveOutOfContext: false,
+          subject: TrueFalseSubject.mention,
+          correct: jeanBaptiste,
+          bookOccurrences: occurrences,
+          gridRow: 5,
+          seed: seed,
+          corpusVersion: 't',
+          start: 0,
+          end: 3,
+        )!;
+        if (!(q.answerKey as TrueFalseAnswerKey).isTrue) faux.add(q.prompt);
+      }
+      expect(faux, hasLength(1));
+      expect(faux.single, contains('Jean, fils de Zébédée'));
+    });
+
     test('vrai/faux sur une mention : « « Jean » désigne X »', () {
       final q = generateTrueFalse(
         verse: v14,

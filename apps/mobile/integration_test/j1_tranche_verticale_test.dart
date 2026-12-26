@@ -9,7 +9,7 @@
 //   7. Fermer l'application au milieu de la série, la rouvrir, et reprendre
 //      sur la même question.
 //
-// Le point 6 (les 7 patrons) est vérifié par
+// Le point 6 (les 9 patrons) est vérifié par
 // test/calcul/outils_test_test.dart : tant que le corpus n'a pas les
 // événements de Marc, « ordre » ne peut pas apparaître.
 //

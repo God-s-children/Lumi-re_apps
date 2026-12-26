@@ -117,7 +117,8 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
       if (items.toSet().length != items.length) {
         problem('deux éléments identiques');
       }
-      if (items.length != q.supportVerseIds.length) {
+      // Les événements d'un autre niveau sont en contexte : pas « vus ».
+      if (items.length != q.supportVerseIds.length + q.contextVerseIds.length) {
         problem('un verset clé par élément attendu');
       }
     case TrueFalseAnswerKey():
@@ -142,12 +143,28 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
             );
         }
       }
+      // Le début du verset, complété par la bonne fin.
+      if (q.patternId == PatternId.verseEnding && fill != null) {
+        rebuilt.writeAll(fill);
+      }
       if (rebuilt.toString() != verse.text) {
         problem(
           'le passage ne redonne pas le texte exact de ${verse.id} : '
           '« $rebuilt »',
         );
       }
+    }
+  }
+  if (verses != null && q.patternId == PatternId.nextVerse) {
+    final shown = verses[q.passageVerseId];
+    final next = shown == null
+        ? null
+        : verses['${shown.bookId}.${shown.chapter}.${shown.number + 1}'];
+    if (fill == null || next == null || fill.join() != next.text) {
+      problem('la bonne réponse n\'est pas le verset suivant');
+    }
+    if (next != null && q.contextVerseIds.contains(next.id)) {
+      problem('le contexte montre le verset suivant');
     }
   }
   if (verses != null) {

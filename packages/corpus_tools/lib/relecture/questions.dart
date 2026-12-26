@@ -188,6 +188,8 @@ Future<void> _completerPalierA(
     PatternId.fillBlankChoice,
     PatternId.fillBlankTyped,
     PatternId.chapter,
+    PatternId.verseEnding,
+    PatternId.nextVerse,
   ]) {
     if (retenues.length >= questionsPalierA) return;
     await _completerPatron(
@@ -341,10 +343,43 @@ Question? _generer({
     case PatternId.trueFalse:
       if (annotation.sensitiveOutOfContext) return null;
       return _vraiFaux(verse, gridRow, seed, contextVerseIds, ctx);
+    case PatternId.verseEnding:
+      return generateVerseEnding(
+        verse: verse,
+        book: ctx.versets,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: ctx.corpusVersion,
+        contextVerseIds: contextVerseIds,
+        contextTexts: _textes(contextVerseIds, ctx),
+      );
+    case PatternId.nextVerse:
+      // Seulement les versets d'avant : ceux d'après donneraient la réponse.
+      final rang = ctx.versets.ordinalOf(verse.id) ?? 0;
+      final avant = [
+        for (final id in contextVerseIds)
+          if ((ctx.versets.ordinalOf(id) ?? 0) < rang) id,
+      ];
+      if (annotation.sensitiveOutOfContext &&
+          avant.length < sensitiveMinContext) {
+        return null;
+      }
+      return generateNextVerse(
+        verse: verse,
+        book: ctx.versets,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: ctx.corpusVersion,
+        contextVerseIds: avant,
+      );
     case PatternId.order:
       return null;
   }
 }
+
+List<String> _textes(List<String> ids, _Contexte ctx) => [
+  for (final id in ids) ?ctx.verseById[id]?.text,
+];
 
 Question? _qui(
   Verse verse,
@@ -366,6 +401,7 @@ Question? _qui(
       seed: seed,
       corpusVersion: ctx.corpusVersion,
       contextVerseIds: contextVerseIds,
+      contextTexts: _textes(contextVerseIds, ctx),
       pericopes: ctx.pericopes,
       start: speech.start,
       end: speech.end,
@@ -727,6 +763,7 @@ class _Contexte {
     required this.verseById,
     required this.ordinalOf,
     required this.bookCandidates,
+    required this.versets,
     required this.pericopes,
     required this.entities,
     required this.speakers,
@@ -744,6 +781,7 @@ class _Contexte {
   final Map<String, Verse> verseById;
   final Map<String, int> ordinalOf;
   final List<DistractorCandidate> bookCandidates;
+  final BookVerseChoices versets;
   final List<Pericope> pericopes;
   final Map<String, Entity> entities;
   final List<SpeakerAnnotation> speakers;
@@ -764,6 +802,7 @@ class _Contexte {
     final entities = {for (final e in await corpus.entities(book.id)) e.id: e};
     final speakers = await corpus.speakers(book.id);
     final mentions = await corpus.mentions(book.id);
+    final annotations = await loadAnnotations(corpus, allVerses);
     return _Contexte(
       corpus: corpus,
       book: book,
@@ -772,7 +811,12 @@ class _Contexte {
       allVerses: allVerses,
       verseById: verseById,
       ordinalOf: ordinalOf,
-      bookCandidates: await buildDistractorPool(corpus, book.id),
+      bookCandidates: await buildDistractorPool(
+        corpus,
+        book.id,
+        annotations: annotations,
+      ),
+      versets: BookVerseChoices.of(allVerses, annotations),
       pericopes: await corpus.pericopes(book.id),
       entities: entities,
       speakers: speakers,
