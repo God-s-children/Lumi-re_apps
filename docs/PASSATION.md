@@ -1,5 +1,15 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : le mot de bienvenue après une absence (ENC-01)
+
+**Fait (branche `lum-083-retour-apres-absence`, depuis `main`)** : la banque avait 5 messages pour un retour après 7 jours, mais aucun écran ne les demandait.
+- L'accueil en montre un quand rien n'a été joué depuis 7 jours. Il disparaît dès qu'on joue, ou au bout d'une heure, et ne revient pas avant une nouvelle absence. Une personne qui lit la Bible chaque jour sans jouer ne le voit donc qu'une fois.
+- Il n'annonce des versets à réviser que si l'accueil propose la révision (5 versets dus dans un livre).
+
+**Reste** : rien ne s'affiche encore, car toute la banque attend sa relecture (LUM-085).
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
 
 **Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
