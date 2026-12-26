@@ -1,5 +1,16 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : points douteux de Matthieu corrigés (LUM-039)
+
+**Fait (branche `lum-039-matthieu-relecture`, depuis `main`)**
+- « Pierre renie Jésus trois fois » sort de la suite des derniers jours : Luc raconte le reniement avant le sanhédrin, Matthieu après.
+- Quatre liens trompeurs sont retirés : « Satan » (16:23, dit à Pierre), « Élie » (11:14 et 17:12, à propos de Jean-Baptiste) et « Christ » (24:5, dit par des séducteurs). Ne pas les remettre si `preannoter` les propose de nouveau.
+- Cinq titres de passage sont précisés et 17:9 rejoint « La transfiguration ». 10:6 devient sensible, comme 10:5 et 15:24.
+
+**Reste** : la première relecture humaine de tout le livre, puis la seconde. Matthieu reste hors du corpus. À décider : Marc a le même ordre pour le reniement (il est déjà dans le jeu) et le même lien « Satan » en 8:33. Des versets presque identiques (13:42 et 13:50) gardent deux titres possibles : il faudrait une règle dans le générateur. Autre défaut du générateur, vu au tirage : quand un verset nomme deux personnes du même nom (les deux Marie de 27:61), « Vrai ou faux » peut attendre une mauvaise réponse. Marc 15:40, 15:47 et 16:1 ont le même cas et sont dans le jeu.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
 
 **Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
