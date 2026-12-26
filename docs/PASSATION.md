@@ -1,5 +1,13 @@
 # Passation entre développeurs
 
+## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
+
+**Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
+
+**Reste (le ticket reste ouvert)** : Edge, Safari, les vrais téléphones et tablettes, et une question « remettre dans l'ordre » dans chaque navigateur.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : brouillon du kit des testeurs (LUM-115)
 
 **Fait (branche `lum-115-kit-testeurs`, depuis `main`)** : `docs/beta/kit-testeurs.md` contient les instructions Android et Web, la liste de tâches, un texte pour chacun des 12 canaux et les questions du formulaire de retour. Rien n'est publié.
