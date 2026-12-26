@@ -30,6 +30,9 @@ class SeriesReport {
     required this.state,
     required this.percentBefore,
     required this.percentAfter,
+    this.newVerses = 0,
+    this.seenVerses = 0,
+    this.eligibleVerses = 0,
     this.newMilestones = const [],
     this.unlockedLevels = const [],
     this.completedLevels = const [],
@@ -63,6 +66,13 @@ class SeriesReport {
   /// et après.
   final int percentBefore;
   final int percentAfter;
+
+  /// Versets éligibles vus pour la première fois dans cette série, vus en
+  /// tout, et total du livre : dans un grand livre, une série ne change pas
+  /// toujours le pourcentage affiché.
+  final int newVerses;
+  final int seenVerses;
+  final int eligibleVerses;
 
   /// Paliers de couverture franchis par cette série et jamais encore
   /// célébrés (PROG-04), du plus petit au plus grand.
@@ -144,6 +154,10 @@ SeriesReport seriesReport({
           ),
     percentBefore: progressBefore.displayedPercentage,
     percentAfter: progressAfter.displayedPercentage,
+    newVerses:
+        progressAfter.seenEligibleCount - progressBefore.seenEligibleCount,
+    seenVerses: progressAfter.seenEligibleCount,
+    eligibleVerses: progressAfter.eligibleCount,
     newMilestones: tracker.newMilestones(progressBefore, progressAfter, events),
     unlockedLevels: [
       for (final l in progressAfter.unlockedLevels)

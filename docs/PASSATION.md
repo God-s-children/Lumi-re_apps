@@ -8,6 +8,42 @@
 
 ---
 
+## 25 décembre 2026 — Djo145 (Dev B) : brouillon du kit des testeurs (LUM-115)
+
+**Fait (branche `lum-115-kit-testeurs`, depuis `main`)** : `docs/beta/kit-testeurs.md` contient les instructions Android et Web, la liste de tâches, un texte pour chacun des 12 canaux et les questions du formulaire de retour. Rien n'est publié.
+
+**Reste (le ticket reste ouvert)** : la relecture à deux, le formulaire à créer, les quatre liens à remplir (LUM-120, LUM-121), l'AAB signé `v0.9.0` (LUM-105) et l'essai du kit de bout en bout. Relire les règles de chaque communauté le jour de l'envoi.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : le bilan compte les versets dans les grands livres (LUM-173)
+
+**Fait (branche `lum-173-bilan-grands-livres`, depuis `main`)**
+- Dans un grand livre, une série complète pouvait donner « 0 % avant cette série, 0 % maintenant » (10 livres sur 66 à la première série). Le bilan dit alors « 10 nouveaux versets vus dans cette série. Vous en avez vu 12 sur 2000. »
+- Dès que le pourcentage affiché change, la phrase habituelle revient. Rien ne change pour une révision.
+- `SeriesReport` porte trois nombres de plus : `newVerses`, `seenVerses`, `eligibleVerses`. Le calcul de la progression ne change pas.
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : notre propre serveur STUN (LUM-172)
+
+**Fait (branche `lum-172-stun`, depuis `main`)**, choix fait à deux dans #292 : pas de serveur de Google
+- Service `stun` dans `docker-compose.prod.yml` (coturn, `--stun-only`, UDP 3478). Il ne relaie rien et n'écrit pas les adresses des joueurs.
+- Le site reçoit son adresse par la variable GitHub `STUN`. Vide aujourd'hui : rien ne change.
+
+**Essayé** : en local, le serveur rend au client sa vraie adresse. **Reste** : ouvrir le port, le DNS et l'essai entre deux réseaux, quand l'instance existera (`docs/runbooks/serveur.md`).
+
+---
+
+## 25 décembre 2026 — Djo145 (Dev B) : suites des relectures d'Elie (LUM-154, LUM-167, LUM-169)
+
+**Fait (branche `lum-154-confidentialite`, depuis `main`)**
+- Texte de confidentialité : l'adresse IP est montrée dès qu'un joueur parle, même chez ceux qui ne parlent pas. L'ancien texte laissait croire le contraire.
+- Réponse non confirmée : le message dit que, si la première est arrivée, c'est elle qui compte.
+- Runbook : le cas d'une suppression notée mais échouée dans la base.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : une base biblique plus légère (LUM-171)
 
 **Fait (branche `lum-171-corpus-compact`, depuis `main`)**
