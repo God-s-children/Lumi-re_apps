@@ -89,7 +89,7 @@ rclone copy "$DISTANT/suppressions" .
 CONTENEUR=$(docker ps -q --filter label=com.docker.compose.service=postgres) /opt/lumiere/resupprimer.sh .
 ```
 
-Le script affiche `DELETE` et le nombre de comptes retirés. Un compte recréé après sa suppression reste. La liste est copiée toutes les 5 minutes : si l'instance entière est perdue, une suppression des 5 dernières minutes peut manquer.
+Le script affiche `DELETE` et le nombre de comptes retirés. Un compte recréé après sa suppression reste. Cas rare : si une suppression a été notée mais a échoué dans la base, le compte existe encore et sera retiré ici ; la personne l'avait demandé. La liste est copiée toutes les 5 minutes : si l'instance entière est perdue, une suppression des 5 dernières minutes peut manquer.
 
 ## Surveillance
 
