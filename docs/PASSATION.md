@@ -1,5 +1,24 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : un trou porte sur un nom ou un nombre (LUM-229, D26)
+
+**Fait (branche `lum-229-trous-noms-nombres`, depuis `lum-229-suite-et-verset-suivant`, #311)** : générateur version 7.
+- Un trou ne cache plus que des noms propres, des nombres et 3 799 noms communs (`data/lexiques/noms_communs.txt`, `nombres.txt`). Plus de verbe, de mot courant, ni « Éternel », « Dieu », « Seigneur ».
+- Un mot aussi verbe ou adjectif (« * » dans la liste) ne compte qu'après un déterminant.
+- Mauvais choix du même type : lieu avec lieu, personne avec personne, rang avec rang.
+- `MaskableCategory.number` est nouveau dans `lib/model/` : à relire par les deux (D24). Une application plus ancienne lit ce mot comme un nom commun.
+
+**Mesuré** sur le corpus 0.2.1 : 97 % des versets éligibles ont un mot à cacher, 85 % deux, 68 % trois. Chacun des 398 niveaux garde au moins 10 versets.
+
+**À savoir**
+- La règle s'applique à la construction du corpus : il faut une nouvelle version du corpus pour qu'elle arrive aux joueurs.
+- Sur 50 trous relus, une dizaine se devinent encore par le sens (« trois jours et trois ____ »), contre environ 34 sur 40 avant. L'objectif de #229 (5 sur 50, tous patrons confondus) reste à mesurer.
+- Dans un très petit livre (Jonas), un nom propre après « d’ » manque de bons mauvais choix.
+
+**Reste** : la relecture de la liste par une personne, et la nouvelle version du corpus.
+
+---
+
 ## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
 **Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.

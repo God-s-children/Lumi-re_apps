@@ -1,7 +1,9 @@
 /// Mots masquables par verset (LUM-024, ANN-A3).
 ///
-/// Pour chaque verset éligible, la liste des mots porteurs de sens (ni mots
-/// vides, ni négations), avec leur position exacte et un score : nom propre
+/// Pour chaque verset éligible, la liste des mots qu'on ne trouve qu'en
+/// connaissant le texte (D26, #229) : noms propres, titres divins, nombres et
+/// noms communs de `noms_communs.txt`. Jamais un verbe ni un mot courant.
+/// Chaque mot a sa position exacte et un score : nom propre
 /// +3, titre divin +2, rareté dans le livre façon IDF de +0 à +2, au moins
 /// 5 lettres +1. C'est la matière première des questions à trous.
 library;
@@ -19,7 +21,10 @@ abstract final class CategorieMot {
   /// Titre divin (`titres_divins.txt`).
   static const titreDivin = 'titre_divin';
 
-  /// Tout autre mot porteur de sens.
+  /// Nombre (`nombres.txt`).
+  static const nombre = 'nombre';
+
+  /// Nom commun (`noms_communs.txt`).
   static const autre = 'autre';
 }
 
@@ -55,6 +60,49 @@ const Set<String> _clitiques = {
   'nous',
   'vous',
 };
+
+/// Titres qu'on devine toujours (« L'____ parla à Moïse », D26).
+const Set<String> _titresDevines = {'eternel', 'dieu', 'seigneur'};
+
+/// Devant un verbe, jamais devant un nom.
+const Set<String> _pronoms = {
+  'il', 'ils', 'elle', 'elles', 'je', 'j', 'tu', 'on', 'nous', 'vous', //
+  'ne', 'n', 'se', 's', 'me', 'm', 'te', 't', 'y', 'qui',
+};
+
+/// Devant un nom, jamais devant un verbe.
+const Set<String> _determinantsSurs = {
+  'un', 'une', 'des', 'du', 'au', 'aux', 'ce', 'cet', 'cette', 'ces', //
+  'mon', 'ton', 'son', 'ma', 'ta', 'sa', 'mes', 'tes', 'ses',
+  'notre', 'nos', 'votre', 'vos', 'leurs', 'chaque', 'plusieurs', 'quelques',
+};
+
+/// Devant un nom ou un verbe (« la porte », « il la porte »).
+const Set<String> _articles = {'le', 'la', 'l', 'les', 'leur'};
+
+/// Mot collé à gauche de [position], normalisé, et sa position ; `null` si
+/// une ponctuation ou le début du verset les sépare.
+(String, int)? _motAGauche(String texte, int position) {
+  final fin = position - 1;
+  if (fin < 1 || !" '’".contains(texte[fin])) return null;
+  var debut = fin;
+  while (debut > 0 &&
+      (texte[debut - 1] == '-' || _lettre.hasMatch(texte[debut - 1]))) {
+    debut--;
+  }
+  if (debut == fin) return null;
+  return (normaliser(texte.substring(debut, fin)), debut);
+}
+
+/// Vrai si le mot à [position] suit un déterminant, et non un pronom.
+bool _apresDeterminant(String texte, int position) {
+  final gauche = _motAGauche(texte, position);
+  if (gauche == null) return false;
+  if (_determinantsSurs.contains(gauche.$1)) return true;
+  if (!_articles.contains(gauche.$1)) return false;
+  final avant = _motAGauche(texte, gauche.$2);
+  return avant == null || !_pronoms.contains(avant.$1);
+}
 
 /// Teste si le mot à [position] commence une phrase.
 bool _debutDePhrase(String texte, int position) {
@@ -152,6 +200,9 @@ class CalculMasquables {
     required this.negations,
     required this.nomsPropres,
     required this.titresDivins,
+    required this.nomsCommuns,
+    required this.nomsAmbigus,
+    required this.nombres,
     required Iterable<(String, String)> versetsDuLivre,
   }) {
     for (final (_, texte) in versetsDuLivre) {
@@ -176,6 +227,16 @@ class CalculMasquables {
 
   /// Formes exactes des titres divins (LUM-022).
   final Set<String> titresDivins;
+
+  /// Noms communs admis, en minuscules et avec leurs accents (D26).
+  final Set<String> nomsCommuns;
+
+  /// Ceux de [nomsCommuns] qui sont aussi un verbe ou un adjectif : admis
+  /// juste après un déterminant seulement.
+  final Set<String> nomsAmbigus;
+
+  /// Nombres admis, en minuscules et avec leurs accents (D26).
+  final Set<String> nombres;
 
   int _nombreVersets = 0;
   final Map<String, int> _frequenceDocuments = {};
@@ -219,9 +280,8 @@ class CalculMasquables {
       }
       final categorie = estNomPropre
           ? CategorieMot.nomPropre
-          : (titresDivins.contains(forme) && !_debutDePhrase(texte, m.start))
-          ? CategorieMot.titreDivin
-          : CategorieMot.autre;
+          : _categorie(texte, forme, m.start);
+      if (categorie == null || _titresDevines.contains(n)) continue;
       final bonus = switch (categorie) {
         CategorieMot.nomPropre => 3,
         CategorieMot.titreDivin => 2,
@@ -245,6 +305,28 @@ class CalculMasquables {
       final parScore = b.score.compareTo(a.score);
       return parScore != 0 ? parScore : a.debut.compareTo(b.debut);
     });
+  }
+
+  /// Catégorie de [forme], qui n'est pas un nom propre ; `null` si le mot se
+  /// devine sans connaître le texte (verbe, adjectif, mot courant).
+  String? _categorie(String texte, String forme, int position) {
+    if (titresDivins.contains(forme) && !_debutDePhrase(texte, position)) {
+      return CategorieMot.titreDivin;
+    }
+    final minuscules = forme.toLowerCase();
+    // En tête de phrase ou de vers, la majuscule trahirait la réponse : les
+    // autres choix n'en ont pas.
+    if (forme != minuscules &&
+        (_debutDePhrase(texte, position) ||
+            _motAGauche(texte, position) == null)) {
+      return null;
+    }
+    if (nombres.contains(minuscules)) return CategorieMot.nombre;
+    if (!nomsCommuns.contains(minuscules)) return null;
+    final estNom = nomsAmbigus.contains(minuscules)
+        ? _apresDeterminant(texte, position)
+        : !_pronoms.contains(_motAGauche(texte, position)?.$1);
+    return estNom ? CategorieMot.autre : null;
   }
 }
 

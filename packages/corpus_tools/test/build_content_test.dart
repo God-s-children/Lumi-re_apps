@@ -183,7 +183,7 @@ void main() {
       );
     });
 
-    test('maskable_json : le premier mot de Marc 4:39 est « réveillé »', () {
+    test('maskable_json : le premier mot de Marc 4:39 est « vent »', () {
       final ligne = db
           .select(
             'SELECT v.text, a.maskable_json FROM verses v '
@@ -194,7 +194,7 @@ void main() {
       expect(mots, everyElement(isA<int>()));
       expect(mots.length % 4, 0);
       final texte = ligne['text'] as String;
-      expect(texte.substring(mots[0] as int, (mots[1] as int) + 1), 'réveillé');
+      expect(texte.substring(mots[0] as int, (mots[1] as int) + 1), 'vent');
     });
 
     test('notoriété, difficulté et niveau entre leurs bornes', () {
@@ -211,7 +211,8 @@ void main() {
           'SELECT COUNT(*) FROM verse_annotations '
           "WHERE eligible = 1 AND maskable_json = '[]'",
         ),
-        0,
+        // Un verset sans nom à cacher sert aux autres questions (D26).
+        lessThan(1200),
       );
     });
 

@@ -25,21 +25,8 @@ void main() {
 
   test('Marc 4:39 : les mots attendus, dans le bon ordre de score', () {
     final mots = marc.pour(texte('Mark.4.39'));
-    expect(mots.map((m) => m.forme), [
-      'réveillé',
-      'calme',
-      'Tais-toi',
-      'cessa',
-      'menaça',
-      'Silence',
-      'grand',
-      'vent',
-      'vent',
-      'mer',
-      'dit',
-    ]);
-    expect(mots.first.score, 3.0, reason: 'rare (+2) et long (+1)');
-    expect(mots.last.score, lessThan(1));
+    expect(mots.map((m) => m.forme), ['vent', 'vent', 'mer']);
+    expect(mots.last.score, lessThan(mots.first.score));
   });
 
   test('deux mots identiques sont distingués par leur position', () {
@@ -60,14 +47,52 @@ void main() {
 
   test('catégories et bonus : nom propre +3, titre divin +2', () {
     final mots = {
-      for (final m in marc.pour('Pierre dit au Seigneur une parole.'))
+      for (final m in marc.pour('Pierre dit au Messie: voici trois barques.'))
         m.forme: m,
     };
     expect(mots['Pierre']!.categorie, CategorieMot.nomPropre);
-    expect(mots['Seigneur']!.categorie, CategorieMot.titreDivin);
-    expect(mots['parole']!.categorie, CategorieMot.autre);
+    expect(mots['Messie']!.categorie, CategorieMot.titreDivin);
+    expect(mots['barques']!.categorie, CategorieMot.autre);
+    expect(mots['trois']!.categorie, CategorieMot.nombre);
     expect(mots['Pierre']!.score, greaterThanOrEqualTo(3));
-    expect(mots['Seigneur']!.score, greaterThanOrEqualTo(2));
+    expect(mots['Messie']!.score, greaterThanOrEqualTo(2));
+  });
+
+  // D26 : on ne cache que ce qui demande de connaître le texte.
+  List<String> formes(String t) => [for (final m in marc.pour(t)) m.forme];
+
+  test('ni verbe, ni mot courant, ni titre qui se devine', () {
+    expect(formes('L’Éternel parla, et Dieu le Seigneur répondit.'), isEmpty);
+    expect(formes('Il marcha longtemps et vit deux hommes.'), isEmpty);
+  });
+
+  test('un mot ambigu ne compte qu’après un déterminant', () {
+    expect(formes('Il ouvrit la porte.'), ['porte']);
+    expect(formes('Il la porte, et on les porte.'), isEmpty);
+    expect(formes('Porte cela.'), isEmpty);
+  });
+
+  test('pas de nom commun en tête de phrase : la majuscule le trahirait', () {
+    expect(formes('Pêcheurs et barques.'), ['barques']);
+  });
+
+  test('noms communs : aucun mot présent dans plus de 500 versets', () {
+    final versets = <String, int>{};
+    final mot = RegExp(r'\p{L}+(?:-\p{L}+)*', unicode: true);
+    for (final (_, t) in parLivre.values.expand((v) => v)) {
+      final vus = {
+        for (final m in mot.allMatches(t)) m.group(0)!.toLowerCase(),
+      };
+      for (final f in vus) {
+        versets[f] = (versets[f] ?? 0) + 1;
+      }
+    }
+    for (final n in lexiques.nomsCommuns.followedBy(lexiques.nombres)) {
+      expect(versets[n], isNotNull, reason: '$n : absent de la Bible');
+    }
+    for (final n in lexiques.nomsCommuns) {
+      expect(versets[n], lessThanOrEqualTo(500), reason: n);
+    }
   });
 
   test('positions : forme, normalisée et JSON', () {
@@ -78,9 +103,10 @@ void main() {
     expect((json.single! as Map<String, Object?>)['forme'], m.forme);
   });
 
-  test('toute la Segond : chaque verset éligible a au moins un mot masquable, '
+  test('toute la Segond : presque chaque verset éligible a un mot masquable, '
       'et masquer puis remplir redonne le texte exact', () {
     var eligibles = 0;
+    var sansMot = 0;
     parLivre.forEach((livre, versets) {
       final c = calcul(livre);
       final statuts = statutsEligibilite(data, versets, lexiques);
@@ -88,7 +114,7 @@ void main() {
         if (!statuts[id]!.eligible) continue;
         eligibles++;
         final mots = c.pour(t);
-        expect(mots, isNotEmpty, reason: id);
+        if (mots.isEmpty) sansMot++;
         for (final m in mots) {
           expect(t.substring(m.debut, m.fin + 1), m.forme, reason: id);
           expect(remplir(masquer(t, m), m, m.forme), t, reason: id);
@@ -96,5 +122,7 @@ void main() {
       }
     });
     expect(eligibles, greaterThan(28000));
+    // Ces versets servent aux autres questions (D26).
+    expect(sansMot / eligibles, lessThan(0.04));
   });
 }

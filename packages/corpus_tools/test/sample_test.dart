@@ -125,10 +125,9 @@ void main() {
       expect(echantillonEnCsv(a).trimRight().split('\n'), hasLength(51));
     });
 
-    test('éligible : des mots masquables ; non éligible : un motif', () {
+    test('éligible : aucun motif ; non éligible : un motif, aucun mot', () {
       for (final l in lignesRelecture(marc, statuts, calcul)) {
         if (l.eligible) {
-          expect(l.masquables, isNotEmpty, reason: l.id);
           expect(l.motif, isNull, reason: l.id);
         } else {
           expect(l.masquables, isEmpty, reason: l.id);

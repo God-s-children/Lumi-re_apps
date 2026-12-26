@@ -44,6 +44,13 @@ La première partie de LUM-229 (#275) retire les réponses visibles à l'écran,
 
 La règle d'au moins deux questions à trou par série reste. Ces pourcentages sont une proposition, à ajuster après essai.
 
+## Précisions à l'écriture du code (première partie)
+- Les noms communs sont dans `data/lexiques/noms_communs.txt`, les nombres dans `data/lexiques/nombres.txt`. Le comptage a proposé les mots ; la liste a été triée à la main, puis reste à relire.
+- Un mot qui est aussi un verbe ou un adjectif (« porte », « juste ») est marqué « * » : il ne compte que juste après un déterminant.
+- « Un », « deux » et « premier » ne sont pas admis : trop courants. Des noms trop faciles ou figés (« an », « gens », « place », « coudée »…) ont aussi été retirés.
+- La règle s'applique à la construction du corpus. Il faut donc une nouvelle version du corpus pour qu'elle arrive dans l'application.
+- Environ 3 % des versets éligibles n'ont aucun mot à cacher : ils servent aux autres questions.
+
 ## Mesures
 Sur les 28 748 versets éligibles du corpus 0.2.1 :
 
