@@ -5,7 +5,7 @@ L'instance Oracle Cloud n'est pas créée. La région, la carte bancaire et l'al
 ## Accès
 
 - SSH par clé uniquement, utilisateur `lumiere`, jamais `root`, jamais par mot de passe.
-- Le port 22 n'est ouvert que depuis les adresses des deux développeurs. 80 et 443 sont ouverts pour tous, y compris dans `iptables` de l'image Ubuntu.
+- Le port 22 n'est ouvert que depuis les adresses des deux développeurs. 80 et 443 (TCP) et 3478 (UDP, pour la voix) sont ouverts pour tous, y compris dans `iptables` de l'image Ubuntu.
 - Fuseau UTC. `unattended-upgrades` et `fail2ban` sont installés.
 - Docker et l'extension compose. Les fichiers sont dans `/opt/lumiere/`, le fichier `.env` est en droits `600`.
 
@@ -17,6 +17,14 @@ L'instance Oracle Cloud n'est pas créée. La région, la carte bancaire et l'al
 4. Copier `docker-compose.prod.yml` et `Caddyfile`. Renseigner `.env` (`API_DOMAIN`, `POSTGRES_USER`, `DATABASE_URL`, `GOOGLE_WEB_CLIENT_ID`, `JWT_SECRET`, `SECRET_COMPTES`, `ALLOWED_ORIGIN`, `SENTRY_DSN`, `POSTGRES_PASSWORD`). **Ranger `SECRET_COMPTES` dans le coffre des deux développeurs** : sans lui, les comptes recréés après une panne changent d'identifiant. Créer le dossier où l'API note les comptes supprimés : `sudo install -d -o 65534 -g lumiere -m 2770 /opt/lumiere/suppressions`. `API_TAG` y est écrit par le déploiement ; pour un premier démarrage à la main, l'ajouter. `.env` doit finir par un retour à la ligne.
 5. `docker compose -f docker-compose.prod.yml up -d`, puis `curl -f https://api.<domaine>/v1/sante`.
 6. PostgreSQL ne publie aucun port. `nmap -p 5432` doit le montrer fermé.
+
+## La voix hors d'un même Wi-Fi (LUM-172)
+
+Le service `stun` dit à un téléphone son adresse publique. La voix ne passe pas par lui. Il ne relaie rien : entre deux réseaux très fermés (certaines entreprises, certains réseaux mobiles), la voix ne passera pas, et l'écran le dira. L'écrit reste.
+
+1. L'enregistrement DNS de `api.<domaine>` doit être en « DNS seulement » chez Cloudflare : son proxy ne laisse pas passer l'UDP.
+2. Depuis un poste, vérifier : `docker run --rm --entrypoint turnutils_stunclient coturn/coturn:4.7.0 <IP du serveur>`. La réponse `UDP reflexive addr` doit donner l'adresse publique du poste.
+3. Site : variable GitHub `STUN` = `stun:api.<domaine>:3478` (Settings, Secrets and variables, Actions, Variables). Android : `--dart-define=STUN=stun:api.<domaine>:3478` à la construction.
 
 ## Retour arrière
 
@@ -81,7 +89,7 @@ rclone copy "$DISTANT/suppressions" .
 CONTENEUR=$(docker ps -q --filter label=com.docker.compose.service=postgres) /opt/lumiere/resupprimer.sh .
 ```
 
-Le script affiche `DELETE` et le nombre de comptes retirés. Un compte recréé après sa suppression reste. La liste est copiée toutes les 5 minutes : si l'instance entière est perdue, une suppression des 5 dernières minutes peut manquer.
+Le script affiche `DELETE` et le nombre de comptes retirés. Un compte recréé après sa suppression reste. Cas rare : si une suppression a été notée mais a échoué dans la base, le compte existe encore et sera retiré ici ; la personne l'avait demandé. La liste est copiée toutes les 5 minutes : si l'instance entière est perdue, une suppression des 5 dernières minutes peut manquer.
 
 ## Surveillance
 
