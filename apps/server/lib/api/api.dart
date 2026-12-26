@@ -409,6 +409,7 @@ class ApiLumiere {
     final session = _session(requete);
     if (session is Response) return session;
     final export = await magasin.exporter((session as JetonAcces).userId);
+    if (export == null) return _erreur(401, 'auth', 'Compte introuvable.');
     return _json(200, export);
   }
 
