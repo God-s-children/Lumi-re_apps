@@ -14,18 +14,22 @@ import '../model/question.dart';
 /// - `fingerprint` : l'empreinte est calculée avec la clé, il suffit
 ///   d'essayer chaque choix.
 /// Pour « Quel chapitre ? », le verset du passage et ceux du contexte
-/// manquent aussi, pour la même raison. Le serveur désigne la question par
-/// son rang dans la partie et envoie les références après la correction.
+/// manquent aussi, pour la même raison. Pour l'ordre, le contexte (versets
+/// clés d'un autre niveau) donnerait la chronologie. Le serveur désigne la
+/// question par son rang dans la partie et envoie les références après la
+/// correction.
 Map<String, Object?> questionPublique(Question question) {
   final cle = question.answerKey;
   final versetsSansReponse = question.patternId != PatternId.chapter;
+  final contexteSansReponse =
+      versetsSansReponse && question.patternId != PatternId.order;
   return {
     'patternId': question.patternId.name,
     'gridRow': question.gridRow,
     'prompt': question.prompt,
     'passage': [for (final segment in question.passage) segment.toJson()],
     if (versetsSansReponse) 'passageVerseId': question.passageVerseId,
-    if (versetsSansReponse) 'contextVerseIds': question.contextVerseIds,
+    if (contexteSansReponse) 'contextVerseIds': question.contextVerseIds,
     'generatorVersion': question.generatorVersion,
     'corpusVersion': question.corpusVersion,
     'mode': question.answerMode.name,

@@ -100,44 +100,46 @@ void main() {
   });
 
   group('redistribution GEN-08', () {
-    test(
-      'ligne 1 sans palier B : TROU_CHOIX ≈ 71 %, CHAPITRE ≈ 29 %',
-      () async {
-        final corpus = discoveryCorpus(
-          gridRow: 1,
-          hasTierB: false,
-          verseCount: 40,
-          chapterCount: 6,
+    test('ligne 1 sans palier B : trou et suite du verset ≈ 37,5 %, chapitre '
+        '≈ 25 % (D26)', () async {
+      final corpus = discoveryCorpus(
+        gridRow: 1,
+        hasTierB: false,
+        verseCount: 40,
+        chapterCount: 6,
+      );
+      final gen = DiscoverySeriesGenerator(corpus);
+      var fill = 0;
+      var chapter = 0;
+      var ending = 0;
+      var other = 0;
+      const n = 1000;
+      for (var i = 0; i < n; i++) {
+        final series = await gen.buildSeries(
+          discoveryRequest(bookId: 'Solo', index: i),
         );
-        final gen = DiscoverySeriesGenerator(corpus);
-        var fill = 0;
-        var chapter = 0;
-        var other = 0;
-        const n = 1000;
-        for (var i = 0; i < n; i++) {
-          final series = await gen.buildSeries(
-            discoveryRequest(bookId: 'Solo', index: i),
-          );
-          expect(series, isNotNull, reason: 'série $i');
-          for (final q in series!.questions) {
-            switch (q.patternId) {
-              case PatternId.fillBlankChoice:
-                fill++;
-              case PatternId.chapter:
-                chapter++;
-              default:
-                other++;
-            }
+        expect(series, isNotNull, reason: 'série $i');
+        for (final q in series!.questions) {
+          switch (q.patternId) {
+            case PatternId.fillBlankChoice:
+              fill++;
+            case PatternId.chapter:
+              chapter++;
+            case PatternId.verseEnding:
+              ending++;
+            default:
+              other++;
           }
         }
-        final total = fill + chapter + other;
-        expect(other, 0);
-        final fillPct = 100.0 * fill / total;
-        final chapterPct = 100.0 * chapter / total;
-        expect(fillPct, closeTo(71, 3));
-        expect(chapterPct, closeTo(29, 3));
-      },
-    );
+      }
+      final total = fill + chapter + ending + other;
+      expect(other, 0);
+      final fillPct = 100.0 * fill / total;
+      final chapterPct = 100.0 * chapter / total;
+      expect(fillPct, closeTo(37.5, 3));
+      expect(100.0 * ending / total, closeTo(37.5, 3));
+      expect(chapterPct, closeTo(25, 3));
+    });
   });
 
   group('au moins 2 questions à compléter', () {

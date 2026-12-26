@@ -12,3 +12,4 @@ export 'patterns/patterns.dart';
 export 'perf.dart';
 export 'prng.dart';
 export 'seed.dart';
+export 'verse_choices.dart';

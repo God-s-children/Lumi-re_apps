@@ -33,7 +33,7 @@ DateTime Function() horloge(Ref ref) {
 }
 
 /// Ligne de grille imposée aux séries de découverte (1 à 10), ou `null`
-/// pour celle du corpus (LUM-094) : pour faire apparaître les 7 patrons
+/// pour celle du corpus (LUM-094) : pour faire apparaître les 9 patrons
 /// sans jouer tous les niveaux.
 @Riverpod(keepAlive: true)
 class LigneDeGrilleForcee extends _$LigneDeGrilleForcee {

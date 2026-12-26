@@ -1459,10 +1459,11 @@ mixin _$Question {
  String get fingerprint; PatternId get patternId;/// Ligne de la grille des niveaux, de 1 à 10 (section 9).
  int get gridRow;/// L'énoncé, par exemple « Complétez le verset. ».
  String get prompt;/// Le verset affiché, découpé en texte exact et en trous. Vide pour le
-/// patron `order`.
+/// patron `order` ; seulement le début du verset pour `verseEnding`.
  List<PassageSegment> get passage;/// Le verset dont vient [passage] ; `null` pour le patron `order`.
  String? get passageVerseId;/// Versets voisins affichés pour le contexte (GEN-07). Ils ne deviennent
-/// pas « vus ».
+/// pas « vus ». Pour `order`, les versets clés d'un autre niveau : ils
+/// donneraient l'ordre, l'écran ne les montre pas.
  List<String> get contextVerseIds;/// Versets sur lesquels porte la question : ils deviennent « vus » à la
 /// réponse (PROG-02), et ils sont affichés en entier, avec leur
 /// référence, après la réponse.
@@ -1697,10 +1698,10 @@ class _Question extends Question {
 /// L'énoncé, par exemple « Complétez le verset. ».
 @override final  String prompt;
 /// Le verset affiché, découpé en texte exact et en trous. Vide pour le
-/// patron `order`.
+/// patron `order` ; seulement le début du verset pour `verseEnding`.
  final  List<PassageSegment> _passage;
 /// Le verset affiché, découpé en texte exact et en trous. Vide pour le
-/// patron `order`.
+/// patron `order` ; seulement le début du verset pour `verseEnding`.
 @override@JsonKey() List<PassageSegment> get passage {
   if (_passage is EqualUnmodifiableListView) return _passage;
   // ignore: implicit_dynamic_type
@@ -1710,10 +1711,12 @@ class _Question extends Question {
 /// Le verset dont vient [passage] ; `null` pour le patron `order`.
 @override final  String? passageVerseId;
 /// Versets voisins affichés pour le contexte (GEN-07). Ils ne deviennent
-/// pas « vus ».
+/// pas « vus ». Pour `order`, les versets clés d'un autre niveau : ils
+/// donneraient l'ordre, l'écran ne les montre pas.
  final  List<String> _contextVerseIds;
 /// Versets voisins affichés pour le contexte (GEN-07). Ils ne deviennent
-/// pas « vus ».
+/// pas « vus ». Pour `order`, les versets clés d'un autre niveau : ils
+/// donneraient l'ordre, l'écran ne les montre pas.
 @override@JsonKey() List<String> get contextVerseIds {
   if (_contextVerseIds is EqualUnmodifiableListView) return _contextVerseIds;
   // ignore: implicit_dynamic_type

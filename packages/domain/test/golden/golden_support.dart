@@ -118,6 +118,8 @@ Future<GoldenFile> buildGolden(PatternId pattern) async {
         ),
   ];
 
+  final choices = BookVerseChoices.of(verses, annotations);
+
   final entries = <GoldenEntry>[];
   var seed = 1;
   var guard = 0;
@@ -137,6 +139,7 @@ Future<GoldenFile> buildGolden(PatternId pattern) async {
       seed: seed - 1,
       corpusVersion: version,
       pool: pool,
+      choices: choices,
       pericopes: pericopes,
       speakers: speakers,
       mentions: mentions,
@@ -170,6 +173,7 @@ Question? regenerateEntry(
   required Book book,
   required String corpusVersion,
   required List<DistractorCandidate> pool,
+  required BookVerseChoices choices,
   required List<Pericope> pericopes,
   required List<SpeakerAnnotation> speakers,
   required List<Mention> mentions,
@@ -191,6 +195,7 @@ Question? regenerateEntry(
     seed: entry.seed,
     corpusVersion: corpusVersion,
     pool: pool,
+    choices: choices,
     pericopes: pericopes,
     speakers: speakers,
     mentions: mentions,
@@ -208,6 +213,8 @@ int _gridRowFor(PatternId pattern, int seed) => switch (pattern) {
   PatternId.order => 4,
   PatternId.who => 2,
   PatternId.trueFalse => 5,
+  PatternId.verseEnding => 1 + (seed % 3),
+  PatternId.nextVerse => 5,
 };
 
 Question? _generate({
@@ -219,6 +226,7 @@ Question? _generate({
   required int seed,
   required String corpusVersion,
   required List<DistractorCandidate> pool,
+  required BookVerseChoices choices,
   required List<Pericope> pericopes,
   required List<SpeakerAnnotation> speakers,
   required List<Mention> mentions,
@@ -242,6 +250,22 @@ Question? _generate({
       return generateFillBlankTyped(
         verse: verse,
         annotation: annotation,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+      );
+    case PatternId.verseEnding:
+      return generateVerseEnding(
+        verse: verse,
+        book: choices,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+      );
+    case PatternId.nextVerse:
+      return generateNextVerse(
+        verse: verse,
+        book: choices,
         gridRow: gridRow,
         seed: seed,
         corpusVersion: corpusVersion,

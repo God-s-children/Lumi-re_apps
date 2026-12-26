@@ -11,8 +11,10 @@ import '../prng.dart';
 /// palier B ou pas assez d'événements pour la proximité de la ligne.
 ///
 /// [seenKeyVerseIds] : versets clés déjà vus (exclus).
-/// [allowedKeyVerseIds] : si non null, seuls ces versets clés sont éligibles
-/// (budget du niveau).
+/// [allowedKeyVerseIds] : si non null, les versets clés du niveau encore
+/// libres. La question en a au moins un ; elle se complète avec d'autres
+/// événements de la même séquence (#229). Ceux-là vont dans
+/// `contextVerseIds` : ils ne deviennent pas « vus ».
 Question? generateOrder({
   required List<StoryEvent> bookEvents,
   required bool hasTierB,
@@ -31,30 +33,41 @@ Question? generateOrder({
   final bySequence = <String, List<StoryEvent>>{};
   for (final e in bookEvents) {
     if (seenKeyVerseIds.contains(e.keyVerseId)) continue;
-    if (allowedKeyVerseIds != null &&
-        !allowedKeyVerseIds.contains(e.keyVerseId)) {
-      continue;
-    }
     (bySequence[e.sequence] ??= []).add(e);
   }
+
+  bool allowed(StoryEvent e) =>
+      allowedKeyVerseIds == null || allowedKeyVerseIds.contains(e.keyVerseId);
 
   final usableSequences = <List<StoryEvent>>[];
   for (final list in bySequence.values) {
     list.sort((a, b) => a.rank.compareTo(b.rank));
     // Un libellé = une réponse unique (D24) : on garde le premier rang
-    // pour chaque libellé exact, sinon la question serait ambiguë.
+    // pour chaque libellé exact, sinon la question serait ambiguë. Un
+    // verset clé ne sert qu'une fois aussi.
     final unique = <StoryEvent>[];
     final seenLabels = <String>{};
+    final seenVerses = <String>{};
     for (final e in list) {
-      if (seenLabels.add(e.label)) unique.add(e);
+      if (seenLabels.contains(e.label)) continue;
+      if (!seenVerses.add(e.keyVerseId)) continue;
+      seenLabels.add(e.label);
+      unique.add(e);
     }
-    if (unique.length >= need) usableSequences.add(unique);
+    if (unique.length >= need && unique.any(allowed)) {
+      usableSequences.add(unique);
+    }
   }
   if (usableSequences.isEmpty) return null;
 
   final sequence = usableSequences[rng.nextInt(usableSequences.length)];
+  final anchors = [
+    for (var i = 0; i < sequence.length; i++)
+      if (allowed(sequence[i])) i,
+  ];
   final picked = _pickEvents(
     sequence: sequence,
+    anchor: anchors[rng.nextInt(anchors.length)],
     need: need,
     proximity: settings.proximity,
     rng: rng,
@@ -67,7 +80,14 @@ Question? generateOrder({
   final items = [for (final i in displayPerm) picked[i].label];
   // Filet : ne jamais produire deux éléments identiques.
   if (items.toSet().length != items.length) return null;
-  final supportVerseIds = [for (final i in displayPerm) picked[i].keyVerseId];
+  final supportVerseIds = [
+    for (final i in displayPerm)
+      if (allowed(picked[i])) picked[i].keyVerseId,
+  ];
+  final contextVerseIds = [
+    for (final i in displayPerm)
+      if (!allowed(picked[i])) picked[i].keyVerseId,
+  ];
   final correctOrder = [for (var k = 0; k < n; k++) displayPerm.indexOf(k)];
 
   const prompt = 'Remettez ces moments du récit dans l’ordre.';
@@ -90,6 +110,7 @@ Question? generateOrder({
     gridRow: gridRow,
     prompt: prompt,
     passage: const [],
+    contextVerseIds: contextVerseIds,
     supportVerseIds: supportVerseIds,
     answerKey: answerKey,
     seed: seed,
@@ -110,6 +131,9 @@ int _eventCountFor(DistractorProximity proximity) => switch (proximity) {
 
 List<StoryEvent> _pickEvents({
   required List<StoryEvent> sequence,
+
+  /// L'événement du niveau, toujours dans la question.
+  required int anchor,
   required int need,
   required DistractorProximity proximity,
   required Prng rng,
@@ -120,18 +144,18 @@ List<StoryEvent> _pickEvents({
   switch (proximity) {
     case DistractorProximity.distant:
     case DistractorProximity.medium:
-      // Espacés : indices régulièrement répartis.
-      if (need == 1) return [sequence[rng.nextInt(m)]];
-      return [
-        for (var i = 0; i < need; i++)
-          sequence[((i * (m - 1)) / (need - 1)).round()],
-      ];
+      // Espacés : répartis sur toute la séquence, à partir de l'ancre.
+      final indices = [
+        for (var i = 0; i < need; i++) (anchor + (i * m) ~/ need) % m,
+      ]..sort();
+      return [for (final i in indices) sequence[i]];
     case DistractorProximity.close:
     case DistractorProximity.neighbor:
     case DistractorProximity.veryClose:
-      // Fenêtre consécutive (ou la plus resserrée possible).
-      final maxStart = m - need;
-      final start = maxStart == 0 ? 0 : rng.nextInt(maxStart + 1);
+      // Fenêtre consécutive, autour de l'ancre.
+      final first = anchor - need + 1 < 0 ? 0 : anchor - need + 1;
+      final last = anchor < m - need ? anchor : m - need;
+      final start = first + rng.nextInt(last - first + 1);
       return sequence.sublist(start, start + need);
   }
 }

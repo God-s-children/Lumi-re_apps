@@ -195,7 +195,7 @@ Dans ce projet, un « modèle » désigne **un algorithme que nous écrivons nou
 
 | # | Modèle | Ce qu'il fait | Type d'algorithme | Pourquoi ce type | Tickets |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Générateur de questions** | Fabrique chaque question à partir d'un verset et de ses annotations | **Règles et gabarits** (7 patrons) et **tirage pseudo-aléatoire à graine** (32 bits), réglés par une grille de 10 niveaux | Rien n'est inventé : la question reprend le texte exact. À graine égale, la question est identique, ce qui rend les tests possibles et le comportement reproductible sur Android et sur le Web. Le calcul tient en quelques millisecondes, hors ligne. | LUM-042 à LUM-053 |
+| 1 | **Générateur de questions** | Fabrique chaque question à partir d'un verset et de ses annotations | **Règles et gabarits** (9 patrons) et **tirage pseudo-aléatoire à graine** (32 bits), réglés par une grille de 10 niveaux | Rien n'est inventé : la question reprend le texte exact. À graine égale, la question est identique, ce qui rend les tests possibles et le comportement reproductible sur Android et sur le Web. Le calcul tient en quelques millisecondes, hors ligne. | LUM-042 à LUM-053 |
 | 2 | **Validateur de réponses** | Corrige une réponse tapée : accepte une faute de frappe, refuse une vraie erreur, dit ce qui manque | **Comparaison lexicale floue** : normalisation, distance de Damerau-Levenshtein mot par mot, seuils selon le niveau, règles anti-confusion (noms voisins, négations) | Chaque décision s'explique (« 1 faute tolérée sur un mot de 7 lettres »). Un nom de personnage confondu ou une négation inversée ne peuvent jamais passer. | LUM-060 à LUM-064 |
 | 3 | **Moteur de progression** | Calcule ce qui a été étudié, les niveaux ouverts, les révisions dues | **Journal d'événements** (on ne modifie jamais le passé, on ajoute) et **projections** recalculables, plus la **répétition espacée de Leitner** (5 boîtes : 1, 3, 7, 14 et 30 jours) | Aucune perte possible, synchronisation sans conflit (on fait l'union des journaux, J5). Leitner est simple, éprouvé et compréhensible pour l'utilisateur. | LUM-070 à LUM-074 |
 | 4 | **Moteur d'encouragement (« conversationnel »)** | Choisit et compose le message adressé à l'utilisateur après une question, une série, un palier… | **Sélection selon le contexte** dans une banque de messages relus, avec des **grammaires de fragments** dont toutes les combinaisons sont relues avant publication | Il donne l'impression d'une conversation variée et adaptée au moment, **sans aucune phrase inventée**. Le fonctionnement détaillé est en section 4.6. | LUM-080 à LUM-085 |
@@ -589,22 +589,24 @@ Toutes les valeurs ci-dessous sont des **paramètres** stockés dans `packages/d
 
 | Ligne | Patrons (poids %) | Contexte affiché | Choix | Trous | Distracteurs | Validateur | Questions par série |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | TROU_CHOIX 50 · QUI 30 · CHAPITRE 20 | ±2 versets | 3 | 1 | Éloignés | — | 10 |
-| 2 | TROU_CHOIX 60 · QUI 20 · CHAPITRE 20 | ±2 | 4 | 1 | Éloignés | — | 11 |
-| 3 | TROU_CHOIX 30 · CHAPITRE 30 · EPISODE 40 | ±1 | 4 | 1 | Moyens | — | 12 |
-| 4 | ORDRE 40 · TROU_LIBRE 30 · CHAPITRE 30 | ±1 | 4 | 1 | Moyens | Souple | 13 |
-| 5 | VF 40 · TROU_LIBRE 30 · QUI 30 | ±1 | 4 | 1–2 | Moyens | Souple | 14 |
-| 6 | TROU_LIBRE 40 · QUI 30 · VF 30 | 0 | 4 | 2 | Proches | Normal | 16 |
-| 7 | CHAPITRE 30 · EPISODE 30 · VF 40 | 0 | 5 | 2 | Voisins | Normal | 17 |
-| 8 | TROU_LIBRE 50 · ORDRE 25 · QUI 25 | 0 | 5 | 2–3 | Voisins | Normal | 18 |
-| 9 | TROU_LIBRE 40 · VF 30 · CHAPITRE 30 | 0 | 5 | 3 | Très proches | Strict | 19 |
-| 10 | Les 7 patrons à poids égaux | 0 | 5 | 3 | Très proches | Strict | 20 |
+| 1 | TROU_CHOIX 30 · SUITE 30 · CHAPITRE 20 · QUI 20 | ±2 versets | 3 | 1 | Éloignés | — | 10 |
+| 2 | TROU_CHOIX 35 · SUITE 30 · CHAPITRE 20 · QUI 15 | ±2 | 4 | 1 | Éloignés | — | 11 |
+| 3 | TROU_CHOIX 20 · SUITE 25 · CHAPITRE 25 · EPISODE 30 | ±1 | 4 | 1 | Moyens | — | 12 |
+| 4 | TROU_LIBRE 20 · SUITE 15 · SUIVANT 20 · CHAPITRE 20 · ORDRE 25 | ±1 | 4 | 1 | Moyens | Souple | 13 |
+| 5 | TROU_LIBRE 20 · SUIVANT 25 · VF 30 · QUI 25 | ±1 | 4 | 1–2 | Moyens | Souple | 14 |
+| 6 | TROU_LIBRE 25 · SUIVANT 25 · VF 25 · QUI 25 | 0 | 4 | 2 | Proches | Normal | 16 |
+| 7 | SUIVANT 30 · CHAPITRE 20 · VF 30 · EPISODE 20 | 0 | 5 | 2 | Voisins | Normal | 17 |
+| 8 | TROU_LIBRE 35 · SUIVANT 25 · ORDRE 20 · QUI 20 | 0 | 5 | 2–3 | Voisins | Normal | 18 |
+| 9 | TROU_LIBRE 30 · SUIVANT 25 · CHAPITRE 20 · VF 25 | 0 | 5 | 3 | Très proches | Strict | 19 |
+| 10 | Les 9 patrons à poids égaux | 0 | 5 | 3 | Très proches | Strict | 20 |
 
 **Versets à compléter garantis** : chaque série de découverte contient **au moins 2 questions où l'on complète un verset** (`TROU_CHOIX` aux lignes 1 à 3, `TROU_LIBRE` aux lignes 4 à 10), même aux lignes où la grille ne les tire pas, comme la ligne 7. Après le tirage pondéré, si la série en contient moins de 2, on remplace les dernières questions d'un autre patron par des versets à compléter. Ce patron fonctionne sur tous les livres (palier A).
 
-**Redistribution** : quand un patron n'est pas disponible (livre sans palier B, ou plus assez de versets candidats), son poids est réparti proportionnellement entre les patrons restants de la ligne. Par exemple, la ligne 1 sans palier B devient TROU_CHOIX 71 % et CHAPITRE 29 %.
+**Redistribution** : quand un patron n'est pas disponible (livre sans palier B, ou plus assez de versets candidats), son poids est réparti proportionnellement entre les patrons restants de la ligne. Par exemple, la ligne 1 sans palier B devient TROU_CHOIX 37,5 %, SUITE 37,5 % et CHAPITRE 25 %.
 
 **Livres courts** : si le pool ne permet pas la longueur prévue, la série est raccourcie jusqu'à 10 questions au minimum (5 pour un livre à un seul niveau). En dessous, le niveau est épuisé.
+
+**Patrons SUITE et SUIVANT (D26)** : SUITE montre le début d'un verset, coupé à une ponctuation, et fait choisir sa vraie fin ; SUIVANT montre un verset et fait choisir celui qui vient juste après. Tous les choix sont des textes exacts du même livre. Les deux marchent sur tous les livres (palier A).
 
 ### 4.3 Ce que veut dire « éloigné », « proche », etc., pour chaque patron
 
@@ -614,8 +616,11 @@ Toutes les valeurs ci-dessous sont des **paramètres** stockés dans `packages/d
 | CHAPITRE | Écart ≥ 5 chapitres | Écart de 2 à 4 | Écart de 1 à 3 | Écart de 1 à 2 | Chapitres adjacents |
 | EPISODE | Péricopes d'autres chapitres | Chapitre ±2 | Même chapitre | Péricopes à ±2 | Péricopes adjacentes |
 | QUI | Toute entité du même type dans le livre | Entités du chapitre ±3 | Entités du même chapitre | Entités de la même péricope | Entités présentes dans les versets de contexte |
+| SUITE et SUIVANT | N'importe où dans le livre | Chapitre ±3 | Même chapitre | Versets à ±10 | Versets à ±6 |
 | ORDRE | 3 événements espacés dans la séquence | 3 ou 4 événements | 4 événements | 4 événements rapprochés | 5 événements consécutifs |
 | VF (entité de l'affirmation) | Entité d'un autre chapitre | Chapitre ±3 | Même chapitre | Même péricope | Même péricope et même rôle (locuteur, lieu d'action) |
+
+ORDRE se complète avec des événements de la même séquence, de n'importe quel niveau ; ceux d'un autre niveau ne deviennent pas « vus ».
 
 Si le livre est trop petit pour respecter la proximité demandée, on prend la catégorie la plus proche possible, et le cas est consigné dans les tests.
 

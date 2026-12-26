@@ -15,6 +15,7 @@ void main() {
   late Book book;
   late String corpusVersion;
   late List<DistractorCandidate> pool;
+  late BookVerseChoices choices;
   late List<Pericope> pericopes;
   late List<SpeakerAnnotation> speakers;
   late List<Mention> mentions;
@@ -44,6 +45,7 @@ void main() {
       final a = await corpus.annotation(v.id);
       if (a != null) annotations[v.id] = a;
     }
+    choices = BookVerseChoices.of(verses, annotations);
     final ordinalOf = {for (var i = 0; i < verses.length; i++) verses[i].id: i};
     whoOccs = [
       for (final s in speakers)
@@ -82,6 +84,7 @@ void main() {
             book: book,
             corpusVersion: corpusVersion,
             pool: pool,
+            choices: choices,
             pericopes: pericopes,
             speakers: speakers,
             mentions: mentions,
@@ -119,6 +122,7 @@ void main() {
           book: book,
           corpusVersion: corpusVersion,
           pool: pool,
+          choices: choices,
           pericopes: pericopes,
           speakers: speakers,
           mentions: mentions,
