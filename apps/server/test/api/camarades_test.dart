@@ -1,6 +1,7 @@
 @Tags(['db'])
 library;
 
+import 'package:postgres/postgres.dart';
 import 'package:serveur/auth/verificateur_google.dart';
 import 'package:serveur/db/magasin.dart';
 import 'package:shelf/shelf.dart';
@@ -12,6 +13,7 @@ import '../support.dart';
 typedef _Joueur = ({String id, Map<String, String> entetes});
 
 void main() {
+  late Connection connexion;
   late MagasinPostgres magasin;
   late Handler handler;
   var maintenant = DateTime.utc(2026, 12, 24, 12);
@@ -19,7 +21,7 @@ void main() {
   late _Joueur paul;
 
   setUpAll(() async {
-    final connexion = await ouvrirPostgres();
+    connexion = await ouvrirPostgres();
     magasin = await magasinMigre(connexion);
     addTearDown(connexion.close);
   });
@@ -224,6 +226,99 @@ void main() {
     expect((await faire(paul, 'POST', '/v1/parties/$code/rejoindre')).$1, 200);
     await faire(anne, 'POST', '/v1/parties/$code/quitter');
     expect(await invitations(), isEmpty, reason: 'la salle est annulée');
+  });
+
+  test('l\'export dit tout ce qui est gardé, et la suppression ne laisse rien '
+      'dans aucune table (LUM-147)', () async {
+    await devenirCamarades();
+    final marc = await connecter('Marc');
+    final luc = await connecter('Luc');
+    final jean = await connecter('Jean');
+    await demander(anne, marc);
+    await demander(luc, anne);
+    await faire(anne, 'POST', '/v1/blocages', {'compte': jean.id});
+    await faire(anne, 'POST', '/v1/evenements', {
+      'evenements': [evenementReponse()],
+    });
+    final code = await creer(anne);
+    await faire(anne, 'POST', '/v1/parties/$code/inviter', {'compte': paul.id});
+    await connexion.execute(
+      Sql.named(
+        'INSERT INTO salle_reponses '
+        '(salle_id, question_index, compte_id, reponse, points, juste) '
+        "SELECT id, 0, hote_id, '{\"choix\": 2}'::jsonb, 1, true "
+        'FROM salles WHERE code = @code',
+      ),
+      parameters: {'code': code},
+    );
+
+    final (statut, export) = await faire(anne, 'GET', '/v1/compte/export');
+    expect(statut, 200);
+    expect((export['utilisateur']! as Map)['prenom'], 'Anne');
+    expect(export['camarades'], ['Paul']);
+    expect(export['demandesEnvoyees'], ['Marc']);
+    expect(export['demandesRecues'], ['Luc']);
+    expect(export['comptesBloques'], ['Jean']);
+    expect(export['evenements'], hasLength(1));
+    expect((export['appareils']! as List).single, contains('createdAt'));
+    expect(export['parties'], [
+      {
+        'livre': 'Mark',
+        'niveau': 1,
+        'creeeLe': maintenant.toIso8601String(),
+        'score': 0,
+        'reponses': [
+          {
+            'question': 1,
+            'reponse': {'choix': 2},
+            'juste': true,
+          },
+        ],
+      },
+    ]);
+    // Des autres, rien que le prénom.
+    for (final autre in [paul, marc, luc, jean]) {
+      expect('$export', isNot(contains(autre.id)));
+    }
+    expect('@'.allMatches('$export'), hasLength(1), reason: 'son courriel');
+
+    // Toutes les colonnes de la base qui désignent un compte : une table
+    // ajoutée plus tard est contrôlée d'office.
+    final colonnes = [
+      ('users', 'id'),
+      for (final l in await connexion.execute(
+        'SELECT c.conrelid::regclass::text, a.attname::text '
+        'FROM pg_constraint c JOIN pg_attribute a '
+        'ON a.attrelid = c.conrelid AND a.attnum = ANY (c.conkey) '
+        "WHERE c.contype = 'f' AND c.confrelid = 'users'::regclass "
+        'ORDER BY 1, 2',
+      ))
+        (l[0]! as String, l[1]! as String),
+    ];
+    Future<Map<String, int>> lignes() async => {
+      for (final (table, colonne) in colonnes)
+        '$table.$colonne':
+            (await connexion.execute(
+                  Sql.named(
+                    'SELECT COUNT(*) FROM $table WHERE $colonne = @id::uuid',
+                  ),
+                  parameters: {'id': anne.id},
+                )).first[0]!
+                as int,
+    };
+    final avant = await lignes();
+    final tables = {for (final c in colonnes) c.$1};
+    for (final table in tables) {
+      expect(
+        avant.entries.where((e) => e.key.startsWith('$table.') && e.value > 0),
+        isNotEmpty,
+        reason: '$table : le test doit y mettre une ligne avant de supprimer',
+      );
+    }
+
+    expect((await faire(anne, 'DELETE', '/v1/compte')).$1, 200);
+    expect((await lignes()).values, everyElement(0));
+    expect((await faire(anne, 'GET', '/v1/compte/export')).$1, 401);
   });
 
   test(
