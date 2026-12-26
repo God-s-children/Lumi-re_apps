@@ -1126,6 +1126,12 @@ abstract class AppLocalizations {
   /// **'{livre} : {avant} % avant cette série, {apres} % maintenant.'**
   String bilanLivre(String livre, int avant, int apres);
 
+  /// No description provided for @bilanLivreVersets.
+  ///
+  /// In fr, this message translates to:
+  /// **'{livre} : {nouveaux, plural, =1{1 nouveau verset vu} other{{nouveaux} nouveaux versets vus}} dans cette série. Vous en avez vu {vus} sur {total}.'**
+  String bilanLivreVersets(String livre, int nouveaux, int vus, int total);
+
   /// No description provided for @bilanPalier.
   ///
   /// In fr, this message translates to:

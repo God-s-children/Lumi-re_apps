@@ -91,6 +91,43 @@ void main() {
     expect(retour, isTrue);
   });
 
+  testWidgets('grand livre, pourcentage inchangé : le bilan compte les versets '
+      '(LUM-173)', (tester) async {
+    Future<void> bilan(int nouveaux) => afficherBilan(
+      tester,
+      SeriesReport(
+        seriesId: 's1',
+        bookId: 'Mark',
+        kind: SeriesKind.discovery,
+        level: 1,
+        seriesIndex: 0,
+        score: 7,
+        total: 10,
+        thresholdPercent: 60,
+        state: SeriesState.passed,
+        percentBefore: 0,
+        percentAfter: 0,
+        newVerses: nouveaux,
+        seenVerses: 12,
+        eligibleVerses: 2000,
+      ),
+    );
+    await bilan(10);
+    expect(
+      find.text(
+        'Marc : 10 nouveaux versets vus dans cette série. '
+        'Vous en avez vu 12 sur 2000.',
+      ),
+      findsOneWidget,
+    );
+    expect(find.textContaining('0 % avant'), findsNothing);
+    await bilan(1);
+    expect(find.textContaining('1 nouveau verset vu dans'), findsOneWidget);
+    // Rien de nouveau : la phrase habituelle.
+    await bilan(0);
+    expect(find.textContaining('0 % avant'), findsOneWidget);
+  });
+
   testWidgets('série non validée : une autre icône et un autre mot', (
     tester,
   ) async {

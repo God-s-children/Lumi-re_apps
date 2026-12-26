@@ -95,6 +95,9 @@ void main() {
       expect(r.seriesIndex, 1);
       expect(r.percentBefore, 25);
       expect(r.percentAfter, 50);
+      expect(r.newVerses, 10);
+      expect(r.seenVerses, 20);
+      expect(r.eligibleVerses, 40);
       expect(r.newMilestones, [50]);
       expect(r.unlockedLevels, [2]);
       expect(r.completedLevels, [1]);
