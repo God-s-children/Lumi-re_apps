@@ -58,5 +58,7 @@ Future<InMemoryCorpus> chargerInstantane(
     speakers: await corpus.speakers(bookId),
     storyEvents: await corpus.storyEvents(bookId),
     pericopes: await corpus.pericopes(bookId),
+    // Les leurres se trient par type de nom : personne, lieu… (D26).
+    properNames: await corpus.properNames(),
   );
 }
