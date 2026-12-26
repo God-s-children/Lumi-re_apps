@@ -6,11 +6,12 @@
 - Le Pharaon d'Exode 1 et 2 s'affiche « Pharaon, dans la jeunesse de Moïse » (Exode et Actes) : « au temps de Moïse » désignait aussi celui de la sortie d'Égypte.
 - Les deux tables (31:18) passent de la suite du veau d'or à la fin de celle de l'alliance : elles sont données pendant que le veau est fabriqué.
 - L'événement de 34:6 reprend les mots du verset. Six titres de passage sont précisés et 35:30-36:7 est coupé en deux.
-- 24 versets sensibles de plus (cœur endurci, premiers-nés, esclavage, punitions) : 104 en tout.
+- 24 versets sensibles de plus (cœur endurci, premiers-nés, esclavage, punitions).
+- Second passage, chapitre par chapitre avec Elie224 : 26 titres précisés de plus (« Dieu décrit… » pour les plans du tabernacle, qui se confondaient avec leur fabrication), 45 versets sensibles de plus (149 en tout) et quatre paroles écartées de « Qui a dit ? » (2:18, 2:20, 11:7, 18:6).
 
-**À savoir** : 13:6-7 et 12:15-20 disent presque la même chose (pains sans levain). « De quel épisode ? » y reste ambigu.
+**À savoir** : 87 versets conviennent à deux titres et aucun titre ne le règle (13:6-7 et 12:15-20 sur les pains sans levain, les listes d'objets du tabernacle, les lois répétées en 34:18-26). « De quel épisode ? » y reste ambigu : il faudra pouvoir les écarter de ce type de question.
 
-**Reste** : la première relecture humaine complète, puis la seconde. L'Exode reste hors du corpus. Le lien de « l'Esprit de Dieu » (31:3, 35:31) avec le Saint-Esprit est à confirmer.
+**Reste** : la première relecture humaine complète, puis la seconde. L'Exode reste hors du corpus. « L'Esprit de Dieu » (31:3, 35:31) reste relié au Saint-Esprit (décision d'Elie224).
 
 ---
 
