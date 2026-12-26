@@ -807,6 +807,11 @@ noms:
     variantes: []
     livre: Gen
     occurrences: 1
+  - canonique: "Hébreu"
+    type: peuple
+    variantes: []
+    livre: Gen
+    occurrences: 9
   - canonique: "Hemdan"
     type: personne
     variantes: []
@@ -1936,11 +1941,11 @@ noms:
     occurrences: 4
     note: "indices : personne 4"
   - canonique: "Schuach"
-    type: personne
+    type: lieu
     variantes: []
     livre: Gen
     occurrences: 7
-    note: "indices : personne 3, lieu 1.25"
+    note: "pays de Bildad (Job, 5 fois) ; fils de Ketura (2 fois)"
   - canonique: "Schuni"
     type: personne
     variantes: []
@@ -5774,6 +5779,11 @@ noms:
     livre: Josh
     occurrences: 9
     note: "indices : personne 4"
+  - canonique: "Para"
+    type: lieu
+    variantes: []
+    livre: Josh
+    occurrences: 1
   - canonique: "Piream"
     type: personne
     variantes: []
@@ -7583,6 +7593,11 @@ noms:
     livre: 2Sam
     occurrences: 3
     note: "indices : personne 6"
+  - canonique: "Ira"
+    type: personne
+    variantes: []
+    livre: 2Sam
+    occurrences: 6
   - canonique: "Isch-Boscheth"
     type: personne
     variantes: []
@@ -12309,11 +12324,11 @@ noms:
     livre: Ezra
     occurrences: 1
   - canonique: "Adar"
-    type: lieu
+    type: autre
     variantes: []
     livre: Ezra
     occurrences: 9
-    note: "indices : lieu 2.25"
+    note: "mois du calendrier"
   - canonique: "Adin"
     type: personne
     variantes: []
@@ -12521,6 +12536,11 @@ noms:
     variantes: []
     livre: Ezra
     occurrences: 3
+  - canonique: "Hagab"
+    type: personne
+    variantes: []
+    livre: Ezra
+    occurrences: 1
   - canonique: "Hagaba"
     type: personne
     variantes: []
@@ -14408,6 +14428,11 @@ noms:
     livre: Dan
     occurrences: 10
     note: "indices : personne 3"
+  - canonique: "Dura"
+    type: lieu
+    variantes: []
+    livre: Dan
+    occurrences: 1
   - canonique: "Gabriel"
     type: autre
     variantes: []
@@ -16359,6 +16384,11 @@ noms:
     variantes: []
     livre: Rom
     occurrences: 1
+  - canonique: "Narcisse"
+    type: personne
+    variantes: []
+    livre: Rom
+    occurrences: 1
   - canonique: "Nérée"
     type: personne
     variantes: []
@@ -17213,8 +17243,6 @@ rejetes:
     raison: "mot vide"
   - forme: "Dur"
     raison: "nom commun en tête de vers (14 fois en minuscule)"
-  - forme: "Dura"
-    raison: "nom commun en tête de vers (7 fois en minuscule)"
   - forme: "Dès"
     raison: "mot vide"
   - forme: "Découvre"
@@ -17429,8 +17457,6 @@ rejetes:
     raison: "nom commun en tête de vers (302 fois en minuscule)"
   - forme: "Habiteront"
     raison: "nom commun en tête de vers (23 fois en minuscule)"
-  - forme: "Hagab"
-    raison: "nom commun en tête de vers (1 fois en minuscule)"
   - forme: "Haletante"
     raison: "mot commun en tête de phrase ou de vers (Jérémie), pas un nom"
   - forme: "Haut"
@@ -17451,8 +17477,6 @@ rejetes:
     raison: "mot commun en tête de phrase ou de vers (Psaumes), pas un nom"
   - forme: "Hypocrite"
     raison: "mot commun en tête de phrase ou de vers (Matthieu), pas un nom"
-  - forme: "Hébreu"
-    raison: "nom commun en tête de vers (10 fois en minuscule)"
   - forme: "Héritage"
     raison: "nom commun en tête de vers (225 fois en minuscule)"
   - forme: "Ici"
@@ -17475,12 +17499,10 @@ rejetes:
     raison: "verbe (impératif ou question)"
   - forme: "Invoquèrent"
     raison: "nom commun en tête de vers (2 fois en minuscule)"
-  - forme: "Ira"
-    raison: "nom commun en tête de vers (34 fois en minuscule)"
   - forme: "Iront"
     raison: "nom commun en tête de vers (25 fois en minuscule)"
   - forme: "Israélite"
-    raison: "nom commun en tête de vers (3 fois en minuscule)"
+    raison: "vrai nom de peuple, laissé de côté : reconnu, il exclurait Romains 11:1 du jeu"
   - forme: "Ivre"
     raison: "nom commun en tête de vers (9 fois en minuscule)"
   - forme: "J"
@@ -17661,8 +17683,6 @@ rejetes:
     raison: "mot vide"
   - forme: "N"
     raison: "nom commun en tête de vers (3297 fois en minuscule)"
-  - forme: "Narcisse"
-    raison: "nom commun en tête de vers (2 fois en minuscule)"
   - forme: "Nation"
     raison: "nom commun en tête de vers (131 fois en minuscule)"
   - forme: "Ne"
@@ -17729,8 +17749,6 @@ rejetes:
     raison: "mot commun en tête de phrase ou de vers (Mi 7:14), pas un nom"
   - forme: "Par"
     raison: "mot vide"
-  - forme: "Para"
-    raison: "nom commun en tête de vers (1 fois en minuscule)"
   - forme: "Parce"
     raison: "mot vide"
   - forme: "Pareilles"

@@ -1,5 +1,16 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : derniers noms du lexique (LUM-022)
+
+**Fait (branche `lum-022-derniers-noms`, depuis `main`)** : les 3 077 noms confrontés au texte des versets, et les 799 mots rejetés relus.
+- **Types corrigés** : Adar (un mois) passe de « lieu » à « autre » ; Schuach passe de « personne » à « lieu » (le pays de Bildad, 5 emplois sur 7).
+- **Vrais noms rejetés à tort, repris** : Narcisse, Hagab, Ira, Dura, Para, Hébreu.
+- « Israélite » reste écarté : le reconnaître exclurait Romains 11:1 du jeu.
+
+**Reste (le ticket reste ouvert)** : la signature du relecteur dans `noms_propres.yaml` (`relecteur`, `date`).
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
 
 **Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
