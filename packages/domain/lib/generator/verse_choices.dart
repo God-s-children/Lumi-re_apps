@@ -77,6 +77,10 @@ class BookVerseChoices {
     };
   }();
 
+  /// Vrai si le livre contient ailleurs un verset au texte identique : on ne
+  /// peut alors demander ni son chapitre ni son épisode (Marc 4:23 et 7:16).
+  bool isRepeated(Verse v) => _repeated.contains(v.normalizedText);
+
   final Map<String, List<VerseCut>> _cuts = {};
   final Map<String, List<String>> _wordsOf = {};
 
@@ -119,14 +123,14 @@ class BookVerseChoices {
       return null;
     }
     // Un texte présent deux fois rendrait la question ambiguë.
-    if (_repeated.contains(verse.normalizedText)) return null;
+    if (isRepeated(verse)) return null;
     return _canBeChoice(next) ? next : null;
   }
 
   bool _canBeChoice(Verse v) =>
       v.text.length <= nextVerseMaxLength &&
       !_ineligible.contains(v.id) &&
-      !_repeated.contains(v.normalizedText);
+      !isRepeated(v);
 
   /// [need] versets du livre à proposer à côté de [correct].
   List<Verse> versesLike({

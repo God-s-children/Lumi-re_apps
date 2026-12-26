@@ -80,6 +80,9 @@ InMemoryCorpus discoveryCorpus({
   int verseCount = 30,
   int chapterCount = 6,
   bool sensitiveFirst = false,
+
+  /// Le premier verset du chapitre 2 répète celui du chapitre 1.
+  bool repeatedText = false,
 }) {
   assert(verseCount >= 5);
   assert(chapterCount >= 1);
@@ -105,6 +108,7 @@ InMemoryCorpus discoveryCorpus({
   }
 
   for (var i = 0; i < verseCount; i++) {
+    if (repeatedText && i == 1) lex = 0;
     final ch = (i % chaptersCount) + 1;
     final n = (i ~/ chaptersCount) + 1;
     final id = '$bookId.$ch.$n';

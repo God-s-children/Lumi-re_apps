@@ -69,6 +69,40 @@ void main() {
     });
   });
 
+  test(
+    'un texte présent dans deux chapitres : ni chapitre, ni épisode',
+    () async {
+      const repetes = {'Demo.1.1', 'Demo.2.1'};
+      Future<Set<PatternId>> patrons({required bool repeatedText}) async {
+        final out = <PatternId>{};
+        for (final row in [3, 7]) {
+          final gen = DiscoverySeriesGenerator(
+            discoveryCorpus(
+              gridRow: row,
+              verseCount: 12,
+              repeatedText: repeatedText,
+            ),
+          );
+          for (var i = 0; i < 150; i++) {
+            final s = await gen.buildSeries(
+              discoveryRequest(bookId: 'Demo', index: i),
+            );
+            for (final q in s?.questions ?? const <Question>[]) {
+              if (repetes.contains(q.passageVerseId)) out.add(q.patternId);
+            }
+          }
+        }
+        return out;
+      }
+
+      const interdits = [PatternId.chapter, PatternId.episode];
+      expect(await patrons(repeatedText: false), containsAll(interdits));
+      final obtenus = await patrons(repeatedText: true);
+      expect(obtenus, isNotEmpty);
+      expect(obtenus.intersection(interdits.toSet()), isEmpty);
+    },
+  );
+
   group('NiveauEpuise (GEN-04)', () {
     test('trop peu de candidats → null', () async {
       final corpus = discoveryCorpus(gridRow: 1, verseCount: 12);
