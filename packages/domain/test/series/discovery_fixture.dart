@@ -83,6 +83,12 @@ InMemoryCorpus discoveryCorpus({
 
   /// Le premier verset du chapitre 2 répète celui du chapitre 1.
   bool repeatedText = false,
+
+  /// Chaque nom désigne deux personnes dans son verset.
+  bool sameName = false,
+
+  /// Sans paroles, « Qui… » et vrai/faux portent sur les noms.
+  bool speeches = true,
 }) {
   assert(verseCount >= 5);
   assert(chapterCount >= 1);
@@ -170,15 +176,17 @@ InMemoryCorpus discoveryCorpus({
       );
       final mentionForm = w1;
       final mStart = text.indexOf(mentionForm);
-      mentions.add(
-        Mention(
-          verseId: id,
-          start: mStart,
-          end: mStart + mentionForm.length - 1,
-          form: mentionForm,
-          entityId: entity.id,
-        ),
-      );
+      for (final e in [entity, if (sameName) pers[(i + 1) % pers.length]]) {
+        mentions.add(
+          Mention(
+            verseId: id,
+            start: mStart,
+            end: mStart + mentionForm.length - 1,
+            form: mentionForm,
+            entityId: e.id,
+          ),
+        );
+      }
     }
   }
 
@@ -280,7 +288,7 @@ InMemoryCorpus discoveryCorpus({
         ),
     ],
     entities: hasTierB ? _entities : const [],
-    speakers: speakers,
+    speakers: speeches ? speakers : const [],
     mentions: mentions,
     storyEvents: events,
     pericopes: pericopes,

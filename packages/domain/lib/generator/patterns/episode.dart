@@ -17,6 +17,10 @@ Question? generateEpisode({
   required int seed,
   required String corpusVersion,
   List<String> contextVerseIds = const [],
+
+  /// Versets presque identiques à [verse] : leur épisode n'est jamais
+  /// proposé comme mauvaise réponse.
+  Set<String> closeVerseIds = const {},
 }) {
   if (bookPericopes.isEmpty) return null;
 
@@ -30,17 +34,24 @@ Question? generateEpisode({
   );
   if (correctIndexInBook < 0) return null;
   final correct = ordered[correctIndexInBook];
+  final ambiguousIds = {
+    for (final p in ordered)
+      if (p.id != correct.id && closeVerseIds.any((id) => _inPericope(id, p)))
+        p.id,
+  };
 
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
-  final choiceCount = settings.choiceCount < ordered.length
+  final usable = ordered.length - ambiguousIds.length;
+  final choiceCount = settings.choiceCount < usable
       ? settings.choiceCount
-      : ordered.length;
+      : usable;
   if (choiceCount < 2) return null;
 
   final distractors = _pickEpisodeDistractors(
     ordered: ordered,
     correctIndex: correctIndexInBook,
+    ambiguousIds: ambiguousIds,
     need: choiceCount - 1,
     proximity: settings.proximity,
     verse: verse,
@@ -99,6 +110,7 @@ const _episodeWidenOrder = [
 List<Pericope> _pickEpisodeDistractors({
   required List<Pericope> ordered,
   required int correctIndex,
+  required Set<String> ambiguousIds,
   required int need,
   required DistractorProximity proximity,
   required Verse verse,
@@ -106,7 +118,7 @@ List<Pericope> _pickEpisodeDistractors({
 }) {
   final start = _episodeWidenOrder.indexOf(proximity);
   final picked = <Pericope>[];
-  final used = <String>{ordered[correctIndex].id};
+  final used = <String>{ordered[correctIndex].id, ...ambiguousIds};
 
   for (
     var i = start;

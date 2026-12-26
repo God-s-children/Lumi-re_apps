@@ -81,6 +81,48 @@ class BookVerseChoices {
   /// peut alors demander ni son chapitre ni son épisode (Marc 4:23 et 7:16).
   bool isRepeated(Verse v) => _repeated.contains(v.normalizedText);
 
+  /// Les versets qui disent presque la même chose que [verse], ailleurs dans
+  /// le livre (Matthieu 10:39 et 16:25) : leur épisode serait lui aussi une
+  /// bonne réponse à « quel épisode ? ».
+  Set<String> closeTo(Verse verse) => _closeIds.putIfAbsent(verse.id, () {
+    final (all, long) = _wordSets(verse);
+    return {
+      for (final v in verses)
+        if (v.id != verse.id)
+          if (_wordSets(v) case (final otherAll, final otherLong)
+              when _share(all, otherAll, atLeast: 4) > 0.5 ||
+                  _share(long, otherLong, atLeast: 3) >= 0.4)
+            v.id,
+    };
+  });
+
+  final Map<String, Set<String>> _closeIds = {};
+  final Map<String, (Set<String>, Set<String>)> _setsOf = {};
+
+  /// Les mots de [verse], et parmi eux ceux de quatre lettres ou plus.
+  (Set<String>, Set<String>) _wordSets(Verse verse) =>
+      _setsOf.putIfAbsent(verse.id, () {
+        final all = {
+          for (final w in verse.normalizedText.split(' '))
+            if (w.isNotEmpty) w,
+        };
+        return (
+          all,
+          {
+            for (final w in all)
+              if (w.length >= 4) w,
+          },
+        );
+      });
+
+  /// Part des mots communs à [a] et [b] ; 0 si l'un a moins de [atLeast]
+  /// mots (« Jésus leur dit : » ne ressemble à rien de précis).
+  static double _share(Set<String> a, Set<String> b, {required int atLeast}) {
+    if (a.length < atLeast || b.length < atLeast) return 0;
+    final common = a.where(b.contains).length;
+    return common / (a.length + b.length - common);
+  }
+
   final Map<String, List<VerseCut>> _cuts = {};
   final Map<String, List<String>> _wordsOf = {};
 

@@ -1,5 +1,16 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : deux questions à double réponse corrigées (LUM-110)
+
+**Fait (branche `lum-110-homonymes-et-versets-proches`, à fusionner après #320)**
+- Quand un verset donne le même nom à deux personnes (« Marie de Magdala et l'autre Marie »), ce nom ne sert plus à « Qui est désigné par… ? » ni à « Vrai ou faux ». Marc 15:40, 15:47 et 16:1 étaient touchés (`singleReferentMentions`).
+- « De quel épisode ? » ne propose plus comme mauvaise réponse un épisode qui contient un verset presque identique (`BookVerseChoices.closeTo`) : plus de la moitié des mots en commun, ou 40 % des mots de quatre lettres ou plus.
+- Le générateur reste en version 7, qui n'est pas encore sur `main`.
+
+**Reste** : les textes proches par le sens mais pas par les mots (Exode 13:6 et 12:15). « Dans quel chapitre ? » n'écarte que les textes identiques.
+
+---
+
 ## 26 décembre 2026 — Elie224 (Dev A) : nouvel échantillon de questions (LUM-110)
 
 **Fait (branche `lum-110-nouvel-echantillon`, depuis `lum-229-trous-noms-nombres`, #314)**

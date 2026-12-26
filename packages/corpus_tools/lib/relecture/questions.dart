@@ -335,6 +335,7 @@ Question? _generer({
       return generateEpisode(
         verse: verse,
         bookPericopes: ctx.pericopes,
+        closeVerseIds: ctx.versets.closeTo(verse),
         gridRow: gridRow,
         seed: seed,
         corpusVersion: ctx.corpusVersion,
@@ -822,7 +823,7 @@ class _Contexte {
       pericopes: await corpus.pericopes(book.id),
       entities: entities,
       speakers: speakers,
-      mentions: mentions,
+      mentions: singleReferentMentions(mentions),
       events: await corpus.storyEvents(book.id),
       properNames: await corpus.properNames(),
       whoOccs: [

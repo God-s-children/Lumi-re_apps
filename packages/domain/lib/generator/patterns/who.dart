@@ -26,6 +26,20 @@ class WhoEntityOccurrence {
   final int ordinal;
 }
 
+/// Les mentions dont on peut demander qui elles désignent : pas celles d'un
+/// nom que le même verset donne à deux personnes (« Marie de Magdala et
+/// l'autre Marie », Matthieu 27:61). « Marie » y aurait deux bonnes réponses.
+List<Mention> singleReferentMentions(List<Mention> mentions) {
+  final entitiesOf = <(String, String), Set<String>>{};
+  for (final m in mentions) {
+    (entitiesOf[(m.verseId, normaliser(m.form))] ??= {}).add(m.entityId);
+  }
+  return [
+    for (final m in mentions)
+      if (entitiesOf[(m.verseId, normaliser(m.form))]!.length == 1) m,
+  ];
+}
+
 /// Variante du patron QUI.
 enum WhoKind {
   /// « Qui a dit… ? » — la parole est dans l'énoncé, le verset est affiché.
