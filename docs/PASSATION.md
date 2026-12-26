@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : Exode, points douteux corrigés (LUM-039)
+
+**Fait (branche `lum-039-exode-relecture`)**
+- Le Pharaon d'Exode 1 et 2 s'affiche « Pharaon, dans la jeunesse de Moïse » (Exode et Actes) : « au temps de Moïse » désignait aussi celui de la sortie d'Égypte.
+- Les deux tables (31:18) passent de la suite du veau d'or à la fin de celle de l'alliance : elles sont données pendant que le veau est fabriqué.
+- L'événement de 34:6 reprend les mots du verset. Six titres de passage sont précisés et 35:30-36:7 est coupé en deux.
+- 24 versets sensibles de plus (cœur endurci, premiers-nés, esclavage, punitions) : 104 en tout.
+
+**À savoir** : 13:6-7 et 12:15-20 disent presque la même chose (pains sans levain). « De quel épisode ? » y reste ambigu.
+
+**Reste** : la première relecture humaine complète, puis la seconde. L'Exode reste hors du corpus. Le lien de « l'Esprit de Dieu » (31:3, 35:31) avec le Saint-Esprit est à confirmer.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
 
 **Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
