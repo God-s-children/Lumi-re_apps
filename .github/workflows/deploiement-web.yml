@@ -101,6 +101,8 @@ jobs:
       #   stockage choisi par Drift (OPFS attendu).
       # SENTRY_DSN : absent, l'application n'envoie aucun rapport de plantage
       #   (LUM-107, docs/runbooks/rapports_plantage.md).
+      # STUN : absent, la voix ne passe qu'entre appareils du même réseau
+      #   (LUM-172, docs/runbooks/serveur.md).
       - name: Construire le site
         if: steps.secrets.outputs.presents == 'oui'
         working-directory: apps/mobile
@@ -109,6 +111,7 @@ jobs:
           --dart-define=LUMIERE_DIAGNOSTIC=${{ steps.cible.outputs.diagnostic }}
           --dart-define=SENTRY_DSN=${{ secrets.SENTRY_DSN }}
           --dart-define=SENTRY_ENVIRONMENT=${{ steps.cible.outputs.environnement }}
+          --dart-define=STUN=${{ vars.STUN }}
 
       - name: Fichiers de Cloudflare dans le dossier publié
         if: steps.secrets.outputs.presents == 'oui'

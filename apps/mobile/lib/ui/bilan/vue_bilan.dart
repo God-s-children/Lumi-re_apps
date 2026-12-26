@@ -103,7 +103,18 @@ class VueBilan extends StatelessWidget {
             if (r.backToFirstBoxVerses > 0)
               Text(l10n.bilanRevisionRetour(r.backToFirstBoxVerses)),
           ] else ...[
-            Text(l10n.bilanLivre(bookName, r.percentBefore, r.percentAfter)),
+            // Dans un grand livre, « 0 % avant, 0 % maintenant » cacherait
+            // le chemin fait : on compte alors les versets.
+            Text(
+              r.percentBefore == r.percentAfter && r.newVerses > 0
+                  ? l10n.bilanLivreVersets(
+                      bookName,
+                      r.newVerses,
+                      r.seenVerses,
+                      r.eligibleVerses,
+                    )
+                  : l10n.bilanLivre(bookName, r.percentBefore, r.percentAfter),
+            ),
             const SizedBox(height: 8),
             LinearProgressIndicator(
               value: r.percentAfter / 100,
