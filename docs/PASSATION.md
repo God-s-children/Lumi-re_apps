@@ -6,10 +6,11 @@
 - Nouveau fichier d'annotation `hors_episode.yaml` (verset et raison, format dans `docs/annotation/format.md`) : ses versets ne servent jamais à « De quel épisode ? » et gardent les autres questions.
 - `corpus.sqlite` : colonne `verse_annotations.hors_episode`. `SqlCorpusRepository` lit aussi un corpus sans cette colonne : le corpus 0.2.1 embarqué marche sans changement.
 - Exode : 87 versets (listes d'objets du tabernacle, lois répétées, pains sans levain).
+- Matthieu : 225 versets. Les raisons citent les titres précisés dans la PR #322.
 
-**Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode.
+**Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode. Même essai avec Matthieu corrigé de #322 : 21 sur 102 sans la liste, aucune sur 100 avec.
 
-**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les six autres livres n'ont pas encore de liste.
+**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les cinq autres livres n'ont pas encore de liste.
 
 ---
 
