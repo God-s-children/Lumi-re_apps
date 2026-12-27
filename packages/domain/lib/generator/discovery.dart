@@ -16,6 +16,7 @@ import 'grid.dart';
 import 'patterns/patterns.dart';
 import 'prng.dart';
 import 'seed.dart';
+import 'verse_choices.dart';
 
 /// Vrai générateur de séries (découverte + révision).
 class DiscoverySeriesGenerator implements SeriesGenerator {
@@ -88,7 +89,6 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
 
     final manifest = await corpus.manifest();
     final corpusVersion = manifest.corpusVersion;
-    final bookCandidates = await buildDistractorPool(corpus, request.bookId);
     final pericopes = await corpus.pericopes(request.bookId);
     final entities = {
       for (final e in await corpus.entities(request.bookId)) e.id: e,
@@ -106,6 +106,13 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       for (var i = 0; i < allVerses.length; i++) allVerses[i].id: i,
     };
     final verseById = {for (final v in allVerses) v.id: v};
+    final bookAnnotations = await loadAnnotations(corpus, allVerses);
+    final bookCandidates = await buildDistractorPool(
+      corpus,
+      request.bookId,
+      annotations: bookAnnotations,
+    );
+    final verseChoices = BookVerseChoices.of(allVerses, bookAnnotations);
     final annotations = {for (final a in levelAnns) a.verseId: a};
 
     final whoOccs = <WhoEntityOccurrence>[
@@ -136,6 +143,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       allVerses: allVerses,
       ordinalOf: ordinalOf,
       bookCandidates: bookCandidates,
+      verseChoices: verseChoices,
       pericopes: pericopes,
       whoOccs: whoOccs,
       speakers: speakers,
@@ -189,6 +197,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       for (final id in q.supportVerseIds) {
         remaining.remove(id);
       }
+      if (_answersJesus(q, ctx)) ctx.jesusAnswered = true;
       if (q.patternId.hasBlanks) fillCount++;
       questions.add(q);
     }
@@ -229,7 +238,6 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
 
     final manifest = await corpus.manifest();
     final corpusVersion = manifest.corpusVersion;
-    final bookCandidates = await buildDistractorPool(corpus, request.bookId);
     final pericopes = await corpus.pericopes(request.bookId);
     final entities = {
       for (final e in await corpus.entities(request.bookId)) e.id: e,
@@ -247,10 +255,17 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       for (var i = 0; i < allVerses.length; i++) allVerses[i].id: i,
     };
     final verseById = {for (final v in allVerses) v.id: v};
+    final bookAnnotations = await loadAnnotations(corpus, allVerses);
+    final bookCandidates = await buildDistractorPool(
+      corpus,
+      request.bookId,
+      annotations: bookAnnotations,
+    );
+    final verseChoices = BookVerseChoices.of(allVerses, bookAnnotations);
 
     final annotations = <String, VerseAnnotation>{};
     for (final item in shuffled) {
-      final a = await corpus.annotation(item.verseId);
+      final a = bookAnnotations[item.verseId];
       if (a != null) annotations[item.verseId] = a;
     }
 
@@ -285,6 +300,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       allVerses: allVerses,
       ordinalOf: ordinalOf,
       bookCandidates: bookCandidates,
+      verseChoices: verseChoices,
       pericopes: pericopes,
       whoOccs: whoOccs,
       speakers: speakers,
@@ -300,6 +316,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     };
 
     final questions = <Question>[];
+    var jesusAnswered = false;
     for (var i = 0; i < shuffled.length; i++) {
       if (questions.length >= reviewSeriesLength) break;
       final item = shuffled[i];
@@ -308,7 +325,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
 
       final level = ann.level ?? request.level;
       final gridRow = gridRowByLevel[level] ?? level.clamp(1, 10);
-      final ctx = baseCtx.withGridRow(gridRow);
+      final ctx = baseCtx.withGridRow(gridRow)..jesusAnswered = jesusAnswered;
 
       final q = _reviewQuestion(
         item: item,
@@ -319,6 +336,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
         forbidden: forbidden,
       );
       if (q == null) continue;
+      if (_answersJesus(q, ctx)) jesusAnswered = true;
       forbidden.add(q.fingerprint);
       questions.add(q);
       await pause?.call();
@@ -346,6 +364,8 @@ const _reviewPatterns = [
   PatternId.episode,
   PatternId.who,
   PatternId.trueFalse,
+  PatternId.verseEnding,
+  PatternId.nextVerse,
 ];
 
 /// Révision : seulement les patrons de la ligne de grille du verset.
@@ -411,6 +431,7 @@ class _GenCtx {
     required this.allVerses,
     required this.ordinalOf,
     required this.bookCandidates,
+    required this.verseChoices,
     required this.pericopes,
     required this.whoOccs,
     required this.speakers,
@@ -428,6 +449,7 @@ class _GenCtx {
   final List<Verse> allVerses;
   final Map<String, int> ordinalOf;
   final List<DistractorCandidate> bookCandidates;
+  final BookVerseChoices verseChoices;
   final List<Pericope> pericopes;
   final List<WhoEntityOccurrence> whoOccs;
   final List<SpeakerAnnotation> speakers;
@@ -435,6 +457,10 @@ class _GenCtx {
   final Map<String, Entity> entities;
   final List<StoryEvent> events;
   final List<ProperName> properNames;
+
+  /// Une série n'a qu'une réponse « Jésus » à « Qui… » (D26) : il est
+  /// celui qui parle dans 9 citations sur 10.
+  bool jesusAnswered = false;
 
   _GenCtx withGridRow(int row) => _GenCtx(
     book: book,
@@ -445,6 +471,7 @@ class _GenCtx {
     allVerses: allVerses,
     ordinalOf: ordinalOf,
     bookCandidates: bookCandidates,
+    verseChoices: verseChoices,
     pericopes: pericopes,
     whoOccs: whoOccs,
     speakers: speakers,
@@ -453,6 +480,17 @@ class _GenCtx {
     events: events,
     properNames: properNames,
   );
+}
+
+const _jesusId = 'PERS:jesus';
+
+/// Vrai si [q] est une question « Qui… » dont la réponse est Jésus.
+bool _answersJesus(Question q, _GenCtx ctx) {
+  if (q.patternId != PatternId.who) return false;
+  final key = q.answerKey;
+  return key is ChoiceAnswerKey &&
+      key.choices[key.correctIndex].label ==
+          ctx.entities[_jesusId]?.displayName;
 }
 
 Map<PatternId, int> _availablePatterns({
@@ -484,6 +522,13 @@ bool _patternPossible(
       return remaining.any(
         (id) => (annotations[id]?.maskableWords.length ?? 0) >= minWords,
       );
+    case PatternId.verseEnding:
+    case PatternId.nextVerse:
+      return _versePoolFor(
+        pattern: pattern,
+        remaining: remaining,
+        ctx: ctx,
+      ).isNotEmpty;
     case PatternId.chapter:
       return book.chapterCount > 1 && remaining.isNotEmpty;
     case PatternId.episode:
@@ -512,12 +557,14 @@ bool _patternPossible(
       final need = _orderNeed(ctx.gridRow);
       final rem = remaining.toSet();
       final bySeq = <String, Set<String>>{};
+      final inLevel = <String>{};
       for (final e in ctx.events) {
-        if (!rem.contains(e.keyVerseId)) continue;
+        if (rem.contains(e.keyVerseId)) inLevel.add(e.sequence);
         // Compter les libellés distincts (D24), pas les événements bruts.
         (bySeq[e.sequence] ??= {}).add(e.label);
       }
-      return bySeq.values.any((labels) => labels.length >= need);
+      // Un événement du niveau suffit : les autres le complètent (#229).
+      return inLevel.any((s) => bySeq[s]!.length >= need);
   }
 }
 
@@ -571,6 +618,18 @@ List<String> _versePoolFor({
               (spoken.contains(id) || mentioned.contains(id)))
             id,
       ];
+    case PatternId.verseEnding:
+      return [
+        for (final id in remaining)
+          if (ctx.verseById[id] case final v?)
+            if (ctx.verseChoices.cutsOf(v).isNotEmpty) id,
+      ];
+    case PatternId.nextVerse:
+      return [
+        for (final id in remaining)
+          if (ctx.verseById[id] case final v?)
+            if (ctx.verseChoices.nextOf(v) != null) id,
+      ];
     case PatternId.chapter:
     case PatternId.order:
       return List<String>.of(remaining);
@@ -618,6 +677,7 @@ Question? _tryGenerate({
     final ann = ctx.annotations[id];
     if (verse == null || ann == null) continue;
     final context = _contextIds(
+      pattern: pattern,
       verse: verse,
       allVerses: ctx.allVerses,
       ordinalOf: ctx.ordinalOf,
@@ -640,6 +700,7 @@ Question? _tryGenerate({
 }
 
 List<String> _contextIds({
+  required PatternId pattern,
   required Verse verse,
   required List<Verse> allVerses,
   required Map<String, int> ordinalOf,
@@ -654,10 +715,12 @@ List<String> _contextIds({
   if (radius <= 0) return const [];
   final i = ordinalOf[verse.id];
   if (i == null) return const [];
+  // Pour « le verset suivant », ceux d'après donneraient la réponse.
+  final after = pattern != PatternId.nextVerse;
   final out = <String>[];
   for (var d = 1; d <= radius; d++) {
     if (i - d >= 0) out.add(allVerses[i - d].id);
-    if (i + d < allVerses.length) out.add(allVerses[i + d].id);
+    if (after && i + d < allVerses.length) out.add(allVerses[i + d].id);
   }
   out.sort((a, b) => ordinalOf[a]!.compareTo(ordinalOf[b]!));
   return out;
@@ -706,6 +769,30 @@ Question? _generateOne({
         contextTexts: _contextTexts(contextVerseIds, ctx),
         properNames: ctx.properNames,
       );
+    case PatternId.verseEnding:
+      return generateVerseEnding(
+        verse: verse,
+        book: ctx.verseChoices,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+        contextVerseIds: contextVerseIds,
+        contextTexts: _contextTexts(contextVerseIds, ctx),
+      );
+    case PatternId.nextVerse:
+      // Un verset sensible garde au moins deux versets de contexte (GEN-07).
+      if (annotation.sensitiveOutOfContext &&
+          contextVerseIds.length < sensitiveMinContext) {
+        return null;
+      }
+      return generateNextVerse(
+        verse: verse,
+        book: ctx.verseChoices,
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+        contextVerseIds: contextVerseIds,
+      );
     case PatternId.chapter:
       return generateChapter(
         verse: verse,
@@ -729,6 +816,7 @@ Question? _generateOne({
         if (speech.verseId != verse.id) continue;
         final entity = ctx.entities[speech.entityId];
         if (entity == null) continue;
+        if (ctx.jesusAnswered && entity.id == _jesusId) continue;
         final q = generateWho(
           verse: verse,
           kind: WhoKind.speaker,
@@ -738,6 +826,7 @@ Question? _generateOne({
           seed: seed,
           corpusVersion: corpusVersion,
           contextVerseIds: contextVerseIds,
+          contextTexts: _contextTexts(contextVerseIds, ctx),
           pericopes: ctx.pericopes,
           start: speech.start,
           end: speech.end,
@@ -748,6 +837,7 @@ Question? _generateOne({
         if (mention.verseId != verse.id) continue;
         final entity = ctx.entities[mention.entityId];
         if (entity == null) continue;
+        if (ctx.jesusAnswered && entity.id == _jesusId) continue;
         final q = generateWho(
           verse: verse,
           kind: WhoKind.mention,

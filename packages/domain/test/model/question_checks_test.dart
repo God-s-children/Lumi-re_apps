@@ -33,6 +33,40 @@ void main() {
     expect(problemes(faux), contains(startsWith('le passage ne redonne')));
   });
 
+  group('suite du verset et verset suivant (D26)', () {
+    final [suite, suivant] = FakeSeriesGenerator.longChoiceQuestions();
+
+    Question avecReponse(Question q, int index) => q.copyWith(
+      answerKey: (q.answerKey as ChoiceAnswerKey).copyWith(correctIndex: index),
+    );
+
+    test('une fin qui n\'est pas celle du verset est refusée', () {
+      expect(questionProblems(suite, verses: versets), isEmpty);
+      expect(
+        questionProblems(avecReponse(suite, 0), verses: versets),
+        isNotEmpty,
+      );
+    });
+
+    test('un verset qui n\'est pas le suivant est refusé', () {
+      expect(questionProblems(suivant, verses: versets), isEmpty);
+      expect(
+        questionProblems(avecReponse(suivant, 0), verses: versets),
+        isNotEmpty,
+      );
+    });
+
+    test('le verset suivant dans le contexte est refusé', () {
+      expect(
+        questionProblems(
+          suivant.copyWith(contextVerseIds: ['Mark.4.40']),
+          verses: versets,
+        ),
+        isNotEmpty,
+      );
+    });
+  });
+
   test('un verset vrai ou faux modifié est refusé', () {
     final vf = patron(PatternId.trueFalse);
     final modifie = vf.copyWith(
