@@ -25,7 +25,8 @@ Chaque fichier, sauf `livre.yaml`, est une **liste** d'entrées YAML. Un fichier
 | Champ | Valeurs | Rôle |
 | --- | --- | --- |
 | `livre` | code OSIS | doit être égal au nom du dossier |
-| `statut` | `en_cours` ou `termine` | un livre `termine` ne doit plus contenir de proposition non relue, et ses péricopes doivent couvrir tout le livre |
+| `statut` | `en_cours` ou `termine` | un livre `termine` ne doit plus contenir de proposition non relue, et ses péricopes doivent couvrir tout le livre. Les deux relectures sont consignées |
+| `relecture_mentions`, `relecture_locuteurs`, `relecture_evenements`, `relecture_pericopes` | `premiere` (ou `redacteur`) et `seconde` | qui a relu ; deux personnes différentes avant `termine` |
 | `dans_le_corpus` | `true` (par défaut) ou `false` | `false` retient le livre : ses annotations n'entrent pas dans `corpus.sqlite`, donc aucune question « qui », « vrai ou faux », épisode ou ordre n'est posée dessus |
 
 ## `entites.yaml`
@@ -105,6 +106,7 @@ Pour chaque forme du lexique trouvée dans le texte, le pré-annotateur propose 
 cd packages/corpus_tools
 fvm dart run corpus_tools annotations check                            # data/annotations
 fvm dart run corpus_tools annotations check docs/annotation/exemple    # l'exemple
+fvm dart run corpus_tools annotations check --livre Mark --termine     # ce qui manque pour terminer Marc
 ```
 
 La commande vérifie :
@@ -114,7 +116,10 @@ La commande vérifie :
 3. que chaque `forme` est présente dans le texte du verset, au moins `occurrence` fois ;
 4. que les rangs d'événements sont uniques et continus dans chaque séquence ;
 5. que les péricopes ne se chevauchent pas et, pour un livre `termine`, couvrent tout le livre sans trou ;
-6. qu'il ne reste aucune mention ni aucun locuteur au statut `propose` dans un livre `termine`.
+6. qu'il ne reste aucune mention ni aucun locuteur au statut `propose` dans un livre `termine` ;
+7. que les quatre relectures d'un livre `termine` portent deux noms différents.
+
+`--termine` applique les règles d'un livre terminé sans changer `livre.yaml`. Un livre ou un dossier introuvable fait échouer la commande.
 
 Chaque erreur indique le fichier, le rang de l'entrée et la règle violée, par exemple :
 

@@ -1,5 +1,16 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : ce qui manque pour terminer Marc (LUM-033, LUM-035)
+
+**Fait (branche `lum-033-035-marc-fin`, depuis `main`)**
+- `corpus_tools annotations check --livre Mark --termine`, la commande donnée par LUM-033 à LUM-039, n'existait pas : elle prenait `--livre` pour un dossier, ne lisait rien et passait au vert. Elle existe maintenant, et un livre ou un dossier introuvable la fait échouer.
+- Un livre `termine` doit porter ses quatre relectures, chacune par deux personnes différentes.
+- Pour Marc, elle ne trouve plus que deux manques : la seconde relecture des mentions et celle des événements.
+
+**Pour Djo145** : `docs/relecture/marc-mentions-evenements.md` est la fiche de ces deux relectures (77 libellés, 7 mentions tranchées, 21 lignes de noms portés par plusieurs personnes). Trois libellés y sont signalés.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
 
 **Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
