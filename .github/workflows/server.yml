@@ -1,48 +1,111 @@
 name: API
 
+# Un tag `server-v*` teste, publie puis déploie l'API (LUM-148). Une pull
+# request qui touche au déploiement construit l'image et essaie la pile de
+# production, sans rien publier.
 on:
   push:
     tags:
       - "server-v*"
+  pull_request:
+    paths:
+      - .github/workflows/server.yml
+      - apps/server/Dockerfile
+      - apps/server/Caddyfile
+      - apps/server/docker-compose.prod.yml
+      - apps/server/exploitation/deployer.sh
+      - apps/server/exploitation/essai_deploiement.sh
 
 permissions:
   contents: read
-  packages: write
 
 jobs:
-  deployer:
+  tests:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
-      - uses: dart-lang/setup-dart@v1
+      # Flutter, et pas Dart seul : l'espace de travail contient l'application.
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version-file: .fvmrc
+          cache: true
+      - run: flutter pub get
       - name: Tests
+        working-directory: apps/server
         run: |
-          docker compose -f apps/server/docker-compose.dev.yml up -d --wait
-          dart pub get
-          (cd apps/server && dart analyze --fatal-infos && dart test -j 1)
-      - uses: docker/setup-buildx-action@v3
+          docker compose -f docker-compose.dev.yml up -d --wait
+          dart analyze --fatal-infos
+          dart test -j 1
+
+  image:
+    # Une machine ARM64, comme l'instance Oracle A1 : ni émulation, ni surprise.
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - name: Construire l'image
+        run: docker build -f apps/server/Dockerfile -t api:essai .
+      - name: Essayer la pile de production
+        env:
+          IMAGE: api:essai
+        run: bash apps/server/exploitation/essai_deploiement.sh
+      - name: Garder l'image essayée
+        if: github.event_name == 'push'
+        run: docker save api:essai | gzip > image.tar.gz
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: image
+          path: image.tar.gz
+          retention-days: 1
+
+  deployer:
+    if: github.event_name == 'push'
+    needs: [tests, image]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+    # Jamais deux déploiements à la fois.
+    concurrency: deploiement-serveur
+    env:
+      ETIQUETTE: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v5
       - uses: docker/login-action@v3
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - uses: docker/build-push-action@v6
+      - uses: actions/download-artifact@v4
         with:
-          context: .
-          file: apps/server/Dockerfile
-          platforms: linux/arm64
-          push: true
-          tags: ghcr.io/god-s-children/lumiere-api:${{ github.ref_name }}
+          name: image
+      - name: Publier l'image
+        run: |
+          image=ghcr.io/god-s-children/lumiere-api:$ETIQUETTE
+          gunzip -c image.tar.gz | docker load
+          docker tag api:essai "$image"
+          docker push "$image"
       - name: Déployer puis vérifier /v1/sante
         env:
           SSH_KEY: ${{ secrets.SERVEUR_SSH_KEY }}
           SSH_HOST: ${{ secrets.SERVEUR_SSH_HOST }}
+          SSH_EMPREINTE: ${{ secrets.SERVEUR_SSH_EMPREINTE }}
+          DOMAINE: ${{ secrets.LUMIERE_DOMAINE }}
         run: |
-          echo "Le déploiement SSH n'est lancé que lorsque la clé et l'hôte existent."
-          test -n "$SSH_HOST"
+          for secret in SSH_KEY SSH_HOST SSH_EMPREINTE DOMAINE; do
+            [ -n "${!secret}" ] || { echo "Secret absent : $secret (docs/runbooks/serveur.md)"; exit 1; }
+          done
+          umask 077
           mkdir -p ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/lumiere
-          chmod 600 ~/.ssh/lumiere
-          ssh -i ~/.ssh/lumiere -o StrictHostKeyChecking=accept-new "lumiere@$SSH_HOST" \
-            "cd /opt/lumiere && sed -i '/^API_TAG=/d' .env && echo 'API_TAG=${{ github.ref_name }}' >> .env && docker compose -f docker-compose.prod.yml pull && docker compose -f docker-compose.prod.yml up -d"
-          curl -f "https://api.${{ secrets.LUMIERE_DOMAINE }}/v1/sante"
+          printf '%s\n' "$SSH_EMPREINTE" > ~/.ssh/known_hosts
+          options=(-i ~/.ssh/lumiere -o StrictHostKeyChecking=yes)
+          cd apps/server
+          chmod 644 docker-compose.prod.yml Caddyfile
+          scp -p "${options[@]}" docker-compose.prod.yml Caddyfile exploitation/deployer.sh "lumiere@$SSH_HOST:/opt/lumiere/"
+          ssh "${options[@]}" "lumiere@$SSH_HOST" "/opt/lumiere/deployer.sh '$ETIQUETTE'"
+          curl -fsS --retry 10 --retry-delay 5 --retry-all-errors "https://api.$DOMAINE/v1/sante" | grep -F "\"version\":\"$ETIQUETTE\""

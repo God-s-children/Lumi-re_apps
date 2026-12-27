@@ -19,6 +19,8 @@ services:
     env_file: /opt/lumiere/.env
     environment:
       DOSSIER_SUPPRESSIONS: /suppressions
+      # Rendue par /v1/sante : dit quelle version tourne vraiment.
+      LUMIERE_VERSION: ${API_TAG}
     volumes:
       - /opt/lumiere/suppressions:/suppressions
     depends_on:

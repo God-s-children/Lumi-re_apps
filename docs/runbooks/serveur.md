@@ -15,8 +15,9 @@ L'instance Oracle Cloud n'est pas créée. La région, la carte bancaire et l'al
 2. Alerte budgétaire à 1 €, courriel aux deux développeurs.
 3. Enregistrement DNS `A` de `api.<domaine>` vers cette IP.
 4. Copier `docker-compose.prod.yml` et `Caddyfile`. Renseigner `.env` (`API_DOMAIN`, `POSTGRES_USER`, `DATABASE_URL`, `GOOGLE_WEB_CLIENT_ID`, `JWT_SECRET`, `SECRET_COMPTES`, `ALLOWED_ORIGIN`, `SENTRY_DSN`, `POSTGRES_PASSWORD`). **Ranger `SECRET_COMPTES` dans le coffre des deux développeurs** : sans lui, les comptes recréés après une panne changent d'identifiant. Créer le dossier où l'API note les comptes supprimés : `sudo install -d -o 65534 -g lumiere -m 2770 /opt/lumiere/suppressions`. `API_TAG` y est écrit par le déploiement ; pour un premier démarrage à la main, l'ajouter. `.env` doit finir par un retour à la ligne.
-5. `docker compose -f docker-compose.prod.yml up -d`, puis `curl -f https://api.<domaine>/v1/sante`.
-6. PostgreSQL ne publie aucun port. `nmap -p 5432` doit le montrer fermé.
+5. L'image de l'API est privée. Avec l'utilisateur `lumiere` : `docker login ghcr.io -u <compte GitHub>`, avec un jeton GitHub qui n'a que le droit `read:packages`. Noter sa date de fin : passé ce jour, plus aucun déploiement ne passe.
+6. `docker compose -f docker-compose.prod.yml up -d`, puis `curl -f https://api.<domaine>/v1/sante`.
+7. PostgreSQL ne publie aucun port. `nmap -p 5432` doit le montrer fermé.
 
 ## La voix hors d'un même Wi-Fi (LUM-172)
 
@@ -26,9 +27,24 @@ Le service `stun` dit à un téléphone son adresse publique. La voix ne passe p
 2. Depuis un poste, vérifier : `docker run --rm --entrypoint turnutils_stunclient coturn/coturn:4.7.0 <IP du serveur>`. La réponse `UDP reflexive addr` doit donner l'adresse publique du poste.
 3. Site : variable GitHub `STUN` = `stun:api.<domaine>:3478` (Settings, Secrets and variables, Actions, Variables). Android : `--dart-define=STUN=stun:api.<domaine>:3478` à la construction.
 
+## Déployer
+
+Pousser un tag `server-v<version>`. Le workflow `API` lance les tests, construit l'image sur une machine ARM64, essaie toute la pile de production, publie l'image, puis lance `deployer.sh` sur le serveur. Il y copie aussi `docker-compose.prod.yml` et `Caddyfile` : ne pas les modifier sur place.
+
+Secrets GitHub à créer une fois :
+
+| Secret | Valeur |
+| --- | --- |
+| `SERVEUR_SSH_KEY` | clé privée réservée au déploiement ; sa clé publique va dans `authorized_keys` de `lumiere` |
+| `SERVEUR_SSH_HOST` | adresse du serveur |
+| `SERVEUR_SSH_EMPREINTE` | résultat de `ssh-keyscan -t ed25519 <adresse>`, à comparer avec `/etc/ssh/ssh_host_ed25519_key.pub` sur le serveur |
+| `LUMIERE_DOMAINE` | le domaine, sans `api.` |
+
+**À trancher avant le premier déploiement** : le port 22 n'est ouvert qu'aux adresses des deux développeurs (LUM-141), or GitHub se connecte depuis des adresses qui changent. En l'état, la dernière étape sera refusée. En attendant, lancer `deployer.sh` à la main.
+
 ## Retour arrière
 
-Dans `/opt/lumiere/.env`, remettre l'étiquette précédente : `API_TAG=server-v<précédent>`. Puis `docker compose -f docker-compose.prod.yml up -d` et revérifier `/v1/sante`.
+`/v1/sante` donne la version en service. Sur le serveur : `/opt/lumiere/deployer.sh server-v<précédent>`. C'est aussi ce que fait le script tout seul quand une nouvelle version ne répond pas. Les migrations de la base ne sont pas défaites : une version ne doit donc jamais retirer une colonne que la précédente lit encore.
 
 ## Sauvegarde
 
