@@ -19,7 +19,7 @@ const int nextVerseMaxLength = 200;
 
 /// Une façon de couper un verset en deux, à une ponctuation.
 class VerseCut {
-  const VerseCut({required this.verse, required this.offset});
+  VerseCut({required this.verse, required this.offset});
 
   final Verse verse;
 
@@ -28,8 +28,8 @@ class VerseCut {
 
   /// Le début affiché, espace finale comprise : début + fin redonne
   /// exactement le verset.
-  String get beginning => verse.text.substring(0, offset);
-  String get ending => verse.text.substring(offset);
+  late final String beginning = verse.text.substring(0, offset);
+  late final String ending = verse.text.substring(offset);
 }
 
 /// Les versets d'un livre qu'on peut proposer comme choix.
@@ -134,6 +134,26 @@ class BookVerseChoices {
     ],
   );
 
+  final Map<String, String> _firstWordOf = {};
+
+  /// Le premier de [_words], ou vide : seul le début du texte est lu. Toutes
+  /// les fins de versets du livre passent par ici (LUM-053).
+  String _firstWord(String text) => _firstWordOf.putIfAbsent(text, () {
+    for (final m in _token.allMatches(text)) {
+      final n = normaliser(m[0]!);
+      if (n.isNotEmpty) return n.split(' ').first;
+    }
+    return '';
+  });
+
+  final Map<String, (bool, bool)> _shapeOf = {};
+
+  /// Majuscule au début, fin de phrase à la fin.
+  (bool, bool) _shape(String text) => _shapeOf.putIfAbsent(
+    text,
+    () => (_startsUpper(text), _endsSentence(text)),
+  );
+
   /// Un verset montré seul, hors de son passage : jamais un verset écarté
   /// ni un verset sensible hors contexte.
   bool canStandAlone(Verse v) =>
@@ -145,15 +165,21 @@ class BookVerseChoices {
   List<VerseCut> cutsOf(Verse verse) =>
       _cuts.putIfAbsent(verse.id, () => _computeCuts(verse));
 
-  static List<VerseCut> _computeCuts(Verse verse) => [
-    for (final m in _cutPoint.allMatches(verse.text))
-      // Une indication entre parenthèses n'est pas une suite de verset.
-      if (!verse.text.startsWith('(', m.end))
-        if (wordCount(verse.text.substring(0, m.end)) >= versePartMinWords)
-          if (wordCount(verse.text.substring(m.end)) case final n
-              when n >= versePartMinWords && n <= verseEndingMaxWords)
+  static List<VerseCut> _computeCuts(Verse verse) {
+    // La coupure suit une espace : aucun mot n'est à cheval, et les mots se
+    // comptent une seule fois pour toutes les coupures du verset.
+    final starts = _wordStarts(verse.text).toList();
+    return [
+      for (final m in _cutPoint.allMatches(verse.text))
+        // Une indication entre parenthèses n'est pas une suite de verset.
+        if (!verse.text.startsWith('(', m.end))
+          if (starts.where((s) => s < m.end).length case final before
+              when before >= versePartMinWords &&
+                  starts.length - before >= versePartMinWords &&
+                  starts.length - before <= verseEndingMaxWords)
             VerseCut(verse: verse, offset: m.end),
-  ];
+    ];
+  }
 
   /// Le verset juste après [verse] dans son chapitre, s'il peut être la
   /// bonne réponse ; `null` sinon.
@@ -263,8 +289,7 @@ class BookVerseChoices {
     bool sameFirstWord = false,
   }) {
     final fromOrdinal = _ordinal[from.id] ?? 0;
-    final upper = _startsUpper(correctText);
-    final closed = _endsSentence(correctText);
+    final shape = _shape(correctText);
     final correctWords = _words(correctText);
     final first = correctWords.isEmpty ? '' : correctWords.first;
 
@@ -283,9 +308,8 @@ class BookVerseChoices {
           for (final c in candidates(v)) {
             final text = c.$2;
             if ((text.length - correctText.length).abs() > slack) continue;
-            if (_startsUpper(text) != upper) continue;
-            if (_endsSentence(text) != closed) continue;
-            if (strict && _words(text).firstOrNull != first) continue;
+            if (_shape(text) != shape) continue;
+            if (strict && _firstWord(text) != first) continue;
             pool.add(c);
           }
         }
@@ -293,9 +317,9 @@ class BookVerseChoices {
         final shuffled = rng.shuffle(pool);
         final ordered = [
           for (final c in shuffled)
-            if (_words(c.$2).firstOrNull == first) c,
+            if (_firstWord(c.$2) == first) c,
           for (final c in shuffled)
-            if (_words(c.$2).firstOrNull != first) c,
+            if (_firstWord(c.$2) != first) c,
         ];
         final picked = <(Verse, String)>[];
         final usedVerses = <String>{};
@@ -336,10 +360,18 @@ Future<Map<String, VerseAnnotation>> loadAnnotations(
 ) async => {for (final v in verses) v.id: ?await corpus.annotation(v.id)};
 
 /// Nombre de mots de [text] (la ponctuation isolée ne compte pas).
-int wordCount(String text) => _word.allMatches(text).length;
+int wordCount(String text) => _wordStarts(text).length;
+
+/// Position de chaque mot de [text] : une suite sans espace qui contient une
+/// lettre ou un chiffre.
+Iterable<int> _wordStarts(String text) => _token
+    .allMatches(text)
+    .where((m) => _letterOrDigit.hasMatch(m[0]!))
+    .map((m) => m.start);
 
 final RegExp _cutPoint = RegExp(r'[,;:.!?]\s+');
-final RegExp _word = RegExp(r'\S*[\p{L}\p{N}]\S*', unicode: true);
+final RegExp _letterOrDigit = RegExp(r'[\p{L}\p{N}]', unicode: true);
+final RegExp _token = RegExp(r'\S+');
 final RegExp _firstLetter = RegExp(r'\p{L}', unicode: true);
 final RegExp _sentenceEnd = RegExp(r'[.!?…]\S?$');
 

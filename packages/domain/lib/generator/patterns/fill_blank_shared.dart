@@ -122,12 +122,21 @@ String leftWordBefore(String text, int start) {
     }
   }
   final end = i + 1;
-  while (i >= 0 && _lettre.hasMatch(text[i])) {
+  while (i >= 0 && _estLettre(text, i)) {
     i--;
   }
   final word = normaliser(text.substring(i + 1, end));
   if (word.isEmpty) return '';
   return elided ? "$word'" : word;
+}
+
+/// Les lettres courantes du français d'abord : l'expression régulière, plus
+/// lente, ne sert que pour les autres caractères (LUM-053).
+bool _estLettre(String text, int i) {
+  final c = text.codeUnitAt(i);
+  if (c < 0x80) return (c | 0x20) >= 0x61 && (c | 0x20) <= 0x7A;
+  if (c >= 0xC0 && c <= 0xFF) return c != 0xD7 && c != 0xF7;
+  return _lettre.hasMatch(text[i]);
 }
 
 final RegExp _lettre = RegExp(r'\p{L}', unicode: true);

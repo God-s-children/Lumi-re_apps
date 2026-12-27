@@ -8,6 +8,7 @@ import '../../text/normaliser.dart';
 import '../generator_version.dart';
 import '../grid.dart';
 import '../prng.dart';
+import '../verse_ref.dart';
 import 'who.dart';
 
 /// Sujet de l'affirmation VF.
@@ -56,15 +57,17 @@ Question? generateTrueFalse({
 
   // Le mot est dans le nom de la bonne réponse : l'affirmation ne se
   // discute que si un autre nom du livre le contient aussi (#229).
+  final otherNamesake = oncePerEntity(
+    (e) =>
+        e.id != correct.id &&
+        normaliser(e.displayName) != normaliser(correct.displayName) &&
+        isNamesake(quoteOrForm, e),
+  );
   final namesakes =
       subject == TrueFalseSubject.mention && formInName(quoteOrForm, correct)
       ? [
           for (final o in bookOccurrences)
-            if (o.entity.id != correct.id &&
-                normaliser(o.entity.displayName) !=
-                    normaliser(correct.displayName) &&
-                isNamesake(quoteOrForm, o.entity))
-              o,
+            if (otherNamesake(o.entity)) o,
         ]
       : null;
 
@@ -155,21 +158,26 @@ Entity? _pickFalseEntity({
 }) {
   final correctNorm = normaliser(correct.displayName);
   final start = _vfWidenOrder.indexOf(proximity);
+  final samePericope = SamePericope(verse.id, pericopes);
+  final canOppose = oncePerEntity(
+    (e) =>
+        e.id != correct.id &&
+        e.type == correct.type &&
+        normaliser(e.displayName) != correctNorm &&
+        !notOpposable(e, correct),
+  );
 
   for (var i = start; i < _vfWidenOrder.length; i++) {
     final level = _vfWidenOrder[i];
     final byId = <String, Entity>{};
     for (final o in bookOccurrences) {
-      if (o.entity.id == correct.id) continue;
-      if (o.entity.type != correct.type) continue;
-      if (normaliser(o.entity.displayName) == correctNorm) continue;
-      if (notOpposable(o.entity, correct)) continue;
+      if (!canOppose(o.entity)) continue;
       if (!_matchesVfProximity(
         level: level,
         occurrence: o,
         verse: verse,
         verseOrdinal: verseOrdinal,
-        pericopes: pericopes,
+        samePericope: samePericope,
         contextVerseIds: contextVerseIds,
         sameRoleEntityIds: sameRoleEntityIds,
       )) {
@@ -189,7 +197,7 @@ bool _matchesVfProximity({
   required WhoEntityOccurrence occurrence,
   required Verse verse,
   required int verseOrdinal,
-  required List<Pericope> pericopes,
+  required SamePericope samePericope,
   required List<String> contextVerseIds,
   required Set<String> sameRoleEntityIds,
 }) {
@@ -201,49 +209,17 @@ bool _matchesVfProximity({
     case DistractorProximity.close:
       return occurrence.chapter == verse.chapter;
     case DistractorProximity.neighbor:
-      return _samePericope(occurrence.verseId, verse.id, pericopes) ||
-          (occurrence.ordinal - verseOrdinal).abs() <= 5;
+      return (occurrence.ordinal - verseOrdinal).abs() <= 5 ||
+          samePericope.contains(occurrence.verseId);
     case DistractorProximity.veryClose:
-      final samePericope = _samePericope(
-        occurrence.verseId,
-        verse.id,
-        pericopes,
-      );
-      if (!samePericope && !contextVerseIds.contains(occurrence.verseId)) {
+      if (!samePericope.contains(occurrence.verseId) &&
+          !contextVerseIds.contains(occurrence.verseId)) {
         return false;
       }
       // Même rôle (locuteur / mention) quand l'info est fournie.
       if (sameRoleEntityIds.isEmpty) return true;
       return sameRoleEntityIds.contains(occurrence.entity.id);
   }
-}
-
-bool _samePericope(String a, String b, List<Pericope> pericopes) {
-  for (final p in pericopes) {
-    if (_inPericope(a, p) && _inPericope(b, p)) return true;
-  }
-  return false;
-}
-
-bool _inPericope(String verseId, Pericope p) {
-  final v = _parseRef(verseId);
-  final a = _parseRef(p.firstVerseId);
-  final b = _parseRef(p.lastVerseId);
-  if (v == null || a == null || b == null) return false;
-  if (v.$1 != a.$1) return false;
-  final key = v.$2 * 1000 + v.$3;
-  final lo = a.$2 * 1000 + a.$3;
-  final hi = b.$2 * 1000 + b.$3;
-  return key >= lo && key <= hi;
-}
-
-(String, int, int)? _parseRef(String id) {
-  final parts = id.split('.');
-  if (parts.length != 3) return null;
-  final c = int.tryParse(parts[1]);
-  final n = int.tryParse(parts[2]);
-  if (c == null || n == null) return null;
-  return (parts[0], c, n);
 }
 
 int? _ordinalOf(String verseId, List<WhoEntityOccurrence> pool) {
