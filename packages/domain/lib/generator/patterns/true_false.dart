@@ -49,9 +49,11 @@ Question? generateTrueFalse({
   if (start < 0 || end < start || end >= verse.text.length) return null;
   final quoteOrForm = quoteForPrompt(verse.text.substring(start, end + 1));
   if (quoteOrForm.isEmpty) return null;
-  // « Jésus » désigne Jésus : rien à vérifier.
+  // « Jésus » désigne Jésus : rien à vérifier. De même quand le verset
+  // écrit le nom complet (« Jacques, fils de Zébédée »).
   if (subject == TrueFalseSubject.mention &&
-      formIsDisplayName(quoteOrForm, correct)) {
+      (formIsDisplayName(quoteOrForm, correct) ||
+          fullNameWritten(verse.text, start, end, correct))) {
     return null;
   }
 
