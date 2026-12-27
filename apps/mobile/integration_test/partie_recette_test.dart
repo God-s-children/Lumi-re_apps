@@ -12,6 +12,7 @@
 // étant démarrée sur le poste (apps/server/test/serveur_essai.dart) :
 //   flutter test integration_test/partie_recette_test.dart -d <appareil> \
 //     --dart-define=API_ESSAI=http://10.0.2.2:8099
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:domain/domain.dart';
@@ -39,6 +40,7 @@ class _Joueur {
   var session = const SessionCompte();
   final recus = <Map<String, Object?>>[];
   WebSocketChannel? _canal;
+  Timer? _presence;
 
   late final salon = ClientSalon(
     session: () => session,
@@ -74,9 +76,18 @@ class _Joueur {
           recus.add(Map<String, Object?>.from(jsonDecode('$brut') as Map)),
       onError: (_) {},
     );
+    // Comme l'application : sans ce signe, le serveur compte le joueur absent
+    // après une minute, même s'il répond.
+    _presence = Timer.periodic(
+      const Duration(seconds: 20),
+      (_) => canal.sink.add(jsonEncode({'type': 'vu'})),
+    );
   }
 
-  Future<void> couper() async => _canal?.sink.close();
+  Future<void> couper() async {
+    _presence?.cancel();
+    await _canal?.sink.close();
+  }
 
   bool aRecu(String type, [int? index]) => _tous(type, index).isNotEmpty;
 
