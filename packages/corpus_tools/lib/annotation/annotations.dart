@@ -40,6 +40,14 @@ const Set<String> statutsAnnotation = {'propose', 'valide', 'corrige'};
 /// Statuts d'un livre dans `livre.yaml`.
 const Set<String> statutsLivre = {'en_cours', 'termine'};
 
+/// Les relectures à consigner dans `livre.yaml` avant de terminer un livre.
+const List<String> relecturesLivre = [
+  'relecture_mentions',
+  'relecture_locuteurs',
+  'relecture_evenements',
+  'relecture_pericopes',
+];
+
 /// Type attendu pour chaque préfixe d'identifiant d'entité.
 const Map<String, String> typeParPrefixe = {
   'PERS': 'personne',
@@ -57,23 +65,35 @@ final RegExp _idPericope = RegExp(r'^PER:[a-z0-9]+(-[a-z0-9]+)*$');
 /// Vérifie les annotations d'un livre.
 ///
 /// [versets] : identifiant et texte de chaque verset du livre, dans l'ordre.
+/// Avec [termine], le livre est jugé comme s'il était marqué « termine ».
 List<ErreurAnnotation> verifierAnnotationsLivre(
   Directory dossier,
-  List<(String, String)> versets,
-) => _Controle(dossier, versets).verifier();
+  List<(String, String)> versets, {
+  bool termine = false,
+}) => _Controle(dossier, versets, exigerTermine: termine).verifier();
 
 /// Vérifie tous les livres de [dossierAnnotations]. [versetsParLivre] donne,
 /// pour chaque code OSIS, les versets du livre dans l'ordre.
+///
+/// Avec [livre], seul ce livre est contrôlé ; ne pas le trouver est une
+/// erreur, pour qu'un contrôle qui n'a rien lu ne passe jamais au vert.
+/// [termine] : voir [verifierAnnotationsLivre].
 List<ErreurAnnotation> verifierAnnotations(
   Directory dossierAnnotations,
-  Map<String, List<(String, String)>> versetsParLivre,
-) {
+  Map<String, List<(String, String)>> versetsParLivre, {
+  String? livre,
+  bool termine = false,
+}) {
+  if (livre != null && !livresAnnotes(dossierAnnotations).contains(livre)) {
+    return [ErreurAnnotation(livre, null, 'aucune annotation pour ce livre')];
+  }
   if (!dossierAnnotations.existsSync()) return const [];
   final erreurs = <ErreurAnnotation>[];
   final livres = dossierAnnotations.listSync().whereType<Directory>().toList()
     ..sort((a, b) => a.path.compareTo(b.path));
   for (final dossier in livres) {
     final osis = p.basename(dossier.path);
+    if (livre != null && osis != livre) continue;
     final versets = versetsParLivre[osis];
     if (versets == null) {
       erreurs.add(
@@ -81,7 +101,9 @@ List<ErreurAnnotation> verifierAnnotations(
       );
       continue;
     }
-    erreurs.addAll(verifierAnnotationsLivre(dossier, versets));
+    erreurs.addAll(
+      verifierAnnotationsLivre(dossier, versets, termine: termine),
+    );
   }
   return erreurs;
 }
@@ -96,13 +118,17 @@ List<String> livresAnnotes(Directory dossierAnnotations) {
 }
 
 class _Controle {
-  _Controle(this.dossier, List<(String, String)> versets)
-    : livre = p.basename(dossier.path),
-      textes = {for (final (id, texte) in versets) id: texte},
-      rangs = {for (var i = 0; i < versets.length; i++) versets[i].$1: i},
-      ordre = [for (final (id, _) in versets) id];
+  _Controle(
+    this.dossier,
+    List<(String, String)> versets, {
+    required this.exigerTermine,
+  }) : livre = p.basename(dossier.path),
+       textes = {for (final (id, texte) in versets) id: texte},
+       rangs = {for (var i = 0; i < versets.length; i++) versets[i].$1: i},
+       ordre = [for (final (id, _) in versets) id];
 
   final Directory dossier;
+  final bool exigerTermine;
   final String livre;
   final Map<String, String> textes;
   final Map<String, int> rangs;
@@ -267,7 +293,33 @@ class _Controle {
         ),
       );
     }
-    termine = statut == 'termine';
+    termine = exigerTermine || statut == 'termine';
+    if (termine) _relectures(contenu);
+  }
+
+  /// Un livre terminé a été relu par deux personnes, et leurs noms sont
+  /// consignés (LUM-033 à LUM-036).
+  void _relectures(YamlMap contenu) {
+    for (final cle in relecturesLivre) {
+      final relecture = contenu[cle];
+      final table = relecture is YamlMap
+          ? relecture
+          : const <Object?, Object?>{};
+      final premiere = table['premiere'] ?? table['redacteur'];
+      final seconde = table['seconde'];
+      final probleme = premiere == null
+          ? 'la première relecture n’est pas consignée'
+          : seconde == null
+          ? 'la seconde relecture n’est pas consignée'
+          : premiere == seconde
+          ? 'les deux relectures sont de la même personne ($premiere)'
+          : null;
+      if (probleme != null) {
+        erreurs.add(
+          ErreurAnnotation(_nom('livre.yaml'), null, '« $cle » : $probleme'),
+        );
+      }
+    }
   }
 
   void _entites() {

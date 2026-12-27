@@ -37,7 +37,7 @@ Future<void> main(List<String> arguments) async {
     case 'noms-propres':
       _nomsPropres();
     case 'annotations' when arguments.length > 1 && arguments[1] == 'check':
-      _annotationsCheck(arguments.length > 2 ? arguments[2] : null);
+      _annotationsCheck(arguments.sublist(2));
     case 'preannoter' when arguments.length > 1:
       _preannoter(arguments[1]);
     case 'preannoter-locuteurs' when arguments.length > 1:
@@ -120,19 +120,55 @@ void _nomsPropres() {
     ..writeln('Liste : ${p.relative(sortie.path, from: racine.path)}');
 }
 
-/// `annotations check [dossier]` : contrôle `data/annotations/` (ou le
-/// dossier donné, relatif à la racine du dépôt).
-void _annotationsCheck(String? dossierDonne) {
+/// `annotations check [dossier] [--livre <Livre>] [--termine]` : contrôle
+/// `data/annotations/` (ou le dossier donné, relatif à la racine du dépôt).
+void _annotationsCheck(List<String> options) {
+  String? dossierDonne;
+  String? livre;
+  var termine = false;
+  var invalide = false;
+  for (var i = 0; i < options.length; i++) {
+    final option = options[i];
+    if (option == '--livre' && i + 1 < options.length) {
+      livre = options[++i];
+    } else if (option == '--termine') {
+      termine = true;
+    } else if (!option.startsWith('--') && dossierDonne == null) {
+      dossierDonne = option;
+    } else {
+      invalide = true;
+    }
+  }
+  if (invalide) {
+    stderr.writeln(
+      'Usage : annotations check [dossier] [--livre <code OSIS>] [--termine]',
+    );
+    exitCode = 64;
+    return;
+  }
   final racine = trouverRacine(Directory.current);
   final dossier = Directory(
     p.join(racine.path, dossierDonne ?? p.join('data', 'annotations')),
   );
+  if (!dossier.existsSync()) {
+    stderr.writeln('Dossier introuvable : ${dossier.path}');
+    exitCode = 1;
+    return;
+  }
   final versetsParLivre = <String, List<(String, String)>>{};
   for (final (id, texte) in textesVersets(p.join(racine.path, 'data'))) {
     versetsParLivre.putIfAbsent(id.split('.').first, () => []).add((id, texte));
   }
-  final livres = livresAnnotes(dossier);
-  final erreurs = verifierAnnotations(dossier, versetsParLivre);
+  final livres = [
+    for (final l in livresAnnotes(dossier))
+      if (livre == null || l == livre) l,
+  ];
+  final erreurs = verifierAnnotations(
+    dossier,
+    versetsParLivre,
+    livre: livre,
+    termine: termine,
+  );
   stdout.writeln(
     livres.isEmpty
         ? 'Aucun livre annoté dans '

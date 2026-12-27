@@ -13,10 +13,12 @@ Commandes :
   noms-propres
            extrait les noms propres candidats dans
            build/noms_propres_candidats.csv, à relire dans LUM-022 (LUM-021)
-  annotations check [dossier]
+  annotations check [dossier] [--livre <Livre>] [--termine]
            contrôle les fichiers d'annotation de data/annotations/ (ou du
            dossier donné) : versets, entités, formes, rangs, péricopes,
-           statuts (LUM-030)
+           statuts (LUM-030). --livre n'en contrôle qu'un ; --termine dit
+           ce qui manque pour le marquer « termine », secondes relectures
+           comprises
   eligibilite
            statut d'éligibilité de chaque verset ; statistiques livre par
            livre dans build/rapport_eligibilite.md (LUM-023)

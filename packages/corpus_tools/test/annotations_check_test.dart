@@ -10,6 +10,14 @@ import 'package:corpus_tools/usfm/usfm_parser.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 
+/// Les relectures d'un livre terminé, faites par deux personnes.
+const relectures = '''
+relecture_mentions: {premiere: A, seconde: B}
+relecture_locuteurs: {premiere: B, seconde: A}
+relecture_evenements: {redacteur: A, seconde: B}
+relecture_pericopes: {premiere: B, seconde: A}
+''';
+
 /// Livre factice « Mark » de 4 versets.
 const versets = [
   ('Mark.1.1', 'Jean baptisait dans le Jourdain.'),
@@ -44,7 +52,9 @@ List<String> controler(
   final dossier = Directory(p.join(racine.path, 'Mark'))
     ..createSync(recursive: true);
   final tous = {
-    'livre.yaml': 'livre: Mark\nstatut: $statut\n',
+    'livre.yaml':
+        'livre: Mark\nstatut: $statut\n'
+        '${statut == 'termine' ? relectures : ''}',
     'entites.yaml': entites,
     ...fichiers,
   };
@@ -229,6 +239,49 @@ void main() {
       'Mark/locuteurs.yaml, entrée 1 : statut « propose » interdit : le livre '
           'est marqué « termine »',
     ]);
+  });
+
+  const complet = '- {id: PER:a, titre: A, debut: Mark.1.1, fin: Mark.1.4}\n';
+
+  test('livre terminé : deux relecteurs différents, consignés (LUM-033)', () {
+    expect(controler({'pericopes.yaml': complet}, statut: 'termine'), isEmpty);
+    expect(
+      controler({
+        'livre.yaml': '''
+livre: Mark
+statut: termine
+relecture_mentions: {premiere: A, seconde: null}
+relecture_locuteurs: {premiere: A, seconde: A}
+relecture_evenements: {redacteur: A, seconde: B}
+''',
+        'pericopes.yaml': complet,
+      }),
+      [
+        contains('« relecture_mentions » : la seconde relecture'),
+        contains('« relecture_locuteurs » : les deux relectures sont de la '),
+        contains('« relecture_pericopes » : la première relecture'),
+      ],
+    );
+  });
+
+  test('contrôler un livre en cours comme s’il était terminé', () {
+    controler({'pericopes.yaml': complet});
+    final parLivre = {'Mark': versets};
+    expect(verifierAnnotations(racine, parLivre, livre: 'Mark'), isEmpty);
+    expect(
+      verifierAnnotations(racine, parLivre, livre: 'Mark', termine: true),
+      hasLength(relecturesLivre.length),
+    );
+  });
+
+  test('un livre sans annotation est une erreur, pas un contrôle vert', () {
+    controler({});
+    expect(
+      verifierAnnotations(racine, {
+        'Mark': versets,
+      }, livre: 'Marc').map((e) => '$e'),
+      ['Marc : aucune annotation pour ce livre'],
+    );
   });
 
   test('péricopes : statut facultatif, « propose » interdit dans un livre '
