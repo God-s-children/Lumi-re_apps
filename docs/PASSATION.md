@@ -1,5 +1,15 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : la recette de J5 jouée à chaque PR (LUM-149)
+
+**Fait (branche `lum-149-recette-j5`, depuis `main`)**
+- `integration_test/j5_recette_test.dart` joue les cinq étapes du ticket dans la vraie application, contre la vraie API : série hors ligne puis connexion, second appareil, retour, déconnexion, suppression. La CI le lance sans appareil par `test/sync/recette_j5_test.dart`.
+- Défaut trouvé par ce test et corrigé : pendant les 15 minutes qui suivent la suppression d'un compte, un second appareil encore connecté recevait une erreur 500 en envoyant ses réponses. Le serveur répond maintenant 401, et l'appareil demande tout de suite de se reconnecter, sans rien perdre.
+
+**Reste (le ticket reste ouvert)** : la recette à la main sur un vrai Android et dans Chrome (liste dans `docs/runbooks/serveur.md`), puis, quand l'instance existera, la première sauvegarde, sa restauration et l'essai de l'alerte.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : la matrice repassée sur `main` (LUM-111)
 
 **Fait (branche `lum-111-matrice-tout-fusionne`, depuis `main`)** : le scénario de LUM-094 joué dans Chromium, Firefox et WebKit, une fois tout fusionné, et une série complète dans chacun des 66 livres (Chromium). Aucune anomalie. Détail : `docs/qualite/matrice.md`.
