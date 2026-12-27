@@ -98,6 +98,29 @@ bool formIsDisplayName(String form, Entity entity) {
   return sansArticle(form) == sansArticle(entity.displayName);
 }
 
+/// Le mot cité (de [start] à [end] inclus dans [text]) fait partie du nom
+/// complet de [entity], écrit en toutes lettres dans le verset : « Jacques »
+/// dans « il vit Jacques, fils de Zébédée ». La réponse est à l'écran.
+bool fullNameWritten(String text, int start, int end, Entity entity) {
+  final form = normaliser(text.substring(start, end + 1));
+  if (form.isEmpty) return false;
+  final name =
+      ' ${normaliser(entity.displayName.trim().replaceFirst(_leadingArticle, ''))} ';
+  final before = ' ${normaliser(text.substring(0, start))} ';
+  final after = ' ${normaliser(text.substring(end + 1))} ';
+  for (
+    var i = name.indexOf(' $form ');
+    i >= 0;
+    i = name.indexOf(' $form ', i + 1)
+  ) {
+    if (before.endsWith(name.substring(0, i + 1)) &&
+        after.startsWith(name.substring(i + 1 + form.length))) {
+      return true;
+    }
+  }
+  return false;
+}
+
 /// Mots qui ne nomment personne à eux seuls.
 const _emptyNameWords = {
   'le', 'la', 'les', 'l', 'un', 'une', 'de', 'du', 'des', 'd', 'et', 'a', //
@@ -205,7 +228,9 @@ Question? generateWho({
   final rng = Prng(seed);
   final quoteOrForm = quoteForPrompt(verse.text.substring(start, end + 1));
   if (quoteOrForm.isEmpty) return null;
-  if (kind == WhoKind.mention && formIsDisplayName(quoteOrForm, correct)) {
+  if (kind == WhoKind.mention &&
+      (formIsDisplayName(quoteOrForm, correct) ||
+          fullNameWritten(verse.text, start, end, correct))) {
     return null;
   }
   // D26 : le nom de celui qui parle est à l'écran, la réponse aussi.

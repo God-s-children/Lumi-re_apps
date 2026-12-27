@@ -82,6 +82,25 @@ void main() {
     }
   });
 
+  test('l’énoncé annonce un mot ou plusieurs (LUM-094)', () async {
+    final vus = <int>{};
+    for (final id in verses.keys) {
+      for (final ligne in [4, 7, 10]) {
+        final q = await gen(id, ligne, 1);
+        if (q == null) continue;
+        vus.add(q.blankCount);
+        expect(
+          q.prompt,
+          q.blankCount == 1
+              ? endsWith('le mot manquant.')
+              : endsWith('les mots manquants.'),
+          reason: '$id, ligne $ligne',
+        );
+      }
+    }
+    expect(vus, containsAll([1, 2]));
+  });
+
   test('la première forme acceptée est le texte exact du verset', () async {
     final q = (await _firstQuestion(gen, 4))!;
     final verse = verses[q.passageVerseId!]!;
