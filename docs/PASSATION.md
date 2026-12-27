@@ -302,6 +302,19 @@
 
 ---
 
+## 27 décembre 2026 — Elie224 (Dev A) : Marc, troisième passage à approuver (LUM-036, LUM-110)
+
+**Fait (branche `lum-036-marc-second-passage`, à fusionner après #324)**
+- Huit versets sensibles de plus, comme leurs parallèles dans Matthieu : 6:25, 7:11, 7:27, 8:16, 8:33, 13:6, 13:21, 14:44 (56 au total).
+- Deux liens trompeurs retirés : « Satan » (8:33, dit à Pierre) et « Élie » (9:13, à propos de Jean-Baptiste).
+- Deux titres précisés (3:7-12 et 3:31-35), et 124 versets à deux titres dans `hors_episode.yaml`.
+
+**Vérifié** : 260 séries tirées. Questions d'épisode sur un verset à deux titres : 34 sur 221 avant, aucune sur 224 après.
+
+**Reste** : l'accord de Djo145, premier relecteur des titres et des versets sensibles (lignes ☐ de `docs/relecture/marc-pericopes.md`), et la seconde relecture des noms. Rien ne change dans le jeu avant la prochaine version du corpus. Le reniement de Pierre garde sa place dans la suite des événements : à décider.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : l'application prête pour les nouveaux patrons (LUM-229, D26)
 
 **Fait (branche `lum-229-application`, depuis `main`)**
