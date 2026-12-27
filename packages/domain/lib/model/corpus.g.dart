@@ -120,6 +120,7 @@ _VerseAnnotation _$VerseAnnotationFromJson(Map<String, dynamic> json) =>
       difficulty: (json['difficulty'] as num).toDouble(),
       level: (json['level'] as num?)?.toInt(),
       sensitiveOutOfContext: json['sensitive_out_of_context'] as bool? ?? false,
+      excludedFromEpisode: json['excluded_from_episode'] as bool? ?? false,
     );
 
 Map<String, dynamic> _$VerseAnnotationToJson(_VerseAnnotation instance) =>
@@ -132,6 +133,7 @@ Map<String, dynamic> _$VerseAnnotationToJson(_VerseAnnotation instance) =>
       'difficulty': instance.difficulty,
       'level': instance.level,
       'sensitive_out_of_context': instance.sensitiveOutOfContext,
+      'excluded_from_episode': instance.excludedFromEpisode,
     };
 
 _LevelAllocation _$LevelAllocationFromJson(Map<String, dynamic> json) =>

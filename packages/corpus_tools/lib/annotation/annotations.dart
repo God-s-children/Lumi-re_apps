@@ -3,7 +3,7 @@
 /// Format décrit dans `docs/annotation/format.md`. Un dossier par livre
 /// (code OSIS) dans `data/annotations/`, avec `livre.yaml`, `entites.yaml`,
 /// `mentions.yaml`, `locuteurs.yaml`, `evenements.yaml`, `pericopes.yaml`
-/// et `sensibles.yaml`. Un fichier absent vaut une liste vide.
+/// `sensibles.yaml` et `hors_episode.yaml`. Un fichier absent vaut une liste vide.
 library;
 
 import 'dart:io';
@@ -119,7 +119,8 @@ class _Controle {
     _locuteurs();
     _evenements();
     _pericopes();
-    _sensibles();
+    _versetsAvecRaison('sensibles.yaml');
+    _versetsAvecRaison('hors_episode.yaml');
     return erreurs;
   }
 
@@ -511,8 +512,7 @@ class _Controle {
     }
   }
 
-  void _sensibles() {
-    const f = 'sensibles.yaml';
+  void _versetsAvecRaison(String f) {
     final vus = <String>{};
     for (final (n, e) in _entrees(f)) {
       final verset = _verset(f, n, e, 'verset');

@@ -534,11 +534,7 @@ bool _patternPossible(
           remaining.any((id) => _hasOnePlace(id, ctx));
     case PatternId.episode:
       if (ctx.pericopes.isEmpty || !book.hasTierB) return false;
-      return remaining.any(
-        (id) =>
-            _hasOnePlace(id, ctx) &&
-            ctx.pericopes.any((p) => _inPericope(id, p)),
-      );
+      return remaining.any((id) => _hasOneEpisode(id, ctx));
     case PatternId.who:
       if (!book.hasTierB) return false;
       final spoken = {for (final s in ctx.speakers) s.verseId};
@@ -570,6 +566,12 @@ bool _patternPossible(
       return inLevel.any((s) => bySeq[s]!.length >= need);
   }
 }
+
+/// Vrai si « De quel épisode ? » n'a qu'une bonne réponse pour ce verset.
+bool _hasOneEpisode(String verseId, _GenCtx ctx) =>
+    _hasOnePlace(verseId, ctx) &&
+    !(ctx.annotations[verseId]?.excludedFromEpisode ?? false) &&
+    ctx.pericopes.any((p) => _inPericope(verseId, p));
 
 /// Faux si le même texte se lit ailleurs dans le livre : « quel chapitre ? »
 /// et « quel épisode ? » auraient alors plusieurs bonnes réponses.
@@ -610,9 +612,7 @@ List<String> _versePoolFor({
     case PatternId.episode:
       return [
         for (final id in remaining)
-          if (_hasOnePlace(id, ctx) &&
-              ctx.pericopes.any((p) => _inPericope(id, p)))
-            id,
+          if (_hasOneEpisode(id, ctx)) id,
       ];
     case PatternId.who:
       final spoken = {for (final s in ctx.speakers) s.verseId};

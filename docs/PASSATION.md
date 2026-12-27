@@ -1,5 +1,18 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : versets à deux titres écartés de « De quel épisode ? » (LUM-110)
+
+**Fait (branche `lum-110-versets-a-deux-titres`, à fusionner après #323)**
+- Nouveau fichier d'annotation `hors_episode.yaml` (verset et raison, format dans `docs/annotation/format.md`) : ses versets ne servent jamais à « De quel épisode ? » et gardent les autres questions.
+- `corpus.sqlite` : colonne `verse_annotations.hors_episode`. `SqlCorpusRepository` lit aussi un corpus sans cette colonne : le corpus 0.2.1 embarqué marche sans changement.
+- Exode : 87 versets (listes d'objets du tabernacle, lois répétées, pains sans levain).
+
+**Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode.
+
+**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les six autres livres n'ont pas encore de liste.
+
+---
+
 ## 26 décembre 2026 — Elie224 (Dev A) : deux questions à double réponse corrigées (LUM-110)
 
 **Fait (branche `lum-110-homonymes-et-versets-proches`, à fusionner après #320)**

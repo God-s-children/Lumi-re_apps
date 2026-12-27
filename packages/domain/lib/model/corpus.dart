@@ -151,6 +151,10 @@ abstract class VerseAnnotation with _$VerseAnnotation {
     /// Vrai si le verset peut être mal compris sans son contexte : il est
     /// toujours affiché avec des versets voisins (GEN-07).
     @Default(false) bool sensitiveOutOfContext,
+
+    /// Vrai si le verset convient aussi au titre d'un autre épisode : il ne
+    /// sert jamais à « De quel épisode ? » (LUM-110).
+    @Default(false) bool excludedFromEpisode,
   }) = _VerseAnnotation;
 
   factory VerseAnnotation.fromJson(Map<String, dynamic> json) =>
