@@ -1,14 +1,23 @@
 # Passation entre développeurs
 
-## 26 décembre 2026 — Elie224 (Dev A) : points douteux de Matthieu corrigés (LUM-039)
+## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
-**Fait (branche `lum-039-matthieu-relecture`, depuis `main`)**
-- « Pierre renie Jésus trois fois » sort de la suite des derniers jours : Luc raconte le reniement avant le sanhédrin, Matthieu après.
-- Quatre liens trompeurs sont retirés : « Satan » (16:23, dit à Pierre), « Élie » (11:14 et 17:12, à propos de Jean-Baptiste) et « Christ » (24:5, dit par des séducteurs). Ne pas les remettre si `preannoter` les propose de nouveau.
-- Cinq titres de passage sont précisés et 17:9 rejoint « La transfiguration ». 10:6 devient sensible, comme 10:5 et 15:24.
-- Second passage, chapitre par chapitre (27 décembre) : 22 titres précisés, parce qu'ils convenaient à un autre passage ou oubliaient une partie du texte ; huit versets sensibles de plus (15:26, 16:23, 21:25, 21:26, 23:32, 26:5, 27:21, 28:14), soit 94.
+**Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.
+- Deux patrons de plus, sur les 66 livres : « Comment ce verset se termine-t-il ? » et « Quel verset vient juste après celui-ci ? ». Tous les choix sont des textes exacts du même livre.
+- La grille prend les poids de D26. Une série n'a plus qu'une réponse « Jésus » à « Qui… ».
+- « Qui a dit… » : pas de question si le nom de celui qui parle se lit dans le verset ou son contexte.
+- « Qui est désigné par… » : si le mot est dans le nom de la réponse, un autre choix le contient aussi ; sans homonyme dans le livre, pas de question. Même règle pour le vrai ou faux.
+- « Remettre dans l'ordre » : un événement du niveau suffit, la même séquence le complète. Les événements d'un autre niveau vont dans `contextVerseIds` : ils ne deviennent pas « vus », et ni l'écran ni le serveur ne les montrent avant la réponse.
+- 45 secondes en partie pour « le verset suivant », 30 pour « la suite du verset ».
 
-**Reste** : 225 versets qui conviennent à deux titres sont relevés, mais pas encore dans le dépôt : la règle qui les écarte (`hors_episode.yaml`) est dans la PR #324. Marc 7:27 et 8:33 disent la même chose que 15:26 et 16:23 et ne sont pas sensibles : à revoir. Puis la première relecture humaine de tout le livre, puis la seconde. Matthieu reste hors du corpus. À décider : Marc a le même ordre pour le reniement (il est déjà dans le jeu) et le même lien « Satan » en 8:33. Des versets presque identiques (13:42 et 13:50) gardent deux titres possibles : il faudrait une règle dans le générateur. Autre défaut du générateur, vu au tirage : quand un verset nomme deux personnes du même nom (les deux Marie de 27:61), « Vrai ou faux » peut attendre une mauvaise réponse. Marc 15:40, 15:47 et 16:1 ont le même cas et sont dans le jeu.
+**Mesuré** sur les sept livres annotés, deux séries par niveau, avant puis après :
+- « Remettre dans l'ordre » : 8 questions, puis 116. Tous les livres en ont.
+- « Qui est désigné par… » trahie par le nom : 42 sur 83, puis 0 sur 131.
+- Sur les 66 livres, aucune série vide.
+
+**Ordre de mise en ligne** : l'application avec #290 d'abord, puis le serveur avec ces patrons, puis l'application qui les crée.
+
+**Reste** : la première partie de D26 (trous sur les noms et les nombres seulement). Elle demande un travail sur le corpus et une liste relue à la main : une autre PR.
 
 ---
 
@@ -109,6 +118,18 @@
 - Pendant une partie, la présence d'un joueur est notée au plus une fois toutes les 5 secondes. L'application envoie son signal toutes les 20 secondes et l'absence se compte à 60 : rien ne change pour les joueurs.
 
 **Reste** : un message écrit lit encore la base avant sa propre limite de débit. À reprendre après la fusion de #291, qui modifie ces lignes.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : points douteux de Matthieu corrigés (LUM-039)
+
+**Fait (branche `lum-039-matthieu-relecture`, depuis `main`)**
+- « Pierre renie Jésus trois fois » sort de la suite des derniers jours : Luc raconte le reniement avant le sanhédrin, Matthieu après.
+- Quatre liens trompeurs sont retirés : « Satan » (16:23, dit à Pierre), « Élie » (11:14 et 17:12, à propos de Jean-Baptiste) et « Christ » (24:5, dit par des séducteurs). Ne pas les remettre si `preannoter` les propose de nouveau.
+- Cinq titres de passage sont précisés et 17:9 rejoint « La transfiguration ». 10:6 devient sensible, comme 10:5 et 15:24.
+- Second passage, chapitre par chapitre (27 décembre) : 22 titres précisés, parce qu'ils convenaient à un autre passage ou oubliaient une partie du texte ; huit versets sensibles de plus (15:26, 16:23, 21:25, 21:26, 23:32, 26:5, 27:21, 28:14), soit 94.
+
+**Reste** : 225 versets qui conviennent à deux titres sont relevés, mais pas encore dans le dépôt : la règle qui les écarte (`hors_episode.yaml`) est dans la PR #324. Marc 7:27 et 8:33 disent la même chose que 15:26 et 16:23 et ne sont pas sensibles : à revoir. Puis la première relecture humaine de tout le livre, puis la seconde. Matthieu reste hors du corpus. À décider : Marc a le même ordre pour le reniement (il est déjà dans le jeu) et le même lien « Satan » en 8:33. Des versets presque identiques (13:42 et 13:50) gardent deux titres possibles : il faudrait une règle dans le générateur. Autre défaut du générateur, vu au tirage : quand un verset nomme deux personnes du même nom (les deux Marie de 27:61), « Vrai ou faux » peut attendre une mauvaise réponse. Marc 15:40, 15:47 et 16:1 ont le même cas et sont dans le jeu.
 
 ---
 
