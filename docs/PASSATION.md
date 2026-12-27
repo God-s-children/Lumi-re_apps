@@ -1,17 +1,23 @@
 # Passation entre développeurs
 
-## 26 décembre 2026 — Elie224 (Dev A) : Exode, points douteux corrigés (LUM-039)
+## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
-**Fait (branche `lum-039-exode-relecture`)**
-- Le Pharaon d'Exode 1 et 2 s'affiche « Pharaon, dans la jeunesse de Moïse » (Exode et Actes) : « au temps de Moïse » désignait aussi celui de la sortie d'Égypte.
-- Les deux tables (31:18) passent de la suite du veau d'or à la fin de celle de l'alliance : elles sont données pendant que le veau est fabriqué.
-- L'événement de 34:6 reprend les mots du verset. Six titres de passage sont précisés et 35:30-36:7 est coupé en deux.
-- 24 versets sensibles de plus (cœur endurci, premiers-nés, esclavage, punitions).
-- Second passage, chapitre par chapitre avec Elie224 : 26 titres précisés de plus (« Dieu décrit… » pour les plans du tabernacle, qui se confondaient avec leur fabrication), 45 versets sensibles de plus (149 en tout) et quatre paroles écartées de « Qui a dit ? » (2:18, 2:20, 11:7, 18:6).
+**Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.
+- Deux patrons de plus, sur les 66 livres : « Comment ce verset se termine-t-il ? » et « Quel verset vient juste après celui-ci ? ». Tous les choix sont des textes exacts du même livre.
+- La grille prend les poids de D26. Une série n'a plus qu'une réponse « Jésus » à « Qui… ».
+- « Qui a dit… » : pas de question si le nom de celui qui parle se lit dans le verset ou son contexte.
+- « Qui est désigné par… » : si le mot est dans le nom de la réponse, un autre choix le contient aussi ; sans homonyme dans le livre, pas de question. Même règle pour le vrai ou faux.
+- « Remettre dans l'ordre » : un événement du niveau suffit, la même séquence le complète. Les événements d'un autre niveau vont dans `contextVerseIds` : ils ne deviennent pas « vus », et ni l'écran ni le serveur ne les montrent avant la réponse.
+- 45 secondes en partie pour « le verset suivant », 30 pour « la suite du verset ».
 
-**À savoir** : 87 versets conviennent à deux titres et aucun titre ne le règle (13:6-7 et 12:15-20 sur les pains sans levain, les listes d'objets du tabernacle, les lois répétées en 34:18-26). « De quel épisode ? » y reste ambigu : il faudra pouvoir les écarter de ce type de question.
+**Mesuré** sur les sept livres annotés, deux séries par niveau, avant puis après :
+- « Remettre dans l'ordre » : 8 questions, puis 116. Tous les livres en ont.
+- « Qui est désigné par… » trahie par le nom : 42 sur 83, puis 0 sur 131.
+- Sur les 66 livres, aucune série vide.
 
-**Reste** : la première relecture humaine complète, puis la seconde. L'Exode reste hors du corpus. « L'Esprit de Dieu » (31:3, 35:31) reste relié au Saint-Esprit (décision d'Elie224).
+**Ordre de mise en ligne** : l'application avec #290 d'abord, puis le serveur avec ces patrons, puis l'application qui les crée.
+
+**Reste** : la première partie de D26 (trous sur les noms et les nombres seulement). Elle demande un travail sur le corpus et une liste relue à la main : une autre PR.
 
 ---
 
@@ -103,6 +109,21 @@
 - Une question arrivée en retard n'efface plus sa correction.
 
 **Compatibilité** : l'ancienne application ignore ces champs. La nouvelle, avec l'ancien serveur, n'affiche pas le temps.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : Exode, points douteux corrigés (LUM-039)
+
+**Fait (branche `lum-039-exode-relecture`)**
+- Le Pharaon d'Exode 1 et 2 s'affiche « Pharaon, dans la jeunesse de Moïse » (Exode et Actes) : « au temps de Moïse » désignait aussi celui de la sortie d'Égypte.
+- Les deux tables (31:18) passent de la suite du veau d'or à la fin de celle de l'alliance : elles sont données pendant que le veau est fabriqué.
+- L'événement de 34:6 reprend les mots du verset. Six titres de passage sont précisés et 35:30-36:7 est coupé en deux.
+- 24 versets sensibles de plus (cœur endurci, premiers-nés, esclavage, punitions).
+- Second passage, chapitre par chapitre avec Elie224 : 26 titres précisés de plus (« Dieu décrit… » pour les plans du tabernacle, qui se confondaient avec leur fabrication), 45 versets sensibles de plus (149 en tout) et quatre paroles écartées de « Qui a dit ? » (2:18, 2:20, 11:7, 18:6).
+
+**À savoir** : 87 versets conviennent à deux titres et aucun titre ne le règle (13:6-7 et 12:15-20 sur les pains sans levain, les listes d'objets du tabernacle, les lois répétées en 34:18-26). « De quel épisode ? » y reste ambigu : il faudra pouvoir les écarter de ce type de question.
+
+**Reste** : la première relecture humaine complète, puis la seconde. L'Exode reste hors du corpus. « L'Esprit de Dieu » (31:3, 35:31) reste relié au Saint-Esprit (décision d'Elie224).
 
 ---
 
