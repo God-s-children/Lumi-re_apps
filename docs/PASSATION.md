@@ -1,15 +1,28 @@
 # Passation entre développeurs
 
-## 27 décembre 2026 — Elie224 (Dev A) : Marc, troisième passage à approuver (LUM-036, LUM-110)
+## 27 décembre 2026 — Elie224 (Dev A) : 50 questions de Marc relues, deux défauts corrigés (LUM-094)
 
-**Fait (branche `lum-036-marc-second-passage`, à fusionner après #324)**
-- Huit versets sensibles de plus, comme leurs parallèles dans Matthieu : 6:25, 7:11, 7:27, 8:16, 8:33, 13:6, 13:21, 14:44 (56 au total).
-- Deux liens trompeurs retirés : « Satan » (8:33, dit à Pierre) et « Élie » (9:13, à propos de Jean-Baptiste).
-- Deux titres précisés (3:7-12 et 3:31-35), et 124 versets à deux titres dans `hors_episode.yaml`.
+**Fait (branche `lum-094-enonces-et-reponses`, à fusionner après #327)**
+- 50 questions du générateur 7 relues : 45 justes, 5 à corriger (défauts mineurs, aucun bloquant), toutes les réponses attendues exactes. Détail dans `docs/relecture/lum-094-50-questions-generateur-7.md`.
+- « Complétez le verset en tapant **les mots manquants** » quand il y a plusieurs trous. C'est le cas de 295 questions à taper sur 351 dans 120 séries de Marc.
+- Plus de « Qui est désigné par… ? » ni de « Vrai ou faux » quand le verset écrit le nom complet autour du mot cité (`fullNameWritten`) : « Jacques, fils de Zébédée », « Simon le lépreux ». Dans Marc, 15 mentions sur 154 sont écartées ; les 120 séries restent complètes.
+- Le générateur passe en version 8.
 
-**Vérifié** : 260 séries tirées. Questions d'épisode sur un verset à deux titres : 34 sur 221 avant, aucune sur 224 après.
+**Reste** : 1:19, 3:17 et 10:35 écrivent « fils de Zébédée » sans coller au nom demandé ; ces questions restent posées, avec un fort indice. Des questions de niveau 10 sont trop faciles, surtout les trous à choix.
 
-**Reste** : l'accord de Djo145, premier relecteur des titres et des versets sensibles (lignes ☐ de `docs/relecture/marc-pericopes.md`), et la seconde relecture des noms. Rien ne change dans le jeu avant la prochaine version du corpus. Le reniement de Pierre garde sa place dans la suite des événements : à décider.
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : générateur plus rapide sur les grands livres (LUM-053)
+
+**Fait (branche `lum-053-generateur-rapide`, à fusionner après #324)**
+- Le test de performance n'avait qu'un livre d'essai de 40 versets. `grands_livres_perf_test.dart` mesure six vrais livres : avant, Marc, Jérémie et Ézéchiel dépassaient les 300 ms par série (jusqu'à 498 ms) ; après, le pire est de 127 ms. Détail dans `docs/qualite/performances.md`.
+- Des calculs répétés sont faits une seule fois (`SamePericope`, `oncePerEntity`, premier mot des fins de versets). Aucune question ne change : 1 494 séries des 66 livres, identiques avant et après. Le générateur reste en version 7.
+- `DiscoverySeriesGenerator` garde les trois derniers livres lus : le serveur ne relit plus la base à chaque partie.
+- `grands_livres_perf_test.dart` relève ses limites sur un ordinateur ralenti, grâce à un calcul témoin. Dans la CI, elles restent fixes.
+
+**Pour Djo145** : `GenerateurHorsFil` crée un générateur par série, donc l'application ne profite pas de ces livres gardés. Le garder d'une série à l'autre serait surtout utile sur le Web.
+
+**Reste** : la mesure sur le POCO X5 5G (150 ms par série, Q6).
 
 ---
 
@@ -23,7 +36,7 @@
 
 **Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode. Même essai avec Matthieu corrigé de #322 : 21 sur 102 sans la liste, aucune sur 100 avec.
 
-**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Quatre livres n'ont pas encore de liste (Marc a la sienne dans la PR suivante).
+**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les cinq autres livres n'ont pas encore de liste.
 
 ---
 
@@ -223,6 +236,19 @@
 **Choix de sécurité** : une liaison directe montre à chacun l'adresse IP de l'autre. Le serveur ne la relaie donc jamais dans une partie ouverte à tous, ni entre deux joueurs dont l'un a bloqué l'autre. Un joueur bloqué paraît seulement « pas joignable ».
 
 **Reste (154b)** : le bouton « Parler », l'autorisation du micro et l'essai sur deux appareils. Le ticket reste ouvert.
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : Marc, troisième passage à approuver (LUM-036, LUM-110)
+
+**Fait (branche `lum-036-marc-second-passage`, à fusionner après #324)**
+- Huit versets sensibles de plus, comme leurs parallèles dans Matthieu : 6:25, 7:11, 7:27, 8:16, 8:33, 13:6, 13:21, 14:44 (56 au total).
+- Deux liens trompeurs retirés : « Satan » (8:33, dit à Pierre) et « Élie » (9:13, à propos de Jean-Baptiste).
+- Deux titres précisés (3:7-12 et 3:31-35), et 124 versets à deux titres dans `hors_episode.yaml`.
+
+**Vérifié** : 260 séries tirées. Questions d'épisode sur un verset à deux titres : 34 sur 221 avant, aucune sur 224 après.
+
+**Reste** : l'accord de Djo145, premier relecteur des titres et des versets sensibles (lignes ☐ de `docs/relecture/marc-pericopes.md`), et la seconde relecture des noms. Rien ne change dans le jeu avant la prochaine version du corpus. Le reniement de Pierre garde sa place dans la suite des événements : à décider.
 
 ---
 
