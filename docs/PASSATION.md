@@ -1,16 +1,23 @@
 # Passation entre développeurs
 
-## 26 décembre 2026 — Elie224 (Dev A) : le déploiement du serveur peut marcher (LUM-148)
+## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
-**Fait (branche `lum-148-deploiement`, depuis `main`)** : `server.yml` n'avait jamais tourné, et aurait échoué.
-- Les tests installaient Dart sans Flutter, l'image ARM64 était construite sur une machine Intel sans émulateur, et le contrôle final n'attendait pas le démarrage.
-- `deployer.sh` met une version en service, vérifie que c'est bien elle qui répond, et remet la précédente sinon. Il sert aussi au retour arrière.
-- `essai_deploiement.sh` essaie la vraie pile de production sur une machine ARM64 : démarrage, mise à jour, retour arrière, version cassée, port 5432 fermé. Il tourne à chaque pull request qui touche au déploiement.
-- Le guide du serveur donne les secrets à créer et la connexion à `ghcr.io`.
+**Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.
+- Deux patrons de plus, sur les 66 livres : « Comment ce verset se termine-t-il ? » et « Quel verset vient juste après celui-ci ? ». Tous les choix sont des textes exacts du même livre.
+- La grille prend les poids de D26. Une série n'a plus qu'une réponse « Jésus » à « Qui… ».
+- « Qui a dit… » : pas de question si le nom de celui qui parle se lit dans le verset ou son contexte.
+- « Qui est désigné par… » : si le mot est dans le nom de la réponse, un autre choix le contient aussi ; sans homonyme dans le livre, pas de question. Même règle pour le vrai ou faux.
+- « Remettre dans l'ordre » : un événement du niveau suffit, la même séquence le complète. Les événements d'un autre niveau vont dans `contextVerseIds` : ils ne deviennent pas « vus », et ni l'écran ni le serveur ne les montrent avant la réponse.
+- 45 secondes en partie pour « le verset suivant », 30 pour « la suite du verset ».
 
-**À trancher à deux** : le port 22 réservé aux deux développeurs (LUM-141) empêche GitHub de se connecter en SSH.
+**Mesuré** sur les sept livres annotés, deux séries par niveau, avant puis après :
+- « Remettre dans l'ordre » : 8 questions, puis 116. Tous les livres en ont.
+- « Qui est désigné par… » trahie par le nom : 42 sur 83, puis 0 sur 131.
+- Sur les 66 livres, aucune série vide.
 
-**Reste (le ticket reste ouvert)** : l'instance (LUM-141), le domaine (LUM-108) et un vrai déploiement.
+**Ordre de mise en ligne** : l'application avec #290 d'abord, puis le serveur avec ces patrons, puis l'application qui les crée.
+
+**Reste** : la première partie de D26 (trous sur les noms et les nombres seulement). Elle demande un travail sur le corpus et une liste relue à la main : une autre PR.
 
 ---
 
@@ -55,6 +62,20 @@
 - Texte de confidentialité : l'adresse IP est montrée dès qu'un joueur parle, même chez ceux qui ne parlent pas. L'ancien texte laissait croire le contraire.
 - Réponse non confirmée : le message dit que, si la première est arrivée, c'est elle qui compte.
 - Runbook : le cas d'une suppression notée mais échouée dans la base.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : le déploiement du serveur peut marcher (LUM-148)
+
+**Fait (branche `lum-148-deploiement`, depuis `main`)** : `server.yml` n'avait jamais tourné, et aurait échoué.
+- Les tests installaient Dart sans Flutter, l'image ARM64 était construite sur une machine Intel sans émulateur, et le contrôle final n'attendait pas le démarrage.
+- `deployer.sh` met une version en service, vérifie que c'est bien elle qui répond, et remet la précédente sinon. Il sert aussi au retour arrière.
+- `essai_deploiement.sh` essaie la vraie pile de production sur une machine ARM64 : démarrage, mise à jour, retour arrière, version cassée, port 5432 fermé. Il tourne à chaque pull request qui touche au déploiement.
+- Le guide du serveur donne les secrets à créer et la connexion à `ghcr.io`.
+
+**À trancher à deux** : le port 22 réservé aux deux développeurs (LUM-141) empêche GitHub de se connecter en SSH.
+
+**Reste (le ticket reste ouvert)** : l'instance (LUM-141), le domaine (LUM-108) et un vrai déploiement.
 
 ---
 

@@ -153,7 +153,7 @@ void main() {
   test('une sauvegarde intacte avec un patron plus récent demande la mise à '
       'jour, sans rien écrire', () async {
     final evenements = [
-      {...reponse(1).toJson(), 'pattern_id': 'verse_ending'},
+      {...reponse(1).toJson(), 'pattern_id': 'patron_futur'},
     ];
     final futur = modifier(exporter([reponse(1)]), (d) {
       d['events'] = evenements;
