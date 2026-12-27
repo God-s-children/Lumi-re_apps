@@ -321,6 +321,7 @@ Question? _generer({
         properNames: ctx.properNames,
       );
     case PatternId.chapter:
+      if (ctx.versets.isRepeated(verse)) return null;
       return generateChapter(
         verse: verse,
         book: ctx.book,
@@ -330,6 +331,7 @@ Question? _generer({
         contextVerseIds: contextVerseIds,
       );
     case PatternId.episode:
+      if (ctx.versets.isRepeated(verse)) return null;
       return generateEpisode(
         verse: verse,
         bookPericopes: ctx.pericopes,

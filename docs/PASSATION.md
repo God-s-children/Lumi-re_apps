@@ -1,5 +1,19 @@
 # Passation entre développeurs
 
+## 26 décembre 2026 — Elie224 (Dev A) : nouvel échantillon de questions (LUM-110)
+
+**Fait (branche `lum-110-nouvel-echantillon`, depuis `lum-229-trous-noms-nombres`, #314)**
+- Les 920 questions de `docs/relectures/questions/` sont refaites avec le générateur 7. Les anciennes dataient d'un générateur dépassé.
+- Un verset dont le texte se répète dans le livre (Marc 4:23 et 7:16) ne sert plus à « quel chapitre ? » ni à « quel épisode ? » : il y avait deux bonnes réponses.
+- 70 mots de plus ne sont cachés qu'après un déterminant (« nous avons péché », « une foule armée »).
+- Pré-lecture : `docs/relecture/lum-110-prelecture.md`.
+
+**À savoir** : la version du générateur reste 7, à fusionner avec #314 ou juste après, avant toute mise en ligne.
+
+**Reste** : une personne doit classer les 920 questions (colonne `classement`), puis `corpus_tools questions-report`.
+
+---
+
 ## 26 décembre 2026 — Elie224 (Dev A) : un trou porte sur un nom ou un nombre (LUM-229, D26)
 
 **Fait (branche `lum-229-trous-noms-nombres`, depuis `lum-229-suite-et-verset-suivant`, #311)** : générateur version 7.

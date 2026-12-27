@@ -530,11 +530,14 @@ bool _patternPossible(
         ctx: ctx,
       ).isNotEmpty;
     case PatternId.chapter:
-      return book.chapterCount > 1 && remaining.isNotEmpty;
+      return book.chapterCount > 1 &&
+          remaining.any((id) => _hasOnePlace(id, ctx));
     case PatternId.episode:
       if (ctx.pericopes.isEmpty || !book.hasTierB) return false;
       return remaining.any(
-        (id) => ctx.pericopes.any((p) => _inPericope(id, p)),
+        (id) =>
+            _hasOnePlace(id, ctx) &&
+            ctx.pericopes.any((p) => _inPericope(id, p)),
       );
     case PatternId.who:
       if (!book.hasTierB) return false;
@@ -566,6 +569,13 @@ bool _patternPossible(
       // Un événement du niveau suffit : les autres le complètent (#229).
       return inLevel.any((s) => bySeq[s]!.length >= need);
   }
+}
+
+/// Faux si le même texte se lit ailleurs dans le livre : « quel chapitre ? »
+/// et « quel épisode ? » auraient alors plusieurs bonnes réponses.
+bool _hasOnePlace(String verseId, _GenCtx ctx) {
+  final verse = ctx.verseById[verseId];
+  return verse != null && !ctx.verseChoices.isRepeated(verse);
 }
 
 int _orderNeed(int gridRow) {
@@ -600,7 +610,9 @@ List<String> _versePoolFor({
     case PatternId.episode:
       return [
         for (final id in remaining)
-          if (ctx.pericopes.any((p) => _inPericope(id, p))) id,
+          if (_hasOnePlace(id, ctx) &&
+              ctx.pericopes.any((p) => _inPericope(id, p)))
+            id,
       ];
     case PatternId.who:
       final spoken = {for (final s in ctx.speakers) s.verseId};
@@ -631,6 +643,10 @@ List<String> _versePoolFor({
             if (ctx.verseChoices.nextOf(v) != null) id,
       ];
     case PatternId.chapter:
+      return [
+        for (final id in remaining)
+          if (_hasOnePlace(id, ctx)) id,
+      ];
     case PatternId.order:
       return List<String>.of(remaining);
   }
