@@ -309,6 +309,11 @@ class ApiLumiere {
     }
     final corps = await _corps(requete);
     if (corps is Response) return corps;
+    // Le jeton vaut encore quelques minutes après la suppression du compte :
+    // l'appareil doit l'apprendre, pas recevoir une erreur 500 (LUM-149).
+    if (await magasin.utilisateurParId(jeton.userId) == null) {
+      return _erreur(401, 'auth', 'Compte introuvable.');
+    }
     final brut = (corps as Map<String, Object?>)['evenements'];
     if (brut is! List) return _erreur(400, 'requete', 'evenements est requis.');
     if (brut.length > 500) {
@@ -373,6 +378,9 @@ class ApiLumiere {
     final jeton = session as JetonAcces;
     if (!_debitUtilisateur(jeton)) {
       return _erreur(429, 'debit', 'Trop de requêtes.');
+    }
+    if (await magasin.utilisateurParId(jeton.userId) == null) {
+      return _erreur(401, 'auth', 'Compte introuvable.');
     }
     final depuis =
         int.tryParse(requete.url.queryParameters['depuis'] ?? '0') ?? 0;

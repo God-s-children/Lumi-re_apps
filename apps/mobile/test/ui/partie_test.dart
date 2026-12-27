@@ -193,6 +193,51 @@ void main() {
     expect(find.textContaining('Réponse attendue : les cieux'), findsOneWidget);
   });
 
+  testWidgets(
+    'sur un téléphone, une longue correction laisse voir les scores',
+    (tester) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = const Size(360, 740);
+      addTearDown(tester.view.reset);
+      // Une question à remettre dans l'ordre : quatre versets à relire.
+      final versets = {
+        for (var n = 1; n <= 4; n++)
+          'Gen.1.$n': verset.copyWith(
+            id: 'Gen.1.$n',
+            number: n,
+            text: List.filled(8, verset.text).join(' '),
+          ),
+      };
+      await monter(
+        tester,
+        EcranPartie(
+          phase: PhasePartie.cloture,
+          nomLivre: 'Genèse',
+          juste: false,
+          reponseAttendue: 'le commencement → la lumière → le ciel → la terre',
+          versetsCorrection: versets,
+          references: versets.keys.toList(),
+          resultats: const [
+            {'nom': 'Anne', 'juste': false, 'score': 0},
+            {'nom': 'Ben', 'juste': true, 'score': 1},
+            {'nom': 'Carl', 'juste': true, 'score': 1},
+            {'nom': 'Dora', 'juste': false, 'score': 0},
+          ],
+          discussion: const SizedBox(height: 300),
+          onQuitter: () {},
+          onLivres: () {},
+        ),
+      );
+      for (final visible in [
+        find.textContaining('Anne : 0'),
+        find.textContaining('Dora : 0'),
+        find.text('Ce n\'est pas la bonne réponse.'),
+      ]) {
+        expect(visible.hitTestable(), findsOneWidget);
+      }
+    },
+  );
+
   testWidgets('le classement nomme le gagnant', (tester) async {
     var livres = 0;
     await monter(

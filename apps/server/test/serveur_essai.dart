@@ -11,8 +11,10 @@ library;
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:domain/domain.dart';
 import 'package:serveur/api/api.dart';
 import 'package:serveur/auth/verificateur_google.dart';
+import 'package:serveur/partie/corpus_partie.dart';
 import 'package:shelf/shelf.dart';
 import 'package:shelf/shelf_io.dart' as io;
 
@@ -23,17 +25,41 @@ const portEssai = 8099;
 
 Future<void> main() async {
   final magasin = await magasinMigre(await ouvrirPostgres());
-  final api = apiDeTest(
+  // Les parties tirent leurs questions du vrai corpus, comme en production.
+  final corpus = await CorpusPartie.ouvrir();
+  if (corpus == null) throw StateError('Corpus introuvable.');
+  final essai = apiDeTest(
     magasin: magasin,
+    tirer: corpus.serie,
+    versets: corpus.versets,
+    validateur: LexicalAnswerValidator(await corpus.lexique()),
+    // Huit secondes en production : ici, juste le temps de la lire.
+    pauseCloture: const Duration(seconds: 3),
     google: VerificateurGoogle(
       clePubliquePem: clePubliqueTest,
       audience: 'client-web-test',
     ),
     limiteur: _SansLimite(),
-  ).handler;
+    signaler: (erreur) => stderr.writeln('ERREUR $erreur'),
+  );
+  essai.jeu.demarrerVeille();
+  final api = essai.handler;
 
-  /// `/essai/jeton?sub=alice` tient lieu de la connexion Google.
+  /// `/essai/jeton?sub=alice&prenom=Alice` tient lieu de la connexion Google.
+  /// `/essai/questions?code=ABCDEF` rend les questions d'une partie avec leurs
+  /// réponses, pour que les joueurs simulés sachent répondre (LUM-152).
   Future<Response> handler(Request requete) async {
+    if (requete.url.path == 'essai/questions') {
+      final salle = await magasin.salleParCode(
+        requete.url.queryParameters['code'] ?? '',
+      );
+      return salle == null
+          ? Response.notFound('')
+          : Response.ok(
+              jsonEncode(await magasin.questionsDe(salle.id)),
+              headers: {'content-type': 'application/json; charset=utf-8'},
+            );
+    }
     if (requete.url.path != 'essai/jeton') return api(requete);
     final sub = requete.url.queryParameters['sub'] ?? 'essai';
     return Response.ok(
@@ -43,6 +69,7 @@ Future<void> main() async {
           audience: 'client-web-test',
           sub: sub,
           email: '$sub@example.com',
+          givenName: requete.url.queryParameters['prenom'],
         ),
       }),
     );

@@ -140,6 +140,13 @@ class EcranPartie extends StatelessWidget {
       builder: (context, marges) => ListView(
         padding: marges.add(const EdgeInsets.all(16)),
         children: [
+          // Avant la carte : quatre versets à relire pousseraient les scores
+          // sous le bas d'un téléphone, et la correction ne dure que 8 secondes.
+          for (final ligne in resultats)
+            Text(
+              '${ligne['nom']} : ${ligne['juste'] == true ? l10n.partieJuste : l10n.partieRate} · ${l10n.partieScore('${ligne['nom']}', (ligne['score'] as num?)?.toInt() ?? 0)}',
+            ),
+          const SizedBox(height: 16),
           CarteRetour(
             result: resultat,
             verses: versetsCorrection,
@@ -147,11 +154,6 @@ class EcranPartie extends StatelessWidget {
                 l10n.questionReference(nomLivre, verset.chapter, verset.number),
             answerShown: false,
           ),
-          const SizedBox(height: 16),
-          for (final ligne in resultats)
-            Text(
-              '${ligne['nom']} : ${ligne['juste'] == true ? l10n.partieJuste : l10n.partieRate} · ${l10n.partieScore('${ligne['nom']}', (ligne['score'] as num?)?.toInt() ?? 0)}',
-            ),
         ],
       ),
     );

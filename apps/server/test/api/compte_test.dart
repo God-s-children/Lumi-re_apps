@@ -138,6 +138,29 @@ void main() {
     expect(await base(apres), isNot(baseAvant));
   });
 
+  test('un appareil encore connecté à un compte supprimé est refusé, et '
+      'doit se reconnecter (LUM-149)', () async {
+    final session = await connecter(handler);
+    await magasin.supprimerCompte(session['userId']! as String);
+    final envoi = await appel(
+      handler,
+      'POST',
+      '/v1/evenements',
+      corps: {
+        'evenements': [evenementReponse()],
+      },
+      entetes: auth(session),
+    );
+    expect(envoi.statusCode, 401);
+    final reception = await appel(
+      handler,
+      'GET',
+      '/v1/evenements?depuis=0',
+      entetes: auth(session),
+    );
+    expect(reception.statusCode, 401);
+  });
+
   test(
     'une suppression est notée hors de la base, sinon elle n\'a pas lieu',
     () async {

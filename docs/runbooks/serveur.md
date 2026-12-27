@@ -95,6 +95,19 @@ Le script affiche `DELETE` et le nombre de comptes retirés. Un compte recréé 
 
 Un service gratuit appelle `https://api.<domaine>/v1/sante` toutes les 5 minutes et envoie un courriel aux deux développeurs. Cette adresse répond 503 si la base ne répond pas. Le tester une fois en arrêtant l'API.
 
+## Recette de J5
+
+Le scénario complet est joué à chaque pull request dans la vraie application, contre la vraie API, avec deux appareils simulés et un compte de test (`apps/mobile/test/sync/recette_j5_test.dart`). Restent à faire à la main, une fois le serveur et la connexion Google en place, avec un compte Google qui ne sert qu'aux essais :
+
+- [ ] Android, mode avion : jouer une série de Marc. Remettre le réseau, se connecter : l'écran Compte annonce les réponses ajoutées, puis « Synchronisé ».
+- [ ] Web, dans Chrome, même compte : Marc montre le même nombre de versets vus.
+- [ ] Web : jouer une série. Rouvrir l'application sur Android : le nombre de versets a suivi.
+- [ ] Android : se déconnecter en gardant la progression, puis se reconnecter. Rien ne change.
+- [ ] Android : supprimer le compte. Le Web, rechargé, demande de se reconnecter et garde sa progression.
+- [ ] Une fenêtre de navigation privée, même compte Google : Marc est à 0 verset. Supprimer aussi ce compte.
+
+Écrire la date et le résultat dans le ticket LUM-149.
+
 ## Changer un secret
 
 | Secret | Comment | Effet |
