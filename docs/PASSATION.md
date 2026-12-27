@@ -1,5 +1,18 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : Marc, troisième passage à approuver (LUM-036, LUM-110)
+
+**Fait (branche `lum-036-marc-second-passage`, à fusionner après #324)**
+- Huit versets sensibles de plus, comme leurs parallèles dans Matthieu : 6:25, 7:11, 7:27, 8:16, 8:33, 13:6, 13:21, 14:44 (56 au total).
+- Deux liens trompeurs retirés : « Satan » (8:33, dit à Pierre) et « Élie » (9:13, à propos de Jean-Baptiste).
+- Deux titres précisés (3:7-12 et 3:31-35), et 124 versets à deux titres dans `hors_episode.yaml`.
+
+**Vérifié** : 260 séries tirées. Questions d'épisode sur un verset à deux titres : 34 sur 221 avant, aucune sur 224 après.
+
+**Reste** : l'accord de Djo145, premier relecteur des titres et des versets sensibles (lignes ☐ de `docs/relecture/marc-pericopes.md`), et la seconde relecture des noms. Rien ne change dans le jeu avant la prochaine version du corpus. Le reniement de Pierre garde sa place dans la suite des événements : à décider.
+
+---
+
 ## 27 décembre 2026 — Elie224 (Dev A) : versets à deux titres écartés de « De quel épisode ? » (LUM-110)
 
 **Fait (branche `lum-110-versets-a-deux-titres`, à fusionner après #323)**
@@ -10,7 +23,7 @@
 
 **Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode. Même essai avec Matthieu corrigé de #322 : 21 sur 102 sans la liste, aucune sur 100 avec.
 
-**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les cinq autres livres n'ont pas encore de liste.
+**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Quatre livres n'ont pas encore de liste (Marc a la sienne dans la PR suivante).
 
 ---
 

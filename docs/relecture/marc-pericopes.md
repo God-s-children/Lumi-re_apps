@@ -2,6 +2,8 @@
 
 Première relecture faite le 12 décembre 2026 par Djo145. **Seconde relecture faite le 25 décembre 2026 par Elie224** : les 90 péricopes sont relues. Six titres sont changés : cinq pour couvrir tout leur passage (17, 23, 29, 43 et 58), un parce qu’il répétait le verset 9:40 (47). 17 versets sensibles sont ajoutés aux 31 premiers.
 
+**Troisième passage le 27 décembre 2026, à approuver** : les lignes non cochées (☐) sont nouvelles et attendent l’accord des deux relecteurs. Deux titres changent (15 et 18), parce qu’ils convenaient à d’autres passages, et huit versets sensibles s’ajoutent (56 au total), comme leurs parallèles dans Matthieu.
+
 ## 1. Péricopes
 
 Fichier : `data/annotations/Mark/pericopes.yaml`. 90 épisodes qui se suivent sans trou. Les titres deviennent les réponses proposées du patron « De quel épisode ce verset est-il tiré ? » : ils doivent être neutres, justes, et assez différents les uns des autres.
@@ -24,10 +26,10 @@ Fichier : `data/annotations/Mark/pericopes.yaml`. 90 épisodes qui se suivent sa
 | 12 | 2:18 – 22 | Question sur le jeûne | Les disciples de Jean et les pharisiens jeûnaient. Ils vinrent dire à… | ☑ |
 | 13 | 2:23 – 28 | Les épis arrachés un jour de sabbat | Il arriva, un jour de sabbat, que Jésus traversa des champs de blé. S… | ☑ |
 | 14 | 3:1 – 6 | Guérison de l’homme à la main sèche | Jésus entra de nouveau dans la synagogue. Il s’y trouvait un homme qu… | ☑ |
-| 15 | 3:7 – 12 | La foule au bord de la mer | Jésus se retira vers la mer avec ses disciples. Une grande multitude … | ☑ |
+| 15 | 3:7 – 12 | Une foule venue de partout suit Jésus | Jésus se retira vers la mer avec ses disciples. Une grande multitude … | ☐ |
 | 16 | 3:13 – 19 | Choix des douze apôtres | Il monta ensuite sur la montagne; il appela ceux qu’il voulut, et ils… | ☑ |
 | 17 | 3:20 – 30 | Accusations contre Jésus et péché contre le Saint-Esprit | Ils se rendirent à la maison, et la foule s’assembla de nouveau, en s… | ☑ |
-| 18 | 3:31 – 35 | La mère et les frères de Jésus | Survinrent sa mère et ses frères, qui, se tenant dehors, l’envoyèrent… | ☑ |
+| 18 | 3:31 – 35 | La mère et les frères de Jésus le cherchent | Survinrent sa mère et ses frères, qui, se tenant dehors, l’envoyèrent… | ☐ |
 | 19 | 4:1 – 9 | Parabole du semeur | Jésus se mit de nouveau à enseigner au bord de la mer. Une grande fou… | ☑ |
 | 20 | 4:10 – 20 | Explication de la parabole du semeur | Lorsqu’il fut en particulier, ceux qui l’entouraient avec les douze l… | ☑ |
 | 21 | 4:21 – 25 | La lampe et la mesure | Il leur dit encore: Apporte-t-on la lampe pour la mettre sous le bois… | ☑ |
@@ -121,8 +123,13 @@ Fichier : `data/annotations/Mark/sensibles.yaml`. Ces versets, lus seuls, trompe
 | 6:14 | Le roi Hérode entendit parler de Jésus, dont le nom était devenu célèbre, et il dit: Jean-Baptiste est ressuscité des morts, et c’est pour cela qu’il se fait par lui des miracles. | opinion fausse d’Hérode sur Jésus (Jean-Baptiste ressuscité) | ☑ |
 | 6:15 | D’autres disaient: C’est Élie. Et d’autres disaient: C’est un prophète comme l’un des prophètes. | opinions fausses de la foule sur Jésus | ☑ |
 | 6:16 | Mais Hérode, en apprenant cela, disait: Ce Jean que j’ai fait décapiter, c’est lui qui est ressuscité. | opinion fausse d’Hérode sur Jésus | ☑ |
+| 6:25 | Elle s’empressa de rentrer aussitôt vers le roi, et lui fit cette demande: Je veux que tu me donnes à l’instant, sur un plat, la tête de Jean-Baptiste. | demande de la tête de Jean-Baptiste | ☐ |
 | 7:5 | Et les pharisiens et les scribes lui demandèrent: Pourquoi tes disciples ne suivent-ils pas la tradition des anciens, mais prennent-ils leurs repas avec des mains impures? | reproche des pharisiens et des scribes ; ajouté à la seconde relecture | ☑ |
+| 7:11 | Mais vous, vous dites: Si un homme dit à son père ou à sa mère: Ce dont j’aurais pu t’assister est corban, c’est-à-dire, une offrande à Dieu, | tradition que Jésus condamne | ☐ |
+| 7:27 | Laisse d’abord les enfants se rassasier; car il n’est pas bien de prendre le pain des enfants, et de le jeter aux petits chiens. | « jeter aux petits chiens » : trompe si on le lit seul | ☐ |
+| 8:16 | Les disciples raisonnaient entre eux, et disaient: C’est parce que nous n’avons pas de pains. | erreur des disciples | ☐ |
 | 8:28 | Ils répondirent: Jean-Baptiste; les autres, Élie, les autres, l’un des prophètes. | opinions fausses sur Jésus, rapportées par les disciples | ☑ |
+| 8:33 | Mais Jésus, se retournant et regardant ses disciples, réprimanda Pierre, et dit: Arrière de moi, Satan! Car tu ne conçois pas les choses de Dieu, tu n’as que des pensées humaines. | « Arrière de moi, Satan ! », dit à Pierre : trompe si on le lit seul | ☐ |
 | 10:2 | Les pharisiens l’abordèrent; et, pour l’éprouver, ils lui demandèrent s’il est permis à un homme de répudier sa femme. | question piège des pharisiens sur le divorce | ☑ |
 | 10:4 | Moïse, dirent-ils, a permis d’écrire une lettre de divorce et de répudier. | réponse des pharisiens, que Jésus corrige ensuite | ☑ |
 | 11:28 | et lui dirent: Par quelle autorité fais-tu ces choses, et qui t’a donné l’autorité de les faire? | question piège des chefs religieux ; ajouté à la seconde relecture | ☑ |
@@ -136,9 +143,12 @@ Fichier : `data/annotations/Mark/sensibles.yaml`. Ces versets, lus seuls, trompe
 | 12:21 | Le second prit la veuve pour femme, et mourut sans laisser de postérité. Il en fut de même du troisième, | histoire inventée par les sadducéens ; ajouté à la seconde relecture | ☑ |
 | 12:22 | et aucun des sept ne laissa de postérité. Après eux tous, la femme mourut aussi. | histoire inventée par les sadducéens ; ajouté à la seconde relecture | ☑ |
 | 12:23 | A la résurrection, duquel d’entre eux sera-t-elle la femme? Car les sept l’ont eue pour femme. | question piège des sadducéens | ☑ |
+| 13:6 | Car plusieurs viendront sous mon nom, disant; C’est moi. Et ils séduiront beaucoup de gens. | paroles de séducteurs, citées par Jésus | ☐ |
+| 13:21 | Si quelqu’un vous dit alors: Le Christ est ici, ou: Il est là, ne le croyez pas. | paroles de séducteurs, citées par Jésus | ☐ |
 | 14:2 | Car ils disaient: Que ce ne soit pas pendant la fête, afin qu’il n’y ait pas de tumulte parmi le peuple. | complot contre Jésus ; ajouté à la seconde relecture | ☑ |
 | 14:4 | Quelques-uns exprimèrent entre eux leur indignation: A quoi bon perdre ce parfum? | reproche fait à la femme au parfum, que Jésus désapprouve | ☑ |
 | 14:5 | On aurait pu le vendre plus de trois cents deniers, et les donner aux pauvres. Et ils s’irritaient contre cette femme. | reproche fait à la femme au parfum, que Jésus désapprouve | ☑ |
+| 14:44 | Celui qui le livrait leur avait donné ce signe: Celui que je baiserai, c’est lui; saisissez-le, et emmenez-le sûrement. | signe de Judas pour livrer Jésus | ☐ |
 | 14:45 | Dès qu’il fut arrivé, il s’approcha de Jésus, disant: Rabbi! Et il le baisa. | baiser de Judas : lu seul, il semble amical ; ajouté à la seconde relecture | ☑ |
 | 14:58 | Nous l’avons entendu dire: Je détruirai ce temple fait de main d’homme, et en trois jours j’en bâtirai un autre qui ne sera pas fait de main d’homme. | faux témoignage contre Jésus | ☑ |
 | 14:63 | Alors le souverain sacrificateur déchira ses vêtements, et dit: Qu’avons-nous encore besoin de témoins? | parole du souverain sacrificateur contre Jésus ; ajouté à la seconde relecture | ☑ |

@@ -390,19 +390,23 @@ void main() {
       };
       var acceptees = 0;
       final ecarts = <String>[];
+      final retirees = <String>[];
       for (final prop in resultat.propositions) {
         final cle = '${prop.verset}|${prop.forme}|${prop.occurrence}';
         final relue = relues[cle];
-        expect(relue, isNotNull, reason: cle);
-        if (relue!['entite'] == prop.entite) {
+        if (relue == null) {
+          retirees.add(cle);
+        } else if (relue['entite'] == prop.entite) {
           acceptees++;
         } else {
           ecarts.add('$cle ${prop.entite} → ${relue['entite']}');
         }
       }
       expect(resultat.propositions, hasLength(577));
-      expect(relues, hasLength(577));
-      expect(acceptees, 572);
+      expect(relues, hasLength(575));
+      expect(acceptees, 570);
+      // Le mot désigne quelqu'un d'autre : Pierre (8:33), Jean-Baptiste (9:13).
+      expect(retirees, ['Mark.8.33|Satan|1', 'Mark.9.13|Élie|1']);
       expect(ecarts, [
         'Mark.1.3|Seigneur|1 PERS:jesus → PERS:dieu',
         'Mark.5.19|Seigneur|1 PERS:jesus → PERS:dieu',
