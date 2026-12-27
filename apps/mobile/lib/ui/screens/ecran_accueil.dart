@@ -8,6 +8,7 @@ import '../widgets/acces_revision.dart';
 import '../widgets/bandeau_reconnexion.dart';
 import '../widgets/bandeau_stockage.dart';
 import '../widgets/largeur_lisible.dart';
+import '../widgets/message_retour.dart';
 
 /// Écran d'accueil (route `/`) : la scène de la Bible ouverte au soleil
 /// couchant, sur tout l'écran ; par-dessus, le nom de l'application et le
@@ -18,6 +19,7 @@ import '../widgets/largeur_lisible.dart';
 ///   ressort.
 /// - « Faire un quiz » : le choix du livre (`/livres`). Des versets à revoir : la
 ///   révision passe devant ([AccesRevision]).
+/// - Après une semaine sans jouer, un mot de bienvenue ([MessageRetour]).
 /// - Les paramètres (le thème jour ou nuit) sont en haut à droite.
 ///
 /// Le texte se pose sur les parties calmes de la photo (le ciel en haut, la
@@ -154,6 +156,7 @@ class _EcranAccueilState extends State<EcranAccueil>
     final actions = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        const MessageRetour(),
         const BandeauReconnexion(),
         const AccesRevision(),
         if (large)
