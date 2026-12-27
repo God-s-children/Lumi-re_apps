@@ -43,7 +43,7 @@
 
 - id: question_correct_04
   trigger: question_correct
-  text: "Oui, c'est bien cela. Continuez ainsi."
+  text: "C'est la bonne réponse. Continuez ainsi."
   active: false
 
 - id: question_correct_05
@@ -88,17 +88,17 @@
 
 - id: question_correct_13
   trigger: question_correct
-  text: "Oui, le texte dit bien cela."
+  text: "Oui. Votre réponse est la bonne."
   active: false
 
 - id: question_correct_14
   trigger: question_correct
-  text: "Juste. Ce verset est maintenant vu."
+  text: "Juste. Vous reconnaissez ce verset."
   active: false
 
 - id: question_correct_15
   trigger: question_correct
-  text: "Bonne réponse. Ce passage est maintenant vu."
+  text: "Bonne réponse. Ce passage vous est connu."
   active: false
 
 - id: question_incorrect_01
@@ -118,7 +118,7 @@
 
 - id: question_incorrect_04
   trigger: question_incorrect
-  text: "Ce n'est pas la bonne réponse. Le verset reviendra."
+  text: "Lisez le verset ci-dessus. Il reviendra en révision."
   active: false
 
 - id: question_incorrect_05
@@ -183,7 +183,7 @@
 
 - id: series_passed_02
   trigger: series_passed
-  text: "Série validée : {score}/{total}. La suite {livre.formeGenitive} vous attend."
+  text: "Série validée : {score}/{total}. Vous avancez dans l'étude {livre.formeGenitive}."
   active: false
 
 - id: series_passed_03
@@ -249,7 +249,7 @@
 
 - id: series_passed_15
   trigger: series_passed
-  text: "Série validée. Vous pouvez ouvrir la suite quand vous le souhaitez."
+  text: "Série validée. Continuez quand vous le souhaitez."
   active: false
 
 - id: series_passed_16
@@ -295,12 +295,12 @@
 
 - id: series_failed_08
   trigger: series_failed
-  text: "Pas encore le seuil. Les versets manqués reviendront en révision."
+  text: "Pas encore validée. Les versets manqués reviendront en révision."
   active: false
 
 - id: series_failed_09
   trigger: series_failed
-  text: "Série non validée avec {score}/{total}. Vous pouvez revoir le livre."
+  text: "Série non validée : {score}/{total}. Vous pouvez relire ces passages."
   active: false
 
 - id: series_failed_10
@@ -330,12 +330,12 @@
 
 - id: series_failed_15
   trigger: series_failed
-  text: "La série n'atteint pas le seuil. Les versets manqués reviendront."
+  text: "La série n'est pas validée. Vous pouvez en commencer une autre."
   active: false
 
 - id: level_unlocked_01
   trigger: level_unlocked
-  text: "Le niveau {niveau} est ouvert : les questions deviennent plus précises."
+  text: "Le niveau {niveau} est ouvert : les versets sont un peu plus difficiles."
   active: false
 
 - id: level_unlocked_02
@@ -355,7 +355,7 @@
 
 - id: level_unlocked_05
   trigger: level_unlocked
-  text: "Niveau {niveau} ouvert. La suite du livre vous attend."
+  text: "Niveau {niveau} ouvert. D'autres versets vous attendent."
   active: false
 
 - id: level_completed_01
@@ -391,19 +391,19 @@
 - id: coverage_milestone_10_01
   trigger: coverage_milestone
   conditions: { milestone: 10 }
-  text: "Vous avez étudié {pourcentage} % {livre.formeGenitive}."
+  text: "Vous avez vu {pourcentage} % des versets à étudier {livre.formeGenitive}."
   active: false
 
 - id: coverage_milestone_10_02
   trigger: coverage_milestone
   conditions: { milestone: 10 }
-  text: "Le début {livre.formeGenitive} est fait : {pourcentage} %."
+  text: "Un premier pas est fait : {pourcentage} % {livre.formeGenitive}."
   active: false
 
 - id: coverage_milestone_10_03
   trigger: coverage_milestone
   conditions: { milestone: 10 }
-  text: "Premier palier franchi {livre.formeGenitive}."
+  text: "Premier palier franchi dans {livre.formeNominale}."
   active: false
 
 - id: coverage_milestone_10_04
@@ -415,13 +415,13 @@
 - id: coverage_milestone_10_05
   trigger: coverage_milestone
   conditions: { milestone: 10 }
-  text: "{pourcentage} % {livre.formeGenitive}. Le livre est ouvert."
+  text: "{pourcentage} % {livre.formeGenitive}. Vous avez bien commencé."
   active: false
 
 - id: coverage_milestone_25_01
   trigger: coverage_milestone
   conditions: { milestone: 25 }
-  text: "Vous avez étudié {pourcentage} % {livre.formeGenitive}."
+  text: "{pourcentage} % {livre.formeGenitive}. Vous avancez bien."
   active: false
 
 - id: coverage_milestone_25_02
@@ -433,7 +433,7 @@
 - id: coverage_milestone_25_03
   trigger: coverage_milestone
   conditions: { milestone: 25 }
-  text: "Un quart du chemin {livre.formeGenitive} est franchi."
+  text: "Un quart du chemin est fait dans {livre.formeNominale}."
   active: false
 
 - id: coverage_milestone_25_04
@@ -463,7 +463,7 @@
 - id: coverage_milestone_50_03
   trigger: coverage_milestone
   conditions: { milestone: 50 }
-  text: "La moitié du chemin {livre.formeGenitive} est franchie."
+  text: "La moitié du chemin est faite dans {livre.formeNominale}."
   active: false
 
 - id: coverage_milestone_50_04
@@ -481,7 +481,7 @@
 - id: coverage_milestone_75_01
   trigger: coverage_milestone
   conditions: { milestone: 75 }
-  text: "Vous avez étudié {pourcentage} % {livre.formeGenitive}."
+  text: "Vous êtes déjà loin dans {livre.formeNominale} : {pourcentage} %."
   active: false
 
 - id: coverage_milestone_75_02
@@ -493,13 +493,13 @@
 - id: coverage_milestone_75_03
   trigger: coverage_milestone
   conditions: { milestone: 75 }
-  text: "Les trois quarts du chemin {livre.formeGenitive} sont franchis."
+  text: "Les trois quarts du chemin sont faits dans {livre.formeNominale}."
   active: false
 
 - id: coverage_milestone_75_04
   trigger: coverage_milestone
   conditions: { milestone: 75 }
-  text: "{pourcentage} % {livre.formeGenitive}. La fin du livre approche."
+  text: "{pourcentage} % {livre.formeGenitive}. Vous avez vu la plupart des versets à étudier."
   active: false
 
 - id: coverage_milestone_75_05
@@ -511,13 +511,13 @@
 - id: coverage_milestone_100_01
   trigger: coverage_milestone
   conditions: { milestone: 100 }
-  text: "Vous avez étudié tous les versets {livre.formeGenitive}."
+  text: "Vous avez vu tous les versets à étudier {livre.formeGenitive}."
   active: false
 
 - id: coverage_milestone_100_02
   trigger: coverage_milestone
   conditions: { milestone: 100 }
-  text: "Tous les versets {livre.formeGenitive} ont été vus."
+  text: "Tous les versets à étudier {livre.formeGenitive} ont été vus."
   active: false
 
 - id: coverage_milestone_100_03
@@ -529,7 +529,7 @@
 - id: coverage_milestone_100_04
   trigger: coverage_milestone
   conditions: { milestone: 100 }
-  text: "Vous avez vu l'ensemble {livre.formeGenitive}."
+  text: "Vous avez terminé l'étude {livre.formeGenitive}."
   active: false
 
 - id: coverage_milestone_100_05
@@ -545,7 +545,7 @@
 
 - id: review_completed_02
   trigger: review_completed
-  text: "Révision terminée. Les versets revus reviendront plus tard."
+  text: "Révision terminée. Un verset manqué reviendra."
   active: false
 
 - id: review_completed_03

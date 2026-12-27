@@ -214,6 +214,17 @@
 
 ---
 
+## 26 décembre 2026 — Elie224 (Dev A) : 26 encouragements corrigés, encore inactifs (LUM-085)
+
+**Fait (branche `lum-085-encouragements-corriges`, depuis `main`)** : 26 messages de `banque.yaml` sont réécrits.
+- Faux dans certains cas : « le texte dit bien cela » quand la bonne réponse était « Faux », « tous les versets » alors que le jeu n'en retient qu'une partie, « la fin du livre » alors que les niveaux suivent la difficulté.
+- Répétés à l'écran ou en double : chaque palier garde 5 messages différents.
+- Maladroits une fois le livre écrit : « Un quart du chemin de l'Évangile selon Marc est franchi. »
+
+**Reste** : la relecture elle-même. Les 107 messages sont toujours inactifs, sans `reviewed_by` ni `reviewed_on`. Le relecteur ne doit pas être l'auteur du message.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : temps restant et réponse non confirmée (LUM-169)
 
 **Fait (branche `lum-169-temps-restant`, depuis `main`)**
