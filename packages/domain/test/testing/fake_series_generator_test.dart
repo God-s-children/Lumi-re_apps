@@ -1,19 +1,23 @@
 // LUM-040 : FakeSeriesGenerator renvoie une question valide de chacun des
-// 7 patrons, au texte exact de la Segond (décision D24).
+// 9 patrons, au texte exact de la Segond (décision D24).
 import 'package:domain/domain.dart';
 import 'package:domain/testing/testing.dart';
 import 'package:test/test.dart';
 
 void main() {
   final questions = FakeSeriesGenerator.sampleQuestions();
+  final longues = FakeSeriesGenerator.longChoiceQuestions();
   final versets = {for (final v in markSampleVerses) v.id: v};
 
-  test('une question de chacun des 7 patrons', () {
-    expect(questions.map((q) => q.patternId), PatternId.values);
+  test('une question de chacun des 9 patrons', () {
+    expect(
+      [...questions, ...longues].map((q) => q.patternId),
+      PatternId.values,
+    );
   });
 
   test('chaque question passe le garde-fou de vérité', () {
-    for (final q in questions) {
+    for (final q in [...questions, ...longues]) {
       expect(
         questionProblems(q, verses: versets),
         isEmpty,

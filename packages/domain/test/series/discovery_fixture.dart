@@ -113,7 +113,7 @@ InMemoryCorpus discoveryCorpus({
     final w3 = nextWord();
     final w4 = nextWord();
     final text =
-        'Voici le $w1 et le $w2 avec le $w3 près du $w4 dans le récit.';
+        'Voici le $w1 et le $w2, avec le $w3 près du $w4 dans le récit.';
     verses.add(
       Verse(
         id: id,
