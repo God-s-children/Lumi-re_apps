@@ -101,8 +101,11 @@ void main() {
   });
 
   group('jeu', () {
-    test('Question, pour chacun des 7 patrons', () {
-      for (final q in questions) {
+    test('Question, pour chacun des 9 patrons', () {
+      for (final q in [
+        ...questions,
+        ...FakeSeriesGenerator.longChoiceQuestions(),
+      ]) {
         expect(allerRetour(q, (o) => o.toJson(), Question.fromJson), q);
       }
     });

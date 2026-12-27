@@ -61,10 +61,45 @@ void main() {
     return (start, start + needle.length - 1);
   }
 
+  test('parole dont le nom est visible : pas de question (D26)', () {
+    const text = 'Pierre lui répondit: Tu es le Christ.';
+    const sansNom = 'Il lui répondit: Tu es le Christ.';
+    Question? poser(String t, List<String> contexte) {
+      final (start, end) = span(t, 'Tu es le Christ.');
+      return generateWho(
+        verse: verse('Mark.8.29', t),
+        kind: WhoKind.speaker,
+        correct: pierre,
+        bookOccurrences: [
+          occ(pierre, 'Mark.8.29', 100),
+          occ(jesus, 'Mark.8.27', 98),
+          occ(jeanBaptiste, 'Mark.8.28', 99),
+          occ(herode, 'Mark.6.14', 50),
+          occ(jeanApotre, 'Mark.9.2', 110),
+        ],
+        gridRow: 2,
+        seed: 42,
+        corpusVersion: 't',
+        contextTexts: contexte,
+        start: start,
+        end: end,
+      );
+    }
+
+    expect(poser(text, const []), isNull);
+    expect(poser(sansNom, const ['Pierre le suivait.']), isNull);
+    expect(poser(sansNom, const ['Jésus le suivait.']), isNotNull);
+  });
+
+  test('la précision après la virgule ne compte pas comme le nom', () {
+    expect(nameVisible(jeanApotre, ['le fils de Zébédée dit']), isFalse);
+    expect(nameVisible(jeanApotre, ['Jean lui dit']), isTrue);
+  });
+
   test('Marc 8:29 : Qui a dit… ?, réponse Simon Pierre', () {
     const text =
         'Il leur demanda: Et vous, qui dites-vous que je suis? '
-        'Pierre lui répondit: Tu es le Christ.';
+        'Il lui répondit: Tu es le Christ.';
     final v = verse('Mark.8.29', text);
     final quote = 'Tu es le Christ.';
     final (start, end) = span(text, quote);
@@ -193,6 +228,8 @@ void main() {
       bookOccurrences: [
         occ(jeanBaptiste, 'Mark.1.4', 1),
         occ(ambigu, 'Mark.1.5', 2),
+        // L'homonyme qui rend la question possible (#229).
+        occ(jeanApotre, 'Mark.1.19', 6),
         occ(jesus, 'Mark.1.9', 3),
         occ(pierre, 'Mark.1.16', 4),
         occ(herode, 'Mark.6.14', 5),

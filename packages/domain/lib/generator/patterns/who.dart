@@ -72,6 +72,53 @@ bool formIsDisplayName(String form, Entity entity) {
   return sansArticle(form) == sansArticle(entity.displayName);
 }
 
+/// Mots qui ne nomment personne à eux seuls.
+const _emptyNameWords = {
+  'le', 'la', 'les', 'l', 'un', 'une', 'de', 'du', 'des', 'd', 'et', 'a', //
+  'au', 'aux', 'fils', 'fille', 'femme', 'frere', 'pere', 'mere',
+};
+
+/// Les mots de [name] qui désignent quelqu'un, normalisés. [plural] : sans
+/// la marque du pluriel, pour un peuple ou un groupe (« Galiléen », « les
+/// Galiléens »). Jamais pour une personne : Judas n'est pas Juda.
+Set<String> nameWords(String name, {bool plural = false}) => {
+  for (final w in normaliser(name).split(' '))
+    if (w.isNotEmpty && !_emptyNameWords.contains(w))
+      plural && w.length > 3 && w.endsWith('s')
+          ? w.substring(0, w.length - 1)
+          : w,
+};
+
+bool _isPlural(Entity entity) =>
+    const {'PEUPLE', 'AUTRE'}.contains(entity.type.toUpperCase());
+
+bool _shareWord(String a, String b, Entity entity) {
+  final plural = _isPlural(entity);
+  return nameWords(
+    a,
+    plural: plural,
+  ).any(nameWords(b, plural: plural).contains);
+}
+
+/// Vrai si [form] partage un mot avec le nom affiché de [entity] :
+/// « Porcius » et « Porcius Festus » (#229).
+bool formInName(String form, Entity entity) =>
+    _shareWord(form, entity.displayName, entity);
+
+/// Vrai si [entity] porte elle-même le nom [form]. « Jonas, père de Simon
+/// Pierre » n'est pas un homonyme de « Simon ».
+bool isNamesake(String form, Entity entity) =>
+    _shareWord(form, entity.displayName.split(_nameDetail).first, entity);
+
+final RegExp _nameDetail = RegExp('[,(]');
+
+/// Vrai si le nom de [entity] se lit dans l'un des [texts] affichés. La
+/// précision après la virgule (« Jacques, fils de Zébédée ») ne compte pas.
+bool nameVisible(Entity entity, Iterable<String> texts) {
+  final name = entity.displayName.split(',').first;
+  return texts.any((t) => _shareWord(t, name, entity));
+}
+
 /// « Qui », « Quel lieu » ou « Quel peuple », selon l'entité.
 String whoWord(Entity entity) {
   final prefix = entity.id.split(':').first;
@@ -112,6 +159,9 @@ Question? generateWho({
   required int seed,
   required String corpusVersion,
   List<String> contextVerseIds = const [],
+
+  /// Textes de ces versets : ils ne doivent pas nommer celui qui parle.
+  List<String> contextTexts = const [],
   List<Pericope> pericopes = const [],
 
   /// Emprise de la parole (locuteur) ou de la mention dans [verse.text]
@@ -132,6 +182,11 @@ Question? generateWho({
   if (kind == WhoKind.mention && formIsDisplayName(quoteOrForm, correct)) {
     return null;
   }
+  // D26 : le nom de celui qui parle est à l'écran, la réponse aussi.
+  if (kind == WhoKind.speaker &&
+      nameVisible(correct, [verse.text, ...contextTexts])) {
+    return null;
+  }
 
   final distractors = _pickWhoDistractors(
     correct: correct,
@@ -142,6 +197,9 @@ Question? generateWho({
     bookOccurrences: bookOccurrences,
     pericopes: pericopes,
     contextVerseIds: contextVerseIds,
+    sharedForm: kind == WhoKind.mention && formInName(quoteOrForm, correct)
+        ? quoteOrForm
+        : null,
     rng: rng,
   );
   if (distractors.length < settings.choiceCount - 1) return null;
@@ -197,6 +255,10 @@ List<Entity> _pickWhoDistractors({
   required List<WhoEntityOccurrence> bookOccurrences,
   required List<Pericope> pericopes,
   required List<String> contextVerseIds,
+
+  /// Le mot demandé, s'il est dans le nom de la bonne réponse : un autre
+  /// choix doit alors le contenir aussi (#229).
+  required String? sharedForm,
   required Prng rng,
 }) {
   final correctNorm = normaliser(correct.displayName);
@@ -205,6 +267,21 @@ List<Entity> _pickWhoDistractors({
     // Relâchement progressif (section 4.3) : distant = tout le livre.
     ...DistractorProximity.values.where((p) => p.index < proximity.index),
   ];
+
+  Entity? namesake;
+  if (sharedForm != null) {
+    final namesakes = {
+      for (final o in bookOccurrences)
+        if (o.entity.id != correct.id &&
+            o.entity.type == correct.type &&
+            normaliser(o.entity.displayName) != correctNorm &&
+            !notOpposable(o.entity, correct) &&
+            isNamesake(sharedForm, o.entity))
+          o.entity.id: o.entity,
+    };
+    if (namesakes.isEmpty) return const [];
+    namesake = rng.shuffle(namesakes.values.toList()).first;
+  }
 
   for (final level in levels) {
     final byId = <String, Entity>{};
@@ -226,15 +303,19 @@ List<Entity> _pickWhoDistractors({
       byId.putIfAbsent(o.entity.id, () => o.entity);
     }
     // Un seul choix par nom affiché normalisé (pas deux « Jean »).
-    final seenNames = <String>{correctNorm};
+    final seenNames = <String>{
+      correctNorm,
+      if (namesake != null) normaliser(namesake.displayName),
+    };
     final pool = <Entity>[];
     for (final e in byId.values) {
       final n = normaliser(e.displayName);
       if (!seenNames.add(n)) continue;
       pool.add(e);
     }
-    if (pool.length < need) continue;
-    return rng.shuffle(pool).take(need).toList();
+    final rest = need - (namesake == null ? 0 : 1);
+    if (pool.length < rest) continue;
+    return [?namesake, ...rng.shuffle(pool).take(rest)];
   }
   return const [];
 }

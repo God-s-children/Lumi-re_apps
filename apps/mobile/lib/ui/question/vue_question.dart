@@ -346,6 +346,8 @@ class _VueQuestionState extends State<VueQuestion> {
   /// Le passage et son contexte, dans l'ordre du texte.
   List<Widget> _passage() {
     final q = widget.question;
+    // Pour l'ordre, ces versets donneraient la réponse (D26).
+    if (q.patternId == PatternId.order) return const [];
     final lecture = StylesLecture.of(context);
     final ids = {...q.contextVerseIds, ?q.passageVerseId}.toList()
       ..sort((a, b) {
