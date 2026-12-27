@@ -44,6 +44,13 @@ void main() {
           for (final id in q.supportVerseIds) {
             expect(budget.contains(id), isTrue, reason: id);
           }
+          // Les événements qui complètent la question (#229) ne deviennent
+          // pas « vus » : ils restent en contexte.
+          expect(q.supportVerseIds, isNotEmpty);
+          expect(
+            (q.answerKey as OrderingAnswerKey).items,
+            hasLength(q.supportVerseIds.length + q.contextVerseIds.length),
+          );
         }
       }
       expect(seriesConstruites, greaterThan(0));

@@ -19,7 +19,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'question.freezed.dart';
 part 'question.g.dart';
 
-/// Les 7 patrons de question (section 9). Entre parenthèses, le nom de la
+/// Les 9 patrons de question (section 9, D26). Entre parenthèses, le nom de la
 /// feuille de route.
 @JsonEnum(fieldRename: FieldRename.snake)
 enum PatternId {
@@ -43,11 +43,23 @@ enum PatternId {
 
   /// Vrai ou faux, sur une affirmation à propos d'un verset affiché tel quel
   /// (`VF`, palier B).
-  trueFalse;
+  trueFalse,
+
+  /// Le début d'un verset, et sa vraie fin parmi celles d'autres versets
+  /// (`SUITE`, D26).
+  verseEnding,
+
+  /// Le verset qui vient juste après celui affiché (`SUIVANT`, D26).
+  nextVerse;
 
   /// Le mode de réponse de ce patron.
   AnswerMode get answerMode => switch (this) {
-    fillBlankChoice || chapter || episode || who => AnswerMode.choice,
+    fillBlankChoice ||
+    chapter ||
+    episode ||
+    who ||
+    verseEnding ||
+    nextVerse => AnswerMode.choice,
     fillBlankTyped => AnswerMode.typing,
     order => AnswerMode.ordering,
     trueFalse => AnswerMode.trueFalse,
@@ -182,14 +194,15 @@ abstract class Question with _$Question {
     required String prompt,
 
     /// Le verset affiché, découpé en texte exact et en trous. Vide pour le
-    /// patron `order`.
+    /// patron `order` ; seulement le début du verset pour `verseEnding`.
     @Default(<PassageSegment>[]) List<PassageSegment> passage,
 
     /// Le verset dont vient [passage] ; `null` pour le patron `order`.
     String? passageVerseId,
 
     /// Versets voisins affichés pour le contexte (GEN-07). Ils ne deviennent
-    /// pas « vus ».
+    /// pas « vus ». Pour `order`, les versets clés d'un autre niveau : ils
+    /// donneraient l'ordre, l'écran ne les montre pas.
     @Default(<String>[]) List<String> contextVerseIds,
 
     /// Versets sur lesquels porte la question : ils deviennent « vus » à la

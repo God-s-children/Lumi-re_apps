@@ -1,13 +1,23 @@
 # Passation entre développeurs
 
-## 26 décembre 2026 — Elie224 (Dev A) : derniers noms du lexique (LUM-022)
+## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
-**Fait (branche `lum-022-derniers-noms`, depuis `main`)** : les 3 077 noms confrontés au texte des versets, et les 799 mots rejetés relus.
-- **Types corrigés** : Adar (un mois) passe de « lieu » à « autre » ; Schuach passe de « personne » à « lieu » (le pays de Bildad, 5 emplois sur 7).
-- **Vrais noms rejetés à tort, repris** : Narcisse, Hagab, Ira, Dura, Para, Hébreu.
-- « Israélite » reste écarté : le reconnaître exclurait Romains 11:1 du jeu.
+**Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.
+- Deux patrons de plus, sur les 66 livres : « Comment ce verset se termine-t-il ? » et « Quel verset vient juste après celui-ci ? ». Tous les choix sont des textes exacts du même livre.
+- La grille prend les poids de D26. Une série n'a plus qu'une réponse « Jésus » à « Qui… ».
+- « Qui a dit… » : pas de question si le nom de celui qui parle se lit dans le verset ou son contexte.
+- « Qui est désigné par… » : si le mot est dans le nom de la réponse, un autre choix le contient aussi ; sans homonyme dans le livre, pas de question. Même règle pour le vrai ou faux.
+- « Remettre dans l'ordre » : un événement du niveau suffit, la même séquence le complète. Les événements d'un autre niveau vont dans `contextVerseIds` : ils ne deviennent pas « vus », et ni l'écran ni le serveur ne les montrent avant la réponse.
+- 45 secondes en partie pour « le verset suivant », 30 pour « la suite du verset ».
 
-**Reste (le ticket reste ouvert)** : la signature du relecteur dans `noms_propres.yaml` (`relecteur`, `date`).
+**Mesuré** sur les sept livres annotés, deux séries par niveau, avant puis après :
+- « Remettre dans l'ordre » : 8 questions, puis 116. Tous les livres en ont.
+- « Qui est désigné par… » trahie par le nom : 42 sur 83, puis 0 sur 131.
+- Sur les 66 livres, aucune série vide.
+
+**Ordre de mise en ligne** : l'application avec #290 d'abord, puis le serveur avec ces patrons, puis l'application qui les crée.
+
+**Reste** : la première partie de D26 (trous sur les noms et les nombres seulement). Elle demande un travail sur le corpus et une liste relue à la main : une autre PR.
 
 ---
 
@@ -33,6 +43,17 @@
 - Dans un grand livre, une série complète pouvait donner « 0 % avant cette série, 0 % maintenant » (10 livres sur 66 à la première série). Le bilan dit alors « 10 nouveaux versets vus dans cette série. Vous en avez vu 12 sur 2000. »
 - Dès que le pourcentage affiché change, la phrase habituelle revient. Rien ne change pour une révision.
 - `SeriesReport` porte trois nombres de plus : `newVerses`, `seenVerses`, `eligibleVerses`. Le calcul de la progression ne change pas.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : derniers noms du lexique (LUM-022)
+
+**Fait (branche `lum-022-derniers-noms`, depuis `main`)** : les 3 077 noms confrontés au texte des versets, et les 799 mots rejetés relus.
+- **Types corrigés** : Adar (un mois) passe de « lieu » à « autre » ; Schuach passe de « personne » à « lieu » (le pays de Bildad, 5 emplois sur 7).
+- **Vrais noms rejetés à tort, repris** : Narcisse, Hagab, Ira, Dura, Para, Hébreu.
+- « Israélite » reste écarté : le reconnaître exclurait Romains 11:1 du jeu.
+
+**Reste (le ticket reste ouvert)** : la signature du relecteur dans `noms_propres.yaml` (`relecteur`, `date`).
 
 ---
 

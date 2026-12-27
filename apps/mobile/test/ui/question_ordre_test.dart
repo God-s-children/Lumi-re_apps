@@ -42,6 +42,19 @@ void main() {
     expect(validees, [UserAnswer.ordering(order: cle.correctOrder)]);
   });
 
+  testWidgets('les versets en contexte ne sont pas montrés : ils donneraient '
+      'l’ordre (D26)', (tester) async {
+    await afficher(
+      tester,
+      q.copyWith(
+        supportVerseIds: ['Mark.4.35', 'Mark.4.37', 'Mark.4.39'],
+        contextVerseIds: ['Mark.4.41'],
+      ),
+    );
+    expect(affiches(tester), cle.items);
+    expect(find.text(versetsMarc['Mark.4.41']!.text), findsNothing);
+  });
+
   testWidgets('les boutons des extrémités sont inactifs', (tester) async {
     await afficher(tester, q);
     IconButton bouton(Finder f) => tester.widget<IconButton>(f);
