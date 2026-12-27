@@ -1,5 +1,20 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : Genèse, titres précisés et versets à deux titres (LUM-038, LUM-110)
+
+**Fait (branche `lum-038-genese-deux-titres`, à fusionner après #324)**
+- Neuf titres précisés, parce qu'ils convenaient à d'autres passages : 2:4-17, 10:1-32, 13:14-18, 20:1-18, 26:1-11, 38:1-11, 39:1-6, 39:20-23, 41:37-46.
+- Quatre versets sensibles de plus : 18:15, 42:16, 47:19, 47:25 (73 au total).
+- 267 versets à deux titres dans `hors_episode.yaml`.
+
+**Vérifié** : base d'essai avec la Genèse, 130 séries. Questions d'épisode sur un verset à deux titres : 9 sur 108 avant, aucune sur 110 après.
+
+**À savoir** : la première relecture (Elie224) a été signée avant ces changements. La Genèse reste hors du corpus (`dans_le_corpus: false`).
+
+**Reste** : la seconde relecture, à faire sur cette version. Avant d'ajouter la Genèse au jeu, mesurer sur un téléphone la préparation d'une série : environ 0,4 s sur l'ordinateur, contre 0,15 s pour Marc.
+
+---
+
 ## 27 décembre 2026 — Elie224 (Dev A) : versets à deux titres écartés de « De quel épisode ? » (LUM-110)
 
 **Fait (branche `lum-110-versets-a-deux-titres`, à fusionner après #323)**
@@ -10,7 +25,7 @@
 
 **Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode. Même essai avec Matthieu corrigé de #322 : 21 sur 102 sans la liste, aucune sur 100 avec.
 
-**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les cinq autres livres n'ont pas encore de liste.
+**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Marc et la Genèse ont la leur dans les PR suivantes ; Luc, Jean et les Actes n'en ont pas encore.
 
 ---
 
