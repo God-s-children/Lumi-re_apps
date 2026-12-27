@@ -331,6 +331,7 @@ Question? _generer({
         contextVerseIds: contextVerseIds,
       );
     case PatternId.episode:
+      if (annotation.excludedFromEpisode) return null;
       if (ctx.versets.isRepeated(verse)) return null;
       return generateEpisode(
         verse: verse,

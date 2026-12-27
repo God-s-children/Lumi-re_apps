@@ -11,6 +11,32 @@ Mesures liées à GEN-10 / LUM-053 et LUM-112. Les seuils de référence restent
 | flutter-tester (integration_test) | 10,0 ms | 1,00 ms | 2026-12-09 | `perf_generateur_test.dart` |
 | Android (POCO X5 5G / appareil) | à mesurer | à mesurer | — | À refaire sur le téléphone de Djo145 (Q6) |
 
+Ces mesures utilisent un livre d'essai de 30 à 40 versets : elles ne montrent pas une lenteur qui grandit avec le livre. D'où la mesure suivante.
+
+### Vrais livres (27 décembre 2026)
+
+`grands_livres_perf_test.dart` : corpus embarqué, livre déjà en mémoire et générateur neuf à chaque série, comme dans l'application. Pour chaque niveau, meilleur de trois passages ; on garde le pire niveau. Ordinateur de développement, VM Dart.
+
+| Livre | Pire série avant | Pire série après | Pire moy. / question après |
+| --- | --- | --- | --- |
+| Marc (annoté) | **498 ms** | 57 ms | 4,8 ms |
+| Genèse | 240 ms | 107 ms | 8,7 ms |
+| Psaumes | 249 ms | 127 ms | 11,1 ms |
+| Jérémie | **334 ms** | 109 ms | 10,3 ms |
+| Ésaïe | 288 ms | 95 ms | 9,5 ms |
+| Ézéchiel | **302 ms** | 98 ms | 9,1 ms |
+
+En gras : au-dessus de 300 ms. Un téléphone est plus lent qu'un ordinateur : la mesure sur le POCO X5 5G reste nécessaire.
+
+**La limite suit la vitesse de l'ordinateur.** Le même jour, le même ordinateur est devenu environ quatre fois plus lent (processeur resté à basse fréquence) : le nouveau générateur prenait jusqu'à 650 ms par série, l'ancien presque 2 s sur Marc. Le test mesure donc aussi un calcul témoin (`test/support/vitesse_machine.dart`), sans rapport avec le code du générateur, et relève les limites d'autant. Dans la CI (`CI=true`), elles restent à 300 ms par série et 50 ms par question ; #327 y prend 173 ms au pire. Sur l'ordinateur ralenti, le test accepte le nouveau générateur et refuse l'ancien sur Marc et Jérémie.
+
+Ce qui a changé, sans changer aucune question (1 494 séries de découverte et de révision des 66 livres, identiques avant et après) :
+
+1. Les épisodes d'un verset sont cherchés une fois par question, plus une fois par mot du livre.
+2. « La fin du verset » ne normalise que le premier mot des fins comparées.
+3. Le nom de chaque personne est comparé une fois par question, plus à chacune de ses apparitions.
+4. Le générateur garde les trois derniers livres lus. Le serveur, qui garde le même générateur, ne relit donc plus la base à chaque partie. L'application crée un générateur par série : elle n'en profite pas.
+
 Commandes :
 
 ```bash
@@ -21,7 +47,7 @@ cd apps/mobile && flutter test integration_test/perf_generateur_test.dart
 
 ## Optimisations envisagées si un seuil casse
 
-1. Cache des entités / péricopes / vivier de distracteurs par livre (déjà chargés une fois par `buildSeries`).
+1. Dans l'application, garder le générateur d'une série à l'autre, au moins sur le Web où tout reste dans le même fil : la suite du même livre passerait à environ 10 ms sur ordinateur.
 2. Index SQLite sur `verse_id` / annotations de niveau (LUM-016).
 3. Sortir le calcul du fil UI au-delà de 16 ms (CLI-04).
 

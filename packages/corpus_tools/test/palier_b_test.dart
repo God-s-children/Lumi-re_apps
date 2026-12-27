@@ -101,6 +101,40 @@ void main() {
     expect(() => entites('dans_le_corpus: non\n'), throwsFormatException);
   });
 
+  test('sensibles.yaml et hors_episode.yaml marquent leurs versets', () {
+    final tmp = Directory.systemTemp.createTempSync('palier_b_marques');
+    addTearDown(() => tmp.deleteSync(recursive: true));
+    final dossier = Directory(p.join(tmp.path, 'Mark'))..createSync();
+    File(p.join(dossier.path, 'sensibles.yaml'))
+        .writeAsStringSync('- {verset: Mark.1.1, raison: x}\n');
+    File(p.join(dossier.path, 'hors_episode.yaml')).writeAsStringSync(
+      '- {verset: Mark.1.2, raison: x}\n- {verset: Mark.9.1, raison: x}\n',
+    );
+    final db = sqlite3.openInMemory()
+      ..execute(
+        'CREATE TABLE verse_annotations '
+        '(verse_id, sensitive DEFAULT 0, hors_episode DEFAULT 0)',
+      )
+      ..execute(
+        "INSERT INTO verse_annotations (verse_id) VALUES ('Mark.1.1'), "
+        "('Mark.1.2'), ('Mark.1.3')",
+      );
+    addTearDown(db.close);
+    insererPalierB(
+      db,
+      dossierAnnotations: tmp,
+      textes: const {'Mark.1.1': 'a', 'Mark.1.2': 'b', 'Mark.1.3': 'c'},
+      ords: const {},
+    );
+    expect(
+      [
+        for (final r in db.select('SELECT * FROM verse_annotations ORDER BY 1'))
+          r.values.join(' '),
+      ],
+      ['Mark.1.1 1 0', 'Mark.1.2 0 1', 'Mark.1.3 0 0'],
+    );
+  });
+
   test('un livre du corpus a ses versets sensibles relevés', () {
     final annotations = Directory(
       p.join(trouverRacine(Directory.current).path, 'data', 'annotations'),

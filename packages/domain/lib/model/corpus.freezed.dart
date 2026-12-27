@@ -1482,7 +1482,9 @@ mixin _$VerseAnnotation {
  double get difficulty;/// Niveau alloué ; `null` si le verset n'est pas éligible.
  int? get level;/// Vrai si le verset peut être mal compris sans son contexte : il est
 /// toujours affiché avec des versets voisins (GEN-07).
- bool get sensitiveOutOfContext;
+ bool get sensitiveOutOfContext;/// Vrai si le verset convient aussi au titre d'un autre épisode : il ne
+/// sert jamais à « De quel épisode ? » (LUM-110).
+ bool get excludedFromEpisode;
 /// Create a copy of VerseAnnotation
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -1496,20 +1498,20 @@ $VerseAnnotationCopyWith<VerseAnnotation> get copyWith => _$VerseAnnotationCopyW
 @override
 bool operator ==(Object other) {
   final _this = this as VerseAnnotation;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerseAnnotation&&(identical(other.verseId, _this.verseId) || other.verseId == _this.verseId)&&(identical(other.eligible, _this.eligible) || other.eligible == _this.eligible)&&(identical(other.exclusionReason, _this.exclusionReason) || other.exclusionReason == _this.exclusionReason)&&const DeepCollectionEquality().equals(other.maskableWords, _this.maskableWords)&&(identical(other.notoriety, _this.notoriety) || other.notoriety == _this.notoriety)&&(identical(other.difficulty, _this.difficulty) || other.difficulty == _this.difficulty)&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.sensitiveOutOfContext, _this.sensitiveOutOfContext) || other.sensitiveOutOfContext == _this.sensitiveOutOfContext));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerseAnnotation&&(identical(other.verseId, _this.verseId) || other.verseId == _this.verseId)&&(identical(other.eligible, _this.eligible) || other.eligible == _this.eligible)&&(identical(other.exclusionReason, _this.exclusionReason) || other.exclusionReason == _this.exclusionReason)&&const DeepCollectionEquality().equals(other.maskableWords, _this.maskableWords)&&(identical(other.notoriety, _this.notoriety) || other.notoriety == _this.notoriety)&&(identical(other.difficulty, _this.difficulty) || other.difficulty == _this.difficulty)&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.sensitiveOutOfContext, _this.sensitiveOutOfContext) || other.sensitiveOutOfContext == _this.sensitiveOutOfContext)&&(identical(other.excludedFromEpisode, _this.excludedFromEpisode) || other.excludedFromEpisode == _this.excludedFromEpisode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as VerseAnnotation;
-  return Object.hash(runtimeType,_this.verseId,_this.eligible,_this.exclusionReason,const DeepCollectionEquality().hash(_this.maskableWords),_this.notoriety,_this.difficulty,_this.level,_this.sensitiveOutOfContext);
+  return Object.hash(runtimeType,_this.verseId,_this.eligible,_this.exclusionReason,const DeepCollectionEquality().hash(_this.maskableWords),_this.notoriety,_this.difficulty,_this.level,_this.sensitiveOutOfContext,_this.excludedFromEpisode);
 }
 
 @override
 String toString() {
   final _this = this as VerseAnnotation;
-  return 'VerseAnnotation(verseId: ${_this.verseId}, eligible: ${_this.eligible}, exclusionReason: ${_this.exclusionReason}, maskableWords: ${_this.maskableWords}, notoriety: ${_this.notoriety}, difficulty: ${_this.difficulty}, level: ${_this.level}, sensitiveOutOfContext: ${_this.sensitiveOutOfContext})';
+  return 'VerseAnnotation(verseId: ${_this.verseId}, eligible: ${_this.eligible}, exclusionReason: ${_this.exclusionReason}, maskableWords: ${_this.maskableWords}, notoriety: ${_this.notoriety}, difficulty: ${_this.difficulty}, level: ${_this.level}, sensitiveOutOfContext: ${_this.sensitiveOutOfContext}, excludedFromEpisode: ${_this.excludedFromEpisode})';
 }
 
 
@@ -1520,7 +1522,7 @@ abstract mixin class $VerseAnnotationCopyWith<$Res>  {
   factory $VerseAnnotationCopyWith(VerseAnnotation value, $Res Function(VerseAnnotation) _then) = _$VerseAnnotationCopyWithImpl;
 @useResult
 $Res call({
- String verseId, bool eligible, String? exclusionReason, List<MaskableWord> maskableWords, double notoriety, double difficulty, int? level, bool sensitiveOutOfContext
+ String verseId, bool eligible, String? exclusionReason, List<MaskableWord> maskableWords, double notoriety, double difficulty, int? level, bool sensitiveOutOfContext, bool excludedFromEpisode
 });
 
 
@@ -1537,7 +1539,7 @@ class _$VerseAnnotationCopyWithImpl<$Res>
 
 /// Create a copy of VerseAnnotation
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? verseId = null,Object? eligible = null,Object? exclusionReason = freezed,Object? maskableWords = null,Object? notoriety = null,Object? difficulty = null,Object? level = freezed,Object? sensitiveOutOfContext = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? verseId = null,Object? eligible = null,Object? exclusionReason = freezed,Object? maskableWords = null,Object? notoriety = null,Object? difficulty = null,Object? level = freezed,Object? sensitiveOutOfContext = null,Object? excludedFromEpisode = null,}) {
   return _then(VerseAnnotation(
 verseId: null == verseId ? _self.verseId : verseId // ignore: cast_nullable_to_non_nullable
 as String,eligible: null == eligible ? _self.eligible : eligible // ignore: cast_nullable_to_non_nullable
@@ -1547,6 +1549,7 @@ as List<MaskableWord>,notoriety: null == notoriety ? _self.notoriety : notoriety
 as double,difficulty: null == difficulty ? _self.difficulty : difficulty // ignore: cast_nullable_to_non_nullable
 as double,level: freezed == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
 as int?,sensitiveOutOfContext: null == sensitiveOutOfContext ? _self.sensitiveOutOfContext : sensitiveOutOfContext // ignore: cast_nullable_to_non_nullable
+as bool,excludedFromEpisode: null == excludedFromEpisode ? _self.excludedFromEpisode : excludedFromEpisode // ignore: cast_nullable_to_non_nullable
 as bool,
   ));
 }
@@ -1632,10 +1635,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String verseId,  bool eligible,  String? exclusionReason,  List<MaskableWord> maskableWords,  double notoriety,  double difficulty,  int? level,  bool sensitiveOutOfContext)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String verseId,  bool eligible,  String? exclusionReason,  List<MaskableWord> maskableWords,  double notoriety,  double difficulty,  int? level,  bool sensitiveOutOfContext,  bool excludedFromEpisode)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _VerseAnnotation() when $default != null:
-return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskableWords,_that.notoriety,_that.difficulty,_that.level,_that.sensitiveOutOfContext);case _:
+return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskableWords,_that.notoriety,_that.difficulty,_that.level,_that.sensitiveOutOfContext,_that.excludedFromEpisode);case _:
   return orElse();
 
 }
@@ -1653,10 +1656,10 @@ return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskabl
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String verseId,  bool eligible,  String? exclusionReason,  List<MaskableWord> maskableWords,  double notoriety,  double difficulty,  int? level,  bool sensitiveOutOfContext)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String verseId,  bool eligible,  String? exclusionReason,  List<MaskableWord> maskableWords,  double notoriety,  double difficulty,  int? level,  bool sensitiveOutOfContext,  bool excludedFromEpisode)  $default,) {final _that = this;
 switch (_that) {
 case _VerseAnnotation():
-return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskableWords,_that.notoriety,_that.difficulty,_that.level,_that.sensitiveOutOfContext);case _:
+return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskableWords,_that.notoriety,_that.difficulty,_that.level,_that.sensitiveOutOfContext,_that.excludedFromEpisode);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -1673,10 +1676,10 @@ return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskabl
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String verseId,  bool eligible,  String? exclusionReason,  List<MaskableWord> maskableWords,  double notoriety,  double difficulty,  int? level,  bool sensitiveOutOfContext)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String verseId,  bool eligible,  String? exclusionReason,  List<MaskableWord> maskableWords,  double notoriety,  double difficulty,  int? level,  bool sensitiveOutOfContext,  bool excludedFromEpisode)?  $default,) {final _that = this;
 switch (_that) {
 case _VerseAnnotation() when $default != null:
-return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskableWords,_that.notoriety,_that.difficulty,_that.level,_that.sensitiveOutOfContext);case _:
+return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskableWords,_that.notoriety,_that.difficulty,_that.level,_that.sensitiveOutOfContext,_that.excludedFromEpisode);case _:
   return null;
 
 }
@@ -1688,7 +1691,7 @@ return $default(_that.verseId,_that.eligible,_that.exclusionReason,_that.maskabl
 @JsonSerializable()
 
 class _VerseAnnotation implements VerseAnnotation {
-  const _VerseAnnotation({required this.verseId, required this.eligible, this.exclusionReason,  List<MaskableWord> maskableWords = const <MaskableWord>[], required this.notoriety, required this.difficulty, this.level, this.sensitiveOutOfContext = false}): _maskableWords = maskableWords;
+  const _VerseAnnotation({required this.verseId, required this.eligible, this.exclusionReason,  List<MaskableWord> maskableWords = const <MaskableWord>[], required this.notoriety, required this.difficulty, this.level, this.sensitiveOutOfContext = false, this.excludedFromEpisode = false}): _maskableWords = maskableWords;
   factory _VerseAnnotation.fromJson(Map<String, dynamic> json) => _$VerseAnnotationFromJson(json);
 
 @override final  String verseId;
@@ -1713,6 +1716,9 @@ class _VerseAnnotation implements VerseAnnotation {
 /// Vrai si le verset peut être mal compris sans son contexte : il est
 /// toujours affiché avec des versets voisins (GEN-07).
 @override@JsonKey() final  bool sensitiveOutOfContext;
+/// Vrai si le verset convient aussi au titre d'un autre épisode : il ne
+/// sert jamais à « De quel épisode ? » (LUM-110).
+@override@JsonKey() final  bool excludedFromEpisode;
 
 /// Create a copy of VerseAnnotation
 /// with the given fields replaced by the non-null parameter values.
@@ -1727,18 +1733,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerseAnnotation&&(identical(other.verseId, verseId) || other.verseId == verseId)&&(identical(other.eligible, eligible) || other.eligible == eligible)&&(identical(other.exclusionReason, exclusionReason) || other.exclusionReason == exclusionReason)&&const DeepCollectionEquality().equals(other.maskableWords, _maskableWords)&&(identical(other.notoriety, notoriety) || other.notoriety == notoriety)&&(identical(other.difficulty, difficulty) || other.difficulty == difficulty)&&(identical(other.level, level) || other.level == level)&&(identical(other.sensitiveOutOfContext, sensitiveOutOfContext) || other.sensitiveOutOfContext == sensitiveOutOfContext));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerseAnnotation&&(identical(other.verseId, verseId) || other.verseId == verseId)&&(identical(other.eligible, eligible) || other.eligible == eligible)&&(identical(other.exclusionReason, exclusionReason) || other.exclusionReason == exclusionReason)&&const DeepCollectionEquality().equals(other.maskableWords, _maskableWords)&&(identical(other.notoriety, notoriety) || other.notoriety == notoriety)&&(identical(other.difficulty, difficulty) || other.difficulty == difficulty)&&(identical(other.level, level) || other.level == level)&&(identical(other.sensitiveOutOfContext, sensitiveOutOfContext) || other.sensitiveOutOfContext == sensitiveOutOfContext)&&(identical(other.excludedFromEpisode, excludedFromEpisode) || other.excludedFromEpisode == excludedFromEpisode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,verseId,eligible,exclusionReason,const DeepCollectionEquality().hash(_maskableWords),notoriety,difficulty,level,sensitiveOutOfContext);
+    return Object.hash(runtimeType,verseId,eligible,exclusionReason,const DeepCollectionEquality().hash(_maskableWords),notoriety,difficulty,level,sensitiveOutOfContext,excludedFromEpisode);
 }
 
 @override
 String toString() {
-    return 'VerseAnnotation(verseId: $verseId, eligible: $eligible, exclusionReason: $exclusionReason, maskableWords: $maskableWords, notoriety: $notoriety, difficulty: $difficulty, level: $level, sensitiveOutOfContext: $sensitiveOutOfContext)';
+    return 'VerseAnnotation(verseId: $verseId, eligible: $eligible, exclusionReason: $exclusionReason, maskableWords: $maskableWords, notoriety: $notoriety, difficulty: $difficulty, level: $level, sensitiveOutOfContext: $sensitiveOutOfContext, excludedFromEpisode: $excludedFromEpisode)';
 }
 
 
@@ -1749,7 +1755,7 @@ abstract mixin class _$VerseAnnotationCopyWith<$Res> implements $VerseAnnotation
   factory _$VerseAnnotationCopyWith(_VerseAnnotation value, $Res Function(_VerseAnnotation) _then) = __$VerseAnnotationCopyWithImpl;
 @override @useResult
 $Res call({
- String verseId, bool eligible, String? exclusionReason, List<MaskableWord> maskableWords, double notoriety, double difficulty, int? level, bool sensitiveOutOfContext
+ String verseId, bool eligible, String? exclusionReason, List<MaskableWord> maskableWords, double notoriety, double difficulty, int? level, bool sensitiveOutOfContext, bool excludedFromEpisode
 });
 
 
@@ -1766,7 +1772,7 @@ class __$VerseAnnotationCopyWithImpl<$Res>
 
 /// Create a copy of VerseAnnotation
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? verseId = null,Object? eligible = null,Object? exclusionReason = freezed,Object? maskableWords = null,Object? notoriety = null,Object? difficulty = null,Object? level = freezed,Object? sensitiveOutOfContext = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? verseId = null,Object? eligible = null,Object? exclusionReason = freezed,Object? maskableWords = null,Object? notoriety = null,Object? difficulty = null,Object? level = freezed,Object? sensitiveOutOfContext = null,Object? excludedFromEpisode = null,}) {
   return _then(_VerseAnnotation(
 verseId: null == verseId ? _self.verseId : verseId // ignore: cast_nullable_to_non_nullable
 as String,eligible: null == eligible ? _self.eligible : eligible // ignore: cast_nullable_to_non_nullable
@@ -1776,6 +1782,7 @@ as List<MaskableWord>,notoriety: null == notoriety ? _self.notoriety : notoriety
 as double,difficulty: null == difficulty ? _self.difficulty : difficulty // ignore: cast_nullable_to_non_nullable
 as double,level: freezed == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
 as int?,sensitiveOutOfContext: null == sensitiveOutOfContext ? _self.sensitiveOutOfContext : sensitiveOutOfContext // ignore: cast_nullable_to_non_nullable
+as bool,excludedFromEpisode: null == excludedFromEpisode ? _self.excludedFromEpisode : excludedFromEpisode // ignore: cast_nullable_to_non_nullable
 as bool,
   ));
 }

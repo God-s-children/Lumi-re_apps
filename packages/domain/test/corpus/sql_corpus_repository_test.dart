@@ -46,6 +46,27 @@ void main() {
     expect(m.checksum, 'abc');
   });
 
+  test('verset écarté de « De quel épisode ? », et corpus sans la colonne '
+      '(LUM-110)', () async {
+    final copie = sqlite3.openInMemory();
+    addTearDown(copie.close);
+    await db.backup(copie, nPage: -1).drain<void>();
+    Future<bool> ecarte(String id) async => (await SqlCorpusRepository(
+      Sqlite3Reader(copie),
+      checksum: 'abc',
+    ).annotation(id))!.excludedFromEpisode;
+
+    copie.execute(
+      'UPDATE verse_annotations SET hors_episode = 1 WHERE verse_id = ?',
+      ['Mark.4.39'],
+    );
+    expect(await ecarte('Mark.4.39'), isTrue);
+    expect(await ecarte('Mark.4.40'), isFalse);
+
+    copie.execute('ALTER TABLE verse_annotations DROP COLUMN hors_episode');
+    expect(await ecarte('Mark.4.39'), isFalse);
+  });
+
   test('catégorie, livre et chapitres de Marc', () async {
     expect((await corpus.categories()).single.name, 'Évangiles');
     final marc = (await corpus.book('Mark'))!;

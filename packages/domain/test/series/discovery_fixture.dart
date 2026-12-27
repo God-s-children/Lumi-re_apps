@@ -89,6 +89,9 @@ InMemoryCorpus discoveryCorpus({
 
   /// Sans paroles, « Qui… » et vrai/faux portent sur les noms.
   bool speeches = true,
+
+  /// Versets écartés de « De quel épisode ? ».
+  bool Function(String verseId)? excludedFromEpisode,
 }) {
   assert(verseCount >= 5);
   assert(chapterCount >= 1);
@@ -153,6 +156,7 @@ InMemoryCorpus discoveryCorpus({
         difficulty: 0.4,
         level: 1,
         sensitiveOutOfContext: sensitiveFirst && i == 0,
+        excludedFromEpisode: excludedFromEpisode?.call(id) ?? false,
         maskableWords: [mw(w1), mw(w2), mw(w3), mw(w4)],
       ),
     );
