@@ -12,7 +12,8 @@ import 'mark_sample_verses.dart';
 /// Un faux générateur, pour construire la progression et les écrans sans
 /// attendre le vrai (LUM-040).
 ///
-/// Il sert toujours les 7 mêmes questions, une par patron, sur
+/// Il sert toujours les 7 mêmes questions, une pour chacun des 7 premiers
+/// patrons, sur
 /// [InMemoryCorpus.markSample] : chacune porte sur un verset différent
 /// (GEN-05) et respecte `questionProblems` (décision D24).
 class FakeSeriesGenerator implements SeriesGenerator {
@@ -26,6 +27,11 @@ class FakeSeriesGenerator implements SeriesGenerator {
 
   /// Les 7 questions, dans l'ordre des patrons de [PatternId].
   static List<Question> sampleQuestions() => _questions;
+
+  /// Une question « suite du verset » et une « verset suivant » (D26). À
+  /// part : l'échantillon n'a plus de verset libre pour les servir en série
+  /// (GEN-05).
+  static List<Question> longChoiceQuestions() => _longChoiceQuestions;
 
   /// En découverte : les questions dont aucun verset support n'est déjà vu.
   /// En révision : celles qui portent sur un item dû et n'ont pas encore
@@ -251,5 +257,52 @@ final List<Question> _questions = List.unmodifiable([
     supportVerseIds: ['Mark.4.36'],
     answerKey: const AnswerKey.trueFalse(isTrue: false),
     seed: 7,
+  ),
+]);
+
+final List<Question> _longChoiceQuestions = List.unmodifiable([
+  // La suite du verset (ligne 1) : les autres fins viennent d'autres versets.
+  _question(
+    patternId: PatternId.verseEnding,
+    gridRow: 1,
+    prompt: 'Comment ce verset se termine-t-il ?',
+    passage: const [PassageSegment.text('Il s’éleva un grand tourbillon, ')],
+    passageVerseId: 'Mark.4.37',
+    supportVerseIds: ['Mark.4.37'],
+    answerKey: AnswerKey.choice(
+      choices: [
+        _choice(
+          'et ils se dirent les uns aux autres: Quel est donc celui-ci, à qui '
+          'obéissent même le vent et la mer?',
+        ),
+        _choice(
+          'et les flots se jetaient dans la barque, au point qu’elle se '
+          'remplissait déjà.',
+        ),
+        _choice('et il y eut un grand calme.'),
+      ],
+      correctIndex: 1,
+    ),
+    seed: 8,
+  ),
+  // Le verset suivant (ligne 5) : le contexte ne montre que ce qui précède.
+  _question(
+    patternId: PatternId.nextVerse,
+    gridRow: 5,
+    prompt: 'Quel verset vient juste après celui-ci ?',
+    passage: _whole('Mark.4.39'),
+    passageVerseId: 'Mark.4.39',
+    contextVerseIds: ['Mark.4.38'],
+    supportVerseIds: ['Mark.4.39'],
+    answerKey: AnswerKey.choice(
+      choices: [
+        _choice(_verses['Mark.4.35']!.text),
+        _choice(_verses['Mark.4.41']!.text),
+        _choice(_verses['Mark.4.37']!.text),
+        _choice(_verses['Mark.4.40']!.text),
+      ],
+      correctIndex: 3,
+    ),
+    seed: 9,
   ),
 ]);

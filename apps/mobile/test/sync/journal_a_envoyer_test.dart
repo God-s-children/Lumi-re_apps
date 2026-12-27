@@ -50,7 +50,7 @@ void main() {
 
   for (final (quoi, champ) in [
     ('un événement', {'type': 'type_futur'}),
-    ('une réponse à un patron', {'pattern_id': 'verse_ending'}),
+    ('une réponse à un patron', {'pattern_id': 'patron_futur'}),
   ]) {
     test('$quoi d\'une version plus récente ne bloque pas les autres, et '
         'sera redemandé', () {

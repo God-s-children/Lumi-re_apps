@@ -160,52 +160,66 @@ int seriesLengthForRow(int row) {
   return lengths[row - 1];
 }
 
-/// Poids des patrons d'une ligne (section 4.2), avant redistribution.
+/// Poids des patrons d'une ligne (section 4.2, D26), avant redistribution.
 Map<PatternId, int> patternWeightsForRow(int row) {
   if (row < 1 || row > 10) {
     throw RangeError.range(row, 1, 10, 'row');
   }
   return switch (row) {
     1 => {
-      PatternId.fillBlankChoice: 50,
-      PatternId.who: 30,
+      PatternId.fillBlankChoice: 30,
+      PatternId.verseEnding: 30,
       PatternId.chapter: 20,
+      PatternId.who: 20,
     },
     2 => {
-      PatternId.fillBlankChoice: 60,
-      PatternId.who: 20,
+      PatternId.fillBlankChoice: 35,
+      PatternId.verseEnding: 30,
       PatternId.chapter: 20,
+      PatternId.who: 15,
     },
     3 => {
-      PatternId.fillBlankChoice: 30,
-      PatternId.chapter: 30,
-      PatternId.episode: 40,
+      PatternId.fillBlankChoice: 20,
+      PatternId.verseEnding: 25,
+      PatternId.chapter: 25,
+      PatternId.episode: 30,
     },
     4 => {
-      PatternId.order: 40,
-      PatternId.fillBlankTyped: 30,
-      PatternId.chapter: 30,
+      PatternId.fillBlankTyped: 20,
+      PatternId.verseEnding: 15,
+      PatternId.nextVerse: 20,
+      PatternId.chapter: 20,
+      PatternId.order: 25,
     },
     5 => {
-      PatternId.trueFalse: 40,
-      PatternId.fillBlankTyped: 30,
-      PatternId.who: 30,
+      PatternId.fillBlankTyped: 20,
+      PatternId.nextVerse: 25,
+      PatternId.trueFalse: 30,
+      PatternId.who: 25,
     },
     6 => {
-      PatternId.fillBlankTyped: 40,
-      PatternId.who: 30,
-      PatternId.trueFalse: 30,
+      PatternId.fillBlankTyped: 25,
+      PatternId.nextVerse: 25,
+      PatternId.trueFalse: 25,
+      PatternId.who: 25,
     },
     7 => {
-      PatternId.chapter: 30,
-      PatternId.episode: 30,
-      PatternId.trueFalse: 40,
-    },
-    8 => {PatternId.fillBlankTyped: 50, PatternId.order: 25, PatternId.who: 25},
-    9 => {
-      PatternId.fillBlankTyped: 40,
+      PatternId.nextVerse: 30,
+      PatternId.chapter: 20,
       PatternId.trueFalse: 30,
-      PatternId.chapter: 30,
+      PatternId.episode: 20,
+    },
+    8 => {
+      PatternId.fillBlankTyped: 35,
+      PatternId.nextVerse: 25,
+      PatternId.order: 20,
+      PatternId.who: 20,
+    },
+    9 => {
+      PatternId.fillBlankTyped: 30,
+      PatternId.nextVerse: 25,
+      PatternId.chapter: 20,
+      PatternId.trueFalse: 25,
     },
     10 => {for (final p in PatternId.values) p: 1},
     _ => throw StateError('ligne $row'),
