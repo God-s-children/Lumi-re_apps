@@ -47,7 +47,9 @@ Duration tempsImparti(PatternId patron) => switch (patron) {
   PatternId.episode ||
   PatternId.who ||
   PatternId.trueFalse => const Duration(seconds: 20),
-  PatternId.order => const Duration(seconds: 30),
+  PatternId.order || PatternId.verseEnding => const Duration(seconds: 30),
+  // Un verset et jusqu'à cinq autres à lire.
+  PatternId.nextVerse => const Duration(seconds: 45),
   PatternId.fillBlankTyped => const Duration(seconds: 45),
   // Les patrons de récitation prévus par LUM-150 (citeReference 30 s,
   // writeVerse 90 s) s'ajouteront ici avec eux : le switch est exhaustif.

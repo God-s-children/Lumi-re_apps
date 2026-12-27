@@ -141,7 +141,7 @@ void main() {
       },
     );
 
-    test('en imposant chaque ligne, on voit les 7 patrons sur le corpus '
+    test('en imposant chaque ligne, on voit les 9 patrons sur le corpus '
         'embarqué (péricopes de Marc relues, LUM-036, corpus 0.2.1)', () async {
       final corpus = (await ouvrirDonnees()).corpus;
       final vus = <PatternId>{};
@@ -159,15 +159,7 @@ void main() {
           ]);
         }
       }
-      expect(vus, {
-        PatternId.fillBlankChoice,
-        PatternId.fillBlankTyped,
-        PatternId.who,
-        PatternId.chapter,
-        PatternId.episode,
-        PatternId.order,
-        PatternId.trueFalse,
-      });
+      expect(vus, PatternId.values.toSet());
     });
   });
 }
