@@ -1,0 +1,313 @@
+/// Les versets d'un livre, prêts à servir de choix longs (D26) : suites de
+/// verset et versets suivants.
+library;
+
+import '../model/corpus.dart';
+import '../ports/corpus_repository.dart';
+import '../text/normaliser.dart';
+import 'grid.dart';
+import 'prng.dart';
+
+/// Mots au moins de chaque côté de la coupure d'un verset.
+const int versePartMinWords = 4;
+
+/// Mots au plus dans la fin proposée.
+const int verseEndingMaxWords = 20;
+
+/// Longueur maximale d'un verset proposé comme choix.
+const int nextVerseMaxLength = 200;
+
+/// Une façon de couper un verset en deux, à une ponctuation.
+class VerseCut {
+  const VerseCut({required this.verse, required this.offset});
+
+  final Verse verse;
+
+  /// Position du premier caractère de la fin dans [Verse.text].
+  final int offset;
+
+  /// Le début affiché, espace finale comprise : début + fin redonne
+  /// exactement le verset.
+  String get beginning => verse.text.substring(0, offset);
+  String get ending => verse.text.substring(offset);
+}
+
+/// Les versets d'un livre qu'on peut proposer comme choix.
+///
+/// Les calculs sont gardés d'une question à l'autre.
+class BookVerseChoices {
+  BookVerseChoices({
+    required this.verses,
+    required Set<String> ineligibleIds,
+    required Set<String> sensitiveIds,
+  }) : _ineligible = ineligibleIds,
+       _sensitive = sensitiveIds;
+
+  /// À partir des annotations du livre ([loadAnnotations]).
+  factory BookVerseChoices.of(
+    List<Verse> verses,
+    Map<String, VerseAnnotation> annotations,
+  ) => BookVerseChoices(
+    verses: verses,
+    ineligibleIds: {
+      for (final v in verses)
+        if (!(annotations[v.id]?.eligible ?? false)) v.id,
+    },
+    sensitiveIds: {
+      for (final v in verses)
+        if (annotations[v.id]?.sensitiveOutOfContext ?? false) v.id,
+    },
+  );
+
+  /// Tous les versets du livre, dans l'ordre canonique.
+  final List<Verse> verses;
+  final Set<String> _ineligible;
+  final Set<String> _sensitive;
+
+  late final Map<String, int> _ordinal = {
+    for (var i = 0; i < verses.length; i++) verses[i].id: i,
+  };
+
+  /// Textes présents plusieurs fois dans le livre.
+  late final Set<String> _repeated = () {
+    final seen = <String>{};
+    return {
+      for (final v in verses)
+        if (!seen.add(v.normalizedText)) v.normalizedText,
+    };
+  }();
+
+  final Map<String, List<VerseCut>> _cuts = {};
+  final Map<String, List<String>> _wordsOf = {};
+
+  List<String> _words(String text) => _wordsOf.putIfAbsent(
+    text,
+    () => [
+      for (final w in normaliser(text).split(' '))
+        if (w.isNotEmpty) w,
+    ],
+  );
+
+  /// Un verset montré seul, hors de son passage : jamais un verset écarté
+  /// ni un verset sensible hors contexte.
+  bool canStandAlone(Verse v) =>
+      !_ineligible.contains(v.id) && !_sensitive.contains(v.id);
+
+  int? ordinalOf(String verseId) => _ordinal[verseId];
+
+  /// Les coupures possibles de [verse].
+  List<VerseCut> cutsOf(Verse verse) =>
+      _cuts.putIfAbsent(verse.id, () => _computeCuts(verse));
+
+  static List<VerseCut> _computeCuts(Verse verse) => [
+    for (final m in _cutPoint.allMatches(verse.text))
+      // Une indication entre parenthèses n'est pas une suite de verset.
+      if (!verse.text.startsWith('(', m.end))
+        if (wordCount(verse.text.substring(0, m.end)) >= versePartMinWords)
+          if (wordCount(verse.text.substring(m.end)) case final n
+              when n >= versePartMinWords && n <= verseEndingMaxWords)
+            VerseCut(verse: verse, offset: m.end),
+  ];
+
+  /// Le verset juste après [verse] dans son chapitre, s'il peut être la
+  /// bonne réponse ; `null` sinon.
+  Verse? nextOf(Verse verse) {
+    final i = _ordinal[verse.id];
+    if (i == null || i + 1 >= verses.length) return null;
+    final next = verses[i + 1];
+    if (next.chapter != verse.chapter || next.number != verse.number + 1) {
+      return null;
+    }
+    // Un texte présent deux fois rendrait la question ambiguë.
+    if (_repeated.contains(verse.normalizedText)) return null;
+    return _canBeChoice(next) ? next : null;
+  }
+
+  bool _canBeChoice(Verse v) =>
+      v.text.length <= nextVerseMaxLength &&
+      !_ineligible.contains(v.id) &&
+      !_repeated.contains(v.normalizedText);
+
+  /// [need] versets du livre à proposer à côté de [correct].
+  List<Verse> versesLike({
+    required Verse correct,
+    required Verse shown,
+    required Set<String> hiddenIds,
+    required int need,
+    required DistractorProximity proximity,
+    required Prng rng,
+  }) => _pick(
+    need: need,
+    proximity: proximity,
+    from: correct,
+    correctText: correct.text,
+    rng: rng,
+    candidates: (v) =>
+        v.id == correct.id ||
+            v.id == shown.id ||
+            hiddenIds.contains(v.id) ||
+            !canStandAlone(v) ||
+            !_canBeChoice(v)
+        ? const []
+        : [(v, v.text)],
+  );
+
+  /// [need] fins d'autres versets à proposer à côté de celle de [cut].
+  List<String> endingsLike({
+    required VerseCut cut,
+    required Set<String> hiddenIds,
+    required int need,
+    required DistractorProximity proximity,
+    required Prng rng,
+  }) {
+    final start = normaliser(cut.beginning);
+    return [
+      for (final (_, text) in _pickPairs(
+        need: need,
+        proximity: proximity,
+        from: cut.verse,
+        correctText: cut.ending,
+        sameFirstWord: true,
+        rng: rng,
+        candidates: (v) =>
+            v.id == cut.verse.id ||
+                hiddenIds.contains(v.id) ||
+                !canStandAlone(v) ||
+                // Même début, autre fin : elle serait juste aussi.
+                v.normalizedText.startsWith(start)
+            ? const []
+            : [for (final c in cutsOf(v)) (v, c.ending)],
+      ))
+        text,
+    ];
+  }
+
+  List<Verse> _pick({
+    required int need,
+    required DistractorProximity proximity,
+    required Verse from,
+    required String correctText,
+    required Prng rng,
+    required Iterable<(Verse, String)> Function(Verse) candidates,
+  }) => [
+    for (final (v, _) in _pickPairs(
+      need: need,
+      proximity: proximity,
+      from: from,
+      correctText: correctText,
+      rng: rng,
+      candidates: candidates,
+    ))
+      v,
+  ];
+
+  /// Des choix de même allure que la bonne réponse : casse initiale, fin de
+  /// phrase, longueur proche, et si possible le même premier mot. On élargit
+  /// d'abord le voisinage, puis la longueur.
+  List<(Verse, String)> _pickPairs({
+    required int need,
+    required DistractorProximity proximity,
+    required Verse from,
+    required String correctText,
+    required Prng rng,
+    required Iterable<(Verse, String)> Function(Verse) candidates,
+
+    /// Chercher d'abord, dans tout le livre, des choix qui commencent par
+    /// le même mot : la grammaire ne désigne alors aucune réponse.
+    bool sameFirstWord = false,
+  }) {
+    final fromOrdinal = _ordinal[from.id] ?? 0;
+    final upper = _startsUpper(correctText);
+    final closed = _endsSentence(correctText);
+    final correctWords = _words(correctText);
+    final first = correctWords.isEmpty ? '' : correctWords.first;
+
+    for (final (tolerance, strict) in [
+      if (sameFirstWord) (0.35, true),
+      (0.35, false),
+      (0.7, false),
+    ]) {
+      final slack = correctText.length * tolerance;
+      for (var level = proximity.index; level >= 0; level--) {
+        final near = DistractorProximity.values[level];
+        final pool = <(Verse, String)>[];
+        for (var i = 0; i < verses.length; i++) {
+          final v = verses[i];
+          if (!_isNear(near, v, from, (i - fromOrdinal).abs())) continue;
+          for (final c in candidates(v)) {
+            final text = c.$2;
+            if ((text.length - correctText.length).abs() > slack) continue;
+            if (_startsUpper(text) != upper) continue;
+            if (_endsSentence(text) != closed) continue;
+            if (strict && _words(text).firstOrNull != first) continue;
+            pool.add(c);
+          }
+        }
+        if (pool.length < need) continue;
+        final shuffled = rng.shuffle(pool);
+        final ordered = [
+          for (final c in shuffled)
+            if (_words(c.$2).firstOrNull == first) c,
+          for (final c in shuffled)
+            if (_words(c.$2).firstOrNull != first) c,
+        ];
+        final picked = <(Verse, String)>[];
+        final usedVerses = <String>{};
+        final usedWords = [correctWords.toSet()];
+        for (final c in ordered) {
+          if (picked.length >= need) break;
+          if (usedVerses.contains(c.$1.id)) continue;
+          final words = _words(c.$2).toSet();
+          if (usedWords.any((w) => _tooClose(w, words))) continue;
+          usedVerses.add(c.$1.id);
+          usedWords.add(words);
+          picked.add(c);
+        }
+        if (picked.length >= need) return picked;
+      }
+    }
+    return const [];
+  }
+
+  static bool _isNear(
+    DistractorProximity proximity,
+    Verse v,
+    Verse from,
+    int gap,
+  ) => switch (proximity) {
+    DistractorProximity.distant => true,
+    DistractorProximity.medium => (v.chapter - from.chapter).abs() <= 3,
+    DistractorProximity.close => v.chapter == from.chapter,
+    DistractorProximity.neighbor => gap <= 10,
+    DistractorProximity.veryClose => gap <= 6,
+  };
+}
+
+/// Les annotations de [verses], par identifiant de verset.
+Future<Map<String, VerseAnnotation>> loadAnnotations(
+  CorpusRepository corpus,
+  List<Verse> verses,
+) async => {for (final v in verses) v.id: ?await corpus.annotation(v.id)};
+
+/// Nombre de mots de [text] (la ponctuation isolée ne compte pas).
+int wordCount(String text) => _word.allMatches(text).length;
+
+final RegExp _cutPoint = RegExp(r'[,;:.!?]\s+');
+final RegExp _word = RegExp(r'\S*[\p{L}\p{N}]\S*', unicode: true);
+final RegExp _firstLetter = RegExp(r'\p{L}', unicode: true);
+final RegExp _sentenceEnd = RegExp(r'[.!?…]\S?$');
+
+bool _startsUpper(String text) {
+  final letter = _firstLetter.firstMatch(text)?[0];
+  return letter != null && letter != letter.toLowerCase();
+}
+
+bool _endsSentence(String text) => _sentenceEnd.hasMatch(text);
+
+/// Vrai si deux choix disent presque la même chose (plus de 60 % de mots
+/// communs) : la question se jouerait sur un détail.
+bool _tooClose(Set<String> a, Set<String> b) {
+  if (a.isEmpty || b.isEmpty) return true;
+  final common = a.where(b.contains).length;
+  return common / (a.length + b.length - common) > 0.6;
+}

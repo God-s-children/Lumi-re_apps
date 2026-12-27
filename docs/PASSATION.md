@@ -1,14 +1,23 @@
 # Passation entre développeurs
 
-## 26 décembre 2026 — Elie224 (Dev A) : les erreurs du serveur sans leur message (LUM-143)
+## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
-**Fait (branche `lum-143-erreurs-sentry`, depuis `main`)**
-- L'API envoyait à Sentry le message entier d'une erreur. Celui de PostgreSQL peut citer une adresse électronique.
-- `apps/server/lib/rapports.dart` ne laisse passer que le type de l'erreur, sa pile et la version, comme le filtre de l'application (LUM-107).
+**Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.
+- Deux patrons de plus, sur les 66 livres : « Comment ce verset se termine-t-il ? » et « Quel verset vient juste après celui-ci ? ». Tous les choix sont des textes exacts du même livre.
+- La grille prend les poids de D26. Une série n'a plus qu'une réponse « Jésus » à « Qui… ».
+- « Qui a dit… » : pas de question si le nom de celui qui parle se lit dans le verset ou son contexte.
+- « Qui est désigné par… » : si le mot est dans le nom de la réponse, un autre choix le contient aussi ; sans homonyme dans le livre, pas de question. Même règle pour le vrai ou faux.
+- « Remettre dans l'ordre » : un événement du niveau suffit, la même séquence le complète. Les événements d'un autre niveau vont dans `contextVerseIds` : ils ne deviennent pas « vus », et ni l'écran ni le serveur ne les montrent avant la réponse.
+- 45 secondes en partie pour « le verset suivant », 30 pour « la suite du verset ».
 
-**Vérifié** : `test/rapports_test.dart` lit les octets envoyés ; il échoue sans le filtre.
+**Mesuré** sur les sept livres annotés, deux séries par niveau, avant puis après :
+- « Remettre dans l'ordre » : 8 questions, puis 116. Tous les livres en ont.
+- « Qui est désigné par… » trahie par le nom : 42 sur 83, puis 0 sur 131.
+- Sur les 66 livres, aucune série vide.
 
-**À savoir** : dans Sentry, une erreur du serveur n'a plus de texte. On la retrouve par son type et l'endroit du code.
+**Ordre de mise en ligne** : l'application avec #290 d'abord, puis le serveur avec ces patrons, puis l'application qui les crée.
+
+**Reste** : la première partie de D26 (trous sur les noms et les nombres seulement). Elle demande un travail sur le corpus et une liste relue à la main : une autre PR.
 
 ---
 
@@ -25,6 +34,18 @@
 **Fait (branche `lum-115-kit-testeurs`, depuis `main`)** : `docs/beta/kit-testeurs.md` contient les instructions Android et Web, la liste de tâches, un texte pour chacun des 12 canaux et les questions du formulaire de retour. Rien n'est publié.
 
 **Reste (le ticket reste ouvert)** : la relecture à deux, le formulaire à créer, les quatre liens à remplir (LUM-120, LUM-121), l'AAB signé `v0.9.0` (LUM-105) et l'essai du kit de bout en bout. Relire les règles de chaque communauté le jour de l'envoi.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : les erreurs du serveur sans leur message (LUM-143)
+
+**Fait (branche `lum-143-erreurs-sentry`, depuis `main`)**
+- L'API envoyait à Sentry le message entier d'une erreur. Celui de PostgreSQL peut citer une adresse électronique.
+- `apps/server/lib/rapports.dart` ne laisse passer que le type de l'erreur, sa pile et la version, comme le filtre de l'application (LUM-107).
+
+**Vérifié** : `test/rapports_test.dart` lit les octets envoyés ; il échoue sans le filtre.
+
+**À savoir** : dans Sentry, une erreur du serveur n'a plus de texte. On la retrouve par son type et l'endroit du code.
 
 ---
 

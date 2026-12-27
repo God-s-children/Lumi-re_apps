@@ -133,19 +133,19 @@ final class HorlogeProvider
 String _$horlogeHash() => r'998481875f50a64802abd6186176ab470a7a70aa';
 
 /// Ligne de grille imposée aux séries de découverte (1 à 10), ou `null`
-/// pour celle du corpus (LUM-094) : pour faire apparaître les 7 patrons
+/// pour celle du corpus (LUM-094) : pour faire apparaître les 9 patrons
 /// sans jouer tous les niveaux.
 
 @ProviderFor(LigneDeGrilleForcee)
 final ligneDeGrilleForceeProvider = LigneDeGrilleForceeProvider._();
 
 /// Ligne de grille imposée aux séries de découverte (1 à 10), ou `null`
-/// pour celle du corpus (LUM-094) : pour faire apparaître les 7 patrons
+/// pour celle du corpus (LUM-094) : pour faire apparaître les 9 patrons
 /// sans jouer tous les niveaux.
 final class LigneDeGrilleForceeProvider
     extends $NotifierProvider<LigneDeGrilleForcee, int?> {
   /// Ligne de grille imposée aux séries de découverte (1 à 10), ou `null`
-  /// pour celle du corpus (LUM-094) : pour faire apparaître les 7 patrons
+  /// pour celle du corpus (LUM-094) : pour faire apparaître les 9 patrons
   /// sans jouer tous les niveaux.
   LigneDeGrilleForceeProvider._()
     : super(
@@ -178,7 +178,7 @@ String _$ligneDeGrilleForceeHash() =>
     r'd407d63ef339752768ba745096641c4966142ce1';
 
 /// Ligne de grille imposée aux séries de découverte (1 à 10), ou `null`
-/// pour celle du corpus (LUM-094) : pour faire apparaître les 7 patrons
+/// pour celle du corpus (LUM-094) : pour faire apparaître les 9 patrons
 /// sans jouer tous les niveaux.
 
 abstract class _$LigneDeGrilleForcee extends $Notifier<int?> {

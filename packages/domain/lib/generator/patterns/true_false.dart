@@ -54,9 +54,31 @@ Question? generateTrueFalse({
     return null;
   }
 
+  // Le mot est dans le nom de la bonne réponse : l'affirmation ne se
+  // discute que si un autre nom du livre le contient aussi (#229).
+  final namesakes =
+      subject == TrueFalseSubject.mention && formInName(quoteOrForm, correct)
+      ? [
+          for (final o in bookOccurrences)
+            if (o.entity.id != correct.id &&
+                normaliser(o.entity.displayName) !=
+                    normaliser(correct.displayName) &&
+                isNamesake(quoteOrForm, o.entity))
+              o,
+        ]
+      : null;
+
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
   final isTrue = rng.nextInt(2) == 0;
+
+  if (namesakes != null &&
+      !namesakes.any(
+        (o) =>
+            o.entity.type == correct.type && !notOpposable(o.entity, correct),
+      )) {
+    return null;
+  }
 
   late final Entity named;
   if (isTrue) {
@@ -67,7 +89,7 @@ Question? generateTrueFalse({
       proximity: settings.proximity,
       verse: verse,
       verseOrdinal: _ordinalOf(verse.id, bookOccurrences) ?? 0,
-      bookOccurrences: bookOccurrences,
+      bookOccurrences: namesakes ?? bookOccurrences,
       pericopes: pericopes,
       contextVerseIds: contextVerseIds,
       sameRoleEntityIds: sameRoleEntityIds,
