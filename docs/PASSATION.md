@@ -236,6 +236,18 @@
 
 ---
 
+## 26 décembre 2026 — Elie224 (Dev A) : points douteux de Matthieu corrigés (LUM-039)
+
+**Fait (branche `lum-039-matthieu-relecture`, depuis `main`)**
+- « Pierre renie Jésus trois fois » sort de la suite des derniers jours : Luc raconte le reniement avant le sanhédrin, Matthieu après.
+- Quatre liens trompeurs sont retirés : « Satan » (16:23, dit à Pierre), « Élie » (11:14 et 17:12, à propos de Jean-Baptiste) et « Christ » (24:5, dit par des séducteurs). Ne pas les remettre si `preannoter` les propose de nouveau.
+- Cinq titres de passage sont précisés et 17:9 rejoint « La transfiguration ». 10:6 devient sensible, comme 10:5 et 15:24.
+- Second passage, chapitre par chapitre (27 décembre) : 22 titres précisés, parce qu'ils convenaient à un autre passage ou oubliaient une partie du texte ; huit versets sensibles de plus (15:26, 16:23, 21:25, 21:26, 23:32, 26:5, 27:21, 28:14), soit 94.
+
+**Reste** : 225 versets qui conviennent à deux titres sont relevés, mais pas encore dans le dépôt : la règle qui les écarte (`hors_episode.yaml`) est dans la PR #324. Marc 7:27 et 8:33 disent la même chose que 15:26 et 16:23 et ne sont pas sensibles : à revoir. Puis la première relecture humaine de tout le livre, puis la seconde. Matthieu reste hors du corpus. À décider : Marc a le même ordre pour le reniement (il est déjà dans le jeu) et le même lien « Satan » en 8:33. Des versets presque identiques (13:42 et 13:50) gardent deux titres possibles : il faudrait une règle dans le générateur. Autre défaut du générateur, vu au tirage : quand un verset nomme deux personnes du même nom (les deux Marie de 27:61), « Vrai ou faux » peut attendre une mauvaise réponse. Marc 15:40, 15:47 et 16:1 ont le même cas et sont dans le jeu.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : comptes récents et supprimés après une panne (LUM-167)
 
 **Fait (branche `lum-167-comptes-apres-panne`, depuis `main`)**, les deux points « à régler avant la mise en service » du runbook

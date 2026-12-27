@@ -5,7 +5,8 @@
 # événement que Marc ou Luc place à un autre moment n'est donc pas repris
 # (paralytique, appel de Matthieu, question de Jean-Baptiste, main sèche,
 # paraboles au bord de la mer, figuier), ni le parfum, que Jean raconte avant
-# l'entrée à Jérusalem.
+# l'entrée à Jérusalem. Le reniement de Pierre non plus : Luc le raconte avant
+# le jugement devant le sanhédrin (Luc 22:54-71).
 
 # --- La naissance et l’enfance (1 et 2) ---
 - id: EVT:matt-songe-de-joseph
@@ -213,46 +214,40 @@
   rang: 7
   verset_cle: Matt.26.57
   versets: [Matt.26.57, Matt.26.58, Matt.26.59, Matt.26.60, Matt.26.61, Matt.26.62, Matt.26.63, Matt.26.64, Matt.26.65, Matt.26.66, Matt.26.67, Matt.26.68]
-- id: EVT:matt-reniement
-  libelle: Pierre renie Jésus trois fois
-  sequence: matt-derniers-jours
-  rang: 8
-  verset_cle: Matt.26.74
-  versets: [Matt.26.69, Matt.26.70, Matt.26.71, Matt.26.72, Matt.26.73, Matt.26.74, Matt.26.75]
 - id: EVT:matt-mort-de-judas
   libelle: Judas jette les pièces d’argent et se pend
   sequence: matt-derniers-jours
-  rang: 9
+  rang: 8
   verset_cle: Matt.27.5
   versets: [Matt.27.3, Matt.27.4, Matt.27.5, Matt.27.6, Matt.27.7, Matt.27.8, Matt.27.9, Matt.27.10]
 - id: EVT:matt-pilate
   libelle: Pilate se lave les mains devant la foule
   sequence: matt-derniers-jours
-  rang: 10
+  rang: 9
   verset_cle: Matt.27.24
   versets: [Matt.27.11, Matt.27.12, Matt.27.13, Matt.27.14, Matt.27.15, Matt.27.16, Matt.27.17, Matt.27.18, Matt.27.19, Matt.27.20, Matt.27.21, Matt.27.22, Matt.27.23, Matt.27.24, Matt.27.25, Matt.27.26]
 - id: EVT:matt-crucifixion
   libelle: Jésus est crucifié à Golgotha
   sequence: matt-derniers-jours
-  rang: 11
+  rang: 10
   verset_cle: Matt.27.35
   versets: [Matt.27.32, Matt.27.33, Matt.27.34, Matt.27.35, Matt.27.36, Matt.27.37, Matt.27.38, Matt.27.39, Matt.27.40, Matt.27.41, Matt.27.42, Matt.27.43, Matt.27.44]
 - id: EVT:matt-mort-de-jesus
   libelle: Jésus meurt et le voile du temple se déchire
   sequence: matt-derniers-jours
-  rang: 12
+  rang: 11
   verset_cle: Matt.27.50
   versets: [Matt.27.45, Matt.27.46, Matt.27.47, Matt.27.48, Matt.27.49, Matt.27.50, Matt.27.51, Matt.27.52, Matt.27.53, Matt.27.54, Matt.27.55, Matt.27.56]
 - id: EVT:matt-mise-au-tombeau
   libelle: Joseph d’Arimathée dépose Jésus dans son sépulcre
   sequence: matt-derniers-jours
-  rang: 13
+  rang: 12
   verset_cle: Matt.27.60
   versets: [Matt.27.57, Matt.27.58, Matt.27.59, Matt.27.60, Matt.27.61]
 - id: EVT:matt-sepulcre-garde
   libelle: Des gardes surveillent le sépulcre
   sequence: matt-derniers-jours
-  rang: 14
+  rang: 13
   verset_cle: Matt.27.66
   versets: [Matt.27.62, Matt.27.63, Matt.27.64, Matt.27.65, Matt.27.66]
 
