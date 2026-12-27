@@ -29,6 +29,25 @@
 
 ---
 
+## 26 décembre 2026 — Elie224 (Dev A) : guide de maintenance et fiche Google Play (LUM-132, LUM-114)
+
+**Fait (branche `lum-132-maintenance-et-fiche-play`, depuis `main`)**
+- `docs/runbooks/maintenance.md` : publier un corpus, corriger une annotation, ajouter un encouragement, sortir une version, répondre aux messages, liste mensuelle.
+- `docs/play/fiche.md` : textes de la fiche, images à faire, réponses proposées pour « Sécurité des données » et la classification. Brouillon : rien n'est saisi dans la Play Console.
+
+**Essayé** : corpus 0.2.2 construit deux fois et embarqué à blanc, puis tout remis en place. Le corpus embarqué ne change pas.
+
+**À décider à deux** : première version sans comptes ni jeu à plusieurs (proposé), âge visé, catégorie.
+
+**Trouvé en écrivant, pas corrigé ici**
+- Jeu à plusieurs : Google demande un signalement des joueurs et des messages, et des règles acceptées avant d'écrire. Rien trouvé dans le code.
+- `apps/server/bin/server.dart` envoie à Sentry l'erreur entière, qui peut citer une adresse électronique.
+- La page `/confidentialite` n'existe pas, et « Signaler un problème » n'a pas de destinataire (LUM-108).
+
+**Reste (les deux tickets restent ouverts)** : l'essai à blanc du guide par Djo145, le domaine et l'adresse de contact, le compte Google Play, l'image de présentation et les captures.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : brouillon du kit des testeurs (LUM-115)
 
 **Fait (branche `lum-115-kit-testeurs`, depuis `main`)** : `docs/beta/kit-testeurs.md` contient les instructions Android et Web, la liste de tâches, un texte pour chacun des 12 canaux et les questions du formulaire de retour. Rien n'est publié.
