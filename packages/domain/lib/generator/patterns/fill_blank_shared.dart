@@ -186,7 +186,13 @@ bool compatibleAvecGauche(String left, String candidate, String correct) =>
     accordeAvecGauche(left, normaliser(candidate), normaliser(correct));
 
 /// [compatibleAvecGauche], pour des formes déjà normalisées.
-bool accordeAvecGauche(String left, String c, String correct) {
+/// Un [nombre] n'a pas de pluriel : « six » et « dix » n'en sont pas un.
+bool accordeAvecGauche(
+  String left,
+  String c,
+  String correct, {
+  bool nombre = false,
+}) {
   if (c.isEmpty) return false;
   final voyelle = 'aeiouy'.contains(c[0]);
   if (left.endsWith("'")) {
@@ -194,11 +200,25 @@ bool accordeAvecGauche(String left, String c, String correct) {
   } else if (_elidables.contains(left) && voyelle) {
     return false;
   }
-  if (_determinants.contains(left) && _pluriel(c) != _pluriel(correct)) {
+  if (!nombre &&
+      _determinants.contains(left) &&
+      !_invariables.contains(correct) &&
+      _pluriel(c) != _pluriel(correct)) {
     return false;
   }
   return true;
 }
+
+/// Noms fréquents qui finissent par « s », « x » ou « z » au singulier :
+/// on ne sait pas s'ils sont au pluriel, on ne compare donc pas.
+const Set<String> _invariables = {
+  'fils', 'corps', 'temps', 'pays', 'bras', 'bois', 'mois', 'repas', //
+  'repos', 'poids', 'puits', 'palais', 'dos', 'os', 'avis', 'cas', 'choix',
+  'voix', 'croix', 'prix', 'paix', 'faux', 'nez', 'riz', 'progres', 'proces',
+  'exces', 'acces', 'succes', 'mepris', 'tapis', 'sens', 'propos', 'refus',
+  'souris', 'brebis', 'discours', 'secours', 'concours', 'parvis', 'paradis',
+  'buis', 'tas', 'pas', 'jus', 'lis', 'ours', 'epoux',
+};
 
 bool _pluriel(String n) =>
     n.endsWith('s') || n.endsWith('x') || n.endsWith('z');

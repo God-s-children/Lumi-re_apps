@@ -14,9 +14,9 @@ part 'corpus.g.dart';
 @JsonEnum(fieldRename: FieldRename.snake)
 enum Testament { oldTestament, newTestament }
 
-/// Catégorie d'un mot masquable (LUM-024).
+/// Catégorie d'un mot masquable (LUM-024). [other] : un nom commun (D26).
 @JsonEnum(fieldRename: FieldRename.snake)
-enum MaskableCategory { properName, divineTitle, other }
+enum MaskableCategory { properName, divineTitle, other, number }
 
 /// Catégorie de livres : Pentateuque, Évangiles… (section 3.4 des tickets).
 @freezed

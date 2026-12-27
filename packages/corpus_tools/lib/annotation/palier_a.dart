@@ -74,6 +74,8 @@ class LexiquesPalierA {
           .map((l) => l.trim())
           .where((l) => l.isNotEmpty)
           .toSet(),
+      noms: lireFormes(File(p.join(dossier, 'noms_communs.txt'))),
+      nombres: lireFormes(File(p.join(dossier, 'nombres.txt'))),
     );
   }
 
@@ -82,7 +84,15 @@ class LexiquesPalierA {
     required this.negations,
     required this.nomsPropres,
     required this.titresDivins,
-  });
+    required Set<String> noms,
+    required this.nombres,
+  }) : nomsAmbigus = {
+         for (final n in noms)
+           if (n.startsWith('*')) n.substring(1),
+       },
+       nomsCommuns = {
+         for (final n in noms) n.startsWith('*') ? n.substring(1) : n,
+       };
 
   /// Mots vides normalisés.
   final Set<String> motsVides;
@@ -95,6 +105,15 @@ class LexiquesPalierA {
 
   /// Titres divins (formes exactes).
   final Set<String> titresDivins;
+
+  /// Noms communs qu'un trou peut cacher (D26, #229).
+  final Set<String> nomsCommuns;
+
+  /// Ceux de [nomsCommuns] marqués « * » : aussi verbe ou adjectif.
+  final Set<String> nomsAmbigus;
+
+  /// Nombres qu'un trou peut cacher (D26, #229).
+  final Set<String> nombres;
 
   /// Formes validées des noms propres (hors `a_verifier`) : ratio
   /// d'éligibilité, masquables et pré-annotation.
@@ -113,6 +132,9 @@ class LexiquesPalierA {
         negations: negations,
         nomsPropres: formesNomsPropres,
         titresDivins: titresDivins,
+        nomsCommuns: nomsCommuns,
+        nomsAmbigus: nomsAmbigus,
+        nombres: nombres,
         versetsDuLivre: versetsDuLivre,
       );
 }

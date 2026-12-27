@@ -210,6 +210,97 @@ void main() {
     });
   });
 
+  group('leurres du même type (D26)', () {
+    DistractorCandidate c(
+      String form,
+      MaskableCategory category,
+      String verseId, [
+      Map<String, Set<String>> types = const {},
+    ]) => DistractorCandidate(
+      verseId: verseId,
+      chapter: 1,
+      ordinal: 1,
+      form: form,
+      category: category,
+      kinds: kindsOf(normaliser(form), category, types),
+    );
+
+    Set<String> choix(String texte, String mot, List<DistractorCandidate> l) {
+      final v = _verse(texte);
+      final start = texte.indexOf(mot);
+      final q = generateFillBlankChoice(
+        verse: v,
+        annotation: VerseAnnotation(
+          verseId: v.id,
+          eligible: true,
+          maskableWords: [
+            MaskableWord(
+              start: start,
+              end: start + mot.length - 1,
+              category: l.first.category,
+              score: 1,
+            ),
+          ],
+          notoriety: 0,
+          difficulty: 0,
+        ),
+        book: const Book(
+          id: 'Mark',
+          rank: 41,
+          shortName: 'Marc',
+          longName: 'Évangile selon Marc',
+          nominalForm: 'l’Évangile selon Marc',
+          genitiveForm: 'de l’Évangile selon Marc',
+          testament: Testament.newTestament,
+          categoryId: 'evangiles',
+          chapterCount: 1,
+          levelCount: 1,
+        ),
+        gridRow: 1,
+        seed: 3,
+        corpusVersion: 'test',
+        bookCandidates: l,
+      )!;
+      return {
+        for (final x in (q.answerKey as ChoiceAnswerKey).choices)
+          x.parts.single,
+      };
+    }
+
+    test('un lieu avec des lieux, pas avec des personnes', () {
+      const types = {
+        'capernaum': {'lieu'},
+        'sidon': {'lieu'},
+        'tyr': {'lieu'},
+        'jericho': {'lieu'},
+        'pierre': {'personne'},
+        'andre': {'personne'},
+      };
+      const nom = MaskableCategory.properName;
+      final vus = choix('Il vint à Capernaüm.', 'Capernaüm', [
+        c('Capernaüm', nom, 'Mark.1.1', types),
+        for (final f in ['Pierre', 'André', 'Sidon', 'Tyr', 'Jéricho'])
+          c(f, nom, 'Mark.1.2', types),
+      ]);
+      expect({'Capernaüm', 'Sidon', 'Tyr', 'Jéricho'}.containsAll(vus), isTrue);
+    });
+
+    test('un rang avec des rangs, pas avec des quantités', () {
+      const nb = MaskableCategory.number;
+      final vus = choix('Il vint le troisième jour.', 'troisième', [
+        c('troisième', nb, 'Mark.1.1'),
+        for (final f in ['sept', 'dix', 'quatrième', 'sixième', 'neuvième'])
+          c(f, nb, 'Mark.1.2'),
+      ]);
+      expect(vus.every((f) => f.endsWith('ième')), isTrue, reason: '$vus');
+    });
+
+    test('un nombre n’a pas de pluriel (« les six », « les sept »)', () {
+      expect(accordeAvecGauche('les', 'sept', 'six'), isFalse);
+      expect(accordeAvecGauche('les', 'sept', 'six', nombre: true), isTrue);
+    });
+  });
+
   test('aucun mot banal ne reste dans la liste comme forme non normalisée', () {
     for (final m in motsBanals) {
       expect(m, normaliser(m), reason: m);

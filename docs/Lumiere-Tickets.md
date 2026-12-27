@@ -1377,7 +1377,7 @@ Si un ticket se révèle plus gros que prévu (plus de 3 jours), on le **découp
 4. Ne jamais proposer deux mots identiques dans un même verset sans les distinguer par leur position.
 
 **Critères d'acceptation**
-- [ ] Chaque verset éligible a au moins un mot masquable.
+- [ ] Au moins 96 % des versets éligibles ont un mot masquable (D26 : noms et nombres seulement).
 - [ ] Les positions permettent de reconstituer le texte exact.
 
 **Tests de validation**

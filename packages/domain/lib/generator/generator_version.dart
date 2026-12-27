@@ -2,4 +2,4 @@
 ///
 /// À incrémenter à chaque modification du générateur qui change les
 /// questions produites. L'empreinte ([questionFingerprint]) en dépend.
-const String generatorVersion = '6';
+const String generatorVersion = '7';

@@ -20,6 +20,7 @@ class DistractorCandidate {
     required this.form,
     required this.category,
     this.leftWord = '',
+    this.kinds = const {},
   });
 
   final String verseId;
@@ -33,10 +34,28 @@ class DistractorCandidate {
   /// Mot à gauche de cette occurrence, voir [leftWordBefore] (#229).
   final String leftWord;
 
+  /// Types précis, voir [kindsOf] (D26) ; vide : la catégorie suffit.
+  final Set<String> kinds;
+
   /// Calculés une seule fois : tout le livre est relu à chaque trou.
   late final String normalized = normaliser(form);
   late final bool exclu = estNormaliseExclue(normalized);
 }
+
+/// Types précis d'un mot (D26) : `personne`, `lieu`, `peuple`… pour un nom
+/// propre, d'après le lexique [types] (forme normalisée → types) ; `rang` ou
+/// `quantite` pour un nombre. Un leurre a un type commun avec la réponse.
+Set<String> kindsOf(
+  String normalized,
+  MaskableCategory category,
+  Map<String, Set<String>> types,
+) => switch (category) {
+  MaskableCategory.properName => types[normalized] ?? const {},
+  MaskableCategory.number => {
+    normalized.endsWith('ieme') ? 'rang' : 'quantite',
+  },
+  _ => const {},
+};
 
 /// Génère une question [PatternId.fillBlankChoice], ou `null` si le verset
 /// n'a pas assez de mots masquables / distracteurs.
@@ -239,6 +258,8 @@ List<String> _distractorsFor({
   final verseOrd = _ordinalOf(verse.id, bookCandidates) ?? 0;
   final left = leftWordBefore(verse.text, blank.start);
   final correctNorm = normaliser(correct);
+  final nombre = category == MaskableCategory.number;
+  final kinds = _kindsAt(bookCandidates, verse.id, correct);
   final levels = [
     proximity,
     // Relâchement progressif si le livre est trop petit (section 4.3).
@@ -256,7 +277,7 @@ List<String> _distractorsFor({
     final compatible = <String>[];
     final seen = <String>{};
     for (final c in bookCandidates) {
-      if (c.category != category) continue;
+      if (c.category != category || !_sameKind(c, kinds)) continue;
       if (c.verseId == verse.id && c.form == correct) continue;
       if (forbidden.contains(c.form) || forbidden.contains(c.normalized)) {
         continue;
@@ -274,7 +295,7 @@ List<String> _distractorsFor({
       }
       if (!seen.add(c.normalized)) continue;
       out.add(c.form);
-      if (accordeAvecGauche(left, c.normalized, correctNorm)) {
+      if (accordeAvecGauche(left, c.normalized, correctNorm, nombre: nombre)) {
         compatible.add(c.form);
         if (left.isNotEmpty && c.leftWord == left) sameLeft.add(c.form);
       }
@@ -312,6 +333,7 @@ List<String>? _accordes(
   required int need,
 }) {
   final correctNorm = normaliser(correct);
+  final nombre = category == MaskableCategory.number;
   final majuscule = _commenceParMajuscule(correct);
   final memeCategorie = <String, String>{};
   final memeCasseEtGauche = <String, String>{};
@@ -319,11 +341,15 @@ List<String>? _accordes(
   final autres = <String, String>{};
   for (final c in bookCandidates) {
     if (c.exclu || forbidden.contains(c.normalized)) continue;
-    if (!accordeAvecGauche(left, c.normalized, correctNorm)) continue;
+    if (!accordeAvecGauche(left, c.normalized, correctNorm, nombre: nombre)) {
+      continue;
+    }
     if (c.category == category) {
       memeCategorie.putIfAbsent(c.normalized, () => c.form);
       continue;
     }
+    // Un nombre se repère parmi des noms, et un nom parmi des nombres.
+    if (nombre || c.category == MaskableCategory.number) continue;
     autres.putIfAbsent(c.normalized, () => c.form);
     if (_commenceParMajuscule(c.form) != majuscule) continue;
     memeCasse.putIfAbsent(c.normalized, () => c.form);
@@ -338,6 +364,21 @@ List<String>? _accordes(
   }
   return null;
 }
+
+/// Types précis de la réponse, lus sur sa propre entrée du livre.
+Set<String> _kindsAt(
+  List<DistractorCandidate> candidates,
+  String verseId,
+  String form,
+) {
+  for (final c in candidates) {
+    if (c.verseId == verseId && c.form == form) return c.kinds;
+  }
+  return const {};
+}
+
+bool _sameKind(DistractorCandidate c, Set<String> kinds) =>
+    kinds.isEmpty || c.kinds.any(kinds.contains);
 
 bool _commenceParMajuscule(String form) =>
     form.isNotEmpty && form[0] != form[0].toLowerCase();

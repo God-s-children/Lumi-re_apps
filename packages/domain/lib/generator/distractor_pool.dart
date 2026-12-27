@@ -3,6 +3,7 @@ library;
 
 import '../model/corpus.dart';
 import '../ports/corpus_repository.dart';
+import '../text/normaliser.dart';
 import 'patterns/fill_blank_choice.dart';
 import 'patterns/fill_blank_shared.dart';
 
@@ -14,6 +15,10 @@ Future<List<DistractorCandidate>> buildDistractorPool(
   /// Annotations du livre, si elles sont déjà lues.
   Map<String, VerseAnnotation>? annotations,
 }) async {
+  final types = <String, Set<String>>{};
+  for (final n in await corpus.properNames()) {
+    (types[n.normalizedForm] ??= {}).add(n.type);
+  }
   final chapters = await corpus.chapters(bookId);
   final out = <DistractorCandidate>[];
   var ordinal = 0;
@@ -39,6 +44,7 @@ Future<List<DistractorCandidate>> buildDistractorPool(
             ordinal: ordinal,
             form: form,
             category: w.category,
+            kinds: kindsOf(normaliser(form), w.category, types),
             leftWord: leftWordBefore(v.text, w.start),
           ),
         );
