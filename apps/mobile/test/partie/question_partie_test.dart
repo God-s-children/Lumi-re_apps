@@ -7,7 +7,7 @@ void main() {
   test('un patron inconnu se joue avec son mode de réponse', () {
     final q = questionDepuisPublique({
       'mode': 'choice',
-      'patternId': 'verseEnding',
+      'patternId': 'patronFutur',
       'prompt': 'Comment finit ce verset ?',
       'choix': ['une fin', 'une autre fin'],
     }, index: 0);

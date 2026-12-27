@@ -8,8 +8,10 @@ import 'package:lumiere/ui/question/vue_question.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// La question du faux générateur pour [pattern] (texte exact de Marc).
-Question questionDu(PatternId pattern) => FakeSeriesGenerator.sampleQuestions()
-    .singleWhere((q) => q.patternId == pattern);
+Question questionDu(PatternId pattern) => [
+  ...FakeSeriesGenerator.sampleQuestions(),
+  ...FakeSeriesGenerator.longChoiceQuestions(),
+].singleWhere((q) => q.patternId == pattern);
 
 /// Les versets de l'extrait de Marc, par identifiant.
 final Map<String, Verse> versetsMarc = {

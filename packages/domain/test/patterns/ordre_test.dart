@@ -129,6 +129,44 @@ void main() {
     expect(q, isNull);
   });
 
+  test('un seul événement du niveau : complété par la même séquence, sans '
+      'le marquer vu (#229)', () {
+    for (var seed = 0; seed < 60; seed++) {
+      for (final row in [4, 8, 10]) {
+        final q = generateOrder(
+          bookEvents: sequence,
+          hasTierB: true,
+          gridRow: row,
+          seed: seed,
+          corpusVersion: 't',
+          allowedKeyVerseIds: {'Mark.4.38', 'Mark.9.1'},
+        )!;
+        final items = (q.answerKey as OrderingAnswerKey).items;
+        expect(q.supportVerseIds, ['Mark.4.38']);
+        expect(items, contains('Ils le réveillèrent'));
+        expect(q.contextVerseIds, hasLength(items.length - 1));
+        expect(q.contextVerseIds, isNot(contains('Mark.4.38')));
+        expect(questionProblems(q), isEmpty);
+        // Le client d'une partie ne reçoit pas les versets clés.
+        expect(questionPublique(q), isNot(contains('contextVerseIds')));
+      }
+    }
+  });
+
+  test('aucun événement du niveau : pas de question', () {
+    expect(
+      generateOrder(
+        bookEvents: sequence,
+        hasTierB: true,
+        gridRow: 4,
+        seed: 1,
+        corpusVersion: 't',
+        allowedKeyVerseIds: {'Mark.9.1'},
+      ),
+      isNull,
+    );
+  });
+
   test('libellés en double : dédupliqués ou indisponible (D24)', () {
     final withDupes = [
       evt(1, 'Mark.4.35', 'Voici le maison et'),

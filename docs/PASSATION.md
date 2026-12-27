@@ -1,23 +1,23 @@
 # Passation entre développeurs
 
-## 27 décembre 2026 — Elie224 (Dev A) : une partie entière jouée à chaque PR (LUM-152)
+## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
-**Fait (branche `lum-152-partie-entiere`, sur `lum-149-recette-j5`)**
-- `integration_test/partie_recette_test.dart` joue dix questions à quatre, avec le vrai corpus et la vraie API. Un joueur utilise la vraie application, les trois autres son client réseau. L'un perd le réseau puis revient, un autre quitte la partie. La CI le lance sans appareil par `test/sync/recette_partie_test.dart`.
-- Défaut trouvé par ce test et corrigé : après une question à remettre dans l'ordre, les versets de la correction poussaient les scores sous le bas de l'écran. Les scores sont maintenant au-dessus.
-- Le serveur d'essai tire ses parties du vrai corpus, avec trois secondes de correction au lieu de huit. Les outils communs aux deux recettes sont dans `integration_test/outils_recette.dart`.
+**Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.
+- Deux patrons de plus, sur les 66 livres : « Comment ce verset se termine-t-il ? » et « Quel verset vient juste après celui-ci ? ». Tous les choix sont des textes exacts du même livre.
+- La grille prend les poids de D26. Une série n'a plus qu'une réponse « Jésus » à « Qui… ».
+- « Qui a dit… » : pas de question si le nom de celui qui parle se lit dans le verset ou son contexte.
+- « Qui est désigné par… » : si le mot est dans le nom de la réponse, un autre choix le contient aussi ; sans homonyme dans le livre, pas de question. Même règle pour le vrai ou faux.
+- « Remettre dans l'ordre » : un événement du niveau suffit, la même séquence le complète. Les événements d'un autre niveau vont dans `contextVerseIds` : ils ne deviennent pas « vus », et ni l'écran ni le serveur ne les montrent avant la réponse.
+- 45 secondes en partie pour « le verset suivant », 30 pour « la suite du verset ».
 
-**Reste (le ticket reste ouvert)** : la même partie à la main, entre un vrai téléphone et un navigateur. L'absence de plus d'une minute et le temps écoulé restent couverts par les tests du serveur seulement.
+**Mesuré** sur les sept livres annotés, deux séries par niveau, avant puis après :
+- « Remettre dans l'ordre » : 8 questions, puis 116. Tous les livres en ont.
+- « Qui est désigné par… » trahie par le nom : 42 sur 83, puis 0 sur 131.
+- Sur les 66 livres, aucune série vide.
 
----
+**Ordre de mise en ligne** : l'application avec #290 d'abord, puis le serveur avec ces patrons, puis l'application qui les crée.
 
-## 27 décembre 2026 — Elie224 (Dev A) : la recette de J5 jouée à chaque PR (LUM-149)
-
-**Fait (branche `lum-149-recette-j5`, depuis `main`)**
-- `integration_test/j5_recette_test.dart` joue les cinq étapes du ticket dans la vraie application, contre la vraie API : série hors ligne puis connexion, second appareil, retour, déconnexion, suppression. La CI le lance sans appareil par `test/sync/recette_j5_test.dart`.
-- Défaut trouvé par ce test et corrigé : pendant les 15 minutes qui suivent la suppression d'un compte, un second appareil encore connecté recevait une erreur 500 en envoyant ses réponses. Le serveur répond maintenant 401, et l'appareil demande tout de suite de se reconnecter, sans rien perdre.
-
-**Reste (le ticket reste ouvert)** : la recette à la main sur un vrai Android et dans Chrome (liste dans `docs/runbooks/serveur.md`), puis, quand l'instance existera, la première sauvegarde, sa restauration et l'essai de l'alerte.
+**Reste** : la première partie de D26 (trous sur les noms et les nombres seulement). Elle demande un travail sur le corpus et une liste relue à la main : une autre PR.
 
 ---
 
@@ -130,6 +130,27 @@
 - La `base` rendue aux appareils dépend maintenant aussi du compte : supprimé puis recréé, ses autres appareils renvoient leurs réponses. L'application ne change pas.
 
 **À la mise en service** : une nouvelle variable obligatoire, `SECRET_COMPTES`, à ranger dans le coffre et à ne jamais changer. Voir `docs/runbooks/serveur.md`.
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : une partie entière jouée à chaque PR (LUM-152)
+
+**Fait (branche `lum-152-partie-entiere`, sur `lum-149-recette-j5`)**
+- `integration_test/partie_recette_test.dart` joue dix questions à quatre, avec le vrai corpus et la vraie API. Un joueur utilise la vraie application, les trois autres son client réseau. L'un perd le réseau puis revient, un autre quitte la partie. La CI le lance sans appareil par `test/sync/recette_partie_test.dart`.
+- Défaut trouvé par ce test et corrigé : après une question à remettre dans l'ordre, les versets de la correction poussaient les scores sous le bas de l'écran. Les scores sont maintenant au-dessus.
+- Le serveur d'essai tire ses parties du vrai corpus, avec trois secondes de correction au lieu de huit. Les outils communs aux deux recettes sont dans `integration_test/outils_recette.dart`.
+
+**Reste (le ticket reste ouvert)** : la même partie à la main, entre un vrai téléphone et un navigateur. L'absence de plus d'une minute et le temps écoulé restent couverts par les tests du serveur seulement.
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : la recette de J5 jouée à chaque PR (LUM-149)
+
+**Fait (branche `lum-149-recette-j5`, depuis `main`)**
+- `integration_test/j5_recette_test.dart` joue les cinq étapes du ticket dans la vraie application, contre la vraie API : série hors ligne puis connexion, second appareil, retour, déconnexion, suppression. La CI le lance sans appareil par `test/sync/recette_j5_test.dart`.
+- Défaut trouvé par ce test et corrigé : pendant les 15 minutes qui suivent la suppression d'un compte, un second appareil encore connecté recevait une erreur 500 en envoyant ses réponses. Le serveur répond maintenant 401, et l'appareil demande tout de suite de se reconnecter, sans rien perdre.
+
+**Reste (le ticket reste ouvert)** : la recette à la main sur un vrai Android et dans Chrome (liste dans `docs/runbooks/serveur.md`), puis, quand l'instance existera, la première sauvegarde, sa restauration et l'essai de l'alerte.
 
 ---
 
