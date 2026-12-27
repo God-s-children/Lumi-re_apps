@@ -1,5 +1,31 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : 50 questions de Marc relues, deux défauts corrigés (LUM-094)
+
+**Fait (branche `lum-094-enonces-et-reponses`, à fusionner après #327)**
+- 50 questions du générateur 7 relues : 45 justes, 5 à corriger (défauts mineurs, aucun bloquant), toutes les réponses attendues exactes. Détail dans `docs/relecture/lum-094-50-questions-generateur-7.md`.
+- « Complétez le verset en tapant **les mots manquants** » quand il y a plusieurs trous. C'est le cas de 295 questions à taper sur 351 dans 120 séries de Marc.
+- Plus de « Qui est désigné par… ? » ni de « Vrai ou faux » quand le verset écrit le nom complet autour du mot cité (`fullNameWritten`) : « Jacques, fils de Zébédée », « Simon le lépreux ». Dans Marc, 15 mentions sur 154 sont écartées ; les 120 séries restent complètes.
+- Le générateur passe en version 8.
+
+**Reste** : 1:19, 3:17 et 10:35 écrivent « fils de Zébédée » sans coller au nom demandé ; ces questions restent posées, avec un fort indice. Des questions de niveau 10 sont trop faciles, surtout les trous à choix.
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : générateur plus rapide sur les grands livres (LUM-053)
+
+**Fait (branche `lum-053-generateur-rapide`, à fusionner après #324)**
+- Le test de performance n'avait qu'un livre d'essai de 40 versets. `grands_livres_perf_test.dart` mesure six vrais livres : avant, Marc, Jérémie et Ézéchiel dépassaient les 300 ms par série (jusqu'à 498 ms) ; après, le pire est de 127 ms. Détail dans `docs/qualite/performances.md`.
+- Des calculs répétés sont faits une seule fois (`SamePericope`, `oncePerEntity`, premier mot des fins de versets). Aucune question ne change : 1 494 séries des 66 livres, identiques avant et après. Le générateur reste en version 7.
+- `DiscoverySeriesGenerator` garde les trois derniers livres lus : le serveur ne relit plus la base à chaque partie.
+- `grands_livres_perf_test.dart` relève ses limites sur un ordinateur ralenti, grâce à un calcul témoin. Dans la CI, elles restent fixes.
+
+**Pour Djo145** : `GenerateurHorsFil` crée un générateur par série, donc l'application ne profite pas de ces livres gardés. Le garder d'une série à l'autre serait surtout utile sur le Web.
+
+**Reste** : la mesure sur le POCO X5 5G (150 ms par série, Q6).
+
+---
+
 ## 27 décembre 2026 — Elie224 (Dev A) : versets à deux titres écartés de « De quel épisode ? » (LUM-110)
 
 **Fait (branche `lum-110-versets-a-deux-titres`, à fusionner après #323)**
