@@ -16,6 +16,7 @@ import 'package:sqlite3/sqlite3.dart';
 import 'package:test/test.dart';
 
 import '../support/sqlite3_reader.dart';
+import '../support/vitesse_machine.dart';
 
 void main() {
   late Directory dossier;
@@ -46,6 +47,7 @@ void main() {
   for (final livre in ['Mark', 'Gen', 'Ps', 'Jer', 'Isa', 'Ezek']) {
     test('$livre : série < 300 ms, question < 50 ms (moyenne)', () async {
       final instantane = await _instantane(corpus, livre);
+      final temoins = <int>[];
       var pireSerie = 0;
       var pireQuestion = 0.0;
       for (final niveau in await instantane.levelAllocations(livre)) {
@@ -54,6 +56,7 @@ void main() {
         // autres programmes ne comptent pas.
         SeriesPerfSample? meilleur;
         for (var essai = 0; essai < 3; essai++) {
+          temoins.add(mesurerTemoin());
           final mesure = await measureSeriesGeneration(
             DiscoverySeriesGenerator(instantane),
             SeriesRequest(
@@ -78,13 +81,22 @@ void main() {
           pireQuestion = meilleur.perQuestionMicros;
         }
       }
+      // Un ordinateur ralenti (fréquence basse, autres programmes) allonge
+      // aussi le calcul témoin : la limite suit. Dans la CI, elle est fixe.
+      final temoin = mediane(temoins);
+      final lenteur = lenteurMachine(temoin);
       // ignore: avoid_print
       print(
         'perf $livre : pire série=${(pireSerie / 1000).toStringAsFixed(1)} ms, '
-        'pire moy/question=${(pireQuestion / 1000).toStringAsFixed(2)} ms',
+        'pire moy/question=${(pireQuestion / 1000).toStringAsFixed(2)} ms, '
+        'témoin=${(temoin / 1000).toStringAsFixed(1)} ms, '
+        'limites x${lenteur.toStringAsFixed(1)}',
       );
-      expect(pireSerie, lessThanOrEqualTo(maxSeriesGenerationMicros));
-      expect(pireQuestion, lessThanOrEqualTo(maxQuestionGenerationMicros));
+      expect(pireSerie, lessThanOrEqualTo(maxSeriesGenerationMicros * lenteur));
+      expect(
+        pireQuestion,
+        lessThanOrEqualTo(maxQuestionGenerationMicros * lenteur),
+      );
     });
   }
 }

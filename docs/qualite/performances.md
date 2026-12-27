@@ -28,6 +28,8 @@ Ces mesures utilisent un livre d'essai de 30 à 40 versets : elles ne montrent p
 
 En gras : au-dessus de 300 ms. Un téléphone est plus lent qu'un ordinateur : la mesure sur le POCO X5 5G reste nécessaire.
 
+**La limite suit la vitesse de l'ordinateur.** Le même jour, le même ordinateur est devenu environ quatre fois plus lent (processeur resté à basse fréquence) : le nouveau générateur prenait jusqu'à 650 ms par série, l'ancien presque 2 s sur Marc. Le test mesure donc aussi un calcul témoin (`test/support/vitesse_machine.dart`), sans rapport avec le code du générateur, et relève les limites d'autant. Dans la CI (`CI=true`), elles restent à 300 ms par série et 50 ms par question ; #327 y prend 173 ms au pire. Sur l'ordinateur ralenti, le test accepte le nouveau générateur et refuse l'ancien sur Marc et Jérémie.
+
 Ce qui a changé, sans changer aucune question (1 494 séries de découverte et de révision des 66 livres, identiques avant et après) :
 
 1. Les épisodes d'un verset sont cherchés une fois par question, plus une fois par mot du livre.
