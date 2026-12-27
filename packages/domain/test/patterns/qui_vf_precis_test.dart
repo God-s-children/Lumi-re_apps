@@ -80,6 +80,91 @@ void main() {
       'prendre le pain des enfants, et de le jeter aux petits chiens.';
   final v727 = verse('Mark.7.27', parole);
 
+  group('nom complet écrit dans le verset (LUM-094)', () {
+    bool ecrit(String texte, String mot, Entity e) {
+      final debut = texte.indexOf(mot);
+      return fullNameWritten(texte, debut, debut + mot.length - 1, e);
+    }
+
+    test('reconnu autour du mot cité seulement', () {
+      const appel = 'il vit Jacques, fils de Zébédée, et Jean, son frère';
+      expect(ecrit(appel, 'Jacques', jacques), isTrue);
+      expect(ecrit(appel, 'Jean', jeanApotre), isFalse);
+      const fils = 'Les fils de Zébédée, Jacques et Jean, s’approchèrent';
+      expect(ecrit(fils, 'Jacques', jacques), isFalse);
+      // Un autre « Jean » porte son nom complet plus loin.
+      const deux = 'Jean parla à Jean, fils de Zébédée';
+      expect(ecrit(deux, 'Jean', jeanApotre), isFalse);
+      // Le mot cité peut être à la fin du nom, et un mot ne se coupe pas.
+      const porcius = Entity(
+        id: 'PERS:f',
+        type: 'PERS',
+        displayName: 'Porcius Festus',
+      );
+      expect(
+        ecrit('il eut Porcius Festus pour successeur', 'Festus', porcius),
+        isTrue,
+      );
+      expect(ecrit('Simon Pierrette', 'Simon', pierre), isFalse);
+    });
+
+    test('ni « Qui est désigné par » ni « Vrai ou faux »', () {
+      const alphee = Entity(
+        id: 'PERS:jacques-fils-dalphee',
+        type: 'PERS',
+        displayName: 'Jacques, fils d’Alphée',
+      );
+      final pool = [...occurrences, occ(alphee, 'Mark.3.18', 100)];
+      (Question?, Question?) questions(String id, String texte, int seed) {
+        final v = verse(id, texte);
+        final debut = texte.indexOf('Jacques');
+        final fin = debut + 'Jacques'.length - 1;
+        return (
+          generateWho(
+            verse: v,
+            kind: WhoKind.mention,
+            correct: jacques,
+            bookOccurrences: pool,
+            gridRow: 2,
+            seed: seed,
+            corpusVersion: 't',
+            start: debut,
+            end: fin,
+          ),
+          generateTrueFalse(
+            verse: v,
+            sensitiveOutOfContext: false,
+            subject: TrueFalseSubject.mention,
+            correct: jacques,
+            bookOccurrences: pool,
+            gridRow: 2,
+            seed: seed,
+            corpusVersion: 't',
+            start: debut,
+            end: fin,
+          ),
+        );
+      }
+
+      for (var seed = 0; seed < 20; seed++) {
+        final (qui, vf) = questions(
+          'Mark.1.19',
+          'il vit Jacques, fils de Zébédée, et Jean, son frère',
+          seed,
+        );
+        expect(qui, isNull);
+        expect(vf, isNull);
+      }
+      final (qui, vf) = questions(
+        'Mark.13.3',
+        'Et Pierre, Jacques, Jean et André lui firent cette question:',
+        1,
+      );
+      expect(qui, isNotNull);
+      expect(vf, isNotNull);
+    });
+  });
+
   group('Jésus, Dieu et le Saint-Esprit', () {
     test('vrai/faux : jamais « c’est Dieu qui dit… » quand Jésus parle', () {
       var faux = 0;

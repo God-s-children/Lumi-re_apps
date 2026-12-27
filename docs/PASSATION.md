@@ -1,17 +1,28 @@
 # Passation entre développeurs
 
-## 27 décembre 2026 — Elie224 (Dev A) : Genèse, titres précisés et versets à deux titres (LUM-038, LUM-110)
+## 27 décembre 2026 — Elie224 (Dev A) : 50 questions de Marc relues, deux défauts corrigés (LUM-094)
 
-**Fait (branche `lum-038-genese-deux-titres`, à fusionner après #324)**
-- Neuf titres précisés, parce qu'ils convenaient à d'autres passages : 2:4-17, 10:1-32, 13:14-18, 20:1-18, 26:1-11, 38:1-11, 39:1-6, 39:20-23, 41:37-46.
-- Quatre versets sensibles de plus : 18:15, 42:16, 47:19, 47:25 (73 au total).
-- 267 versets à deux titres dans `hors_episode.yaml`.
+**Fait (branche `lum-094-enonces-et-reponses`, à fusionner après #327)**
+- 50 questions du générateur 7 relues : 45 justes, 5 à corriger (défauts mineurs, aucun bloquant), toutes les réponses attendues exactes. Détail dans `docs/relecture/lum-094-50-questions-generateur-7.md`.
+- « Complétez le verset en tapant **les mots manquants** » quand il y a plusieurs trous. C'est le cas de 295 questions à taper sur 351 dans 120 séries de Marc.
+- Plus de « Qui est désigné par… ? » ni de « Vrai ou faux » quand le verset écrit le nom complet autour du mot cité (`fullNameWritten`) : « Jacques, fils de Zébédée », « Simon le lépreux ». Dans Marc, 15 mentions sur 154 sont écartées ; les 120 séries restent complètes.
+- Le générateur passe en version 8.
 
-**Vérifié** : base d'essai avec la Genèse, 130 séries. Questions d'épisode sur un verset à deux titres : 9 sur 108 avant, aucune sur 110 après.
+**Reste** : 1:19, 3:17 et 10:35 écrivent « fils de Zébédée » sans coller au nom demandé ; ces questions restent posées, avec un fort indice. Des questions de niveau 10 sont trop faciles, surtout les trous à choix.
 
-**À savoir** : la première relecture (Elie224) a été signée avant ces changements. La Genèse reste hors du corpus (`dans_le_corpus: false`).
+---
 
-**Reste** : la seconde relecture, à faire sur cette version. Avant d'ajouter la Genèse au jeu, mesurer sur un téléphone la préparation d'une série : environ 0,4 s sur l'ordinateur, contre 0,15 s pour Marc.
+## 27 décembre 2026 — Elie224 (Dev A) : générateur plus rapide sur les grands livres (LUM-053)
+
+**Fait (branche `lum-053-generateur-rapide`, à fusionner après #324)**
+- Le test de performance n'avait qu'un livre d'essai de 40 versets. `grands_livres_perf_test.dart` mesure six vrais livres : avant, Marc, Jérémie et Ézéchiel dépassaient les 300 ms par série (jusqu'à 498 ms) ; après, le pire est de 127 ms. Détail dans `docs/qualite/performances.md`.
+- Des calculs répétés sont faits une seule fois (`SamePericope`, `oncePerEntity`, premier mot des fins de versets). Aucune question ne change : 1 494 séries des 66 livres, identiques avant et après. Le générateur reste en version 7.
+- `DiscoverySeriesGenerator` garde les trois derniers livres lus : le serveur ne relit plus la base à chaque partie.
+- `grands_livres_perf_test.dart` relève ses limites sur un ordinateur ralenti, grâce à un calcul témoin. Dans la CI, elles restent fixes.
+
+**Pour Djo145** : `GenerateurHorsFil` crée un générateur par série, donc l'application ne profite pas de ces livres gardés. Le garder d'une série à l'autre serait surtout utile sur le Web.
+
+**Reste** : la mesure sur le POCO X5 5G (150 ms par série, Q6).
 
 ---
 
@@ -25,7 +36,7 @@
 
 **Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode. Même essai avec Matthieu corrigé de #322 : 21 sur 102 sans la liste, aucune sur 100 avec.
 
-**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Marc et la Genèse ont la leur dans les PR suivantes ; Luc, Jean et les Actes n'en ont pas encore.
+**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les cinq autres livres n'ont pas encore de liste.
 
 ---
 
@@ -242,6 +253,21 @@
 1. Publier l'application avec #290, et laisser aux joueurs le temps de la mettre à jour.
 2. Mettre à jour le serveur avec les nouveaux patrons.
 3. Publier l'application qui crée elle-même ces questions. Avant l'étape 2, le serveur refuserait leurs réponses ; elles resteraient sur l'appareil et repartiraient à une ouverture suivante.
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : Genèse, titres précisés et versets à deux titres (LUM-038, LUM-110)
+
+**Fait (branche `lum-038-genese-deux-titres`, à fusionner après #324)**
+- Neuf titres précisés, parce qu'ils convenaient à d'autres passages : 2:4-17, 10:1-32, 13:14-18, 20:1-18, 26:1-11, 38:1-11, 39:1-6, 39:20-23, 41:37-46.
+- Quatre versets sensibles de plus : 18:15, 42:16, 47:19, 47:25 (73 au total).
+- 267 versets à deux titres dans `hors_episode.yaml`.
+
+**Vérifié** : base d'essai avec la Genèse, 130 séries. Questions d'épisode sur un verset à deux titres : 9 sur 108 avant, aucune sur 110 après.
+
+**À savoir** : la première relecture (Elie224) a été signée avant ces changements. La Genèse reste hors du corpus (`dans_le_corpus: false`).
+
+**Reste** : la seconde relecture, à faire sur cette version. Avant d'ajouter la Genèse au jeu, mesurer sur un téléphone la préparation d'une série : environ 0,4 s sur l'ordinateur, contre 0,15 s pour Marc.
 
 ---
 
