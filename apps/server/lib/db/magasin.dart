@@ -390,16 +390,21 @@ class MagasinPostgres {
     );
   }
 
-  Future<Map<String, Object?>> exporter(String userId) async {
+  /// Tout ce que le serveur garde sur ce compte (LUM-147), ou `null` s'il
+  /// n'existe plus. Des autres joueurs, seulement le prénom.
+  Future<Map<String, Object?>?> exporter(String userId) async {
     final utilisateur = await _connexion.execute(
       Sql.named(
-        'SELECT id, google_sub, email, created_at FROM users WHERE id = @id::uuid',
+        'SELECT id, google_sub, email, given_name, created_at FROM users '
+        'WHERE id = @id::uuid',
       ),
       parameters: {'id': userId},
     );
+    if (utilisateur.isEmpty) return null;
     final appareils = await _connexion.execute(
       Sql.named(
-        'SELECT id, platform, created_at FROM devices WHERE user_id = @id::uuid',
+        'SELECT id, platform, created_at, last_seen_at FROM devices '
+        'WHERE user_id = @id::uuid ORDER BY created_at, id',
       ),
       parameters: {'id': userId},
     );
@@ -410,26 +415,75 @@ class MagasinPostgres {
       parameters: {'id': userId},
     );
     final ligne = utilisateur.first.toColumnMap();
-    final camarades = (await camaradesDe(userId))['camarades']!;
+    final liens = await camaradesDe(userId);
+    List<Object?> prenoms(String liste) => [
+      for (final autre in liens[liste]!) autre['nom'],
+    ];
     return {
-      'camarades': [for (final camarade in camarades) camarade['nom']],
+      'camarades': prenoms('camarades'),
+      'demandesRecues': prenoms('recues'),
+      'demandesEnvoyees': prenoms('envoyees'),
+      'comptesBloques': prenoms('bloques'),
+      'parties': await _partiesDe(userId),
       'utilisateur': {
         'id': '${ligne['id']}',
         'googleSub': ligne['google_sub'],
         'email': ligne['email'],
+        'prenom': ligne['given_name'],
         'createdAt': _date(ligne['created_at']).toIso8601String(),
       },
       'appareils': [
-        for (final a in appareils)
+        for (final a in appareils.map((a) => a.toColumnMap()))
           {
-            'id': '${a.toColumnMap()['id']}',
-            'platform': a.toColumnMap()['platform'],
+            'id': '${a['id']}',
+            'platform': a['platform'],
+            'createdAt': _date(a['created_at']).toIso8601String(),
+            if (a['last_seen_at'] case final vu?)
+              'lastSeenAt': _date(vu).toIso8601String(),
           },
       ],
       'evenements': [
         for (final e in evenements) _objetJson(e.toColumnMap()['payload']),
       ],
     };
+  }
+
+  /// Les parties de ce compte, avec ses propres réponses seulement.
+  Future<List<Map<String, Object?>>> _partiesDe(String userId) async {
+    final parties = await _connexion.execute(
+      Sql.named(
+        'SELECT s.id, s.livre, s.niveau, s.creee_le, j.score '
+        'FROM salle_joueurs j JOIN salles s ON s.id = j.salle_id '
+        'WHERE j.compte_id = @id::uuid ORDER BY s.creee_le, s.id',
+      ),
+      parameters: {'id': userId},
+    );
+    final reponses = await _connexion.execute(
+      Sql.named(
+        'SELECT salle_id, question_index, reponse, juste '
+        'FROM salle_reponses WHERE compte_id = @id::uuid '
+        'ORDER BY salle_id, question_index',
+      ),
+      parameters: {'id': userId},
+    );
+    final parSalle = <String, List<Map<String, Object?>>>{};
+    for (final r in reponses.map((r) => r.toColumnMap())) {
+      (parSalle['${r['salle_id']}'] ??= []).add({
+        'question': _entier(r['question_index']) + 1,
+        'reponse': r['reponse'],
+        'juste': r['juste'],
+      });
+    }
+    return [
+      for (final p in parties.map((p) => p.toColumnMap()))
+        {
+          'livre': p['livre'],
+          'niveau': _entier(p['niveau']),
+          'creeeLe': _date(p['creee_le']).toIso8601String(),
+          'score': _entier(p['score']),
+          'reponses': parSalle['${p['id']}'] ?? const <Object>[],
+        },
+    ];
   }
 
   Future<int> compterLignes(String table, String userId) async {

@@ -171,6 +171,17 @@
 
 ---
 
+## 26 décembre 2026 — Elie224 (Dev A) : l'export du compte est complet (LUM-147)
+
+**Fait (branche `lum-147-export-complet`, depuis `main`)**
+- L'export oubliait le prénom, les demandes de camarades, les comptes bloqués, les parties et les réponses données, alors que la politique de confidentialité promet de les rendre. Ils y sont. Des autres joueurs, il ne donne que le prénom.
+- Un export demandé juste après la suppression répond 401, et non plus 500.
+- Le test de suppression contrôle **toutes** les tables liées à un compte. Il les trouve dans la base : une table ajoutée plus tard doit y avoir une ligne, sinon il échoue.
+
+**Reste (le ticket reste ouvert)** : l'adresse de contact de la page `/supprimer-compte` (LUM-108), le formulaire « Sécurité des données » (LUM-114) et l'écran de consentement Google en production.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : suites des relectures d'Elie (LUM-154, LUM-167, LUM-169)
 
 **Fait (branche `lum-154-confidentialite`, depuis `main`)**
