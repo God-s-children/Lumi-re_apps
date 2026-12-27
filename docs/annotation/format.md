@@ -15,7 +15,8 @@ data/annotations/
    ├─ locuteurs.yaml     qui parle, et où
    ├─ evenements.yaml    événements du récit, ordonnés par séquence
    ├─ pericopes.yaml     découpage du livre en épisodes
-   └─ sensibles.yaml     versets trompeurs hors contexte
+   ├─ sensibles.yaml     versets trompeurs hors contexte
+   └─ hors_episode.yaml  versets qui conviennent à deux épisodes
 ```
 
 Chaque fichier, sauf `livre.yaml`, est une **liste** d'entrées YAML. Un fichier absent vaut une liste vide. Les versets sont désignés par leur identifiant OSIS (`Mark.1.4`, LUM-012).
@@ -89,6 +90,15 @@ Les péricopes ne se chevauchent jamais. Dans un livre `termine`, elles se suive
 | --- | --- | --- |
 | `verset` | oui | identifiant du verset, une seule fois |
 | `raison` | oui | pourquoi le verset trompe hors contexte (parole d'adversaire, discours des amis de Job…). Ces versets sont exclus du patron vrai/faux (ANN-B5). |
+
+## `hors_episode.yaml`
+
+| Champ | Obligatoire | Description |
+| --- | --- | --- |
+| `verset` | oui | identifiant du verset, une seule fois |
+| `raison` | oui | l'autre épisode dont le titre convient aussi |
+
+Ces versets ne servent jamais à « De quel épisode ? » ; ils gardent les autres types de question. Essayer d'abord un titre plus précis : la liste est pour les cas qu'aucun titre ne règle (lois répétées, listes d'objets). Le générateur écarte déjà seul un verset répété mot pour mot dans le livre.
 
 ## Pré-annotation (LUM-031)
 

@@ -53,7 +53,9 @@ Question? generateFillBlankTyped({
 
   final passage = buildBlankPassage(verse.text, blanks);
   final answerKey = AnswerKey.typing(blanks: answerBlanks, severity: severity);
-  const prompt = 'Complétez le verset en tapant le mot manquant.';
+  final prompt = answerBlanks.length == 1
+      ? 'Complétez le verset en tapant le mot manquant.'
+      : 'Complétez le verset en tapant les mots manquants.';
   final fingerprint = questionFingerprint(
     generatorVersion: generatorVersion,
     patternId: PatternId.fillBlankTyped,

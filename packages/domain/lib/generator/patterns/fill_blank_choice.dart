@@ -9,6 +9,7 @@ import '../edit_distance.dart';
 import '../generator_version.dart';
 import '../grid.dart';
 import '../prng.dart';
+import '../verse_ref.dart';
 import 'fill_blank_shared.dart';
 
 /// Mot masquable d'un autre verset, pour les distracteurs (GEN-06).
@@ -260,6 +261,7 @@ List<String> _distractorsFor({
   final correctNorm = normaliser(correct);
   final nombre = category == MaskableCategory.number;
   final kinds = _kindsAt(bookCandidates, verse.id, correct);
+  final samePericope = SamePericope(verse.id, pericopes);
   final levels = [
     proximity,
     // Relâchement progressif si le livre est trop petit (section 4.3).
@@ -289,7 +291,8 @@ List<String> _distractorsFor({
         verse: verse,
         verseOrdinal: verseOrd,
         correct: correct,
-        pericopes: pericopes,
+        correctNorm: correctNorm,
+        samePericope: samePericope,
       )) {
         continue;
       }
@@ -419,7 +422,8 @@ bool _matchesProximity({
   required Verse verse,
   required int verseOrdinal,
   required String correct,
-  required List<Pericope> pericopes,
+  required String correctNorm,
+  required SamePericope samePericope,
 }) {
   switch (level) {
     case DistractorProximity.distant:
@@ -429,21 +433,9 @@ bool _matchesProximity({
     case DistractorProximity.close:
       return candidate.chapter == verse.chapter;
     case DistractorProximity.neighbor:
-      return _samePericopeOrNear(
-        candidate,
-        verse,
-        verseOrdinal,
-        pericopes,
-        near: 5,
-      );
+      return _samePericopeOrNear(candidate, verseOrdinal, samePericope);
     case DistractorProximity.veryClose:
-      if (!_samePericopeOrNear(
-        candidate,
-        verse,
-        verseOrdinal,
-        pericopes,
-        near: 5,
-      )) {
+      if (!_samePericopeOrNear(candidate, verseOrdinal, samePericope)) {
         return false;
       }
       final sameInitial =
@@ -451,47 +443,17 @@ bool _matchesProximity({
           candidate.form.isNotEmpty &&
           correct[0].toLowerCase() == candidate.form[0].toLowerCase();
       return sameInitial ||
-          editDistance(normaliser(correct), candidate.normalized, limit: 3) <=
-              3;
+          editDistance(correctNorm, candidate.normalized, limit: 3) <= 3;
   }
 }
 
 bool _samePericopeOrNear(
   DistractorCandidate candidate,
-  Verse verse,
   int verseOrdinal,
-  List<Pericope> pericopes, {
-  required int near,
-}) {
-  if ((candidate.ordinal - verseOrdinal).abs() <= near) return true;
-  for (final p in pericopes) {
-    if (_inPericope(verse.id, p) && _inPericope(candidate.verseId, p)) {
-      return true;
-    }
-  }
-  return false;
-}
-
-bool _inPericope(String verseId, Pericope p) {
-  final v = _parseRef(verseId);
-  final a = _parseRef(p.firstVerseId);
-  final b = _parseRef(p.lastVerseId);
-  if (v == null || a == null || b == null) return false;
-  if (v.$1 != a.$1) return false; // livre
-  final key = v.$2 * 1000 + v.$3;
-  final lo = a.$2 * 1000 + a.$3;
-  final hi = b.$2 * 1000 + b.$3;
-  return key >= lo && key <= hi;
-}
-
-(String, int, int)? _parseRef(String id) {
-  final parts = id.split('.');
-  if (parts.length != 3) return null;
-  final c = int.tryParse(parts[1]);
-  final n = int.tryParse(parts[2]);
-  if (c == null || n == null) return null;
-  return (parts[0], c, n);
-}
+  SamePericope samePericope,
+) =>
+    (candidate.ordinal - verseOrdinal).abs() <= 5 ||
+    samePericope.contains(candidate.verseId);
 
 int? _ordinalOf(String verseId, List<DistractorCandidate> pool) {
   for (final c in pool) {

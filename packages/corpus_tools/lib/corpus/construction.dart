@@ -221,7 +221,7 @@ Manifeste construireCorpus({
         ]);
         final statut = palier.statuts[v.id]!;
         db.execute(
-          'INSERT INTO verse_annotations VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+          'INSERT INTO verse_annotations VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
           [
             v.id,
             statut.eligible ? 1 : 0,
@@ -233,6 +233,7 @@ Manifeste construireCorpus({
             palier.difficulte[v.id] ?? 1.0,
             niveaux[v.id],
             0, // sensitive : palier B.
+            0, // hors_episode : palier B.
           ],
         );
       }

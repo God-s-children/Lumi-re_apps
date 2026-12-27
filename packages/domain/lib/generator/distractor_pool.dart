@@ -44,7 +44,15 @@ Future<List<DistractorCandidate>> buildDistractorPool(
             ordinal: ordinal,
             form: form,
             category: w.category,
-            kinds: kindsOf(normaliser(form), w.category, types),
+            kinds: switch (w.category) {
+              // Seuls les noms propres et les nombres ont un type.
+              MaskableCategory.properName || MaskableCategory.number => kindsOf(
+                normaliser(form),
+                w.category,
+                types,
+              ),
+              _ => const {},
+            },
             leftWord: leftWordBefore(v.text, w.start),
           ),
         );

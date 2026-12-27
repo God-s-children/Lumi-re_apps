@@ -436,7 +436,8 @@ CREATE TABLE verse_annotations (
   notoriety REAL NOT NULL,             -- 0..1
   difficulty REAL NOT NULL,            -- 0..1
   level INTEGER,                       -- niveau alloué, NULL si non éligible
-  sensitive INTEGER NOT NULL DEFAULT 0 -- 1 = sensible hors contexte (palier B)
+  sensitive INTEGER NOT NULL DEFAULT 0, -- 1 = sensible hors contexte (palier B)
+  hors_episode INTEGER NOT NULL DEFAULT 0 -- 1 = jamais dans « De quel épisode ? » (palier B)
 );
 CREATE TABLE level_allocation (book_id TEXT NOT NULL REFERENCES books(id), level INTEGER NOT NULL,
                                grid_row INTEGER NOT NULL, nb_versets INTEGER NOT NULL,
@@ -1258,7 +1259,7 @@ Si un ticket se révèle plus gros que prévu (plus de 3 jours), on le **découp
 **Travail à faire** :
 1. Définir le schéma SQLite, **détaillé en entier en section 3.4 d** (résumé ci-dessous) :
    - `books`, `chapters`, `verses(id, book_id, chapter, number, text, text_norm)` ;
-   - `verse_annotations(verse_id, eligible, exclusion_reason, maskable_json, notoriety, difficulty, level, sensitive)` ;
+   - `verse_annotations(verse_id, eligible, exclusion_reason, maskable_json, notoriety, difficulty, level, sensitive, hors_episode)` ;
    - `entities`, `mentions`, `events`, `event_verses`, `speakers`, `pericopes` ;
    - `level_allocation(book_id, level, grid_row)` ;
    - `meta(key, value)`.

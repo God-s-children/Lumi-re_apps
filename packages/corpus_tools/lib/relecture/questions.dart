@@ -331,10 +331,12 @@ Question? _generer({
         contextVerseIds: contextVerseIds,
       );
     case PatternId.episode:
+      if (annotation.excludedFromEpisode) return null;
       if (ctx.versets.isRepeated(verse)) return null;
       return generateEpisode(
         verse: verse,
         bookPericopes: ctx.pericopes,
+        closeVerseIds: ctx.versets.closeTo(verse),
         gridRow: gridRow,
         seed: seed,
         corpusVersion: ctx.corpusVersion,
@@ -822,7 +824,7 @@ class _Contexte {
       pericopes: await corpus.pericopes(book.id),
       entities: entities,
       speakers: speakers,
-      mentions: mentions,
+      mentions: singleReferentMentions(mentions),
       events: await corpus.storyEvents(book.id),
       properNames: await corpus.properNames(),
       whoOccs: [

@@ -17,6 +17,7 @@ import 'patterns/patterns.dart';
 import 'prng.dart';
 import 'seed.dart';
 import 'verse_choices.dart';
+import 'verse_ref.dart';
 
 /// Vrai générateur de séries (découverte + révision).
 class DiscoverySeriesGenerator implements SeriesGenerator {
@@ -31,6 +32,26 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
   /// construction d'une série ne bloque pas l'affichage plus longtemps que
   /// celle d'une question. Elle ne change rien à la série construite.
   final Future<void> Function()? pause;
+
+  /// Livres gardés en mémoire, du plus ancien au plus récent (LUM-053). Le
+  /// serveur garde le même générateur d'une partie à l'autre : sans cela,
+  /// chaque série relirait tout le livre dans la base.
+  final Map<String, Future<_BookData>> _books = {};
+  static const int _maxBooks = 3;
+
+  Future<_BookData> _bookData(Book book) async {
+    final known = _books.remove(book.id);
+    final data = known ?? _BookData.load(corpus, book);
+    _books[book.id] = data;
+    if (_books.length > _maxBooks) _books.remove(_books.keys.first);
+    try {
+      return await data;
+    } on Object {
+      // Un échec de lecture n'est pas gardé : le prochain appel relit.
+      if (identical(_books[book.id], data)) _books.remove(book.id)?.ignore();
+      rethrow;
+    }
+  }
 
   @override
   String get version => generatorVersion;
@@ -87,70 +108,11 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     );
     final shuffledIds = Prng(seed).shuffle(candidateIds);
 
-    final manifest = await corpus.manifest();
-    final corpusVersion = manifest.corpusVersion;
-    final pericopes = await corpus.pericopes(request.bookId);
-    final entities = {
-      for (final e in await corpus.entities(request.bookId)) e.id: e,
-    };
-    final speakers = await corpus.speakers(request.bookId);
-    final mentions = await corpus.mentions(request.bookId);
-    final events = await corpus.storyEvents(request.bookId);
-    final properNames = await corpus.properNames();
-
-    final allVerses = <Verse>[];
-    for (final ch in await corpus.chapters(request.bookId)) {
-      allVerses.addAll(await corpus.chapterVerses(request.bookId, ch.number));
-    }
-    final ordinalOf = {
-      for (var i = 0; i < allVerses.length; i++) allVerses[i].id: i,
-    };
-    final verseById = {for (final v in allVerses) v.id: v};
-    final bookAnnotations = await loadAnnotations(corpus, allVerses);
-    final bookCandidates = await buildDistractorPool(
-      corpus,
-      request.bookId,
-      annotations: bookAnnotations,
-    );
-    final verseChoices = BookVerseChoices.of(allVerses, bookAnnotations);
-    final annotations = {for (final a in levelAnns) a.verseId: a};
-
-    final whoOccs = <WhoEntityOccurrence>[
-      for (final s in speakers)
-        if (entities[s.entityId] != null && ordinalOf.containsKey(s.verseId))
-          WhoEntityOccurrence(
-            entity: entities[s.entityId]!,
-            verseId: s.verseId,
-            chapter: verseById[s.verseId]!.chapter,
-            ordinal: ordinalOf[s.verseId]!,
-          ),
-      for (final m in mentions)
-        if (entities[m.entityId] != null && ordinalOf.containsKey(m.verseId))
-          WhoEntityOccurrence(
-            entity: entities[m.entityId]!,
-            verseId: m.verseId,
-            chapter: verseById[m.verseId]!.chapter,
-            ordinal: ordinalOf[m.verseId]!,
-          ),
-    ];
-
+    final data = await _bookData(book);
     final ctx = _GenCtx(
-      book: book,
+      data: data,
       gridRow: gridRow,
-      corpusVersion: corpusVersion,
-      verseById: verseById,
-      annotations: annotations,
-      allVerses: allVerses,
-      ordinalOf: ordinalOf,
-      bookCandidates: bookCandidates,
-      verseChoices: verseChoices,
-      pericopes: pericopes,
-      whoOccs: whoOccs,
-      speakers: speakers,
-      mentions: mentions,
-      entities: entities,
-      events: events,
-      properNames: properNames,
+      annotations: {for (final a in levelAnns) a.verseId: a},
     );
 
     final remaining = shuffledIds.toSet();
@@ -236,79 +198,19 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     );
     final shuffled = Prng(seed).shuffle(due);
 
-    final manifest = await corpus.manifest();
-    final corpusVersion = manifest.corpusVersion;
-    final pericopes = await corpus.pericopes(request.bookId);
-    final entities = {
-      for (final e in await corpus.entities(request.bookId)) e.id: e,
-    };
-    final speakers = await corpus.speakers(request.bookId);
-    final mentions = await corpus.mentions(request.bookId);
-    final events = await corpus.storyEvents(request.bookId);
-    final properNames = await corpus.properNames();
-
-    final allVerses = <Verse>[];
-    for (final ch in await corpus.chapters(request.bookId)) {
-      allVerses.addAll(await corpus.chapterVerses(request.bookId, ch.number));
-    }
-    final ordinalOf = {
-      for (var i = 0; i < allVerses.length; i++) allVerses[i].id: i,
-    };
-    final verseById = {for (final v in allVerses) v.id: v};
-    final bookAnnotations = await loadAnnotations(corpus, allVerses);
-    final bookCandidates = await buildDistractorPool(
-      corpus,
-      request.bookId,
-      annotations: bookAnnotations,
-    );
-    final verseChoices = BookVerseChoices.of(allVerses, bookAnnotations);
+    final data = await _bookData(book);
+    final verseById = data.verseById;
 
     final annotations = <String, VerseAnnotation>{};
     for (final item in shuffled) {
-      final a = bookAnnotations[item.verseId];
+      final a = data.bookAnnotations[item.verseId];
       if (a != null) annotations[item.verseId] = a;
     }
 
     final allocations = await corpus.levelAllocations(request.bookId);
     final gridRowByLevel = {for (final a in allocations) a.level: a.gridRow};
 
-    final whoOccs = <WhoEntityOccurrence>[
-      for (final s in speakers)
-        if (entities[s.entityId] != null && ordinalOf.containsKey(s.verseId))
-          WhoEntityOccurrence(
-            entity: entities[s.entityId]!,
-            verseId: s.verseId,
-            chapter: verseById[s.verseId]!.chapter,
-            ordinal: ordinalOf[s.verseId]!,
-          ),
-      for (final m in mentions)
-        if (entities[m.entityId] != null && ordinalOf.containsKey(m.verseId))
-          WhoEntityOccurrence(
-            entity: entities[m.entityId]!,
-            verseId: m.verseId,
-            chapter: verseById[m.verseId]!.chapter,
-            ordinal: ordinalOf[m.verseId]!,
-          ),
-    ];
-
-    final baseCtx = _GenCtx(
-      book: book,
-      gridRow: 1,
-      corpusVersion: corpusVersion,
-      verseById: verseById,
-      annotations: annotations,
-      allVerses: allVerses,
-      ordinalOf: ordinalOf,
-      bookCandidates: bookCandidates,
-      verseChoices: verseChoices,
-      pericopes: pericopes,
-      whoOccs: whoOccs,
-      speakers: speakers,
-      mentions: mentions,
-      entities: entities,
-      events: events,
-      properNames: properNames,
-    );
+    final baseCtx = _GenCtx(data: data, gridRow: 1, annotations: annotations);
 
     final forbidden = {
       ...request.servedFingerprints,
@@ -421,19 +323,16 @@ Question? _reviewQuestion({
   return null;
 }
 
-class _GenCtx {
-  _GenCtx({
+/// Ce que les séries d'un livre ont en commun : le corpus ne change pas, ces
+/// données ne dépendent ni du niveau ni de la graine.
+class _BookData {
+  _BookData({
     required this.book,
-    required this.gridRow,
     required this.corpusVersion,
-    required this.verseById,
-    required this.annotations,
     required this.allVerses,
-    required this.ordinalOf,
+    required this.bookAnnotations,
     required this.bookCandidates,
-    required this.verseChoices,
     required this.pericopes,
-    required this.whoOccs,
     required this.speakers,
     required this.mentions,
     required this.entities,
@@ -441,45 +340,109 @@ class _GenCtx {
     required this.properNames,
   });
 
+  static Future<_BookData> load(CorpusRepository corpus, Book book) async {
+    final allVerses = <Verse>[
+      for (final ch in await corpus.chapters(book.id))
+        ...await corpus.chapterVerses(book.id, ch.number),
+    ];
+    final bookAnnotations = await loadAnnotations(corpus, allVerses);
+    return _BookData(
+      book: book,
+      corpusVersion: (await corpus.manifest()).corpusVersion,
+      allVerses: allVerses,
+      bookAnnotations: bookAnnotations,
+      bookCandidates: await buildDistractorPool(
+        corpus,
+        book.id,
+        annotations: bookAnnotations,
+      ),
+      pericopes: await corpus.pericopes(book.id),
+      speakers: await corpus.speakers(book.id),
+      mentions: await corpus.mentions(book.id),
+      entities: {for (final e in await corpus.entities(book.id)) e.id: e},
+      events: await corpus.storyEvents(book.id),
+      properNames: await corpus.properNames(),
+    );
+  }
+
   final Book book;
-  final int gridRow;
   final String corpusVersion;
-  final Map<String, Verse> verseById;
-  final Map<String, VerseAnnotation> annotations;
   final List<Verse> allVerses;
-  final Map<String, int> ordinalOf;
+  final Map<String, VerseAnnotation> bookAnnotations;
   final List<DistractorCandidate> bookCandidates;
-  final BookVerseChoices verseChoices;
   final List<Pericope> pericopes;
-  final List<WhoEntityOccurrence> whoOccs;
   final List<SpeakerAnnotation> speakers;
+
+  /// Toutes les mentions du livre, voir [singleReferent].
   final List<Mention> mentions;
   final Map<String, Entity> entities;
   final List<StoryEvent> events;
   final List<ProperName> properNames;
 
+  late final Map<String, Verse> verseById = {
+    for (final v in allVerses) v.id: v,
+  };
+  late final Map<String, int> ordinalOf = {
+    for (var i = 0; i < allVerses.length; i++) allVerses[i].id: i,
+  };
+  late final BookVerseChoices verseChoices = BookVerseChoices.of(
+    allVerses,
+    bookAnnotations,
+  );
+  late final List<Mention> singleReferent = singleReferentMentions(mentions);
+
+  late final List<WhoEntityOccurrence> whoOccs = [
+    for (final s in speakers) ?_occurrence(s.entityId, s.verseId),
+    for (final m in mentions) ?_occurrence(m.entityId, m.verseId),
+  ];
+
+  WhoEntityOccurrence? _occurrence(String entityId, String verseId) {
+    final entity = entities[entityId];
+    final verse = verseById[verseId];
+    if (entity == null || verse == null) return null;
+    return WhoEntityOccurrence(
+      entity: entity,
+      verseId: verseId,
+      chapter: verse.chapter,
+      ordinal: ordinalOf[verseId]!,
+    );
+  }
+}
+
+class _GenCtx {
+  _GenCtx({
+    required this.data,
+    required this.gridRow,
+    required this.annotations,
+  });
+
+  final _BookData data;
+  final int gridRow;
+
+  /// Annotations des versets interrogeables de cette série.
+  final Map<String, VerseAnnotation> annotations;
+
+  Book get book => data.book;
+  String get corpusVersion => data.corpusVersion;
+  Map<String, Verse> get verseById => data.verseById;
+  List<Verse> get allVerses => data.allVerses;
+  Map<String, int> get ordinalOf => data.ordinalOf;
+  List<DistractorCandidate> get bookCandidates => data.bookCandidates;
+  BookVerseChoices get verseChoices => data.verseChoices;
+  List<Pericope> get pericopes => data.pericopes;
+  List<WhoEntityOccurrence> get whoOccs => data.whoOccs;
+  List<SpeakerAnnotation> get speakers => data.speakers;
+  List<Mention> get mentions => data.singleReferent;
+  Map<String, Entity> get entities => data.entities;
+  List<StoryEvent> get events => data.events;
+  List<ProperName> get properNames => data.properNames;
+
   /// Une série n'a qu'une réponse « Jésus » à « Qui… » (D26) : il est
   /// celui qui parle dans 9 citations sur 10.
   bool jesusAnswered = false;
 
-  _GenCtx withGridRow(int row) => _GenCtx(
-    book: book,
-    gridRow: row,
-    corpusVersion: corpusVersion,
-    verseById: verseById,
-    annotations: annotations,
-    allVerses: allVerses,
-    ordinalOf: ordinalOf,
-    bookCandidates: bookCandidates,
-    verseChoices: verseChoices,
-    pericopes: pericopes,
-    whoOccs: whoOccs,
-    speakers: speakers,
-    mentions: mentions,
-    entities: entities,
-    events: events,
-    properNames: properNames,
-  );
+  _GenCtx withGridRow(int row) =>
+      _GenCtx(data: data, gridRow: row, annotations: annotations);
 }
 
 const _jesusId = 'PERS:jesus';
@@ -534,11 +497,7 @@ bool _patternPossible(
           remaining.any((id) => _hasOnePlace(id, ctx));
     case PatternId.episode:
       if (ctx.pericopes.isEmpty || !book.hasTierB) return false;
-      return remaining.any(
-        (id) =>
-            _hasOnePlace(id, ctx) &&
-            ctx.pericopes.any((p) => _inPericope(id, p)),
-      );
+      return remaining.any((id) => _hasOneEpisode(id, ctx));
     case PatternId.who:
       if (!book.hasTierB) return false;
       final spoken = {for (final s in ctx.speakers) s.verseId};
@@ -570,6 +529,12 @@ bool _patternPossible(
       return inLevel.any((s) => bySeq[s]!.length >= need);
   }
 }
+
+/// Vrai si « De quel épisode ? » n'a qu'une bonne réponse pour ce verset.
+bool _hasOneEpisode(String verseId, _GenCtx ctx) =>
+    _hasOnePlace(verseId, ctx) &&
+    !(ctx.annotations[verseId]?.excludedFromEpisode ?? false) &&
+    ctx.pericopes.any((p) => inPericope(verseId, p));
 
 /// Faux si le même texte se lit ailleurs dans le livre : « quel chapitre ? »
 /// et « quel épisode ? » auraient alors plusieurs bonnes réponses.
@@ -610,9 +575,7 @@ List<String> _versePoolFor({
     case PatternId.episode:
       return [
         for (final id in remaining)
-          if (_hasOnePlace(id, ctx) &&
-              ctx.pericopes.any((p) => _inPericope(id, p)))
-            id,
+          if (_hasOneEpisode(id, ctx)) id,
       ];
     case PatternId.who:
       final spoken = {for (final s in ctx.speakers) s.verseId};
@@ -822,6 +785,7 @@ Question? _generateOne({
       return generateEpisode(
         verse: verse,
         bookPericopes: ctx.pericopes,
+        closeVerseIds: ctx.verseChoices.closeTo(verse),
         gridRow: gridRow,
         seed: seed,
         corpusVersion: corpusVersion,
@@ -919,22 +883,4 @@ Question? _generateOne({
     case PatternId.order:
       return null;
   }
-}
-
-bool _inPericope(String verseId, Pericope p) {
-  final v = _parseRef(verseId);
-  final a = _parseRef(p.firstVerseId);
-  final b = _parseRef(p.lastVerseId);
-  if (v == null || a == null || b == null || v.$1 != a.$1) return false;
-  final key = v.$2 * 1000 + v.$3;
-  return key >= a.$2 * 1000 + a.$3 && key <= b.$2 * 1000 + b.$3;
-}
-
-(String, int, int)? _parseRef(String id) {
-  final parts = id.split('.');
-  if (parts.length != 3) return null;
-  final c = int.tryParse(parts[1]);
-  final n = int.tryParse(parts[2]);
-  if (c == null || n == null) return null;
-  return (parts[0], c, n);
 }
