@@ -33,6 +33,8 @@ Au-delà de dix rapports par ouverture, l'application n'envoie plus rien : la re
 
 `apps/mobile/lib/crash/filtre_rapports.dart` est la liste complète. Tout champ absent de ce fichier ne part pas. Pour en ajouter un, l'ajouter là, compléter `test/crash/sentry_filter_test.dart` et relire la politique de confidentialité.
 
+Le serveur a son propre filtre, `apps/server/lib/rapports.dart`, contrôlé par `test/rapports_test.dart`.
+
 ## Relire une pile du site
 
 Le site publié n'a pas de noms de fonctions : la pile donne des positions dans `main.dart.wasm`. Deux façons de la relire :

@@ -56,6 +56,18 @@
 
 ---
 
+## 26 décembre 2026 — Elie224 (Dev A) : les erreurs du serveur sans leur message (LUM-143)
+
+**Fait (branche `lum-143-erreurs-sentry`, depuis `main`)**
+- L'API envoyait à Sentry le message entier d'une erreur. Celui de PostgreSQL peut citer une adresse électronique.
+- `apps/server/lib/rapports.dart` ne laisse passer que le type de l'erreur, sa pile et la version, comme le filtre de l'application (LUM-107).
+
+**Vérifié** : `test/rapports_test.dart` lit les octets envoyés ; il échoue sans le filtre.
+
+**À savoir** : dans Sentry, une erreur du serveur n'a plus de texte. On la retrouve par son type et l'endroit du code.
+
+---
+
 ## 25 décembre 2026 — Djo145 (Dev B) : le bilan compte les versets dans les grands livres (LUM-173)
 
 **Fait (branche `lum-173-bilan-grands-livres`, depuis `main`)**
