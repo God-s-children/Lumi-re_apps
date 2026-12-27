@@ -1,5 +1,89 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : 50 questions de Marc relues, deux défauts corrigés (LUM-094)
+
+**Fait (branche `lum-094-enonces-et-reponses`, à fusionner après #327)**
+- 50 questions du générateur 7 relues : 45 justes, 5 à corriger (défauts mineurs, aucun bloquant), toutes les réponses attendues exactes. Détail dans `docs/relecture/lum-094-50-questions-generateur-7.md`.
+- « Complétez le verset en tapant **les mots manquants** » quand il y a plusieurs trous. C'est le cas de 295 questions à taper sur 351 dans 120 séries de Marc.
+- Plus de « Qui est désigné par… ? » ni de « Vrai ou faux » quand le verset écrit le nom complet autour du mot cité (`fullNameWritten`) : « Jacques, fils de Zébédée », « Simon le lépreux ». Dans Marc, 15 mentions sur 154 sont écartées ; les 120 séries restent complètes.
+- Le générateur passe en version 8.
+
+**Reste** : 1:19, 3:17 et 10:35 écrivent « fils de Zébédée » sans coller au nom demandé ; ces questions restent posées, avec un fort indice. Des questions de niveau 10 sont trop faciles, surtout les trous à choix.
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : générateur plus rapide sur les grands livres (LUM-053)
+
+**Fait (branche `lum-053-generateur-rapide`, à fusionner après #324)**
+- Le test de performance n'avait qu'un livre d'essai de 40 versets. `grands_livres_perf_test.dart` mesure six vrais livres : avant, Marc, Jérémie et Ézéchiel dépassaient les 300 ms par série (jusqu'à 498 ms) ; après, le pire est de 127 ms. Détail dans `docs/qualite/performances.md`.
+- Des calculs répétés sont faits une seule fois (`SamePericope`, `oncePerEntity`, premier mot des fins de versets). Aucune question ne change : 1 494 séries des 66 livres, identiques avant et après. Le générateur reste en version 7.
+- `DiscoverySeriesGenerator` garde les trois derniers livres lus : le serveur ne relit plus la base à chaque partie.
+- `grands_livres_perf_test.dart` relève ses limites sur un ordinateur ralenti, grâce à un calcul témoin. Dans la CI, elles restent fixes.
+
+**Pour Djo145** : `GenerateurHorsFil` crée un générateur par série, donc l'application ne profite pas de ces livres gardés. Le garder d'une série à l'autre serait surtout utile sur le Web.
+
+**Reste** : la mesure sur le POCO X5 5G (150 ms par série, Q6).
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : versets à deux titres écartés de « De quel épisode ? » (LUM-110)
+
+**Fait (branche `lum-110-versets-a-deux-titres`, à fusionner après #323)**
+- Nouveau fichier d'annotation `hors_episode.yaml` (verset et raison, format dans `docs/annotation/format.md`) : ses versets ne servent jamais à « De quel épisode ? » et gardent les autres questions.
+- `corpus.sqlite` : colonne `verse_annotations.hors_episode`. `SqlCorpusRepository` lit aussi un corpus sans cette colonne : le corpus 0.2.1 embarqué marche sans changement.
+- Exode : 87 versets (listes d'objets du tabernacle, lois répétées, pains sans levain).
+- Matthieu : 225 versets. Les raisons citent les titres précisés dans la PR #322.
+
+**Vérifié** : base d'essai avec l'Exode corrigé de #321, 130 séries. Sans la liste, 6 questions d'épisode sur 106 portent sur un verset à deux titres ; avec, aucune, et toujours 106 questions d'épisode. Même essai avec Matthieu corrigé de #322 : 21 sur 102 sans la liste, aucune sur 100 avec.
+
+**Reste** : la colonne entrera dans le jeu à la prochaine version du corpus (`data/VERSION`). Les cinq autres livres n'ont pas encore de liste.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : deux questions à double réponse corrigées (LUM-110)
+
+**Fait (branche `lum-110-homonymes-et-versets-proches`, à fusionner après #320)**
+- Quand un verset donne le même nom à deux personnes (« Marie de Magdala et l'autre Marie »), ce nom ne sert plus à « Qui est désigné par… ? » ni à « Vrai ou faux ». Marc 15:40, 15:47 et 16:1 étaient touchés (`singleReferentMentions`).
+- « De quel épisode ? » ne propose plus comme mauvaise réponse un épisode qui contient un verset presque identique (`BookVerseChoices.closeTo`) : plus de la moitié des mots en commun, ou 40 % des mots de quatre lettres ou plus.
+- Le générateur reste en version 7, qui n'est pas encore sur `main`.
+
+**Reste** : les textes proches par le sens mais pas par les mots (Exode 13:6 et 12:15). « Dans quel chapitre ? » n'écarte que les textes identiques.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : nouvel échantillon de questions (LUM-110)
+
+**Fait (branche `lum-110-nouvel-echantillon`, depuis `lum-229-trous-noms-nombres`, #314)**
+- Les 920 questions de `docs/relectures/questions/` sont refaites avec le générateur 7. Les anciennes dataient d'un générateur dépassé.
+- Un verset dont le texte se répète dans le livre (Marc 4:23 et 7:16) ne sert plus à « quel chapitre ? » ni à « quel épisode ? » : il y avait deux bonnes réponses.
+- 70 mots de plus ne sont cachés qu'après un déterminant (« nous avons péché », « une foule armée »).
+- Pré-lecture : `docs/relecture/lum-110-prelecture.md`.
+
+**À savoir** : la version du générateur reste 7, à fusionner avec #314 ou juste après, avant toute mise en ligne.
+
+**Reste** : une personne doit classer les 920 questions (colonne `classement`), puis `corpus_tools questions-report`.
+
+---
+
+## 26 décembre 2026 — Elie224 (Dev A) : un trou porte sur un nom ou un nombre (LUM-229, D26)
+
+**Fait (branche `lum-229-trous-noms-nombres`, depuis `lum-229-suite-et-verset-suivant`, #311)** : générateur version 7.
+- Un trou ne cache plus que des noms propres, des nombres et 3 799 noms communs (`data/lexiques/noms_communs.txt`, `nombres.txt`). Plus de verbe, de mot courant, ni « Éternel », « Dieu », « Seigneur ».
+- Un mot aussi verbe ou adjectif (« * » dans la liste) ne compte qu'après un déterminant.
+- Mauvais choix du même type : lieu avec lieu, personne avec personne, rang avec rang.
+- `MaskableCategory.number` est nouveau dans `lib/model/` : à relire par les deux (D24). Une application plus ancienne lit ce mot comme un nom commun.
+
+**Mesuré** sur le corpus 0.2.1 : 97 % des versets éligibles ont un mot à cacher, 85 % deux, 68 % trois. Chacun des 398 niveaux garde au moins 10 versets.
+
+**À savoir**
+- La règle s'applique à la construction du corpus : il faut une nouvelle version du corpus pour qu'elle arrive aux joueurs.
+- Sur 50 trous relus, une dizaine se devinent encore par le sens (« trois jours et trois ____ »), contre environ 34 sur 40 avant. L'objectif de #229 (5 sur 50, tous patrons confondus) reste à mesurer.
+- Dans un très petit livre (Jonas), un nom propre après « d’ » manque de bons mauvais choix.
+
+**Reste** : la relecture de la liste par une personne, et la nouvelle version du corpus.
+
+---
+
 ## 26 décembre 2026 — Elie224 (Dev A) : la suite du verset et le verset suivant (LUM-229, D26)
 
 **Fait (branche `lum-229-suite-et-verset-suivant`, depuis `main`)** : générateur version 6, en une seule fois comme convenu dans #229.
@@ -232,6 +316,21 @@
 1. Publier l'application avec #290, et laisser aux joueurs le temps de la mettre à jour.
 2. Mettre à jour le serveur avec les nouveaux patrons.
 3. Publier l'application qui crée elle-même ces questions. Avant l'étape 2, le serveur refuserait leurs réponses ; elles resteraient sur l'appareil et repartiraient à une ouverture suivante.
+
+---
+
+## 27 décembre 2026 — Elie224 (Dev A) : Genèse, titres précisés et versets à deux titres (LUM-038, LUM-110)
+
+**Fait (branche `lum-038-genese-deux-titres`, à fusionner après #324)**
+- Neuf titres précisés, parce qu'ils convenaient à d'autres passages : 2:4-17, 10:1-32, 13:14-18, 20:1-18, 26:1-11, 38:1-11, 39:1-6, 39:20-23, 41:37-46.
+- Quatre versets sensibles de plus : 18:15, 42:16, 47:19, 47:25 (73 au total).
+- 267 versets à deux titres dans `hors_episode.yaml`.
+
+**Vérifié** : base d'essai avec la Genèse, 130 séries. Questions d'épisode sur un verset à deux titres : 9 sur 108 avant, aucune sur 110 après.
+
+**À savoir** : la première relecture (Elie224) a été signée avant ces changements. La Genèse reste hors du corpus (`dans_le_corpus: false`).
+
+**Reste** : la seconde relecture, à faire sur cette version. Avant d'ajouter la Genèse au jeu, mesurer sur un téléphone la préparation d'une série : environ 0,4 s sur l'ordinateur, contre 0,15 s pour Marc.
 
 ---
 

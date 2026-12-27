@@ -7,6 +7,7 @@ import '../../model/tier_b.dart';
 import '../generator_version.dart';
 import '../grid.dart';
 import '../prng.dart';
+import '../verse_ref.dart';
 
 /// Génère une question [PatternId.episode], ou `null` si le livre n'a pas
 /// de péricopes / pas assez de distracteurs.
@@ -17,6 +18,10 @@ Question? generateEpisode({
   required int seed,
   required String corpusVersion,
   List<String> contextVerseIds = const [],
+
+  /// Versets presque identiques à [verse] : leur épisode n'est jamais
+  /// proposé comme mauvaise réponse.
+  Set<String> closeVerseIds = const {},
 }) {
   if (bookPericopes.isEmpty) return null;
 
@@ -25,22 +30,27 @@ Question? generateEpisode({
       (a, b) => _verseKey(a.firstVerseId).compareTo(_verseKey(b.firstVerseId)),
     );
 
-  final correctIndexInBook = ordered.indexWhere(
-    (p) => _inPericope(verse.id, p),
-  );
+  final correctIndexInBook = ordered.indexWhere((p) => inPericope(verse.id, p));
   if (correctIndexInBook < 0) return null;
   final correct = ordered[correctIndexInBook];
+  final ambiguousIds = {
+    for (final p in ordered)
+      if (p.id != correct.id && closeVerseIds.any((id) => inPericope(id, p)))
+        p.id,
+  };
 
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
-  final choiceCount = settings.choiceCount < ordered.length
+  final usable = ordered.length - ambiguousIds.length;
+  final choiceCount = settings.choiceCount < usable
       ? settings.choiceCount
-      : ordered.length;
+      : usable;
   if (choiceCount < 2) return null;
 
   final distractors = _pickEpisodeDistractors(
     ordered: ordered,
     correctIndex: correctIndexInBook,
+    ambiguousIds: ambiguousIds,
     need: choiceCount - 1,
     proximity: settings.proximity,
     verse: verse,
@@ -99,6 +109,7 @@ const _episodeWidenOrder = [
 List<Pericope> _pickEpisodeDistractors({
   required List<Pericope> ordered,
   required int correctIndex,
+  required Set<String> ambiguousIds,
   required int need,
   required DistractorProximity proximity,
   required Verse verse,
@@ -106,7 +117,7 @@ List<Pericope> _pickEpisodeDistractors({
 }) {
   final start = _episodeWidenOrder.indexOf(proximity);
   final picked = <Pericope>[];
-  final used = <String>{ordered[correctIndex].id};
+  final used = <String>{ordered[correctIndex].id, ...ambiguousIds};
 
   for (
     var i = start;
@@ -158,7 +169,7 @@ bool _matchesEpisodeProximity({
   required int correctIndex,
   required Verse verse,
 }) {
-  final candChapter = _parseRef(candidate.firstVerseId)?.$2;
+  final candChapter = parseVerseRef(candidate.firstVerseId)?.$2;
   if (candChapter == null) return false;
   final indexGap = (candidateIndex - correctIndex).abs();
 
@@ -182,29 +193,8 @@ bool _matchesEpisodeProximity({
   }
 }
 
-bool _inPericope(String verseId, Pericope p) {
-  final v = _parseRef(verseId);
-  final a = _parseRef(p.firstVerseId);
-  final b = _parseRef(p.lastVerseId);
-  if (v == null || a == null || b == null) return false;
-  if (v.$1 != a.$1) return false;
-  final key = v.$2 * 1000 + v.$3;
-  final lo = a.$2 * 1000 + a.$3;
-  final hi = b.$2 * 1000 + b.$3;
-  return key >= lo && key <= hi;
-}
-
-(String, int, int)? _parseRef(String id) {
-  final parts = id.split('.');
-  if (parts.length != 3) return null;
-  final c = int.tryParse(parts[1]);
-  final n = int.tryParse(parts[2]);
-  if (c == null || n == null) return null;
-  return (parts[0], c, n);
-}
-
 int _verseKey(String id) {
-  final r = _parseRef(id);
+  final r = parseVerseRef(id);
   if (r == null) return 0;
-  return r.$2 * 1000 + r.$3;
+  return verseRefKey(r);
 }

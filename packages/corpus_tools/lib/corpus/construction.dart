@@ -13,7 +13,7 @@
 /// Des objets avec leurs clés prenaient 11 Mo sur les 26 du corpus (LUM-171).
 /// - `d`, `f` : position du premier et du dernier caractère du mot dans
 ///   `verses.text` (le mot est `text.substring(d, f + 1)`) ;
-/// - `c` : catégorie (0 `autre`, 1 `nom_propre`, 2 `titre_divin`) ;
+/// - `c` : catégorie (0 `autre`, 1 `nom_propre`, 2 `titre_divin`, 3 `nombre`) ;
 /// - `s` : score, en centièmes.
 /// La forme affichée et la forme normalisée ne sont pas stockées : elles se
 /// déduisent du texte.
@@ -73,6 +73,7 @@ String masquablesCorpusJson(List<MotMasquable> mots) => jsonEncode([
       'autre' => 0,
       'nom_propre' => 1,
       'titre_divin' => 2,
+      'nombre' => 3,
       final autre => throw ArgumentError.value(autre, 'categorie'),
     },
     (m.score * 100).round(),
@@ -220,7 +221,7 @@ Manifeste construireCorpus({
         ]);
         final statut = palier.statuts[v.id]!;
         db.execute(
-          'INSERT INTO verse_annotations VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+          'INSERT INTO verse_annotations VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
           [
             v.id,
             statut.eligible ? 1 : 0,
@@ -232,6 +233,7 @@ Manifeste construireCorpus({
             palier.difficulte[v.id] ?? 1.0,
             niveaux[v.id],
             0, // sensitive : palier B.
+            0, // hors_episode : palier B.
           ],
         );
       }

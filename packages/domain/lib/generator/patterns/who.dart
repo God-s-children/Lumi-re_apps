@@ -1,6 +1,8 @@
 /// Patron QUI (LUM-047).
 library;
 
+import 'dart:collection';
+
 import '../../model/corpus.dart';
 import '../../model/question.dart';
 import '../../model/tier_b.dart';
@@ -8,6 +10,7 @@ import '../../text/normaliser.dart';
 import '../generator_version.dart';
 import '../grid.dart';
 import '../prng.dart';
+import '../verse_ref.dart';
 
 /// Une apparition d'entité dans le livre, pour la proximité 4.3.
 class WhoEntityOccurrence {
@@ -24,6 +27,22 @@ class WhoEntityOccurrence {
 
   /// Rang du verset dans le livre (ordre canonique).
   final int ordinal;
+}
+
+/// Les mentions dont on peut demander qui elles désignent : pas celles d'un
+/// nom que le même verset donne à deux personnes (« Marie de Magdala et
+/// l'autre Marie », Matthieu 27:61). « Marie » y aurait deux bonnes réponses.
+List<Mention> singleReferentMentions(List<Mention> mentions) {
+  final entitiesOf = <(String, String), Set<String>>{};
+  final norms = <String, String>{};
+  String norm(String form) => norms[form] ??= normaliser(form);
+  for (final m in mentions) {
+    (entitiesOf[(m.verseId, norm(m.form))] ??= {}).add(m.entityId);
+  }
+  return [
+    for (final m in mentions)
+      if (entitiesOf[(m.verseId, norm(m.form))]!.length == 1) m,
+  ];
 }
 
 /// Variante du patron QUI.
@@ -57,6 +76,13 @@ bool notOpposable(Entity a, Entity b) => nonOpposableGroups.any(
   (group) => group.contains(a.id) && group.contains(b.id),
 );
 
+/// [test], calculé une seule fois par entité : un livre la nomme parfois des
+/// centaines de fois (LUM-053).
+bool Function(Entity) oncePerEntity(bool Function(Entity) test) {
+  final known = HashMap<Entity, bool>.identity();
+  return (e) => known[e] ??= test(e);
+}
+
 /// Article en tête d'un nom affiché (« la Galilée », « les Juifs »,
 /// « l'Éternel »).
 final RegExp _leadingArticle = RegExp(
@@ -70,6 +96,29 @@ bool formIsDisplayName(String form, Entity entity) {
   String sansArticle(String s) =>
       normaliser(s.trim().replaceFirst(_leadingArticle, ''));
   return sansArticle(form) == sansArticle(entity.displayName);
+}
+
+/// Le mot cité (de [start] à [end] inclus dans [text]) fait partie du nom
+/// complet de [entity], écrit en toutes lettres dans le verset : « Jacques »
+/// dans « il vit Jacques, fils de Zébédée ». La réponse est à l'écran.
+bool fullNameWritten(String text, int start, int end, Entity entity) {
+  final form = normaliser(text.substring(start, end + 1));
+  if (form.isEmpty) return false;
+  final name =
+      ' ${normaliser(entity.displayName.trim().replaceFirst(_leadingArticle, ''))} ';
+  final before = ' ${normaliser(text.substring(0, start))} ';
+  final after = ' ${normaliser(text.substring(end + 1))} ';
+  for (
+    var i = name.indexOf(' $form ');
+    i >= 0;
+    i = name.indexOf(' $form ', i + 1)
+  ) {
+    if (before.endsWith(name.substring(0, i + 1)) &&
+        after.startsWith(name.substring(i + 1 + form.length))) {
+      return true;
+    }
+  }
+  return false;
 }
 
 /// Mots qui ne nomment personne à eux seuls.
@@ -179,7 +228,9 @@ Question? generateWho({
   final rng = Prng(seed);
   final quoteOrForm = quoteForPrompt(verse.text.substring(start, end + 1));
   if (quoteOrForm.isEmpty) return null;
-  if (kind == WhoKind.mention && formIsDisplayName(quoteOrForm, correct)) {
+  if (kind == WhoKind.mention &&
+      (formIsDisplayName(quoteOrForm, correct) ||
+          fullNameWritten(verse.text, start, end, correct))) {
     return null;
   }
   // D26 : le nom de celui qui parle est à l'écran, la réponse aussi.
@@ -268,16 +319,21 @@ List<Entity> _pickWhoDistractors({
     ...DistractorProximity.values.where((p) => p.index < proximity.index),
   ];
 
+  final samePericope = SamePericope(verse.id, pericopes);
+  final canOppose = oncePerEntity(
+    (e) =>
+        e.id != correct.id &&
+        e.type == correct.type &&
+        normaliser(e.displayName) != correctNorm &&
+        !notOpposable(e, correct),
+  );
+
   Entity? namesake;
   if (sharedForm != null) {
+    final named = oncePerEntity((e) => isNamesake(sharedForm, e));
     final namesakes = {
       for (final o in bookOccurrences)
-        if (o.entity.id != correct.id &&
-            o.entity.type == correct.type &&
-            normaliser(o.entity.displayName) != correctNorm &&
-            !notOpposable(o.entity, correct) &&
-            isNamesake(sharedForm, o.entity))
-          o.entity.id: o.entity,
+        if (canOppose(o.entity) && named(o.entity)) o.entity.id: o.entity,
     };
     if (namesakes.isEmpty) return const [];
     namesake = rng.shuffle(namesakes.values.toList()).first;
@@ -286,16 +342,13 @@ List<Entity> _pickWhoDistractors({
   for (final level in levels) {
     final byId = <String, Entity>{};
     for (final o in bookOccurrences) {
-      if (o.entity.id == correct.id) continue;
-      if (o.entity.type != correct.type) continue;
-      if (normaliser(o.entity.displayName) == correctNorm) continue;
-      if (notOpposable(o.entity, correct)) continue;
+      if (!canOppose(o.entity)) continue;
       if (!_matchesWhoProximity(
         level: level,
         occurrence: o,
         verse: verse,
         verseOrdinal: verseOrdinal,
-        pericopes: pericopes,
+        samePericope: samePericope,
         contextVerseIds: contextVerseIds,
       )) {
         continue;
@@ -325,7 +378,7 @@ bool _matchesWhoProximity({
   required WhoEntityOccurrence occurrence,
   required Verse verse,
   required int verseOrdinal,
-  required List<Pericope> pericopes,
+  required SamePericope samePericope,
   required List<String> contextVerseIds,
 }) {
   switch (level) {
@@ -336,54 +389,12 @@ bool _matchesWhoProximity({
     case DistractorProximity.close:
       return occurrence.chapter == verse.chapter;
     case DistractorProximity.neighbor:
-      return _samePericopeOrNear(
-        occurrence,
-        verse,
-        verseOrdinal,
-        pericopes,
-        near: 5,
-      );
+      return (occurrence.ordinal - verseOrdinal).abs() <= 5 ||
+          samePericope.contains(occurrence.verseId);
     case DistractorProximity.veryClose:
       return contextVerseIds.contains(occurrence.verseId) ||
           occurrence.verseId == verse.id;
   }
-}
-
-bool _samePericopeOrNear(
-  WhoEntityOccurrence occurrence,
-  Verse verse,
-  int verseOrdinal,
-  List<Pericope> pericopes, {
-  required int near,
-}) {
-  if ((occurrence.ordinal - verseOrdinal).abs() <= near) return true;
-  for (final p in pericopes) {
-    if (_inPericope(verse.id, p) && _inPericope(occurrence.verseId, p)) {
-      return true;
-    }
-  }
-  return false;
-}
-
-bool _inPericope(String verseId, Pericope p) {
-  final v = _parseRef(verseId);
-  final a = _parseRef(p.firstVerseId);
-  final b = _parseRef(p.lastVerseId);
-  if (v == null || a == null || b == null) return false;
-  if (v.$1 != a.$1) return false;
-  final key = v.$2 * 1000 + v.$3;
-  final lo = a.$2 * 1000 + a.$3;
-  final hi = b.$2 * 1000 + b.$3;
-  return key >= lo && key <= hi;
-}
-
-(String, int, int)? _parseRef(String id) {
-  final parts = id.split('.');
-  if (parts.length != 3) return null;
-  final c = int.tryParse(parts[1]);
-  final n = int.tryParse(parts[2]);
-  if (c == null || n == null) return null;
-  return (parts[0], c, n);
 }
 
 int? _ordinalOf(String verseId, List<WhoEntityOccurrence> pool) {

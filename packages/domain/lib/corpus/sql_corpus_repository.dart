@@ -326,6 +326,8 @@ class SqlCorpusRepository implements CorpusRepository {
     difficulty: (r['difficulty'] as num).toDouble(),
     level: r['level'] as int?,
     sensitiveOutOfContext: r['sensitive'] == 1,
+    // Colonne absente d'un corpus construit avant LUM-110 : rien d'écarté.
+    excludedFromEpisode: r['hors_episode'] == 1,
   );
 
   /// Quatre entiers par mot (LUM-171), ou un objet par mot dans un corpus
@@ -339,6 +341,7 @@ class SqlCorpusRepository implements CorpusRepository {
           category: switch (json[i + 2]) {
             1 => MaskableCategory.properName,
             2 => MaskableCategory.divineTitle,
+            3 => MaskableCategory.number,
             _ => MaskableCategory.other,
           },
           score: (json[i + 3] as int) / 100,

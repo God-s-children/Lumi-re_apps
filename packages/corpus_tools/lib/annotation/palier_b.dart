@@ -86,6 +86,7 @@ bool _insererLivre(
   final evenements = _liste(dossier, 'evenements.yaml');
   final pericopes = _liste(dossier, 'pericopes.yaml');
   final sensibles = _liste(dossier, 'sensibles.yaml');
+  final horsEpisode = _liste(dossier, 'hors_episode.yaml');
 
   for (final e in entites) {
     db.execute('INSERT OR IGNORE INTO entities VALUES (?, ?, ?, ?)', [
@@ -185,13 +186,18 @@ bool _insererLivre(
     aDuContenu = true;
   }
 
-  for (final e in sensibles) {
-    final verset = '${e['verset']}';
-    if (!textes.containsKey(verset)) continue;
-    db.execute(
-      'UPDATE verse_annotations SET sensitive = 1 WHERE verse_id = ?',
-      [verset],
-    );
+  for (final (liste, colonne) in [
+    (sensibles, 'sensitive'),
+    (horsEpisode, 'hors_episode'),
+  ]) {
+    for (final e in liste) {
+      final verset = '${e['verset']}';
+      if (!textes.containsKey(verset)) continue;
+      db.execute(
+        'UPDATE verse_annotations SET $colonne = 1 WHERE verse_id = ?',
+        [verset],
+      );
+    }
   }
 
   return aDuContenu;

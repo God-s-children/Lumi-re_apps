@@ -87,6 +87,7 @@ void main() {
 - {id: PER:b, titre: B, debut: Mark.1.3, fin: Mark.1.4}
 ''',
         'sensibles.yaml': '- {verset: Mark.1.3, raison: exemple}\n',
+        'hors_episode.yaml': '- {verset: Mark.1.3, raison: exemple}\n',
       }, statut: 'termine'),
       isEmpty,
     );
@@ -97,6 +98,21 @@ void main() {
       controler({'sensibles.yaml': '- {verset: Mark.9.99, raison: x}\n'}),
       [contains('le verset Mark.9.99 n’existe pas')],
     );
+  });
+
+  test('hors_episode : verset inexistant, en double ou sans raison', () {
+    final erreurs = controler({
+      'hors_episode.yaml': '''
+- {verset: Mark.9.99, raison: x}
+- {verset: Mark.1.1, raison: x}
+- {verset: Mark.1.1, raison: x}
+- {verset: Mark.1.2}
+''',
+    });
+    expect(erreurs, hasLength(3));
+    expect(erreurs, contains(contains('le verset Mark.9.99 n’existe pas')));
+    expect(erreurs, contains(contains('verset en double : Mark.1.1')));
+    expect(erreurs, contains(contains('raison')));
   });
 
   test('entité non définie', () {

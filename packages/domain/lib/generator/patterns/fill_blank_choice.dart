@@ -9,6 +9,7 @@ import '../edit_distance.dart';
 import '../generator_version.dart';
 import '../grid.dart';
 import '../prng.dart';
+import '../verse_ref.dart';
 import 'fill_blank_shared.dart';
 
 /// Mot masquable d'un autre verset, pour les distracteurs (GEN-06).
@@ -20,6 +21,7 @@ class DistractorCandidate {
     required this.form,
     required this.category,
     this.leftWord = '',
+    this.kinds = const {},
   });
 
   final String verseId;
@@ -33,10 +35,28 @@ class DistractorCandidate {
   /// Mot à gauche de cette occurrence, voir [leftWordBefore] (#229).
   final String leftWord;
 
+  /// Types précis, voir [kindsOf] (D26) ; vide : la catégorie suffit.
+  final Set<String> kinds;
+
   /// Calculés une seule fois : tout le livre est relu à chaque trou.
   late final String normalized = normaliser(form);
   late final bool exclu = estNormaliseExclue(normalized);
 }
+
+/// Types précis d'un mot (D26) : `personne`, `lieu`, `peuple`… pour un nom
+/// propre, d'après le lexique [types] (forme normalisée → types) ; `rang` ou
+/// `quantite` pour un nombre. Un leurre a un type commun avec la réponse.
+Set<String> kindsOf(
+  String normalized,
+  MaskableCategory category,
+  Map<String, Set<String>> types,
+) => switch (category) {
+  MaskableCategory.properName => types[normalized] ?? const {},
+  MaskableCategory.number => {
+    normalized.endsWith('ieme') ? 'rang' : 'quantite',
+  },
+  _ => const {},
+};
 
 /// Génère une question [PatternId.fillBlankChoice], ou `null` si le verset
 /// n'a pas assez de mots masquables / distracteurs.
@@ -239,6 +259,9 @@ List<String> _distractorsFor({
   final verseOrd = _ordinalOf(verse.id, bookCandidates) ?? 0;
   final left = leftWordBefore(verse.text, blank.start);
   final correctNorm = normaliser(correct);
+  final nombre = category == MaskableCategory.number;
+  final kinds = _kindsAt(bookCandidates, verse.id, correct);
+  final samePericope = SamePericope(verse.id, pericopes);
   final levels = [
     proximity,
     // Relâchement progressif si le livre est trop petit (section 4.3).
@@ -256,7 +279,7 @@ List<String> _distractorsFor({
     final compatible = <String>[];
     final seen = <String>{};
     for (final c in bookCandidates) {
-      if (c.category != category) continue;
+      if (c.category != category || !_sameKind(c, kinds)) continue;
       if (c.verseId == verse.id && c.form == correct) continue;
       if (forbidden.contains(c.form) || forbidden.contains(c.normalized)) {
         continue;
@@ -268,13 +291,14 @@ List<String> _distractorsFor({
         verse: verse,
         verseOrdinal: verseOrd,
         correct: correct,
-        pericopes: pericopes,
+        correctNorm: correctNorm,
+        samePericope: samePericope,
       )) {
         continue;
       }
       if (!seen.add(c.normalized)) continue;
       out.add(c.form);
-      if (accordeAvecGauche(left, c.normalized, correctNorm)) {
+      if (accordeAvecGauche(left, c.normalized, correctNorm, nombre: nombre)) {
         compatible.add(c.form);
         if (left.isNotEmpty && c.leftWord == left) sameLeft.add(c.form);
       }
@@ -312,6 +336,7 @@ List<String>? _accordes(
   required int need,
 }) {
   final correctNorm = normaliser(correct);
+  final nombre = category == MaskableCategory.number;
   final majuscule = _commenceParMajuscule(correct);
   final memeCategorie = <String, String>{};
   final memeCasseEtGauche = <String, String>{};
@@ -319,11 +344,15 @@ List<String>? _accordes(
   final autres = <String, String>{};
   for (final c in bookCandidates) {
     if (c.exclu || forbidden.contains(c.normalized)) continue;
-    if (!accordeAvecGauche(left, c.normalized, correctNorm)) continue;
+    if (!accordeAvecGauche(left, c.normalized, correctNorm, nombre: nombre)) {
+      continue;
+    }
     if (c.category == category) {
       memeCategorie.putIfAbsent(c.normalized, () => c.form);
       continue;
     }
+    // Un nombre se repère parmi des noms, et un nom parmi des nombres.
+    if (nombre || c.category == MaskableCategory.number) continue;
     autres.putIfAbsent(c.normalized, () => c.form);
     if (_commenceParMajuscule(c.form) != majuscule) continue;
     memeCasse.putIfAbsent(c.normalized, () => c.form);
@@ -338,6 +367,21 @@ List<String>? _accordes(
   }
   return null;
 }
+
+/// Types précis de la réponse, lus sur sa propre entrée du livre.
+Set<String> _kindsAt(
+  List<DistractorCandidate> candidates,
+  String verseId,
+  String form,
+) {
+  for (final c in candidates) {
+    if (c.verseId == verseId && c.form == form) return c.kinds;
+  }
+  return const {};
+}
+
+bool _sameKind(DistractorCandidate c, Set<String> kinds) =>
+    kinds.isEmpty || c.kinds.any(kinds.contains);
 
 bool _commenceParMajuscule(String form) =>
     form.isNotEmpty && form[0] != form[0].toLowerCase();
@@ -378,7 +422,8 @@ bool _matchesProximity({
   required Verse verse,
   required int verseOrdinal,
   required String correct,
-  required List<Pericope> pericopes,
+  required String correctNorm,
+  required SamePericope samePericope,
 }) {
   switch (level) {
     case DistractorProximity.distant:
@@ -388,21 +433,9 @@ bool _matchesProximity({
     case DistractorProximity.close:
       return candidate.chapter == verse.chapter;
     case DistractorProximity.neighbor:
-      return _samePericopeOrNear(
-        candidate,
-        verse,
-        verseOrdinal,
-        pericopes,
-        near: 5,
-      );
+      return _samePericopeOrNear(candidate, verseOrdinal, samePericope);
     case DistractorProximity.veryClose:
-      if (!_samePericopeOrNear(
-        candidate,
-        verse,
-        verseOrdinal,
-        pericopes,
-        near: 5,
-      )) {
+      if (!_samePericopeOrNear(candidate, verseOrdinal, samePericope)) {
         return false;
       }
       final sameInitial =
@@ -410,47 +443,17 @@ bool _matchesProximity({
           candidate.form.isNotEmpty &&
           correct[0].toLowerCase() == candidate.form[0].toLowerCase();
       return sameInitial ||
-          editDistance(normaliser(correct), candidate.normalized, limit: 3) <=
-              3;
+          editDistance(correctNorm, candidate.normalized, limit: 3) <= 3;
   }
 }
 
 bool _samePericopeOrNear(
   DistractorCandidate candidate,
-  Verse verse,
   int verseOrdinal,
-  List<Pericope> pericopes, {
-  required int near,
-}) {
-  if ((candidate.ordinal - verseOrdinal).abs() <= near) return true;
-  for (final p in pericopes) {
-    if (_inPericope(verse.id, p) && _inPericope(candidate.verseId, p)) {
-      return true;
-    }
-  }
-  return false;
-}
-
-bool _inPericope(String verseId, Pericope p) {
-  final v = _parseRef(verseId);
-  final a = _parseRef(p.firstVerseId);
-  final b = _parseRef(p.lastVerseId);
-  if (v == null || a == null || b == null) return false;
-  if (v.$1 != a.$1) return false; // livre
-  final key = v.$2 * 1000 + v.$3;
-  final lo = a.$2 * 1000 + a.$3;
-  final hi = b.$2 * 1000 + b.$3;
-  return key >= lo && key <= hi;
-}
-
-(String, int, int)? _parseRef(String id) {
-  final parts = id.split('.');
-  if (parts.length != 3) return null;
-  final c = int.tryParse(parts[1]);
-  final n = int.tryParse(parts[2]);
-  if (c == null || n == null) return null;
-  return (parts[0], c, n);
-}
+  SamePericope samePericope,
+) =>
+    (candidate.ordinal - verseOrdinal).abs() <= 5 ||
+    samePericope.contains(candidate.verseId);
 
 int? _ordinalOf(String verseId, List<DistractorCandidate> pool) {
   for (final c in pool) {
