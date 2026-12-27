@@ -1,5 +1,16 @@
 # Passation entre développeurs
 
+## 27 décembre 2026 — Elie224 (Dev A) : une partie entière jouée à chaque PR (LUM-152)
+
+**Fait (branche `lum-152-partie-entiere`, sur `lum-149-recette-j5`)**
+- `integration_test/partie_recette_test.dart` joue dix questions à quatre, avec le vrai corpus et la vraie API. Un joueur utilise la vraie application, les trois autres son client réseau. L'un perd le réseau puis revient, un autre quitte la partie. La CI le lance sans appareil par `test/sync/recette_partie_test.dart`.
+- Défaut trouvé par ce test et corrigé : après une question à remettre dans l'ordre, les versets de la correction poussaient les scores sous le bas de l'écran. Les scores sont maintenant au-dessus.
+- Le serveur d'essai tire ses parties du vrai corpus, avec trois secondes de correction au lieu de huit. Les outils communs aux deux recettes sont dans `integration_test/outils_recette.dart`.
+
+**Reste (le ticket reste ouvert)** : la même partie à la main, entre un vrai téléphone et un navigateur. L'absence de plus d'une minute et le temps écoulé restent couverts par les tests du serveur seulement.
+
+---
+
 ## 27 décembre 2026 — Elie224 (Dev A) : la recette de J5 jouée à chaque PR (LUM-149)
 
 **Fait (branche `lum-149-recette-j5`, depuis `main`)**

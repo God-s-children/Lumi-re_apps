@@ -99,6 +99,8 @@ ApiLumiere apiDeTest({
   void Function(Object erreur)? signaler,
   DateTime Function()? maintenant,
   TirerSerie? tirer,
+  VersetsDe? versets,
+  AnswerValidator? validateur,
   Duration pauseCloture = Duration.zero,
   String dossierSuppressions = '',
 }) => ApiLumiere(
@@ -110,6 +112,8 @@ ApiLumiere apiDeTest({
   signalerErreur: signaler,
   maintenant: maintenant,
   tirer: tirer ?? serieDeTest,
+  versets: versets,
+  validateur: validateur,
   pauseCloture: pauseCloture,
 );
 

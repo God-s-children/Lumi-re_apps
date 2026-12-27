@@ -140,8 +140,9 @@ jobs:
           sudo apt-get install -y -q age rclone > /dev/null
           bash apps/server/exploitation/essai.sh
 
-      # LUM-145, LUM-146, LUM-149 : la synchronisation, les parcours du compte et
-      # la recette de J5, avec le code de l'application, contre l'API.
+      # LUM-145, LUM-146, LUM-149, LUM-152 : la synchronisation, les parcours du
+      # compte, la recette de J5 et une partie entière à quatre, avec le code de
+      # l'application, contre l'API.
       - name: Synchronisation de bout en bout
         env:
           DATABASE_URL: postgres://lumiere:lumiere@localhost:54329/lumiere
@@ -149,7 +150,7 @@ jobs:
         run: |
           (cd apps/server && dart run test/serveur_essai.dart) &
           curl -sf --retry 30 --retry-delay 2 --retry-connrefused "$API_ESSAI/v1/sante"
-          cd apps/mobile && flutter test --no-pub test/sync/sync_bout_en_bout_test.dart test/sync/compte_parcours_test.dart test/sync/recette_j5_test.dart
+          cd apps/mobile && flutter test --no-pub test/sync/sync_bout_en_bout_test.dart test/sync/compte_parcours_test.dart test/sync/recette_j5_test.dart test/sync/recette_partie_test.dart
 
       # LUM-148 : l'image de production, sinon construite au déploiement
       # seulement. Elle doit démarrer et trouver le corpus des parties.
