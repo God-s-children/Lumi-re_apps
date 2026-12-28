@@ -1,5 +1,11 @@
 # Passation entre développeurs
 
+## 28 décembre 2026 — Djo145 (Dev B) : le kit des testeurs corrigé (LUM-115)
+
+**Fait (branche `lum-115-kit-corrections`, depuis `main`)** : les remarques d'Elie224 sur `docs/beta/kit-testeurs.md`. La révision demande 24 heures et 5 versets manqués, Safari peut effacer la progression sur iPhone, les rapports de plantage sont annoncés, « nous » partout dans les messages aux groupes chrétiens, et deux contrôles de plus avant l'envoi. Rien n'est publié.
+
+---
+
 ## 27 décembre 2026 — Elie224 (Dev A) : 50 questions de Marc relues, deux défauts corrigés (LUM-094)
 
 **Fait (branche `lum-094-enonces-et-reponses`, à fusionner après #327)**
