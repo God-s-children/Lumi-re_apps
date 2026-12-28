@@ -2,13 +2,13 @@
 
 **Brouillon, à relire à deux.** Rien n'est saisi dans la Play Console. Les règles de Google ont été lues le 26 décembre 2026 ; les relire le jour de la saisie.
 
-## 0. À décider d'abord
+## 0. Décidé le 28 décembre 2026
 
 1. **La première version contient-elle le jeu à plusieurs et les comptes ?**
-   Proposition : **non**. Le serveur n'est pas en service, et la partie 6 montre ce que Google demande de plus. Les textes ci-dessous ont donc deux versions : **A, sans compte** (bêta et lancement) et **B, avec compte et jeu à plusieurs** (quand le serveur existe).
+   **Non.** Le serveur n'est pas en service, et la partie 6 montre ce que Google demande de plus. Les textes ci-dessous ont donc deux versions : **A, sans compte** (bêta et lancement) et **B, avec compte et jeu à plusieurs** (quand le serveur existe).
    Pour la version A, il faut encore cacher « Jouer ensemble » quand l'application est construite sans adresse de serveur (le bouton est toujours affiché aujourd'hui), et vérifier l'écran Compte. L'autorisation du micro serait aussi à retirer du manifeste.
-2. **Âge visé.** Proposition : **16-17 ans et 18 ans et plus**. Si une tranche d'enfants est cochée, les règles « Familles » de Google s'appliquent.
-3. **Application ou jeu.** Proposition : **application**, catégorie « Livres et références ».
+2. **Âge visé** : **16-17 ans et 18 ans et plus**. Si une tranche d'enfants est cochée, les règles « Familles » de Google s'appliquent.
+3. **Application ou jeu** : **application**, catégorie « Livres et références ».
 
 ## 1. Textes de la fiche
 
@@ -165,7 +165,8 @@ La discussion est déjà fermée dans les parties ouvertes à tous. Cela réduit
 
 ## 7. Avant d'envoyer
 
-- [ ] Les trois décisions de la partie 0 sont prises à deux.
+- [x] Les trois décisions de la partie 0 sont prises à deux.
+- [ ] « Jouer ensemble » est caché dans la version sans serveur, et l'autorisation du micro retirée.
 - [ ] Le compte développeur est vérifié (LUM-005).
 - [ ] Le domaine, l'adresse de contact et la page de confidentialité répondent (LUM-108).
 - [ ] Les textes disent seulement ce que fait la version envoyée.

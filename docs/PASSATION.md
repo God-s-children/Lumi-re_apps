@@ -1,5 +1,18 @@
 # Passation entre développeurs
 
+## 28 décembre 2026 — Djo145 (Dev B) : réponses aux questions d'Elie224 (LUM-228, LUM-114, LUM-148, LUM-111)
+
+**Décidé (branche `lum-228-decisions`, depuis `main`)**
+- Q2 : au lancement, Marc et la Genèse, plus chaque livre relu deux fois à ce moment-là. D6 ne change pas (#228).
+- Google Play : première version sans comptes ni jeu à plusieurs, 16 ans et plus, « Livres et références ».
+- Serveur : le port 22 reste fermé, `deployer.sh` se lance à la main.
+- Le message de retour reste une heure au plus (#318).
+- `docs/qualite/matrice.md` : Edge réussi, 7 types de questions vus dans les trois autres.
+
+**Reste** : cacher « Jouer ensemble » et retirer le micro dans la version sans serveur.
+
+---
+
 ## 27 décembre 2026 — Elie224 (Dev A) : 50 questions de Marc relues, deux défauts corrigés (LUM-094)
 
 **Fait (branche `lum-094-enonces-et-reponses`, à fusionner après #327)**

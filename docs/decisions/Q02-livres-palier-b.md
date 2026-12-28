@@ -9,3 +9,10 @@
 
 ## Options écartées
 Annoter plus de livres avant le lancement : retarderait le lancement de plusieurs mois.
+
+## Précision du 28 décembre 2026 (#228)
+Au lancement : Marc et la Genèse, **plus chaque livre dont les deux relectures sont finies à ce moment-là**. Les autres suivent au jalon J6. Le lancement n'attend aucun de ces livres en plus.
+
+La Genèse n'entre elle aussi dans le jeu qu'une fois sa seconde relecture faite.
+
+Les titres de section de l'édition ne servent pas à fabriquer des questions : personne ne les a relus comme réponses, et l'ordre des sections n'est pas toujours celui des événements. D6 ne change pas.

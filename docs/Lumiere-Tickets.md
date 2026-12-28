@@ -3416,7 +3416,7 @@ Après le lancement, chaque mise à jour ajoute l'annotation manuelle (palier B)
 | Question | Recommandation | Ticket |
 | --- | --- | --- |
 | Q1 : rapports de plantage | ✅ Décidé : oui, avec Sentry (gratuit), sur Android et sur le Web | LUM-107 |
-| Q2 : livres du palier B au lancement | ✅ Décidé : Marc et la Genèse. Les autres livres arrivent après le lancement, dans l'ordre fixé par LUM-037 | LUM-037, LUM-039 |
+| Q2 : livres du palier B au lancement | ✅ Décidé : Marc et la Genèse, plus les livres relus deux fois à ce moment-là. Les autres livres arrivent après le lancement, dans l'ordre fixé par LUM-037 | LUM-037, LUM-039 |
 | Q5 : type de compte Google Play | ✅ Décidé : compte personnel, d'où le test fermé de 12 testeurs pendant 14 jours | LUM-005, E10 |
 | Q6 : appareils de référence | Un Android d'entrée de gamme (2 à 3 Go de RAM) et Chrome sur un ordinateur portable ordinaire | LUM-003 |
 | Q7 : seuils de validation | 60, 70 et 75 % (section 4.5), à revoir après J1 | LUM-003 |

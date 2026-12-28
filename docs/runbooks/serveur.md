@@ -40,7 +40,7 @@ Secrets GitHub à créer une fois :
 | `SERVEUR_SSH_EMPREINTE` | résultat de `ssh-keyscan -t ed25519 <adresse>`, à comparer avec `/etc/ssh/ssh_host_ed25519_key.pub` sur le serveur |
 | `LUMIERE_DOMAINE` | le domaine, sans `api.` |
 
-**À trancher avant le premier déploiement** : le port 22 n'est ouvert qu'aux adresses des deux développeurs (LUM-141), or GitHub se connecte depuis des adresses qui changent. En l'état, la dernière étape sera refusée. En attendant, lancer `deployer.sh` à la main.
+**Décidé le 28 décembre 2026** : le port 22 reste fermé, sauf pour les adresses des deux développeurs (LUM-141). GitHub se connecte depuis des adresses qui changent : la dernière étape du workflow, « déployer », sera donc refusée et s'affichera en échec. L'image, elle, est bien publiée. Copier `docker-compose.prod.yml`, `Caddyfile` et `exploitation/deployer.sh` dans `/opt/lumiere/` (la première fois, puis quand ils changent), puis lancer à la main `/opt/lumiere/deployer.sh server-v<version>`. À revoir si les mises en service deviennent fréquentes.
 
 ## Retour arrière
 
