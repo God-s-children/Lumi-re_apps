@@ -13,14 +13,14 @@ Elle doit afficher « 0 erreur(s). ».
 
 ## 1. Événements
 
-Fichier : `data/annotations/Mark/evenements.yaml`. 77 événements en 5 séquences. Ils servent aux questions « remettre dans l'ordre » : le joueur ne voit que le libellé. Vérifier que chaque libellé est juste, neutre, et ne se confond pas avec un autre de la même séquence.
+Fichier : `data/annotations/Mark/evenements.yaml`. 76 événements en 5 séquences. Ils servent aux questions « remettre dans l'ordre » : le joueur ne voit que le libellé. Vérifier que chaque libellé est juste, neutre, et ne se confond pas avec un autre de la même séquence.
 
-Trois libellés à regarder de près :
+Changements du 28 décembre 2026, après les remarques d'Elie224 :
 
-- **6:1 – 6, « Jésus est rejeté à Nazareth »** : le texte dit « sa patrie » ; Nazareth vient de 1:9 et 1:24.
-- **3:20 – 30, « Les scribes accusent Jésus d’avoir Béelzébul »** : le texte dit « Il est possédé de Béelzébul ».
-- **8:11 – 21, « Jésus met en garde contre le levain des pharisiens »** : le passage commence par la demande d'un signe (8:11 – 13), que le libellé ne dit pas.
-
+- **6:1 – 6** : « Jésus est rejeté dans sa patrie » (avant : « à Nazareth »), comme le texte et comme le titre du passage.
+- **3:20 – 30** : « Les scribes accusent Jésus d’être possédé de Béelzébul » (avant : « d’avoir Béelzébul »), les mots de 3:22.
+- **8:11 – 21** : « Jésus refuse un signe aux pharisiens et met en garde contre leur levain », pour couvrir aussi 8:11 – 13.
+- **Le reniement de Pierre (14:66 – 72) est retiré** de la suite à remettre dans l'ordre, comme dans Matthieu : Luc le raconte avant le jugement devant le sanhédrin (22:54-71), et la question ne nomme pas le livre.
 
 ### Ministère en Galilée (`ministere-en-galilee`)
 
@@ -41,7 +41,7 @@ Trois libellés à regarder de près :
 | 13 | 2:23 – 28 | Les disciples arrachent des épis le sabbat | 2:23 : Il arriva, un jour de sabbat, que Jésus traversa des champs de blé. Ses disciples, chemin… | ☐ |
 | 14 | 3:1 – 6 | Jésus guérit un homme à la main sèche | 3:5 : Alors, promenant ses regards sur eux avec indignation, et en même temps affligé de… | ☐ |
 | 15 | 3:13 – 19 | Jésus choisit les douze apôtres | 3:14 : Il en établit douze, pour les avoir avec lui, | ☐ |
-| 16 | 3:20 – 30 | Les scribes accusent Jésus d’avoir Béelzébul | 3:22 : Et les scribes, qui étaient descendus de Jérusalem, dirent: Il est possédé de Béelzébul; c’est… | ☐ |
+| 16 | 3:20 – 30 | Les scribes accusent Jésus d’être possédé de Béelzébul | 3:22 : Et les scribes, qui étaient descendus de Jérusalem, dirent: Il est possédé de Béelzébul; c’est… | ☐ |
 | 17 | 3:31 – 35 | La mère et les frères de Jésus le cherchent | 3:31 : Survinrent sa mère et ses frères, qui, se tenant dehors, l’envoyèrent appeler. | ☐ |
 | 18 | 4:1 – 34 | Jésus enseigne en paraboles près de la mer | 4:1 : Jésus se mit de nouveau à enseigner au bord de la mer. Une grande foule s’étant assemblée… | ☐ |
 | 19 | 4:35 – 41 | Jésus apaise la tempête | 4:39 : S’étant réveillé, il menaça le vent, et dit à la mer: Silence! Tais-toi! Et le vent cessa, et… | ☐ |
@@ -54,7 +54,7 @@ Trois libellés à regarder de près :
 
 | Rang | Marc | Libellé | Verset clé | OK ? |
 | --- | --- | --- | --- | --- |
-| 1 | 6:1 – 6 | Jésus est rejeté à Nazareth | 6:3 : N’est-ce pas le charpentier, le fils de Marie, le frère de Jacques, de Joses, de Jude et de… | ☐ |
+| 1 | 6:1 – 6 | Jésus est rejeté dans sa patrie | 6:3 : N’est-ce pas le charpentier, le fils de Marie, le frère de Jacques, de Joses, de Jude et de… | ☐ |
 | 2 | 6:7 – 13 | Jésus envoie les douze en mission | 6:7 : Alors il appela les douze, et il commença à les envoyer deux à deux, en leur donnant pouvoir… | ☐ |
 | 3 | 6:14 – 29 | Hérode fait décapiter Jean-Baptiste | 6:27 : Il envoya sur-le-champ un garde, avec ordre d’apporter la tête de Jean-Baptiste. | ☐ |
 | 4 | 6:30 – 44 | Jésus multiplie les pains pour cinq mille hommes | 6:41 : Il prit les cinq pains et les deux poissons et, levant les yeux vers le ciel, il rendit… | ☐ |
@@ -64,7 +64,7 @@ Trois libellés à regarder de près :
 | 8 | 7:24 – 30 | Jésus délivre la fille d’une femme syro-phénicienne | 7:29 : Alors il lui dit: à cause de cette parole, va, le démon est sorti de ta fille. | ☐ |
 | 9 | 7:31 – 37 | Jésus guérit un sourd-muet | 7:35 : Aussitôt ses oreilles s’ouvrirent, sa langue se délia, et il parla très bien. | ☐ |
 | 10 | 8:1 – 10 | Jésus multiplie les pains pour quatre mille hommes | 8:6 : Alors il fit asseoir la foule par terre, prit les sept pains, et, après avoir rendu grâces, il… | ☐ |
-| 11 | 8:11 – 21 | Jésus met en garde contre le levain des pharisiens | 8:15 : Jésus leur fit cette recommandation: Gardez-vous avec soin du levain des pharisiens et du… | ☐ |
+| 11 | 8:11 – 21 | Jésus refuse un signe aux pharisiens et met en garde contre leur levain | 8:15 : Jésus leur fit cette recommandation: Gardez-vous avec soin du levain des pharisiens et du… | ☐ |
 | 12 | 8:22 – 26 | Jésus guérit un aveugle à Bethsaïda | 8:25 : Jésus lui mit de nouveau les mains sur les yeux; et, quand l’aveugle regarda fixement, il fut… | ☐ |
 | 13 | 8:27 – 30 | Pierre confesse que Jésus est le Christ | 8:29 : Et vous, leur demanda-t-il, qui dites-vous que je suis? Pierre lui répondit: Tu es le Christ. | ☐ |
 | 14 | 8:31 – 9:1 | Jésus annonce sa mort et sa résurrection | 8:31 : Alors il commença à leur apprendre qu’il fallait que le Fils de l’homme souffrît beaucoup,… | ☐ |
@@ -113,16 +113,15 @@ Trois libellés à regarder de près :
 | 5 | 14:32 – 42 | Jésus prie à Gethsémané | 14:36 : Il disait: Abba, Père, toutes choses te sont possibles, éloigne de moi cette coupe! Toutefois,… | ☐ |
 | 6 | 14:43 – 52 | Jésus est arrêté | 14:46 : Alors ces gens mirent la main sur Jésus, et le saisirent. | ☐ |
 | 7 | 14:53 – 65 | Jésus est jugé devant le sanhédrin | 14:64 : Vous avez entendu le blasphème. Que vous en semble? Tous le condamnèrent comme méritant la… | ☐ |
-| 8 | 14:66 – 72 | Pierre renie Jésus | 14:72 : Aussitôt, pour la seconde fois, le coq chanta. Et Pierre se souvint de la parole que Jésus lui… | ☐ |
-| 9 | 15:1 – 15 | Jésus comparaît devant Pilate | 15:2 : Pilate l’interrogea: Es-tu le roi des Juifs? Jésus lui répondit: Tu le dis. | ☐ |
-| 10 | 15:16 – 20 | Les soldats outragent Jésus | 15:17 : Ils le revêtirent de pourpre, et posèrent sur sa tête une couronne d’épines, qu’ils avaient… | ☐ |
-| 11 | 15:21 – 32 | Jésus est crucifié | 15:24 : Ils le crucifièrent, et se partagèrent ses vêtements, en tirant au sort pour savoir ce que… | ☐ |
-| 12 | 15:33 – 41 | Jésus meurt sur la croix | 15:37 : Mais Jésus, ayant poussé un grand cri, expira. | ☐ |
-| 13 | 15:42 – 47 | Joseph d’Arimathée ensevelit Jésus | 15:46 : Et Joseph, ayant acheté un linceul, descendit Jésus de la croix, l’enveloppa du linceul, et le… | ☐ |
-| 14 | 16:1 – 8 | Les femmes trouvent le tombeau vide | 16:6 : Il leur dit: Ne vous épouvantez pas; vous cherchez Jésus de Nazareth, qui a été crucifié; il… | ☐ |
-| 15 | 16:9 – 14 | Jésus apparaît après sa résurrection | 16:9 : Jésus, étant ressuscité le matin du premier jour de la semaine, apparut d’abord à Marie de… | ☐ |
-| 16 | 16:15 – 18 | Jésus envoie les disciples prêcher | 16:15 : Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création. | ☐ |
-| 17 | 16:19 – 20 | Jésus est enlevé au ciel | 16:19 : Le Seigneur, après leur avoir parlé, fut enlevé au ciel, et il s’assit à la droite de Dieu. | ☐ |
+| 8 | 15:1 – 15 | Jésus comparaît devant Pilate | 15:2 : Pilate l’interrogea: Es-tu le roi des Juifs? Jésus lui répondit: Tu le dis. | ☐ |
+| 9 | 15:16 – 20 | Les soldats outragent Jésus | 15:17 : Ils le revêtirent de pourpre, et posèrent sur sa tête une couronne d’épines, qu’ils avaient… | ☐ |
+| 10 | 15:21 – 32 | Jésus est crucifié | 15:24 : Ils le crucifièrent, et se partagèrent ses vêtements, en tirant au sort pour savoir ce que… | ☐ |
+| 11 | 15:33 – 41 | Jésus meurt sur la croix | 15:37 : Mais Jésus, ayant poussé un grand cri, expira. | ☐ |
+| 12 | 15:42 – 47 | Joseph d’Arimathée ensevelit Jésus | 15:46 : Et Joseph, ayant acheté un linceul, descendit Jésus de la croix, l’enveloppa du linceul, et le… | ☐ |
+| 13 | 16:1 – 8 | Les femmes trouvent le tombeau vide | 16:6 : Il leur dit: Ne vous épouvantez pas; vous cherchez Jésus de Nazareth, qui a été crucifié; il… | ☐ |
+| 14 | 16:9 – 14 | Jésus apparaît après sa résurrection | 16:9 : Jésus, étant ressuscité le matin du premier jour de la semaine, apparut d’abord à Marie de… | ☐ |
+| 15 | 16:15 – 18 | Jésus envoie les disciples prêcher | 16:15 : Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création. | ☐ |
+| 16 | 16:19 – 20 | Jésus est enlevé au ciel | 16:19 : Le Seigneur, après leur avoir parlé, fut enlevé au ciel, et il s’assit à la droite de Dieu. | ☐ |
 
 ## 2. Mentions tranchées à la main
 

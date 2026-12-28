@@ -1,6 +1,8 @@
 # Événements de Marc (LUM-035), première rédaction Elie224, 2026-12-08.
 # Libellés au présent, sans interprétation ; seconde relecture à consigner.
 # Séquences : grands récits dans lesquels on peut comparer l’ordre des faits.
+# Le reniement de Pierre n’y est pas, comme dans Matthieu : Luc le raconte avant
+# le jugement devant le sanhédrin (Luc 22:54-71).
 
 # --- Ministère en Galilée (début) ---
 - id: EVT:predication-de-jean
@@ -94,7 +96,7 @@
   verset_cle: Mark.3.14
   versets: [Mark.3.13, Mark.3.14, Mark.3.15, Mark.3.16, Mark.3.17, Mark.3.18, Mark.3.19]
 - id: EVT:accusation-des-scribes
-  libelle: Les scribes accusent Jésus d’avoir Béelzébul
+  libelle: Les scribes accusent Jésus d’être possédé de Béelzébul
   sequence: ministere-en-galilee
   rang: 16
   verset_cle: Mark.3.22
@@ -144,7 +146,7 @@
 
 # --- Galilée élargie et révélation ---
 - id: EVT:rejet-a-nazareth
-  libelle: Jésus est rejeté à Nazareth
+  libelle: Jésus est rejeté dans sa patrie
   sequence: revelation-et-chemin
   rang: 1
   verset_cle: Mark.6.3
@@ -204,7 +206,7 @@
   verset_cle: Mark.8.6
   versets: [Mark.8.1, Mark.8.2, Mark.8.3, Mark.8.4, Mark.8.5, Mark.8.6, Mark.8.7, Mark.8.8, Mark.8.9, Mark.8.10]
 - id: EVT:levain-des-pharisiens
-  libelle: Jésus met en garde contre le levain des pharisiens
+  libelle: Jésus refuse un signe aux pharisiens et met en garde contre leur levain
   sequence: revelation-et-chemin
   rang: 11
   verset_cle: Mark.8.15
@@ -413,63 +415,57 @@
   rang: 7
   verset_cle: Mark.14.64
   versets: [Mark.14.53, Mark.14.54, Mark.14.55, Mark.14.56, Mark.14.57, Mark.14.58, Mark.14.59, Mark.14.60, Mark.14.61, Mark.14.62, Mark.14.63, Mark.14.64, Mark.14.65]
-- id: EVT:reniement-de-pierre
-  libelle: Pierre renie Jésus
-  sequence: passion-et-resurrection
-  rang: 8
-  verset_cle: Mark.14.72
-  versets: [Mark.14.66, Mark.14.67, Mark.14.68, Mark.14.69, Mark.14.70, Mark.14.71, Mark.14.72]
 - id: EVT:jesus-devant-pilate
   libelle: Jésus comparaît devant Pilate
   sequence: passion-et-resurrection
-  rang: 9
+  rang: 8
   verset_cle: Mark.15.2
   versets: [Mark.15.1, Mark.15.2, Mark.15.3, Mark.15.4, Mark.15.5, Mark.15.6, Mark.15.7, Mark.15.8, Mark.15.9, Mark.15.10, Mark.15.11, Mark.15.12, Mark.15.13, Mark.15.14, Mark.15.15]
 - id: EVT:outrages-des-soldats
   libelle: Les soldats outragent Jésus
   sequence: passion-et-resurrection
-  rang: 10
+  rang: 9
   verset_cle: Mark.15.17
   versets: [Mark.15.16, Mark.15.17, Mark.15.18, Mark.15.19, Mark.15.20]
 - id: EVT:crucifixion
   libelle: Jésus est crucifié
   sequence: passion-et-resurrection
-  rang: 11
+  rang: 10
   verset_cle: Mark.15.24
   versets: [Mark.15.21, Mark.15.22, Mark.15.23, Mark.15.24, Mark.15.25, Mark.15.26, Mark.15.27, Mark.15.28, Mark.15.29, Mark.15.30, Mark.15.31, Mark.15.32]
 - id: EVT:mort-de-jesus
   libelle: Jésus meurt sur la croix
   sequence: passion-et-resurrection
-  rang: 12
+  rang: 11
   verset_cle: Mark.15.37
   versets: [Mark.15.33, Mark.15.34, Mark.15.35, Mark.15.36, Mark.15.37, Mark.15.38, Mark.15.39, Mark.15.40, Mark.15.41]
 - id: EVT:ensevelissement
   libelle: Joseph d’Arimathée ensevelit Jésus
   sequence: passion-et-resurrection
-  rang: 13
+  rang: 12
   verset_cle: Mark.15.46
   versets: [Mark.15.42, Mark.15.43, Mark.15.44, Mark.15.45, Mark.15.46, Mark.15.47]
 - id: EVT:tombeau-vide
   libelle: Les femmes trouvent le tombeau vide
   sequence: passion-et-resurrection
-  rang: 14
+  rang: 13
   verset_cle: Mark.16.6
   versets: [Mark.16.1, Mark.16.2, Mark.16.3, Mark.16.4, Mark.16.5, Mark.16.6, Mark.16.7, Mark.16.8]
 - id: EVT:apparitions
   libelle: Jésus apparaît après sa résurrection
   sequence: passion-et-resurrection
-  rang: 15
+  rang: 14
   verset_cle: Mark.16.9
   versets: [Mark.16.9, Mark.16.10, Mark.16.11, Mark.16.12, Mark.16.13, Mark.16.14]
 - id: EVT:envoi-des-disciples
   libelle: Jésus envoie les disciples prêcher
   sequence: passion-et-resurrection
-  rang: 16
+  rang: 15
   verset_cle: Mark.16.15
   versets: [Mark.16.15, Mark.16.16, Mark.16.17, Mark.16.18]
 - id: EVT:ascension
   libelle: Jésus est enlevé au ciel
   sequence: passion-et-resurrection
-  rang: 17
+  rang: 16
   verset_cle: Mark.16.19
   versets: [Mark.16.19, Mark.16.20]
