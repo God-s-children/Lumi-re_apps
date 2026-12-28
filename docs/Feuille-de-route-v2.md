@@ -734,7 +734,7 @@ Cette section ne compte que les frais de plateformes, pas le temps de développe
 | ID | Question | Statut | Bloque |
 | --- | --- | --- | --- |
 | Q1 | Rapports de plantage (outil, consentement) ou rien du tout ? | ✅ Décidé : oui, avec Sentry, sans donnée personnelle (LUM-107) | CLI-08, P9-L5 |
-| Q2 | Liste des livres annotés en palier B au lancement | ✅ Décidé : Marc et Genèse au lancement ; les autres en J6, dans l'ordre fixé après la mesure de l'effort sur Marc (LUM-037) | P3-L4 et suivants |
+| Q2 | Liste des livres annotés en palier B au lancement | ✅ Décidé : Marc et Genèse au lancement, plus les livres relus deux fois à ce moment-là ; les autres en J6, dans l'ordre fixé après la mesure de l'effort sur Marc (LUM-037) | P3-L4 et suivants |
 | Q3 | Source de notoriété (références croisées ouvertes) et sa licence | ✅ Décidé : OpenBible.info (CC-BY), licence à relire dans LUM-025 | P2-L4 |
 | Q4 | Nom de l'application et identité visuelle | ✅ Nom décidé : **Lumière** ; identité visuelle dans LUM-106 | P8-L8, P9-L5 |
 | Q5 | Compte développeur Google personnel ou organisation ? | ✅ Décidé : personnel, d'où le test fermé obligatoire (D17) | P10 |

@@ -11,7 +11,7 @@ Le même parcours sur chaque cible. Une anomalie = un ticket. Dernier passage : 
 | Chrome 159, taille tablette (820 × 1180) | Réussi | Fenêtre réduite, pas une vraie tablette |
 | Firefox 162, taille téléphone (390 × 844) | Réussi après correction | L'application ne démarrait pas : #267 |
 | WebKit 27.2 sous Windows (390 × 844) | Réussi | Moteur de Safari, mais **pas Safari** |
-| Edge, ordinateur | À faire | Par Elie224, qui l'a sur sa machine |
+| Edge 159, ordinateur (1280 × 844) | Réussi | Par Elie224 le 27 décembre, sur `main` (b2f3c22) : les 9 étapes du parcours |
 | Safari, macOS | À faire | |
 | Safari, iPhone | À faire | |
 | Chrome, Android | À faire | |
@@ -19,7 +19,7 @@ Le même parcours sur chaque cible. Une anomalie = un ticket. Dernier passage : 
 | Android récent | À faire | |
 | Tablette Android | À faire | |
 
-Firefox et WebKit sont les versions fournies avec Playwright 1.66.1. Les résultats du tableau datent du 24 décembre ; le passage du 25, une fois tout fusionné, est décrit plus bas.
+Firefox et WebKit sont les versions fournies avec Playwright 1.66.1. Les résultats du tableau datent du 24 décembre, sauf Edge ; le passage du 25, une fois tout fusionné, est décrit plus bas.
 
 ## Parcours
 
@@ -43,15 +43,15 @@ Version Web optimisée de `main`, taille téléphone (390 × 844), jouée par un
 | Page rechargée à la question 4 : même question | Réussi | Réussi | Réussi |
 | Bilan, et pourcentage de Marc de 0 à 1 % | Réussi | Réussi | Réussi |
 | Le lendemain : 9 versets à revoir, révision jouée jusqu'au bout | Réussi | Réussi | Réussi |
-| Types de questions vus | 6 sur 7 | 6 sur 7 | 6 sur 7 |
+| Types de questions vus | 7 sur 7 | 7 sur 7 | 7 sur 7 |
 
 - **Les 66 livres** : dans Chromium, une série jouée jusqu'au bout et son bilan dans chacun. Aucune erreur.
 - **« Le lendemain »** : l'horloge du navigateur est avancée de 26 heures.
 - **Types de questions** : obtenus en imposant la ligne de la grille dans les outils de test, au niveau 1 de Marc.
-- **Le type manquant est « remettre dans l'ordre »** : le niveau 1 de Marc n'a pas assez d'événements d'une même séquence (voir #229). Il est couvert par `question_ordre_test.dart`, pas encore vu dans ces navigateurs.
-- **Pas rejoués ce jour-là** : la Bible, le mode nuit, la vidéo et le second onglet.
+- **« Remettre dans l'ordre »** : vu au niveau 4 de Marc, dans un second passage du 25 décembre ([détail](https://github.com/God-s-children/Lumi-re_apps/issues/99#issuecomment-8069839445)). Ce passage a aussi rejoué les niveaux 2 à 4, la Bible, le mode nuit et le second onglet. La lecture de la vidéo n'a pas été relancée.
+- **Pas encore vus ici** : « Comment ce verset se termine-t-il ? » et « Quel verset vient juste après ? », ajoutés le 27 décembre.
 
-**Reste à jouer pour #99** : les cibles « À faire » du tableau, et une question « remettre dans l'ordre » dans chaque navigateur.
+**Reste à jouer pour #99** : les cibles « À faire » du tableau, et les deux nouveaux types de questions dans chaque navigateur.
 
 ## Différences entre navigateurs
 
