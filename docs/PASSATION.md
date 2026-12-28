@@ -1,5 +1,16 @@
 # Passation entre développeurs
 
+## 28 décembre 2026 — Djo145 (Dev B) : Marc, trois libellés et le reniement de Pierre (LUM-035, LUM-036)
+
+**Fait (branche `lum-035-marc-libelles`, depuis `main`)**
+- Trois libellés d'événements suivent les mots du texte : 3:20-30, 6:1-6 et 8:11-21.
+- Le reniement de Pierre sort de la suite à remettre dans l'ordre, comme dans Matthieu. Marc a maintenant 76 événements.
+- Les deux titres et les huit versets sensibles du troisième passage (#325) sont acceptés.
+
+**Reste** : la seconde relecture des mentions et des événements de Marc, par une personne. Rien n'est signé ici. Ces changements arriveront dans le jeu avec la prochaine version du corpus.
+
+---
+
 ## 27 décembre 2026 — Elie224 (Dev A) : 50 questions de Marc relues, deux défauts corrigés (LUM-094)
 
 **Fait (branche `lum-094-enonces-et-reponses`, à fusionner après #327)**
