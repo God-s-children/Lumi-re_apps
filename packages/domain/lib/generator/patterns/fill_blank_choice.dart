@@ -167,9 +167,7 @@ _ChoiceSet? _buildChoices({
   final need = settings.choiceCount - 1;
   if (need < 1) return null;
 
-  final lefts = [
-    for (final b in blanks) leftWordBefore(verse.text, b.start),
-  ];
+  final lefts = [for (final b in blanks) leftWordBefore(verse.text, b.start)];
   final nombres = [
     for (final b in blanks) b.category == MaskableCategory.number,
   ];
@@ -449,10 +447,7 @@ List<String> _distractorsFor({
     correct: correct,
     need: need,
   );
-  final merged = <String>{
-    ...?bestCompatible,
-    ...?accordes,
-  }.toList();
+  final merged = <String>{...?bestCompatible, ...?accordes}.toList();
   if (merged.length >= need) return merged;
   if ((bestCompatible?.length ?? 0) >= need) return bestCompatible!;
   if ((accordes?.length ?? 0) >= need) return accordes!;

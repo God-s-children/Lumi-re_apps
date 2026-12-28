@@ -1,5 +1,5 @@
 {
-  "generatorVersion": "9",
+  "generatorVersion": "10",
   "patternId": "verseEnding",
   "bookId": "Demo",
   "entries": [
@@ -8,7 +8,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "68fd3d7cb0a19eba9c8fdda50495c6f3",
+        "fingerprint": "4fd2c0842720d67566abcb435f3f5ce0",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -27,31 +27,32 @@
           "choices": [
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 1,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -59,7 +60,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "8d7eed1ea055f18d064c974ab3ad61b8",
+        "fingerprint": "7a4a8102e633f76fc4efdb5383ec0378",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -78,31 +79,32 @@
           "choices": [
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil1 près du pierre1 dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 2,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -110,7 +112,7 @@
       "gridRow": 1,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "a3302c6bb49627117ca0797dc4aed4d4",
+        "fingerprint": "1efe8268d3d4664cbc9b5d43b756d374",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -129,26 +131,27 @@
           "choices": [
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 3,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -156,7 +159,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "9ed9a040adfb84542a8067db573cc200",
+        "fingerprint": "4dbc08055c2a2562b8671dbe36847613",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -175,31 +178,32 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile1 près du filet1 dans le récit."
+                "avec le soleil2 près du pierre2 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 4,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -207,7 +211,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "13902dc762a6f751fa89a15a52f7bdc0",
+        "fingerprint": "df5928c9c5b4da453585de988e4ca003",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -226,31 +230,32 @@
           "choices": [
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau2 près du olive2 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 5,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -258,7 +263,7 @@
       "gridRow": 1,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "cffaf17b5c6ef2de7da7e83a17e0dbc0",
+        "fingerprint": "a2ac3b429e612407f6b1807d58b1e321",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -277,17 +282,17 @@
           "choices": [
             {
               "parts": [
-                "avec le voile1 près du filet1 dans le récit."
+                "avec le temple1 près du huile1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             }
           ],
@@ -295,8 +300,9 @@
           "mode": "choice"
         },
         "seed": 6,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -304,7 +310,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "ea72831cb30eaca8eff9834a49853afc",
+        "fingerprint": "380cb572cc500ca47f4a894187c3b340",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -323,31 +329,32 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 7,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -355,7 +362,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "ff9feaddbe2a08066b9caff3156c6566",
+        "fingerprint": "0c1405afd898aae11cfd3a7bb6b57bc3",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -374,22 +381,22 @@
           "choices": [
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             }
           ],
@@ -397,8 +404,9 @@
           "mode": "choice"
         },
         "seed": 8,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -406,7 +414,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "d8859622bb50862a81016b116b51c79e",
+        "fingerprint": "7865ca57047e3f86df3ae240891bb975",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -425,26 +433,27 @@
           "choices": [
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le orge2 près du miel2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le temple1 près du huile1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 9,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -452,7 +461,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "91dfb7af1f3d5bfc36d16650e34de275",
+        "fingerprint": "c49bf5bbf86f370b1fe583b9776c015c",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -471,31 +480,32 @@
           "choices": [
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 10,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -503,7 +513,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "0ffc5c4e25f09186ce535a58f9cfdfda",
+        "fingerprint": "83b6a449f19440c5af755e7bdbaf7b92",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -522,31 +532,32 @@
           "choices": [
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 11,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -554,7 +565,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "6200f477dddefeaf346ff6fcc70a4ad4",
+        "fingerprint": "297466a252ccc8531a164700e52a5baa",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -573,26 +584,27 @@
           "choices": [
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le orge2 près du miel2 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 12,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -600,7 +612,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "eea3bdd8b842a442e997cd50767b8a42",
+        "fingerprint": "bfdff90f7a475c273200caa39ec73c12",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -619,31 +631,32 @@
           "choices": [
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil1 près du pierre1 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 13,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -651,7 +664,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "93bfea2db009b0eb7fdd5d8c021c8c6c",
+        "fingerprint": "a515f63cd9f3ec74f874746240b71875",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -670,31 +683,32 @@
           "choices": [
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le soleil2 près du pierre2 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 14,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -702,7 +716,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "7b890776e4297e5e3159b20a88877061",
+        "fingerprint": "517db03169f837ef74f62996d83d15b6",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -721,17 +735,17 @@
           "choices": [
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le sel près du encens ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -739,8 +753,9 @@
           "mode": "choice"
         },
         "seed": 15,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -748,7 +763,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "116c62aee951455cabcdbc906fc2f928",
+        "fingerprint": "9cab4d7348620b4744f2950e8b3c990d",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -767,31 +782,32 @@
           "choices": [
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee1 près du jardin1 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 16,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -799,7 +815,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "da6eff31c0be8a24710e35da335a0afb",
+        "fingerprint": "5cad3f84d7392f2b12179e60c97ecba9",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -818,31 +834,32 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel1 près du encens1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 17,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -850,7 +867,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "44bcfbd1e902e72194f4131cd7d057d5",
+        "fingerprint": "6194f416fd366a1ce6f36c9ebb9ecd61",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -869,17 +886,17 @@
           "choices": [
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             }
           ],
@@ -887,8 +904,9 @@
           "mode": "choice"
         },
         "seed": 18,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -896,7 +914,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "8dd45b89176b9778a3cb8546130ddcb1",
+        "fingerprint": "445c19a47601217b2067558c09d532a7",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -915,31 +933,32 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 19,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -947,7 +966,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "10793456b953ebde32e4f6f2b8410517",
+        "fingerprint": "f84546972ddff56052f74023cccb6e83",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -966,22 +985,22 @@
           "choices": [
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             }
           ],
@@ -989,8 +1008,9 @@
           "mode": "choice"
         },
         "seed": 20,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -998,7 +1018,7 @@
       "gridRow": 1,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "00aa69645cae72150844584d942bf46f",
+        "fingerprint": "bf3f41caafaf96852ff3984c791eb084",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1017,17 +1037,17 @@
           "choices": [
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             }
           ],
@@ -1035,8 +1055,9 @@
           "mode": "choice"
         },
         "seed": 21,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1044,7 +1065,7 @@
       "gridRow": 2,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "4f8cd634bd77a260b497fcdb2abda05c",
+        "fingerprint": "6d48063a531f23738442bcd8d1b715ac",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1063,22 +1084,22 @@
           "choices": [
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -1086,8 +1107,9 @@
           "mode": "choice"
         },
         "seed": 22,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1095,7 +1117,7 @@
       "gridRow": 3,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "a45c1b304e82b8bdd0fe0366339a2a80",
+        "fingerprint": "c73eaa2445b11991356de1ec591eb9b6",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1114,22 +1136,22 @@
           "choices": [
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             }
           ],
@@ -1137,8 +1159,9 @@
           "mode": "choice"
         },
         "seed": 23,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1146,7 +1169,7 @@
       "gridRow": 1,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "fe4d12356de731b0c937bebe29fb8b05",
+        "fingerprint": "963a51cce4d80a2c806501b9cdb839cf",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1165,26 +1188,27 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 24,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1192,7 +1216,7 @@
       "gridRow": 2,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "e968e21c27f483f43a941531bd9648f7",
+        "fingerprint": "92d607f1c7b5c44dcb91af4db213bf5a",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1211,31 +1235,32 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le voile2 près du filet2 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table2 près du pain2 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque près du sandale dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 25,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1243,7 +1268,7 @@
       "gridRow": 3,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "9e05bb232a211520cd982b441aa2aab6",
+        "fingerprint": "0d4da85670f081ec542f6b9d5e906561",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1262,31 +1287,32 @@
           "choices": [
             {
               "parts": [
-                "avec le table3 près du pain3 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le couronne2 près du armure2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 26,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1294,7 +1320,7 @@
       "gridRow": 1,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "1659d758764be41b62cc1f2cf300fb77",
+        "fingerprint": "e9e3a6793c7b9b8872c6e8b00c1da016",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1313,26 +1339,27 @@
           "choices": [
             {
               "parts": [
-                "avec le table3 près du pain3 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque près du sandale dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 27,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1340,7 +1367,7 @@
       "gridRow": 2,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "400460b1f2fe7fc257ffe7218797f022",
+        "fingerprint": "811390c4283012fa724c037edfbf811e",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1359,31 +1386,32 @@
           "choices": [
             {
               "parts": [
-                "avec le table2 près du pain2 dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le orge2 près du miel2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 28,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1391,7 +1419,7 @@
       "gridRow": 3,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "6c69003780bff70df77302edc22b23dd",
+        "fingerprint": "302377bc548707153dde8d19026f9a44",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1410,31 +1438,32 @@
           "choices": [
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque près du sandale dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 29,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1442,7 +1471,7 @@
       "gridRow": 1,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "7b4b6c5e484873f8dba47a722a2b5541",
+        "fingerprint": "a9371a0bd44ea1be6ac79ffb2890871d",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1461,17 +1490,17 @@
           "choices": [
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le rocher1 près du source1 ; David est nommé dans le récit."
               ]
             }
           ],
@@ -1479,8 +1508,9 @@
           "mode": "choice"
         },
         "seed": 30,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1488,7 +1518,7 @@
       "gridRow": 2,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "2be7caa024dfdd25591b63eeca645aeb",
+        "fingerprint": "ae932814703a13ec2605ae31b658b188",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1507,31 +1537,32 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 31,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1539,7 +1570,7 @@
       "gridRow": 3,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "450dc3a9425ccbe51e33adbc27bfc55b",
+        "fingerprint": "f1cd8d01118d308b5e1d1672d371cede",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1558,31 +1589,32 @@
           "choices": [
             {
               "parts": [
-                "avec le voile près du filet dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le rocher1 près du source1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 32,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1590,7 +1622,7 @@
       "gridRow": 1,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "0359efc2fb48cd6cdd9dd694990a5952",
+        "fingerprint": "dbaee4ddd490ae1e865f07a6cf3a26d4",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1609,26 +1641,27 @@
           "choices": [
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le casque2 près du sandale2 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 33,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1636,7 +1669,7 @@
       "gridRow": 2,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "6512f836653d18652b7a7e5eb50b637c",
+        "fingerprint": "ce75a8643343d4ecd49e16b25eb40e97",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1655,22 +1688,22 @@
           "choices": [
             {
               "parts": [
-                "avec le table3 près du pain3 dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile près du filet dans le récit."
+                "avec le voile près du filet ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -1678,8 +1711,9 @@
           "mode": "choice"
         },
         "seed": 34,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1687,7 +1721,7 @@
       "gridRow": 3,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "03a813fa3dbacaaf2a391661e9b30f29",
+        "fingerprint": "04be20eabd7097956957f11919f45312",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1706,31 +1740,32 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le voile près du filet ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 35,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1738,7 +1773,7 @@
       "gridRow": 1,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "f7146775aea2dc6caf41a79ce2e94604",
+        "fingerprint": "c23e0e3e7607e9ec3032c4676a57e1bd",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1757,26 +1792,27 @@
           "choices": [
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile1 près du filet1 dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table3 près du pain3 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 36,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1784,7 +1820,7 @@
       "gridRow": 2,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "1c19775c2d246c1f93e153348e244b24",
+        "fingerprint": "ba0f383ce410ab74d91a6d68b60fb28d",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1803,22 +1839,22 @@
           "choices": [
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique1 près du anneau1 dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             }
           ],
@@ -1826,8 +1862,9 @@
           "mode": "choice"
         },
         "seed": 37,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1835,7 +1872,7 @@
       "gridRow": 3,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "16e72c98a8b13103dcdb2c5a64e2f86f",
+        "fingerprint": "65db81f8043c2465894a314321b48875",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1854,31 +1891,32 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le couronne2 près du armure2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le voile2 près du filet2 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 38,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1886,7 +1924,7 @@
       "gridRow": 1,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "7a05e53f554a4d66aab4fece341fbabf",
+        "fingerprint": "7a30a8eb8b5b496a410a3d3dbfc7c391",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1905,26 +1943,27 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 39,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1932,7 +1971,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "275aa6324ca0b8ab9da39bcc71df966c",
+        "fingerprint": "fefb7abf2a08674604a477bcb2561808",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -1951,31 +1990,32 @@
           "choices": [
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 40,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1983,7 +2023,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "68fd3d7cb0a19eba9c8fdda50495c6f3",
+        "fingerprint": "4fd2c0842720d67566abcb435f3f5ce0",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2002,22 +2042,22 @@
           "choices": [
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le couronne2 près du armure2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -2025,8 +2065,9 @@
           "mode": "choice"
         },
         "seed": 41,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2034,7 +2075,7 @@
       "gridRow": 1,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "8d7eed1ea055f18d064c974ab3ad61b8",
+        "fingerprint": "7a4a8102e633f76fc4efdb5383ec0378",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2053,26 +2094,27 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil1 près du pierre1 dans le récit."
+                "avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 42,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2080,7 +2122,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "a3302c6bb49627117ca0797dc4aed4d4",
+        "fingerprint": "1efe8268d3d4664cbc9b5d43b756d374",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2099,31 +2141,32 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 43,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2131,7 +2174,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "9ed9a040adfb84542a8067db573cc200",
+        "fingerprint": "4dbc08055c2a2562b8671dbe36847613",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2150,31 +2193,32 @@
           "choices": [
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le couronne2 près du armure2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil1 près du pierre1 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le soleil2 près du pierre2 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 44,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2182,7 +2226,7 @@
       "gridRow": 1,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "13902dc762a6f751fa89a15a52f7bdc0",
+        "fingerprint": "df5928c9c5b4da453585de988e4ca003",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2201,17 +2245,17 @@
           "choices": [
             {
               "parts": [
-                "avec le troupeau2 près du olive2 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique1 près du anneau1 dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le casque2 près du sandale2 ; Israël est nommé dans le récit."
               ]
             }
           ],
@@ -2219,8 +2263,9 @@
           "mode": "choice"
         },
         "seed": 45,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2228,7 +2273,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "cffaf17b5c6ef2de7da7e83a17e0dbc0",
+        "fingerprint": "a2ac3b429e612407f6b1807d58b1e321",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2247,31 +2292,32 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque près du sandale dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 46,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2279,7 +2325,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "ea72831cb30eaca8eff9834a49853afc",
+        "fingerprint": "380cb572cc500ca47f4a894187c3b340",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2298,31 +2344,32 @@
           "choices": [
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le couronne2 près du armure2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 47,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2330,7 +2377,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "ff9feaddbe2a08066b9caff3156c6566",
+        "fingerprint": "0c1405afd898aae11cfd3a7bb6b57bc3",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2349,26 +2396,27 @@
           "choices": [
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque près du sandale dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 48,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2376,7 +2424,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "d8859622bb50862a81016b116b51c79e",
+        "fingerprint": "7865ca57047e3f86df3ae240891bb975",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2395,31 +2443,32 @@
           "choices": [
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le temple1 près du huile1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee1 près du jardin1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le rocher1 près du source1 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 49,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2427,7 +2476,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "91dfb7af1f3d5bfc36d16650e34de275",
+        "fingerprint": "c49bf5bbf86f370b1fe583b9776c015c",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2446,31 +2495,32 @@
           "choices": [
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le rocher1 près du source1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le sel près du encens ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 50,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2478,7 +2528,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "0ffc5c4e25f09186ce535a58f9cfdfda",
+        "fingerprint": "83b6a449f19440c5af755e7bdbaf7b92",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2497,17 +2547,17 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee1 près du jardin1 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             }
           ],
@@ -2515,8 +2565,9 @@
           "mode": "choice"
         },
         "seed": 51,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2524,7 +2575,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "6200f477dddefeaf346ff6fcc70a4ad4",
+        "fingerprint": "297466a252ccc8531a164700e52a5baa",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2543,31 +2594,32 @@
           "choices": [
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le orge2 près du miel2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le voile près du filet ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 52,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2575,7 +2627,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "eea3bdd8b842a442e997cd50767b8a42",
+        "fingerprint": "bfdff90f7a475c273200caa39ec73c12",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2594,31 +2646,32 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 53,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2626,7 +2679,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "93bfea2db009b0eb7fdd5d8c021c8c6c",
+        "fingerprint": "a515f63cd9f3ec74f874746240b71875",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2645,26 +2698,27 @@
           "choices": [
             {
               "parts": [
-                "avec le voile près du filet dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 54,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2672,7 +2726,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "7b890776e4297e5e3159b20a88877061",
+        "fingerprint": "517db03169f837ef74f62996d83d15b6",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2691,31 +2745,32 @@
           "choices": [
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le sel près du encens ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique1 près du anneau1 dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le voile près du filet ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 55,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2723,7 +2778,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "116c62aee951455cabcdbc906fc2f928",
+        "fingerprint": "9cab4d7348620b4744f2950e8b3c990d",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2742,22 +2797,22 @@
           "choices": [
             {
               "parts": [
-                "avec le sel1 près du encens1 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee1 près du jardin1 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             }
           ],
@@ -2765,8 +2820,9 @@
           "mode": "choice"
         },
         "seed": 56,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2774,7 +2830,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "da6eff31c0be8a24710e35da335a0afb",
+        "fingerprint": "5cad3f84d7392f2b12179e60c97ecba9",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2793,26 +2849,27 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel1 près du encens1 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 57,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2820,7 +2877,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "44bcfbd1e902e72194f4131cd7d057d5",
+        "fingerprint": "6194f416fd366a1ce6f36c9ebb9ecd61",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2839,31 +2896,32 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee1 près du jardin1 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 58,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2871,7 +2929,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "8dd45b89176b9778a3cb8546130ddcb1",
+        "fingerprint": "445c19a47601217b2067558c09d532a7",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2890,31 +2948,32 @@
           "choices": [
             {
               "parts": [
-                "avec le voile1 près du filet1 dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 59,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2922,7 +2981,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "10793456b953ebde32e4f6f2b8410517",
+        "fingerprint": "f84546972ddff56052f74023cccb6e83",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2941,26 +3000,27 @@
           "choices": [
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 60,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2968,7 +3028,7 @@
       "gridRow": 2,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "00aa69645cae72150844584d942bf46f",
+        "fingerprint": "bf3f41caafaf96852ff3984c791eb084",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -2987,22 +3047,22 @@
           "choices": [
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -3010,8 +3070,9 @@
           "mode": "choice"
         },
         "seed": 61,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3019,7 +3080,7 @@
       "gridRow": 3,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "4f8cd634bd77a260b497fcdb2abda05c",
+        "fingerprint": "6d48063a531f23738442bcd8d1b715ac",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3038,22 +3099,22 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -3061,8 +3122,9 @@
           "mode": "choice"
         },
         "seed": 62,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3070,7 +3132,7 @@
       "gridRow": 1,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "a45c1b304e82b8bdd0fe0366339a2a80",
+        "fingerprint": "c73eaa2445b11991356de1ec591eb9b6",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3089,26 +3151,27 @@
           "choices": [
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau2 près du olive2 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 63,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3116,7 +3179,7 @@
       "gridRow": 2,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "fe4d12356de731b0c937bebe29fb8b05",
+        "fingerprint": "963a51cce4d80a2c806501b9cdb839cf",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3135,31 +3198,32 @@
           "choices": [
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table1 près du pain1 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 64,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3167,7 +3231,7 @@
       "gridRow": 3,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "e968e21c27f483f43a941531bd9648f7",
+        "fingerprint": "92d607f1c7b5c44dcb91af4db213bf5a",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3186,31 +3250,32 @@
           "choices": [
             {
               "parts": [
-                "avec le table2 près du pain2 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 65,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3218,7 +3283,7 @@
       "gridRow": 1,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "9e05bb232a211520cd982b441aa2aab6",
+        "fingerprint": "0d4da85670f081ec542f6b9d5e906561",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3237,26 +3302,27 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le rocher1 près du source1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le couronne2 près du armure2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le casque2 près du sandale2 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 66,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3264,7 +3330,7 @@
       "gridRow": 2,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "1659d758764be41b62cc1f2cf300fb77",
+        "fingerprint": "e9e3a6793c7b9b8872c6e8b00c1da016",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3283,22 +3349,22 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile près du filet dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table3 près du pain3 dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             }
           ],
@@ -3306,8 +3372,9 @@
           "mode": "choice"
         },
         "seed": 67,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3315,7 +3382,7 @@
       "gridRow": 3,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "400460b1f2fe7fc257ffe7218797f022",
+        "fingerprint": "811390c4283012fa724c037edfbf811e",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3334,22 +3401,22 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             }
           ],
@@ -3357,8 +3424,9 @@
           "mode": "choice"
         },
         "seed": 68,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3366,7 +3434,7 @@
       "gridRow": 1,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "6c69003780bff70df77302edc22b23dd",
+        "fingerprint": "302377bc548707153dde8d19026f9a44",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3385,26 +3453,27 @@
           "choices": [
             {
               "parts": [
-                "avec le casque près du sandale dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique1 près du anneau1 dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 69,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3412,7 +3481,7 @@
       "gridRow": 2,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "7b4b6c5e484873f8dba47a722a2b5541",
+        "fingerprint": "a9371a0bd44ea1be6ac79ffb2890871d",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3431,22 +3500,22 @@
           "choices": [
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le rocher1 près du source1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile1 près du filet1 dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -3454,8 +3523,9 @@
           "mode": "choice"
         },
         "seed": 70,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3463,7 +3533,7 @@
       "gridRow": 3,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "2be7caa024dfdd25591b63eeca645aeb",
+        "fingerprint": "ae932814703a13ec2605ae31b658b188",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3482,31 +3552,32 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 71,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3514,7 +3585,7 @@
       "gridRow": 1,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "450dc3a9425ccbe51e33adbc27bfc55b",
+        "fingerprint": "f1cd8d01118d308b5e1d1672d371cede",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3533,26 +3604,27 @@
           "choices": [
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le orge2 près du miel2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 72,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3560,7 +3632,7 @@
       "gridRow": 2,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "0359efc2fb48cd6cdd9dd694990a5952",
+        "fingerprint": "dbaee4ddd490ae1e865f07a6cf3a26d4",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3579,31 +3651,32 @@
           "choices": [
             {
               "parts": [
-                "avec le casque2 près du sandale2 dans le récit."
+                "avec le orge2 près du miel2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table2 près du pain2 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le casque près du sandale dans le récit."
+                "avec le casque2 près du sandale2 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 73,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3611,7 +3684,7 @@
       "gridRow": 3,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "6512f836653d18652b7a7e5eb50b637c",
+        "fingerprint": "ce75a8643343d4ecd49e16b25eb40e97",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3630,22 +3703,22 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique1 près du anneau1 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile près du filet dans le récit."
+                "avec le voile près du filet ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile1 près du filet1 dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             }
           ],
@@ -3653,8 +3726,9 @@
           "mode": "choice"
         },
         "seed": 74,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3662,7 +3736,7 @@
       "gridRow": 1,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "03a813fa3dbacaaf2a391661e9b30f29",
+        "fingerprint": "04be20eabd7097956957f11919f45312",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3681,26 +3755,27 @@
           "choices": [
             {
               "parts": [
-                "avec le tunique près du anneau dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 75,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3708,7 +3783,7 @@
       "gridRow": 2,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "f7146775aea2dc6caf41a79ce2e94604",
+        "fingerprint": "c23e0e3e7607e9ec3032c4676a57e1bd",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3727,31 +3802,32 @@
           "choices": [
             {
               "parts": [
-                "avec le table2 près du pain2 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile1 près du filet1 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 76,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3759,7 +3835,7 @@
       "gridRow": 3,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "1c19775c2d246c1f93e153348e244b24",
+        "fingerprint": "ba0f383ce410ab74d91a6d68b60fb28d",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3778,31 +3854,32 @@
           "choices": [
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique1 près du anneau1 dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 77,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3810,7 +3887,7 @@
       "gridRow": 1,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "16e72c98a8b13103dcdb2c5a64e2f86f",
+        "fingerprint": "65db81f8043c2465894a314321b48875",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3829,26 +3906,27 @@
           "choices": [
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le voile2 près du filet2 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 78,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3856,7 +3934,7 @@
       "gridRow": 2,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "7a05e53f554a4d66aab4fece341fbabf",
+        "fingerprint": "7a30a8eb8b5b496a410a3d3dbfc7c391",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3875,31 +3953,32 @@
           "choices": [
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique2 près du anneau2 dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 79,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3907,7 +3986,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "275aa6324ca0b8ab9da39bcc71df966c",
+        "fingerprint": "fefb7abf2a08674604a477bcb2561808",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3926,22 +4005,22 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             }
           ],
@@ -3949,8 +4028,9 @@
           "mode": "choice"
         },
         "seed": 80,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3958,7 +4038,7 @@
       "gridRow": 1,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "68fd3d7cb0a19eba9c8fdda50495c6f3",
+        "fingerprint": "4fd2c0842720d67566abcb435f3f5ce0",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -3977,26 +4057,27 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le troupeau près du olive ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le casque près du sandale ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 81,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4004,7 +4085,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "8d7eed1ea055f18d064c974ab3ad61b8",
+        "fingerprint": "7a4a8102e633f76fc4efdb5383ec0378",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4023,22 +4104,22 @@
           "choices": [
             {
               "parts": [
-                "avec le table2 près du pain2 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil1 près du pierre1 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             }
           ],
@@ -4046,8 +4127,9 @@
           "mode": "choice"
         },
         "seed": 82,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4055,7 +4137,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "a3302c6bb49627117ca0797dc4aed4d4",
+        "fingerprint": "1efe8268d3d4664cbc9b5d43b756d374",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4074,31 +4156,32 @@
           "choices": [
             {
               "parts": [
-                "avec le sel1 près du encens1 dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le table1 près du pain1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 83,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4106,7 +4189,7 @@
       "gridRow": 1,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "9ed9a040adfb84542a8067db573cc200",
+        "fingerprint": "4dbc08055c2a2562b8671dbe36847613",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4125,26 +4208,27 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le soleil2 près du pierre2 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 84,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4152,7 +4236,7 @@
       "gridRow": 2,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "13902dc762a6f751fa89a15a52f7bdc0",
+        "fingerprint": "df5928c9c5b4da453585de988e4ca003",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4171,22 +4255,22 @@
           "choices": [
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le casque2 près du sandale2 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne près du armure dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau2 près du olive2 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le casque1 près du sandale1 ; Moïse est nommé dans le récit."
               ]
             }
           ],
@@ -4194,8 +4278,9 @@
           "mode": "choice"
         },
         "seed": 85,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4203,7 +4288,7 @@
       "gridRow": 3,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "cffaf17b5c6ef2de7da7e83a17e0dbc0",
+        "fingerprint": "a2ac3b429e612407f6b1807d58b1e321",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4222,31 +4307,32 @@
           "choices": [
             {
               "parts": [
-                "avec le soleil1 près du pierre1 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil3 près du pierre3 dans le récit."
+                "avec le couronne2 près du armure2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le soleil3 près du pierre3 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 86,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4254,7 +4340,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "ea72831cb30eaca8eff9834a49853afc",
+        "fingerprint": "380cb572cc500ca47f4a894187c3b340",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4273,17 +4359,17 @@
           "choices": [
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple près du huile dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             }
           ],
@@ -4291,8 +4377,9 @@
           "mode": "choice"
         },
         "seed": 87,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4300,7 +4387,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "ff9feaddbe2a08066b9caff3156c6566",
+        "fingerprint": "0c1405afd898aae11cfd3a7bb6b57bc3",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4319,31 +4406,32 @@
           "choices": [
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le casque2 près du sandale2 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le tunique1 près du anneau1 dans le récit."
+                "avec le orge près du miel ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table près du pain dans le récit."
+                "avec le temple1 près du huile1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher2 près du source2 dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 88,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4351,7 +4439,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "d8859622bb50862a81016b116b51c79e",
+        "fingerprint": "7865ca57047e3f86df3ae240891bb975",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4370,22 +4458,22 @@
           "choices": [
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le rocher près du source dans le récit."
+                "avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple1 près du huile1 dans le récit."
+                "avec le temple1 près du huile1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             }
           ],
@@ -4393,8 +4481,9 @@
           "mode": "choice"
         },
         "seed": 89,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4402,7 +4491,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "91dfb7af1f3d5bfc36d16650e34de275",
+        "fingerprint": "c49bf5bbf86f370b1fe583b9776c015c",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4421,26 +4510,27 @@
           "choices": [
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le couronne1 près du armure1 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau près du olive dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 90,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4448,7 +4538,7 @@
       "gridRow": 2,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "0ffc5c4e25f09186ce535a58f9cfdfda",
+        "fingerprint": "83b6a449f19440c5af755e7bdbaf7b92",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4467,31 +4557,32 @@
           "choices": [
             {
               "parts": [
-                "avec le rocher1 près du source1 dans le récit."
+                "avec le temple2 près du huile2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le table3 près du pain3 dans le récit."
+                "avec le temple près du huile ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le table près du pain ; Abraham est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 91,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4499,7 +4590,7 @@
       "gridRow": 3,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "6200f477dddefeaf346ff6fcc70a4ad4",
+        "fingerprint": "297466a252ccc8531a164700e52a5baa",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4518,31 +4609,32 @@
           "choices": [
             {
               "parts": [
-                "avec le casque1 près du sandale1 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil près du pierre dans le récit."
+                "avec le orge2 près du miel2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge2 près du miel2 dans le récit."
+                "avec le rocher près du source ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 3,
+          "correct_index": 2,
           "mode": "choice"
         },
         "seed": 92,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4550,7 +4642,7 @@
       "gridRow": 1,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "eea3bdd8b842a442e997cd50767b8a42",
+        "fingerprint": "bfdff90f7a475c273200caa39ec73c12",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4569,17 +4661,17 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le temple1 près du huile1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le temple3 près du huile3 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee1 près du jardin1 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             }
           ],
@@ -4587,8 +4679,9 @@
           "mode": "choice"
         },
         "seed": 93,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4596,7 +4689,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "93bfea2db009b0eb7fdd5d8c021c8c6c",
+        "fingerprint": "a515f63cd9f3ec74f874746240b71875",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4615,31 +4708,32 @@
           "choices": [
             {
               "parts": [
-                "avec le voile2 près du filet2 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee près du jardin dans le récit."
+                "avec le sel près du encens ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le casque2 près du sandale2 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil1 près du pierre1 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 94,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4647,7 +4741,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "7b890776e4297e5e3159b20a88877061",
+        "fingerprint": "517db03169f837ef74f62996d83d15b6",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4666,22 +4760,22 @@
           "choices": [
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le sel près du encens ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le orge1 près du miel1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau2 près du olive2 dans le récit."
+                "avec le tunique près du anneau ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le soleil près du pierre ; Égypte est nommé dans le récit."
               ]
             }
           ],
@@ -4689,8 +4783,9 @@
           "mode": "choice"
         },
         "seed": 95,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4698,7 +4793,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "116c62aee951455cabcdbc906fc2f928",
+        "fingerprint": "9cab4d7348620b4744f2950e8b3c990d",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4717,17 +4812,17 @@
           "choices": [
             {
               "parts": [
-                "avec le vallee1 près du jardin1 dans le récit."
+                "avec le vallee1 près du jardin1 ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge1 près du miel1 dans le récit."
+                "avec le voile1 près du filet1 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             }
           ],
@@ -4735,8 +4830,9 @@
           "mode": "choice"
         },
         "seed": 96,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4744,7 +4840,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "da6eff31c0be8a24710e35da335a0afb",
+        "fingerprint": "5cad3f84d7392f2b12179e60c97ecba9",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4763,31 +4859,32 @@
           "choices": [
             {
               "parts": [
-                "avec le sel1 près du encens1 dans le récit."
+                "avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le soleil2 près du pierre2 dans le récit."
+                "avec le couronne près du armure ; Israël est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le voile près du filet dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau2 près du olive2 dans le récit."
+                "avec le sel1 près du encens1 ; Égypte est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "mode": "choice"
         },
         "seed": 97,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4795,7 +4892,7 @@
       "gridRow": 3,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "44bcfbd1e902e72194f4131cd7d057d5",
+        "fingerprint": "6194f416fd366a1ce6f36c9ebb9ecd61",
         "pattern_id": "verse_ending",
         "grid_row": 3,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4814,31 +4911,32 @@
           "choices": [
             {
               "parts": [
-                "avec le temple3 près du huile3 dans le récit."
+                "avec le rocher2 près du source2 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le couronne1 près du armure1 dans le récit."
+                "avec le vallee2 près du jardin2 ; David est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee2 près du jardin2 dans le récit."
+                "avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel près du encens dans le récit."
+                "avec le table2 près du pain2 ; Moïse est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 98,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4846,7 +4944,7 @@
       "gridRow": 1,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "8dd45b89176b9778a3cb8546130ddcb1",
+        "fingerprint": "445c19a47601217b2067558c09d532a7",
         "pattern_id": "verse_ending",
         "grid_row": 1,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4865,26 +4963,27 @@
           "choices": [
             {
               "parts": [
-                "avec le temple2 près du huile2 dans le récit."
+                "avec le sel2 près du encens2 ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel2 près du encens2 dans le récit."
+                "avec le voile près du filet ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le sel1 près du encens1 dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "mode": "choice"
         },
         "seed": 99,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4892,7 +4991,7 @@
       "gridRow": 2,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "10793456b953ebde32e4f6f2b8410517",
+        "fingerprint": "f84546972ddff56052f74023cccb6e83",
         "pattern_id": "verse_ending",
         "grid_row": 2,
         "prompt": "Comment ce verset se termine-t-il ?",
@@ -4911,31 +5010,32 @@
           "choices": [
             {
               "parts": [
-                "avec le couronne2 près du armure2 dans le récit."
+                "avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le troupeau1 près du olive1 dans le récit."
+                "avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le vallee3 près du jardin3 dans le récit."
+                "avec le vallee près du jardin ; Moïse est nommé dans le récit."
               ]
             },
             {
               "parts": [
-                "avec le orge près du miel dans le récit."
+                "avec le table3 près du pain3 ; Israël est nommé dans le récit."
               ]
             }
           ],
-          "correct_index": 2,
+          "correct_index": 1,
           "mode": "choice"
         },
         "seed": 100,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     }
   ]

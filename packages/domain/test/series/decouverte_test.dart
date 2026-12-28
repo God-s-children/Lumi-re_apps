@@ -191,7 +191,10 @@ void main() {
       expect(total, greaterThan(0));
       // Les trous ne sont plus le cœur du quiz.
       expect(100.0 * fill / total, lessThan(25));
-      expect(100.0 * ending / total + 100.0 * intruder / total, greaterThan(40));
+      expect(
+        100.0 * ending / total + 100.0 * intruder / total,
+        greaterThan(40),
+      );
       expect(100.0 * chapter / total, lessThan(15));
     });
   });

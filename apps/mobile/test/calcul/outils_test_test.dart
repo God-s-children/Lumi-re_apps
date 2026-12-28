@@ -171,10 +171,7 @@ void main() {
           }
         }
         // Hors banque préparée (absente du corpus embarqué actuel).
-        expect(
-          vus,
-          PatternId.values.where((p) => !p.isPreparedBank).toSet(),
-        );
+        expect(vus, PatternId.values.where((p) => !p.isPreparedBank).toSet());
       },
       timeout: const Timeout(Duration(minutes: 5)),
     );

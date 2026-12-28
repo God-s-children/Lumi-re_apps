@@ -75,46 +75,35 @@ void main() {
     ('par étapes dans le même fil (Web)', ExecuteurParEtapes()),
   ]) {
     group(nom, () {
-      test(
-        'découverte : la même série que le générateur direct',
-        () async {
-          final corpus = (await ouvrirDonnees()).corpus;
-          final direct = DiscoverySeriesGenerator(corpus);
-          final generateur = horsFil(corpus, executeur);
-          var series = 0;
-          for (final niveau in [1, 2]) {
-            for (var index = 0; index < 4; index++) {
-              final attendue = await direct.buildSeries(
-                decouverte(index, niveau: niveau),
-              );
-              final obtenue = await generateur.buildSeries(
-                decouverte(index, niveau: niveau),
-              );
-              expect(obtenue, attendue, reason: 'niveau $niveau, série $index');
-              if (attendue != null) series++;
-            }
+      test('découverte : la même série que le générateur direct', () async {
+        final corpus = (await ouvrirDonnees()).corpus;
+        final direct = DiscoverySeriesGenerator(corpus);
+        final generateur = horsFil(corpus, executeur);
+        var series = 0;
+        for (final niveau in [1, 2]) {
+          for (var index = 0; index < 4; index++) {
+            final attendue = await direct.buildSeries(
+              decouverte(index, niveau: niveau),
+            );
+            final obtenue = await generateur.buildSeries(
+              decouverte(index, niveau: niveau),
+            );
+            expect(obtenue, attendue, reason: 'niveau $niveau, série $index');
+            if (attendue != null) series++;
           }
-          // Le test compare de vraies séries, pas des absences de série.
-          expect(series, greaterThanOrEqualTo(4));
-        },
-        timeout: const Timeout(Duration(minutes: 2)),
-      );
+        }
+        // Le test compare de vraies séries, pas des absences de série.
+        expect(series, greaterThanOrEqualTo(4));
+      }, timeout: const Timeout(Duration(minutes: 2)));
 
-      test(
-        'révision : la même série que le générateur direct',
-        () async {
-          final corpus = (await ouvrirDonnees()).corpus;
-          final direct = DiscoverySeriesGenerator(corpus);
-          final demande = await revision(direct);
-          final attendue = await direct.buildSeries(demande);
-          expect(attendue, isNotNull);
-          expect(
-            await horsFil(corpus, executeur).buildSeries(demande),
-            attendue,
-          );
-        },
-        timeout: const Timeout(Duration(minutes: 2)),
-      );
+      test('révision : la même série que le générateur direct', () async {
+        final corpus = (await ouvrirDonnees()).corpus;
+        final direct = DiscoverySeriesGenerator(corpus);
+        final demande = await revision(direct);
+        final attendue = await direct.buildSeries(demande);
+        expect(attendue, isNotNull);
+        expect(await horsFil(corpus, executeur).buildSeries(demande), attendue);
+      }, timeout: const Timeout(Duration(minutes: 2)));
 
       test('niveau épuisé : pas de série, comme en direct', () async {
         final corpus = (await ouvrirDonnees()).corpus;

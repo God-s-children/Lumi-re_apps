@@ -89,9 +89,7 @@ enum PatternId {
 
   /// Vrai si le passage contient des trous.
   bool get hasBlanks =>
-      this == fillBlankChoice ||
-      this == fillBlankTyped ||
-      this == bankFillFact;
+      this == fillBlankChoice || this == fillBlankTyped || this == bankFillFact;
 
   /// Question issue de la banque préparée.
   bool get isPreparedBank =>
@@ -304,12 +302,13 @@ String questionFingerprint({
       for (final i in correctOrder) items[i],
     ],
     TrueFalseAnswerKey(:final isTrue) => isTrue,
-    MatchingAnswerKey(:final left, :final right, :final correctRightIndices) => {
-      'pairs': [
-        for (var i = 0; i < left.length; i++)
-          [left[i], right[correctRightIndices[i]]],
-      ],
-    },
+    MatchingAnswerKey(:final left, :final right, :final correctRightIndices) =>
+      {
+        'pairs': [
+          for (var i = 0; i < left.length; i++)
+            [left[i], right[correctRightIndices[i]]],
+        ],
+      },
   };
   final canonical = jsonEncode({
     'generator_version': generatorVersion,

@@ -142,6 +142,7 @@ Manifeste construireCorpus({
   required File sortie,
   List<EncouragementMessage> encouragements = const [],
   Directory? dossierAnnotations,
+
   /// Banque préparée (`data/question_bank/*.json`) injectée dans
   /// `prepared_questions`. Ignorée si absente.
   Directory? dossierQuestionBank,
@@ -328,18 +329,18 @@ void insererQuestionBank(
   Database db, {
   required Directory dossierQuestionBank,
 }) {
-  final fichiers =
-      [
-        for (final f in dossierQuestionBank.listSync())
-          if (f is File &&
-              f.path.endsWith('.json') &&
-              !f.path.endsWith('schema.json') &&
-              !p.basename(f.path).startsWith('plan_'))
-            f,
-      ]..sort((a, b) => a.path.compareTo(b.path));
+  final fichiers = [
+    for (final f in dossierQuestionBank.listSync())
+      if (f is File &&
+          f.path.endsWith('.json') &&
+          !f.path.endsWith('schema.json') &&
+          !p.basename(f.path).startsWith('plan_'))
+        f,
+  ]..sort((a, b) => a.path.compareTo(b.path));
   for (final fichier in fichiers) {
     final raw = jsonDecode(fichier.readAsStringSync()) as Map<String, dynamic>;
-    final bookId = raw['book_id'] as String? ?? p.basenameWithoutExtension(fichier.path);
+    final bookId =
+        raw['book_id'] as String? ?? p.basenameWithoutExtension(fichier.path);
     final questions = raw['questions'] as List? ?? const [];
     for (final item in questions) {
       final q = Map<String, dynamic>.from(item as Map);

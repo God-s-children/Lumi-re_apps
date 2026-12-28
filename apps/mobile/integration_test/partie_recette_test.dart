@@ -345,7 +345,6 @@ Future<bool> _repondreALEcran(
       // Pour la recette, on envoie via Valider seulement si tout est rempli ;
       // sinon on considère le cas hors périmètre UI actuelle.
       await toucher(tester, find.text('Valider'));
-      return !fausse &&
-          correctRightIndices.indexed.every((e) => e.$1 == e.$2);
+      return !fausse && correctRightIndices.indexed.every((e) => e.$1 == e.$2);
   }
 }

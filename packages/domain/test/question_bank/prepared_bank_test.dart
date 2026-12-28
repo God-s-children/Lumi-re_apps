@@ -26,9 +26,7 @@ void main() {
   });
 
   setUp(() {
-    corpus = InMemoryCorpus.markSample(
-      preparedQuestions: markBank,
-    );
+    corpus = InMemoryCorpus.markSample(preparedQuestions: markBank);
   });
 
   test('preparedQuestions filtre par livre', () async {
@@ -37,37 +35,40 @@ void main() {
     expect(await corpus.preparedQuestions('Gen'), isEmpty);
   });
 
-  test('DiscoverySeriesGenerator sert la banque Mark avec explanations', () async {
-    final gen = DiscoverySeriesGenerator(corpus);
-    final series = await gen.buildSeries(
-      SeriesRequest(
-        seriesId: 'bank-mark-1',
-        profileId: 'test',
-        bookId: 'Mark',
-        level: 1,
-        kind: SeriesKind.discovery,
-        index: 0,
-        seenVerseIds: const [],
-        dueItems: const [],
-        servedFingerprints: const [],
-      ),
-    );
-    expect(series, isNotNull);
-    expect(series!.questions, isNotEmpty);
-    for (final q in series.questions) {
-      expect(q.patternId.isPreparedBank, isTrue, reason: q.prompt);
-      expect(q.explanation, isNotNull);
-      expect(q.explanation!.trim(), isNotEmpty);
-      expect(q.generatorVersion, startsWith('bank-'));
-      expect(questionProblems(q), isEmpty, reason: q.fingerprint);
-    }
-    final fillFacts = series.questions
-        .where((q) => q.patternId == PatternId.bankFillFact)
-        .length;
-    expect(fillFacts, lessThanOrEqualTo(2));
-    final types = {for (final q in series.questions) q.patternId};
-    expect(types.length, greaterThanOrEqualTo(3));
-  });
+  test(
+    'DiscoverySeriesGenerator sert la banque Mark avec explanations',
+    () async {
+      final gen = DiscoverySeriesGenerator(corpus);
+      final series = await gen.buildSeries(
+        SeriesRequest(
+          seriesId: 'bank-mark-1',
+          profileId: 'test',
+          bookId: 'Mark',
+          level: 1,
+          kind: SeriesKind.discovery,
+          index: 0,
+          seenVerseIds: const [],
+          dueItems: const [],
+          servedFingerprints: const [],
+        ),
+      );
+      expect(series, isNotNull);
+      expect(series!.questions, isNotEmpty);
+      for (final q in series.questions) {
+        expect(q.patternId.isPreparedBank, isTrue, reason: q.prompt);
+        expect(q.explanation, isNotNull);
+        expect(q.explanation!.trim(), isNotEmpty);
+        expect(q.generatorVersion, startsWith('bank-'));
+        expect(questionProblems(q), isEmpty, reason: q.fingerprint);
+      }
+      final fillFacts = series.questions
+          .where((q) => q.patternId == PatternId.bankFillFact)
+          .length;
+      expect(fillFacts, lessThanOrEqualTo(2));
+      final types = {for (final q in series.questions) q.patternId};
+      expect(types.length, greaterThanOrEqualTo(3));
+    },
+  );
 
   test('sans banque assez fournie, fallback v10 (fixture Demo)', () async {
     // markSample n'a que 7 versets au niveau 1 (< seriesMinLength) : le
@@ -86,10 +87,6 @@ void main() {
       ),
     );
     expect(series, isNotNull);
-    expect(
-      series!.questions.every((q) => !q.patternId.isPreparedBank),
-      isTrue,
-    );
+    expect(series!.questions.every((q) => !q.patternId.isPreparedBank), isTrue);
   });
 }
-

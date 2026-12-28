@@ -34,7 +34,13 @@ void main() {
   });
 
   group('suite du verset et verset suivant (D26)', () {
-    final [suite, suivant] = FakeSeriesGenerator.longChoiceQuestions();
+    final longues = FakeSeriesGenerator.longChoiceQuestions();
+    final suite = longues.singleWhere(
+      (q) => q.patternId == PatternId.verseEnding,
+    );
+    final suivant = longues.singleWhere(
+      (q) => q.patternId == PatternId.nextVerse,
+    );
 
     Question avecReponse(Question q, int index) => q.copyWith(
       answerKey: (q.answerKey as ChoiceAnswerKey).copyWith(correctIndex: index),

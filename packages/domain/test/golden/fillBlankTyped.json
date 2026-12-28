@@ -1,5 +1,5 @@
 {
-  "generatorVersion": "9",
+  "generatorVersion": "10",
   "patternId": "fillBlankTyped",
   "bookId": "Demo",
   "entries": [
@@ -8,13 +8,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "6a4375135f5fe52ce268fb818509f47b",
+        "fingerprint": "4b891001b4290043f40eed68710461d6",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; ",
             "kind": "text"
           },
           {
@@ -22,15 +22,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le berger, avec le troupeau près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -43,12 +35,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "brebis"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "olive"
+                "David"
               ]
             }
           ],
@@ -56,65 +43,9 @@
           "mode": "typing"
         },
         "seed": 1,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 2,
-      "gridRow": 6,
-      "verseId": "Demo.1.3",
-      "question": {
-        "fingerprint": "129a64fb293f83129ee5038425f4d9b3",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le maison1 et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le soleil1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.1.3",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.1.3"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "chemin1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "pierre1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 2,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -122,13 +53,13 @@
       "gridRow": 4,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "17e1d3144ce32a6ee43f442e3904dd42",
+        "fingerprint": "f19644d8535a931fccbcfa4669b7dd28",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; ",
             "kind": "text"
           },
           {
@@ -136,7 +67,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le berger1, avec le troupeau1 près du olive1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -149,7 +80,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "brebis1"
+                "Abraham"
               ]
             }
           ],
@@ -157,8 +88,9 @@
           "mode": "typing"
         },
         "seed": 3,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -166,13 +98,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "4ed5d3ec1a4d233f4fc206d0a60f48eb",
+        "fingerprint": "b2467962393b6445b64c27fae0095d6a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le maison2 et le chemin2, avec le ",
+            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 ; ",
             "kind": "text"
           },
           {
@@ -180,7 +112,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du pierre2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -193,7 +125,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "soleil2"
+                "Israël"
               ]
             }
           ],
@@ -201,65 +133,9 @@
           "mode": "typing"
         },
         "seed": 4,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 5,
-      "gridRow": 6,
-      "verseId": "Demo.1.6",
-      "question": {
-        "fingerprint": "77ed7717392a1cd44f220cdda086932e",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le berger2, avec le troupeau2 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.1.6",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.1.6"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "brebis2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "olive2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 5,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -267,13 +143,13 @@
       "gridRow": 4,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "932778f035e6462f6d4fb2bfe942e4a2",
+        "fingerprint": "a183a4e2be0327b120f18e980b9cbf26",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; ",
             "kind": "text"
           },
           {
@@ -281,7 +157,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le chemin3, avec le soleil3 près du pierre3 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -294,7 +170,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "maison3"
+                "David"
               ]
             }
           ],
@@ -302,8 +178,9 @@
           "mode": "typing"
         },
         "seed": 6,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -311,13 +188,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "f0a609e2874a3c92ba70e71e25af1a05",
+        "fingerprint": "b0f5f48e225dcf89ecb062968b429350",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve, avec le temple près du ",
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; ",
             "kind": "text"
           },
           {
@@ -325,7 +202,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -338,7 +215,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "huile"
+                "David"
               ]
             }
           ],
@@ -346,65 +223,9 @@
           "mode": "typing"
         },
         "seed": 7,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 8,
-      "gridRow": 6,
-      "verseId": "Demo.2.2",
-      "question": {
-        "fingerprint": "dfc5f0dc2bb8a1e36e31d745ae8b5c8e",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ble, avec le orge près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.2.2",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.2.2"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "raisin"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "miel"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 8,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -412,13 +233,13 @@
       "gridRow": 4,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "1679db8fec7f942f6ee452b03d1dfdaa",
+        "fingerprint": "3ace0c432847c303153fec7c745d45ce",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le nuage1 et le ",
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; ",
             "kind": "text"
           },
           {
@@ -426,7 +247,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le temple1 près du huile1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -439,7 +260,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "fleuve1"
+                "Abraham"
               ]
             }
           ],
@@ -447,8 +268,9 @@
           "mode": "typing"
         },
         "seed": 9,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -456,13 +278,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "5b72be72d22b3188d75f1b13013c7f2b",
+        "fingerprint": "0be5df23182743e15995cd31c5cf90b7",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 ; ",
             "kind": "text"
           },
           {
@@ -470,15 +292,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le ble1, avec le orge1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -491,12 +305,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "raisin1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "miel1"
+                "Israël"
               ]
             }
           ],
@@ -504,65 +313,9 @@
           "mode": "typing"
         },
         "seed": 10,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 11,
-      "gridRow": 6,
-      "verseId": "Demo.2.5",
-      "question": {
-        "fingerprint": "67c281d9908066e5211a1b3abb6913a9",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le fleuve2, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du huile2 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.2.5",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.2.5"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "nuage2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "temple2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 11,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -570,13 +323,13 @@
       "gridRow": 4,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "ac66ac9964601bfb90d67a78d8138be5",
+        "fingerprint": "4da529cf363d52c659437fc524247d08",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le raisin2 et le ble2, avec le ",
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; ",
             "kind": "text"
           },
           {
@@ -584,7 +337,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du miel2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -597,7 +350,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "orge2"
+                "David"
               ]
             }
           ],
@@ -605,8 +358,9 @@
           "mode": "typing"
         },
         "seed": 12,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -614,13 +368,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "a51ce9767add01475f34ea336701ff74",
+        "fingerprint": "ebcd94f84275b79a7b63841386fb83a2",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; ",
             "kind": "text"
           },
           {
@@ -628,7 +382,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le fleuve3, avec le temple3 près du huile3 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -641,7 +395,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "nuage3"
+                "Moïse"
               ]
             }
           ],
@@ -649,65 +403,9 @@
           "mode": "typing"
         },
         "seed": 13,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 14,
-      "gridRow": 6,
-      "verseId": "Demo.3.1",
-      "question": {
-        "fingerprint": "9a4423b64e678d20ec45dd204adf4cf2",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le vallee près du jardin dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.3.1",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.3.1"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "sable"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "montagne"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 14,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -715,13 +413,13 @@
       "gridRow": 4,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "1109cb52ce7ef05fb6a3c4bbc2ff4fe2",
+        "fingerprint": "01512b0ed12102383c1c996875872d6d",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le lait et le ",
+            "text": "Voici le lait et le farine, avec le sel près du encens ; ",
             "kind": "text"
           },
           {
@@ -729,7 +427,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le sel près du encens dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -742,7 +440,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "farine"
+                "Abraham"
               ]
             }
           ],
@@ -750,8 +448,9 @@
           "mode": "typing"
         },
         "seed": 15,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -759,13 +458,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "2aa949e3562d80d3dce766194ee1ef9d",
+        "fingerprint": "eb99fad89b35e14d4858a8e8bae8a127",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le sable1 et le montagne1, avec le ",
+            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 ; ",
             "kind": "text"
           },
           {
@@ -773,7 +472,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du jardin1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -786,7 +485,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "vallee1"
+                "Israël"
               ]
             }
           ],
@@ -794,65 +493,9 @@
           "mode": "typing"
         },
         "seed": 16,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 17,
-      "gridRow": 6,
-      "verseId": "Demo.3.4",
-      "question": {
-        "fingerprint": "270d554db5d93ffd29700ac1f99dd016",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le lait1 et le farine1, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.3.4",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.3.4"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "sel1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "encens1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 17,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -860,13 +503,13 @@
       "gridRow": 4,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "0eb57cbc2e1fdc7e0aae84a52f5a6775",
+        "fingerprint": "83ae6f317c3e49ab58e5aa7e1c8e81a9",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du ",
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; ",
             "kind": "text"
           },
           {
@@ -874,7 +517,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -887,7 +530,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "jardin2"
+                "David"
               ]
             }
           ],
@@ -895,8 +538,9 @@
           "mode": "typing"
         },
         "seed": 18,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -904,13 +548,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "282b6ff25fb7f69d98d50a96902512bf",
+        "fingerprint": "bd1116e34d998cb35020ae79490fb13a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le lait2 et le ",
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; ",
             "kind": "text"
           },
           {
@@ -918,15 +562,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le sel2 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -939,12 +575,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "farine2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "encens2"
+                "Moïse"
               ]
             }
           ],
@@ -952,65 +583,9 @@
           "mode": "typing"
         },
         "seed": 19,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 20,
-      "gridRow": 6,
-      "verseId": "Demo.3.7",
-      "question": {
-        "fingerprint": "5f64cb14319e1526aeadb9a8216eb98f",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le montagne3, avec le vallee3 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.3.7",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.3.7"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "sable3"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "jardin3"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 20,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1018,13 +593,13 @@
       "gridRow": 4,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "5f14c99156fb7057ea5eac8ed02d46fa",
+        "fingerprint": "0d80438492629d4d6dbb3010d80095aa",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le porte et le ",
+            "text": "Voici le porte et le lampe, avec le table près du pain ; ",
             "kind": "text"
           },
           {
@@ -1032,7 +607,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le table près du pain dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1045,7 +620,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "lampe"
+                "Abraham"
               ]
             }
           ],
@@ -1053,8 +628,9 @@
           "mode": "typing"
         },
         "seed": 21,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1062,13 +638,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "cb168562f84179d2fe9de9dadfe43cda",
+        "fingerprint": "540f361cd6c93b1a745b5e2f22fb9a57",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre, avec le ",
+            "text": "Voici le parchemin et le sceptre, avec le couronne près du armure ; ",
             "kind": "text"
           },
           {
@@ -1076,7 +652,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du armure dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1089,7 +665,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "couronne"
+                "Israël"
               ]
             }
           ],
@@ -1097,65 +673,9 @@
           "mode": "typing"
         },
         "seed": 22,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 23,
-      "gridRow": 6,
-      "verseId": "Demo.4.3",
-      "question": {
-        "fingerprint": "a7cf2c838d2759b3acbfa459e6bc036f",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le porte1 et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le table1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.4.3",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.4.3"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "lampe1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "pain1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 23,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1163,13 +683,13 @@
       "gridRow": 4,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "aaae82d5b04a0dfb7f8c28ed1fef3275",
+        "fingerprint": "2f70cc58b246d9aafb7b58fb531f102e",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du ",
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; ",
             "kind": "text"
           },
           {
@@ -1177,7 +697,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1190,7 +710,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "armure1"
+                "David"
               ]
             }
           ],
@@ -1198,8 +718,9 @@
           "mode": "typing"
         },
         "seed": 24,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1207,13 +728,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "18fc1579852f5eddec85c12d450b07b9",
+        "fingerprint": "c9cd6e87135fc4422b7f3418dfb3e4a1",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le porte2 et le ",
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; ",
             "kind": "text"
           },
           {
@@ -1221,7 +742,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le table2 près du pain2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1234,7 +755,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "lampe2"
+                "Moïse"
               ]
             }
           ],
@@ -1242,65 +763,9 @@
           "mode": "typing"
         },
         "seed": 25,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 26,
-      "gridRow": 6,
-      "verseId": "Demo.4.6",
-      "question": {
-        "fingerprint": "acb577fb922f3dc7739b0d6f6c708602",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le sceptre2, avec le couronne2 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.4.6",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.4.6"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "parchemin2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "armure2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 26,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1308,13 +773,13 @@
       "gridRow": 4,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "59aebd2df708ea5a510ec5bca704119a",
+        "fingerprint": "3dde5f61afe28222bbb0e218b0731bcf",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le porte3 et le lampe3, avec le table3 près du ",
+            "text": "Voici le porte3 et le lampe3, avec le table3 près du pain3 ; ",
             "kind": "text"
           },
           {
@@ -1322,7 +787,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1335,7 +800,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "pain3"
+                "Israël"
               ]
             }
           ],
@@ -1343,8 +808,9 @@
           "mode": "typing"
         },
         "seed": 27,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1352,13 +818,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "18f1905bca66c910915937bf377ce6fb",
+        "fingerprint": "5a08a2b046f9a7c9f01a2760ee5075ee",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le fruit et le arbre, avec le rocher près du source ; ",
             "kind": "text"
           },
           {
@@ -1366,15 +832,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le arbre, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du source dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1387,12 +845,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "fruit"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "rocher"
+                "Israël"
               ]
             }
           ],
@@ -1400,65 +853,9 @@
           "mode": "typing"
         },
         "seed": 28,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 29,
-      "gridRow": 6,
-      "verseId": "Demo.5.2",
-      "question": {
-        "fingerprint": "d918c0e8f7793b2c88247ebd51f05896",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le epee et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du sandale dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.5.2",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.5.2"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "bouclier"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "casque"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 29,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1466,13 +863,13 @@
       "gridRow": 4,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "8b87b379cda5c04ba8a5811969f530a6",
+        "fingerprint": "2557c7894063eb155df47d695952f33b",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le fruit1 et le ",
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; ",
             "kind": "text"
           },
           {
@@ -1480,7 +877,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le rocher1 près du source1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1493,7 +890,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "arbre1"
+                "David"
               ]
             }
           ],
@@ -1501,8 +898,9 @@
           "mode": "typing"
         },
         "seed": 30,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1510,13 +908,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "379764da3fd57f2f1c4bbf310305c872",
+        "fingerprint": "5adac26018ed1474a6da3c23aaf7f49f",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le epee1 et le ",
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; ",
             "kind": "text"
           },
           {
@@ -1524,15 +922,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le casque1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1545,12 +935,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "bouclier1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "sandale1"
+                "Moïse"
               ]
             }
           ],
@@ -1558,65 +943,9 @@
           "mode": "typing"
         },
         "seed": 31,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 32,
-      "gridRow": 6,
-      "verseId": "Demo.5.5",
-      "question": {
-        "fingerprint": "ef22cbbd2f3d43a4bee4f13e054171b2",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le rocher2 près du source2 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.5.5",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.5.5"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "fruit2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "arbre2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 32,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1624,13 +953,13 @@
       "gridRow": 4,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "7991e57f8c8a42b01f0f5048b703fa84",
+        "fingerprint": "25999aae1074fdc1d8d0aefbaa897929",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le epee2 et le bouclier2, avec le ",
+            "text": "Voici le epee2 et le bouclier2, avec le casque2 près du sandale2 ; ",
             "kind": "text"
           },
           {
@@ -1638,7 +967,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du sandale2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1651,7 +980,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "casque2"
+                "Israël"
               ]
             }
           ],
@@ -1659,8 +988,9 @@
           "mode": "typing"
         },
         "seed": 33,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1668,13 +998,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "a3772645669c123eb0f5d15751e4f5da",
+        "fingerprint": "2ce327efecbb5fcdddd58fdde67fe97d",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le navire et le ancre, avec le voile près du filet ; ",
             "kind": "text"
           },
           {
@@ -1682,15 +1012,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le ancre, avec le voile près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1703,12 +1025,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "navire"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "filet"
+                "Égypte"
               ]
             }
           ],
@@ -1716,65 +1033,9 @@
           "mode": "typing"
         },
         "seed": 34,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 35,
-      "gridRow": 6,
-      "verseId": "Demo.6.2",
-      "question": {
-        "fingerprint": "b0991d6a6f65629b63238b5f0d82d3c8",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le tunique près du anneau dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.6.2",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.6.2"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "ceinture"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "manteau"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 35,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1782,13 +1043,13 @@
       "gridRow": 4,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "09ed394c59dc1e624c5124753ec2df52",
+        "fingerprint": "7dc7ab21dc7b85376cc5f49f332f4431",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; ",
             "kind": "text"
           },
           {
@@ -1796,7 +1057,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le ancre1, avec le voile1 près du filet1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1809,7 +1070,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "navire1"
+                "Moïse"
               ]
             }
           ],
@@ -1817,8 +1078,9 @@
           "mode": "typing"
         },
         "seed": 36,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1826,13 +1088,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "24dcec1c27a9d00de1798fb098877bf4",
+        "fingerprint": "e5e18b6fc18ef05548ee3d2bbb385de3",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; ",
             "kind": "text"
           },
           {
@@ -1840,15 +1102,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le manteau1, avec le tunique1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1861,12 +1115,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "ceinture1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "anneau1"
+                "Abraham"
               ]
             }
           ],
@@ -1874,65 +1123,9 @@
           "mode": "typing"
         },
         "seed": 37,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 38,
-      "gridRow": 6,
-      "verseId": "Demo.6.5",
-      "question": {
-        "fingerprint": "46ebcff248eb89f847914c68002698fd",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ancre2, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du filet2 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.6.5",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.6.5"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "navire2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "voile2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 38,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1940,13 +1133,13 @@
       "gridRow": 4,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "664c4c6d193952c3730d8f07d3c68e56",
+        "fingerprint": "5592f98eef0444ae919e7cac6f1be683",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ceinture2 et le manteau2, avec le tunique2 près du ",
+            "text": "Voici le ceinture2 et le manteau2, avec le tunique2 près du anneau2 ; ",
             "kind": "text"
           },
           {
@@ -1954,7 +1147,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1967,7 +1160,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "anneau2"
+                "Égypte"
               ]
             }
           ],
@@ -1975,8 +1168,9 @@
           "mode": "typing"
         },
         "seed": 39,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1984,13 +1178,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "3a5cf6574152b2bbf4d93fafe11c59ee",
+        "fingerprint": "de9bd4033fa11d607a5b0bcad0d385cf",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le maison et le chemin, avec le soleil près du pierre ; ",
             "kind": "text"
           },
           {
@@ -1998,15 +1192,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le soleil près du pierre dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2019,12 +1205,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "maison"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "chemin"
+                "Égypte"
               ]
             }
           ],
@@ -2032,65 +1213,9 @@
           "mode": "typing"
         },
         "seed": 40,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 41,
-      "gridRow": 6,
-      "verseId": "Demo.1.2",
-      "question": {
-        "fingerprint": "6217d748443830a69e4e86661ca97924",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le berger, avec le troupeau près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.1.2",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.1.2"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "brebis"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "olive"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 41,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2098,13 +1223,13 @@
       "gridRow": 4,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "d7bce9e4fc549ad7e28546808800e3ac",
+        "fingerprint": "e6ebdb3a078f9fd9a456e671fadaf9da",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du ",
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; ",
             "kind": "text"
           },
           {
@@ -2112,7 +1237,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2125,7 +1250,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "pierre1"
+                "Moïse"
               ]
             }
           ],
@@ -2133,8 +1258,9 @@
           "mode": "typing"
         },
         "seed": 42,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2142,13 +1268,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "aac33454d9e8a69d80ab6907ee0b373d",
+        "fingerprint": "f19644d8535a931fccbcfa4669b7dd28",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le brebis1 et le ",
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; ",
             "kind": "text"
           },
           {
@@ -2156,15 +1282,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le troupeau1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2177,12 +1295,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "berger1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "olive1"
+                "Abraham"
               ]
             }
           ],
@@ -2190,65 +1303,9 @@
           "mode": "typing"
         },
         "seed": 43,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 44,
-      "gridRow": 6,
-      "verseId": "Demo.1.5",
-      "question": {
-        "fingerprint": "21b9045520855e1e0ebdce98621cbc51",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le chemin2, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du pierre2 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.1.5",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.1.5"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "maison2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "soleil2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 44,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2256,13 +1313,13 @@
       "gridRow": 4,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "a0d5502356d894dcef7a27c119e6f073",
+        "fingerprint": "0398179b136323f1a8c2375358a11212",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du ",
+            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 ; ",
             "kind": "text"
           },
           {
@@ -2270,7 +1327,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2283,7 +1340,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "olive2"
+                "Égypte"
               ]
             }
           ],
@@ -2291,8 +1348,9 @@
           "mode": "typing"
         },
         "seed": 45,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2300,13 +1358,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "932778f035e6462f6d4fb2bfe942e4a2",
+        "fingerprint": "a183a4e2be0327b120f18e980b9cbf26",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; ",
             "kind": "text"
           },
           {
@@ -2314,7 +1372,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le chemin3, avec le soleil3 près du pierre3 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2327,7 +1385,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "maison3"
+                "David"
               ]
             }
           ],
@@ -2335,65 +1393,9 @@
           "mode": "typing"
         },
         "seed": 46,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 47,
-      "gridRow": 6,
-      "verseId": "Demo.2.1",
-      "question": {
-        "fingerprint": "9706d09f236a6c3856aa0514358c0a6b",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le temple près du huile dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.2.1",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.2.1"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "nuage"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "fleuve"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 47,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2401,13 +1403,13 @@
       "gridRow": 4,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "9685f038440fd040cf5c4bda431ff5de",
+        "fingerprint": "371d47506be42bf22cce9641e97db63e",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le raisin et le ble, avec le orge près du ",
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; ",
             "kind": "text"
           },
           {
@@ -2415,7 +1417,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2428,7 +1430,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "miel"
+                "Moïse"
               ]
             }
           ],
@@ -2436,8 +1438,9 @@
           "mode": "typing"
         },
         "seed": 48,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2445,13 +1448,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "02ea4cf857a223b475bae943e2383efe",
+        "fingerprint": "3ace0c432847c303153fec7c745d45ce",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; ",
             "kind": "text"
           },
           {
@@ -2459,7 +1462,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le fleuve1, avec le temple1 près du huile1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2472,7 +1475,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "nuage1"
+                "Abraham"
               ]
             }
           ],
@@ -2480,65 +1483,9 @@
           "mode": "typing"
         },
         "seed": 49,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 50,
-      "gridRow": 6,
-      "verseId": "Demo.2.4",
-      "question": {
-        "fingerprint": "18743b0cf981a0df0388e01bd1a3fc94",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le raisin1 et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le orge1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.2.4",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.2.4"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "ble1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "miel1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 50,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2546,13 +1493,13 @@
       "gridRow": 4,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "acdfe274c7ce825adbec30429003bc40",
+        "fingerprint": "755701d964a1a309da8ef0878966f7db",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du ",
+            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 ; ",
             "kind": "text"
           },
           {
@@ -2560,7 +1507,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2573,7 +1520,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "huile2"
+                "Égypte"
               ]
             }
           ],
@@ -2581,8 +1528,9 @@
           "mode": "typing"
         },
         "seed": 51,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2590,13 +1538,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "a45cfbff3d64cb9f458345e379504d4e",
+        "fingerprint": "4da529cf363d52c659437fc524247d08",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; ",
             "kind": "text"
           },
           {
@@ -2604,15 +1552,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le ble2, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du miel2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2625,12 +1565,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "raisin2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "orge2"
+                "David"
               ]
             }
           ],
@@ -2638,65 +1573,9 @@
           "mode": "typing"
         },
         "seed": 52,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 53,
-      "gridRow": 6,
-      "verseId": "Demo.2.7",
-      "question": {
-        "fingerprint": "986ca65cd3191f820a930cb919359890",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le fleuve3, avec le temple3 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.2.7",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.2.7"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "nuage3"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "huile3"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 53,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2704,13 +1583,13 @@
       "gridRow": 4,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "b73c19993556d76679d4b22bfa1490a1",
+        "fingerprint": "034a46dfad4ce280155efcef4f6ba47a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; ",
             "kind": "text"
           },
           {
@@ -2718,7 +1597,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le montagne, avec le vallee près du jardin dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2731,7 +1610,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "sable"
+                "Moïse"
               ]
             }
           ],
@@ -2739,8 +1618,9 @@
           "mode": "typing"
         },
         "seed": 54,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2748,13 +1628,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "b1929f725095dfb3b32188b57dd909b8",
+        "fingerprint": "01512b0ed12102383c1c996875872d6d",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le lait et le farine, avec le sel près du ",
+            "text": "Voici le lait et le farine, avec le sel près du encens ; ",
             "kind": "text"
           },
           {
@@ -2762,7 +1642,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2775,7 +1655,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "encens"
+                "Abraham"
               ]
             }
           ],
@@ -2783,65 +1663,9 @@
           "mode": "typing"
         },
         "seed": 55,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 56,
-      "gridRow": 6,
-      "verseId": "Demo.3.3",
-      "question": {
-        "fingerprint": "9ba64cf88ce389ad4b7eaf5699fb314d",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le sable1 et le montagne1, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.3.3",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.3.3"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "vallee1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "jardin1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 56,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2849,13 +1673,13 @@
       "gridRow": 4,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "0790e8188a83cc817a09a1ceccab49cd",
+        "fingerprint": "62253e58689c67cf1ab5a27cfcb5412f",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le lait1 et le farine1, avec le sel1 près du ",
+            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 ; ",
             "kind": "text"
           },
           {
@@ -2863,7 +1687,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2876,7 +1700,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "encens1"
+                "Égypte"
               ]
             }
           ],
@@ -2884,8 +1708,9 @@
           "mode": "typing"
         },
         "seed": 57,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2893,13 +1718,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "0eb57cbc2e1fdc7e0aae84a52f5a6775",
+        "fingerprint": "83ae6f317c3e49ab58e5aa7e1c8e81a9",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du ",
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; ",
             "kind": "text"
           },
           {
@@ -2907,7 +1732,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2920,7 +1745,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "jardin2"
+                "David"
               ]
             }
           ],
@@ -2928,65 +1753,9 @@
           "mode": "typing"
         },
         "seed": 58,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 59,
-      "gridRow": 6,
-      "verseId": "Demo.3.6",
-      "question": {
-        "fingerprint": "8ffaf67edb44b73c0a23a45927b46fc5",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le sel2 près du encens2 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.3.6",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.3.6"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "lait2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "farine2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 59,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2994,13 +1763,13 @@
       "gridRow": 4,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "e440dfb9331e6319ce440dbee2d9f177",
+        "fingerprint": "5f60b497d78a8ebbff945ea5166bdf7a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; ",
             "kind": "text"
           },
           {
@@ -3008,7 +1777,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le montagne3, avec le vallee3 près du jardin3 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3021,7 +1790,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "sable3"
+                "Abraham"
               ]
             }
           ],
@@ -3029,8 +1798,9 @@
           "mode": "typing"
         },
         "seed": 60,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3038,13 +1808,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "5f14c99156fb7057ea5eac8ed02d46fa",
+        "fingerprint": "0d80438492629d4d6dbb3010d80095aa",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le porte et le ",
+            "text": "Voici le porte et le lampe, avec le table près du pain ; ",
             "kind": "text"
           },
           {
@@ -3052,7 +1822,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le table près du pain dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3065,7 +1835,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "lampe"
+                "Abraham"
               ]
             }
           ],
@@ -3073,65 +1843,9 @@
           "mode": "typing"
         },
         "seed": 61,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 62,
-      "gridRow": 6,
-      "verseId": "Demo.4.2",
-      "question": {
-        "fingerprint": "34569fdfe37195a90c4e9f710db56e84",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le parchemin et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du armure dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.4.2",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.4.2"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "sceptre"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "couronne"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 62,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3139,13 +1853,13 @@
       "gridRow": 4,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "70e02a86d554b2c3e07d6c7f0b79c1cc",
+        "fingerprint": "28083d7a7c937bd142507a99ec478da2",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le porte1 et le lampe1, avec le ",
+            "text": "Voici le porte1 et le lampe1, avec le table1 près du pain1 ; ",
             "kind": "text"
           },
           {
@@ -3153,7 +1867,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du pain1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3166,7 +1880,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "table1"
+                "Égypte"
               ]
             }
           ],
@@ -3174,8 +1888,9 @@
           "mode": "typing"
         },
         "seed": 63,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3183,13 +1898,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "aaae82d5b04a0dfb7f8c28ed1fef3275",
+        "fingerprint": "2f70cc58b246d9aafb7b58fb531f102e",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du ",
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; ",
             "kind": "text"
           },
           {
@@ -3197,7 +1912,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3210,7 +1925,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "armure1"
+                "David"
               ]
             }
           ],
@@ -3218,65 +1933,9 @@
           "mode": "typing"
         },
         "seed": 64,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 65,
-      "gridRow": 6,
-      "verseId": "Demo.4.5",
-      "question": {
-        "fingerprint": "34cc40f419b9165d1096c1bdfb0cdc06",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le porte2 et le lampe2, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.4.5",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.4.5"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "table2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "pain2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 65,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3284,13 +1943,13 @@
       "gridRow": 4,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "65dcab781b4465ee9fcab0e209d90a33",
+        "fingerprint": "6ef339644ee5da7286ef445959081427",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le parchemin2 et le sceptre2, avec le ",
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; ",
             "kind": "text"
           },
           {
@@ -3298,7 +1957,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du armure2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3311,7 +1970,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "couronne2"
+                "Abraham"
               ]
             }
           ],
@@ -3319,8 +1978,9 @@
           "mode": "typing"
         },
         "seed": 66,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3328,13 +1988,13 @@
       "gridRow": 5,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "77624416e7891dc9472513b5bd7c6e12",
+        "fingerprint": "3dde5f61afe28222bbb0e218b0731bcf",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le porte3 et le lampe3, avec le table3 près du pain3 ; ",
             "kind": "text"
           },
           {
@@ -3342,15 +2002,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le lampe3, avec le table3 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3363,12 +2015,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "porte3"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "pain3"
+                "Israël"
               ]
             }
           ],
@@ -3376,65 +2023,9 @@
           "mode": "typing"
         },
         "seed": 67,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 68,
-      "gridRow": 6,
-      "verseId": "Demo.5.1",
-      "question": {
-        "fingerprint": "030490af6e5dee55d25c363edaaacf1a",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le rocher près du source dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.5.1",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.5.1"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "fruit"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "arbre"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 68,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3442,13 +2033,13 @@
       "gridRow": 4,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "d2d8bc16b6972726f84f574b05bb4a2f",
+        "fingerprint": "897bfc7ad992e1b3cf67369ea5a6ec36",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le epee et le bouclier, avec le casque près du sandale ; ",
             "kind": "text"
           },
           {
@@ -3456,7 +2047,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le bouclier, avec le casque près du sandale dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3469,7 +2060,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "epee"
+                "Égypte"
               ]
             }
           ],
@@ -3477,8 +2068,9 @@
           "mode": "typing"
         },
         "seed": 69,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3486,13 +2078,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "ed54bdacdb3a547ae27b9cbe4a8a0705",
+        "fingerprint": "2557c7894063eb155df47d695952f33b",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; ",
             "kind": "text"
           },
           {
@@ -3500,15 +2092,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le arbre1, avec le rocher1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3521,12 +2105,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "fruit1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "source1"
+                "David"
               ]
             }
           ],
@@ -3534,65 +2113,9 @@
           "mode": "typing"
         },
         "seed": 70,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 71,
-      "gridRow": 6,
-      "verseId": "Demo.5.4",
-      "question": {
-        "fingerprint": "f037e6bc4b2c711baf6ee372bdfe87d4",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le epee1 et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le casque1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.5.4",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.5.4"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "bouclier1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "sandale1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 71,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3600,13 +2123,13 @@
       "gridRow": 4,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "54678da8f5320aaedd4e45533c927438",
+        "fingerprint": "86b6ff5e7e4c5260c9fbfd934e585ca0",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; ",
             "kind": "text"
           },
           {
@@ -3614,7 +2137,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le arbre2, avec le rocher2 près du source2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3627,7 +2150,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "fruit2"
+                "Abraham"
               ]
             }
           ],
@@ -3635,8 +2158,9 @@
           "mode": "typing"
         },
         "seed": 72,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3644,13 +2168,13 @@
       "gridRow": 5,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "48c04538efbd9fc3c1e0ec0059272e3f",
+        "fingerprint": "25999aae1074fdc1d8d0aefbaa897929",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le epee2 et le bouclier2, avec le casque2 près du ",
+            "text": "Voici le epee2 et le bouclier2, avec le casque2 près du sandale2 ; ",
             "kind": "text"
           },
           {
@@ -3658,7 +2182,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3671,7 +2195,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "sandale2"
+                "Israël"
               ]
             }
           ],
@@ -3679,65 +2203,9 @@
           "mode": "typing"
         },
         "seed": 73,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 74,
-      "gridRow": 6,
-      "verseId": "Demo.6.1",
-      "question": {
-        "fingerprint": "8d9d840027cda64f3cb0678446b9ff13",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le navire et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le voile près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.6.1",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.6.1"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "ancre"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "filet"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 74,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3745,13 +2213,13 @@
       "gridRow": 4,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "0c181db4646ec199b22f0d58021ce776",
+        "fingerprint": "69e3685f9b1e5c44d4ef51ebdc40477d",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ceinture et le ",
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; ",
             "kind": "text"
           },
           {
@@ -3759,7 +2227,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le tunique près du anneau dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3772,7 +2240,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "manteau"
+                "David"
               ]
             }
           ],
@@ -3780,8 +2248,9 @@
           "mode": "typing"
         },
         "seed": 75,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3789,13 +2258,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "e64739610053b7bbe802d947b3d6fb6e",
+        "fingerprint": "7dc7ab21dc7b85376cc5f49f332f4431",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le navire1 et le ancre1, avec le voile1 près du ",
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; ",
             "kind": "text"
           },
           {
@@ -3803,7 +2272,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3816,7 +2285,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "filet1"
+                "Moïse"
               ]
             }
           ],
@@ -3824,65 +2293,9 @@
           "mode": "typing"
         },
         "seed": 76,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 77,
-      "gridRow": 6,
-      "verseId": "Demo.6.4",
-      "question": {
-        "fingerprint": "044e035673b5abe0fa262f0464a0b24e",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le tunique1 près du anneau1 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.6.4",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.6.4"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "ceinture1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "manteau1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 77,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3890,13 +2303,13 @@
       "gridRow": 4,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "5dfb5d4afcdd4a2b00f0c78235d549a8",
+        "fingerprint": "83ac348d6c2d243313dd31dc1f121bb6",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le navire2 et le ancre2, avec le ",
+            "text": "Voici le navire2 et le ancre2, avec le voile2 près du filet2 ; ",
             "kind": "text"
           },
           {
@@ -3904,7 +2317,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du filet2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3917,7 +2330,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "voile2"
+                "Israël"
               ]
             }
           ],
@@ -3925,8 +2338,9 @@
           "mode": "typing"
         },
         "seed": 78,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3934,13 +2348,13 @@
       "gridRow": 5,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "46efe6230b8100cf8dc263cf46f71469",
+        "fingerprint": "5592f98eef0444ae919e7cac6f1be683",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le ceinture2 et le manteau2, avec le tunique2 près du anneau2 ; ",
             "kind": "text"
           },
           {
@@ -3948,15 +2362,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le tunique2 près du anneau2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3969,12 +2375,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "ceinture2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "manteau2"
+                "Égypte"
               ]
             }
           ],
@@ -3982,65 +2383,9 @@
           "mode": "typing"
         },
         "seed": 79,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 80,
-      "gridRow": 6,
-      "verseId": "Demo.1.1",
-      "question": {
-        "fingerprint": "2cfeb4960ff19caa34cac135938b4cad",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le maison et le chemin, avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.1.1",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.1.1"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "soleil"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "pierre"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 80,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4048,13 +2393,13 @@
       "gridRow": 4,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "4fb5652b439f52c2557ced5142ce8b4a",
+        "fingerprint": "4b891001b4290043f40eed68710461d6",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; ",
             "kind": "text"
           },
           {
@@ -4062,7 +2407,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le berger, avec le troupeau près du olive dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4075,7 +2420,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "brebis"
+                "David"
               ]
             }
           ],
@@ -4083,8 +2428,9 @@
           "mode": "typing"
         },
         "seed": 81,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4092,13 +2438,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "e3eecd4dd216afc8229037f4357fb29e",
+        "fingerprint": "e6ebdb3a078f9fd9a456e671fadaf9da",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le maison1 et le chemin1, avec le ",
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; ",
             "kind": "text"
           },
           {
@@ -4106,15 +2452,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4127,12 +2465,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "soleil1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "pierre1"
+                "Moïse"
               ]
             }
           ],
@@ -4140,65 +2473,9 @@
           "mode": "typing"
         },
         "seed": 82,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 83,
-      "gridRow": 6,
-      "verseId": "Demo.1.4",
-      "question": {
-        "fingerprint": "79a309e1e3c2bf8b9374022f77f712ab",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le troupeau1 près du olive1 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.1.4",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.1.4"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "brebis1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "berger1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 83,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4206,13 +2483,13 @@
       "gridRow": 4,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "d2ba03eebca5c79723ce9b4e1a3af270",
+        "fingerprint": "b2467962393b6445b64c27fae0095d6a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du ",
+            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 ; ",
             "kind": "text"
           },
           {
@@ -4220,7 +2497,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4233,7 +2510,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "pierre2"
+                "Israël"
               ]
             }
           ],
@@ -4241,8 +2518,9 @@
           "mode": "typing"
         },
         "seed": 84,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4250,13 +2528,13 @@
       "gridRow": 5,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "1b91aa6d71d8c722c5bc0d2b485fb7c8",
+        "fingerprint": "0398179b136323f1a8c2375358a11212",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le brebis2 et le ",
+            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 ; ",
             "kind": "text"
           },
           {
@@ -4264,7 +2542,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le troupeau2 près du olive2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4277,7 +2555,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "berger2"
+                "Égypte"
               ]
             }
           ],
@@ -4285,65 +2563,9 @@
           "mode": "typing"
         },
         "seed": 85,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 86,
-      "gridRow": 6,
-      "verseId": "Demo.1.7",
-      "question": {
-        "fingerprint": "6f759617a18589dccdadd3df9e2366c7",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": " et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le soleil3 près du pierre3 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.1.7",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.1.7"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "maison3"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "chemin3"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 86,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4351,13 +2573,13 @@
       "gridRow": 4,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "3405d7c1e50386df556eea5db84709f0",
+        "fingerprint": "b0f5f48e225dcf89ecb062968b429350",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; ",
             "kind": "text"
           },
           {
@@ -4365,7 +2587,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le fleuve, avec le temple près du huile dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4378,7 +2600,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "nuage"
+                "David"
               ]
             }
           ],
@@ -4386,8 +2608,9 @@
           "mode": "typing"
         },
         "seed": 87,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4395,13 +2618,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "f8f6f31ea3ef02748e650f44648e61ad",
+        "fingerprint": "371d47506be42bf22cce9641e97db63e",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le raisin et le ",
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; ",
             "kind": "text"
           },
           {
@@ -4409,15 +2632,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du miel dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4430,12 +2645,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "ble"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "orge"
+                "Moïse"
               ]
             }
           ],
@@ -4443,65 +2653,9 @@
           "mode": "typing"
         },
         "seed": 88,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 89,
-      "gridRow": 6,
-      "verseId": "Demo.2.3",
-      "question": {
-        "fingerprint": "427e255e092aa79eb67a5f7865ef43d4",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le nuage1 et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du huile1 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.2.3",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.2.3"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "fleuve1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "temple1"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 89,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4509,13 +2663,13 @@
       "gridRow": 4,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "0a3d23b54cf9de2873d050ac235219d5",
+        "fingerprint": "0be5df23182743e15995cd31c5cf90b7",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le raisin1 et le ble1, avec le ",
+            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 ; ",
             "kind": "text"
           },
           {
@@ -4523,7 +2677,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du miel1 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4536,7 +2690,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "orge1"
+                "Israël"
               ]
             }
           ],
@@ -4544,8 +2698,9 @@
           "mode": "typing"
         },
         "seed": 90,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4553,13 +2708,13 @@
       "gridRow": 5,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "acbd8a34aa5557652efd95aa360c2c4c",
+        "fingerprint": "755701d964a1a309da8ef0878966f7db",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le nuage2 et le ",
+            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 ; ",
             "kind": "text"
           },
           {
@@ -4567,15 +2722,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le temple2 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4588,12 +2735,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "fleuve2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "huile2"
+                "Égypte"
               ]
             }
           ],
@@ -4601,65 +2743,9 @@
           "mode": "typing"
         },
         "seed": 91,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 92,
-      "gridRow": 6,
-      "verseId": "Demo.2.6",
-      "question": {
-        "fingerprint": "26074a99075aed6fdefa072296047892",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le raisin2 et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du miel2 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.2.6",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.2.6"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "ble2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "orge2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 92,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4667,13 +2753,13 @@
       "gridRow": 4,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "688d1919c1f6a804f774b52034c483c1",
+        "fingerprint": "ebcd94f84275b79a7b63841386fb83a2",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le nuage3 et le fleuve3, avec le ",
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; ",
             "kind": "text"
           },
           {
@@ -4681,7 +2767,7 @@
             "kind": "blank"
           },
           {
-            "text": " près du huile3 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4694,7 +2780,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "temple3"
+                "Moïse"
               ]
             }
           ],
@@ -4702,8 +2788,9 @@
           "mode": "typing"
         },
         "seed": 93,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4711,13 +2798,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "c031d6a5b50a0d93351d673a027dd8d0",
+        "fingerprint": "034a46dfad4ce280155efcef4f6ba47a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le ",
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; ",
             "kind": "text"
           },
           {
@@ -4725,15 +2812,7 @@
             "kind": "blank"
           },
           {
-            "text": " et le montagne, avec le vallee près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4746,12 +2825,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "sable"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "jardin"
+                "Moïse"
               ]
             }
           ],
@@ -4759,65 +2833,9 @@
           "mode": "typing"
         },
         "seed": 94,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 95,
-      "gridRow": 6,
-      "verseId": "Demo.3.2",
-      "question": {
-        "fingerprint": "13cd4497caadc590dafc7e52f4d508a5",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le lait et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du encens dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.3.2",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.3.2"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "farine"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "sel"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 95,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4825,13 +2843,13 @@
       "gridRow": 4,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "98346f749b962c739d426c5428c47619",
+        "fingerprint": "eb99fad89b35e14d4858a8e8bae8a127",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du ",
+            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 ; ",
             "kind": "text"
           },
           {
@@ -4839,7 +2857,7 @@
             "kind": "blank"
           },
           {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4852,7 +2870,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "jardin1"
+                "Israël"
               ]
             }
           ],
@@ -4860,8 +2878,9 @@
           "mode": "typing"
         },
         "seed": 96,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4869,13 +2888,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "15d69b40bbf738855abd8e4ac845aca9",
+        "fingerprint": "62253e58689c67cf1ab5a27cfcb5412f",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le lait1 et le ",
+            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 ; ",
             "kind": "text"
           },
           {
@@ -4883,15 +2902,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le sel1 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4904,12 +2915,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "farine1"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "encens1"
+                "Égypte"
               ]
             }
           ],
@@ -4917,65 +2923,9 @@
           "mode": "typing"
         },
         "seed": 97,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
-      }
-    },
-    {
-      "seed": 98,
-      "gridRow": 6,
-      "verseId": "Demo.3.5",
-      "question": {
-        "fingerprint": "547e71f276015a66d796083c74530ece",
-        "pattern_id": "fill_blank_typed",
-        "grid_row": 6,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
-        "passage": [
-          {
-            "text": "Voici le sable2 et le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 0,
-            "kind": "blank"
-          },
-          {
-            "text": ", avec le ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " près du jardin2 dans le récit.",
-            "kind": "text"
-          }
-        ],
-        "passage_verse_id": "Demo.3.5",
-        "context_verse_ids": [],
-        "support_verse_ids": [
-          "Demo.3.5"
-        ],
-        "answer_key": {
-          "blanks": [
-            {
-              "accepted_forms": [
-                "montagne2"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "vallee2"
-              ]
-            }
-          ],
-          "severity": "normal",
-          "mode": "typing"
-        },
-        "seed": 98,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4983,13 +2933,13 @@
       "gridRow": 4,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "055062bff11505a79ef146107b85a5bf",
+        "fingerprint": "bd1116e34d998cb35020ae79490fb13a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 4,
         "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le lait2 et le ",
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; ",
             "kind": "text"
           },
           {
@@ -4997,7 +2947,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le sel2 près du encens2 dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -5010,7 +2960,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "farine2"
+                "Moïse"
               ]
             }
           ],
@@ -5018,8 +2968,9 @@
           "mode": "typing"
         },
         "seed": 99,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -5027,13 +2978,13 @@
       "gridRow": 5,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "7271f94393251242ffda9db3f90d58a8",
+        "fingerprint": "5f60b497d78a8ebbff945ea5166bdf7a",
         "pattern_id": "fill_blank_typed",
         "grid_row": 5,
-        "prompt": "Complétez le verset en tapant les mots manquants.",
+        "prompt": "Complétez le verset en tapant le mot manquant.",
         "passage": [
           {
-            "text": "Voici le sable3 et le ",
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; ",
             "kind": "text"
           },
           {
@@ -5041,15 +2992,7 @@
             "kind": "blank"
           },
           {
-            "text": ", avec le vallee3 près du ",
-            "kind": "text"
-          },
-          {
-            "blank_index": 1,
-            "kind": "blank"
-          },
-          {
-            "text": " dans le récit.",
+            "text": " est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -5062,12 +3005,7 @@
           "blanks": [
             {
               "accepted_forms": [
-                "montagne3"
-              ]
-            },
-            {
-              "accepted_forms": [
-                "jardin3"
+                "Abraham"
               ]
             }
           ],
@@ -5075,8 +3013,1494 @@
           "mode": "typing"
         },
         "seed": 100,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 102,
+      "gridRow": 4,
+      "verseId": "Demo.4.2",
+      "question": {
+        "fingerprint": "540f361cd6c93b1a745b5e2f22fb9a57",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le parchemin et le sceptre, avec le couronne près du armure ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.2"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 102,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 103,
+      "gridRow": 5,
+      "verseId": "Demo.4.3",
+      "question": {
+        "fingerprint": "28083d7a7c937bd142507a99ec478da2",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le porte1 et le lampe1, avec le table1 près du pain1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.3"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Égypte"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 103,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 105,
+      "gridRow": 4,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "c9cd6e87135fc4422b7f3418dfb3e4a1",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Moïse"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 105,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 106,
+      "gridRow": 5,
+      "verseId": "Demo.4.6",
+      "question": {
+        "fingerprint": "6ef339644ee5da7286ef445959081427",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.6"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Abraham"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 106,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 108,
+      "gridRow": 4,
+      "verseId": "Demo.5.1",
+      "question": {
+        "fingerprint": "5a08a2b046f9a7c9f01a2760ee5075ee",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le fruit et le arbre, avec le rocher près du source ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.1"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 108,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 109,
+      "gridRow": 5,
+      "verseId": "Demo.5.2",
+      "question": {
+        "fingerprint": "897bfc7ad992e1b3cf67369ea5a6ec36",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le epee et le bouclier, avec le casque près du sandale ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.2"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Égypte"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 109,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 111,
+      "gridRow": 4,
+      "verseId": "Demo.5.4",
+      "question": {
+        "fingerprint": "5adac26018ed1474a6da3c23aaf7f49f",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.4"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Moïse"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 111,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 112,
+      "gridRow": 5,
+      "verseId": "Demo.5.5",
+      "question": {
+        "fingerprint": "86b6ff5e7e4c5260c9fbfd934e585ca0",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.5"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Abraham"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 112,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 114,
+      "gridRow": 4,
+      "verseId": "Demo.6.1",
+      "question": {
+        "fingerprint": "2ce327efecbb5fcdddd58fdde67fe97d",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le navire et le ancre, avec le voile près du filet ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.1"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Égypte"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 114,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 115,
+      "gridRow": 5,
+      "verseId": "Demo.6.2",
+      "question": {
+        "fingerprint": "69e3685f9b1e5c44d4ef51ebdc40477d",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.2"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 115,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 117,
+      "gridRow": 4,
+      "verseId": "Demo.6.4",
+      "question": {
+        "fingerprint": "e5e18b6fc18ef05548ee3d2bbb385de3",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.4"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Abraham"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 117,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 118,
+      "gridRow": 5,
+      "verseId": "Demo.6.5",
+      "question": {
+        "fingerprint": "83ac348d6c2d243313dd31dc1f121bb6",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le navire2 et le ancre2, avec le voile2 près du filet2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.5"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 118,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 120,
+      "gridRow": 4,
+      "verseId": "Demo.1.1",
+      "question": {
+        "fingerprint": "de9bd4033fa11d607a5b0bcad0d385cf",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le maison et le chemin, avec le soleil près du pierre ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.1"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Égypte"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 120,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 121,
+      "gridRow": 5,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "4b891001b4290043f40eed68710461d6",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 121,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 123,
+      "gridRow": 4,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "f19644d8535a931fccbcfa4669b7dd28",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Abraham"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 123,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 124,
+      "gridRow": 5,
+      "verseId": "Demo.1.5",
+      "question": {
+        "fingerprint": "b2467962393b6445b64c27fae0095d6a",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.5"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 124,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 126,
+      "gridRow": 4,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "a183a4e2be0327b120f18e980b9cbf26",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 126,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 127,
+      "gridRow": 5,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "b0f5f48e225dcf89ecb062968b429350",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 127,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 129,
+      "gridRow": 4,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "3ace0c432847c303153fec7c745d45ce",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Abraham"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 129,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 130,
+      "gridRow": 5,
+      "verseId": "Demo.2.4",
+      "question": {
+        "fingerprint": "0be5df23182743e15995cd31c5cf90b7",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.4"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 130,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 132,
+      "gridRow": 4,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "4da529cf363d52c659437fc524247d08",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 132,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 133,
+      "gridRow": 5,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "ebcd94f84275b79a7b63841386fb83a2",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Moïse"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 133,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 135,
+      "gridRow": 4,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "01512b0ed12102383c1c996875872d6d",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, avec le sel près du encens ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Abraham"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 135,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 136,
+      "gridRow": 5,
+      "verseId": "Demo.3.3",
+      "question": {
+        "fingerprint": "eb99fad89b35e14d4858a8e8bae8a127",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.3"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 136,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 138,
+      "gridRow": 4,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "83ae6f317c3e49ab58e5aa7e1c8e81a9",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 138,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 139,
+      "gridRow": 5,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "bd1116e34d998cb35020ae79490fb13a",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Moïse"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 139,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 141,
+      "gridRow": 4,
+      "verseId": "Demo.4.1",
+      "question": {
+        "fingerprint": "0d80438492629d4d6dbb3010d80095aa",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le porte et le lampe, avec le table près du pain ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.1"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Abraham"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 141,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 142,
+      "gridRow": 5,
+      "verseId": "Demo.4.2",
+      "question": {
+        "fingerprint": "540f361cd6c93b1a745b5e2f22fb9a57",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le parchemin et le sceptre, avec le couronne près du armure ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.2"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 142,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 144,
+      "gridRow": 4,
+      "verseId": "Demo.4.4",
+      "question": {
+        "fingerprint": "2f70cc58b246d9aafb7b58fb531f102e",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.4"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 144,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 145,
+      "gridRow": 5,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "c9cd6e87135fc4422b7f3418dfb3e4a1",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Moïse"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 145,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 147,
+      "gridRow": 4,
+      "verseId": "Demo.4.7",
+      "question": {
+        "fingerprint": "3dde5f61afe28222bbb0e218b0731bcf",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le porte3 et le lampe3, avec le table3 près du pain3 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.7"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 147,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 148,
+      "gridRow": 5,
+      "verseId": "Demo.5.1",
+      "question": {
+        "fingerprint": "5a08a2b046f9a7c9f01a2760ee5075ee",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 5,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le fruit et le arbre, avec le rocher près du source ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.1"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "Israël"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 148,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 150,
+      "gridRow": 4,
+      "verseId": "Demo.5.3",
+      "question": {
+        "fingerprint": "2557c7894063eb155df47d695952f33b",
+        "pattern_id": "fill_blank_typed",
+        "grid_row": 4,
+        "prompt": "Complétez le verset en tapant le mot manquant.",
+        "passage": [
+          {
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; ",
+            "kind": "text"
+          },
+          {
+            "blank_index": 0,
+            "kind": "blank"
+          },
+          {
+            "text": " est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.3"
+        ],
+        "answer_key": {
+          "blanks": [
+            {
+              "accepted_forms": [
+                "David"
+              ]
+            }
+          ],
+          "severity": "lenient",
+          "mode": "typing"
+        },
+        "seed": 150,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     }
   ]

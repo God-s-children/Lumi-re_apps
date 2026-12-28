@@ -146,9 +146,18 @@ class InMemoryCorpus implements CorpusRepository {
             difficulty: v.id == 'Mark.4.39' ? 0.2 : 0.5,
             level: level1.contains('${v.chapter}.${v.number}') ? 1 : 2,
             maskableWords: switch (v.id) {
+              'Mark.1.1' => [
+                word(v.id, 'Jésus-Christ', MaskableCategory.properName, 0.9),
+              ],
+              'Mark.1.2' => [
+                word(v.id, 'Ésaïe', MaskableCategory.properName, 0.9),
+              ],
               'Mark.1.3' => [
                 word(v.id, 'désert', MaskableCategory.other, 0.7),
                 word(v.id, 'Seigneur', MaskableCategory.divineTitle, 0.6),
+              ],
+              'Mark.4.35' => [
+                word(v.id, 'Jésus', MaskableCategory.properName, 0.9),
               ],
               'Mark.4.37' => [
                 word(v.id, 'tourbillon', MaskableCategory.other, 0.7),

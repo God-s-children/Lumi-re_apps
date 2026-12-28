@@ -55,8 +55,9 @@ void main() {
   });
 
   test('déterminisme : même graine → même question', () async {
-    final a = (await gen('Mark.4.39', 4, 42))!;
-    final b = (await gen('Mark.4.39', 4, 42))!;
+    // Nom propre masquable requis (générateur v10).
+    final a = (await gen('Mark.1.2', 4, 42))!;
+    final b = (await gen('Mark.1.2', 4, 42))!;
     expect(a, b);
   });
 
@@ -128,10 +129,10 @@ void main() {
     expect(questionProblems(q, verses: verses), isEmpty);
   });
 
-  test('InMemoryCorpus : Mark.1.3 en ligne 4', () async {
+  test('InMemoryCorpus : Mark.1.2 en ligne 4', () async {
     final mem = InMemoryCorpus.markSample();
-    final verse = (await mem.verse('Mark.1.3'))!;
-    final ann = (await mem.annotation('Mark.1.3'))!;
+    final verse = (await mem.verse('Mark.1.2'))!;
+    final ann = (await mem.annotation('Mark.1.2'))!;
     final q = generateFillBlankTyped(
       verse: verse,
       annotation: ann,

@@ -1,0 +1,5207 @@
+{
+  "generatorVersion": "10",
+  "patternId": "intruder",
+  "bookId": "Demo",
+  "entries": [
+    {
+      "seed": 1,
+      "gridRow": 2,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "f147080a6f755f9f624191b9d6a026b6",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 1,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 2,
+      "gridRow": 2,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "9ffc2bd99f9cc179022a123e9f06ccd0",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 2,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 3,
+      "gridRow": 2,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "4a00c10ac4c6b05ffd6abfe42f04fad6",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 3,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 6,
+      "gridRow": 2,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "11959518342c372bb56191c60613cd85",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 6,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 7,
+      "gridRow": 2,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "75ff9ff1c9b0e87105317afa4ee671b5",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 7,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 8,
+      "gridRow": 2,
+      "verseId": "Demo.2.2",
+      "question": {
+        "fingerprint": "29af1945b7e03d153944169ecbd437c7",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 8,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 9,
+      "gridRow": 2,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "d4da64cb79ca21aa5e6c3f14769936d2",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 9,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 12,
+      "gridRow": 2,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "d06402c8eb1ed6782965c3b0a071623f",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 12,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 13,
+      "gridRow": 2,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "e9fbd0d2d21e679c98f4d09a43fcffe3",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 13,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 14,
+      "gridRow": 2,
+      "verseId": "Demo.3.1",
+      "question": {
+        "fingerprint": "d1c29693aac4c5e319c10d739244dfc1",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 14,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 15,
+      "gridRow": 2,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "f72eb2baea9136e688df26a26316278c",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, avec le sel près du encens ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 15,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 18,
+      "gridRow": 2,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "0838f24a0069d8848e7569d0df3f8eff",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 18,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 19,
+      "gridRow": 2,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "392b925b2e250695dedac042c9547487",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 19,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 20,
+      "gridRow": 2,
+      "verseId": "Demo.3.7",
+      "question": {
+        "fingerprint": "870b487045d9fc05fafcef9a123a02df",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 20,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 21,
+      "gridRow": 2,
+      "verseId": "Demo.4.1",
+      "question": {
+        "fingerprint": "dba40be13a92fdabee797b811bd17e9d",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte et le lampe, avec le table près du pain ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 21,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 24,
+      "gridRow": 2,
+      "verseId": "Demo.4.4",
+      "question": {
+        "fingerprint": "7dbd53a44d78956c613759419603552b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 24,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 25,
+      "gridRow": 2,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "06a46f9c4e107661345db2ebd67c5946",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 25,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 26,
+      "gridRow": 2,
+      "verseId": "Demo.4.6",
+      "question": {
+        "fingerprint": "6a9496c565bec735acfa3f1e768ec9da",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 26,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 30,
+      "gridRow": 2,
+      "verseId": "Demo.5.3",
+      "question": {
+        "fingerprint": "0c0b102a2b74b6308e768697ffb31b8f",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 30,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 31,
+      "gridRow": 2,
+      "verseId": "Demo.5.4",
+      "question": {
+        "fingerprint": "0f2822f1bb1e1f34ee47fd649838a988",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 31,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 32,
+      "gridRow": 2,
+      "verseId": "Demo.5.5",
+      "question": {
+        "fingerprint": "3bb2839a03687052a678af3fbc960283",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 32,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 35,
+      "gridRow": 2,
+      "verseId": "Demo.6.2",
+      "question": {
+        "fingerprint": "07a241aa84907eaf81e786fa2845c963",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 35,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 36,
+      "gridRow": 2,
+      "verseId": "Demo.6.3",
+      "question": {
+        "fingerprint": "90a75720732f0f199dac684b5551df5d",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 36,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 37,
+      "gridRow": 2,
+      "verseId": "Demo.6.4",
+      "question": {
+        "fingerprint": "9b7ef0b3861539ef2303b7f3e49dd945",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 37,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 41,
+      "gridRow": 2,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "f147080a6f755f9f624191b9d6a026b6",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 41,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 42,
+      "gridRow": 2,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "c0ff371f7472a92b05581912d1aaa475",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 42,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 43,
+      "gridRow": 2,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "4a00c10ac4c6b05ffd6abfe42f04fad6",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 43,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 46,
+      "gridRow": 2,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "11959518342c372bb56191c60613cd85",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 46,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 47,
+      "gridRow": 2,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "75ff9ff1c9b0e87105317afa4ee671b5",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 47,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 48,
+      "gridRow": 2,
+      "verseId": "Demo.2.2",
+      "question": {
+        "fingerprint": "71f87314ca9a6ee5c3fd58539ae22b7b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 48,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 49,
+      "gridRow": 2,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "97250ab339fb001c8abf4d8596cfa224",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 49,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 52,
+      "gridRow": 2,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "d06402c8eb1ed6782965c3b0a071623f",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 52,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 53,
+      "gridRow": 2,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "2514ad7efcc53a97d7b2fb3fbc7fa6a8",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 53,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 54,
+      "gridRow": 2,
+      "verseId": "Demo.3.1",
+      "question": {
+        "fingerprint": "d1c29693aac4c5e319c10d739244dfc1",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 54,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 55,
+      "gridRow": 2,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "f72eb2baea9136e688df26a26316278c",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, avec le sel près du encens ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 55,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 58,
+      "gridRow": 2,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "0838f24a0069d8848e7569d0df3f8eff",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 58,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 59,
+      "gridRow": 2,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "9b329efea4a7d69adb8baabd435dae7d",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 59,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 60,
+      "gridRow": 2,
+      "verseId": "Demo.3.7",
+      "question": {
+        "fingerprint": "870b487045d9fc05fafcef9a123a02df",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 60,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 61,
+      "gridRow": 2,
+      "verseId": "Demo.4.1",
+      "question": {
+        "fingerprint": "4e487eab08542085373fc263a5f899ae",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte et le lampe, avec le table près du pain ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 61,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 64,
+      "gridRow": 2,
+      "verseId": "Demo.4.4",
+      "question": {
+        "fingerprint": "7dbd53a44d78956c613759419603552b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 64,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 65,
+      "gridRow": 2,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "06a46f9c4e107661345db2ebd67c5946",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 65,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 66,
+      "gridRow": 2,
+      "verseId": "Demo.4.6",
+      "question": {
+        "fingerprint": "6a9496c565bec735acfa3f1e768ec9da",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 66,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 70,
+      "gridRow": 2,
+      "verseId": "Demo.5.3",
+      "question": {
+        "fingerprint": "0c0b102a2b74b6308e768697ffb31b8f",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 70,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 71,
+      "gridRow": 2,
+      "verseId": "Demo.5.4",
+      "question": {
+        "fingerprint": "0f2822f1bb1e1f34ee47fd649838a988",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 71,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 72,
+      "gridRow": 2,
+      "verseId": "Demo.5.5",
+      "question": {
+        "fingerprint": "3bb2839a03687052a678af3fbc960283",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 72,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 75,
+      "gridRow": 2,
+      "verseId": "Demo.6.2",
+      "question": {
+        "fingerprint": "07a241aa84907eaf81e786fa2845c963",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 75,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 76,
+      "gridRow": 2,
+      "verseId": "Demo.6.3",
+      "question": {
+        "fingerprint": "3a832ebfc45cd5aa9984ef95817ac95b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 76,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 77,
+      "gridRow": 2,
+      "verseId": "Demo.6.4",
+      "question": {
+        "fingerprint": "e92c3387ee9dcd3b1d3446a5b17e7346",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 77,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 81,
+      "gridRow": 2,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "9e2b0aca48036c7061ba60e8820b40f4",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 81,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 82,
+      "gridRow": 2,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "9ffc2bd99f9cc179022a123e9f06ccd0",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 82,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 83,
+      "gridRow": 2,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "4a00c10ac4c6b05ffd6abfe42f04fad6",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 83,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 86,
+      "gridRow": 2,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "11959518342c372bb56191c60613cd85",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 86,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 87,
+      "gridRow": 2,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "07fe4626a0990a0970df1b7e585e31d3",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 87,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 88,
+      "gridRow": 2,
+      "verseId": "Demo.2.2",
+      "question": {
+        "fingerprint": "71f87314ca9a6ee5c3fd58539ae22b7b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 88,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 89,
+      "gridRow": 2,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "97250ab339fb001c8abf4d8596cfa224",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 89,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 92,
+      "gridRow": 2,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "df2c50eb10b0156ece85bece033bd96b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 92,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 93,
+      "gridRow": 2,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "2514ad7efcc53a97d7b2fb3fbc7fa6a8",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 93,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 94,
+      "gridRow": 2,
+      "verseId": "Demo.3.1",
+      "question": {
+        "fingerprint": "78fbc9d939e71757e6c1b8fe2df1dbe3",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 94,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 95,
+      "gridRow": 2,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "f72eb2baea9136e688df26a26316278c",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, avec le sel près du encens ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 95,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 98,
+      "gridRow": 2,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "4dde23c476b8834538dcb3164c077ff4",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 98,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 99,
+      "gridRow": 2,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "392b925b2e250695dedac042c9547487",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 99,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 100,
+      "gridRow": 2,
+      "verseId": "Demo.3.7",
+      "question": {
+        "fingerprint": "870b487045d9fc05fafcef9a123a02df",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 100,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 101,
+      "gridRow": 2,
+      "verseId": "Demo.4.1",
+      "question": {
+        "fingerprint": "4e487eab08542085373fc263a5f899ae",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte et le lampe, avec le table près du pain ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 101,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 104,
+      "gridRow": 2,
+      "verseId": "Demo.4.4",
+      "question": {
+        "fingerprint": "87afccb2eb4fd75343fa27faa67c6aa8",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 104,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 105,
+      "gridRow": 2,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "06a46f9c4e107661345db2ebd67c5946",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 105,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 106,
+      "gridRow": 2,
+      "verseId": "Demo.4.6",
+      "question": {
+        "fingerprint": "cb369a5ebf8613d839d8ed51f1273fe4",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 106,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 110,
+      "gridRow": 2,
+      "verseId": "Demo.5.3",
+      "question": {
+        "fingerprint": "79f51f3df85212243bd9c739e087b439",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 110,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 111,
+      "gridRow": 2,
+      "verseId": "Demo.5.4",
+      "question": {
+        "fingerprint": "0f2822f1bb1e1f34ee47fd649838a988",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 111,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 112,
+      "gridRow": 2,
+      "verseId": "Demo.5.5",
+      "question": {
+        "fingerprint": "3bb2839a03687052a678af3fbc960283",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 112,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 115,
+      "gridRow": 2,
+      "verseId": "Demo.6.2",
+      "question": {
+        "fingerprint": "4e13b7c98b3ec0cb4af09eb05bd876e7",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 115,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 116,
+      "gridRow": 2,
+      "verseId": "Demo.6.3",
+      "question": {
+        "fingerprint": "90a75720732f0f199dac684b5551df5d",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 116,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 117,
+      "gridRow": 2,
+      "verseId": "Demo.6.4",
+      "question": {
+        "fingerprint": "e92c3387ee9dcd3b1d3446a5b17e7346",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 117,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 121,
+      "gridRow": 2,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "9e2b0aca48036c7061ba60e8820b40f4",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 121,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 122,
+      "gridRow": 2,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "c0ff371f7472a92b05581912d1aaa475",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 122,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 123,
+      "gridRow": 2,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "4a00c10ac4c6b05ffd6abfe42f04fad6",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 123,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 126,
+      "gridRow": 2,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "098468519491f45bc78d580595ce59ab",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 126,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 127,
+      "gridRow": 2,
+      "verseId": "Demo.2.1",
+      "question": {
+        "fingerprint": "07fe4626a0990a0970df1b7e585e31d3",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 127,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 128,
+      "gridRow": 2,
+      "verseId": "Demo.2.2",
+      "question": {
+        "fingerprint": "71f87314ca9a6ee5c3fd58539ae22b7b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 128,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 129,
+      "gridRow": 2,
+      "verseId": "Demo.2.3",
+      "question": {
+        "fingerprint": "97250ab339fb001c8abf4d8596cfa224",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 129,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 132,
+      "gridRow": 2,
+      "verseId": "Demo.2.6",
+      "question": {
+        "fingerprint": "df2c50eb10b0156ece85bece033bd96b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 132,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 133,
+      "gridRow": 2,
+      "verseId": "Demo.2.7",
+      "question": {
+        "fingerprint": "e9fbd0d2d21e679c98f4d09a43fcffe3",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.2.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.2.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 133,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 134,
+      "gridRow": 2,
+      "verseId": "Demo.3.1",
+      "question": {
+        "fingerprint": "d1c29693aac4c5e319c10d739244dfc1",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 134,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 135,
+      "gridRow": 2,
+      "verseId": "Demo.3.2",
+      "question": {
+        "fingerprint": "f72eb2baea9136e688df26a26316278c",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait et le farine, avec le sel près du encens ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 135,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 138,
+      "gridRow": 2,
+      "verseId": "Demo.3.5",
+      "question": {
+        "fingerprint": "4dde23c476b8834538dcb3164c077ff4",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 138,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 139,
+      "gridRow": 2,
+      "verseId": "Demo.3.6",
+      "question": {
+        "fingerprint": "9b329efea4a7d69adb8baabd435dae7d",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 139,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 140,
+      "gridRow": 2,
+      "verseId": "Demo.3.7",
+      "question": {
+        "fingerprint": "870b487045d9fc05fafcef9a123a02df",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.3.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.3.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 140,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 141,
+      "gridRow": 2,
+      "verseId": "Demo.4.1",
+      "question": {
+        "fingerprint": "dba40be13a92fdabee797b811bd17e9d",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte et le lampe, avec le table près du pain ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.1",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.1"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 141,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 144,
+      "gridRow": 2,
+      "verseId": "Demo.4.4",
+      "question": {
+        "fingerprint": "7dbd53a44d78956c613759419603552b",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 144,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 145,
+      "gridRow": 2,
+      "verseId": "Demo.4.5",
+      "question": {
+        "fingerprint": "c580ad1d0a3fed7aef23f3b12a061f8f",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 145,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 146,
+      "gridRow": 2,
+      "verseId": "Demo.4.6",
+      "question": {
+        "fingerprint": "6a9496c565bec735acfa3f1e768ec9da",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.4.6",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.4.6"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 146,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 150,
+      "gridRow": 2,
+      "verseId": "Demo.5.3",
+      "question": {
+        "fingerprint": "79f51f3df85212243bd9c739e087b439",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 150,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 151,
+      "gridRow": 2,
+      "verseId": "Demo.5.4",
+      "question": {
+        "fingerprint": "ec40ffe90678f627885cecea7077e923",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 1,
+          "mode": "choice"
+        },
+        "seed": 151,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 152,
+      "gridRow": 2,
+      "verseId": "Demo.5.5",
+      "question": {
+        "fingerprint": "d8f65d8a151fe222f5373a8e0358d358",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.5.5",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.5.5"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 152,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 155,
+      "gridRow": 2,
+      "verseId": "Demo.6.2",
+      "question": {
+        "fingerprint": "4e13b7c98b3ec0cb4af09eb05bd876e7",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 155,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 156,
+      "gridRow": 2,
+      "verseId": "Demo.6.3",
+      "question": {
+        "fingerprint": "90a75720732f0f199dac684b5551df5d",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 156,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 157,
+      "gridRow": 2,
+      "verseId": "Demo.6.4",
+      "question": {
+        "fingerprint": "9b7ef0b3861539ef2303b7f3e49dd945",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.6.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.6.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 157,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 161,
+      "gridRow": 2,
+      "verseId": "Demo.1.2",
+      "question": {
+        "fingerprint": "9e2b0aca48036c7061ba60e8820b40f4",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.2",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.2"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 161,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 162,
+      "gridRow": 2,
+      "verseId": "Demo.1.3",
+      "question": {
+        "fingerprint": "c0ff371f7472a92b05581912d1aaa475",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.3",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.3"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "Moïse"
+              ]
+            }
+          ],
+          "correct_index": 0,
+          "mode": "choice"
+        },
+        "seed": 162,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 163,
+      "gridRow": 2,
+      "verseId": "Demo.1.4",
+      "question": {
+        "fingerprint": "4a00c10ac4c6b05ffd6abfe42f04fad6",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.4",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.4"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            }
+          ],
+          "correct_index": 3,
+          "mode": "choice"
+        },
+        "seed": 163,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    },
+    {
+      "seed": 166,
+      "gridRow": 2,
+      "verseId": "Demo.1.7",
+      "question": {
+        "fingerprint": "098468519491f45bc78d580595ce59ab",
+        "pattern_id": "intruder",
+        "grid_row": 2,
+        "prompt": "Lequel de ces personnages n’apparaît PAS dans le livre Demo ?",
+        "passage": [
+          {
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
+            "kind": "text"
+          }
+        ],
+        "passage_verse_id": "Demo.1.7",
+        "context_verse_ids": [],
+        "support_verse_ids": [
+          "Demo.1.7"
+        ],
+        "answer_key": {
+          "choices": [
+            {
+              "parts": [
+                "Jean"
+              ]
+            },
+            {
+              "parts": [
+                "David"
+              ]
+            },
+            {
+              "parts": [
+                "Abraham"
+              ]
+            },
+            {
+              "parts": [
+                "Pierre"
+              ]
+            }
+          ],
+          "correct_index": 2,
+          "mode": "choice"
+        },
+        "seed": 166,
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
+      }
+    }
+  ]
+}

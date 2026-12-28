@@ -40,10 +40,7 @@ Map<String, Object?> questionPublique(Question question) {
       'choix': [for (final choix in cle.choices) choix.label],
     if (cle is TypingAnswerKey) 'trous': cle.blanks.length,
     if (cle is OrderingAnswerKey) 'elements': cle.items,
-    if (cle is MatchingAnswerKey) ...{
-      'gauche': cle.left,
-      'droite': cle.right,
-    },
+    if (cle is MatchingAnswerKey) ...{'gauche': cle.left, 'droite': cle.right},
   };
 }
 

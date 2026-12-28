@@ -112,8 +112,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     ];
     // Grands livres : privilégier les versets marquants (notoriété). Les
     // petits pools gardent tous les candidats pour ne pas épuiser le niveau.
-    final filteredUnseen =
-        allUnseen.length >= quizNotorietyFilterMinCandidates
+    final filteredUnseen = allUnseen.length >= quizNotorietyFilterMinCandidates
         ? [
             for (final a in allUnseen)
               if (a.notoriety >= quizMinNotoriety) a,
@@ -235,32 +234,37 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
   }) async {
     final pool = await _preparedPool(request.bookId);
     if (pool.length < length) return null;
-    final picked = pickPreparedForSeries(
+    // On tire large : une entrée invalide (verset absent, payload
+    // incomplet) est sautée, sans abandonner toute la série.
+    final candidates = pickPreparedForSeries(
       pool: pool,
       level: request.level,
-      length: length,
+      length: pool.length,
       seed: seed,
     );
-    if (picked.length < length) return null;
+    if (candidates.length < length) return null;
 
     final corpusVersion = (await corpus.manifest()).corpusVersion;
     final questions = <Question>[];
-    for (var i = 0; i < picked.length; i++) {
-      final p = picked[i];
+    var slot = 0;
+    for (final p in candidates) {
+      if (questions.length >= length) break;
       final verse = await corpus.verse(p.supportVerseId);
       final q = preparedToQuestion(
         prepared: p,
         gridRow: gridRow,
-        seed: questionSeed(seed, i),
+        seed: questionSeed(seed, slot),
         corpusVersion: corpusVersion,
         passageVerse: verse,
       );
-      if (q == null) return null;
+      slot++;
+      if (q == null) continue;
       // La vérité des références est validée hors ligne (validate_bank.py) ;
       // le fixture de test n'a pas tous les versets du livre.
-      if (questionProblems(q).isNotEmpty) return null;
+      if (questionProblems(q).isNotEmpty) continue;
       questions.add(q);
     }
+    if (questions.length < length) return null;
     return Series(
       id: request.seriesId,
       bookId: request.bookId,
@@ -628,7 +632,8 @@ bool _patternPossible(
       // Un événement du niveau suffit : les autres le complètent (#229).
       return inLevel.any((s) => bySeq[s]!.length >= need);
     case PatternId.intruder:
-      return ctx.properNames.length >= gridRowSettings(ctx.gridRow).choiceCount &&
+      return ctx.properNames.length >=
+              gridRowSettings(ctx.gridRow).choiceCount &&
           remaining.isNotEmpty;
     case PatternId.bankMcq:
     case PatternId.bankTrueFalse:

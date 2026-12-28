@@ -213,9 +213,7 @@ class _VueQuestionState extends State<VueQuestion> {
     MatchingAnswerKey() =>
       _paires.any((i) => i == null)
           ? null
-          : UserAnswer.matching(
-              rightIndices: [for (final i in _paires) i!],
-            ),
+          : UserAnswer.matching(rightIndices: [for (final i in _paires) i!]),
   };
 
   void _valider() {
@@ -358,8 +356,7 @@ class _VueQuestionState extends State<VueQuestion> {
   List<Widget> _passage() {
     final q = widget.question;
     // Pour l'ordre, ces versets donneraient la réponse (D26).
-    if (q.patternId == PatternId.order ||
-        q.patternId == PatternId.bankOrder) {
+    if (q.patternId == PatternId.order || q.patternId == PatternId.bankOrder) {
       return const [];
     }
     final lecture = StylesLecture.of(context);
@@ -455,16 +452,15 @@ class _VueQuestionState extends State<VueQuestion> {
         :final left,
         :final right,
         :final correctRightIndices,
-      ) => ReponsePaires(
-        key: ValueKey(widget.question.fingerprint),
-        left: left,
-        right: right,
-        selectedRightIndices: _paires,
-        correctRightIndices: _repondu ? correctRightIndices : null,
-        onChanged: _repondu
-            ? (_) {}
-            : (v) => setState(() => _paires = v),
-      ),
+      ) =>
+        ReponsePaires(
+          key: ValueKey(widget.question.fingerprint),
+          left: left,
+          right: right,
+          selectedRightIndices: _paires,
+          correctRightIndices: _repondu ? correctRightIndices : null,
+          onChanged: _repondu ? (_) {} : (v) => setState(() => _paires = v),
+        ),
     };
   }
 

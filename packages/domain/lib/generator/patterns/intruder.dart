@@ -60,7 +60,8 @@ Question? generateIntruder({
     (byType[n.type.toLowerCase()] ??= []).add(n);
   }
   // Normalise les clés.
-  final personnes = byType['personne'] ?? byType['pers'] ?? const <ProperName>[];
+  final personnes =
+      byType['personne'] ?? byType['pers'] ?? const <ProperName>[];
   final lieux = byType['lieu'] ?? const <ProperName>[];
   final peuples = byType['peuple'] ?? const <ProperName>[];
 
@@ -148,9 +149,7 @@ Question? generateIntruderInEpisode({
   final need = settings.choiceCount;
   if (need < 2 || episodeTexts.isEmpty) return null;
 
-  final normalizedTexts = [
-    for (final t in episodeTexts) ' ${normaliser(t)} ',
-  ];
+  final normalizedTexts = [for (final t in episodeTexts) ' ${normaliser(t)} '];
   final personnes = [
     for (final n in lexicon)
       if (n.type.toLowerCase() == 'personne' || n.type == 'PERS') n,

@@ -143,12 +143,15 @@ InMemoryCorpus discoveryCorpus({
       ),
     );
 
-    MaskableWord mw(String form) {
+    MaskableWord mw(
+      String form, {
+      MaskableCategory category = MaskableCategory.other,
+    }) {
       final start = text.indexOf(form);
       return MaskableWord(
         start: start,
         end: start + form.length - 1,
-        category: MaskableCategory.other,
+        category: category,
         score: 0.8,
       );
     }
@@ -162,7 +165,14 @@ InMemoryCorpus discoveryCorpus({
         level: 1,
         sensitiveOutOfContext: sensitiveFirst && i == 0,
         excludedFromEpisode: excludedFromEpisode?.call(id) ?? false,
-        maskableWords: [mw(w1), mw(w2), mw(w3), mw(w4)],
+        // Nom propre biblique : requis pour TROU_CHOIX / TROU_LIBRE (v10).
+        maskableWords: [
+          mw(w1),
+          mw(w2),
+          mw(w3),
+          mw(w4),
+          mw(present, category: MaskableCategory.properName),
+        ],
       ),
     );
 

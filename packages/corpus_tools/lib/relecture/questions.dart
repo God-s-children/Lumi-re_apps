@@ -554,19 +554,15 @@ LigneQuestion ligneQuestion(String livre, Question question) {
       'Vrai | Faux',
       isTrue ? 'Vrai' : 'Faux',
     ),
-    MatchingAnswerKey(
-      :final left,
-      :final right,
-      :final correctRightIndices,
-    ) => (
-      [
-        for (var i = 0; i < left.length; i++) '${left[i]} / ${right[i]}',
-      ].join(' | '),
-      [
-        for (var i = 0; i < left.length; i++)
-          '${left[i]} ↔ ${right[correctRightIndices[i]]}',
-      ].join(' | '),
-    ),
+    MatchingAnswerKey(:final left, :final right, :final correctRightIndices) =>
+      (
+        [for (var i = 0; i < left.length; i++) '${left[i]} / ${right[i]}']
+            .join(' | '),
+        [
+          for (var i = 0; i < left.length; i++)
+            '${left[i]} ↔ ${right[correctRightIndices[i]]}',
+        ].join(' | '),
+      ),
   };
   return (
     livre: livre,

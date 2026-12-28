@@ -46,8 +46,7 @@ class ReponsePaires extends StatelessWidget {
                       filled: correctRightIndices != null,
                       fillColor: correctRightIndices == null
                           ? null
-                          : (selectedRightIndices[i] ==
-                                    correctRightIndices![i]
+                          : (selectedRightIndices[i] == correctRightIndices![i]
                                 ? scheme.primaryContainer
                                 : scheme.errorContainer),
                     ),

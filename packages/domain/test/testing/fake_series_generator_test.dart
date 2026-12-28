@@ -10,21 +10,18 @@ void main() {
   final versets = {for (final v in markSampleVerses) v.id: v};
 
   test('une question de chacun des patrons générés (hors banque)', () {
-    expect(
-      [...questions, ...longues].map((q) => q.patternId).toSet(),
-      {
-        PatternId.fillBlankChoice,
-        PatternId.fillBlankTyped,
-        PatternId.chapter,
-        PatternId.episode,
-        PatternId.order,
-        PatternId.who,
-        PatternId.trueFalse,
-        PatternId.verseEnding,
-        PatternId.nextVerse,
-        PatternId.intruder,
-      },
-    );
+    expect([...questions, ...longues].map((q) => q.patternId).toSet(), {
+      PatternId.fillBlankChoice,
+      PatternId.fillBlankTyped,
+      PatternId.chapter,
+      PatternId.episode,
+      PatternId.order,
+      PatternId.who,
+      PatternId.trueFalse,
+      PatternId.verseEnding,
+      PatternId.nextVerse,
+      PatternId.intruder,
+    });
   });
 
   test('chaque question passe le garde-fou de vérité', () {
@@ -61,15 +58,12 @@ void main() {
   });
 
   test('les modes de réponse : choix, saisie, remise en ordre, vrai/faux', () {
-    expect(
-      questions.map((q) => q.answerMode).toSet(),
-      {
-        AnswerMode.choice,
-        AnswerMode.typing,
-        AnswerMode.ordering,
-        AnswerMode.trueFalse,
-      },
-    );
+    expect(questions.map((q) => q.answerMode).toSet(), {
+      AnswerMode.choice,
+      AnswerMode.typing,
+      AnswerMode.ordering,
+      AnswerMode.trueFalse,
+    });
   });
 
   test('les citations affichées sont des extraits exacts des versets', () {

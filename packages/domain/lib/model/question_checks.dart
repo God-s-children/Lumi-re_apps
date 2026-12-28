@@ -120,8 +120,7 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
       // Générateur v10 : un verset clé par élément. Banque préparée : les
       // supports couvrent la référence, pas un événement chacun.
       if (q.patternId != PatternId.bankOrder &&
-          items.length !=
-              q.supportVerseIds.length + q.contextVerseIds.length) {
+          items.length != q.supportVerseIds.length + q.contextVerseIds.length) {
         problem('un verset clé par élément attendu');
       }
     case TrueFalseAnswerKey():

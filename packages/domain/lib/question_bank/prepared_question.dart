@@ -62,7 +62,9 @@ class PreparedQuestion {
         prompt: json['prompt'] as String,
         passageHint: json['passage_hint'] as String?,
         explanation: json['explanation'] as String,
-        tags: [for (final t in (json['tags'] as List? ?? const [])) t as String],
+        tags: [
+          for (final t in (json['tags'] as List? ?? const [])) t as String,
+        ],
         payload: {
           'answer': json['answer'],
           if (json['choices'] != null) 'choices': json['choices'],
@@ -137,12 +139,11 @@ Question? preparedToQuestion({
         return null;
       }
       final order = rng.shuffle([for (var i = 0; i < choices.length; i++) i]);
-      final shuffled = [for (final i in order) Choice(parts: [choices[i]])];
+      final shuffled = [
+        for (final i in order) Choice(parts: [choices[i]]),
+      ];
       final newCorrect = order.indexOf(correctIndex);
-      answerKey = AnswerKey.choice(
-        choices: shuffled,
-        correctIndex: newCorrect,
-      );
+      answerKey = AnswerKey.choice(choices: shuffled, correctIndex: newCorrect);
       if (prepared.type == 'fill_fact') {
         final correct = choices[correctIndex];
         final verseText = passageVerse?.text;
@@ -164,9 +165,7 @@ Question? preparedToQuestion({
           ];
         } else {
           passage = [
-            PassageSegment.text(
-              prepared.passageHint ?? prepared.reference,
-            ),
+            PassageSegment.text(prepared.passageHint ?? prepared.reference),
             const PassageSegment.blank(0),
           ];
         }
@@ -183,9 +182,7 @@ Question? preparedToQuestion({
       );
       passage = [
         PassageSegment.text(
-          passageVerse?.text ??
-              prepared.passageHint ??
-              prepared.reference,
+          passageVerse?.text ?? prepared.passageHint ?? prepared.reference,
         ),
       ];
     case 'order_events':
@@ -233,9 +230,7 @@ Question? preparedToQuestion({
       );
       passage = [
         PassageSegment.text(
-          passageVerse?.text ??
-              prepared.passageHint ??
-              prepared.reference,
+          passageVerse?.text ?? prepared.passageHint ?? prepared.reference,
         ),
       ];
     default:
@@ -294,11 +289,7 @@ List<PreparedQuestion> pickPreparedForSeries({
   final shuffledPreferred = Prng(seed).shuffle(preferred);
   final shuffledNearby = Prng(seed ^ 0x1111).shuffle(nearby);
   final shuffledRest = Prng(seed ^ 0x2222).shuffle(rest);
-  final candidates = [
-    ...shuffledPreferred,
-    ...shuffledNearby,
-    ...shuffledRest,
-  ];
+  final candidates = [...shuffledPreferred, ...shuffledNearby, ...shuffledRest];
   if (candidates.isEmpty) return const [];
 
   final out = <PreparedQuestion>[];
@@ -334,4 +325,3 @@ int _difficultyBand(int level) {
   if (level <= 7) return 2;
   return 3;
 }
-

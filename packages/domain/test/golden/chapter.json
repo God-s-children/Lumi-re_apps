@@ -1,5 +1,5 @@
 {
-  "generatorVersion": "9",
+  "generatorVersion": "10",
   "patternId": "chapter",
   "bookId": "Demo",
   "entries": [
@@ -8,13 +8,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "591a8729938c32d48f796f5f1d4a2de6",
+        "fingerprint": "32d7a78db33da234266c62147d9537f7",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger, avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -50,8 +50,9 @@
           "mode": "choice"
         },
         "seed": 1,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -59,13 +60,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "3f92f2a7ed9fa41dcae08fa8d6e8a74f",
+        "fingerprint": "a91858066711e54f3613befbde7400f5",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 dans le récit.",
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -101,8 +102,9 @@
           "mode": "choice"
         },
         "seed": 2,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -110,13 +112,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "91fb64bd9cdcf0895a06dad1290bbb50",
+        "fingerprint": "76c60595421abb9fe5071bbd0058696c",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 dans le récit.",
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -147,8 +149,9 @@
           "mode": "choice"
         },
         "seed": 3,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -156,13 +159,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "c3000bd222423c88a767833097b34194",
+        "fingerprint": "7302e69ce8a3804f3a79cc547e24a1ee",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 dans le récit.",
+            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -198,8 +201,9 @@
           "mode": "choice"
         },
         "seed": 4,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -207,13 +211,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "b02157e9ba934a7d5d302624b254be43",
+        "fingerprint": "af1f11fc7fe3c0764f7afc21342c3c5c",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 dans le récit.",
+            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -249,8 +253,9 @@
           "mode": "choice"
         },
         "seed": 5,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -258,13 +263,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "5b2d66f40dcf05fce1f68233a3f2cd10",
+        "fingerprint": "1a9823d7ec12f86fea3afd1fbd265afa",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 dans le récit.",
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -295,8 +300,9 @@
           "mode": "choice"
         },
         "seed": 6,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -304,13 +310,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "2376fdf5784890b6746125acaa285c59",
+        "fingerprint": "6fb0630224ddd99fe2e0e943cc0cd9a0",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve, avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -346,8 +352,9 @@
           "mode": "choice"
         },
         "seed": 7,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -355,13 +362,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "a4c04f5e6a3bda3381d6c1857d7058da",
+        "fingerprint": "5639cf1554160aaec1c159aa4d33d030",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble, avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -397,8 +404,9 @@
           "mode": "choice"
         },
         "seed": 8,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -406,13 +414,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "9932f7c87e1ae9f42bf15c1ca492f49a",
+        "fingerprint": "07b07984e61ab749848ef1e2bfd7502d",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -443,8 +451,9 @@
           "mode": "choice"
         },
         "seed": 9,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -452,13 +461,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "9120d088b11de13e8cb3fc6a2e10fa67",
+        "fingerprint": "2fb322ead8a6b6c43dd939378a2b8cdb",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 dans le récit.",
+            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -494,8 +503,9 @@
           "mode": "choice"
         },
         "seed": 10,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -503,13 +513,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "dcdb337cf5037bee2f72c3740d24a0fd",
+        "fingerprint": "6b927b7d7ab8792d6966b99fb2d0983b",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -545,8 +555,9 @@
           "mode": "choice"
         },
         "seed": 11,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -554,13 +565,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "724676481043264a70a3e3a0f85d6613",
+        "fingerprint": "e1012a79a053bd3904fefbfe4675337d",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 dans le récit.",
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -591,8 +602,9 @@
           "mode": "choice"
         },
         "seed": 12,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -600,13 +612,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "ce5330fe3ca91afadb70c4c07570eccf",
+        "fingerprint": "08852aeee2f97422e007fdeb91021084",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -642,8 +654,9 @@
           "mode": "choice"
         },
         "seed": 13,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -651,13 +664,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "5d3837073598895fd310ad9ad2ea3a28",
+        "fingerprint": "b6ad9cb0b0734d2df9decb698b6a827c",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne, avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -693,8 +706,9 @@
           "mode": "choice"
         },
         "seed": 14,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -702,13 +716,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "3fa1c94738e1ed91c4565cb05e03cc3e",
+        "fingerprint": "c9f57dd393fb9e51b01dc6e0c11bd637",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine, avec le sel près du encens dans le récit.",
+            "text": "Voici le lait et le farine, avec le sel près du encens ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -739,8 +753,9 @@
           "mode": "choice"
         },
         "seed": 15,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -748,13 +763,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "78000712acd8fa3d323febd1524ed656",
+        "fingerprint": "3631c4fe12670c6f0c2084ddff96a78f",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 dans le récit.",
+            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -790,8 +805,9 @@
           "mode": "choice"
         },
         "seed": 16,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -799,13 +815,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "8eb34e0c2b36fccdcaf1a4d995353517",
+        "fingerprint": "3dc8eff5c2bbd74787815e94923dc52a",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 dans le récit.",
+            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -841,8 +857,9 @@
           "mode": "choice"
         },
         "seed": 17,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -850,13 +867,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "1c53d85bd9b4ac17714e4e1e0e831267",
+        "fingerprint": "d08c5144c22da59cf0d5530822deb2d3",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 dans le récit.",
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -887,8 +904,9 @@
           "mode": "choice"
         },
         "seed": 18,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -896,13 +914,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "e22c1263311e23d930c577e12e3b8afb",
+        "fingerprint": "343d7aec56f2391c0c718b69a75f9d8b",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 dans le récit.",
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -938,8 +956,9 @@
           "mode": "choice"
         },
         "seed": 19,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -947,13 +966,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "05c696361aeaf352f39ea0d7359c1c1d",
+        "fingerprint": "0d6660cb6c5d9316f12a1efc3fab8e32",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 dans le récit.",
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -989,8 +1008,9 @@
           "mode": "choice"
         },
         "seed": 20,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -998,13 +1018,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "d5c2af311c726b86f2887d39b0363014",
+        "fingerprint": "d13c3bc50920152c9d0a4d9c0d8ebef4",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe, avec le table près du pain dans le récit.",
+            "text": "Voici le porte et le lampe, avec le table près du pain ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1035,8 +1055,9 @@
           "mode": "choice"
         },
         "seed": 21,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1044,13 +1065,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "85fd1d98ae45fcfc4b3ac99cc928b545",
+        "fingerprint": "2f4c72b7aad72650377e054db329fb0a",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre, avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin et le sceptre, avec le couronne près du armure ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1086,8 +1107,9 @@
           "mode": "choice"
         },
         "seed": 22,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1095,13 +1117,13 @@
       "gridRow": 3,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "9370d65a435cc48c4eb45af37d07bdae",
+        "fingerprint": "ae243d65e26c82750ff148483d914d5e",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte1 et le lampe1, avec le table1 près du pain1 dans le récit.",
+            "text": "Voici le porte1 et le lampe1, avec le table1 près du pain1 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1137,8 +1159,9 @@
           "mode": "choice"
         },
         "seed": 23,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1146,13 +1169,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "66e87fd5c88ed9ef92a47bbe83314bac",
+        "fingerprint": "707035890e0ac391f7c8a55d5a5c4ca4",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 dans le récit.",
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1183,8 +1206,9 @@
           "mode": "choice"
         },
         "seed": 24,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1192,13 +1216,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "aef129730fe3de9ed6f3c5f2469c83bc",
+        "fingerprint": "c4c42cb21fa1447d8b05904b9c2de808",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 dans le récit.",
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1234,8 +1258,9 @@
           "mode": "choice"
         },
         "seed": 25,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1243,13 +1268,13 @@
       "gridRow": 3,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "c764ed46cc15c5b16a31a0793c6d6522",
+        "fingerprint": "40450bc2009a52488cc535df3f353524",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 dans le récit.",
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1285,8 +1310,9 @@
           "mode": "choice"
         },
         "seed": 26,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1294,13 +1320,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "5d9860f6e99dda6b8b01b87ecc4cd082",
+        "fingerprint": "2a8b7f8587bc898ecb68a4ec57931f74",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte3 et le lampe3, avec le table3 près du pain3 dans le récit.",
+            "text": "Voici le porte3 et le lampe3, avec le table3 près du pain3 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1331,8 +1357,9 @@
           "mode": "choice"
         },
         "seed": 27,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1340,13 +1367,13 @@
       "gridRow": 2,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "5acb16ed95209306ef3753a9a1f931e0",
+        "fingerprint": "fa4fd52de0a685e92b5294c0a35e9b33",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre, avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit et le arbre, avec le rocher près du source ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1382,8 +1409,9 @@
           "mode": "choice"
         },
         "seed": 28,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1391,13 +1419,13 @@
       "gridRow": 3,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "930e39bb647068b21803fd3e996a1233",
+        "fingerprint": "da00016bcba91a2182e1efe58ad6a064",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier, avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee et le bouclier, avec le casque près du sandale ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1433,8 +1461,9 @@
           "mode": "choice"
         },
         "seed": 29,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1442,13 +1471,13 @@
       "gridRow": 1,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "c7f39a3839bc088a530e706d23db4296",
+        "fingerprint": "279c9404f7673c11f398b8727bc15def",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 dans le récit.",
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1479,8 +1508,9 @@
           "mode": "choice"
         },
         "seed": 30,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1488,13 +1518,13 @@
       "gridRow": 2,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "323a42f80ef872aa5690993d1e94eea7",
+        "fingerprint": "bea9ec882a859502adddea12fd9f8c6b",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 dans le récit.",
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1530,8 +1560,9 @@
           "mode": "choice"
         },
         "seed": 31,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1539,13 +1570,13 @@
       "gridRow": 3,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "a229f73e90615f66b43ac0866af62f2a",
+        "fingerprint": "d49970d08e2ab994a952008fb9952db8",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 dans le récit.",
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1581,8 +1612,9 @@
           "mode": "choice"
         },
         "seed": 32,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1590,13 +1622,13 @@
       "gridRow": 1,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "329e21728bf7d48f30c3dcf3089b9d71",
+        "fingerprint": "6c6fe632a5e531fd10a157abf939302c",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee2 et le bouclier2, avec le casque2 près du sandale2 dans le récit.",
+            "text": "Voici le epee2 et le bouclier2, avec le casque2 près du sandale2 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1627,8 +1659,9 @@
           "mode": "choice"
         },
         "seed": 33,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1636,13 +1669,13 @@
       "gridRow": 2,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "97e32d31daed85c32338c3f9fb2da038",
+        "fingerprint": "2811cfc9a0565904a640ce568fb97f38",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire et le ancre, avec le voile près du filet dans le récit.",
+            "text": "Voici le navire et le ancre, avec le voile près du filet ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1678,8 +1711,9 @@
           "mode": "choice"
         },
         "seed": 34,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1687,13 +1721,13 @@
       "gridRow": 3,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "c5d732159cef3b84f97985a2b3940afb",
+        "fingerprint": "312887b2908af7d336816f696d1e2f11",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1729,8 +1763,9 @@
           "mode": "choice"
         },
         "seed": 35,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1738,13 +1773,13 @@
       "gridRow": 1,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "2267531b82288c539d056dcb540dba96",
+        "fingerprint": "fa8d86d9b69ce149d6b1eb93b6b3cc65",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 dans le récit.",
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1775,8 +1810,9 @@
           "mode": "choice"
         },
         "seed": 36,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1784,13 +1820,13 @@
       "gridRow": 2,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "1156a035c09cfd29f7778433f4ad1cf4",
+        "fingerprint": "86a778b000f4b2a497a117316c28af6e",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 dans le récit.",
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1826,8 +1862,9 @@
           "mode": "choice"
         },
         "seed": 37,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1835,13 +1872,13 @@
       "gridRow": 3,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "1308b52c6de5aa5aadf1412c5b6aadc7",
+        "fingerprint": "94b8f39743a16d56ec2a8df6a01231f2",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire2 et le ancre2, avec le voile2 près du filet2 dans le récit.",
+            "text": "Voici le navire2 et le ancre2, avec le voile2 près du filet2 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1877,8 +1914,9 @@
           "mode": "choice"
         },
         "seed": 38,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1886,13 +1924,13 @@
       "gridRow": 1,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "084d65abb14685b1f3ebf58160daf4dc",
+        "fingerprint": "109ee161850c1eed31698d7efeeb10bc",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture2 et le manteau2, avec le tunique2 près du anneau2 dans le récit.",
+            "text": "Voici le ceinture2 et le manteau2, avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1923,8 +1961,9 @@
           "mode": "choice"
         },
         "seed": 39,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1932,13 +1971,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "1ae3417b9946fab0945154d3708a6db2",
+        "fingerprint": "8461705ccfb1a33a066c0063303242d1",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin, avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison et le chemin, avec le soleil près du pierre ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -1974,8 +2013,9 @@
           "mode": "choice"
         },
         "seed": 40,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -1983,13 +2023,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "591a8729938c32d48f796f5f1d4a2de6",
+        "fingerprint": "32d7a78db33da234266c62147d9537f7",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger, avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2025,8 +2065,9 @@
           "mode": "choice"
         },
         "seed": 41,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2034,13 +2075,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "3f92f2a7ed9fa41dcae08fa8d6e8a74f",
+        "fingerprint": "a91858066711e54f3613befbde7400f5",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 dans le récit.",
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2071,8 +2112,9 @@
           "mode": "choice"
         },
         "seed": 42,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2080,13 +2122,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "91fb64bd9cdcf0895a06dad1290bbb50",
+        "fingerprint": "76c60595421abb9fe5071bbd0058696c",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 dans le récit.",
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2122,8 +2164,9 @@
           "mode": "choice"
         },
         "seed": 43,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2131,13 +2174,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "c3000bd222423c88a767833097b34194",
+        "fingerprint": "7302e69ce8a3804f3a79cc547e24a1ee",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 dans le récit.",
+            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2173,8 +2216,9 @@
           "mode": "choice"
         },
         "seed": 44,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2182,13 +2226,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "b02157e9ba934a7d5d302624b254be43",
+        "fingerprint": "af1f11fc7fe3c0764f7afc21342c3c5c",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 dans le récit.",
+            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2219,8 +2263,9 @@
           "mode": "choice"
         },
         "seed": 45,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2228,13 +2273,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "5b2d66f40dcf05fce1f68233a3f2cd10",
+        "fingerprint": "1a9823d7ec12f86fea3afd1fbd265afa",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 dans le récit.",
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2270,8 +2315,9 @@
           "mode": "choice"
         },
         "seed": 46,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2279,13 +2325,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "2376fdf5784890b6746125acaa285c59",
+        "fingerprint": "6fb0630224ddd99fe2e0e943cc0cd9a0",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve, avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2321,8 +2367,9 @@
           "mode": "choice"
         },
         "seed": 47,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2330,13 +2377,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "a4c04f5e6a3bda3381d6c1857d7058da",
+        "fingerprint": "5639cf1554160aaec1c159aa4d33d030",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble, avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2367,8 +2414,9 @@
           "mode": "choice"
         },
         "seed": 48,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2376,13 +2424,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "9932f7c87e1ae9f42bf15c1ca492f49a",
+        "fingerprint": "07b07984e61ab749848ef1e2bfd7502d",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2418,8 +2466,9 @@
           "mode": "choice"
         },
         "seed": 49,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2427,13 +2476,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "9120d088b11de13e8cb3fc6a2e10fa67",
+        "fingerprint": "2fb322ead8a6b6c43dd939378a2b8cdb",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 dans le récit.",
+            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2469,8 +2518,9 @@
           "mode": "choice"
         },
         "seed": 50,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2478,13 +2528,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "dcdb337cf5037bee2f72c3740d24a0fd",
+        "fingerprint": "6b927b7d7ab8792d6966b99fb2d0983b",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2515,8 +2565,9 @@
           "mode": "choice"
         },
         "seed": 51,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2524,13 +2575,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "724676481043264a70a3e3a0f85d6613",
+        "fingerprint": "e1012a79a053bd3904fefbfe4675337d",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 dans le récit.",
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2566,8 +2617,9 @@
           "mode": "choice"
         },
         "seed": 52,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2575,13 +2627,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "ce5330fe3ca91afadb70c4c07570eccf",
+        "fingerprint": "08852aeee2f97422e007fdeb91021084",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2617,8 +2669,9 @@
           "mode": "choice"
         },
         "seed": 53,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2626,13 +2679,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "5d3837073598895fd310ad9ad2ea3a28",
+        "fingerprint": "b6ad9cb0b0734d2df9decb698b6a827c",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne, avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2663,8 +2716,9 @@
           "mode": "choice"
         },
         "seed": 54,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2672,13 +2726,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "3fa1c94738e1ed91c4565cb05e03cc3e",
+        "fingerprint": "c9f57dd393fb9e51b01dc6e0c11bd637",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine, avec le sel près du encens dans le récit.",
+            "text": "Voici le lait et le farine, avec le sel près du encens ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2714,8 +2768,9 @@
           "mode": "choice"
         },
         "seed": 55,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2723,13 +2778,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "78000712acd8fa3d323febd1524ed656",
+        "fingerprint": "3631c4fe12670c6f0c2084ddff96a78f",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 dans le récit.",
+            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2765,8 +2820,9 @@
           "mode": "choice"
         },
         "seed": 56,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2774,13 +2830,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "8eb34e0c2b36fccdcaf1a4d995353517",
+        "fingerprint": "3dc8eff5c2bbd74787815e94923dc52a",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 dans le récit.",
+            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2811,8 +2867,9 @@
           "mode": "choice"
         },
         "seed": 57,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2820,13 +2877,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "1c53d85bd9b4ac17714e4e1e0e831267",
+        "fingerprint": "d08c5144c22da59cf0d5530822deb2d3",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 dans le récit.",
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2862,8 +2919,9 @@
           "mode": "choice"
         },
         "seed": 58,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2871,13 +2929,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "e22c1263311e23d930c577e12e3b8afb",
+        "fingerprint": "343d7aec56f2391c0c718b69a75f9d8b",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 dans le récit.",
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2913,8 +2971,9 @@
           "mode": "choice"
         },
         "seed": 59,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2922,13 +2981,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "05c696361aeaf352f39ea0d7359c1c1d",
+        "fingerprint": "0d6660cb6c5d9316f12a1efc3fab8e32",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 dans le récit.",
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -2959,8 +3018,9 @@
           "mode": "choice"
         },
         "seed": 60,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -2968,13 +3028,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.1",
       "question": {
-        "fingerprint": "d5c2af311c726b86f2887d39b0363014",
+        "fingerprint": "d13c3bc50920152c9d0a4d9c0d8ebef4",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte et le lampe, avec le table près du pain dans le récit.",
+            "text": "Voici le porte et le lampe, avec le table près du pain ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3010,8 +3070,9 @@
           "mode": "choice"
         },
         "seed": 61,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3019,13 +3080,13 @@
       "gridRow": 3,
       "verseId": "Demo.4.2",
       "question": {
-        "fingerprint": "85fd1d98ae45fcfc4b3ac99cc928b545",
+        "fingerprint": "2f4c72b7aad72650377e054db329fb0a",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin et le sceptre, avec le couronne près du armure dans le récit.",
+            "text": "Voici le parchemin et le sceptre, avec le couronne près du armure ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3061,8 +3122,9 @@
           "mode": "choice"
         },
         "seed": 62,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3070,13 +3132,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.3",
       "question": {
-        "fingerprint": "9370d65a435cc48c4eb45af37d07bdae",
+        "fingerprint": "ae243d65e26c82750ff148483d914d5e",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte1 et le lampe1, avec le table1 près du pain1 dans le récit.",
+            "text": "Voici le porte1 et le lampe1, avec le table1 près du pain1 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3107,8 +3169,9 @@
           "mode": "choice"
         },
         "seed": 63,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3116,13 +3179,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.4",
       "question": {
-        "fingerprint": "66e87fd5c88ed9ef92a47bbe83314bac",
+        "fingerprint": "707035890e0ac391f7c8a55d5a5c4ca4",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 dans le récit.",
+            "text": "Voici le parchemin1 et le sceptre1, avec le couronne1 près du armure1 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3158,8 +3221,9 @@
           "mode": "choice"
         },
         "seed": 64,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3167,13 +3231,13 @@
       "gridRow": 3,
       "verseId": "Demo.4.5",
       "question": {
-        "fingerprint": "aef129730fe3de9ed6f3c5f2469c83bc",
+        "fingerprint": "c4c42cb21fa1447d8b05904b9c2de808",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 dans le récit.",
+            "text": "Voici le porte2 et le lampe2, avec le table2 près du pain2 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3209,8 +3273,9 @@
           "mode": "choice"
         },
         "seed": 65,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3218,13 +3283,13 @@
       "gridRow": 1,
       "verseId": "Demo.4.6",
       "question": {
-        "fingerprint": "c764ed46cc15c5b16a31a0793c6d6522",
+        "fingerprint": "40450bc2009a52488cc535df3f353524",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 dans le récit.",
+            "text": "Voici le parchemin2 et le sceptre2, avec le couronne2 près du armure2 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3255,8 +3320,9 @@
           "mode": "choice"
         },
         "seed": 66,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3264,13 +3330,13 @@
       "gridRow": 2,
       "verseId": "Demo.4.7",
       "question": {
-        "fingerprint": "5d9860f6e99dda6b8b01b87ecc4cd082",
+        "fingerprint": "2a8b7f8587bc898ecb68a4ec57931f74",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le porte3 et le lampe3, avec le table3 près du pain3 dans le récit.",
+            "text": "Voici le porte3 et le lampe3, avec le table3 près du pain3 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3306,8 +3372,9 @@
           "mode": "choice"
         },
         "seed": 67,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3315,13 +3382,13 @@
       "gridRow": 3,
       "verseId": "Demo.5.1",
       "question": {
-        "fingerprint": "5acb16ed95209306ef3753a9a1f931e0",
+        "fingerprint": "fa4fd52de0a685e92b5294c0a35e9b33",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit et le arbre, avec le rocher près du source dans le récit.",
+            "text": "Voici le fruit et le arbre, avec le rocher près du source ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3357,8 +3424,9 @@
           "mode": "choice"
         },
         "seed": 68,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3366,13 +3434,13 @@
       "gridRow": 1,
       "verseId": "Demo.5.2",
       "question": {
-        "fingerprint": "930e39bb647068b21803fd3e996a1233",
+        "fingerprint": "da00016bcba91a2182e1efe58ad6a064",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee et le bouclier, avec le casque près du sandale dans le récit.",
+            "text": "Voici le epee et le bouclier, avec le casque près du sandale ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3403,8 +3471,9 @@
           "mode": "choice"
         },
         "seed": 69,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3412,13 +3481,13 @@
       "gridRow": 2,
       "verseId": "Demo.5.3",
       "question": {
-        "fingerprint": "c7f39a3839bc088a530e706d23db4296",
+        "fingerprint": "279c9404f7673c11f398b8727bc15def",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 dans le récit.",
+            "text": "Voici le fruit1 et le arbre1, avec le rocher1 près du source1 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3454,8 +3523,9 @@
           "mode": "choice"
         },
         "seed": 70,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3463,13 +3533,13 @@
       "gridRow": 3,
       "verseId": "Demo.5.4",
       "question": {
-        "fingerprint": "323a42f80ef872aa5690993d1e94eea7",
+        "fingerprint": "bea9ec882a859502adddea12fd9f8c6b",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 dans le récit.",
+            "text": "Voici le epee1 et le bouclier1, avec le casque1 près du sandale1 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3505,8 +3575,9 @@
           "mode": "choice"
         },
         "seed": 71,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3514,13 +3585,13 @@
       "gridRow": 1,
       "verseId": "Demo.5.5",
       "question": {
-        "fingerprint": "a229f73e90615f66b43ac0866af62f2a",
+        "fingerprint": "d49970d08e2ab994a952008fb9952db8",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 dans le récit.",
+            "text": "Voici le fruit2 et le arbre2, avec le rocher2 près du source2 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3551,8 +3622,9 @@
           "mode": "choice"
         },
         "seed": 72,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3560,13 +3632,13 @@
       "gridRow": 2,
       "verseId": "Demo.5.6",
       "question": {
-        "fingerprint": "329e21728bf7d48f30c3dcf3089b9d71",
+        "fingerprint": "6c6fe632a5e531fd10a157abf939302c",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le epee2 et le bouclier2, avec le casque2 près du sandale2 dans le récit.",
+            "text": "Voici le epee2 et le bouclier2, avec le casque2 près du sandale2 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3602,8 +3674,9 @@
           "mode": "choice"
         },
         "seed": 73,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3611,13 +3684,13 @@
       "gridRow": 3,
       "verseId": "Demo.6.1",
       "question": {
-        "fingerprint": "97e32d31daed85c32338c3f9fb2da038",
+        "fingerprint": "2811cfc9a0565904a640ce568fb97f38",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire et le ancre, avec le voile près du filet dans le récit.",
+            "text": "Voici le navire et le ancre, avec le voile près du filet ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3653,8 +3726,9 @@
           "mode": "choice"
         },
         "seed": 74,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3662,13 +3736,13 @@
       "gridRow": 1,
       "verseId": "Demo.6.2",
       "question": {
-        "fingerprint": "c5d732159cef3b84f97985a2b3940afb",
+        "fingerprint": "312887b2908af7d336816f696d1e2f11",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau dans le récit.",
+            "text": "Voici le ceinture et le manteau, avec le tunique près du anneau ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3699,8 +3773,9 @@
           "mode": "choice"
         },
         "seed": 75,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3708,13 +3783,13 @@
       "gridRow": 2,
       "verseId": "Demo.6.3",
       "question": {
-        "fingerprint": "2267531b82288c539d056dcb540dba96",
+        "fingerprint": "fa8d86d9b69ce149d6b1eb93b6b3cc65",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 dans le récit.",
+            "text": "Voici le navire1 et le ancre1, avec le voile1 près du filet1 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3750,8 +3825,9 @@
           "mode": "choice"
         },
         "seed": 76,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3759,13 +3835,13 @@
       "gridRow": 3,
       "verseId": "Demo.6.4",
       "question": {
-        "fingerprint": "1156a035c09cfd29f7778433f4ad1cf4",
+        "fingerprint": "86a778b000f4b2a497a117316c28af6e",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 dans le récit.",
+            "text": "Voici le ceinture1 et le manteau1, avec le tunique1 près du anneau1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3801,8 +3877,9 @@
           "mode": "choice"
         },
         "seed": 77,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3810,13 +3887,13 @@
       "gridRow": 1,
       "verseId": "Demo.6.5",
       "question": {
-        "fingerprint": "1308b52c6de5aa5aadf1412c5b6aadc7",
+        "fingerprint": "94b8f39743a16d56ec2a8df6a01231f2",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le navire2 et le ancre2, avec le voile2 près du filet2 dans le récit.",
+            "text": "Voici le navire2 et le ancre2, avec le voile2 près du filet2 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3847,8 +3924,9 @@
           "mode": "choice"
         },
         "seed": 78,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3856,13 +3934,13 @@
       "gridRow": 2,
       "verseId": "Demo.6.6",
       "question": {
-        "fingerprint": "084d65abb14685b1f3ebf58160daf4dc",
+        "fingerprint": "109ee161850c1eed31698d7efeeb10bc",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le ceinture2 et le manteau2, avec le tunique2 près du anneau2 dans le récit.",
+            "text": "Voici le ceinture2 et le manteau2, avec le tunique2 près du anneau2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3898,8 +3976,9 @@
           "mode": "choice"
         },
         "seed": 79,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3907,13 +3986,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.1",
       "question": {
-        "fingerprint": "1ae3417b9946fab0945154d3708a6db2",
+        "fingerprint": "8461705ccfb1a33a066c0063303242d1",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison et le chemin, avec le soleil près du pierre dans le récit.",
+            "text": "Voici le maison et le chemin, avec le soleil près du pierre ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3949,8 +4028,9 @@
           "mode": "choice"
         },
         "seed": 80,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -3958,13 +4038,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.2",
       "question": {
-        "fingerprint": "591a8729938c32d48f796f5f1d4a2de6",
+        "fingerprint": "32d7a78db33da234266c62147d9537f7",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis et le berger, avec le troupeau près du olive dans le récit.",
+            "text": "Voici le brebis et le berger, avec le troupeau près du olive ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -3995,8 +4075,9 @@
           "mode": "choice"
         },
         "seed": 81,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4004,13 +4085,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.3",
       "question": {
-        "fingerprint": "3f92f2a7ed9fa41dcae08fa8d6e8a74f",
+        "fingerprint": "a91858066711e54f3613befbde7400f5",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 dans le récit.",
+            "text": "Voici le maison1 et le chemin1, avec le soleil1 près du pierre1 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4046,8 +4127,9 @@
           "mode": "choice"
         },
         "seed": 82,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4055,13 +4137,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.4",
       "question": {
-        "fingerprint": "91fb64bd9cdcf0895a06dad1290bbb50",
+        "fingerprint": "76c60595421abb9fe5071bbd0058696c",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 dans le récit.",
+            "text": "Voici le brebis1 et le berger1, avec le troupeau1 près du olive1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4097,8 +4179,9 @@
           "mode": "choice"
         },
         "seed": 83,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4106,13 +4189,13 @@
       "gridRow": 1,
       "verseId": "Demo.1.5",
       "question": {
-        "fingerprint": "c3000bd222423c88a767833097b34194",
+        "fingerprint": "7302e69ce8a3804f3a79cc547e24a1ee",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 dans le récit.",
+            "text": "Voici le maison2 et le chemin2, avec le soleil2 près du pierre2 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4143,8 +4226,9 @@
           "mode": "choice"
         },
         "seed": 84,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4152,13 +4236,13 @@
       "gridRow": 2,
       "verseId": "Demo.1.6",
       "question": {
-        "fingerprint": "b02157e9ba934a7d5d302624b254be43",
+        "fingerprint": "af1f11fc7fe3c0764f7afc21342c3c5c",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 dans le récit.",
+            "text": "Voici le brebis2 et le berger2, avec le troupeau2 près du olive2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4194,8 +4278,9 @@
           "mode": "choice"
         },
         "seed": 85,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4203,13 +4288,13 @@
       "gridRow": 3,
       "verseId": "Demo.1.7",
       "question": {
-        "fingerprint": "5b2d66f40dcf05fce1f68233a3f2cd10",
+        "fingerprint": "1a9823d7ec12f86fea3afd1fbd265afa",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 dans le récit.",
+            "text": "Voici le maison3 et le chemin3, avec le soleil3 près du pierre3 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4245,8 +4330,9 @@
           "mode": "choice"
         },
         "seed": 86,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4254,13 +4340,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.1",
       "question": {
-        "fingerprint": "2376fdf5784890b6746125acaa285c59",
+        "fingerprint": "6fb0630224ddd99fe2e0e943cc0cd9a0",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage et le fleuve, avec le temple près du huile dans le récit.",
+            "text": "Voici le nuage et le fleuve, avec le temple près du huile ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4291,8 +4377,9 @@
           "mode": "choice"
         },
         "seed": 87,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4300,13 +4387,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.2",
       "question": {
-        "fingerprint": "a4c04f5e6a3bda3381d6c1857d7058da",
+        "fingerprint": "5639cf1554160aaec1c159aa4d33d030",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin et le ble, avec le orge près du miel dans le récit.",
+            "text": "Voici le raisin et le ble, avec le orge près du miel ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4342,8 +4429,9 @@
           "mode": "choice"
         },
         "seed": 88,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4351,13 +4439,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.3",
       "question": {
-        "fingerprint": "9932f7c87e1ae9f42bf15c1ca492f49a",
+        "fingerprint": "07b07984e61ab749848ef1e2bfd7502d",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 dans le récit.",
+            "text": "Voici le nuage1 et le fleuve1, avec le temple1 près du huile1 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4393,8 +4481,9 @@
           "mode": "choice"
         },
         "seed": 89,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4402,13 +4491,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.4",
       "question": {
-        "fingerprint": "9120d088b11de13e8cb3fc6a2e10fa67",
+        "fingerprint": "2fb322ead8a6b6c43dd939378a2b8cdb",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 dans le récit.",
+            "text": "Voici le raisin1 et le ble1, avec le orge1 près du miel1 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4439,8 +4528,9 @@
           "mode": "choice"
         },
         "seed": 90,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4448,13 +4538,13 @@
       "gridRow": 2,
       "verseId": "Demo.2.5",
       "question": {
-        "fingerprint": "dcdb337cf5037bee2f72c3740d24a0fd",
+        "fingerprint": "6b927b7d7ab8792d6966b99fb2d0983b",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 dans le récit.",
+            "text": "Voici le nuage2 et le fleuve2, avec le temple2 près du huile2 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4490,8 +4580,9 @@
           "mode": "choice"
         },
         "seed": 91,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4499,13 +4590,13 @@
       "gridRow": 3,
       "verseId": "Demo.2.6",
       "question": {
-        "fingerprint": "724676481043264a70a3e3a0f85d6613",
+        "fingerprint": "e1012a79a053bd3904fefbfe4675337d",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 dans le récit.",
+            "text": "Voici le raisin2 et le ble2, avec le orge2 près du miel2 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4541,8 +4632,9 @@
           "mode": "choice"
         },
         "seed": 92,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4550,13 +4642,13 @@
       "gridRow": 1,
       "verseId": "Demo.2.7",
       "question": {
-        "fingerprint": "ce5330fe3ca91afadb70c4c07570eccf",
+        "fingerprint": "08852aeee2f97422e007fdeb91021084",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 dans le récit.",
+            "text": "Voici le nuage3 et le fleuve3, avec le temple3 près du huile3 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4587,8 +4679,9 @@
           "mode": "choice"
         },
         "seed": 93,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4596,13 +4689,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.1",
       "question": {
-        "fingerprint": "5d3837073598895fd310ad9ad2ea3a28",
+        "fingerprint": "b6ad9cb0b0734d2df9decb698b6a827c",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable et le montagne, avec le vallee près du jardin dans le récit.",
+            "text": "Voici le sable et le montagne, avec le vallee près du jardin ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4638,8 +4731,9 @@
           "mode": "choice"
         },
         "seed": 94,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4647,13 +4741,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.2",
       "question": {
-        "fingerprint": "3fa1c94738e1ed91c4565cb05e03cc3e",
+        "fingerprint": "c9f57dd393fb9e51b01dc6e0c11bd637",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait et le farine, avec le sel près du encens dans le récit.",
+            "text": "Voici le lait et le farine, avec le sel près du encens ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4689,8 +4783,9 @@
           "mode": "choice"
         },
         "seed": 95,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4698,13 +4793,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.3",
       "question": {
-        "fingerprint": "78000712acd8fa3d323febd1524ed656",
+        "fingerprint": "3631c4fe12670c6f0c2084ddff96a78f",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 dans le récit.",
+            "text": "Voici le sable1 et le montagne1, avec le vallee1 près du jardin1 ; Israël est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4735,8 +4830,9 @@
           "mode": "choice"
         },
         "seed": 96,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4744,13 +4840,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.4",
       "question": {
-        "fingerprint": "8eb34e0c2b36fccdcaf1a4d995353517",
+        "fingerprint": "3dc8eff5c2bbd74787815e94923dc52a",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 dans le récit.",
+            "text": "Voici le lait1 et le farine1, avec le sel1 près du encens1 ; Égypte est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4786,8 +4882,9 @@
           "mode": "choice"
         },
         "seed": 97,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4795,13 +4892,13 @@
       "gridRow": 3,
       "verseId": "Demo.3.5",
       "question": {
-        "fingerprint": "1c53d85bd9b4ac17714e4e1e0e831267",
+        "fingerprint": "d08c5144c22da59cf0d5530822deb2d3",
         "pattern_id": "chapter",
         "grid_row": 3,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 dans le récit.",
+            "text": "Voici le sable2 et le montagne2, avec le vallee2 près du jardin2 ; David est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4837,8 +4934,9 @@
           "mode": "choice"
         },
         "seed": 98,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4846,13 +4944,13 @@
       "gridRow": 1,
       "verseId": "Demo.3.6",
       "question": {
-        "fingerprint": "e22c1263311e23d930c577e12e3b8afb",
+        "fingerprint": "343d7aec56f2391c0c718b69a75f9d8b",
         "pattern_id": "chapter",
         "grid_row": 1,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 dans le récit.",
+            "text": "Voici le lait2 et le farine2, avec le sel2 près du encens2 ; Moïse est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4883,8 +4981,9 @@
           "mode": "choice"
         },
         "seed": 99,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     },
     {
@@ -4892,13 +4991,13 @@
       "gridRow": 2,
       "verseId": "Demo.3.7",
       "question": {
-        "fingerprint": "05c696361aeaf352f39ea0d7359c1c1d",
+        "fingerprint": "0d6660cb6c5d9316f12a1efc3fab8e32",
         "pattern_id": "chapter",
         "grid_row": 2,
         "prompt": "Dans quel chapitre du livre Demo se trouve ce verset ?",
         "passage": [
           {
-            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 dans le récit.",
+            "text": "Voici le sable3 et le montagne3, avec le vallee3 près du jardin3 ; Abraham est nommé dans le récit.",
             "kind": "text"
           }
         ],
@@ -4934,8 +5033,9 @@
           "mode": "choice"
         },
         "seed": 100,
-        "generator_version": "9",
-        "corpus_version": "discovery-fixture-1"
+        "generator_version": "10",
+        "corpus_version": "discovery-fixture-1",
+        "explanation": null
       }
     }
   ]

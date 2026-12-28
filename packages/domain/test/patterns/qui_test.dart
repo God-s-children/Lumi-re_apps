@@ -123,10 +123,7 @@ void main() {
     )!;
     expect(q.patternId, PatternId.who);
     expect(q.prompt, 'Qui a dit cela ?');
-    expect(
-      (q.passage.single as TextSegment).text,
-      'Tu es le Christ.',
-    );
+    expect((q.passage.single as TextSegment).text, 'Tu es le Christ.');
     final key = q.answerKey as ChoiceAnswerKey;
     expect(key.choices, hasLength(4));
     expect(key.choices[key.correctIndex].parts.single, 'Simon Pierre');
