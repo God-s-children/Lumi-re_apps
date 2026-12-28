@@ -38,6 +38,8 @@
 > Ouvrez [LIEN-WEB] dans votre navigateur. Il n'y a rien à installer.
 >
 > Votre progression est gardée **dans ce navigateur**. Elle disparaît si vous effacez ses données, et une fenêtre privée ne la garde pas.
+>
+> **Sur iPhone**, revenez au moins une fois par semaine, ou exportez votre progression depuis les paramètres : Safari peut effacer les données d'un site que vous n'ouvrez plus.
 
 ### À savoir
 
@@ -45,6 +47,9 @@
 > - Le texte est celui de la Bible Louis Segond 1910, en 66 livres.
 > - Sur Android, les quiz et la lecture marchent sans réseau. Les vidéos ont besoin d'Internet.
 > - C'est une version d'essai : vous pouvez trouver des défauts, et c'est ce que nous cherchons.
+> - Si l'application plante, un rapport technique nous est envoyé, sans votre nom, votre compte ni vos réponses. Vous pouvez le désactiver dans les paramètres.
+
+Garder la dernière ligne seulement si la version envoyée est construite avec `SENTRY_DSN`. Sinon, aucun rapport ne part.
 
 ---
 
@@ -58,7 +63,7 @@
 >
 > **Jour 2**
 >
-> 3. **La révision.** Rouvrez Marc : les versets manqués la veille sont à revoir. Les retrouvez-vous facilement ?
+> 3. **La révision.** Au moins 24 heures après la série ratée, rouvrez Marc : les versets manqués sont à revoir. Les retrouvez-vous facilement ?
 >
 > **Les jours suivants**
 >
@@ -137,7 +142,7 @@
 
 **6. Testers Community** (en anglais, dans la fiche de l'application)
 
-> Lumière is a free Bible quiz in French. Suggested test: open "Marc", tap "Nouvelle série" and answer the 10 questions. The next day, open "Marc" again and do the review. No account or payment is needed.
+> Lumière is a free Bible quiz in French. Suggested test: open "Marc", tap "Nouvelle série" and answer the 10 questions, getting at least 5 wrong on purpose. At least 24 hours later, open "Marc" again and do the review. No account or payment is needed.
 
 **7. Serveurs Discord d'entraide** (en anglais, seulement dans les salons prévus, jamais en message privé)
 
@@ -160,13 +165,13 @@ D'abord, aux administrateurs :
 >
 > Nous cherchons des lecteurs de la Bible pour l'essayer avant sa sortie et nous dire si les questions sont justes et fidèles au texte.
 >
-> Nous permettez-vous de publier un message dans votre groupe ? Je peux vous l'envoyer avant. Si ce n'est pas le bon endroit, je comprends très bien.
+> Nous permettez-vous de publier un message dans votre groupe ? Nous pouvons vous l'envoyer avant. Si ce n'est pas le bon endroit, nous comprenons très bien.
 
 Puis, seulement avec leur accord :
 
 > Bonjour à tous,
 >
-> Avec l'accord des administrateurs, je vous présente **Lumière**, un quiz gratuit sur la Bible que nous préparons à deux.
+> Avec l'accord des administrateurs, nous vous présentons **Lumière**, un quiz gratuit sur la Bible que nous préparons à deux.
 >
 > On avance livre par livre, de la Genèse à l'Apocalypse. Un verset manqué revient le lendemain, pour mieux le retenir. On peut aussi lire la Bible dans l'application.
 >
@@ -218,7 +223,7 @@ Puis, seulement avec leur accord :
 
 ## 4. Formulaire de retour
 
-À créer dans Google Forms ou Tally (gratuits). Ne pas collecter l'adresse électronique : désactiver cette option.
+À créer dans Google Forms ou Tally (gratuits). Ne pas collecter l'adresse électronique : désactiver cette option. Dans Google Forms, laisser aussi « Limiter à une réponse » désactivé : sinon, il faut un compte Google pour répondre.
 
 En tête :
 
@@ -248,3 +253,4 @@ Les questions 5 et 6 servent à LUM-124 : un ticket par défaut confirmé.
 - [ ] L'un de nous a suivi le kit de bout en bout comme un testeur, formulaire compris.
 - [ ] Les promesses sont encore vraies : gratuit, sans publicité, sans compte obligatoire, quiz hors ligne sur Android.
 - [ ] La politique de confidentialité est en ligne (LUM-114).
+- [ ] « Signaler un problème » a un destinataire : le courriel s'ouvre sans adresse tant que `adresseSignalement` est vide (LUM-108).
