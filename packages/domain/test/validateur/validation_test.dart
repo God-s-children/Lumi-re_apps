@@ -298,6 +298,8 @@ void main() {
             TrueFalseAnswerKey(:final isTrue) => UserAnswer.trueFalse(
               value: isTrue,
             ),
+            MatchingAnswerKey(:final correctRightIndices) =>
+              UserAnswer.matching(rightIndices: correctRightIndices),
           };
           final r = validateur.validate(q, bonne);
           expect(r.status, AnswerStatus.correct, reason: q.patternId.name);

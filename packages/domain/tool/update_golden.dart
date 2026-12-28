@@ -21,7 +21,8 @@ Future<void> main(List<String> args) async {
 
   var anyExisting = false;
   var allSameVersion = true;
-  for (final pattern in PatternId.values) {
+  final patrons = PatternId.values.where((p) => !p.isPreparedBank);
+  for (final pattern in patrons) {
     final file = File(p.join(dir.path, goldenFileName(pattern)));
     if (!file.existsSync()) {
       allSameVersion = false;
@@ -44,7 +45,7 @@ Future<void> main(List<String> args) async {
     return;
   }
 
-  for (final pattern in PatternId.values) {
+  for (final pattern in patrons) {
     stderr.writeln('Génération ${pattern.name}…');
     final golden = await buildGolden(pattern);
     final file = File(p.join(dir.path, goldenFileName(pattern)));

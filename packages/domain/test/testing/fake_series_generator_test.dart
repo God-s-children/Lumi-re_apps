@@ -9,10 +9,21 @@ void main() {
   final longues = FakeSeriesGenerator.longChoiceQuestions();
   final versets = {for (final v in markSampleVerses) v.id: v};
 
-  test('une question de chacun des 9 patrons', () {
+  test('une question de chacun des patrons générés (hors banque)', () {
     expect(
-      [...questions, ...longues].map((q) => q.patternId),
-      PatternId.values,
+      [...questions, ...longues].map((q) => q.patternId).toSet(),
+      {
+        PatternId.fillBlankChoice,
+        PatternId.fillBlankTyped,
+        PatternId.chapter,
+        PatternId.episode,
+        PatternId.order,
+        PatternId.who,
+        PatternId.trueFalse,
+        PatternId.verseEnding,
+        PatternId.nextVerse,
+        PatternId.intruder,
+      },
     );
   });
 
@@ -52,7 +63,12 @@ void main() {
   test('les modes de réponse : choix, saisie, remise en ordre, vrai/faux', () {
     expect(
       questions.map((q) => q.answerMode).toSet(),
-      AnswerMode.values.toSet(),
+      {
+        AnswerMode.choice,
+        AnswerMode.typing,
+        AnswerMode.ordering,
+        AnswerMode.trueFalse,
+      },
     );
   });
 

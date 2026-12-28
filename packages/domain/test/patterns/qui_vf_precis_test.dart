@@ -252,8 +252,8 @@ void main() {
         end: parole.length - 1,
       )!;
       expect(q.prompt, startsWith('Vrai ou faux : c’est '));
-      // La parole finit par un point : pas de second point après « ».
-      expect(q.prompt, endsWith('qui dit « $parole »'));
+      expect(q.prompt, endsWith('qui dit cette parole.'));
+      expect(q.prompt, isNot(contains('«')));
     });
 
     test('une apposition se ferme par une virgule avant « qui »', () {
@@ -272,7 +272,10 @@ void main() {
           end: parole.length - 1,
         );
         if (q != null && q.prompt.contains('Jacques')) {
-          expect(q.prompt, contains('c’est Jacques, fils de Zébédée, qui dit'));
+          expect(
+            q.prompt,
+            contains('c’est Jacques, fils de Zébédée, qui dit cette parole.'),
+          );
           vu = true;
         }
       }
@@ -299,7 +302,7 @@ void main() {
         start: 0,
         end: p.length - 1,
       )!;
-      expect(q.prompt, endsWith('qui dit « Ne l’en empêchez pas ».'));
+      expect(q.prompt, endsWith('qui dit cette parole.'));
       expect(quoteForPrompt('péchés: '), 'péchés');
       expect(endsSentence('Combien avez-vous de pains?'), isTrue);
       expect(endsSentence('Ne l’en empêchez pas'), isFalse);

@@ -1,0 +1,3081 @@
+{
+  "book_id": "Neh",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "Au mois de Kisleu, la vingtième année, où se trouvait Néhémie lorsqu'il reçut ces nouvelles ?",
+      "explanation": "Néhémie écrit qu'il était à Suse, dans la capitale, au mois de Kisleu (Néhémie 1.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 1.1",
+      "passage_hint": "Regarde le début du livre, qui précise la date et le lieu.",
+      "tags": [
+        "lieu",
+        "chronologie"
+      ],
+      "id": "Neh-01-001",
+      "choices": [
+        "À Jérusalem",
+        "À Suse, dans la capitale",
+        "À Babylone",
+        "Dans la province de Juda"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel était l'état des murailles de Jérusalem selon le rapport de ceux qui venaient de Juda ?",
+      "explanation": "Les rapporteurs disent que les murailles sont en ruines et que les portes ont été consumées par le feu (Néhémie 1.3).",
+      "verse_start": 2,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 1.2-3",
+      "passage_hint": null,
+      "tags": [
+        "Jérusalem",
+        "détresse"
+      ],
+      "id": "Neh-01-002",
+      "choices": [
+        "Elles étaient reconstruites et gardées",
+        "Elles étaient en ruines et ses portes consumées par le feu",
+        "Elles avaient été élargies par le roi",
+        "Elles étaient intactes mais assiégées"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle fut la première réaction de Néhémie en apprenant la situation de Jérusalem ?",
+      "explanation": "Néhémie s'assit, pleura et passa plusieurs jours dans la désolation, en jeûnant et en priant (Néhémie 1.4).",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 1.4",
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "réaction"
+      ],
+      "id": "Neh-01-003",
+      "choices": [
+        "Il partit aussitôt pour Juda",
+        "Il s'assit, pleura et fut plusieurs jours dans la désolation",
+        "Il écrivit une lettre au roi",
+        "Il rassembla une armée"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : dans sa prière, Néhémie reconnaît aussi les péchés de sa propre famille et de son peuple.",
+      "explanation": "Néhémie confesse ses péchés et ceux de la maison de son père ainsi que ceux des enfants d'Israël (Néhémie 1.6).",
+      "verse_start": 5,
+      "verse_end": 11,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 1.5-11",
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "confession"
+      ],
+      "id": "Neh-01-004",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque élément à sa description dans le chapitre.",
+      "explanation": "Hanani, frère de Néhémie, arrive de Juda avec des nouvelles (Néhémie 1.2); Suse est la capitale (1.1); Kisleu est le mois indiqué (1.1).",
+      "verse_start": 1,
+      "verse_end": 11,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 1.1-11",
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "lieux"
+      ],
+      "id": "Neh-01-005",
+      "pairs": [
+        {
+          "left": "Hanani",
+          "right": "l'un des frères de Néhémie venu de Juda"
+        },
+        {
+          "left": "Suse",
+          "right": "la capitale où se trouvait Néhémie"
+        },
+        {
+          "left": "Kisleu",
+          "right": "le mois de la nouvelle reçue"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Il apprend la ruine de Jérusalem",
+        "Il pleure et jeûne plusieurs jours",
+        "Il prie le Dieu des cieux en rappelant l'alliance",
+        "Il demande au Seigneur de lui donner du succès auprès du roi"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la démarche de Néhémie telles qu'elles apparaissent dans le chapitre.",
+      "explanation": "Néhémie apprend la nouvelle (1.3), pleure et jeûne (1.4), puis prie en rappelant l'alliance (1.5-10) et demande le succès (1.11).",
+      "verse_start": 5,
+      "verse_end": 11,
+      "difficulty": 3,
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 1.5-11",
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "prière"
+      ],
+      "id": "Neh-01-006",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Néhémie servait le roi ____ comme échanson.",
+      "explanation": "Le roi au service duquel était Néhémie est Artaxerxès, Néhémie 2.1.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 2.1",
+      "passage_hint": "Au mois de Nisan, la vingtième année du roi…",
+      "tags": [
+        "néhémie",
+        "rois",
+        "perse"
+      ],
+      "id": "Neh-02-001",
+      "choices": [
+        "Artaxerxès",
+        "Cyrus",
+        "Darius",
+        "Nébucadnetsar"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Vrai ou faux : Néhémie était joyeux et détendu en présence du roi quand celui-ci remarqua son visage.",
+      "explanation": "Le roi remarque que son visage est triste, Néhémie 2.2 ; Néhémie dit avoir mauvais visage à cause de la ville en ruines, 2.3.",
+      "verse_start": 2,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 2.2-3",
+      "passage_hint": null,
+      "tags": [
+        "néhémie",
+        "émotion"
+      ],
+      "id": "Neh-02-002",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quelle ville Néhémie déplore-t-il d'être détruite ?",
+      "explanation": "Néhémie pleure la ville où sont les sépulcres de ses pères, Jérusalem, Néhémie 2.3.",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 1,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 2.3",
+      "passage_hint": "la ville où sont les sépulcres de mes pères…",
+      "tags": [
+        "néhémie",
+        "jérusalem"
+      ],
+      "id": "Neh-02-003",
+      "choices": [
+        "Jérusalem",
+        "Babylone",
+        "Samarie",
+        "Ninive"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Avant de répondre au roi, à qui Néhémie adresse-t-il une prière silencieuse ?",
+      "explanation": "Néhémie prie le Dieu des cieux avant de répondre, Néhémie 2.4.",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 2.4",
+      "passage_hint": null,
+      "tags": [
+        "néhémie",
+        "prière"
+      ],
+      "id": "Neh-02-004",
+      "choices": [
+        "Au Dieu des cieux",
+        "Au roi Artaxerxès",
+        "À Sanballat",
+        "Aux sacrificateurs"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Néhémie demande au roi d'être envoyé en Juda pour ____ la ville de ses pères.",
+      "explanation": "Néhémie demande à être envoyé pour rebâtir la ville des sépulcres de ses pères, Néhémie 2.5.",
+      "verse_start": 5,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 2.5-6",
+      "passage_hint": null,
+      "tags": [
+        "néhémie",
+        "reconstruction"
+      ],
+      "id": "Neh-02-005",
+      "choices": [
+        "rebâtir",
+        "assiéger",
+        "piller",
+        "abandonner"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Combien de jours Néhémie passe-t-il à Jérusalem avant son inspection nocturne ?",
+      "explanation": "Néhémie arrive à Jérusalem et y passe trois jours, Néhémie 2.11.",
+      "verse_start": 11,
+      "verse_end": 11,
+      "difficulty": 1,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 2.11",
+      "passage_hint": null,
+      "tags": [
+        "néhémie",
+        "chronologie"
+      ],
+      "id": "Neh-02-006",
+      "choices": [
+        "Trois jours",
+        "Sept jours",
+        "Un jour",
+        "Quarante jours"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque personnage ou groupe à sa place dans le récit.",
+      "explanation": "Néhémie lance l'appel à reconstruire, tandis que Sanballat et Tobija se moquent, Néhémie 2.17-19.",
+      "verse_start": 17,
+      "verse_end": 18,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 2.17-18",
+      "passage_hint": null,
+      "tags": [
+        "néhémie",
+        "personnages"
+      ],
+      "id": "Neh-02-007",
+      "pairs": [
+        {
+          "left": "Néhémie",
+          "right": "qui propose de rebâtir la muraille"
+        },
+        {
+          "left": "Sanballat",
+          "right": "qui se moque des travailleurs"
+        },
+        {
+          "left": "Tobija",
+          "right": "serviteur ammonite opposé au projet"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Néhémie se lève de nuit avec quelques hommes",
+        "Il franchit la porte de la vallée",
+        "Il remonte le torrent et considère la muraille",
+        "Il rentre par la porte de la vallée"
+      ],
+      "prompt": "Remets dans l'ordre chronologique les étapes de la visite nocturne de Néhémie.",
+      "explanation": "Ces étapes suivent le récit de Néhémie 2.12-15 dans l'ordre donné.",
+      "verse_start": 12,
+      "verse_end": 16,
+      "difficulty": 3,
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 2.12-16",
+      "passage_hint": null,
+      "tags": [
+        "néhémie",
+        "chronologie"
+      ],
+      "id": "Neh-02-008",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Éliaschib, le souverain sacrificateur, participe à la reconstruction de la porte des brebis.",
+      "explanation": "Éliaschib se lève avec ses frères sacrificateurs pour bâtir la porte des brebis (Néhémie 3.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 3,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 3.1",
+      "passage_hint": "Le premier verset de la liste des bâtisseurs.",
+      "tags": [
+        "reconstruction",
+        "sacrificateurs"
+      ],
+      "id": "Neh-03-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quelle porte les fils de Senaa ont-ils bâtie ?",
+      "explanation": "Les fils de Senaa bâtissent la porte des poissons, avec ses battants, verrous et barres (Néhémie 3.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 1,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 3.3",
+      "passage_hint": "Verset 3, dans la liste des portes.",
+      "tags": [
+        "portes",
+        "reconstruction"
+      ],
+      "id": "Neh-03-002",
+      "choices": [
+        "La porte des poissons",
+        "La porte de la vallée",
+        "La porte du fumier",
+        "La porte des eaux"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quels habitants réparent la porte de la vallée ?",
+      "explanation": "Hanun et les habitants de Zanoach réparent la porte de la vallée (Néhémie 3.13).",
+      "verse_start": 13,
+      "verse_end": 13,
+      "difficulty": 2,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 3.13",
+      "passage_hint": "Une porte située au sud-ouest de la ville.",
+      "tags": [
+        "portes",
+        "Zanoach"
+      ],
+      "id": "Neh-03-003",
+      "choices": [
+        "Les habitants de Zanoach avec Hanun",
+        "Les Tekoïtes",
+        "Les orfèvres",
+        "Les Lévites"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel chef répare la porte du fumier ?",
+      "explanation": "Malkija, fils de Récab, chef du district de Beth-Hakkérem, répare la porte du fumier (Néhémie 3.14).",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 3.14",
+      "passage_hint": "Chef du district de Beth-Hakkérem.",
+      "tags": [
+        "chefs",
+        "porte du fumier"
+      ],
+      "id": "Neh-03-004",
+      "choices": [
+        "Malkija, fils de Récab",
+        "Schallum, fils de Col-Hozé",
+        "Tsadok, fils d'Immer",
+        "Rephaja, fils de Hur"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel ouvrage Schallum fait-il en plus de la porte de la source ?",
+      "explanation": "Schallum fait le mur de l'étang de Siloé, près du jardin du roi (Néhémie 3.15).",
+      "verse_start": 15,
+      "verse_end": 15,
+      "difficulty": 2,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 3.15",
+      "passage_hint": "Un ouvrage proche d'un étang et du jardin du roi.",
+      "tags": [
+        "Schallum",
+        "Siloé"
+      ],
+      "id": "Neh-03-005",
+      "choices": [
+        "Le mur de l'étang de Siloé",
+        "La tour des fours",
+        "La porte des chevaux",
+        "Le mur de la colline"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Jusqu'où travaille Néhémie, fils d'Azbuk ?",
+      "explanation": "Néhémie, fils d'Azbuk, travaille jusque vis-à-vis des sépulcres de David (Néhémie 3.16).",
+      "verse_start": 16,
+      "verse_end": 16,
+      "difficulty": 3,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 3.16",
+      "passage_hint": "Un repère lié à la cité de David.",
+      "tags": [
+        "Néhémie",
+        "sépulcres"
+      ],
+      "id": "Neh-03-006",
+      "choices": [
+        "Jusque vis-à-vis des sépulcres de David",
+        "Jusqu'à la porte des brebis",
+        "Jusqu'à la tour de Méa",
+        "Jusqu'à la porte des chevaux"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque ouvrier à son métier mentionné dans le texte.",
+      "explanation": "Uzziel est d'entre les orfèvres, Hanania d'entre les parfumeurs (Néhémie 3.8); Tsadok fils de Baana travaille en 3.4 et Tsadok fils d'Immer en 3.29.",
+      "verse_start": 8,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 3.8",
+      "passage_hint": "Les métiers sont donnés aux versets 8.",
+      "tags": [
+        "métiers",
+        "ouvriers"
+      ],
+      "id": "Neh-03-007",
+      "pairs": [
+        {
+          "left": "Uzziel",
+          "right": "orfèvre"
+        },
+        {
+          "left": "Hanania",
+          "right": "parfumeur"
+        },
+        {
+          "left": "Tsadok",
+          "right": "sacrificateur"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associe chaque ouvrier à la portion ou à la maison qu'il répare.",
+      "explanation": "Ces portions sont décrites en Néhémie 3.20, 3.21 et 3.24.",
+      "verse_start": 20,
+      "verse_end": 24,
+      "difficulty": 3,
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 3.20-24",
+      "passage_hint": "Les portions se suivent du nord-est vers l'angle.",
+      "tags": [
+        "portions",
+        "ouvriers"
+      ],
+      "id": "Neh-03-008",
+      "pairs": [
+        {
+          "left": "Baruc, fils de Zabbaï",
+          "right": "portion depuis l'angle jusqu'à la porte de la maison d'Éliaschib"
+        },
+        {
+          "left": "Merémoth, fils d'Urie",
+          "right": "portion depuis la porte de la maison d'Éliaschib jusqu'à son extrémité"
+        },
+        {
+          "left": "Binnuï, fils de Hénadad",
+          "right": "portion depuis la maison d'Azaria jusqu'à l'angle"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "La porte de la maison d'Éliaschib",
+        "La porte des eaux",
+        "La porte des chevaux",
+        "La porte des brebis"
+      ],
+      "prompt": "Remets dans l'ordre les ouvrages suivants, tels qu'ils apparaissent dans le récit.",
+      "explanation": "Le texte cite d'abord la maison d'Éliaschib (3.20), puis la porte des eaux (3.26), la porte des chevaux (3.28) et enfin la porte des brebis (3.32).",
+      "verse_start": 20,
+      "verse_end": 32,
+      "difficulty": 3,
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 3.20-32",
+      "passage_hint": "Suivez l'ordre de lecture du chapitre.",
+      "tags": [
+        "ordre",
+        "portes"
+      ],
+      "id": "Neh-03-009",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Palal, fils d'Uzaï, travaille vis-à-vis de l'angle et de la tour supérieure qui fait saillie devant la maison du roi, près de la cour de la ____.",
+      "explanation": "Le texte mentionne la cour de la prison près de la maison du roi (Néhémie 3.25).",
+      "verse_start": 25,
+      "verse_end": 25,
+      "difficulty": 3,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 3.25",
+      "passage_hint": "Un lieu de détention près de la maison du roi.",
+      "tags": [
+        "Palal",
+        "tour"
+      ],
+      "id": "Neh-03-010",
+      "choices": [
+        "prison",
+        "porte",
+        "muraille",
+        "citerne"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Vrai ou faux : Sanballat se moque des Juifs en demandant si ces hommes impuissants vont réussir à redonner vie aux pierres de la muraille.",
+      "explanation": "Sanballat tourne en dérision les bâtisseurs de Jérusalem devant ses frères et les soldats de Samarie (Néhémie 4.2).",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 4,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 4.1-2",
+      "passage_hint": null,
+      "tags": [
+        "Sanballat",
+        "moquerie",
+        "muraille"
+      ],
+      "id": "Neh-04-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Tobija, l'Ammonite, affirme qu'un renard suffirait à faire tomber la muraille bâtie en pierres.",
+      "explanation": "Tobija ironise en disant qu'un renard qui s'élancerait renverserait leur muraille de pierres (Néhémie 4.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 4.3",
+      "passage_hint": null,
+      "tags": [
+        "Tobija",
+        "ironie",
+        "muraille"
+      ],
+      "id": "Neh-04-002",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Néhémie demande à Dieu de pardonner aux ennemis qui méprisent les bâtisseurs.",
+      "explanation": "Néhémie demande au contraire à Dieu de ne pas pardonner leur iniquité et de ne pas effacer leur péché (Néhémie 4.5).",
+      "verse_start": 4,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 4.4-5",
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "jugement",
+        "Néhémie"
+      ],
+      "id": "Neh-04-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quelle plainte Juda exprime-t-il au sujet des décombres et des forces ?",
+      "explanation": "Juda constate que les forces manquent aux porteurs de fardeaux et que les décombres sont considérables (Néhémie 4.10).",
+      "verse_start": 10,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 4.10",
+      "passage_hint": null,
+      "tags": [
+        "découragement",
+        "Juda"
+      ],
+      "id": "Neh-04-004",
+      "choices": [
+        "Les forces manquent à ceux qui portent les fardeaux",
+        "Les vivres manquent pour toute la ville",
+        "Les soldats ennemis ont déjà fui la région",
+        "Les bois de construction ont été brûlés"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Combien de fois les Juifs habitant près des ennemis viennent-ils avertir les bâtisseurs ?",
+      "explanation": "Les Juifs qui habitaient près d'eux vinrent dix fois avertir les bâtisseurs (Néhémie 4.12).",
+      "verse_start": 12,
+      "verse_end": 12,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": 3,
+      "book_id": "Neh",
+      "reference": "Néhémie 4.12",
+      "passage_hint": null,
+      "tags": [
+        "avertissement",
+        "nombre"
+      ],
+      "id": "Neh-04-005",
+      "choices": [
+        "Trois fois",
+        "Cinq fois",
+        "Sept fois",
+        "Dix fois"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Néhémie place le peuple par familles, tous armés d'épées, de lances et d'____.",
+      "explanation": "Néhémie répartit le peuple par familles avec épées, lances et arcs (Néhémie 4.13).",
+      "verse_start": 13,
+      "verse_end": 13,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 4.13",
+      "passage_hint": null,
+      "tags": [
+        "armement",
+        "familles"
+      ],
+      "id": "Neh-04-006",
+      "choices": [
+        "arcs",
+        "boucliers",
+        "chars",
+        "pierres"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associez chaque personne ou groupe à la consigne ou au motif que Néhémie leur adresse.",
+      "explanation": "Néhémie exhorte les grands et le peuple à ne pas les craindre, à se souvenir du Seigneur et à combattre pour leurs proches (Néhémie 4.14).",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 4.14",
+      "passage_hint": null,
+      "tags": [
+        "exhortation",
+        "combat"
+      ],
+      "id": "Neh-04-007",
+      "pairs": [
+        {
+          "left": "Les grands et les magistrats",
+          "right": "Ne pas craindre les ennemis"
+        },
+        {
+          "left": "Le peuple",
+          "right": "Combattre pour leurs familles et leurs maisons"
+        },
+        {
+          "left": "Néhémie",
+          "right": "Se lever et parler au nom du Seigneur"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Néhémie rappelle que l'ouvrage est vaste et que les bâtisseurs sont dispersés",
+        "Le son de la trompette doit rassembler le peuple auprès du lieu d'alerte",
+        "Néhémie assure que notre Dieu combattra pour le peuple",
+        "Le peuple est invité à rejoindre la défense au lieu où la trompette retentit"
+      ],
+      "prompt": "Mettez dans l'ordre les étapes de l'organisation décrite par Néhémie pour la défense de la muraille.",
+      "explanation": "Néhémie décrit d'abord l'étendue du chantier, puis le signal de la trompette, la confiance en Dieu et le ralliement (Néhémie 4.19-20).",
+      "verse_start": 19,
+      "verse_end": 20,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 4.19-20",
+      "passage_hint": "Lisez les versets sur la dispersion de la muraille et le signal sonore.",
+      "tags": [
+        "organisation",
+        "défense",
+        "trompette"
+      ],
+      "id": "Neh-04-008",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "La moitié des travailleurs tient la lance du lever de l'aurore à l'apparition des étoiles",
+        "Néhémie ordonne que chacun passe la nuit dans Jérusalem avec son serviteur",
+        "On assure la garde pendant la nuit tout en travaillant le jour",
+        "Personne ne quitte ses vêtements, et chacun garde ses armes et de l'eau"
+      ],
+      "prompt": "Mettez dans l'ordre le déroulement de la journée et de la nuit des bâtisseurs tel que Néhémie le décrit.",
+      "explanation": "Le texte suit la journée de travail armé, puis l'ordre de nuit, la garde et les précautions de vie quotidienne (Néhémie 4.21-23).",
+      "verse_start": 21,
+      "verse_end": 23,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 4.21-23",
+      "passage_hint": "Suivez le fil du jour au soir, puis de la nuit au matin.",
+      "tags": [
+        "quotidien",
+        "garde",
+        "nuit"
+      ],
+      "id": "Neh-04-009",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Qui se plaignait avec de grandes clameurs contre leurs frères juifs au début du chapitre 5 ?",
+      "explanation": "Néhémie 5.1 décrit de grandes plaintes du peuple et de leurs femmes contre leurs frères juifs.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 5.1",
+      "passage_hint": "Regarde le début du chapitre, où les plaintes éclatent.",
+      "tags": [
+        "plaintes",
+        "peuple"
+      ],
+      "id": "Neh-05-001",
+      "choices": [
+        "Les prêtres lévites",
+        "Les gens du peuple et leurs femmes",
+        "Les gouverneurs perses",
+        "Les marchands étrangers"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle était la demande de ceux qui disaient être nombreux avec leurs fils et leurs filles ?",
+      "explanation": "Néhémie 5.2 : ils demandent qu'on leur donne du blé afin de manger et de vivre.",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 5,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 5.2",
+      "passage_hint": null,
+      "tags": [
+        "famille",
+        "blé"
+      ],
+      "id": "Neh-05-002",
+      "choices": [
+        "Qu'on leur accorde du blé pour manger et vivre",
+        "Qu'on leur rende leurs terres",
+        "Qu'on abolisse le tribut du roi",
+        "Qu'on leur construise une maison"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Pendant la famine, de quoi certains devaient-ils se séparer pour obtenir du blé ?",
+      "explanation": "Néhémie 5.3 dit qu'ils engagent champs, vignes et maisons pour avoir du blé ; le verset 4 mentionne aussi l'emprunt sur champs et vignes.",
+      "verse_start": 3,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": 3,
+      "book_id": "Neh",
+      "reference": "Néhémie 5.3-4",
+      "passage_hint": "Pense à ce qu'on met en gage pour emprunter.",
+      "tags": [
+        "famine",
+        "gages"
+      ],
+      "id": "Neh-05-003",
+      "choices": [
+        "De leurs enfants en bas âge",
+        "De leurs bêtes de somme",
+        "De leurs outils de travail",
+        "De leurs champs, vignes et maisons engagés"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Pour quelle charge certains avaient-ils emprunté de l'argent sur leurs champs et vignes ?",
+      "explanation": "Néhémie 5.4 : l'emprunt sur les champs et vignes sert à payer le tribut du roi.",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 5.4",
+      "passage_hint": null,
+      "tags": [
+        "tribut",
+        "emprunt"
+      ],
+      "id": "Neh-05-004",
+      "choices": [
+        "Pour la reconstruction du Temple",
+        "Pour le tribut du roi",
+        "Pour les sacrifices de la Pâque",
+        "Pour l'achat d'esclaves"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : selon Néhémie 5.5, des filles du peuple avaient déjà été réduites à la servitude.",
+      "explanation": "Néhémie 5.5 mentionne que plusieurs filles sont déjà réduites à la servitude.",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 5.5",
+      "passage_hint": null,
+      "tags": [
+        "servitude",
+        "plainte"
+      ],
+      "id": "Neh-05-005",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque groupe ou situation à ce que le texte en dit.",
+      "explanation": "Néhémie 5.1-7 décrit les plaintes du peuple, la colère de Néhémie et les prêts à intérêt pratiqués par les grands.",
+      "verse_start": 1,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 5.1-8",
+      "passage_hint": null,
+      "tags": [
+        "associations",
+        "peuple"
+      ],
+      "id": "Neh-05-006",
+      "pairs": [
+        {
+          "left": "Les gens du peuple",
+          "right": "Se plaignent de leur pauvreté"
+        },
+        {
+          "left": "Néhémie",
+          "right": "Réprimande les grands et magistrats"
+        },
+        {
+          "left": "Les grands",
+          "right": "Prêtent à intérêt à leurs frères"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Néhémie rappelle la crainte de Dieu et l'opprobre des nations",
+        "Néhémie demande de rendre champs, vignes et maisons",
+        "Néhémie déclare que ce que les grands font n'est pas bien",
+        "Néhémie et ses frères abandonnent ce qui leur est dû"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la demande de Néhémie aux grands (versets 9 à 11).",
+      "explanation": "Néhémie 5.9-11 : d'abord le reproche, puis la crainte de Dieu, puis son propre renoncement et enfin la demande de restitution.",
+      "verse_start": 9,
+      "verse_end": 11,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 5.9-11",
+      "passage_hint": null,
+      "tags": [
+        "ordre",
+        "discours"
+      ],
+      "id": "Neh-05-007",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Néhémie refuse d'agir comme les anciens gouverneurs, par ____ de Dieu.",
+      "explanation": "Néhémie 5.15 : il n'a pas agi ainsi par crainte de Dieu.",
+      "verse_start": 15,
+      "verse_end": 15,
+      "difficulty": 3,
+      "chapter": 5,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 5.15",
+      "passage_hint": null,
+      "tags": [
+        "gouverneur",
+        "crainte"
+      ],
+      "id": "Neh-05-008",
+      "choices": [
+        "la crainte",
+        "l'amour",
+        "la colère",
+        "la hâte"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Vrai ou faux : Lorsque Sanballat et ses alliés apprennent la nouvelle, la muraille de Jérusalem est déjà entièrement achevée et les battants des portes sont posés.",
+      "explanation": "Néhémie 6.1 précise que les battants des portes n'étaient pas encore posés, et que la muraille était rebâtie sans brèche restante.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 6,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 6.1",
+      "passage_hint": "Regarde ce qui n'était pas encore fait au moment où les ennemis apprennent la nouvelle.",
+      "tags": [
+        "Néhémie",
+        "muraille",
+        "ennemis"
+      ],
+      "id": "Neh-06-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Néhémie accepte de rencontrer Sanballat et Guéschem dans la vallée d'Ono, car il veut éviter une guerre ouverte.",
+      "explanation": "Néhémie refuse l'invitation, car il explique qu'il a un grand ouvrage à exécuter et ne peut pas descendre.",
+      "verse_start": 2,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 6.2-3",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "Sanballat",
+        "refus"
+      ],
+      "id": "Neh-06-002",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque ennemi de Néhémie à ce qu'il fait ou représente dans ce passage.",
+      "explanation": "Néhémie 6.1-2 nomme Sanballat, Tobija et Guéschem parmi les ennemis, et Sanballat avec Guéschem envoient l'invitation à la vallée d'Ono.",
+      "verse_start": 1,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 6.1-4",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "ennemis",
+        "personnages"
+      ],
+      "id": "Neh-06-003",
+      "pairs": [
+        {
+          "left": "Sanballat",
+          "right": "propose une entrevue dans la vallée d'Ono"
+        },
+        {
+          "left": "Tobija",
+          "right": "figure parmi les ennemis qui apprennent l'achèvement"
+        },
+        {
+          "left": "Guéschem",
+          "right": "invite Néhémie avec Sanballat"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Quelle raison Néhémie donne-t-il à ses messagers pour refuser de descendre vers ses adversaires ?",
+      "explanation": "Néhémie 6.3 dit qu'il a un grand ouvrage à exécuter, et que le travail serait interrompu s'il descendait.",
+      "verse_start": 3,
+      "verse_end": 4,
+      "difficulty": 1,
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 6.3-4",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "refus",
+        "ouvrage"
+      ],
+      "id": "Neh-06-004",
+      "choices": [
+        "Il est malade et ne peut plus marcher",
+        "Il a un grand ouvrage à exécuter et le travail serait interrompu",
+        "Le roi Artaxerxès lui a interdit de quitter Jérusalem",
+        "Il craint une embuscade dans les villages de la vallée"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Par quel moyen Sanballat envoie-t-il son cinquième message à Néhémie ?",
+      "explanation": "Néhémie 6.5 indique que le serviteur de Sanballat tenait à la main une lettre ouverte.",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 1,
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 6.5",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "Sanballat",
+        "lettre"
+      ],
+      "id": "Neh-06-005",
+      "choices": [
+        "Par un messager à cheval portant un sceau royal",
+        "Par son serviteur tenant une lettre ouverte",
+        "Par un prophète qui parle en public à Jérusalem",
+        "Par une lettre scellée remise à un marchand"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "De quelle accusation politique la lettre de Sanballat fait-elle état contre Néhémie et les Juifs ?",
+      "explanation": "Néhémie 6.6-7 rapporte que la lettre affirme que les Juifs pensent à se révolter et que Néhémie deviendrait leur roi.",
+      "verse_start": 6,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 6.6-7",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "accusation",
+        "révolte"
+      ],
+      "id": "Neh-06-006",
+      "choices": [
+        "Ils préparent une révolte et Néhémie veut devenir leur roi",
+        "Ils ont pillé les trésors du temple de Jérusalem",
+        "Ils refusent de payer le tribut au roi de Perse",
+        "Ils ont tué le gouverneur d'Ono"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Néhémie refuse les invitations de Sanballat à la vallée d'Ono",
+        "Sanballat envoie une lettre ouverte accusant Néhémie de révolte",
+        "Néhémie répond que Sanballat invente ces accusations",
+        "La muraille est achevée en cinquante-deux jours"
+      ],
+      "prompt": "Remets ces étapes du chapitre 6 dans leur ordre chronologique.",
+      "explanation": "Les refus de Néhémie (6.2-4) précèdent la lettre ouverte (6.5-6), la réponse (6.8) et l'achèvement de la muraille (6.15).",
+      "verse_start": 1,
+      "verse_end": 15,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 6.15",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "chronologie",
+        "muraille"
+      ],
+      "id": "Neh-06-007",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Schemaeja, fils de Delaja, dit à Néhémie d'aller se cacher dans la maison de ____, au milieu du temple.",
+      "explanation": "Néhémie 6.10 mentionne la maison de Dieu, au milieu du temple, où Schemaeja propose de se réfugier.",
+      "verse_start": 10,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 6.10",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "temple",
+        "Schemaeja"
+      ],
+      "id": "Neh-06-008",
+      "choices": [
+        "Dieu",
+        "David",
+        "Salomon",
+        "Moïse"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associez chaque fonction aux responsabilités confiées à Jérusalem après la reconstruction de la muraille.",
+      "explanation": "Après la reconstruction, Néhémie établit portiers, chantres et Lévites dans leurs fonctions (Néhémie 7.1).",
+      "verse_start": 1,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 7.1-3",
+      "passage_hint": null,
+      "tags": [
+        "fonctions",
+        "muraille"
+      ],
+      "id": "Neh-07-001",
+      "pairs": [
+        {
+          "left": "Portiers",
+          "right": "Surveillance des battants des portes"
+        },
+        {
+          "left": "Chantres",
+          "right": "Louange et chant dans le service"
+        },
+        {
+          "left": "Lévites",
+          "right": "Service et soutien du culte"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Quelle qualité rend Hanania digne d'être placé à la tête de la citadelle de Jérusalem ?",
+      "explanation": "Néhémie le décrit comme homme supérieur au grand nombre par sa fidélité et sa crainte de Dieu (Néhémie 7.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.2",
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "citadelle"
+      ],
+      "id": "Neh-07-002",
+      "choices": [
+        "Sa richesse et son commerce",
+        "Sa fidélité et sa crainte de Dieu",
+        "Sa force militaire et sa vitesse",
+        "Sa connaissance des généalogies"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Les portes de Jérusalem doivent rester ouvertes dès l'aube, avant la chaleur du soleil.",
+      "explanation": "Les portes ne s'ouvrent qu'après que la chaleur du soleil est venue (Néhémie 7.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 1,
+      "chapter": 7,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.3",
+      "passage_hint": null,
+      "tags": [
+        "portes",
+        "consignes"
+      ],
+      "id": "Neh-07-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quel constat Néhémie fait-il sur la ville de Jérusalem avant le dénombrement ?",
+      "explanation": "La ville était spacieuse et grande, mais peu peuplée, et les maisons n'étaient pas bâties (Néhémie 7.4).",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.4",
+      "passage_hint": null,
+      "tags": [
+        "ville",
+        "dénombrement"
+      ],
+      "id": "Neh-07-004",
+      "choices": [
+        "Elle est petite et surpeuplée",
+        "Elle est spacieuse et grande mais peu peuplée",
+        "Elle est entièrement détruite",
+        "Elle est couverte de temples neufs"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Sur quel document Néhémie s'appuie-t-il pour organiser le dénombrement du peuple ?",
+      "explanation": "Il trouve un registre généalogique de ceux qui étaient montés les premiers (Néhémie 7.5).",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.5",
+      "passage_hint": null,
+      "tags": [
+        "registre",
+        "généalogie"
+      ],
+      "id": "Neh-07-005",
+      "choices": [
+        "Un registre généalogique de ceux qui étaient montés les premiers",
+        "Une lettre du roi de Perse",
+        "Le livre de la Loi copié par Esdras",
+        "Un plan de la muraille dessiné par les maçons"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Le dénombrement du peuple est organisé par Néhémie",
+        "Le roi de Babylone avait emmené les captifs",
+        "Zorobabel mène le premier retour avec d'autres chefs",
+        "La muraille de Jérusalem est rebâtie"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes du retour de l'exil telles que présentées dans ce chapitre.",
+      "explanation": "Le texte rappelle la captivité, puis le départ avec Zorobabel, puis le dénombrement, et la muraille rebâtie avant les portes (Néhémie 7.1-7).",
+      "verse_start": 7,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 7.7",
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "exil"
+      ],
+      "id": "Neh-07-006",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Combien de fils de Pareosch sont recensés parmi ceux qui sont revenus ?",
+      "explanation": "Les fils de Pareosch sont deux mille cent soixante-douze (Néhémie 7.8).",
+      "verse_start": 8,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.8-10",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "nombres"
+      ],
+      "id": "Neh-07-007",
+      "choices": [
+        "Deux mille cent soixante-douze",
+        "Trois cent soixante-douze",
+        "Six cent cinquante-deux",
+        "Mille deux cent cinquante-quatre"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque groupe à son effectif tel que consigné dans le dénombrement.",
+      "explanation": "Les effectifs sont donnés en Néhémie 7.35, 7.38 et 7.40.",
+      "verse_start": 38,
+      "verse_end": 40,
+      "difficulty": 3,
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 7.38-40",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "groupes"
+      ],
+      "id": "Neh-07-008",
+      "pairs": [
+        {
+          "left": "Fils de Senaa",
+          "right": "Trois mille neuf cent trente"
+        },
+        {
+          "left": "Fils d'Immer",
+          "right": "Mille cinquante-deux"
+        },
+        {
+          "left": "Fils de Harim",
+          "right": "Trois cent vingt"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Parmi les sacrificateurs recensés, les fils de Jedaeja appartiennent à la maison de ____.",
+      "explanation": "Les fils de Jedaeja sont de la maison de Josué (Néhémie 7.39).",
+      "verse_start": 39,
+      "verse_end": 39,
+      "difficulty": 3,
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.39",
+      "passage_hint": null,
+      "tags": [
+        "sacrificateurs",
+        "généalogie"
+      ],
+      "id": "Neh-07-009",
+      "choices": [
+        "Josué",
+        "Samuel",
+        "Zorobabel",
+        "Ézéchias"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Vrai ou faux : Les gens de Bethléhem et de Netopha sont au nombre de quatre-vingt-quinze.",
+      "explanation": "Les gens de Bethléhem et de Netopha sont cent quatre-vingt-huit (Néhémie 7.26).",
+      "verse_start": 26,
+      "verse_end": 30,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.26-30",
+      "passage_hint": null,
+      "tags": [
+        "villes",
+        "nombres"
+      ],
+      "id": "Neh-07-010",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quels fils sont mentionnés comme descendants de Josué et de Joab dans le recensement ?",
+      "explanation": "Les fils de Pachath-Moab, des fils de Josué et de Joab, sont deux mille huit cent dix-huit (Néhémie 7.11).",
+      "verse_start": 11,
+      "verse_end": 12,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 7.11-12",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "familles"
+      ],
+      "id": "Neh-07-011",
+      "choices": [
+        "Les fils d'Élam",
+        "Les fils de Pachath-Moab",
+        "Les fils de Zatthu",
+        "Les fils de Zaccaï"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel prêtre apporte la loi devant l'assemblée lors de la fête du septième mois ?",
+      "explanation": "Le sacrificateur Esdras apporte la loi devant l'assemblée (Néhémie 8.2).",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 8.2",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "personnage"
+      ],
+      "id": "Neh-08-001",
+      "choices": [
+        "Zadok",
+        "Esdras",
+        "Josué",
+        "Pelaja"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Comment le peuple répond-il à la bénédiction d'Esdras ?",
+      "explanation": "Le peuple répond en levant les mains : « Amen ! Amen ! » (Néhémie 8.6).",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 8.6",
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "culte"
+      ],
+      "id": "Neh-08-002",
+      "choices": [
+        "En criant « Hosanna »",
+        "En levant les mains et en disant « Amen ! Amen ! »",
+        "En chantant un psaume de David",
+        "En battant des mains en silence"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Pourquoi Néhémie et les Lévites demandent-ils au peuple de ne pas pleurer ?",
+      "explanation": "Ce jour est consacré à l'Éternel, votre Dieu (Néhémie 8.9).",
+      "verse_start": 9,
+      "verse_end": 9,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "Neh",
+      "reference": "Néhémie 8.9",
+      "passage_hint": null,
+      "tags": [
+        "fête",
+        "Néhémie"
+      ],
+      "id": "Neh-08-003",
+      "choices": [
+        "Parce que la fête est interdite ce jour-là",
+        "Parce que ce jour est consacré à l'Éternel",
+        "Parce que les ennemis approchent de la ville",
+        "Parce que la récolte a été mauvaise"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle fête le peuple doit-il célébrer en habitant sous des tentes ?",
+      "explanation": "Le peuple doit habiter sous des tentes pendant la fête du septième mois, la fête des tabernacles (Néhémie 8.14-15).",
+      "verse_start": 14,
+      "verse_end": 15,
+      "difficulty": 3,
+      "chapter": 8,
+      "answer": 2,
+      "book_id": "Neh",
+      "reference": "Néhémie 8.14-15",
+      "passage_hint": null,
+      "tags": [
+        "fêtes",
+        "loi"
+      ],
+      "id": "Neh-08-004",
+      "choices": [
+        "La Pâque",
+        "La Pentecôte",
+        "La fête des tabernacles",
+        "La fête des trompettes"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Le second jour, les chefs de famille se réunissent auprès d'Esdras pour comprendre les paroles de la ____.",
+      "explanation": "Le second jour, ils se rassemblent pour l'explication des paroles de la loi (Néhémie 8.13).",
+      "verse_start": 13,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 8.13-14",
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "Esdras"
+      ],
+      "id": "Neh-08-005",
+      "choices": [
+        "loi",
+        "ville",
+        "guerre",
+        "moisson"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associe chaque personnage ou groupe à son rôle dans la lecture de la loi.",
+      "explanation": "Esdras lit, tandis que Josué et les Lévites expliquent le sens de la loi (Néhémie 8.7-8).",
+      "verse_start": 7,
+      "verse_end": 8,
+      "difficulty": 3,
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 8.7-8",
+      "passage_hint": null,
+      "tags": [
+        "Lévites",
+        "enseignement"
+      ],
+      "id": "Neh-08-006",
+      "pairs": [
+        {
+          "left": "Esdras",
+          "right": "Lit le livre de la loi"
+        },
+        {
+          "left": "Josué",
+          "right": "Fait partie de ceux qui expliquent la loi"
+        },
+        {
+          "left": "Les Lévites",
+          "right": "Donnent le sens pour faire comprendre"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Les Lévites lisent distinctement le livre de la loi de Dieu",
+        "Ils en donnent le sens pour faire comprendre ce qui a été lu",
+        "Le peuple reste à sa place et écoute l'explication",
+        "Le peuple comprend les paroles lues et enseignées"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de l'explication de la loi au peuple.",
+      "explanation": "Les Lévites lisent d'abord, puis donnent le sens, pendant que le peuple reste attentif (Néhémie 8.7-8).",
+      "verse_start": 7,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 8.7-8",
+      "passage_hint": "Observe l'action des Lévites et la réaction du peuple dans ces deux versets.",
+      "tags": [
+        "loi",
+        "lévites",
+        "enseignement"
+      ],
+      "id": "Neh-08-007",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Néhémie demande au peuple de ne pas pleurer, car ce jour est consacré à l'Éternel.",
+      "explanation": "Néhémie, Esdras et les Lévites disent au peuple que ce jour est consacré à l'Éternel et de ne pas être dans la désolation (Néhémie 8.9).",
+      "verse_start": 9,
+      "verse_end": 9,
+      "difficulty": 1,
+      "chapter": 8,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 8.9",
+      "passage_hint": null,
+      "tags": [
+        "joie",
+        "fête",
+        "consécration"
+      ],
+      "id": "Neh-08-008",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Dieu fendit la mer devant les Israélites et ils la traversèrent à sec.",
+      "explanation": "Néhémie 9.11 rapporte que Dieu fendit la mer et qu'ils passèrent à sec au milieu des eaux.",
+      "verse_start": 9,
+      "verse_end": 11,
+      "difficulty": 1,
+      "chapter": 9,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 9.9-11",
+      "passage_hint": null,
+      "tags": [
+        "mer Rouge",
+        "miracle"
+      ],
+      "id": "Neh-09-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Les pères se firent un veau en fonte après avoir obéi à tous les commandements de Dieu.",
+      "explanation": "Néhémie 9.18 évoque la fabrication du veau en fonte, mais les pères n'avaient pas obéi aux commandements (Néhémie 9.16-17).",
+      "verse_start": 16,
+      "verse_end": 18,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 9.16-18",
+      "passage_hint": null,
+      "tags": [
+        "idolâtrie",
+        "veau d'or"
+      ],
+      "id": "Neh-09-002",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associez chaque lévite à la fonction que le texte lui attribue.",
+      "explanation": "Josué, Kadmiel et Pethachja figurent parmi les Lévites cités dans les versets 4 et 5 du chapitre.",
+      "verse_start": 4,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 9.4-5",
+      "passage_hint": "Neh 9.4-5",
+      "tags": [
+        "lévites",
+        "louange"
+      ],
+      "id": "Neh-09-003",
+      "pairs": [
+        {
+          "left": "Josué",
+          "right": "crie vers l'Éternel depuis l'estrade des Lévites"
+        },
+        {
+          "left": "Kadmiel",
+          "right": "fait partie des Lévites qui exhortent à bénir l'Éternel"
+        },
+        {
+          "left": "Pethachja",
+          "right": "figure parmi les Lévites qui disent : levez-vous, bénissez"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associez chaque attitude ou action du peuple à la conséquence décrite.",
+      "explanation": "Ces trois attitudes sont décrites en Néhémie 9.25-26 comme la réponse du peuple aux bienfaits de Dieu.",
+      "verse_start": 25,
+      "verse_end": 26,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 9.25-26",
+      "passage_hint": "Neh 9.25-26",
+      "tags": [
+        "prophètes",
+        "révolte"
+      ],
+      "id": "Neh-09-004",
+      "pairs": [
+        {
+          "left": "Ils jetèrent la loi derrière leur dos",
+          "right": "révolte contre Dieu"
+        },
+        {
+          "left": "Ils tuèrent les prophètes",
+          "right": "rejet de ceux qui appelaient au retour"
+        },
+        {
+          "left": "Ils mangèrent et s'engraissèrent",
+          "right": "abondance reçue dans le pays donné"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Dans ta grande miséricorde, tu ne les anéantis pas, car tu es un Dieu ____ et miséricordieux.",
+      "explanation": "Néhémie 9.31 qualifie Dieu de compatissant et miséricordieux malgré l'infidélité d'Israël.",
+      "verse_start": 31,
+      "verse_end": 31,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 9.31",
+      "passage_hint": "Neh 9.31",
+      "tags": [
+        "miséricorde",
+        "attributs de Dieu"
+      ],
+      "id": "Neh-09-005",
+      "choices": [
+        "compatissant",
+        "vengeur",
+        "sévère",
+        "distant"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Combien d'années Dieu pourvut-il à l'entretien d'Israël dans le désert ?",
+      "explanation": "Néhémie 9.21 précise que Dieu pourvut à leurs besoins pendant quarante ans dans le désert.",
+      "verse_start": 21,
+      "verse_end": 21,
+      "difficulty": 1,
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 9.21",
+      "passage_hint": "Neh 9.21",
+      "tags": [
+        "désert",
+        "chiffres"
+      ],
+      "id": "Neh-09-006",
+      "choices": [
+        "Quarante ans",
+        "Trente ans",
+        "Sept ans",
+        "Cent ans"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "De quelle région Dieu fit-il sortir Abram ?",
+      "explanation": "Néhémie 9.7 déclare que Dieu fit sortir Abram d'Ur en Chaldée.",
+      "verse_start": 7,
+      "verse_end": 7,
+      "difficulty": 1,
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 9.7",
+      "passage_hint": "Neh 9.7",
+      "tags": [
+        "Abraham",
+        "géographie"
+      ],
+      "id": "Neh-09-007",
+      "choices": [
+        "Ur en Chaldée",
+        "Haran en Mésopotamie",
+        "Hébron en Canaan",
+        "Basan en Transjordanie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel roi de Hesbon le peuple prit-il possession de son pays ?",
+      "explanation": "Néhémie 9.22 cite le pays de Sihon, roi de Hesbon, parmi les territoires conquis par Israël.",
+      "verse_start": 22,
+      "verse_end": 22,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 9.22",
+      "passage_hint": "Neh 9.22",
+      "tags": [
+        "conquête",
+        "Transjordanie"
+      ],
+      "id": "Neh-09-008",
+      "choices": [
+        "Sihon",
+        "Og",
+        "Balak",
+        "Adoniram"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Dieu entend les cris de ses enfants vers la mer Rouge",
+        "Dieu opère des miracles contre Pharaon et son peuple",
+        "Dieu fend la mer devant son peuple",
+        "Dieu précipite dans l'abîme les poursuivants"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de l'intervention de Dieu lors de la sortie d'Égypte.",
+      "explanation": "La détresse en Égypte précède les prodiges contre Pharaon, puis la mer fendue et enfin la noyade des poursuivants (Néhémie 9.9-11).",
+      "verse_start": 9,
+      "verse_end": 11,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 9.9-11",
+      "passage_hint": "Commencez par la détresse du peuple en Égypte.",
+      "tags": [
+        "exode",
+        "sortie",
+        "chronologie"
+      ],
+      "id": "Neh-09-009",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Dieu descend sur la montagne de Sinaï",
+        "Dieu fait connaître son saint sabbat à son peuple",
+        "Dieu donne du pain du ciel et de l'eau du rocher",
+        "Dieu ordonne d'entrer en possession du pays promis"
+      ],
+      "prompt": "Remettez dans l'ordre les actes de Dieu au Sinaï et dans le désert après la libération.",
+      "explanation": "Après la descente au Sinaï et la révélation du sabbat, Dieu pourvoit aux besoins du désert, puis ordonne l'entrée dans le pays (Néhémie 9.13-15).",
+      "verse_start": 13,
+      "verse_end": 15,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 9.13-15",
+      "passage_hint": "Le don de la loi vient avant la provision dans le désert.",
+      "tags": [
+        "sinaï",
+        "loi",
+        "désert",
+        "chronologie"
+      ],
+      "id": "Neh-09-010",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Le peuple jette la loi derrière son dos et tue les prophètes",
+        "Dieu livre le peuple entre les mains de ses ennemis",
+        "Le peuple crie à Dieu dans sa détresse",
+        "Dieu envoie des libérateurs et le sauve"
+      ],
+      "prompt": "Remettez dans l'ordre le cycle de la rébellion, de la détresse et de la délivrance décrit dans la prière des Lévites.",
+      "explanation": "Le texte décrit la révolte, puis l'abandon divin, puis le cri de détresse, puis la délivrance par des libérateurs (Néhémie 9.26-27).",
+      "verse_start": 26,
+      "verse_end": 28,
+      "difficulty": 3,
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 9.26-28",
+      "passage_hint": "Le cycle commence par la révolte du peuple contre la loi.",
+      "tags": [
+        "juges",
+        "rébellion",
+        "délivrance",
+        "chronologie"
+      ],
+      "id": "Neh-09-011",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Qui est le premier à apposer son sceau sur l'engagement du peuple au chapitre 10 ?",
+      "explanation": "Le texte mentionne d'abord Néhémie, le gouverneur, fils de Hacalia (Néhémie 10.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.1",
+      "passage_hint": "Premier nom cité au début du chapitre.",
+      "tags": [
+        "personnage",
+        "engagement"
+      ],
+      "id": "Neh-10-001",
+      "choices": [
+        "Néhémie, le gouverneur",
+        "Esdras le scribe",
+        "Sédécias",
+        "Pareosch"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Ceux qui se séparèrent des peuples étrangers pour suivre la loi de Dieu s'engagèrent par serment à marcher dans la loi donnée par ____.",
+      "explanation": "Le serment porte sur la loi de Dieu donnée par Moïse, serviteur de Dieu (Néhémie 10.29).",
+      "verse_start": 28,
+      "verse_end": 29,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.28-29",
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "alliance"
+      ],
+      "id": "Neh-10-002",
+      "choices": [
+        "Moïse",
+        "Josué",
+        "Samuel",
+        "Aaron"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Vrai ou faux : le peuple promet de donner ses filles en mariage aux peuples du pays.",
+      "explanation": "L'engagement est au contraire de ne pas donner leurs filles aux peuples du pays (Néhémie 10.30).",
+      "verse_start": 30,
+      "verse_end": 30,
+      "difficulty": 1,
+      "chapter": 10,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.30",
+      "passage_hint": null,
+      "tags": [
+        "mariage",
+        "séparation"
+      ],
+      "id": "Neh-10-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quelle est la contribution annuelle que le peuple s'impose pour le service de la maison de Dieu ?",
+      "explanation": "Le peuple s'engage à donner un tiers de sicle par année pour le service de la maison de Dieu (Néhémie 10.32).",
+      "verse_start": 32,
+      "verse_end": 33,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.32-33",
+      "passage_hint": "Chercher la somme annuelle mentionnée au verset 32.",
+      "tags": [
+        "offrande",
+        "temple"
+      ],
+      "id": "Neh-10-004",
+      "choices": [
+        "Un tiers de sicle",
+        "Une mine d'argent",
+        "Un dixième de sa récolte",
+        "Un bélier par famille"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : le peuple accepte d'acheter des marchandises aux peuples du pays le jour du sabbat.",
+      "explanation": "Il s'engage à ne rien acheter le jour du sabbat aux peuples du pays qui apportent des marchandises (Néhémie 10.31).",
+      "verse_start": 31,
+      "verse_end": 31,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.31",
+      "passage_hint": null,
+      "tags": [
+        "sabbat"
+      ],
+      "id": "Neh-10-005",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Par quel moyen sacrificateurs, Lévites et peuple décident-ils qui apportera le bois à la maison de Dieu ?",
+      "explanation": "Ils tirent au sort au sujet du bois à apporter chaque année (Néhémie 10.34).",
+      "verse_start": 34,
+      "verse_end": 34,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.34",
+      "passage_hint": null,
+      "tags": [
+        "bois",
+        "sort"
+      ],
+      "id": "Neh-10-006",
+      "choices": [
+        "Un tirage au sort",
+        "Un vote à main levée",
+        "Une désignation par Néhémie",
+        "Un ordre des anciens"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle part de la dîme du sol les Lévites doivent-ils recevoir dans les villes où l'on cultive la terre ?",
+      "explanation": "Le peuple doit livrer la dîme de son sol aux Lévites dans toutes les villes des terres cultivées (Néhémie 10.37).",
+      "verse_start": 35,
+      "verse_end": 37,
+      "difficulty": 3,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.35-37",
+      "passage_hint": null,
+      "tags": [
+        "dîme",
+        "lévites"
+      ],
+      "id": "Neh-10-007",
+      "choices": [
+        "La dîme de notre sol",
+        "Le tiers du bétail",
+        "La moitié de la récolte",
+        "Les seuls premiers-nés"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque élément du service du temple à son rôle.",
+      "explanation": "Le sacrificateur accompagne les Lévites, qui apportent la dîme de la dîme au trésor, tandis que les portiers font partie du service (Néhémie 10.38-39).",
+      "verse_start": 38,
+      "verse_end": 39,
+      "difficulty": 3,
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 10.38-39",
+      "passage_hint": null,
+      "tags": [
+        "service",
+        "temple"
+      ],
+      "id": "Neh-10-008",
+      "pairs": [
+        {
+          "left": "Sacrificateur fils d'Aaron",
+          "right": "accompagne les Lévites lors de la levée de la dîme"
+        },
+        {
+          "left": "Lévites",
+          "right": "apportent la dîme de la dîme aux chambres du trésor"
+        },
+        {
+          "left": "Portiers",
+          "right": "assurent la garde du service dans la maison de Dieu"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Les prémices du sol et des arbres",
+        "Les premiers-nés des fils et du bétail",
+        "La pâte et l'huile aux sacrificateurs",
+        "La dîme aux Lévites"
+      ],
+      "prompt": "Remettez dans l'ordre les offrandes mentionnées dans l'engagement, du premier au dernier apport décrit dans le texte.",
+      "explanation": "Le texte énumère successivement les prémices du sol, les premiers-nés, les prémices de la pâte, puis la dîme (Néhémie 10.35-37).",
+      "verse_start": 35,
+      "verse_end": 37,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 10.35-37",
+      "passage_hint": null,
+      "tags": [
+        "offrandes",
+        "ordre"
+      ],
+      "id": "Neh-10-009",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Le peuple résolut de ne pas abandonner la maison de ____.",
+      "explanation": "Le verset conclut par la résolution de ne pas abandonner la maison de notre Dieu (Néhémie 10.39).",
+      "verse_start": 39,
+      "verse_end": 39,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 10.39",
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "engagement"
+      ],
+      "id": "Neh-10-010",
+      "choices": [
+        "notre Dieu",
+        "l'Éternel seul",
+        "David",
+        "nos pères"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associez chaque groupe à ce qui lui est confié ou attribué dans ce passage.",
+      "explanation": "Néhémie 11.1-2 : les chefs s'installent à Jérusalem, et le sort désigne un sur dix pour la ville sainte.",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 11.1-2",
+      "passage_hint": "Regardez les décisions prises pour peupler la ville sainte.",
+      "tags": [
+        "Néhémie",
+        "repeuplement",
+        "Jérusalem"
+      ],
+      "id": "Neh-11-001",
+      "pairs": [
+        {
+          "left": "Les chefs du peuple",
+          "right": "s'établir à Jérusalem"
+        },
+        {
+          "left": "Le reste du peuple",
+          "right": "tirer au sort un habitant sur dix pour la ville"
+        },
+        {
+          "left": "Le peuple",
+          "right": "bénir ceux qui s'installent volontairement à Jérusalem"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Mahalaleel",
+        "Amaria",
+        "Ozias",
+        "Athaja"
+      ],
+      "prompt": "Remettez dans l'ordre les généalogies mentionnées de l'ancêtre vers le descendant pour la lignée de Pérets.",
+      "explanation": "Néhémie 11.4 : la lignée d'Athaja remonte jusqu'à Mahalaleel, fils de Pérets, en passant par Amaria et Ozias.",
+      "verse_start": 4,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 11.4-6",
+      "passage_hint": "Lisez la suite des pères énumérés dans la liste de Juda.",
+      "tags": [
+        "Néhémie",
+        "généalogie",
+        "Juda"
+      ],
+      "id": "Neh-11-002",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Combien d'hommes vaillants des fils de Pérets s'établirent à Jérusalem selon ce verset ?",
+      "explanation": "Néhémie 11.6 indique un total de quatre cent soixante-huit hommes vaillants des fils de Pérets.",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 1,
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 11.6",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "chiffres",
+        "Pérets"
+      ],
+      "id": "Neh-11-003",
+      "choices": [
+        "Quatre cent soixante-huit",
+        "Huit cent vingt-deux",
+        "Deux cent quarante-deux",
+        "Neuf cent vingt-huit"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Qui était le chef des vaillants hommes de la famille de Gabbaï ?",
+      "explanation": "Néhémie 11.14 nomme Zabdiel, fils de Guedolim, comme chef de leurs frères, vaillants hommes.",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 11.14",
+      "passage_hint": "Repérez le nom donné juste après le compte des vaillants.",
+      "tags": [
+        "Néhémie",
+        "chefs",
+        "sacrificateurs"
+      ],
+      "id": "Neh-11-004",
+      "choices": [
+        "Zabdiel, fils de Guedolim",
+        "Joël, fils de Zicri",
+        "Pedaja, fils de Kolaja",
+        "Bakbukia, le second"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel Lévite est présenté comme le chef qui entonnait la louange à la prière ?",
+      "explanation": "Néhémie 11.17 désigne Matthania, fils de Michée, comme le chef qui entonnait la louange à la prière.",
+      "verse_start": 17,
+      "verse_end": 17,
+      "difficulty": 2,
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 11.17",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "Lévites",
+        "louange"
+      ],
+      "id": "Neh-11-005",
+      "choices": [
+        "Matthania, fils de Michée",
+        "Bakbukia, le second",
+        "Abda, fils de Schammua",
+        "Schabbethaï"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : les portiers chargés de garder les portes étaient au nombre de cent soixante-douze.",
+      "explanation": "Néhémie 11.19 indique que les portiers, gardiens des portes, étaient cent soixante-douze.",
+      "verse_start": 19,
+      "verse_end": 19,
+      "difficulty": 1,
+      "chapter": 11,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 11.19",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "portiers",
+        "chiffres"
+      ],
+      "id": "Neh-11-006",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Les Néthiniens s'établirent sur la ____, et leurs chefs étaient Tsicha et Guischpa.",
+      "explanation": "Néhémie 11.21 précise que les Néthiniens s'établirent sur la colline, sous la conduite de Tsicha et Guischpa.",
+      "verse_start": 21,
+      "verse_end": 21,
+      "difficulty": 2,
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 11.21",
+      "passage_hint": null,
+      "tags": [
+        "Néhémie",
+        "Néthiniens",
+        "géographie"
+      ],
+      "id": "Neh-11-007",
+      "choices": [
+        "colline",
+        "vallée",
+        "montagne",
+        "plaine"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Pourquoi les chantres recevaient-ils un salaire fixe chaque jour selon ce passage ?",
+      "explanation": "Néhémie 11.23 explique qu'un ordre du roi régissait les chantres, qui recevaient un salaire fixe quotidien.",
+      "verse_start": 22,
+      "verse_end": 23,
+      "difficulty": 3,
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 11.22-23",
+      "passage_hint": "Lisez la phrase introduite par « car » au verset 23.",
+      "tags": [
+        "Néhémie",
+        "chantres",
+        "roi"
+      ],
+      "id": "Neh-11-008",
+      "choices": [
+        "Il y avait un ordre du roi concernant les chantres",
+        "Ils avaient gagné une guerre contre les ennemis",
+        "Ils étaient les descendants directs de David",
+        "Le temple leur avait accordé une dîme exceptionnelle"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque localité à la région où les fils de Juda s'établirent.",
+      "explanation": "Néhémie 11.25-30 décrit l'installation des fils de Juda depuis Beer-Schéba jusqu'à la vallée de Hinnom, avec Kirjath-Arba et Lakis parmi les villes citées.",
+      "verse_start": 25,
+      "verse_end": 30,
+      "difficulty": 3,
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 11.25-30",
+      "passage_hint": "Notez les villes listées à la fin du verset 30 comme bornes de la zone.",
+      "tags": [
+        "Néhémie",
+        "géographie",
+        "Juda"
+      ],
+      "id": "Neh-11-009",
+      "pairs": [
+        {
+          "left": "Kirjath-Arba",
+          "right": "territoire de Juda au sud de la ville"
+        },
+        {
+          "left": "Beer-Schéba",
+          "right": "limite méridionale, de Beer-Schéba à Hinnom"
+        },
+        {
+          "left": "Lakis",
+          "right": "lieu fortifié de la plaine de Juda"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Vrai ou faux : Les sacrificateurs et les Lévites qui revinrent avec Zorobabel sont énumérés nommément au début du chapitre 12.",
+      "explanation": "Néhémie 12.1-7 donne la liste nominative des sacrificateurs et Lévites revenus avec Zorobabel et Josué.",
+      "verse_start": 1,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 12,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.1-7",
+      "passage_hint": null,
+      "tags": [
+        "retour de exil",
+        "sacrificateurs",
+        "Lévites"
+      ],
+      "id": "Neh-12-001",
+      "type": "true_false"
+    },
+    {
+      "items": [
+        "Éliaschib",
+        "Jojada",
+        "Jonathan",
+        "Jaddua"
+      ],
+      "prompt": "Remettez dans l'ordre les générations du grand-prêtre mentionnées de Josué à Jaddua.",
+      "explanation": "Néhémie 12.10-11 : Josué engendra Jojakim, qui engendra Éliaschib, puis Jojada, Jonathan et Jaddua.",
+      "verse_start": 10,
+      "verse_end": 11,
+      "difficulty": 2,
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 12.10-11",
+      "passage_hint": null,
+      "tags": [
+        "généalogie",
+        "grand-prêtre"
+      ],
+      "id": "Neh-12-002",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Lors de la dédicace des murailles, les Lévites furent appelés à Jérusalem pour célébrer la fête par des chants.",
+      "explanation": "Néhémie 12.27 : on fit venir les Lévites de tous les lieux pour célébrer la dédicace par des louanges et des chants.",
+      "verse_start": 27,
+      "verse_end": 27,
+      "difficulty": 1,
+      "chapter": 12,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.27",
+      "passage_hint": null,
+      "tags": [
+        "dédicace",
+        "murailles",
+        "Lévites"
+      ],
+      "id": "Neh-12-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Qui Néhémie fait-il monter sur la muraille pour former les grands chœurs de louange ?",
+      "explanation": "Néhémie 12.31 : Je fis monter sur la muraille les chefs de Juda, et je formai deux grands chœurs.",
+      "verse_start": 31,
+      "verse_end": 31,
+      "difficulty": 2,
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.31",
+      "passage_hint": null,
+      "tags": [
+        "chœurs",
+        "muraille",
+        "dédicace"
+      ],
+      "id": "Neh-12-004",
+      "choices": [
+        "Les chefs de Juda",
+        "Les prêtres d'Aaron",
+        "Les scribes du roi",
+        "Les portiers du temple"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Avec quels instruments de musique le chœur est-il accompagné selon Néhémie 12.36 ?",
+      "explanation": "Néhémie 12.36 : avec les instruments de musique de David, homme de Dieu, Esdras le scribe étant à leur tête.",
+      "verse_start": 36,
+      "verse_end": 36,
+      "difficulty": 2,
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.36",
+      "passage_hint": null,
+      "tags": [
+        "instruments",
+        "David",
+        "chœur"
+      ],
+      "id": "Neh-12-005",
+      "choices": [
+        "Les instruments de musique de David",
+        "Les trompettes d'argent de Moïse",
+        "Les harpes de Salomon",
+        "Les tambourins des Philistins"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Où les deux chœurs de louange s'arrêtent-ils après avoir parcouru la muraille ?",
+      "explanation": "Néhémie 12.40 : Les deux chœurs s'arrêtèrent dans la maison de Dieu.",
+      "verse_start": 40,
+      "verse_end": 40,
+      "difficulty": 1,
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.40",
+      "passage_hint": null,
+      "tags": [
+        "chœurs",
+        "maison de Dieu"
+      ],
+      "id": "Neh-12-006",
+      "choices": [
+        "Dans la maison de Dieu",
+        "Au marché de la porte des eaux",
+        "Dans la tour des fours",
+        "Sur le mont des Oliviers"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Lors de cette fête, seuls les hommes adultes prirent part à la joie, les femmes et enfants restant silencieux.",
+      "explanation": "Néhémie 12.43 précise que les femmes et les enfants se réjouirent aussi, et que les cris de joie furent entendus au loin.",
+      "verse_start": 43,
+      "verse_end": 43,
+      "difficulty": 2,
+      "chapter": 12,
+      "answer": false,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.43",
+      "passage_hint": null,
+      "tags": [
+        "joie",
+        "fête",
+        "femmes"
+      ],
+      "id": "Neh-12-007",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Pour quelle raison Juda se réjouit-il en ce jour selon Néhémie 12.44 ?",
+      "explanation": "Néhémie 12.44 : Juda se réjouissait de ce que les sacrificateurs et les Lévites étaient à leur poste.",
+      "verse_start": 44,
+      "verse_end": 44,
+      "difficulty": 2,
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.44",
+      "passage_hint": null,
+      "tags": [
+        "joie",
+        "sacrificateurs",
+        "Lévites"
+      ],
+      "id": "Neh-12-008",
+      "choices": [
+        "Les sacrificateurs et les Lévites étaient à leur poste",
+        "La muraille de Samarie était abattue",
+        "Le roi de Perse avait levé l'impôt",
+        "Les Philistins avaient fui la ville"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans le service de louange selon Néhémie 12.46.",
+      "explanation": "Néhémie 12.45-46 : selon l'ordre de David et de Salomon, il y avait des chefs de chantres dès le temps de David et d'Asaph.",
+      "verse_start": 46,
+      "verse_end": 46,
+      "difficulty": 3,
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 12.46",
+      "passage_hint": null,
+      "tags": [
+        "chantres",
+        "David",
+        "Asaph",
+        "Salomon"
+      ],
+      "id": "Neh-12-009",
+      "pairs": [
+        {
+          "left": "David",
+          "right": "instigateur des chants de louange"
+        },
+        {
+          "left": "Asaph",
+          "right": "chef des chantres"
+        },
+        {
+          "left": "Salomon",
+          "right": "fils de David ayant organisé le service"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Les Lévites et sacrificateurs furent inscrits sous le règne de Darius, le ____.",
+      "explanation": "Néhémie 12.22 : sous le règne de Darius, le Perse.",
+      "verse_start": 22,
+      "verse_end": 22,
+      "difficulty": 3,
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 12.22",
+      "passage_hint": null,
+      "tags": [
+        "Darius",
+        "Perse",
+        "inscription"
+      ],
+      "id": "Neh-12-010",
+      "choices": [
+        "Perse",
+        "Babylonien",
+        "Égyptien",
+        "Assyrien"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "items": [
+        "Tout Israël donne les portions des chantres et des portiers",
+        "On donne aux Lévites les choses consacrées",
+        "Les Lévites donnent aux fils d'Aaron les choses consacrées"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de la contribution au temps de Zorobabel et Néhémie.",
+      "explanation": "Néhémie 12.47 décrit cette succession de dons, du peuple aux Lévites, puis des Lévites aux fils d'Aaron.",
+      "verse_start": 47,
+      "verse_end": 47,
+      "difficulty": 2,
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 12.47",
+      "passage_hint": null,
+      "tags": [
+        "offrandes",
+        "Lévites",
+        "Aaron"
+      ],
+      "id": "Neh-12-011",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Associez chaque personnage ou peuple à la mesure prise par le peuple après la lecture de la loi.",
+      "explanation": "La loi de Moïse, lue au peuple, interdit l'entrée des Ammonites et Moabites ; tous les étrangers sont alors séparés (Néhémie 13.1-3).",
+      "verse_start": 1,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 13.1-3",
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "étrangers",
+        "assemblée"
+      ],
+      "id": "Neh-13-001",
+      "pairs": [
+        {
+          "left": "L'Ammonite",
+          "right": "ne doit jamais entrer dans l'assemblée de Dieu"
+        },
+        {
+          "left": "Le Moabite",
+          "right": "ne doit jamais entrer dans l'assemblée de Dieu"
+        },
+        {
+          "left": "Les étrangers",
+          "right": "furent séparés d'Israël"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associez chaque élément du texte à ce qui était entreposé ou prévu dans la grande chambre.",
+      "explanation": "Éliaschib, parent de Tobija, avait disposé une grande chambre des parvis de la maison de Dieu (Néhémie 13.4-5).",
+      "verse_start": 4,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 13.4-5",
+      "passage_hint": null,
+      "tags": [
+        "Éliaschib",
+        "chambre",
+        "temple"
+      ],
+      "id": "Neh-13-002",
+      "pairs": [
+        {
+          "left": "Éliaschib",
+          "right": "prêtre qui avait aménagé la chambre"
+        },
+        {
+          "left": "La grande chambre",
+          "right": "lieu où l'on mettait les offrandes"
+        },
+        {
+          "left": "Tobija",
+          "right": "allié d'Éliaschib par alliance"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Quel prophète païen fut appelé à prix d'argent pour maudire Israël, mais dont la malédiction fut changée en bénédiction ?",
+      "explanation": "Dieu transforma la malédiction de Balaam en bénédiction pour son peuple (Néhémie 13.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 13.2",
+      "passage_hint": null,
+      "tags": [
+        "Balaam",
+        "malédiction"
+      ],
+      "id": "Neh-13-003",
+      "choices": [
+        "Balaam",
+        "Éliaschib",
+        "Sanballat",
+        "Tobija"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "À la fin de quelle année du règne d'Artaxerxès Néhémie obtint-il du roi la permission de revenir à Jérusalem ?",
+      "explanation": "Néhémie était retourné auprès du roi la trente-deuxième année, puis revint à Jérusalem à la fin de l'année (Néhémie 13.6-7).",
+      "verse_start": 6,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 13.6-7",
+      "passage_hint": null,
+      "tags": [
+        "Artaxerxès",
+        "chronologie"
+      ],
+      "id": "Neh-13-004",
+      "choices": [
+        "La trente-deuxième année",
+        "La première année",
+        "La vingtième année",
+        "La quarantième année"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Que fit Néhémie des objets de Tobija qui se trouvaient dans la chambre du temple ?",
+      "explanation": "Néhémie jeta hors de la chambre tous les objets de Tobija, puis fit purifier les lieux (Néhémie 13.8).",
+      "verse_start": 8,
+      "verse_end": 9,
+      "difficulty": 1,
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 13.8-9",
+      "passage_hint": null,
+      "tags": [
+        "Tobija",
+        "purification"
+      ],
+      "id": "Neh-13-005",
+      "choices": [
+        "Il les jeta hors de la chambre",
+        "Il les donna aux Lévites",
+        "Il les vendit au marché",
+        "Il les rangea dans les magasins"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Pourquoi Néhémie reprocha-t-il aux magistrats la situation de la maison de Dieu ?",
+      "explanation": "Les portions des Lévites n'avaient pas été données, et les Lévites s'étaient enfuis dans leurs territoires (Néhémie 13.10-11).",
+      "verse_start": 10,
+      "verse_end": 11,
+      "difficulty": 2,
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 13.10-11",
+      "passage_hint": null,
+      "tags": [
+        "Lévites",
+        "dîme"
+      ],
+      "id": "Neh-13-006",
+      "choices": [
+        "Les portions des Lévites n'avaient pas été livrées et ils s'étaient enfuis",
+        "Les portes du temple avaient été brûlées",
+        "Les chantres refusaient de chanter",
+        "Les sacrificateurs avaient vendu l'encens"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Des hommes foulent au pressoir pendant le sabbat",
+        "Des hommes chargent du vin et des figues sur des ânes",
+        "Néhémie donne des avertissements le jour de vente",
+        "Des Tyriens vendent du poisson aux fils de Juda le sabbat"
+      ],
+      "prompt": "Mettez dans l'ordre les actions décrites à propos du sabbat, telles qu'elles apparaissent dans le récit.",
+      "explanation": "Le texte décrit d'abord le travail au pressoir et le transport, puis l'intervention de Néhémie et enfin le commerce des Tyriens (Néhémie 13.15-16).",
+      "verse_start": 15,
+      "verse_end": 16,
+      "difficulty": 3,
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 13.15-16",
+      "passage_hint": null,
+      "tags": [
+        "sabbat",
+        "commerce"
+      ],
+      "id": "Neh-13-007",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Néhémie ordonne de fermer les portes avant le sabbat",
+        "Il place des serviteurs aux portes",
+        "Les marchands passent la nuit devant la muraille",
+        "Néhémie les avertit et ils ne reviennent plus le sabbat"
+      ],
+      "prompt": "Mettez dans l'ordre les mesures prises par Néhémie pour protéger le sabbat à Jérusalem.",
+      "explanation": "Néhémie ferme les portes, place des serviteurs, constate la présence des marchands, puis les avertit (Néhémie 13.19-21).",
+      "verse_start": 19,
+      "verse_end": 21,
+      "difficulty": 3,
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Neh",
+      "reference": "Néhémie 13.19-21",
+      "passage_hint": null,
+      "tags": [
+        "sabbat",
+        "portes"
+      ],
+      "id": "Neh-13-008",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Néhémie constata que la moitié des fils de ces unions ne savaient pas parler la langue ____ .",
+      "explanation": "Les fils issus de mariages mixtes parlaient l'asdodien et ne savaient pas parler le juif (Néhémie 13.24).",
+      "verse_start": 23,
+      "verse_end": 24,
+      "difficulty": 2,
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "Neh",
+      "reference": "Néhémie 13.23-24",
+      "passage_hint": null,
+      "tags": [
+        "mariages mixtes",
+        "langue"
+      ],
+      "id": "Neh-13-009",
+      "choices": [
+        "juive",
+        "perse",
+        "babylonienne",
+        "grecque"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Vrai ou faux : Néhémie cite Salomon comme exemple de roi entraîné dans le péché par des femmes étrangères.",
+      "explanation": "Néhémie rappelle que Salomon, aimé de Dieu, fut néanmoins entraîné au péché par ses femmes étrangères (Néhémie 13.26).",
+      "verse_start": 26,
+      "verse_end": 26,
+      "difficulty": 1,
+      "chapter": 13,
+      "answer": true,
+      "book_id": "Neh",
+      "reference": "Néhémie 13.26",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "mariages mixtes"
+      ],
+      "id": "Neh-13-010",
+      "type": "true_false"
+    }
+  ]
+}

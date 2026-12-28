@@ -189,6 +189,17 @@ String quoteForPrompt(String text) =>
 /// point après le guillemet fermant.
 bool endsSentence(String quote) => RegExp(r'[.!?…]$').hasMatch(quote);
 
+/// Vrai si le span de parole commence proprement (pas au milieu d'une
+/// phrase : pas de minuscule en tête après trim).
+bool _speechSpanStartsCleanly(String text, int start, int end) {
+  if (start < 0 || end < start || end >= text.length) return false;
+  final span = text.substring(start, end + 1).trimLeft();
+  if (span.isEmpty) return false;
+  final c = span[0];
+  // Lettre minuscule → coupe en plein milieu (« qui dévorent… »).
+  return c.toUpperCase() != c.toLowerCase() && c == c.toUpperCase();
+}
+
 /// [name] suivi de « qui » : une apposition (« Jacques, fils de Zébédée »)
 /// se ferme par une virgule.
 String nameBeforeQui(String name) => name.contains(',') ? '$name,' : name;
@@ -262,12 +273,24 @@ Question? generateWho({
   ];
   final correctIndex = order.indexOf(0);
 
+  // Locuteur : parole seule, sans amorce narrative, et sans couper une
+  // phrase au milieu (refus si le span commence en minuscule). Mention :
+  // verset entier ; l'énoncé cite le mot.
+  if (kind == WhoKind.speaker &&
+      !_speechSpanStartsCleanly(verse.text, start, end)) {
+    return null;
+  }
   final prompt = switch (kind) {
-    WhoKind.speaker => 'Qui a dit : « $quoteOrForm » ?',
+    WhoKind.speaker => 'Qui a dit cela ?',
     WhoKind.mention =>
       '${whoWord(correct)} est désigné par « $quoteOrForm » dans ce verset ?',
   };
-  final passage = [PassageSegment.text(verse.text)];
+  final passage = switch (kind) {
+    WhoKind.speaker => [
+      PassageSegment.text(verse.text.substring(start, end + 1)),
+    ],
+    WhoKind.mention => [PassageSegment.text(verse.text)],
+  };
   final answerKey = AnswerKey.choice(
     choices: choices,
     correctIndex: correctIndex,

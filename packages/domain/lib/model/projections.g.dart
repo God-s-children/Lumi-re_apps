@@ -127,4 +127,10 @@ const _$PatternIdEnumMap = {
   PatternId.trueFalse: 'true_false',
   PatternId.verseEnding: 'verse_ending',
   PatternId.nextVerse: 'next_verse',
+  PatternId.intruder: 'intruder',
+  PatternId.bankMcq: 'bank_mcq',
+  PatternId.bankTrueFalse: 'bank_true_false',
+  PatternId.bankMatch: 'bank_match',
+  PatternId.bankOrder: 'bank_order',
+  PatternId.bankFillFact: 'bank_fill_fact',
 };

@@ -32,6 +32,10 @@ sealed class UserAnswer with _$UserAnswer {
   const factory UserAnswer.trueFalse({required bool value}) =
       TrueFalseUserAnswer;
 
+  /// Pour chaque entrée de gauche, l'indice choisi dans la liste de droite.
+  const factory UserAnswer.matching({required List<int> rightIndices}) =
+      MatchingUserAnswer;
+
   factory UserAnswer.fromJson(Map<String, dynamic> json) =>
       _$UserAnswerFromJson(json);
 }

@@ -19,7 +19,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'question.freezed.dart';
 part 'question.g.dart';
 
-/// Les 9 patrons de question (section 9, D26). Entre parenthèses, le nom de la
+/// Les patrons de question (section 9, D26). Entre parenthèses, le nom de la
 /// feuille de route.
 @JsonEnum(fieldRename: FieldRename.snake)
 enum PatternId {
@@ -50,7 +50,25 @@ enum PatternId {
   verseEnding,
 
   /// Le verset qui vient juste après celui affiché (`SUIVANT`, D26).
-  nextVerse;
+  nextVerse,
+
+  /// « Lequel de ces personnages / lieux n'apparaît PAS… ? » (`INTRUS`).
+  intruder,
+
+  /// Banque préparée — QCM (`mcq`).
+  bankMcq,
+
+  /// Banque préparée — vrai/faux (`true_false`).
+  bankTrueFalse,
+
+  /// Banque préparée — paires (`match_pairs`).
+  bankMatch,
+
+  /// Banque préparée — ordre (`order_events`).
+  bankOrder,
+
+  /// Banque préparée — trou factuel (`fill_fact`).
+  bankFillFact;
 
   /// Le mode de réponse de ce patron.
   AnswerMode get answerMode => switch (this) {
@@ -59,14 +77,29 @@ enum PatternId {
     episode ||
     who ||
     verseEnding ||
-    nextVerse => AnswerMode.choice,
+    nextVerse ||
+    intruder ||
+    bankMcq ||
+    bankFillFact => AnswerMode.choice,
     fillBlankTyped => AnswerMode.typing,
-    order => AnswerMode.ordering,
-    trueFalse => AnswerMode.trueFalse,
+    order || bankOrder => AnswerMode.ordering,
+    trueFalse || bankTrueFalse => AnswerMode.trueFalse,
+    bankMatch => AnswerMode.matching,
   };
 
   /// Vrai si le passage contient des trous.
-  bool get hasBlanks => this == fillBlankChoice || this == fillBlankTyped;
+  bool get hasBlanks =>
+      this == fillBlankChoice ||
+      this == fillBlankTyped ||
+      this == bankFillFact;
+
+  /// Question issue de la banque préparée.
+  bool get isPreparedBank =>
+      this == bankMcq ||
+      this == bankTrueFalse ||
+      this == bankMatch ||
+      this == bankOrder ||
+      this == bankFillFact;
 }
 
 /// La façon de répondre, qui décide de l'écran de question.
@@ -84,6 +117,9 @@ enum AnswerMode {
 
   /// Deux boutons, Vrai et Faux.
   trueFalse,
+
+  /// Associer des paires gauche / droite (`match_pairs`).
+  matching,
 }
 
 /// Tolérance du validateur sur une réponse tapée (VAL-03). Elle ne change
@@ -164,6 +200,15 @@ sealed class AnswerKey with _$AnswerKey {
   const factory AnswerKey.trueFalse({required bool isTrue}) =
       TrueFalseAnswerKey;
 
+  /// Paires à associer : [left] fixe, [right] dans l'ordre d'affichage
+  /// (mélangé), [correctRightIndices]`[i]` = indice dans [right] qui
+  /// correspond à [left]`[i]`.
+  const factory AnswerKey.matching({
+    required List<String> left,
+    required List<String> right,
+    required List<int> correctRightIndices,
+  }) = MatchingAnswerKey;
+
   factory AnswerKey.fromJson(Map<String, dynamic> json) =>
       _$AnswerKeyFromJson(json);
 
@@ -173,6 +218,7 @@ sealed class AnswerKey with _$AnswerKey {
     TypingAnswerKey() => AnswerMode.typing,
     OrderingAnswerKey() => AnswerMode.ordering,
     TrueFalseAnswerKey() => AnswerMode.trueFalse,
+    MatchingAnswerKey() => AnswerMode.matching,
   };
 }
 
@@ -215,6 +261,10 @@ abstract class Question with _$Question {
     required int seed,
     required String generatorVersion,
     required String corpusVersion,
+
+    /// Explication courte après la réponse (banque préparée) ; absente pour
+    /// les patrons générés à la volée.
+    String? explanation,
   }) = _Question;
 
   factory Question.fromJson(Map<String, dynamic> json) =>
@@ -254,6 +304,12 @@ String questionFingerprint({
       for (final i in correctOrder) items[i],
     ],
     TrueFalseAnswerKey(:final isTrue) => isTrue,
+    MatchingAnswerKey(:final left, :final right, :final correctRightIndices) => {
+      'pairs': [
+        for (var i = 0; i < left.length; i++)
+          [left[i], right[correctRightIndices[i]]],
+      ],
+    },
   };
   final canonical = jsonEncode({
     'generator_version': generatorVersion,

@@ -116,4 +116,7 @@ class CorpusCompte implements CorpusRepository {
   @override
   Future<List<EncouragementMessage>> encouragements() =>
       _lire(_c.encouragements);
+  @override
+  Future<List<PreparedQuestion>> preparedQuestions(String bookId) =>
+      _lire(() => _c.preparedQuestions(bookId));
 }

@@ -1,0 +1,521 @@
+{
+  "book_id": "Mal",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Mal-01-001",
+      "prompt": "À qui s'adresse l'oracle annoncé au début du livre de Malachie ?",
+      "reference": "Malachie 1.1",
+      "verse_start": 1,
+      "choices": [
+        "À Édom",
+        "À Israël",
+        "Aux nations païennes",
+        "À Ninive"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "Malachie 1.1 précise que l'oracle est la parole de l'Éternel adressée à Israël par le prophète.",
+      "difficulty": 1,
+      "passage_hint": "Le premier verset nomme le destinataire de la parole.",
+      "tags": [
+        "prophète",
+        "Israël",
+        "introduction"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Mal-01-002",
+      "prompt": "Quel frère d'un patriarche est présenté comme objet de la haine de Dieu dans ce passage ?",
+      "reference": "Malachie 1.2-3",
+      "verse_start": 2,
+      "choices": [
+        "Ruben",
+        "Ésaü",
+        "Lot",
+        "Caïn"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "Malachie 1.3 affirme que Dieu a eu de la haine pour Ésaü, frère de Jacob, tout en aimant Jacob.",
+      "difficulty": 2,
+      "passage_hint": "Il s'agit du frère jumeau de Jacob.",
+      "tags": [
+        "Ésaü",
+        "Jacob",
+        "amour de Dieu"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": true,
+      "id": "Mal-01-003",
+      "prompt": "Vrai ou faux : Selon Malachie 1.2, Dieu déclare : « Je vous ai aimés », et le peuple lui demande en quoi il les a aimés.",
+      "reference": "Malachie 1.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Mal",
+      "explanation": "Malachie 1.2 rapporte la déclaration d'amour de Dieu et la question incrédule du peuple : « En quoi nous as-tu aimés ? »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "amour de Dieu",
+        "dialogue"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Mal-01-004",
+      "pairs": [
+        {
+          "left": "Le fils",
+          "right": "honore son père"
+        },
+        {
+          "left": "Le serviteur",
+          "right": "honore son maître"
+        },
+        {
+          "left": "Les sacrificateurs",
+          "right": "méprisent le nom de Dieu"
+        }
+      ],
+      "prompt": "Associe chaque relation à l'honneur qui lui est dû selon Malachie 1.6.",
+      "reference": "Malachie 1.6",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Mal",
+      "explanation": "Malachie 1.6 oppose le respect dû au père et au maître à l'attitude méprisante des sacrificateurs.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "honneur",
+        "sacrificateurs",
+        "respect"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Mal-01-005",
+      "items": [
+        "Le nom de Dieu est grand parmi les nations",
+        "On brûle de l'encens en tout lieu",
+        "On offre une bête chétive ou boiteuse",
+        "Le trompeur est maudit"
+      ],
+      "prompt": "Remets dans l'ordre les éléments évoqués par Malachie 1.11-14 (du plus général au plus particulier, selon le déroulé du passage).",
+      "reference": "Malachie 1.11-14",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Mal",
+      "explanation": "Le passage passe de la grandeur universelle du nom de Dieu à la mise en garde contre l'offrande défectueuse et sa malédiction.",
+      "difficulty": 3,
+      "passage_hint": "Lis les versets 11 à 14 dans l'ordre.",
+      "tags": [
+        "offrandes",
+        "nations",
+        "malédiction"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Mal-02-001",
+      "prompt": "À qui Dieu adresse-t-il d'abord cet ordre dans Malachie 2 ?",
+      "reference": "Malachie 2.1-2",
+      "verse_start": 1,
+      "choices": [
+        "Aux prophètes",
+        "Aux sacrificateurs",
+        "Aux rois",
+        "Aux lévites chantres"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "Dieu s'adresse directement aux sacrificateurs : « Maintenant, à vous cet ordre, sacrificateurs! » (Malachie 2.1).",
+      "difficulty": 1,
+      "passage_hint": "Ouvrez au premier verset du chapitre.",
+      "tags": [
+        "sacrificateurs",
+        "introduction"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Mal-02-002",
+      "prompt": "Dieu menace de jeter des excréments au visage des sacrificateurs, c'est-à-dire d'humilier leurs ____.",
+      "reference": "Malachie 2.3",
+      "verse_start": 3,
+      "choices": [
+        "sacrifices",
+        "maisons",
+        "troupeaux",
+        "terres"
+      ],
+      "type": "fill_fact",
+      "book_id": "Mal",
+      "explanation": "Les excréments des victimes qu'ils sacrifient leur seront jetés au visage (Malachie 2.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sacrifices",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 6,
+      "answer": 1,
+      "id": "Mal-02-003",
+      "prompt": "Quelle qualité l'alliance avec Lévi produisait-elle selon Malachie 2 ?",
+      "reference": "Malachie 2.5-6",
+      "verse_start": 5,
+      "choices": [
+        "La richesse et la puissance",
+        "La vie et la paix",
+        "La gloire militaire",
+        "La sagesse des rois"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "Dieu décrit son alliance avec Lévi comme « une alliance de vie et de paix » (Malachie 2.5).",
+      "difficulty": 2,
+      "passage_hint": "Cherchez la description de l'alliance au verset 5.",
+      "tags": [
+        "alliance",
+        "Lévi"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": 1,
+      "id": "Mal-02-004",
+      "prompt": "Que doivent garder les lèvres du sacrificateur selon Malachie 2.7 ?",
+      "reference": "Malachie 2.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Le silence",
+        "La science",
+        "Le vin de l'autel",
+        "Les promesses royales"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "« Car les lèvres du sacrificateur doivent garder la science » (Malachie 2.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sacrificateurs",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 14,
+      "answer": true,
+      "id": "Mal-02-005",
+      "prompt": "Vrai ou faux : Dieu affirme avoir été témoin de l'alliance conjugale entre un homme et la femme de sa jeunesse.",
+      "reference": "Malachie 2.14",
+      "verse_start": 14,
+      "type": "true_false",
+      "book_id": "Mal",
+      "explanation": "Le verset 14 dit que l'Éternel a été témoin entre toi et la femme de ta jeunesse (Malachie 2.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "mariage",
+        "alliance"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Mal-02-006",
+      "pairs": [
+        {
+          "left": "Je hais",
+          "right": "la répudiation"
+        },
+        {
+          "left": "Celui qui couvre de violence",
+          "right": "son vêtement"
+        },
+        {
+          "left": "Prenez garde en votre esprit",
+          "right": "ne soyez pas infidèles"
+        }
+      ],
+      "prompt": "Associez chaque expression à son sens dans Malachie 2.16.",
+      "reference": "Malachie 2.16",
+      "verse_start": 16,
+      "type": "match_pairs",
+      "book_id": "Mal",
+      "explanation": "Dieu déclare haïr la répudiation et met en garde contre l'infidélité (Malachie 2.16).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "mariage",
+        "répudiation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 1,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Mal-03-001",
+      "items": [
+        "Un messager prépare le chemin",
+        "Le Seigneur entre dans son temple",
+        "Le messager de l'alliance vient",
+        "Les peuples se rassemblent devant le trône"
+      ],
+      "prompt": "Remets dans l'ordre les étapes annoncées dans ce passage.",
+      "reference": "Malachie 3.1",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "Mal",
+      "explanation": "Le messager prépare la voie, puis le Seigneur entre dans son temple, suivi du messager de l'alliance (Malachie 3.1).",
+      "difficulty": 2,
+      "passage_hint": "Mal 3.1",
+      "tags": [
+        "prophétie",
+        "messie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Mal-03-002",
+      "prompt": "À quel métal l'Éternel compare-t-il l'épuration de Lévi ?",
+      "reference": "Malachie 3.2-3",
+      "verse_start": 2,
+      "choices": [
+        "Le cuivre",
+        "L'argent et l'or",
+        "Le fer",
+        "Le bronze"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "Il purifie les fils de Lévi comme on épure l'or et l'argent (Malachie 3.3).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "sacerdoce",
+        "purification"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": 2,
+      "id": "Mal-03-003",
+      "prompt": "Lequel de ces groupes n'est PAS mentionné parmi ceux que l'Éternel accuse ?",
+      "reference": "Malachie 3.5",
+      "verse_start": 5,
+      "choices": [
+        "Les enchanteurs",
+        "Les adultères",
+        "Les prophètes d'Ammon",
+        "Ceux qui retiennent le salaire du mercenaire"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "Malachie 3.5 cite enchanteurs, adultères, faux jureurs et oppresseurs, mais non les prophètes d'Ammon.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jugement",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 10,
+      "answer": 0,
+      "id": "Mal-03-004",
+      "prompt": "Apportez toutes les dîmes à la maison du ____, afin qu'il y ait de la nourriture dans ma maison.",
+      "reference": "Malachie 3.10",
+      "verse_start": 10,
+      "choices": [
+        "trésor",
+        "temple",
+        "jugement",
+        "sacrifice"
+      ],
+      "type": "fill_fact",
+      "book_id": "Mal",
+      "explanation": "L'Éternel demande d'apporter les dîmes à la maison du trésor (Malachie 3.10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "dîme",
+        "offrande"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 6,
+      "answer": false,
+      "id": "Mal-03-005",
+      "prompt": "Vrai ou faux : Dieu dit qu'il change selon les époques de l'histoire d'Israël.",
+      "reference": "Malachie 3.6",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "Mal",
+      "explanation": "L'Éternel déclare : « Je suis l'Éternel, je ne change pas » (Malachie 3.6).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "attributs de Dieu"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 18,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Mal-03-006",
+      "pairs": [
+        {
+          "left": "Un livre de souvenir",
+          "right": "Un registre écrit devant l'Éternel"
+        },
+        {
+          "left": "Ils seront à moi",
+          "right": "Ils lui appartiendront au jour qu'il prépare"
+        },
+        {
+          "left": "Comme un homme a compassion de son fils",
+          "right": "Une tendresse fidèle envers ceux qui le servent"
+        }
+      ],
+      "prompt": "Associe chaque expression à sa signification dans le passage.",
+      "reference": "Malachie 3.16-18",
+      "verse_start": 16,
+      "type": "match_pairs",
+      "book_id": "Mal",
+      "explanation": "Ces trois expressions de Malachie 3.16-17 décrivent le registre écrit, l'appartenance et la compassion de Dieu.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "souvenir",
+        "fidélité"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Mal-04-001",
+      "items": [
+        "Souvenir de la loi de Moïse",
+        "Envoi d'Élie le prophète",
+        "Arrivée du jour de l'Éternel",
+        "Retour du cœur des pères vers les enfants"
+      ],
+      "prompt": "Remettez dans l'ordre les éléments annoncés dans la finale du livre de Malachie.",
+      "reference": "Malachie 4.4-6",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Mal",
+      "explanation": "Le texte demande d'abord de se souvenir de la loi (4.4), puis annonce l'envoi d'Élie (4.5) avant le jour de l'Éternel, et enfin la réconciliation des cœurs (4.6).",
+      "difficulty": 2,
+      "passage_hint": "Malachie 4.4-6",
+      "tags": [
+        "Malachie",
+        "chapitre 4",
+        "Élie",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Mal-04-002",
+      "prompt": "Quel astre est associé à la justice dans l'image que Malachie emploie pour les craignant le nom de l'Éternel ?",
+      "reference": "Malachie 4.2",
+      "verse_start": 2,
+      "choices": [
+        "La lune montante",
+        "Le soleil de la justice",
+        "L'étoile du matin",
+        "L'arc-en-ciel"
+      ],
+      "type": "mcq",
+      "book_id": "Mal",
+      "explanation": "Malachie 4.2 annonce que se lèvera « le soleil de la justice » pour ceux qui craignent le nom de l'Éternel.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Malachie",
+        "chapitre 4",
+        "image",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Mal-04-003",
+      "prompt": "Vrai ou faux : selon Malachie 4.1, les méchants seront comme du chaume brûlé par le jour qui vient.",
+      "reference": "Malachie 4.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Mal",
+      "explanation": "Malachie 4.1 dit que tous les hautains et tous les méchants seront comme du chaume, embrasés par le jour qui vient.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Malachie",
+        "chapitre 4",
+        "jugement"
+      ]
+    }
+  ]
+}

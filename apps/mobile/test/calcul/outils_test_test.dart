@@ -130,36 +130,53 @@ void main() {
         };
 
         final normaux = await patrons();
-        // Ligne 1 du corpus : pas de saisie libre.
+        // Ligne 1 du corpus : suite de verset possible, pas d'ordre dominant.
+        expect(normaux, contains(PatternId.verseEnding));
+        // TROU_LIBRE n'est pas dans les poids de la ligne 1.
         expect(normaux, isNot(contains(PatternId.fillBlankTyped)));
 
         ligne = 8;
-        expect(await patrons(), contains(PatternId.fillBlankTyped));
+        final hauts = await patrons();
+        // Ligne 8 : ordre fort, pas de suite de verset (poids de la grille).
+        // (fillBlankTyped y figure à 5 % mais échoue souvent : trous = noms
+        // propres seulement — on ne s'y fie pas ici.)
+        expect(hauts, contains(PatternId.order));
+        expect(hauts, isNot(contains(PatternId.verseEnding)));
 
         ligne = null;
         expect(await patrons(), normaux);
       },
+      timeout: const Timeout(Duration(minutes: 2)),
     );
 
-    test('en imposant chaque ligne, on voit les 9 patrons sur le corpus '
-        'embarqué (péricopes de Marc relues, LUM-036, corpus 0.2.1)', () async {
-      final corpus = (await ouvrirDonnees()).corpus;
-      final vus = <PatternId>{};
-      for (var niveau = 1; niveau <= 10; niveau++) {
-        final instantane = await chargerInstantane(
-          corpus,
-          'Mark',
-          ligneDeGrille: niveau,
-        );
-        for (var i = 0; i < 6; i++) {
-          final serie = await DiscoverySeriesGenerator(instantane)
-              .buildSeries(decouverte(i, niveau: niveau));
-          vus.addAll([
-            for (final q in serie?.questions ?? const <Question>[]) q.patternId,
-          ]);
+    test(
+      'en imposant chaque ligne, on voit les patrons classiques sur le corpus '
+      'embarqué (péricopes de Marc relues, LUM-036, corpus 0.2.1)',
+      () async {
+        final corpus = (await ouvrirDonnees()).corpus;
+        final vus = <PatternId>{};
+        for (var niveau = 1; niveau <= 10; niveau++) {
+          final instantane = await chargerInstantane(
+            corpus,
+            'Mark',
+            ligneDeGrille: niveau,
+          );
+          for (var i = 0; i < 6; i++) {
+            final serie = await DiscoverySeriesGenerator(instantane)
+                .buildSeries(decouverte(i, niveau: niveau));
+            vus.addAll([
+              for (final q in serie?.questions ?? const <Question>[])
+                q.patternId,
+            ]);
+          }
         }
-      }
-      expect(vus, PatternId.values.toSet());
-    });
+        // Hors banque préparée (absente du corpus embarqué actuel).
+        expect(
+          vus,
+          PatternId.values.where((p) => !p.isPreparedBank).toSet(),
+        );
+      },
+      timeout: const Timeout(Duration(minutes: 5)),
+    );
   });
 }

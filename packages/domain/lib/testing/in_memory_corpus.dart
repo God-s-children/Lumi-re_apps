@@ -2,6 +2,7 @@ import '../encouragements/bank.dart';
 import '../model/corpus.dart';
 import '../model/tier_b.dart';
 import '../ports/corpus_repository.dart';
+import '../question_bank/prepared_question.dart';
 import 'mark_sample_verses.dart';
 
 /// Un corpus en mémoire, pour les tests (LUM-040).
@@ -25,6 +26,7 @@ class InMemoryCorpus implements CorpusRepository {
     List<StoryEvent> storyEvents = const [],
     List<Pericope> pericopes = const [],
     List<EncouragementMessage> encouragements = const [],
+    List<PreparedQuestion> preparedQuestions = const [],
   }) : _corpusManifest = manifest,
        _categories = List.unmodifiable(categories),
        _books = List.unmodifiable(books),
@@ -38,14 +40,17 @@ class InMemoryCorpus implements CorpusRepository {
        _speakers = List.unmodifiable(speakers),
        _storyEvents = List.unmodifiable(storyEvents),
        _pericopes = List.unmodifiable(pericopes),
-       _encouragements = List.unmodifiable(encouragements);
+       _encouragements = List.unmodifiable(encouragements),
+       _preparedQuestions = List.unmodifiable(preparedQuestions);
 
   /// Marc 1.1–3 et 4.35–41, avec des annotations de palier A et B.
   ///
   /// Le texte et les titres d'épisodes sont ceux de la Segond 1910. Les
   /// annotations (niveaux, scores, entités) sont des exemples : seules les
   /// positions dans le texte sont exactes.
-  factory InMemoryCorpus.markSample() {
+  factory InMemoryCorpus.markSample({
+    List<PreparedQuestion> preparedQuestions = const [],
+  }) {
     final verses = {for (final v in markSampleVerses) v.id: v};
     MaskableWord word(
       String verseId,
@@ -270,6 +275,7 @@ class InMemoryCorpus implements CorpusRepository {
           lastVerseId: 'Mark.6.6',
         ),
       ],
+      preparedQuestions: preparedQuestions,
     );
   }
 
@@ -287,6 +293,7 @@ class InMemoryCorpus implements CorpusRepository {
   final List<StoryEvent> _storyEvents;
   final List<Pericope> _pericopes;
   final List<EncouragementMessage> _encouragements;
+  final List<PreparedQuestion> _preparedQuestions;
 
   /// Tous les versets, dans l'ordre canonique (accès direct pour les tests).
   List<Verse> get allVerses => _verses;
@@ -372,6 +379,12 @@ class InMemoryCorpus implements CorpusRepository {
 
   @override
   Future<List<EncouragementMessage>> encouragements() async => _encouragements;
+
+  @override
+  Future<List<PreparedQuestion>> preparedQuestions(String bookId) async => [
+    for (final q in _preparedQuestions)
+      if (q.bookId == bookId) q,
+  ];
 
   static String _bookOf(String verseId) => verseId.split('.').first;
 }

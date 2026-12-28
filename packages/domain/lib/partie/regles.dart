@@ -46,8 +46,15 @@ Duration tempsImparti(PatternId patron) => switch (patron) {
   PatternId.chapter ||
   PatternId.episode ||
   PatternId.who ||
-  PatternId.trueFalse => const Duration(seconds: 20),
-  PatternId.order || PatternId.verseEnding => const Duration(seconds: 30),
+  PatternId.trueFalse ||
+  PatternId.intruder ||
+  PatternId.bankMcq ||
+  PatternId.bankTrueFalse ||
+  PatternId.bankFillFact => const Duration(seconds: 20),
+  PatternId.order ||
+  PatternId.verseEnding ||
+  PatternId.bankOrder ||
+  PatternId.bankMatch => const Duration(seconds: 30),
   // Un verset et jusqu'à cinq autres à lire.
   PatternId.nextVerse => const Duration(seconds: 45),
   PatternId.fillBlankTyped => const Duration(seconds: 45),

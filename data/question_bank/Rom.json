@@ -1,0 +1,3607 @@
+{
+  "book_id": "Rom",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Rom-01-001",
+      "prompt": "Qui se présente comme « serviteur de Jésus-Christ » au début de la lettre aux Romains ?",
+      "reference": "Romains 1.1",
+      "verse_start": 1,
+      "choices": [
+        "Pierre",
+        "Paul",
+        "Jacques",
+        "Barnabas"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul se désigne ainsi dès le premier verset de l'épître (Romains 1.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "auteur",
+        "introduction"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Rom-01-002",
+      "prompt": "Où, selon Paul, l'Évangile de Dieu avait-il été annoncé à l'avance ?",
+      "reference": "Romains 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Dans les lettres des apôtres",
+        "Dans les saintes Écritures",
+        "Dans les paroles des anges",
+        "Dans les chroniques des rois"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul affirme que l'Évangile avait été promis par les prophètes dans les saintes Écritures (Romains 1.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Écritures",
+        "prophètes"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": 2,
+      "id": "Rom-01-003",
+      "prompt": "Selon Romains 1.3-4, de quelle lignée Jésus est-il issu selon la chair ?",
+      "reference": "Romains 1.3-4",
+      "verse_start": 3,
+      "choices": [
+        "De la tribu de Lévi",
+        "De la postérité d'Abraham uniquement",
+        "De la postérité de David",
+        "De la famille de Moïse"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Le Fils est « né de la postérité de David, selon la chair » (Romains 1.3).",
+      "difficulty": 2,
+      "passage_hint": "Regarde le verset 3.",
+      "tags": [
+        "christologie",
+        "généalogie"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "Rom-01-004",
+      "prompt": "Vers quel groupe Paul dit-il avoir reçu la mission d'amener à l'obéissance de la foi ?",
+      "reference": "Romains 1.5",
+      "verse_start": 5,
+      "choices": [
+        "Les Juifs de Jérusalem",
+        "Les païens",
+        "Les disciples de Jean",
+        "Les anciens de Corinthe"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul a reçu la grâce et l'apostolat pour amener tous les païens à l'obéissance de la foi (Romains 1.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "apostolat",
+        "mission"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 16,
+      "answer": false,
+      "id": "Rom-01-005",
+      "prompt": "Vrai ou faux : Paul affirme avoir honte de l'Évangile, car il le juge trop simple pour les savants.",
+      "reference": "Romains 1.16",
+      "verse_start": 16,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul déclare au contraire : « Je n'ai point honte de l'Évangile » (Romains 1.16).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "évangile",
+        "témoignage"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 17,
+      "answer": false,
+      "id": "Rom-01-006",
+      "prompt": "Vrai ou faux : Selon Romains 1.17, la justice de Dieu se révèle par les œuvres de la Loi et non par la foi.",
+      "reference": "Romains 1.17",
+      "verse_start": 17,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Le verset dit que la justice de Dieu est révélée « par la foi et pour la foi » (Romains 1.17).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "justice",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-01-007",
+      "pairs": [
+        {
+          "left": "Serviteur de Jésus-Christ",
+          "right": "Paul"
+        },
+        {
+          "left": "Bien-aimés de Dieu à Rome",
+          "right": "Les croyants de Rome"
+        },
+        {
+          "left": "Dieu notre Père",
+          "right": "Source de la grâce et de la paix"
+        }
+      ],
+      "prompt": "Associe chaque expression à la personne ou au groupe qu'elle désigne dans l'introduction de l'épître.",
+      "reference": "Romains 1.1-7",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Paul se présente comme serviteur ; il s'adresse aux bien-aimés de Dieu à Rome (Romains 1.1-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "introduction",
+        "salutation"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-01-008",
+      "pairs": [
+        {
+          "left": "Mention constante dans ses prières",
+          "right": "Il fait sans cesse mention des Romains"
+        },
+        {
+          "left": "Désir de les voir",
+          "right": "Pour leur communiquer un don spirituel"
+        },
+        {
+          "left": "Témoin de son service",
+          "right": "Dieu, qu'il sert dans l'Évangile de son Fils"
+        }
+      ],
+      "prompt": "Associe chaque élément de la prière de Paul à ce qu'il exprime envers les Romains.",
+      "reference": "Romains 1.9-11",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Paul rapporte qu'il prie sans cesse pour les Romains et désire leur rendre visite (Romains 1.9-11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "désir"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 21,
+      "answer": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "id": "Rom-01-009",
+      "items": [
+        "Dieu se fait connaître aux hommes",
+        "Les hommes connaissent Dieu sans le glorifier",
+        "Les perfections de Dieu se voient dans ses ouvrages",
+        "Leur cœur sans intelligence est plongé dans les ténèbres"
+      ],
+      "prompt": "Remets dans l'ordre le raisonnement de Paul sur la connaissance de Dieu par la création.",
+      "reference": "Romains 1.19-21",
+      "verse_start": 19,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul affirme que Dieu se fait connaître, puis que ses perfections se voient dans la création, avant de décrire leur refus de le glorifier (Romains 1.19-21).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "création",
+        "connaissance de Dieu"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Rom-02-001",
+      "prompt": "Paul interpelle celui qui juge les autres : « O homme, qui que tu sois, toi qui juges, tu es donc inexcusable ; car, en jugeant les autres, tu te ____ toi-même. »",
+      "reference": "Romains 2.1",
+      "verse_start": 1,
+      "choices": [
+        "condamnes",
+        "bénis",
+        "instruis",
+        "sauves"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Juger autrui revient à se condamner soi-même, car on fait les mêmes choses (Romains 2.1).",
+      "difficulty": 1,
+      "passage_hint": "Verset 1 : le juge hypocrite.",
+      "tags": [
+        "jugement",
+        "hypocrisie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Rom-02-002",
+      "prompt": "Selon Romains 2.4, qu'est-ce qui pousse l'homme à la repentance ?",
+      "reference": "Romains 2.4",
+      "verse_start": 4,
+      "choices": [
+        "La bonté de Dieu",
+        "La crainte des châtiments",
+        "La loi de Moïse",
+        "La sagesse humaine"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul écrit que la bonté de Dieu te pousse à la repentance (Romains 2.4).",
+      "difficulty": 2,
+      "passage_hint": "Verset 4 : richesses de bonté, patience et longanimité.",
+      "tags": [
+        "repentance",
+        "bonté de Dieu"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Rom-02-003",
+      "prompt": "Qui, selon Romains 2.6, rendra à chacun selon ses œuvres ?",
+      "reference": "Romains 2.6",
+      "verse_start": 6,
+      "choices": [
+        "Dieu",
+        "Les anges",
+        "Les prêtres",
+        "La conscience"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Dieu rendra à chacun selon ses œuvres, selon le principe affirmé en Romains 2.6.",
+      "difficulty": 1,
+      "passage_hint": "Verset 6 : principe du jugement.",
+      "tags": [
+        "jugement",
+        "œuvres"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 11,
+      "answer": false,
+      "id": "Rom-02-004",
+      "prompt": "Vrai ou faux : devant Dieu, il y a acception de personnes entre Juifs et païens.",
+      "reference": "Romains 2.11",
+      "verse_start": 11,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 2.11 affirme qu'il n'y a point d'acception de personnes devant Dieu.",
+      "difficulty": 2,
+      "passage_hint": "Verset 11 : égalité devant Dieu.",
+      "tags": [
+        "égalité",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Rom-02-005",
+      "prompt": "Ce ne sont pas ceux qui écoutent la loi qui sont justes devant Dieu, mais ceux qui la ____ en pratique seront justifiés.",
+      "reference": "Romains 2.13",
+      "verse_start": 13,
+      "choices": [
+        "mettent",
+        "récitent",
+        "oublient",
+        "copient"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Romains 2.13 oppose l'écoute de la loi à sa mise en pratique pour la justification.",
+      "difficulty": 2,
+      "passage_hint": "Verset 13 : écouter contre pratiquer.",
+      "tags": [
+        "loi",
+        "justification"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Rom-02-006",
+      "prompt": "Selon Romains 2.16, par qui Dieu jugera les actions secrètes des hommes ?",
+      "reference": "Romains 2.16",
+      "verse_start": 16,
+      "choices": [
+        "Jésus-Christ",
+        "Moïse",
+        "Abraham",
+        "Élie"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Selon l'Évangile de Paul, Dieu jugera par Jésus-Christ les actions secrètes (Romains 2.16).",
+      "difficulty": 2,
+      "passage_hint": "Verset 16 : le jour du jugement.",
+      "tags": [
+        "jugement",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 29,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-02-007",
+      "pairs": [
+        {
+          "left": "Le Juif véritable",
+          "right": "Celui qui l'est intérieurement"
+        },
+        {
+          "left": "La vraie circoncision",
+          "right": "Celle du cœur, selon l'esprit"
+        },
+        {
+          "left": "La louange véritable",
+          "right": "Celle qui vient de Dieu"
+        }
+      ],
+      "prompt": "Associez chaque expression à sa définition selon Romains 2.28-29.",
+      "reference": "Romains 2.28-29",
+      "verse_start": 28,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Paul distingue l'apparence extérieure de la réalité intérieure du Juif et de la circoncision (Romains 2.28-29).",
+      "difficulty": 3,
+      "passage_hint": "Versets 28 et 29.",
+      "tags": [
+        "circoncision",
+        "identité"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-02-008",
+      "items": [
+        "Il enseigne à ne pas dérober, mais il dérobe lui-même.",
+        "Il enseigne à ne pas commettre l'adultère, mais il le commet.",
+        "Il a en abomination les idoles, mais il commet des sacrilèges.",
+        "Il se glorifie de la loi, mais il déshonore Dieu par sa transgression."
+      ],
+      "prompt": "Remettez dans l'ordre les reproches que Paul adresse à celui qui enseigne la loi aux autres.",
+      "reference": "Romains 2.21-23",
+      "verse_start": 21,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul énumère successivement les contradictions entre l'enseignement et la conduite (Romains 2.21-23).",
+      "difficulty": 2,
+      "passage_hint": "Lisez les versets 21 à 23 pour retrouver l'ordre des reproches.",
+      "tags": [
+        "loi",
+        "jugement",
+        "hypocrisie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "id": "Rom-03-001",
+      "items": [
+        "Question sur l'avantage des Juifs",
+        "Affirmation que les oracles de Dieu leur ont été confiés",
+        "Mention de la circoncision",
+        "Constat que ce avantage est grand"
+      ],
+      "prompt": "Mets ces éléments dans l'ordre où ils apparaissent dans le passage.",
+      "reference": "Romains 3.1-2",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul pose d'abord la question de l'avantage, puis mentionne la circoncision, affirme la grandeur de l'avantage et enfin cite les oracles confiés (Romains 3.1-2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Juifs",
+        "argumentation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Rom-03-002",
+      "prompt": "Que répond Paul à la question de savoir si l'incrédulité de quelques-uns anéantit la fidélité de Dieu ?",
+      "reference": "Romains 3.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Oui, la fidélité de Dieu dépend de la foi humaine",
+        "Loin de là : Dieu reste vrai et tout homme est menteur",
+        "Cela dépend du nombre de croyants",
+        "Dieu se repent de ses promesses"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul affirme que Dieu demeure vrai même si l'homme ment (Romains 3.4).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "fidélité de Dieu",
+        "vérité"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 10,
+      "answer": false,
+      "id": "Rom-03-003",
+      "prompt": "Vrai ou faux : Paul affirme que les Juifs sont plus excellents que les païens.",
+      "reference": "Romains 3.9-10",
+      "verse_start": 9,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul répond « Nullement » : Juifs et Grecs sont tous sous l'empire du péché (Romains 3.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "péché universel",
+        "Juifs et Grecs"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 20,
+      "answer": 1,
+      "id": "Rom-03-004",
+      "prompt": "Par quoi vient, selon Paul, la connaissance du péché ?",
+      "reference": "Romains 3.19-20",
+      "verse_start": 19,
+      "choices": [
+        "Par la sagesse des philosophes",
+        "Par la loi",
+        "Par la prière des anciens",
+        "Par la création visible"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "« C'est par la loi que vient la connaissance du péché » (Romains 3.20).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "péché"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 24,
+      "answer": 0,
+      "id": "Rom-03-005",
+      "prompt": "Car tous ont péché et sont privés de la ____ de Dieu.",
+      "reference": "Romains 3.23-24",
+      "verse_start": 23,
+      "choices": [
+        "gloire",
+        "sagesse",
+        "paix",
+        "puissance"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Tous ont péché et sont privés de la gloire de Dieu (Romains 3.23).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "péché",
+        "gloire de Dieu"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 26,
+      "answer": 1,
+      "id": "Rom-03-006",
+      "prompt": "Dans ce passage, quel terme désigne le moyen par lequel Dieu a rendu possible la propitiation pour ceux qui croient ?",
+      "reference": "Romains 3.25-26",
+      "verse_start": 25,
+      "choices": [
+        "La circoncision",
+        "Le sang de Jésus",
+        "La loi de Moïse",
+        "Le sacrifice d'Abel"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Dieu a destiné Jésus, par son sang, à être victime propitiatoire (Romains 3.25).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "propitiation",
+        "sang du Christ"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 28,
+      "answer": true,
+      "id": "Rom-03-007",
+      "prompt": "Vrai ou faux : Selon Paul, l'homme est justifié par la foi et non par les œuvres de la loi.",
+      "reference": "Romains 3.27-28",
+      "verse_start": 27,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "« Nous pensons que l'homme est justifié par la foi, sans les œuvres de la loi » (Romains 3.28).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "justification",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 30,
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "id": "Rom-03-008",
+      "items": [
+        "Dieu justifie les incirconcis par la foi",
+        "Dieu est-il seulement le Dieu des Juifs ?",
+        "Il y a un seul Dieu",
+        "Il est aussi le Dieu des païens"
+      ],
+      "prompt": "Mets ces affirmations dans l'ordre du raisonnement de Paul.",
+      "reference": "Romains 3.29-30",
+      "verse_start": 29,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul pose la question, affirme que Dieu est aussi celui des païens, rappelle qu'il est un seul Dieu, puis conclut sur la justification par la foi (Romains 3.29-30).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "unicité de Dieu",
+        "païens"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-03-009",
+      "pairs": [
+        {
+          "left": "La loi et les prophètes",
+          "right": "rendent témoignage à la justice de Dieu"
+        },
+        {
+          "left": "La foi en Jésus-Christ",
+          "right": "donne la justice de Dieu à tous ceux qui croient"
+        },
+        {
+          "left": "Il n'y a point de distinction",
+          "right": "entre tous ceux qui croient"
+        }
+      ],
+      "prompt": "Associe chaque élément à sa correspondance dans le passage.",
+      "reference": "Romains 3.21-22",
+      "verse_start": 21,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Paul affirme que la justice de Dieu est manifestée sans la loi, attestée par la loi et les prophètes, reçue par la foi sans distinction (Romains 3.21-22).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "justice de Dieu",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Rom-04-001",
+      "prompt": "Selon Romains 4.3, qu'est-ce qui fut imputé à Abraham à justice ?",
+      "reference": "Romains 4.3",
+      "verse_start": 3,
+      "choices": [
+        "Sa circoncision",
+        "Sa foi en Dieu",
+        "Ses richesses",
+        "Son sacrifice d'Isaac"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Abraham crut à Dieu, et cela lui fut imputé à justice (Romains 4.3).",
+      "difficulty": 1,
+      "passage_hint": "Cite l'Écriture : « Abraham crut à Dieu… »",
+      "tags": [
+        "foi",
+        "justification",
+        "Abraham"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 8,
+      "answer": 2,
+      "id": "Rom-04-002",
+      "prompt": "Quel roi d'Israël Paul cite-t-il pour décrire le bonheur de celui à qui Dieu impute la justice sans les œuvres ?",
+      "reference": "Romains 4.6-8",
+      "verse_start": 6,
+      "choices": [
+        "Salomon",
+        "Saül",
+        "David",
+        "Ézéchias"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "David exprime ce bonheur dans le Psaume 32 (Romains 4.6-8).",
+      "difficulty": 2,
+      "passage_hint": "Un psalmiste royal est mentionné.",
+      "tags": [
+        "David",
+        "justice",
+        "psaume"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 18,
+      "answer": 0,
+      "id": "Rom-04-003",
+      "prompt": "Comment Abraham est-il décrit dans sa foi face à la promesse de nombreuse postérité ?",
+      "reference": "Romains 4.18",
+      "verse_start": 18,
+      "choices": [
+        "Espérant contre toute espérance",
+        "Doutant avec prudence",
+        "Attendant sans rien croire",
+        "Refusant toute promesse"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Il espéra contre toute espérance et crut (Romains 4.18).",
+      "difficulty": 2,
+      "passage_hint": "Paradoxe de l'espérance qui croit malgré les circonstances.",
+      "tags": [
+        "Abraham",
+        "espérance",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 19,
+      "answer": 2,
+      "id": "Rom-04-004",
+      "prompt": "Quel âge approximatif avait Abraham lorsque son corps fut considéré comme déjà usé ?",
+      "reference": "Romains 4.19",
+      "verse_start": 19,
+      "choices": [
+        "Soixante ans",
+        "Quatre-vingts ans",
+        "Près de cent ans",
+        "Cent vingt ans"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Il avait près de cent ans et son corps était usé (Romains 4.19).",
+      "difficulty": 2,
+      "passage_hint": "Le texte précise l'âge d'Abraham au moment de la promesse.",
+      "tags": [
+        "Abraham",
+        "âge",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Rom-04-005",
+      "prompt": "Abraham reçut le signe de la ____ comme sceau de la justice obtenue par la foi.",
+      "reference": "Romains 4.11",
+      "verse_start": 11,
+      "choices": [
+        "circoncision",
+        "Pâque",
+        "dîme",
+        "purification"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Il reçut le signe de la circoncision, sceau de la justice (Romains 4.11).",
+      "difficulty": 2,
+      "passage_hint": "Un rite corporel donné à Abraham.",
+      "tags": [
+        "circoncision",
+        "Abraham",
+        "signe"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 25,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-04-006",
+      "pairs": [
+        {
+          "left": "livré",
+          "right": "pour nos offenses"
+        },
+        {
+          "left": "ressuscité",
+          "right": "pour notre justification"
+        },
+        {
+          "left": "Jésus",
+          "right": "notre Seigneur"
+        }
+      ],
+      "prompt": "Associe chaque élément à sa fonction dans le verset 25.",
+      "reference": "Romains 4.25",
+      "verse_start": 25,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Jésus a été livré pour nos offenses et ressuscité pour notre justification (Romains 4.25).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Christ",
+        "justification",
+        "résurrection"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 13,
+      "answer": false,
+      "id": "Rom-04-007",
+      "prompt": "Vrai ou faux : l'héritage du monde a été promis à Abraham par la loi.",
+      "reference": "Romains 4.13",
+      "verse_start": 13,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Ce n'est pas par la loi, mais par la justice de la foi (Romains 4.13).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "promesse",
+        "loi",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-04-008",
+      "items": [
+        "La promesse de l'héritage du monde est faite à Abraham et à sa postérité.",
+        "Paul affirme que cet héritage ne vient pas par la loi mais par la justice de la foi.",
+        "Paul montre que si l'héritage dépendait de la loi, la foi serait vaine et la promesse anéantie.",
+        "Paul conclut que l'héritage se reçoit par la foi, par pure grâce, pour toute la postérité."
+      ],
+      "prompt": "Remets dans l'ordre logique l'argumentation de Paul sur l'héritage promis à Abraham.",
+      "reference": "Romains 4.13-16",
+      "verse_start": 13,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul part de la promesse faite à Abraham, pose le principe de la foi contre la loi, en tire la conséquence sur la vanité de la foi, puis conclut par la grâce (Romains 4.13-16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "foi",
+        "promesse",
+        "loi",
+        "grâce",
+        "argumentation"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Rom-05-001",
+      "prompt": "Vrai ou faux : selon Romains 5.1, c'est par les œuvres de la loi que nous sommes justifiés.",
+      "reference": "Romains 5.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul écrit que nous sommes justifiés par la foi, non par les œuvres (Romains 5.1).",
+      "difficulty": 1,
+      "passage_hint": "Commence par le premier verset du chapitre.",
+      "tags": [
+        "justification",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 4,
+      "answer": true,
+      "id": "Rom-05-002",
+      "prompt": "Vrai ou faux : Paul affirme que l'affliction produit la persévérance, puis l'espérance.",
+      "reference": "Romains 5.3-4",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 5.3-4 décrit la chaîne affliction, persévérance, victoire dans l'épreuve, espérance.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "épreuve",
+        "espérance"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "Rom-05-003",
+      "prompt": "Par quel moyen l'amour de Dieu est-il répandu dans nos cœurs selon Romains 5.5 ?",
+      "reference": "Romains 5.5",
+      "verse_start": 5,
+      "choices": [
+        "Par la circoncision",
+        "Par le Saint-Esprit qui nous a été donné",
+        "Par la lecture de la loi de Moïse",
+        "Par nos bonnes œuvres accumulées"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 5.5 attribue cette effusion d'amour au Saint-Esprit donné aux croyants.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Saint-Esprit",
+        "amour de Dieu"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 8,
+      "answer": 1,
+      "id": "Rom-05-004",
+      "prompt": "Selon Romains 5.6-8, quand Christ est-il mort pour nous ?",
+      "reference": "Romains 5.6-8",
+      "verse_start": 6,
+      "choices": [
+        "Lorsque nous étions déjà réconciliés",
+        "Lorsque nous étions encore sans force et pécheurs",
+        "Après que nous avons accompli la loi",
+        "Lorsque nous étions de bons hommes"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul précise que Christ est mort pour nous alors que nous étions encore sans force et pécheurs (Romains 5.6-8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "mort de Christ",
+        "grâce"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 12,
+      "answer": 2,
+      "id": "Rom-05-005",
+      "prompt": "Par quel homme le péché est-il entré dans le monde selon Romains 5.12 ?",
+      "reference": "Romains 5.12",
+      "verse_start": 12,
+      "choices": [
+        "Par Noé",
+        "Par Abraham",
+        "Par un seul homme",
+        "Par Moïse"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 5.12 dit : comme par un seul homme le péché est entré dans le monde, et par le péché la mort.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "péché",
+        "Adam"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Rom-05-006",
+      "prompt": "Par son sang, les croyants sont justifiés et seront sauvés de la ____ de Dieu.",
+      "reference": "Romains 5.9-11",
+      "verse_start": 9,
+      "choices": [
+        "colère",
+        "bénédiction",
+        "puissance",
+        "sagesse"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Romains 5.9 évoque le salut qui préserve de la colère de Dieu, grâce au sang du Christ.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "colère",
+        "justification"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-05-007",
+      "pairs": [
+        {
+          "left": "Justification par la foi",
+          "right": "Paix avec Dieu"
+        },
+        {
+          "left": "Affliction",
+          "right": "Persévérance"
+        },
+        {
+          "left": "Persévérance",
+          "right": "Victoire dans l'épreuve"
+        }
+      ],
+      "prompt": "Associe chaque élément de la paix avec Dieu à son effet décrit dans le chapitre.",
+      "reference": "Romains 5.1-11",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 5.1-4 relie ces éléments dans leur ordre logique.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chaîne du salut"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 19,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-05-008",
+      "items": [
+        "Le péché entre dans le monde par un seul homme",
+        "La mort s'étend sur tous les hommes",
+        "La grâce surabonde par Jésus-Christ",
+        "La justification s'étend à tous les hommes"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites dans l'argumentation de Romains 5.12-19.",
+      "reference": "Romains 5.15-19",
+      "verse_start": 15,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Romains 5.12-19 décrit successivement le péché d'Adam, la mort universelle, puis la grâce et la justification en Christ.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Adam",
+        "Christ",
+        "grâce"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-06-001",
+      "pairs": [
+        {
+          "left": "Le baptême",
+          "right": "Être ensevelis avec Christ dans sa mort"
+        },
+        {
+          "left": "Le vieil homme",
+          "right": "Crucifié avec Christ"
+        },
+        {
+          "left": "La résurrection de Christ",
+          "right": "Marcher en nouveauté de vie"
+        }
+      ],
+      "prompt": "Associez chaque élément de l'union avec Christ à sa signification selon Romains 6.",
+      "reference": "Romains 6.3-4",
+      "verse_start": 3,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Selon Romains 6.3-4, le baptême nous unit à la mort de Christ, et sa résurrection ouvre à une vie nouvelle (Romains 6.4, 6.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "baptême",
+        "union avec Christ"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 10,
+      "answer": 0,
+      "id": "Rom-06-002",
+      "prompt": "Selon Romains 6.9-10, que dit l'apôtre de la mort de Christ concernant le péché ?",
+      "reference": "Romains 6.9-10",
+      "verse_start": 9,
+      "choices": [
+        "Il est mort une fois pour toutes pour le péché",
+        "Il meurt chaque année pour les croyants",
+        "Il a vaincu la mort par le sacrifice des animaux",
+        "Il n'a jamais connu la mort"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 6.10 affirme que Christ est mort une fois pour toutes pour le péché et qu'il vit désormais pour Dieu.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "mort du Christ",
+        "péché"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 15,
+      "answer": 1,
+      "id": "Rom-06-003",
+      "prompt": "Quelle est la condition qui, selon Romains 6.14, empêche le péché d'avoir pouvoir sur le croyant ?",
+      "reference": "Romains 6.14-15",
+      "verse_start": 14,
+      "choices": [
+        "Être sous la loi de Moïse",
+        "Être sous la grâce",
+        "Obtenir le pardon par des sacrifices",
+        "Pratiquer la circoncision"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 6.14 : le péché n'aura point de pouvoir sur vous, puisque vous êtes sous la grâce et non sous la loi.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "grâce",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 23,
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-06-004",
+      "items": [
+        "Être affranchi du péché",
+        "Avoir pour fruit la sainteté",
+        "Recevoir la vie éternelle en Christ",
+        "Être esclave du péché"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de la vie du croyant décrites en Romains 6.",
+      "reference": "Romains 6.21-23",
+      "verse_start": 21,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Romains 6.20-23 décrit d'abord l'esclavage du péché, puis l'affranchissement, le fruit de sainteté et enfin la vie éternelle.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "progression spirituelle"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "Rom-06-005",
+      "prompt": "Selon Romains 6.23, le salaire du péché, c'est la ____.",
+      "reference": "Romains 6.23",
+      "verse_start": 23,
+      "choices": [
+        "mort",
+        "loi",
+        "colère",
+        "captivité"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Romains 6.23 : le salaire du péché, c'est la mort ; le don gratuit de Dieu, c'est la vie éternelle.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "salaire du péché",
+        "mort"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 11,
+      "answer": true,
+      "id": "Rom-06-006",
+      "prompt": "Vrai ou faux : selon Romains 6.11, le croyant doit se regarder comme mort au péché et vivant pour Dieu en Jésus-Christ.",
+      "reference": "Romains 6.11",
+      "verse_start": 11,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 6.11 exhorte à se regarder comme morts au péché et vivants pour Dieu en Jésus-Christ.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "identité chrétienne"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 16,
+      "answer": 1,
+      "id": "Rom-06-007",
+      "prompt": "Selon Romains 6.16, à quoi conduit l'obéissance au péché ?",
+      "reference": "Romains 6.16",
+      "verse_start": 16,
+      "choices": [
+        "À la justice",
+        "À la mort",
+        "À la sainteté",
+        "À la liberté"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 6.16 oppose le péché qui conduit à la mort à l'obéissance qui conduit à la justice.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "obéissance",
+        "péché"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-06-008",
+      "pairs": [
+        {
+          "left": "Une même plante avec lui",
+          "right": "Union vitale au Christ"
+        },
+        {
+          "left": "Le corps du péché",
+          "right": "Réalité détruite par la croix"
+        },
+        {
+          "left": "La conformité à sa résurrection",
+          "right": "Participation à sa vie nouvelle"
+        }
+      ],
+      "prompt": "Associez chaque expression de Romains 6.5-6 à ce qu'elle désigne.",
+      "reference": "Romains 6.5-6",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 6.5-6 présente l'union au Christ dans sa mort et sa résurrection, et la destruction du corps du péché.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "union avec Christ",
+        "vie nouvelle"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Rom-07-001",
+      "prompt": "À qui Paul s'adresse-t-il au début de ce passage ?",
+      "reference": "Romains 7.1",
+      "verse_start": 1,
+      "choices": [
+        "Aux frères qui connaissent la loi",
+        "Aux prêtres du temple de Jérusalem",
+        "Aux gouverneurs romains de la province",
+        "Aux disciples qui suivaient Jésus"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul parle à des gens qui connaissent la loi (Romains 7.1).",
+      "difficulty": 1,
+      "passage_hint": "Commencez par le premier verset du chapitre 7.",
+      "tags": [
+        "introduction",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Rom-07-002",
+      "prompt": "Selon l'image du mariage, que se passe-t-il pour la femme si son mari meurt ?",
+      "reference": "Romains 7.2-3",
+      "verse_start": 2,
+      "choices": [
+        "Elle est dégagée de la loi qui la liait à lui",
+        "Elle reste liée à lui jusqu'à la fin de sa vie",
+        "Elle doit épouser le frère de son mari",
+        "Elle perd tous ses droits sur ses enfants"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Si le mari meurt, la femme est dégagée de la loi qui la liait (Romains 7.2).",
+      "difficulty": 2,
+      "passage_hint": "Regardez l'exemple de la femme mariée.",
+      "tags": [
+        "mariage",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Rom-07-003",
+      "prompt": "Que produisaient, selon Romains 7.5, les passions des péchés agissant dans nos membres quand nous étions dans la chair ?",
+      "reference": "Romains 7.5",
+      "verse_start": 5,
+      "choices": [
+        "Des fruits pour la mort",
+        "Des fruits pour la vie",
+        "Une paix profonde",
+        "Une grande sagesse"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Ces passions portaient des fruits pour la mort (Romains 7.5).",
+      "difficulty": 2,
+      "passage_hint": "Repérez l'expression « portions des fruits ».",
+      "tags": [
+        "chair",
+        "péché"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 7,
+      "answer": false,
+      "id": "Rom-07-004",
+      "prompt": "Vrai ou faux : selon Romains 7.7, Paul affirme que la loi est péché.",
+      "reference": "Romains 7.7",
+      "verse_start": 7,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul répond « Loin de là ! » à cette question (Romains 7.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "péché"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "Rom-07-005",
+      "prompt": "Paul écrit : « Tu ne ____ point. » (le commandement de la loi)",
+      "reference": "Romains 7.7-8",
+      "verse_start": 7,
+      "choices": [
+        "convoiteras",
+        "mentiras",
+        "tueras",
+        "voleras"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Le commandement cité est « Tu ne convoiteras point » (Romains 7.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "commandement",
+        "convoitise"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 12,
+      "answer": 0,
+      "id": "Rom-07-006",
+      "prompt": "Comment Paul qualifie-t-il la loi et le commandement en Romains 7.12 ?",
+      "reference": "Romains 7.12",
+      "verse_start": 12,
+      "choices": [
+        "Saints, justes et bons",
+        "Passagers et provisoires",
+        "Obscurs et difficiles",
+        "Utiles seulement aux Juifs"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 7.12 dit que la loi est sainte, le commandement saint, juste et bon.",
+      "difficulty": 1,
+      "passage_hint": "Cherchez les trois adjectifs du verset.",
+      "tags": [
+        "loi",
+        "qualités"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-07-007",
+      "pairs": [
+        {
+          "left": "Homme intérieur",
+          "right": "Prend plaisir à la loi de Dieu"
+        },
+        {
+          "left": "Membres",
+          "right": "Une autre loi qui lutte"
+        },
+        {
+          "left": "Entendement",
+          "right": "Loi de mon esprit qui combat"
+        }
+      ],
+      "prompt": "Associez chaque élément à sa place dans le combat intérieur décrit en Romains 7.22-23.",
+      "reference": "Romains 7.22-23",
+      "verse_start": 22,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Selon Romains 7.22-23, l'homme intérieur aime la loi de Dieu tandis que les membres obéissent à une autre loi.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "combat",
+        "homme intérieur"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-07-008",
+      "items": [
+        "Il trouve en lui la loi : vouloir faire le bien, mais le mal lui est attaché",
+        "Il prend plaisir à la loi de Dieu selon l'homme intérieur",
+        "Il voit dans ses membres une autre loi qui lutte contre la loi de son entendement",
+        "Il est rendu captif de la loi du péché qui est dans ses membres"
+      ],
+      "prompt": "Remettez dans l'ordre le déroulement intérieur décrit par Paul en Romains 7.21-23.",
+      "reference": "Romains 7.22-23",
+      "verse_start": 22,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul décrit d'abord le constat du conflit (7.21), puis son plaisir pour la loi de Dieu (7.22), puis la lutte dans les membres (7.23a) et enfin la captivité (7.23b).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Romains",
+        "conflit intérieur",
+        "chapitre 7"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-07-009",
+      "items": [
+        "Le commandement « Tu ne convoiteras point » est donné",
+        "Le péché saisit l'occasion et produit en Paul toutes sortes de convoitises",
+        "Le péché reprend vie et Paul meurt",
+        "Le commandement, qui devait conduire à la vie, conduit à la mort"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de l'action du péché décrites par Paul en Romains 7.7-11.",
+      "reference": "Romains 7.7-11",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Selon Romains 7.7-11, le commandement vient d'abord, puis le péché saisit l'occasion (7.8), reprend vie (7.9) et le commandement aboutit à la mort (7.10-11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Romains",
+        "péché",
+        "commandement",
+        "chapitre 7"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Rom-08-001",
+      "prompt": "Vrai ou faux : pour ceux qui sont en Jésus-Christ, il n'y a aucune condamnation.",
+      "reference": "Romains 8.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 8.1 affirme qu'il n'y a plus aucune condamnation pour ceux qui sont en Jésus-Christ.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "salut",
+        "condamnation"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Rom-08-002",
+      "prompt": "Qu'est-ce que la loi ne pouvait pas accomplir, selon Romains 8.3 ?",
+      "reference": "Romains 8.3",
+      "verse_start": 3,
+      "choices": [
+        "Mettre fin à la mort",
+        "Rendre l'homme sans force à cause de la chair",
+        "Donner la vie éternelle aux anciens",
+        "Chasser les anges déchus"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 8.3 dit que la loi était impossible à réaliser parce que la chair la rendait sans force.",
+      "difficulty": 2,
+      "passage_hint": "Lire le verset 3 en entier.",
+      "tags": [
+        "loi",
+        "chair"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 6,
+      "answer": 1,
+      "id": "Rom-08-003",
+      "prompt": "Selon Romains 8.6, à quoi conduit l'affection de l'esprit ?",
+      "reference": "Romains 8.5-6",
+      "verse_start": 5,
+      "choices": [
+        "À la mort éternelle",
+        "À la vie et à la paix",
+        "À la richesse matérielle",
+        "À la crainte de Dieu"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 8.6 oppose l'affection de la chair, qui est la mort, à celle de l'esprit, qui est la vie et la paix.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "esprit",
+        "vie"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 15,
+      "answer": 1,
+      "id": "Rom-08-004",
+      "prompt": "Quelle parole d'adoption l'Esprit fait-il crier, selon Romains 8.15 ?",
+      "reference": "Romains 8.15",
+      "verse_start": 15,
+      "choices": [
+        "Maître ! Juge !",
+        "Abba ! Père !",
+        "Seigneur ! Roi !",
+        "Dieu ! Berger !"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 8.15 mentionne le cri « Abba ! Père ! » né de l'Esprit d'adoption.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "adoption",
+        "prière"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 18,
+      "answer": false,
+      "id": "Rom-08-005",
+      "prompt": "Vrai ou faux : Paul estime que les souffrances présentes sont plus grandes que la gloire à venir.",
+      "reference": "Romains 8.18",
+      "verse_start": 18,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 8.18 affirme que les souffrances du temps présent ne sauraient être comparées à la gloire à venir.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "souffrance",
+        "gloire"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 22,
+      "answer": 0,
+      "id": "Rom-08-006",
+      "prompt": "Selon Romains 8.22, la création tout entière soupire et souffre les douleurs de l'____.",
+      "reference": "Romains 8.22",
+      "verse_start": 22,
+      "choices": [
+        "enfantement",
+        "combat",
+        "jugement",
+        "voyage"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Romains 8.22 compare les souffrances de la création aux douleurs de l'enfantement.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "création",
+        "image"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 26,
+      "answer": 1,
+      "id": "Rom-08-007",
+      "prompt": "Comment l'Esprit intercède-t-il pour nous, selon Romains 8.26 ?",
+      "reference": "Romains 8.26",
+      "verse_start": 26,
+      "choices": [
+        "Par des discours publics",
+        "Par des soupirs inexprimables",
+        "Par des chants de louange",
+        "Par des lettres envoyées aux Églises"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 8.26 dit que l'Esprit intercède par des soupirs inexprimables.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "Esprit"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 30,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-08-008",
+      "pairs": [
+        {
+          "left": "Connus d'avance",
+          "right": "Prédestinés"
+        },
+        {
+          "left": "Prédestinés",
+          "right": "Appelés"
+        },
+        {
+          "left": "Appelés",
+          "right": "Justifiés"
+        },
+        {
+          "left": "Justifiés",
+          "right": "Glorifiés"
+        }
+      ],
+      "prompt": "Associez chaque étape de la chaîne du salut à sa suite logique.",
+      "reference": "Romains 8.29-30",
+      "verse_start": 29,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 8.29-30 présente la suite : connus d'avance, prédestinés, appelés, justifiés, glorifiés.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "salut",
+        "prédestination"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 34,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-08-009",
+      "pairs": [
+        {
+          "left": "Christ est mort",
+          "right": "Il a payé pour nos péchés"
+        },
+        {
+          "left": "Christ est ressuscité",
+          "right": "Il est vivant"
+        },
+        {
+          "left": "Christ est à la droite de Dieu",
+          "right": "Il règne en autorité"
+        },
+        {
+          "left": "Christ intercède",
+          "right": "Il plaide pour nous"
+        }
+      ],
+      "prompt": "Associez chaque affirmation de Romains 8.34 à son contenu.",
+      "reference": "Romains 8.34",
+      "verse_start": 34,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 8.34 énumère la mort, la résurrection, la position à la droite de Dieu et l'intercession de Christ.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Christ",
+        "intercession"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 35,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-08-010",
+      "items": [
+        "Si Dieu est pour nous, qui sera contre nous ?",
+        "Qui accusera les élus de Dieu ?",
+        "Qui les condamnera ?",
+        "Qui nous séparera de l'amour de Christ ?"
+      ],
+      "prompt": "Remettez dans l'ordre les questions rhétoriques posées par Paul dans ce passage.",
+      "reference": "Romains 8.31-35",
+      "verse_start": 31,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Romains 8.31-35 enchaîne ces questions dans l'ordre : Dieu pour nous, accusation, condamnation, séparation de l'amour.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "rhétorique",
+        "assurance"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 37,
+      "answer": 1,
+      "id": "Rom-08-011",
+      "prompt": "Par qui sommes-nous plus que vainqueurs, selon Romains 8.37 ?",
+      "reference": "Romains 8.37",
+      "verse_start": 37,
+      "choices": [
+        "Par notre propre sagesse",
+        "Par celui qui nous a aimés",
+        "Par la force des armées",
+        "Par la richesse acquise"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 8.37 affirme que nous sommes plus que vainqueurs par celui qui nous a aimés.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "victoire",
+        "amour"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Rom-09-001",
+      "prompt": "Vrai ou faux : Paul affirme dans ce passage qu'il ment pour protéger ses frères israélites.",
+      "reference": "Romains 9.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul déclare au contraire qu'il dit la vérité en Christ et que sa conscience en rend témoignage (Romains 9.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "vérité",
+        "conscience"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 4,
+      "answer": true,
+      "id": "Rom-09-002",
+      "prompt": "Vrai ou faux : Paul dit qu'il voudrait être séparé de Christ à la place de ses frères selon la chair.",
+      "reference": "Romains 9.3-4",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul exprime ce vœu d'être anathème et séparé de Christ pour ses frères, les Israélites (Romains 9.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "Israël",
+        "sacrifice"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "id": "Rom-09-003",
+      "items": [
+        "Tous les descendants d'Israël ne sont pas Israël",
+        "Une postérité est nommée en Isaac",
+        "Les enfants de la promesse sont regardés comme la postérité",
+        "Les enfants de la chair ne sont pas enfants de Dieu"
+      ],
+      "prompt": "Remets dans l'ordre les étapes du raisonnement de Paul sur la véritable descendance d'Abraham.",
+      "reference": "Romains 9.6-8",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul part de la distinction entre Israël et Israël, passe par la promesse faite à Isaac, puis conclut sur les enfants de la promesse (Romains 9.6-8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Abraham",
+        "promesse",
+        "Israël"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-09-004",
+      "items": [
+        "La parole de la promesse annonce qu'une naissance aura lieu à cette époque",
+        "Sara aura un fils",
+        "Rébecca conçoit de l'unique Isaac notre père"
+      ],
+      "prompt": "Place ces événements dans leur ordre tel que Paul les rapporte dans le récit d'Abraham et de ses descendants.",
+      "reference": "Romains 9.9-10",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul cite d'abord la promesse faite à Sara, puis rappelle que Rébecca conçut d'Isaac (Romains 9.9-10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Sara",
+        "Rébecca",
+        "Isaac"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Rom-09-005",
+      "prompt": "Il fut dit à Rébecca : l'aîné sera assujetti au ____ ; selon qu'il est écrit : J'ai aimé Jacob et j'ai haï Ésaü.",
+      "reference": "Romains 9.11-13",
+      "verse_start": 11,
+      "choices": [
+        "plus jeune",
+        "plus fort",
+        "plus sage",
+        "plus riche"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Paul rappelle la parole adressée à Rébecca selon laquelle l'aîné serait assujetti au plus jeune (Romains 9.12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Rébecca",
+        "Jacob",
+        "Ésaü"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Rom-09-006",
+      "prompt": "À qui Dieu dit-il : Je ferai miséricorde à qui je fais miséricorde ?",
+      "reference": "Romains 9.15-16",
+      "verse_start": 15,
+      "choices": [
+        "À Moïse",
+        "À Abraham",
+        "À Pharaon",
+        "À Élie"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul cite cette parole adressée à Moïse pour montrer que la miséricorde dépend de Dieu seul (Romains 9.15).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Moïse",
+        "miséricorde",
+        "élection"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 17,
+      "answer": 1,
+      "id": "Rom-09-007",
+      "prompt": "Quel roi l'Écriture interpelle-t-elle en disant qu'il a été suscité pour montrer la puissance de Dieu ?",
+      "reference": "Romains 9.17",
+      "verse_start": 17,
+      "choices": [
+        "Nebucadnetsar",
+        "Pharaon",
+        "Hérode",
+        "Saül"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul rapporte que l'Écriture dit à Pharaon qu'il a été suscité pour manifester la puissance de Dieu (Romains 9.17).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Pharaon",
+        "puissance",
+        "Écriture"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 21,
+      "answer": 1,
+      "id": "Rom-09-008",
+      "prompt": "Quelle image Paul utilise-t-il pour illustrer la souveraineté de Dieu sur les hommes ?",
+      "reference": "Romains 9.20-21",
+      "verse_start": 20,
+      "choices": [
+        "Le berger et ses brebis",
+        "Le potier et l'argile",
+        "Le semeur et la semence",
+        "Le juge et le témoin"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul compare l'homme à un vase d'argile et Dieu au potier, maître de sa matière (Romains 9.20-21).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "potier",
+        "argile",
+        "souveraineté"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 33,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-09-009",
+      "pairs": [
+        {
+          "left": "Les païens",
+          "right": "ont obtenu la justice par la foi"
+        },
+        {
+          "left": "Israël",
+          "right": "n'est pas parvenu à la loi de justice"
+        },
+        {
+          "left": "La pierre d'achoppement",
+          "right": "sur laquelle Israël s'est heurté"
+        }
+      ],
+      "prompt": "Associe chaque expression à sa signification dans le raisonnement de Paul sur la justice.",
+      "reference": "Romains 9.30-33",
+      "verse_start": 30,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Paul oppose la justice obtenue par la foi chez les païens à l'échec d'Israël, qui a cherché la justice par les œuvres (Romains 9.30-32).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "justice",
+        "foi",
+        "œuvres"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Rom-10-001",
+      "prompt": "Paul affirme que Christ est la fin de la ____ pour la justification de tous ceux qui croient.",
+      "reference": "Romains 10.4",
+      "verse_start": 4,
+      "choices": [
+        "loi",
+        "promesse",
+        "circoncision",
+        "prière"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Romains 10.4 : Christ est présenté comme la fin de la loi, en vue de la justification de quiconque croit.",
+      "difficulty": 2,
+      "passage_hint": "Cherchez le verset où Paul parle de la justification des croyants.",
+      "tags": [
+        "justification",
+        "loi",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Rom-10-002",
+      "prompt": "Quelle qualité Paul reconnaît-il chez ses frères d'Israël, tout en la jugeant insuffisante ?",
+      "reference": "Romains 10.2",
+      "verse_start": 2,
+      "choices": [
+        "Un zèle pour Dieu",
+        "Une grande richesse",
+        "Une maîtrise de la langue grecque",
+        "Une parfaite obéissance à la loi"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 10.2 : Paul leur rend témoignage qu'ils ont du zèle pour Dieu, mais sans intelligence.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Israël",
+        "zèle",
+        "témoignage"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Rom-10-003",
+      "prompt": "Quel législateur Paul cite-t-il pour décrire la justice qui vient de la loi ?",
+      "reference": "Romains 10.5",
+      "verse_start": 5,
+      "choices": [
+        "Moïse",
+        "Ésaïe",
+        "Abraham",
+        "David"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 10.5 : Moïse définit la justice issue de la loi en disant que celui qui pratiquera ces choses vivra par elles.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Moïse",
+        "loi",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 13,
+      "answer": false,
+      "id": "Rom-10-004",
+      "prompt": "Vrai ou faux : selon Romains 10.13, seul celui qui a déjà prêché pourra être sauvé.",
+      "reference": "Romains 10.13",
+      "verse_start": 13,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 10.13 affirme que quiconque invoquera le nom du Seigneur sera sauvé, sans condition de prédication.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "salut",
+        "invocation",
+        "Seigneur"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-10-005",
+      "pairs": [
+        {
+          "left": "Confesser le Seigneur Jésus",
+          "right": "la bouche"
+        },
+        {
+          "left": "Croire que Dieu l'a ressuscité",
+          "right": "le cœur"
+        },
+        {
+          "left": "Parvenir à la justice",
+          "right": "croire du cœur"
+        }
+      ],
+      "prompt": "Associez chaque élément de la confession chrétienne à l'organe qui l'exprime selon Romains 10.9-10.",
+      "reference": "Romains 10.9-10",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 10.9-10 : la confession se fait de bouche et la foi du cœur conduit à la justice et au salut.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "confession",
+        "cœur",
+        "bouche",
+        "salut"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 17,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-10-006",
+      "items": [
+        "On envoie des prédicateurs",
+        "On prêche la parole",
+        "On entend la parole",
+        "On croit"
+      ],
+      "prompt": "Remettez dans l'ordre la chaîne menant à la foi selon Romains 10.14-17.",
+      "reference": "Romains 10.14-17",
+      "verse_start": 14,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Romains 10.14-17 décrit l'enchaînement : envoi, prédication, audition, puis foi.",
+      "difficulty": 3,
+      "passage_hint": "Paul relie l'envoi des prédicateurs à l'apparition de la foi.",
+      "tags": [
+        "prédication",
+        "foi",
+        "audition"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "Rom-10-007",
+      "prompt": "Quel prophète est cité à propos de la beauté des pieds de ceux qui annoncent la bonne nouvelle ?",
+      "reference": "Romains 10.15",
+      "verse_start": 15,
+      "choices": [
+        "Ésaïe",
+        "Jérémie",
+        "Osée",
+        "Malachie"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 10.15 cite Ésaïe : « Qu'ils sont beaux les pieds de ceux qui annoncent la paix ».",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Ésaïe",
+        "prédication",
+        "paix"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 1,
+      "answer": false,
+      "id": "Rom-11-001",
+      "prompt": "Vrai ou faux : Paul affirme que Dieu a rejeté définitivement son peuple.",
+      "reference": "Romains 11.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul répond « Loin de là ! » et se présente lui-même comme Israélite (Romains 11.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Israël",
+        "élection"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 2,
+      "answer": true,
+      "id": "Rom-11-002",
+      "prompt": "Vrai ou faux : Dieu a connu d'avance son peuple.",
+      "reference": "Romains 11.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul écrit que Dieu n'a point rejeté « son peuple, qu'il a connu d'avance » (Romains 11.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prescience",
+        "peuple"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Rom-11-003",
+      "prompt": "Paul rappelle la plainte d'Élie : « Je suis resté moi seul » ; Dieu répond qu'il s'est réservé sept mille hommes qui n'ont pas fléchi le genou devant ____.",
+      "reference": "Romains 11.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Baal",
+        "Moloch",
+        "Dagon",
+        "Astarté"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Dieu répond à Élie qu'il s'est réservé sept mille hommes n'ayant pas fléchi le genou devant Baal (Romains 11.4).",
+      "difficulty": 2,
+      "passage_hint": "Relire la réponse divine à Élie.",
+      "tags": [
+        "Élie",
+        "fidèle restant"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Rom-11-004",
+      "prompt": "Dans le temps présent, il y a un reste selon l'élection de la ____.",
+      "reference": "Romains 11.5",
+      "verse_start": 5,
+      "choices": [
+        "grâce",
+        "loi",
+        "foi",
+        "puissance"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Paul écrit : « il y a un reste, selon l'élection de la grâce » (Romains 11.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "reste",
+        "grâce"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Rom-11-005",
+      "prompt": "Selon Romains 11.6, si c'est par grâce, ce n'est plus par quoi ?",
+      "reference": "Romains 11.6",
+      "verse_start": 6,
+      "choices": [
+        "Par les œuvres",
+        "Par la foi",
+        "Par la loi",
+        "Par l'Esprit"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul oppose la grâce aux œuvres : si c'est par grâce, ce n'est plus par les œuvres (Romains 11.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "grâce",
+        "œuvres"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "Rom-11-006",
+      "prompt": "Qu'est-ce qui, selon Paul, n'a pas été obtenu par Israël alors que l'élection l'a obtenu ?",
+      "reference": "Romains 11.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Ce qu'Israël cherche",
+        "Le pardon des péchés",
+        "La terre promise",
+        "La circoncision"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul écrit qu'Israël n'a pas obtenu ce qu'il cherche, mais que l'élection l'a obtenu (Romains 11.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "élection",
+        "Israël"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Rom-11-007",
+      "prompt": "Par la chute d'Israël, à qui le salut est-il devenu accessible ?",
+      "reference": "Romains 11.11",
+      "verse_start": 11,
+      "choices": [
+        "Aux païens",
+        "Aux prophètes",
+        "Aux lévites",
+        "Aux samaritains"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Par leur chute, le salut est devenu accessible aux païens, afin de susciter leur jalousie (Romains 11.11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "salut",
+        "païens"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 18,
+      "answer": 0,
+      "id": "Rom-11-008",
+      "prompt": "Dans l'image de l'olivier, qui porte la racine selon Paul ?",
+      "reference": "Romains 11.17-18",
+      "verse_start": 17,
+      "choices": [
+        "La racine porte le rameau sauvage",
+        "Le rameau porte la racine",
+        "Le tronc porte les branches",
+        "Le jardinier porte la racine"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul écrit que ce n'est pas le rameau qui porte la racine, mais la racine qui le porte (Romains 11.18).",
+      "difficulty": 3,
+      "passage_hint": "Comparer la racine et le rameau enté.",
+      "tags": [
+        "olivier",
+        "image"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 21,
+      "answer": 0,
+      "id": "Rom-11-009",
+      "prompt": "Pour quelle raison les branches naturelles ont-elles été retranchées ?",
+      "reference": "Romains 11.20-21",
+      "verse_start": 20,
+      "choices": [
+        "Pour cause d'incrédulité",
+        "Pour cause de vol",
+        "Pour cause de vieillesse",
+        "Pour cause de maladie"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Les branches ont été retranchées pour cause d'incrédulité, tandis que le greffon subsiste par la foi (Romains 11.20).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "incrédulité",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 26,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-11-010",
+      "pairs": [
+        {
+          "left": "Endurcissement partiel",
+          "right": "Une partie d'Israël"
+        },
+        {
+          "left": "Totalité des païens",
+          "right": "Entrée avant le salut d'Israël"
+        },
+        {
+          "left": "Libérateur",
+          "right": "Vient de Sion"
+        }
+      ],
+      "prompt": "Associe chaque élément à sa correspondance dans Romains 11.25-26.",
+      "reference": "Romains 11.25-26",
+      "verse_start": 25,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Paul annonce qu'une partie d'Israël est endurcie jusqu'à l'entrée des païens, et que le libérateur viendra de Sion (Romains 11.25-26).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "mystère",
+        "Israël",
+        "salut"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 36,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-11-011",
+      "items": [
+        "Profondeur de la richesse et de la sagesse de Dieu",
+        "Ses jugements sont insondables",
+        "Qui a connu la pensée du Seigneur ?",
+        "C'est de lui, par lui et pour lui que sont toutes choses"
+      ],
+      "prompt": "Remets dans l'ordre les éléments de la doxologie finale de Romains 11.33-36.",
+      "reference": "Romains 11.33-36",
+      "verse_start": 33,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul part de la profondeur de Dieu, puis de l'insondabilité de ses jugements, de la question sur sa pensée, et conclut par « de lui, par lui et pour lui » (Romains 11.33-36).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "doxologie",
+        "Dieu"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-12-001",
+      "pairs": [
+        {
+          "left": "plusieurs membres",
+          "right": "un seul corps"
+        },
+        {
+          "left": "fonctions différentes",
+          "right": "tous membres les uns des autres"
+        },
+        {
+          "left": "nous qui sommes plusieurs",
+          "right": "en Christ"
+        }
+      ],
+      "prompt": "Associez chaque idée à sa correspondance dans l'image du corps selon Romains 12.4-5.",
+      "reference": "Romains 12.4-5",
+      "verse_start": 4,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Paul compare l'Église à un corps humain : diversité de membres et de fonctions, unité en Christ (Romains 12.4-5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "église",
+        "corps",
+        "unité"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-12-002",
+      "pairs": [
+        {
+          "left": "prophétie",
+          "right": "selon l'analogie de la foi"
+        },
+        {
+          "left": "ministère",
+          "right": "s'y attacher"
+        },
+        {
+          "left": "enseignement",
+          "right": "s'y attacher"
+        }
+      ],
+      "prompt": "Associez chaque don au ministère correspondant tel que Paul l'énumère.",
+      "reference": "Romains 12.6-8",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 12.6-7 énumère les dons et la manière de les exercer selon la grâce reçue.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "dons",
+        "ministère",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Rom-12-003",
+      "prompt": "Vrai ou faux : Paul exhorte les croyants à se conformer au siècle présent.",
+      "reference": "Romains 12.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Au contraire, Paul dit : « Ne vous conformez pas au siècle présent » (Romains 12.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "transformation",
+        "siècle présent"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 14,
+      "answer": true,
+      "id": "Rom-12-004",
+      "prompt": "Vrai ou faux : selon Romains 12.14, il faut bénir ceux qui persécutent.",
+      "reference": "Romains 12.14",
+      "verse_start": 14,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul écrit : « Bénissez ceux qui vous persécutent, bénissez et ne maudissez pas » (Romains 12.14).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "persécution",
+        "bénédiction"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 21,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-12-005",
+      "items": [
+        "Ne pas se venger soi-même",
+        "Laisser agir la colère de Dieu",
+        "Donner à manger et à boire à l'ennemi",
+        "Surmonter le mal par le bien"
+      ],
+      "prompt": "Mettez dans l'ordre les étapes de la réaction chrétienne face à un ennemi selon Romains 12.19-21.",
+      "reference": "Romains 12.19-21",
+      "verse_start": 19,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul enchaîne : ne pas se venger, laisser à Dieu la vengeance, agir avec bonté, et vaincre le mal par le bien (Romains 12.19-21).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ennemi",
+        "vengeance",
+        "bien"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 15,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-12-006",
+      "items": [
+        "Se réjouir avec ceux qui se réjouissent",
+        "Pleurer avec ceux qui pleurent",
+        "Avoir les mêmes sentiments les uns envers les autres",
+        "Se laisser attirer par ce qui est humble"
+      ],
+      "prompt": "Mettez dans l'ordre les exhortations de Romains 12.15-16 en partant de la première.",
+      "reference": "Romains 12.15",
+      "verse_start": 15,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Romains 12.15-16 présente ces exhortations dans cet ordre dans le texte.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "communauté",
+        "joie",
+        "humilité"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Rom-12-007",
+      "prompt": "Paul exhorte à ne pas être paresseux dans le zèle, mais à servir le ____.",
+      "reference": "Romains 12.11",
+      "verse_start": 11,
+      "choices": [
+        "Seigneur",
+        "Temple",
+        "peuple",
+        "monde"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Romains 12.11 : « Servez le Seigneur. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "service",
+        "zèle"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 12,
+      "answer": 1,
+      "id": "Rom-12-008",
+      "prompt": "Quelle attitude Paul recommande-t-il dans l'affliction ?",
+      "reference": "Romains 12.12",
+      "verse_start": 12,
+      "choices": [
+        "La colère",
+        "La patience",
+        "La fuite",
+        "Le silence"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 12.12 : « Soyez patients dans l'affliction. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "affliction",
+        "patience"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Rom-13-001",
+      "prompt": "Que toute personne soit soumise aux autorités ____ ; car il n'y a point d'autorité qui ne vienne de Dieu.",
+      "reference": "Romains 13.1",
+      "verse_start": 1,
+      "choices": [
+        "supérieures",
+        "inférieures",
+        "locales",
+        "militaires"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Paul demande la soumission aux autorités supérieures (Romains 13.1).",
+      "difficulty": 1,
+      "passage_hint": "Premier verset du chapitre.",
+      "tags": [
+        "autorité",
+        "soumission"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Rom-13-002",
+      "prompt": "Selon Romains 13.2, qui s'oppose à l'autorité ?",
+      "reference": "Romains 13.2",
+      "verse_start": 2,
+      "choices": [
+        "Celui qui résiste à l'ordre établi par Dieu",
+        "Celui qui paie fidèlement ses impôts",
+        "Celui qui prie pour les dirigeants",
+        "Celui qui travaille la terre"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Résister à l'autorité revient à résister à l'ordre que Dieu a établi (Romains 13.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "autorité",
+        "ordre divin"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Rom-13-003",
+      "prompt": "Selon Romains 13.4, le magistrat est serviteur de Dieu pour quoi ?",
+      "reference": "Romains 13.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Ton bien",
+        "Ta fortune personnelle",
+        "Tes plaisirs",
+        "Ta renommée"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Le magistrat est serviteur de Dieu pour le bien de celui qui obéit (Romains 13.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "magistrat",
+        "bien"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Rom-13-004",
+      "prompt": "Vrai ou faux : selon Romains 13.5, la soumission doit être motivée seulement par la crainte du châtiment.",
+      "reference": "Romains 13.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul précise qu'il faut obéir aussi par motif de conscience (Romains 13.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "conscience",
+        "soumission"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "Rom-13-005",
+      "prompt": "Quel acte Paul rattache-t-il au fait que les magistrats sont ministres de Dieu ?",
+      "reference": "Romains 13.6-7",
+      "verse_start": 6,
+      "choices": [
+        "Le paiement des impôts",
+        "Le jeûne collectif",
+        "Le pèlerinage annuel",
+        "Le service militaire obligatoire"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul rappelle que c'est pour cela qu'on paie les impôts (Romains 13.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "impôts",
+        "ministres"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-13-006",
+      "pairs": [
+        {
+          "left": "Tu ne commettras point d'adultère",
+          "right": "interdit de la luxure"
+        },
+        {
+          "left": "Tu ne tueras point",
+          "right": "interdit de la violence"
+        },
+        {
+          "left": "Tu ne déroberas point",
+          "right": "interdit du vol"
+        }
+      ],
+      "prompt": "Associe chaque commandement à sa nature selon Romains 13.9.",
+      "reference": "Romains 13.8-10",
+      "verse_start": 8,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Ces commandements sont résumés dans l'amour du prochain (Romains 13.9).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "commandements"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-13-007",
+      "items": [
+        "Reconnaître que l'heure est venue de se réveiller",
+        "Dépouiller les œuvres des ténèbres",
+        "Revêtir les armes de la lumière",
+        "Marcher honnêtement comme en plein jour"
+      ],
+      "prompt": "Remets dans l'ordre les exhortations de Paul en Romains 13.11-12.",
+      "reference": "Romains 13.11-12",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul enchaîne : se réveiller, se dépouiller des ténèbres, revêtir la lumière, marcher honnêtement (Romains 13.11-13).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "exhortation",
+        "lumière"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Rom-14-001",
+      "prompt": "Faites accueil à celui qui est faible dans la ____, et ne discutez pas sur les opinions.",
+      "reference": "Romains 14.1",
+      "verse_start": 1,
+      "choices": [
+        "foi",
+        "loi",
+        "paix",
+        "joie"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Paul demande d'accueillir le croyant fragile dans sa foi, sans disputes sur les opinions (Romains 14.1).",
+      "difficulty": 1,
+      "passage_hint": "Premier verset du chapitre 14.",
+      "tags": [
+        "accueil",
+        "foi",
+        "fragilité"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Rom-14-002",
+      "prompt": "Quel aliment le croyant faible dans la foi se limite-t-il à manger, selon Romains 14.2 ?",
+      "reference": "Romains 14.2",
+      "verse_start": 2,
+      "choices": [
+        "Des légumes",
+        "Du poisson",
+        "Du pain sans levain",
+        "Du miel sauvage"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Le croyant faible ne mange que des légumes, tandis que l'autre croit pouvoir manger de tout (Romains 14.2).",
+      "difficulty": 2,
+      "passage_hint": "Comparez celui qui mange de tout avec le croyant faible.",
+      "tags": [
+        "alimentation",
+        "faiblesse",
+        "conscience"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Rom-14-003",
+      "prompt": "Selon Romains 14.3, quelle raison Paul donne-t-il pour ne pas juger son frère sur ce qu'il mange ?",
+      "reference": "Romains 14.3",
+      "verse_start": 3,
+      "choices": [
+        "Dieu l'a accueilli",
+        "Le jugement vient de l'ancien",
+        "La Loi l'interdit explicitement",
+        "Il est trop jeune dans la foi"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul rappelle que Dieu a accueilli celui qui mange comme celui qui ne mange pas (Romains 14.3).",
+      "difficulty": 2,
+      "passage_hint": "Regardez la fin du verset 3.",
+      "tags": [
+        "jugement",
+        "accueil",
+        "frères"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Rom-14-004",
+      "prompt": "À qui appartient, selon Romains 14.4, le jugement sur la position debout ou la chute du serviteur ?",
+      "reference": "Romains 14.4",
+      "verse_start": 4,
+      "choices": [
+        "À son maître, le Seigneur",
+        "À la communauté locale",
+        "Au serviteur lui-même",
+        "Aux anciens de l'Église"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Le serviteur d'autrui relève de son maître, et c'est le Seigneur qui a le pouvoir de l'affermir (Romains 14.4).",
+      "difficulty": 2,
+      "passage_hint": "Le verset parle d'un serviteur qui n'est pas le tien.",
+      "tags": [
+        "serviteur",
+        "maître",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Rom-14-005",
+      "prompt": "Vrai ou faux : Selon Romains 14.5, Paul exige que tous les croyants observent les jours de fête de la même manière.",
+      "reference": "Romains 14.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul admet que l'on distingue les jours ou qu'on les estime égaux, à condition d'avoir une pleine conviction (Romains 14.5).",
+      "difficulty": 2,
+      "passage_hint": "Attention à la liberté laissée à chacun.",
+      "tags": [
+        "jours",
+        "conviction",
+        "liberté"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 6,
+      "answer": true,
+      "id": "Rom-14-006",
+      "prompt": "Vrai ou faux : Selon Romains 14.6, celui qui mange et celui qui ne mange pas peuvent tous deux agir pour le Seigneur en rendant grâces à Dieu.",
+      "reference": "Romains 14.6",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Paul affirme que chacun agit pour le Seigneur et rend grâces à Dieu, qu'il mange ou non (Romains 14.6).",
+      "difficulty": 2,
+      "passage_hint": "Le verset répète deux fois la même idée.",
+      "tags": [
+        "grâces",
+        "seigneur",
+        "liberté"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-14-007",
+      "pairs": [
+        {
+          "left": "Nul ne vit pour soi-même",
+          "right": "Notre vie appartient au Seigneur"
+        },
+        {
+          "left": "Nous vivons pour le Seigneur",
+          "right": "Notre conduite lui rend hommage"
+        },
+        {
+          "left": "Nous mourons pour le Seigneur",
+          "right": "Notre mort lui appartient aussi"
+        }
+      ],
+      "prompt": "Associez chaque expression à sa signification dans Romains 14.7-8.",
+      "reference": "Romains 14.7-8",
+      "verse_start": 7,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Ces trois expressions résument l'appartenance de la vie et de la mort au Seigneur (Romains 14.7-8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vie",
+        "mort",
+        "seigneur"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-14-008",
+      "items": [
+        "Tous comparaîtront devant le tribunal de Dieu",
+        "Il est écrit : tout genou fléchira devant le Seigneur",
+        "Toute langue donnera gloire à Dieu",
+        "Chacun rendra compte à Dieu pour lui-même"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes évoquées en Romains 14.10-12.",
+      "reference": "Romains 14.10-12",
+      "verse_start": 10,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Paul présente d'abord la comparution, puis la citation d'Ésaïe sur le fléchissement, la louange, et enfin la reddition de comptes personnelle (Romains 14.10-12).",
+      "difficulty": 3,
+      "passage_hint": "Suivez l'argumentation de Paul pas à pas.",
+      "tags": [
+        "jugement",
+        "comparution",
+        "tribunal"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Rom-15-001",
+      "prompt": "Selon Romains 15.3, quel passage de l'Ancien Testament Paul cite-t-il pour illustrer que Christ ne s'est pas complu en lui-même ?",
+      "reference": "Romains 15.1-3",
+      "verse_start": 1,
+      "choices": [
+        "Psaume 69",
+        "Psaume 23",
+        "Ésaïe 53",
+        "Genèse 22"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul cite Psaume 69.10 : « Les outrages de ceux qui t'insultent sont tombés sur moi » (Romains 15.3).",
+      "difficulty": 1,
+      "passage_hint": "Regardez la citation introduite par « selon qu'il est écrit ».",
+      "tags": [
+        "citation AT",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Rom-15-002",
+      "prompt": "Qu'est-ce que la patience et la consolation des Écritures permettent d'entretenir chez le croyant, selon Romains 15.4 ?",
+      "reference": "Romains 15.4",
+      "verse_start": 4,
+      "choices": [
+        "La richesse matérielle",
+        "L'espérance",
+        "La gloire humaine",
+        "La sagesse philosophique"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 15.4 affirme que les Écritures, par la patience et la consolation, nous font posséder l'espérance.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Écritures",
+        "espérance"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "Rom-15-003",
+      "prompt": "Selon Romains 15.7, de quelle manière les croyants doivent-ils s'accueillir mutuellement ?",
+      "reference": "Romains 15.7",
+      "verse_start": 7,
+      "choices": [
+        "Comme Christ les a accueillis",
+        "Selon leur niveau de connaissance",
+        "Selon leur origine sociale",
+        "Seulement après une période d'épreuve"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul exhorte à s'accueillir les uns les autres comme Christ nous a accueillis, pour la gloire de Dieu (Romains 15.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "accueil",
+        "communauté"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 13,
+      "answer": 1,
+      "id": "Rom-15-004",
+      "prompt": "Par quelle puissance Paul dit-il que les croyants peuvent abonder en espérance, selon Romains 15.13 ?",
+      "reference": "Romains 15.13",
+      "verse_start": 13,
+      "choices": [
+        "Par la puissance de leur volonté",
+        "Par la puissance du Saint-Esprit",
+        "Par la puissance de la loi",
+        "Par la puissance de l'argent"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 15.13 indique que c'est par la puissance du Saint-Esprit que l'on abonde en espérance.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Saint-Esprit",
+        "espérance"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 19,
+      "answer": 2,
+      "id": "Rom-15-005",
+      "prompt": "Jusqu'à quelle région Paul affirme-t-il avoir abondamment répandu l'Évangile de Christ, selon Romains 15.19 ?",
+      "reference": "Romains 15.19",
+      "verse_start": 19,
+      "choices": [
+        "Jusqu'à Rome",
+        "Jusqu'en Espagne",
+        "Jusqu'en Illyrie",
+        "Jusqu'en Macédoine"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Paul dit avoir répandu l'Évangile depuis Jérusalem et les pays voisins jusqu'en Illyrie (Romains 15.19).",
+      "difficulty": 3,
+      "passage_hint": "Repérez le dernier lieu géographique cité dans le verset.",
+      "tags": [
+        "mission",
+        "géographie"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-15-006",
+      "pairs": [
+        {
+          "left": "Serviteur des circoncis",
+          "right": "Christ"
+        },
+        {
+          "left": "Glorifient Dieu à cause de sa miséricorde",
+          "right": "Les païens"
+        },
+        {
+          "left": "Un rejeton issu d'Isaï",
+          "right": "Celui qui régnera sur les nations"
+        },
+        {
+          "left": "Peuple avec qui les nations se réjouissent",
+          "right": "Le peuple d'Israël"
+        }
+      ],
+      "prompt": "Associez chaque expression à la personne ou au groupe qu'elle désigne dans Romains 15.8-12.",
+      "reference": "Romains 15.8-12",
+      "verse_start": 8,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Ces correspondances reprennent Romains 15.8-12 : Christ, serviteur des circoncis, et les nations glorifiant Dieu.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Israël",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 24,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-15-007",
+      "pairs": [
+        {
+          "left": "Ne pas bâtir sur le fondement d'autrui",
+          "right": "Annoncer l'Évangile là où Christ n'a pas été nommé"
+        },
+        {
+          "left": "Désir de voir les Romains",
+          "right": "Depuis plusieurs années"
+        },
+        {
+          "left": "Destination envisagée",
+          "right": "L'Espagne"
+        }
+      ],
+      "prompt": "Associez chaque projet ou motivation de Paul à la notion correspondante dans Romains 15.20-24.",
+      "reference": "Romains 15.20-24",
+      "verse_start": 20,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 15.20-24 décrit le principe missionnaire de Paul, son désir de visiter Rome et son projet vers l'Espagne.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "mission",
+        "projets"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 28,
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-15-008",
+      "items": [
+        "Paul remet les dons à Jérusalem",
+        "Paul part pour l'Espagne",
+        "Paul passe chez les Romains",
+        "La Macédoine et l'Achaïe réunissent une contribution"
+      ],
+      "prompt": "Remettez dans l'ordre chronologique les étapes annoncées par Paul dans Romains 15.25-28.",
+      "reference": "Romains 15.25-28",
+      "verse_start": 25,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Selon Romains 15.25-28, la contribution est réunie, remise à Jérusalem, puis Paul part pour l'Espagne en passant par Rome.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "collecte"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 31,
+      "answer": true,
+      "id": "Rom-15-009",
+      "prompt": "Vrai ou faux : Paul demande aux Romains de prier pour qu'il soit délivré des incrédules de la Judée.",
+      "reference": "Romains 15.30-31",
+      "verse_start": 30,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 15.31 mentionne cette demande de prière : être délivré des incrédules de la Judée.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "Judée"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 26,
+      "answer": 0,
+      "id": "Rom-15-010",
+      "prompt": "La Macédoine et l'Achaïe ont décidé d'une contribution en faveur des ____ parmi les saints de Jérusalem.",
+      "reference": "Romains 15.26",
+      "verse_start": 26,
+      "choices": [
+        "pauvres",
+        "prophètes",
+        "prêtres",
+        "soldats"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Romains 15.26 précise que la contribution est destinée aux pauvres parmi les saints de Jérusalem.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "collecte",
+        "saints"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Rom-16-001",
+      "prompt": "Paul salue Prisca et Aquilas, qui ont exposé leur ____ pour sauver sa vie.",
+      "reference": "Romains 16.3-4",
+      "verse_start": 3,
+      "choices": [
+        "tête",
+        "maison",
+        "bourse",
+        "fortune"
+      ],
+      "type": "fill_fact",
+      "book_id": "Rom",
+      "explanation": "Ils ont risqué leur vie pour Paul : « qui ont exposé leur tête pour sauver ma vie » (Romains 16.4).",
+      "difficulty": 2,
+      "passage_hint": "Salutations aux compagnons d'œuvre de Paul.",
+      "tags": [
+        "salutations",
+        "Prisca",
+        "Aquilas"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 18,
+      "answer": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "id": "Rom-16-002",
+      "items": [
+        "Prendre garde à ceux qui causent des divisions",
+        "Reconnaître qu'ils ne servent pas Christ mais leur ventre",
+        "S'éloigner d'eux",
+        "Constater qu'ils séduisent les cœurs des simples par des paroles flatteuses"
+      ],
+      "prompt": "Remets dans l'ordre les conseils de Paul concernant ceux qui causent des divisions.",
+      "reference": "Romains 16.17-18",
+      "verse_start": 17,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Romains 16.17-18 : Paul exhorte à prendre garde, décrit leur séduction, puis conclut en demandant de s'éloigner.",
+      "difficulty": 2,
+      "passage_hint": "Avertissement contre les fauteurs de divisions.",
+      "tags": [
+        "divisions",
+        "exhortation"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 27,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Rom-16-003",
+      "items": [
+        "Mystère caché pendant des siècles",
+        "Manifesté par les écrits des prophètes",
+        "Porté à la connaissance de toutes les nations",
+        "Gloire rendue à Dieu seul sage par Jésus-Christ"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la révélation du mystère selon la doxologie finale.",
+      "reference": "Romains 16.25-27",
+      "verse_start": 25,
+      "type": "order_events",
+      "book_id": "Rom",
+      "explanation": "Romains 16.25-27 présente la succession : caché, manifesté par les prophètes, connu de toutes les nations, puis la gloire à Dieu.",
+      "difficulty": 2,
+      "passage_hint": "Doxologie finale de l'épître.",
+      "tags": [
+        "mystère",
+        "doxologie"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 2,
+      "answer": true,
+      "id": "Rom-16-004",
+      "prompt": "Vrai ou faux : Paul recommande Phœbé comme diaconesse de l'Église de Cenchrées.",
+      "reference": "Romains 16.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 16.1 : « Je vous recommande Phœbé, notre sœur, qui est diaconesse de l'Église de Cenchrées. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Phœbé",
+        "diaconesse"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Rom-16-005",
+      "prompt": "Vrai ou faux : Épaïnète est présenté comme les premiers convertis de l'Asie.",
+      "reference": "Romains 16.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Rom",
+      "explanation": "Romains 16.5 : Épaïnète « a été pour Christ les prémices de l'Asie ».",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Épaïnète",
+        "Asie"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 20,
+      "answer": 0,
+      "id": "Rom-16-006",
+      "prompt": "Quel est le « Dieu » annoncé comme écrasant bientôt Satan sous les pieds des croyants ?",
+      "reference": "Romains 16.20",
+      "verse_start": 20,
+      "choices": [
+        "Le Dieu de paix",
+        "Le Dieu de la loi",
+        "Le Dieu des armées",
+        "Le Dieu de la colère"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 16.20 : « Le Dieu de paix écrasera bientôt Satan sous vos pieds. »",
+      "difficulty": 2,
+      "passage_hint": "Fin des exhortations et souhaits.",
+      "tags": [
+        "Satan",
+        "paix"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "Rom-16-007",
+      "prompt": "Quelle fonction officielle de la ville est attribuée à Éraste dans les salutations finales ?",
+      "reference": "Romains 16.23",
+      "verse_start": 23,
+      "choices": [
+        "Le trésorier de la ville",
+        "Le juge de l'aréopage",
+        "Le gouverneur de Corinthe",
+        "Le scribe du temple"
+      ],
+      "type": "mcq",
+      "book_id": "Rom",
+      "explanation": "Romains 16.23 : « Éraste, le trésorier de la ville, vous salue. »",
+      "difficulty": 2,
+      "passage_hint": "Salutations de Gaïus et d'Éraste.",
+      "tags": [
+        "Éraste",
+        "salutations"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Rom-16-008",
+      "pairs": [
+        {
+          "left": "Phœbé",
+          "right": "diaconesse de l'Église de Cenchrées"
+        },
+        {
+          "left": "Hérodion",
+          "right": "parent de Paul"
+        },
+        {
+          "left": "Rufus",
+          "right": "l'élu du Seigneur"
+        }
+      ],
+      "prompt": "Associe chaque personne saluée à la description donnée par Paul.",
+      "reference": "Romains 16.3-16",
+      "verse_start": 3,
+      "type": "match_pairs",
+      "book_id": "Rom",
+      "explanation": "Romains 16.1, 11, 13 désignent respectivement Phœbé, Hérodion et Rufus par ces qualités.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "salutations",
+        "personnes"
+      ]
+    },
+    {
+      "explanation": "Paul prie pour avoir enfin, par la volonté de Dieu, le bonheur d'aller vers les Romains (Romains 1.10).",
+      "chapter": 1,
+      "reference": "Romains 1.10",
+      "prompt": "Dans sa prière, Paul demande à Dieu, par sa volonté, d'obtenir enfin quel privilège ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Paul parle de ses prières continuelles et de son désir de se rendre auprès de la communauté.",
+      "verse_start": 10,
+      "id": "Rom-01-010",
+      "tags": [
+        "prière",
+        "Paul",
+        "Rome",
+        "voyage"
+      ],
+      "book_id": "Rom",
+      "choices": [
+        "Aller auprès des Romains",
+        "Être libéré de sa prison",
+        "Recevoir une charge à Jérusalem",
+        "Fonder une église en Espagne"
+      ],
+      "verse_end": 10,
+      "difficulty": 2
+    }
+  ]
+}

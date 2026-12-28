@@ -125,8 +125,13 @@ InMemoryCorpus discoveryCorpus({
     final w2 = nextWord();
     final w3 = nextWord();
     final w4 = nextWord();
+    // Noms bibliques injectés pour que l'intrus trouve des présents/absents.
+    // Indexé sur le tour de lexique pour rester identique si `repeatedText`.
+    const presents = ['Abraham', 'Moïse', 'David', 'Égypte', 'Israël'];
+    final present = presents[(lex - 1) % presents.length];
     final text =
-        'Voici le $w1 et le $w2, avec le $w3 près du $w4 dans le récit.';
+        'Voici le $w1 et le $w2, avec le $w3 près du $w4 ; '
+        '$present est nommé dans le récit.';
     verses.add(
       Verse(
         id: id,
@@ -296,6 +301,69 @@ InMemoryCorpus discoveryCorpus({
     mentions: mentions,
     storyEvents: events,
     pericopes: pericopes,
+    // Lexique minimal pour INTRUS (noms absents du texte synthétique).
+    properNames: const [
+      ProperName(
+        normalizedForm: 'abraham',
+        canonicalForm: 'Abraham',
+        type: 'personne',
+      ),
+      ProperName(
+        normalizedForm: 'moise',
+        canonicalForm: 'Moïse',
+        type: 'personne',
+      ),
+      ProperName(
+        normalizedForm: 'david',
+        canonicalForm: 'David',
+        type: 'personne',
+      ),
+      ProperName(
+        normalizedForm: 'salomon',
+        canonicalForm: 'Salomon',
+        type: 'personne',
+      ),
+      ProperName(
+        normalizedForm: 'elie',
+        canonicalForm: 'Élie',
+        type: 'personne',
+      ),
+      ProperName(
+        normalizedForm: 'egypt',
+        canonicalForm: 'Égypte',
+        type: 'lieu',
+      ),
+      ProperName(
+        normalizedForm: 'babylone',
+        canonicalForm: 'Babylone',
+        type: 'lieu',
+      ),
+      ProperName(
+        normalizedForm: 'nineve',
+        canonicalForm: 'Ninive',
+        type: 'lieu',
+      ),
+      ProperName(
+        normalizedForm: 'canaan',
+        canonicalForm: 'Canaan',
+        type: 'lieu',
+      ),
+      ProperName(
+        normalizedForm: 'israel',
+        canonicalForm: 'Israël',
+        type: 'peuple',
+      ),
+      ProperName(
+        normalizedForm: 'philistins',
+        canonicalForm: 'Philistins',
+        type: 'peuple',
+      ),
+      ProperName(
+        normalizedForm: 'egyptiens',
+        canonicalForm: 'Égyptiens',
+        type: 'peuple',
+      ),
+    ],
   );
 }
 

@@ -210,11 +210,15 @@ int _gridRowFor(PatternId pattern, int seed) => switch (pattern) {
   PatternId.fillBlankTyped => 4 + (seed % 3),
   PatternId.chapter => 1 + (seed % 3),
   PatternId.episode => 3,
-  PatternId.order => 4,
+  PatternId.order || PatternId.bankOrder => 4,
   PatternId.who => 2,
-  PatternId.trueFalse => 5,
+  PatternId.trueFalse || PatternId.bankTrueFalse => 5,
   PatternId.verseEnding => 1 + (seed % 3),
   PatternId.nextVerse => 5,
+  PatternId.intruder ||
+  PatternId.bankMcq ||
+  PatternId.bankFillFact ||
+  PatternId.bankMatch => 2,
 };
 
 Question? _generate({
@@ -375,6 +379,48 @@ Question? _generate({
         );
         if (q != null) return q;
       }
+      return null;
+    case PatternId.intruder:
+      return generateIntruder(
+        verse: verse,
+        book: book,
+        lexicon: const [
+          ProperName(
+            normalizedForm: 'pierre',
+            canonicalForm: 'Pierre',
+            type: 'personne',
+          ),
+          ProperName(
+            normalizedForm: 'jean',
+            canonicalForm: 'Jean',
+            type: 'personne',
+          ),
+          ProperName(
+            normalizedForm: 'moise',
+            canonicalForm: 'Moïse',
+            type: 'personne',
+          ),
+          ProperName(
+            normalizedForm: 'abraham',
+            canonicalForm: 'Abraham',
+            type: 'personne',
+          ),
+          ProperName(
+            normalizedForm: 'david',
+            canonicalForm: 'David',
+            type: 'personne',
+          ),
+        ],
+        bookVerseTexts: [verse.text, 'Pierre et Jean étaient là.'],
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+      );
+    case PatternId.bankMcq:
+    case PatternId.bankTrueFalse:
+    case PatternId.bankMatch:
+    case PatternId.bankOrder:
+    case PatternId.bankFillFact:
       return null;
   }
 }

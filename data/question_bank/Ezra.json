@@ -1,0 +1,2251 @@
+{
+  "book_id": "Ezra",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "La première année de quel roi de Perse l'Éternel réveilla-t-il l'esprit pour publier un édit de reconstruction ?",
+      "explanation": "Esdras 1.1 : la première année de Cyrus, roi de Perse, l'Éternel réveilla son esprit.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 1.1",
+      "passage_hint": "Commence par le nom du roi de Perse.",
+      "tags": [
+        "Cyrus",
+        "édit",
+        "Perse"
+      ],
+      "id": "Ezra-01-001",
+      "choices": [
+        "Darius",
+        "Cyrus",
+        "Artaxerxès",
+        "Assuérus"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Par la bouche de quel prophète l'Éternel avait-il annoncé la fin de la captivité ?",
+      "explanation": "Esdras 1.1 précise que la parole de l'Éternel fut prononcée par la bouche de Jérémie.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 1.1",
+      "passage_hint": null,
+      "tags": [
+        "Jérémie",
+        "prophétie",
+        "captivité"
+      ],
+      "id": "Ezra-01-002",
+      "choices": [
+        "Ésaïe",
+        "Ézéchiel",
+        "Jérémie",
+        "Daniel"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Cyrus déclare que l'Éternel, le Dieu des cieux, lui a commandé de bâtir une maison à Jérusalem.",
+      "explanation": "Esdras 1.2 : Cyrus affirme que l'Éternel, le Dieu des cieux, lui a commandé de lui bâtir une maison à Jérusalem en Juda.",
+      "verse_start": 2,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": true,
+      "book_id": "Ezra",
+      "reference": "Esdras 1.2-3",
+      "passage_hint": null,
+      "tags": [
+        "Cyrus",
+        "temple",
+        "Jérusalem"
+      ],
+      "id": "Ezra-01-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque groupe à sa part dans le retour pour bâtir la maison de l'Éternel.",
+      "explanation": "Esdras 1.5 énumère les chefs de famille, les sacrificateurs et les Lévites, dont Dieu réveilla l'esprit.",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 1.5",
+      "passage_hint": null,
+      "tags": [
+        "retour",
+        "Lévites",
+        "sacrificateurs"
+      ],
+      "id": "Ezra-01-004",
+      "pairs": [
+        {
+          "left": "Chefs de famille de Juda et de Benjamin",
+          "right": "se lèvent pour aller bâtir"
+        },
+        {
+          "left": "Sacrificateurs",
+          "right": "prennent part au retour"
+        },
+        {
+          "left": "Lévites",
+          "right": "prennent part au retour"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Nabuchodonosor emporte les ustensiles de Jérusalem",
+        "Les ustensiles sont placés dans la maison de son dieu",
+        "Cyrus rend les ustensiles",
+        "Scheschbatsar reçoit les ustensiles"
+      ],
+      "prompt": "Remets dans l'ordre les étapes concernant les ustensiles du temple.",
+      "explanation": "Esdras 1.7-8 : Nebucadnetsar les avait emportés, puis Cyrus les fit sortir et Scheschbatsar les reçut.",
+      "verse_start": 7,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 1.7-8",
+      "passage_hint": null,
+      "tags": [
+        "ustensiles",
+        "chronologie",
+        "Cyrus"
+      ],
+      "id": "Ezra-01-005",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Combien d'objets d'or et d'argent Scheschbatsar emporta-t-il de Babylone à Jérusalem ?",
+      "explanation": "Esdras 1.11 : les objets d'or et d'argent étaient au nombre de cinq mille quatre cents.",
+      "verse_start": 11,
+      "verse_end": 11,
+      "difficulty": 3,
+      "chapter": 1,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 1.11",
+      "passage_hint": "Le total est donné à la fin du chapitre.",
+      "tags": [
+        "chiffres",
+        "ustensiles",
+        "retour"
+      ],
+      "id": "Ezra-01-006",
+      "choices": [
+        "3 400",
+        "4 400",
+        "5 400",
+        "6 400"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Ceux de la province revinrent de l'exil à Jérusalem, lorsque Nebucadnetsar, roi de ____, les avait emmenés captifs.",
+      "explanation": "Les captifs avaient été emmenés à Babylone par Nebucadnetsar (Esdras 2.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.1",
+      "passage_hint": "Versets 1 : retour de l'exil.",
+      "tags": [
+        "exil",
+        "retour"
+      ],
+      "id": "Ezra-02-001",
+      "choices": [
+        "Babylone",
+        "Ninive",
+        "Égypte",
+        "Perse"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associe chaque personnage à son rôle ou son appartenance.",
+      "explanation": "Ces trois hommes figurent parmi ceux qui partirent avec Zorobabel (Esdras 2.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 2.2",
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ],
+      "id": "Ezra-02-002",
+      "pairs": [
+        {
+          "left": "Zorobabel",
+          "right": "chef du retour"
+        },
+        {
+          "left": "Josué",
+          "right": "grand sacrificateur"
+        },
+        {
+          "left": "Néhémie",
+          "right": "dirigeant revenu avec eux"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Vrai ou faux : les fils de Pareosch sont au nombre de deux mille cent soixante-douze.",
+      "explanation": "Le texte indique exactement ce chiffre pour les fils de Pareosch (Esdras 2.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 1,
+      "chapter": 2,
+      "answer": true,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.3",
+      "passage_hint": null,
+      "tags": [
+        "nombres"
+      ],
+      "id": "Ezra-02-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Combien de fils d'Élam revinrent d'après ce passage ?",
+      "explanation": "Les fils d'Élam sont mille deux cent cinquante-quatre (Esdras 2.7).",
+      "verse_start": 7,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.7",
+      "passage_hint": null,
+      "tags": [
+        "nombres"
+      ],
+      "id": "Ezra-02-004",
+      "choices": [
+        "mille deux cent cinquante-quatre",
+        "neuf cent quarante-cinq",
+        "trois mille six cent trente",
+        "sept cent soixante"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle famille de sacrificateurs est mentionnée au verset 36 ?",
+      "explanation": "Le verset 36 cite les fils de Jedaeja, de la maison de Josué (Esdras 2.36).",
+      "verse_start": 36,
+      "verse_end": 36,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.36",
+      "passage_hint": null,
+      "tags": [
+        "sacrificateurs"
+      ],
+      "id": "Ezra-02-005",
+      "choices": [
+        "les fils de Jedaeja, de la maison de Josué",
+        "les fils d'Immer",
+        "les fils de Paschhur",
+        "les fils de Harim"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "les fils de Josué et de Kadmiel",
+        "les fils d'Immer",
+        "les fils de Jedaeja",
+        "les lévites"
+      ],
+      "prompt": "Remets dans l'ordre les groupes de la liste du verset 40 et des versets précédents.",
+      "explanation": "Ordre de présentation : sacrificateurs (v.36-39) puis lévites (v.40) (Esdras 2.36-40).",
+      "verse_start": 40,
+      "verse_end": 40,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 2.40",
+      "passage_hint": null,
+      "tags": [
+        "ordre"
+      ],
+      "id": "Ezra-02-006",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Quelle ville est citée au verset 21 comme origine d'un groupe de fils ?",
+      "explanation": "Les fils de Bethléhem sont mentionnés au verset 21 (Esdras 2.21).",
+      "verse_start": 3,
+      "verse_end": 35,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.3-35",
+      "passage_hint": null,
+      "tags": [
+        "lieux"
+      ],
+      "id": "Ezra-02-007",
+      "choices": [
+        "Bethléhem",
+        "Anathoth",
+        "Béthel",
+        "Jéricho"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Le chef qui partit avec le groupe de retour se nomme ____.",
+      "explanation": "Les versets 1-2 citent Zorobabel comme celui avec qui ils partirent (Esdras 2.2).",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.1-2",
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ],
+      "id": "Ezra-02-008",
+      "choices": [
+        "Zorobabel",
+        "Mardochée",
+        "Esdras",
+        "Néhémie"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Combien de fils de Senaa revinrent d'après le verset 35 ?",
+      "explanation": "Le verset 35 indique trois mille six cent trente fils de Senaa (Esdras 2.35).",
+      "verse_start": 35,
+      "verse_end": 35,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.35",
+      "passage_hint": null,
+      "tags": [
+        "nombres"
+      ],
+      "id": "Ezra-02-009",
+      "choices": [
+        "trois mille six cent trente",
+        "deux mille huit cent douze",
+        "mille cinquante-deux",
+        "trois cent vingt"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : les fils de Guibbar sont au nombre de cent douze.",
+      "explanation": "Les fils de Guibbar sont quatre-vingt-quinze (Esdras 2.20) ; cent douze correspond aux fils de Jora.",
+      "verse_start": 20,
+      "verse_end": 20,
+      "difficulty": 3,
+      "chapter": 2,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.20",
+      "passage_hint": null,
+      "tags": [
+        "nombres"
+      ],
+      "id": "Ezra-02-010",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque localité à son nombre de fils, selon le verset 25.",
+      "explanation": "Ces nombres correspondent aux versets 22, 24 et 25 (Esdras 2.22-25).",
+      "verse_start": 25,
+      "verse_end": 25,
+      "difficulty": 3,
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 2.25",
+      "passage_hint": null,
+      "tags": [
+        "lieux",
+        "nombres"
+      ],
+      "id": "Ezra-02-011",
+      "pairs": [
+        {
+          "left": "Kirjath-Arim, Kephira et Beéroth",
+          "right": "sept cent quarante-trois"
+        },
+        {
+          "left": "Nethopha",
+          "right": "cinquante-six"
+        },
+        {
+          "left": "Azmaveth",
+          "right": "quarante-deux"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Quelles localités sont citées au verset 28 ?",
+      "explanation": "Le verset 28 mentionne les gens de Béthel et d'Aï (Esdras 2.28).",
+      "verse_start": 28,
+      "verse_end": 28,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 2.28",
+      "passage_hint": null,
+      "tags": [
+        "lieux"
+      ],
+      "id": "Ezra-02-012",
+      "choices": [
+        "Béthel et Aï",
+        "Rama et Guéba",
+        "Micmas et Nebo",
+        "Lod et Ono"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Des chefs de famille font des offrandes volontaires pour la maison de Dieu",
+        "Les dons sont versés au trésor de l'œuvre selon les moyens de chacun",
+        "Les sacrificateurs, les Lévites et le peuple s'établissent dans leurs villes",
+        "Tout Israël habite dans ses villes"
+      ],
+      "prompt": "Remets dans l'ordre chronologique les étapes décrites après l'arrivée à Jérusalem.",
+      "explanation": "Les offrandes sont d'abord faites, puis versées au trésor, ensuite chacun s'établit dans sa ville (Esdras 2.68-70).",
+      "verse_start": 68,
+      "verse_end": 70,
+      "difficulty": 2,
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 2.68-70",
+      "passage_hint": "Lis depuis l'arrivée vers la maison de l'Éternel à Jérusalem jusqu'à la fin du chapitre.",
+      "tags": [
+        "offrandes",
+        "retour",
+        "organisation"
+      ],
+      "id": "Ezra-02-013",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Au septième mois, le peuple d'Israël s'assemble à Jérusalem comme un seul homme.",
+      "explanation": "Le texte dit que le peuple s'assembla comme un seul homme à Jérusalem au septième mois. Esdras 3.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 3,
+      "answer": true,
+      "book_id": "Ezra",
+      "reference": "Esdras 3.1",
+      "passage_hint": "Au début du chapitre, on parle d'un mois précis et d'une réunion collective.",
+      "tags": [
+        "rassemblement",
+        "calendrier"
+      ],
+      "id": "Ezra-03-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Qui, avec Zorobabel, se lève pour bâtir l'autel du Dieu d'Israël ?",
+      "explanation": "Josué, fils de Jotsadak, avec ses frères sacrificateurs, participe à la reconstruction de l'autel. Esdras 3.2",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 3,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 3.2",
+      "passage_hint": "Le verset mentionne le grand sacrificateur et ses frères.",
+      "tags": [
+        "personnage",
+        "autel"
+      ],
+      "id": "Ezra-03-002",
+      "choices": [
+        "Néhémie, fils de Hacalia",
+        "Josué, fils de Jotsadak",
+        "Aggée, le prophète",
+        "Schemaïah, fils de Scheçania"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Malgré quelle crainte les exilés rétablissent-ils l'autel sur ses fondements ?",
+      "explanation": "Ils rétablissent l'autel malgré la peur des peuples du pays, et offrent des holocaustes matin et soir. Esdras 3.3",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 3.3",
+      "passage_hint": "Le verset parle de l'opposition extérieure et des sacrifices quotidiens.",
+      "tags": [
+        "autel",
+        "crainte"
+      ],
+      "id": "Ezra-03-003",
+      "choices": [
+        "La crainte des peuples voisins du pays",
+        "La crainte d'une famine prolongée",
+        "La crainte d'une invasion par la mer",
+        "La crainte du roi de Babylone"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Ils célèbrent la fête des ____, comme il est écrit.",
+      "explanation": "Le texte mentionne la fête des tabernacles, célébrée selon ce qui est écrit. Esdras 3.4",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 3.4",
+      "passage_hint": "Il s'agit d'une fête liée à l'habitation sous des abris.",
+      "tags": [
+        "fêtes",
+        "loi"
+      ],
+      "id": "Ezra-03-004",
+      "choices": [
+        "tabernacles",
+        "moissons",
+        "trompettes",
+        "expiations"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associe chaque élément de l'offrande à sa catégorie selon le texte.",
+      "explanation": "Le verset énumère l'holocauste perpétuel, les holocaustes des nouvelles lunes et les offrandes volontaires. Esdras 3.5",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 3,
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 3.5",
+      "passage_hint": "Pense aux sacrifices réguliers, aux dates lunaires et aux dons libres.",
+      "tags": [
+        "offrandes",
+        "sacrifices"
+      ],
+      "id": "Ezra-03-005",
+      "pairs": [
+        {
+          "left": "holocauste perpétuel",
+          "right": "offrande régulière"
+        },
+        {
+          "left": "nouvelles lunes",
+          "right": "fête mensuelle"
+        },
+        {
+          "left": "offrandes volontaires",
+          "right": "don spontané"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Ils commencent à offrir des holocaustes au premier jour du septième mois",
+        "Les sacrificateurs en costume et les Lévites célèbrent avec trompettes et cymbales",
+        "On pose les fondements du temple de l'Éternel",
+        "Les anciens qui ont vu la première maison pleurent à grand bruit"
+      ],
+      "prompt": "Remets ces événements dans l'ordre où ils se produisent dans le récit.",
+      "explanation": "Les holocaustes commencent d'abord (3.6), puis la pose des fondements avec la louange (3.10), suivie des pleurs des anciens (3.12). Esdras 3.6-13",
+      "verse_start": 6,
+      "verse_end": 13,
+      "difficulty": 3,
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 3.6-13",
+      "passage_hint": "Suis la progression : sacrifices, fondations, louange, puis réactions du peuple.",
+      "tags": [
+        "chronologie",
+        "temple"
+      ],
+      "id": "Ezra-03-006",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : les adversaires de Juda proposent de participer à la reconstruction du temple et Zorobabel accepte aussitôt leur aide.",
+      "explanation": "Zorobabel et les chefs refusent catégoriquement cette collaboration (Esdras 4.3).",
+      "verse_start": 1,
+      "verse_end": 3,
+      "difficulty": 1,
+      "chapter": 4,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 4.1-3",
+      "passage_hint": "Lire le dialogue entre les ennemis et Zorobabel.",
+      "tags": [
+        "temple",
+        "Zorobabel"
+      ],
+      "id": "Ezra-04-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Par quels moyens les gens du pays tentent-ils de faire échouer la construction du temple ?",
+      "explanation": "Ils intimident le peuple et gagnent des conseillers à prix d'argent (Esdras 4.4-5).",
+      "verse_start": 4,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 4.4-5",
+      "passage_hint": null,
+      "tags": [
+        "opposition",
+        "temple"
+      ],
+      "id": "Ezra-04-002",
+      "choices": [
+        "Ils l'intimident et achètent des conseillers à prix d'argent",
+        "Ils bâtissent un temple concurrent à Samarie",
+        "Ils envoient une armée attaquer Jérusalem",
+        "Ils demandent au roi de cesser tout culte"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Combien de temps dure l'opposition selon ce passage, jusqu'à quel règne ?",
+      "explanation": "L'opposition dure pendant toute la vie de Cyrus jusqu'au règne de Darius (Esdras 4.5).",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 4.5",
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "perses"
+      ],
+      "id": "Ezra-04-003",
+      "choices": [
+        "Jusqu'au règne de Darius, roi de Perse",
+        "Jusqu'au règne d'Artaxerxès seulement",
+        "Jusqu'à la mort d'Assuérus",
+        "Jusqu'au retour de Néhémie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Sous quel roi les ennemis écrivent-ils une accusation contre Juda et Jérusalem au commencement de son règne ?",
+      "explanation": "Au commencement du règne d'Assuérus, une accusation est écrite (Esdras 4.6).",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 4.6",
+      "passage_hint": null,
+      "tags": [
+        "accusation",
+        "rois perses"
+      ],
+      "id": "Ezra-04-004",
+      "choices": [
+        "Assuérus",
+        "Cyrus",
+        "Darius",
+        "Ésar-Haddon"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Dans quelle langue la lettre adressée à Artaxerxès est-elle rédigée et traduite ?",
+      "explanation": "La lettre est transcrite en caractères araméens et traduite en araméen (Esdras 4.7).",
+      "verse_start": 7,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 4.7-8",
+      "passage_hint": null,
+      "tags": [
+        "lettre",
+        "araméen"
+      ],
+      "id": "Ezra-04-005",
+      "choices": [
+        "En araméen",
+        "En hébreu",
+        "En grec",
+        "En perse ancien"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Les accusateurs affirment que si la ville est rebâtie, ses habitants ne paieront ni tribut, ni impôt, ni droit de ____ ; le trésor royal en souffrira.",
+      "explanation": "Le texte mentionne le droit de passage parmi les taxes (Esdras 4.13).",
+      "verse_start": 12,
+      "verse_end": 13,
+      "difficulty": 3,
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 4.12-13",
+      "passage_hint": "Repérer la liste des taxes citées.",
+      "tags": [
+        "accusation",
+        "fiscalité"
+      ],
+      "id": "Ezra-04-006",
+      "choices": [
+        "passage",
+        "commerce",
+        "travail",
+        "guerre"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associez chaque personnage ou groupe à son rôle dans ce chapitre.",
+      "explanation": "Chacun joue le rôle décrit dans les versets 3, 8-9 et 21-23.",
+      "verse_start": 1,
+      "verse_end": 24,
+      "difficulty": 3,
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 4.1-24",
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ],
+      "id": "Ezra-04-007",
+      "pairs": [
+        {
+          "left": "Zorobabel",
+          "right": "chef qui refuse l'aide des adversaires"
+        },
+        {
+          "left": "Rehum",
+          "right": "gouverneur qui écrit au roi"
+        },
+        {
+          "left": "Schimschaï",
+          "right": "secrétaire qui signe la lettre"
+        },
+        {
+          "left": "Artaxerxès",
+          "right": "roi qui ordonne l'arrêt des travaux"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Vrai ou faux : après l'arrêt des travaux, la construction du temple reprend dès la première année du règne de Darius.",
+      "explanation": "Le travail reste interrompu jusqu'à la seconde année du règne de Darius (Esdras 4.24).",
+      "verse_start": 24,
+      "verse_end": 24,
+      "difficulty": 1,
+      "chapter": 4,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 4.24",
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "Darius"
+      ],
+      "id": "Ezra-04-008",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : pendant l'enquête, les travaux sont interrompus jusqu'à la réponse du roi.",
+      "explanation": "Au contraire, l'œil de Dieu veille et on laisse les travaux continuer pendant l'envoi du rapport (Esdras 5.5).",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 1,
+      "chapter": 5,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 5.5",
+      "passage_hint": null,
+      "tags": [
+        "opposition",
+        "travaux"
+      ],
+      "id": "Ezra-05-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "À quel roi Thathnaï et ses collègues adressent-ils leur rapport ?",
+      "explanation": "La lettre est adressée au roi Darius, qui lit le rapport (Esdras 5.6-7).",
+      "verse_start": 6,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 5.6-7",
+      "passage_hint": "Le rapport commence par une salutation au roi.",
+      "tags": [
+        "rois",
+        "lettre"
+      ],
+      "id": "Ezra-05-002",
+      "choices": [
+        "Cyrus",
+        "Nebucadnetsar",
+        "Darius",
+        "Artaxerxès"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Selon la réponse des anciens, qui a livré leurs pères à Nebucadnetsar ?",
+      "explanation": "Après que les pères eurent irrité le Dieu des cieux, celui-ci les livra à Nebucadnetsar (Esdras 5.12).",
+      "verse_start": 11,
+      "verse_end": 12,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 5.11-12",
+      "passage_hint": "Les anciens expliquent la cause de la ruine du temple.",
+      "tags": [
+        "exil",
+        "réponse"
+      ],
+      "id": "Ezra-05-003",
+      "choices": [
+        "Le roi Darius lui-même",
+        "Le Dieu des cieux",
+        "Le peuple de Babylone",
+        "Le gouverneur Thathnaï"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans le récit.",
+      "explanation": "Cyrus donne l'ordre de rebâtir, Scheschbatsar reçoit les ustensiles, et Nebucadnetsar les avait pris (Esdras 5.13-15).",
+      "verse_start": 13,
+      "verse_end": 15,
+      "difficulty": 3,
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 5.13-15",
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "temple"
+      ],
+      "id": "Ezra-05-004",
+      "pairs": [
+        {
+          "left": "Cyrus",
+          "right": "ordonne de rebâtir la maison de Dieu"
+        },
+        {
+          "left": "Scheschbatsar",
+          "right": "reçoit les ustensiles du temple"
+        },
+        {
+          "left": "Nebucadnetsar",
+          "right": "avait emporté les ustensiles à Babylone"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Scheschbatsar a posé les fondements de la maison de Dieu à ____.",
+      "explanation": "Scheschbatsar pose les fondements de la maison de Dieu à Jérusalem (Esdras 5.16).",
+      "verse_start": 16,
+      "verse_end": 16,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 5.16",
+      "passage_hint": null,
+      "tags": [
+        "lieux",
+        "temple"
+      ],
+      "id": "Ezra-05-005",
+      "choices": [
+        "Babylone",
+        "Jérusalem",
+        "Samarie",
+        "Suse"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "items": [
+        "Nebucadnetsar emporte les ustensiles de la maison de Dieu à Babylone",
+        "Cyrus fait remettre les ustensiles à Scheschbatsar, gouverneur",
+        "Scheschbatsar vient à Jérusalem et pose les fondements de la maison de Dieu",
+        "La construction de la maison se poursuit sans être achevée"
+      ],
+      "prompt": "Remettez ces événements concernant les ustensiles du temple dans l'ordre chronologique du récit.",
+      "explanation": "Les ustensiles sont d'abord emportés par Nebucadnetsar, puis confiés par Cyrus à Scheschbatsar, qui pose les fondements (Esdras 5.14-16).",
+      "verse_start": 14,
+      "verse_end": 16,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 5.14-16",
+      "passage_hint": "Regardez comment Cyrus confie les objets sacrés à un gouverneur.",
+      "tags": [
+        "temple",
+        "Cyrus",
+        "chronologie"
+      ],
+      "id": "Ezra-05-006",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Les gouverneurs viennent trouver les bâtisseurs",
+        "Ils demandent qui a donné l'autorisation de bâtir",
+        "Ils demandent quels sont les noms des hommes qui construisent",
+        "Les travaux de la maison de Dieu se poursuivent sous l'œil de Dieu"
+      ],
+      "prompt": "Mettez ces étapes de l'intervention des responsables régionaux dans l'ordre où elles se produisent.",
+      "explanation": "Thathnaï et ses collègues interrogent d'abord les bâtisseurs sur leur autorisation, puis sur leurs noms (Esdras 5.3-5).",
+      "verse_start": 3,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 5.3-5",
+      "passage_hint": null,
+      "tags": [
+        "Thathnaï",
+        "reconstruction",
+        "chronologie"
+      ],
+      "id": "Ezra-05-007",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Dans quelle maison le roi Darius fit-il chercher un document ancien ?",
+      "explanation": "Darius ordonna des recherches dans les archives de Babylone, où l'on conservait les trésors (Esdras 6.1).",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 6.1-2",
+      "passage_hint": null,
+      "tags": [
+        "archives",
+        "Darius",
+        "Babylone"
+      ],
+      "id": "Ezra-06-001",
+      "choices": [
+        "La maison des archives où l'on déposait les trésors à Babylone",
+        "Le palais de Suse où résidait le conseil royal",
+        "Le temple de Jérusalem où étaient conservées les Écritures",
+        "La citadelle d'Achmetha où vivaient les scribes"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle hauteur l'édifice reconstruit devait-il atteindre selon le décret de Cyrus ?",
+      "explanation": "Le décret de Cyrus fixe la maison à soixante coudées de hauteur et soixante de largeur (Esdras 6.3).",
+      "verse_start": 3,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 6.3-4",
+      "passage_hint": null,
+      "tags": [
+        "Cyrus",
+        "temple",
+        "mesures"
+      ],
+      "id": "Ezra-06-002",
+      "choices": [
+        "Trente coudées de hauteur et trente de largeur",
+        "Soixante coudées de hauteur et soixante de largeur",
+        "Cent coudées de hauteur et cinquante de largeur",
+        "Quarante coudées de hauteur et vingt de largeur"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Qui devait payer les frais de la reconstruction de la maison de Dieu ?",
+      "explanation": "Le décret précise que les frais seront payés par la maison du roi (Esdras 6.4).",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 1,
+      "chapter": 6,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 6.4",
+      "passage_hint": null,
+      "tags": [
+        "frais",
+        "roi",
+        "reconstruction"
+      ],
+      "id": "Ezra-06-003",
+      "choices": [
+        "Les anciens des Juifs revenus de captivité",
+        "Les prêtres et les Lévites de Jérusalem",
+        "La maison du roi",
+        "Les habitants de Samarie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Darius ordonne aux gouverneurs de l'autre côté du fleuve de s'éloigner du chantier et de laisser les Juifs poursuivre les travaux.",
+      "explanation": "Darius demande à Thathnaï et ses collègues de se tenir loin du lieu et de laisser continuer les travaux (Esdras 6.6-7).",
+      "verse_start": 6,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": true,
+      "book_id": "Ezra",
+      "reference": "Esdras 6.6-7",
+      "passage_hint": null,
+      "tags": [
+        "gouverneurs",
+        "Darius",
+        "travaux"
+      ],
+      "id": "Ezra-06-004",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : la maison de Dieu fut achevée pendant le règne de Xerxès.",
+      "explanation": "Elle fut achevée le troisième jour du mois d'Adar, dans la sixième année du règne de Darius (Esdras 6.15).",
+      "verse_start": 14,
+      "verse_end": 15,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 6.14-15",
+      "passage_hint": null,
+      "tags": [
+        "Darius",
+        "achèvement",
+        "chronologie"
+      ],
+      "id": "Ezra-06-005",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associez chaque prophète ou roi à son rôle dans la reconstruction.",
+      "explanation": "Les anciens bâtirent selon les prophéties d'Aggée et de Zacharie, et d'après les ordres de Cyrus, Darius et Artaxerxès (Esdras 6.14).",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 6.14",
+      "passage_hint": null,
+      "tags": [
+        "prophètes",
+        "Aggée",
+        "Zacharie"
+      ],
+      "id": "Ezra-06-006",
+      "pairs": [
+        {
+          "left": "Aggée",
+          "right": "prophète dont les paroles soutinrent les bâtisseurs"
+        },
+        {
+          "left": "Zacharie",
+          "right": "fils d'Iddo, prophète encourageant l'œuvre"
+        },
+        {
+          "left": "Darius",
+          "right": "roi dont l'ordre confirma la construction"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "La dédicace de la maison de Dieu dans la joie",
+        "L'offrande de cent taureaux, deux cents béliers et quatre cents agneaux",
+        "L'établissement des sacrificateurs selon leurs classes",
+        "La célébration de la Pâque le quatorzième jour du premier mois"
+      ],
+      "prompt": "Remettez ces étapes de la vie du peuple après la fin du chantier dans l'ordre où elles sont rapportées.",
+      "explanation": "Le texte rapporte d'abord la dédicace, puis les offrandes, l'organisation des sacrificateurs et enfin la Pâque (Esdras 6.16-19).",
+      "verse_start": 16,
+      "verse_end": 18,
+      "difficulty": 3,
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 6.16-18",
+      "passage_hint": null,
+      "tags": [
+        "dédicace",
+        "Pâque",
+        "ordre"
+      ],
+      "id": "Ezra-06-007",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Les fils de la captivité célébrèrent pendant sept jours la fête des pains sans ____, car l'Éternel les avait réjouis.",
+      "explanation": "Ils célébrèrent avec joie pendant sept jours la fête des pains sans levain (Esdras 6.22).",
+      "verse_start": 22,
+      "verse_end": 22,
+      "difficulty": 2,
+      "chapter": 6,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 6.22",
+      "passage_hint": null,
+      "tags": [
+        "fête",
+        "pains sans levain",
+        "joie"
+      ],
+      "id": "Ezra-06-008",
+      "choices": [
+        "levain",
+        "miel",
+        "sel",
+        "froment"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Sous le règne de quel roi de Perse vint Esdras à Jérusalem ?",
+      "explanation": "Esdras 7.1 mentionne le règne d'Artaxerxès, roi de Perse, sous lequel Esdras arriva.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 7,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 7.1",
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "rois"
+      ],
+      "id": "Ezra-07-001",
+      "choices": [
+        "Cyrus",
+        "Darius",
+        "Artaxerxès",
+        "Xerxès"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel ancêtre d'Esdras est présenté comme souverain sacrificateur dans sa généalogie ?",
+      "explanation": "La généalogie d'Esdras remonte jusqu'à Aaron, qualifié de souverain sacrificateur (Esdras 7.5).",
+      "verse_start": 1,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 7.1-5",
+      "passage_hint": "Lire la liste des ancêtres en remontant depuis Esdras.",
+      "tags": [
+        "généalogie",
+        "sacerdoce"
+      ],
+      "id": "Ezra-07-002",
+      "choices": [
+        "Hilkija",
+        "Tsadok",
+        "Aaron",
+        "Phinées"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Comment Esdras est-il décrit dans le verset 6 ?",
+      "explanation": "Esdras 7.6 le présente comme un scribe versé dans la loi de Moïse, donnée par l'Éternel.",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 7.6",
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "loi"
+      ],
+      "id": "Ezra-07-003",
+      "choices": [
+        "Un prophète envoyé à Ninive",
+        "Un scribe versé dans la loi de Moïse",
+        "Un chantre du temple",
+        "Un portier de la porte orientale"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Le premier jour de quel mois Esdras quitta-t-il Babylone ?",
+      "explanation": "Esdras 7.9 indique qu'il partit de Babylone le premier jour du premier mois.",
+      "verse_start": 9,
+      "verse_end": 9,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 7.9",
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "voyage"
+      ],
+      "id": "Ezra-07-004",
+      "choices": [
+        "Du premier mois",
+        "Du cinquième mois",
+        "Du septième mois",
+        "Du douzième mois"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Pour quelle mission le roi envoie-t-il Esdras à Juda et Jérusalem ?",
+      "explanation": "Esdras 7.14 : le roi l'envoie pour inspecter Juda et Jérusalem selon la loi de son Dieu.",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 7.14",
+      "passage_hint": null,
+      "tags": [
+        "mission",
+        "loi"
+      ],
+      "id": "Ezra-07-005",
+      "choices": [
+        "Reconstruire les murailles",
+        "Inspecter Juda et Jérusalem d'après la loi de son Dieu",
+        "Lever un tribut auprès des Lévites",
+        "Bâtir un nouvel autel à Samarie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque ancêtre à sa fonction dans la généalogie d'Esdras.",
+      "explanation": "Esdras 7.1-5 donne cette généalogie sacerdotale jusqu'à Aaron, souverain sacrificateur.",
+      "verse_start": 1,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 7.1-5",
+      "passage_hint": null,
+      "tags": [
+        "généalogie"
+      ],
+      "id": "Ezra-07-006",
+      "pairs": [
+        {
+          "left": "Seraja",
+          "right": "père d'Esdras"
+        },
+        {
+          "left": "Tsadok",
+          "right": "ancêtre sacerdotal"
+        },
+        {
+          "left": "Aaron",
+          "right": "souverain sacrificateur"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associez chaque élément de la lettre d'Artaxerxès à sa destination ou son usage.",
+      "explanation": "Esdras 7.15-20 précise la destination des dons, des ustensiles et des fonds royaux.",
+      "verse_start": 12,
+      "verse_end": 21,
+      "difficulty": 3,
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 7.12-21",
+      "passage_hint": null,
+      "tags": [
+        "lettre",
+        "temple"
+      ],
+      "id": "Ezra-07-007",
+      "pairs": [
+        {
+          "left": "Argent et or",
+          "right": "maison de Dieu à Jérusalem"
+        },
+        {
+          "left": "Ustensiles",
+          "right": "service de la maison de Dieu"
+        },
+        {
+          "left": "Trésors du roi",
+          "right": "dépenses supplémentaires du temple"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Départ de Babylone le premier jour du premier mois",
+        "Arrivée à Jérusalem au cinquième mois",
+        "Arrivée de la lettre royale à Esdras",
+        "Présentation des chefs d'Israël pour le retour"
+      ],
+      "prompt": "Mettez ces étapes du voyage d'Esdras dans l'ordre chronologique.",
+      "explanation": "Esdras 7.9 donne le départ puis l'arrivée au cinquième mois ; la lettre et le rassemblement suivent dans le récit.",
+      "verse_start": 8,
+      "verse_end": 9,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 7.8-9",
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "voyage"
+      ],
+      "id": "Ezra-07-008",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Esdras bénit l'Éternel, Dieu de ses pères",
+        "Le roi dispose son cœur à glorifier la maison de l'Éternel",
+        "Esdras se rend objet de bienveillance du roi",
+        "Esdras rassemble les chefs d'Israël"
+      ],
+      "prompt": "Mettez ces éléments de la réaction d'Esdras dans l'ordre du texte.",
+      "explanation": "Esdras 7.27-28 : la bénédiction suit la disposition du cœur du roi, puis la faveur royale et le rassemblement.",
+      "verse_start": 26,
+      "verse_end": 28,
+      "difficulty": 3,
+      "chapter": 7,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 7.26-28",
+      "passage_hint": null,
+      "tags": [
+        "réaction",
+        "prière"
+      ],
+      "id": "Ezra-07-009",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Esdras avait appliqué son cœur à étudier et à mettre en pratique la loi de l'Éternel.",
+      "explanation": "Esdras 7.10 affirme qu'il avait appliqué son cœur à étudier et pratiquer la loi de l'Éternel.",
+      "verse_start": 10,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 7,
+      "answer": true,
+      "book_id": "Ezra",
+      "reference": "Esdras 7.10",
+      "passage_hint": null,
+      "tags": [
+        "caractère",
+        "loi"
+      ],
+      "id": "Ezra-07-010",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Les hommes qui montèrent avec Esdras de Babylone le firent sous le règne du roi ____.",
+      "explanation": "Le retour est daté du règne d'Artaxerxès, comme le précise Esdras 8.1.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.1",
+      "passage_hint": "Premier verset du chapitre 8.",
+      "tags": [
+        "Esdras",
+        "rois perses",
+        "chronologie"
+      ],
+      "id": "Ezra-08-001",
+      "choices": [
+        "Cyrus",
+        "Darius",
+        "Artaxerxès",
+        "Nebucadnetsar"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Des fils de Phinées, le chef de famille mentionné en premier est ____.",
+      "explanation": "Esdras 8.2 nomme d'abord Guerschom parmi les fils de Phinées.",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.2",
+      "passage_hint": "Lire les noms des familles au verset 2.",
+      "tags": [
+        "Esdras",
+        "généalogies",
+        "familles"
+      ],
+      "id": "Ezra-08-002",
+      "choices": [
+        "Guerschom",
+        "Daniel",
+        "Hatthusch",
+        "Zacharie"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Vrai ou faux : Esdras découvre qu'aucun des fils de Lévi n'est présent au rassemblement près du fleuve d'Ahava.",
+      "explanation": "Esdras 8.15 précise qu'il ne trouve aucun des fils de Lévi parmi le groupe.",
+      "verse_start": 15,
+      "verse_end": 15,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": true,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.15",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "Lévites",
+        "Ahava"
+      ],
+      "id": "Ezra-08-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Près du fleuve d'Ahava, quelle démarche Esdras entreprend-il avant le voyage ?",
+      "explanation": "Esdras 8.21 mentionne la proclamation d'un jeûne d'humiliation pour implorer un heureux voyage.",
+      "verse_start": 21,
+      "verse_end": 21,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.21",
+      "passage_hint": "Verset consacré au jeûne avant le départ.",
+      "tags": [
+        "Esdras",
+        "jeûne",
+        "prière"
+      ],
+      "id": "Ezra-08-004",
+      "choices": [
+        "Il organise un grand banquet de fête",
+        "Il proclame un jeûne d'humiliation devant Dieu",
+        "Il rassemble une armée de cavaliers",
+        "Il fait construire un autel de pierre"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Esdras demande au roi une escorte militaire pour protéger le voyage vers Jérusalem.",
+      "explanation": "Esdras 8.22 dit qu'il aurait eu honte de demander une escorte au roi, car il avait affirmé la protection de Dieu.",
+      "verse_start": 22,
+      "verse_end": 22,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.22",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "confiance",
+        "protection divine"
+      ],
+      "id": "Ezra-08-005",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Combien de chefs des sacrificateurs Esdras choisit-il pour garder les offrandes ?",
+      "explanation": "Esdras 8.24 indique qu'il choisit douze chefs des sacrificateurs.",
+      "verse_start": 24,
+      "verse_end": 24,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.24",
+      "passage_hint": "Chiffre cité au début du verset 24.",
+      "tags": [
+        "Esdras",
+        "sacrificateurs",
+        "offrandes"
+      ],
+      "id": "Ezra-08-006",
+      "choices": [
+        "Sept",
+        "Dix",
+        "Douze",
+        "Quatorze"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel est le poids en argent remis aux chefs des sacrificateurs ?",
+      "explanation": "Esdras 8.26 précise qu'il remet six cent cinquante talents d'argent.",
+      "verse_start": 26,
+      "verse_end": 27,
+      "difficulty": 3,
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.26-27",
+      "passage_hint": "Quantité d'argent au verset 26.",
+      "tags": [
+        "Esdras",
+        "trésor",
+        "offrande"
+      ],
+      "id": "Ezra-08-007",
+      "choices": [
+        "Cent cinquante talents d'argent",
+        "Six cent cinquante talents d'argent",
+        "Mille talents d'argent",
+        "Deux cents talents d'argent"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle offrande les fils de la captivité présentent-ils à leur arrivée à Jérusalem ?",
+      "explanation": "Esdras 8.35 décrit les holocaustes offerts au Dieu d'Israël par les revenus de l'exil.",
+      "verse_start": 35,
+      "verse_end": 35,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.35",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "holocaustes",
+        "retour d'exil"
+      ],
+      "id": "Ezra-08-008",
+      "choices": [
+        "Des holocaustes au Dieu d'Israël",
+        "Des offrandes de farine uniquement",
+        "Des encens parfumés seulement",
+        "Des libations de vin à la porte"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Le groupe quitte le fleuve d'Ahava pour Jérusalem le ____ jour du premier mois.",
+      "explanation": "Esdras 8.31 indique le départ le douzième jour du premier mois.",
+      "verse_start": 31,
+      "verse_end": 31,
+      "difficulty": 2,
+      "chapter": 8,
+      "answer": 2,
+      "book_id": "Ezra",
+      "reference": "Esdras 8.31",
+      "passage_hint": "Date précise indiquée au début du verset.",
+      "tags": [
+        "Esdras",
+        "chronologie",
+        "voyage"
+      ],
+      "id": "Ezra-08-009",
+      "choices": [
+        "cinquième",
+        "septième",
+        "douzième",
+        "vingtième"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associe chaque personnage à sa fonction dans le récit.",
+      "explanation": "Esdras 8.16-17 cite Éliézer parmi les chefs, Iddo à Casiphia et Jojarib parmi les docteurs.",
+      "verse_start": 16,
+      "verse_end": 17,
+      "difficulty": 3,
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 8.16-17",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "personnages",
+        "Casiphia"
+      ],
+      "id": "Ezra-08-010",
+      "pairs": [
+        {
+          "left": "Éliézer",
+          "right": "chef envoyé chercher des serviteurs"
+        },
+        {
+          "left": "Iddo",
+          "right": "chef qui demeure à Casiphia"
+        },
+        {
+          "left": "Jojarib",
+          "right": "docteur appelé par Esdras"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Ils se reposent trois jours dans la ville",
+        "Le quatrième jour, ils pèsent l'argent et l'or dans la maison de Dieu",
+        "Le tout est vérifié et son poids est consigné par écrit",
+        "Ils offrent des holocaustes au Dieu d'Israël"
+      ],
+      "prompt": "Remets dans l'ordre les étapes à Jérusalem après l'arrivée du groupe.",
+      "explanation": "Esdras 8.32 à 8.35 décrit cet ordre : repos, pesée, vérification puis holocaustes.",
+      "verse_start": 33,
+      "verse_end": 34,
+      "difficulty": 3,
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 8.33-34",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chronologie",
+        "Jérusalem"
+      ],
+      "id": "Ezra-08-011",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : selon Esdras 9.1-2, les chefs signalent que le peuple d'Israël, les sacrificateurs et les Lévites ne se sont pas séparés des peuples voisins.",
+      "explanation": "Esdras 9.1-2 : les chefs disent précisément que le peuple, les sacrificateurs et les Lévites ne se sont point séparés des peuples de ces pays.",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 9,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 9.1-2",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chapitre 9",
+        "séparation"
+      ],
+      "id": "Ezra-09-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Selon Esdras 9.2, ce sont les chefs et les ____ qui ont été les premiers à commettre ce péché.",
+      "explanation": "Esdras 9.2 : les chefs et les magistrats ont été les premiers à commettre ce péché d'alliance avec les peuples du pays.",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 9.2",
+      "passage_hint": "Regarde le verset qui décrit qui a commencé le mélange.",
+      "tags": [
+        "Esdras",
+        "chapitre 9",
+        "mariages mixtes"
+      ],
+      "id": "Ezra-09-002",
+      "choices": [
+        "magistrats",
+        "prophètes",
+        "scribes",
+        "lévites"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associe chaque geste d'Esdras à sa signification de deuil ou d'humiliation.",
+      "explanation": "Esdras 9.3-4 décrit ces gestes de désolation qu'Esdras pose après avoir appris le péché du peuple.",
+      "verse_start": 3,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 9.3-4",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chapitre 9",
+        "deuil"
+      ],
+      "id": "Ezra-09-003",
+      "pairs": [
+        {
+          "left": "Déchirer ses vêtements",
+          "right": "deuil et détresse"
+        },
+        {
+          "left": "S'arracher les cheveux de la tête",
+          "right": "désolation profonde"
+        },
+        {
+          "left": "Rester assis jusqu'à l'offrande du soir",
+          "right": "attente humble devant Dieu"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Se lever du sein de son humiliation",
+        "Tomber à genoux",
+        "Étendre les mains vers l'Éternel",
+        "Dire sa honte de lever la face vers Dieu"
+      ],
+      "prompt": "Remets dans l'ordre les actes d'Esdras tels qu'ils sont racontés en Esdras 9.5-6.",
+      "explanation": "Esdras 9.5-6 : Esdras se lève, tombe à genoux, étend les mains, puis prononce sa prière de confession.",
+      "verse_start": 5,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 9.5-6",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chapitre 9",
+        "prière"
+      ],
+      "id": "Ezra-09-004",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Selon Esdras 9.7, à cause de quoi Israël a-t-il été livré aux rois étrangers, à l'épée et à la captivité ?",
+      "explanation": "Esdras 9.7 attribue la livraison aux mains des rois étrangers à leurs iniquités accumulées depuis les pères.",
+      "verse_start": 7,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 9.7",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chapitre 9",
+        "confession"
+      ],
+      "id": "Ezra-09-005",
+      "choices": [
+        "La faute de la nation et de ses chefs",
+        "La seule négligence des prêtres du temple",
+        "L'absence de cultes dans les villes",
+        "Le refus de bâtir la maison de Dieu"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Dans sa prière, Esdras reconnaît que Dieu leur a accordé un reste et une retraite. Quel roi païen a favorisé la reconstruction de la maison de Dieu d'après Esdras 9.9 ?",
+      "explanation": "Esdras 9.9 mentionne la bienveillance des rois de Perse envers le peuple pour relever la maison de Dieu.",
+      "verse_start": 8,
+      "verse_end": 9,
+      "difficulty": 3,
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 9.8-9",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chapitre 9",
+        "grâce"
+      ],
+      "id": "Ezra-09-006",
+      "choices": [
+        "Les rois de Perse",
+        "Les rois d'Égypte",
+        "Les rois de Babylone",
+        "Les rois d'Assyrie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Esdras 9.15 affirme que le peuple peut subsister devant la face de Dieu sans confession.",
+      "explanation": "Esdras 9.15 : Nous voici devant toi comme des coupables, et nous ne saurions ainsi subsister devant ta face.",
+      "verse_start": 15,
+      "verse_end": 15,
+      "difficulty": 3,
+      "chapter": 9,
+      "answer": false,
+      "book_id": "Ezra",
+      "reference": "Esdras 9.15",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chapitre 9",
+        "justice de Dieu"
+      ],
+      "id": "Ezra-09-007",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Pendant qu'Esdras pleurait et priait devant la maison de ____, une grande foule se rassembla autour de lui.",
+      "explanation": "Esdras priait devant la maison de Dieu, c'est-à-dire le temple (Esdras 10.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.1",
+      "passage_hint": "Le texte parle de la maison de celui que le peuple adore.",
+      "tags": [
+        "Esdras",
+        "prière",
+        "temple"
+      ],
+      "id": "Ezra-10-001",
+      "choices": [
+        "Dieu",
+        "Baal",
+        "Salomon",
+        "Jérusalem"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associez chaque personnage à sa fonction ou son rôle dans ce passage.",
+      "explanation": "Schecania prend la parole (10.2), Esdras est en prière (10.1), Jochanan héberge Esdras (10.6).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 10.2-3",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "personnages"
+      ],
+      "id": "Ezra-10-002",
+      "pairs": [
+        {
+          "left": "Schecania",
+          "right": "Celui qui prend la parole et propose la confession"
+        },
+        {
+          "left": "Esdras",
+          "right": "Le scribe qui reçoit la confession du peuple"
+        },
+        {
+          "left": "Jochanan",
+          "right": "Celui dont la chambre sert de retraite à Esdras"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Que fait Esdras pour que les chefs s'engagent à agir selon la parole entendue ?",
+      "explanation": "Esdras fait jurer aux chefs des sacrificateurs, des Lévites et d'Israël de faire ce qui venait d'être dit (Esdras 10.5).",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 1,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.5",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "serment"
+      ],
+      "id": "Ezra-10-003",
+      "choices": [
+        "Il les fait jurer",
+        "Il les envoie en exil",
+        "Il les bénit à voix haute",
+        "Il les dispense du sacrifice"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle sanction est prévue pour ceux qui ne se rendent pas à Jérusalem dans les trois jours ?",
+      "explanation": "Quiconque ne vient pas dans trois jours voit ses biens confisqués et est exclu de l'assemblée (Esdras 10.8).",
+      "verse_start": 8,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.8",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "assemblée",
+        "sanction"
+      ],
+      "id": "Ezra-10-004",
+      "choices": [
+        "Confiscation des biens et exclusion de l'assemblée",
+        "Exil immédiat dans le désert",
+        "Une amende en or",
+        "Trois jours de jeûne public"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel jour du neuvième mois le peuple se rassemble-t-il à Jérusalem ?",
+      "explanation": "C'était le vingtième jour du neuvième mois (Esdras 10.9).",
+      "verse_start": 9,
+      "verse_end": 9,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.9",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "calendrier"
+      ],
+      "id": "Ezra-10-005",
+      "choices": [
+        "Le vingtième jour",
+        "Le premier jour",
+        "Le septième jour",
+        "Le quinzième jour"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quels hommes s'opposent seuls à la décision proposée au peuple ?",
+      "explanation": "Jonathan, fils d'Asaël, et Jachzia, fils de Thikva, furent les seuls à combattre cet avis (Esdras 10.15).",
+      "verse_start": 15,
+      "verse_end": 15,
+      "difficulty": 3,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.15",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "opposition"
+      ],
+      "id": "Ezra-10-006",
+      "choices": [
+        "Jonathan et Jachzia",
+        "Schecania et Jehiel",
+        "Josué et Jotsadak",
+        "Esdras et Néhémie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Le peuple se rassemble à Jérusalem dans les trois jours",
+        "Esdras se retire dans la chambre de Jochanan",
+        "Esdras fait jurer les chefs",
+        "Le premier jour du premier mois, on termine l'affaire"
+      ],
+      "prompt": "Remettez ces étapes dans l'ordre chronologique du déroulement de l'affaire.",
+      "explanation": "Rassemblement (10.9), retrait d'Esdras (10.6), serment (10.5) étant à replacer : l'ordre attendu suit le récit du chapitre.",
+      "verse_start": 17,
+      "verse_end": 17,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "Ezra",
+      "reference": "Esdras 10.17",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "chronologie"
+      ],
+      "id": "Ezra-10-007",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Quel sacrifice est offert par les fils de sacrificateurs qui ont épousé des étrangères ?",
+      "explanation": "Ils s'engagent à renvoyer leurs femmes et à offrir un bélier en sacrifice de culpabilité (Esdras 10.19).",
+      "verse_start": 19,
+      "verse_end": 19,
+      "difficulty": 3,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.19",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "sacrifice"
+      ],
+      "id": "Ezra-10-008",
+      "choices": [
+        "Un bélier en sacrifice de culpabilité",
+        "Un taureau en holocauste",
+        "Une colombe en offrande",
+        "Un agneau pascal"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Qui est nommé parmi les chantres ayant épousé des femmes étrangères ?",
+      "explanation": "Parmi les chantres figure Éliaschib (Esdras 10.24).",
+      "verse_start": 24,
+      "verse_end": 24,
+      "difficulty": 2,
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.24",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "lévites"
+      ],
+      "id": "Ezra-10-009",
+      "choices": [
+        "Éliaschib",
+        "Jozabad",
+        "Schallum",
+        "Uri"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : tous ceux qui sont cités avaient pris des femmes étrangères, et certains en avaient des enfants.",
+      "explanation": "Le verset 44 affirme que tous avaient pris des femmes étrangères et que plusieurs en avaient eu des enfants (Esdras 10.44).",
+      "verse_start": 44,
+      "verse_end": 44,
+      "difficulty": 1,
+      "chapter": 10,
+      "answer": true,
+      "book_id": "Ezra",
+      "reference": "Esdras 10.44",
+      "passage_hint": null,
+      "tags": [
+        "Esdras",
+        "conclusion"
+      ],
+      "id": "Ezra-10-010",
+      "type": "true_false"
+    },
+    {
+      "chapter": 4,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Ezra-04-009",
+      "pairs": [
+        {
+          "left": "Les ennemis de Juda et de Benjamin",
+          "right": "Proposent de bâtir avec les exilés"
+        },
+        {
+          "left": "Zorobabel et les chefs de familles",
+          "right": "Refusent toute collaboration pour la maison de Dieu"
+        },
+        {
+          "left": "Josué",
+          "right": "Répond en rappelant l'ordre donné par Cyrus"
+        }
+      ],
+      "prompt": "Associez chaque personnage ou groupe à la déclaration ou à l'action qui le caractérise dans ce passage.",
+      "reference": "Esdras 4.2-3",
+      "verse_start": 2,
+      "type": "match_pairs",
+      "book_id": "Ezra",
+      "explanation": "Les adversaires offrent leur aide, mais Zorobabel, Josué et les chefs refusent en invoquant l'ordre de Cyrus (Esdras 4.2-3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "reconstruction",
+        "opposition"
+      ]
+    }
+  ]
+}

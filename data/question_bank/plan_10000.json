@@ -1,0 +1,5501 @@
+{
+  "target_total": 10000,
+  "actual_total": 10000,
+  "format_mix_global": {
+    "mcq": 4000,
+    "true_false": 1800,
+    "match_pairs": 1500,
+    "order_events": 1500,
+    "fill_fact": 1200
+  },
+  "books": [
+    {
+      "book_id": "Gen",
+      "short_name": "Genèse",
+      "testament": "AT",
+      "rank": 1,
+      "chapters": 50,
+      "verses": 1533,
+      "target_questions": 467,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 10
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 8
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 8
+        },
+        {
+          "chapter": 10,
+          "target_questions": 9
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 9
+        },
+        {
+          "chapter": 15,
+          "target_questions": 7
+        },
+        {
+          "chapter": 16,
+          "target_questions": 7
+        },
+        {
+          "chapter": 17,
+          "target_questions": 9
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 8
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 9
+        },
+        {
+          "chapter": 23,
+          "target_questions": 8
+        },
+        {
+          "chapter": 24,
+          "target_questions": 14
+        },
+        {
+          "chapter": 25,
+          "target_questions": 9
+        },
+        {
+          "chapter": 26,
+          "target_questions": 10
+        },
+        {
+          "chapter": 27,
+          "target_questions": 12
+        },
+        {
+          "chapter": 28,
+          "target_questions": 8
+        },
+        {
+          "chapter": 29,
+          "target_questions": 10
+        },
+        {
+          "chapter": 30,
+          "target_questions": 10
+        },
+        {
+          "chapter": 31,
+          "target_questions": 13
+        },
+        {
+          "chapter": 32,
+          "target_questions": 10
+        },
+        {
+          "chapter": 33,
+          "target_questions": 8
+        },
+        {
+          "chapter": 34,
+          "target_questions": 10
+        },
+        {
+          "chapter": 35,
+          "target_questions": 8
+        },
+        {
+          "chapter": 36,
+          "target_questions": 10
+        },
+        {
+          "chapter": 37,
+          "target_questions": 11
+        },
+        {
+          "chapter": 38,
+          "target_questions": 10
+        },
+        {
+          "chapter": 39,
+          "target_questions": 9
+        },
+        {
+          "chapter": 40,
+          "target_questions": 9
+        },
+        {
+          "chapter": 41,
+          "target_questions": 13
+        },
+        {
+          "chapter": 42,
+          "target_questions": 11
+        },
+        {
+          "chapter": 43,
+          "target_questions": 10
+        },
+        {
+          "chapter": 44,
+          "target_questions": 10
+        },
+        {
+          "chapter": 45,
+          "target_questions": 9
+        },
+        {
+          "chapter": 46,
+          "target_questions": 9
+        },
+        {
+          "chapter": 47,
+          "target_questions": 10
+        },
+        {
+          "chapter": 48,
+          "target_questions": 8
+        },
+        {
+          "chapter": 49,
+          "target_questions": 10
+        },
+        {
+          "chapter": 50,
+          "target_questions": 9
+        }
+      ]
+    },
+    {
+      "book_id": "Exod",
+      "short_name": "Exode",
+      "testament": "AT",
+      "rank": 2,
+      "chapters": 40,
+      "verses": 1213,
+      "target_questions": 376,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 10
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 10
+        },
+        {
+          "chapter": 8,
+          "target_questions": 9
+        },
+        {
+          "chapter": 9,
+          "target_questions": 10
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        },
+        {
+          "chapter": 11,
+          "target_questions": 6
+        },
+        {
+          "chapter": 12,
+          "target_questions": 12
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 10
+        },
+        {
+          "chapter": 15,
+          "target_questions": 9
+        },
+        {
+          "chapter": 16,
+          "target_questions": 11
+        },
+        {
+          "chapter": 17,
+          "target_questions": 7
+        },
+        {
+          "chapter": 18,
+          "target_questions": 9
+        },
+        {
+          "chapter": 19,
+          "target_questions": 9
+        },
+        {
+          "chapter": 20,
+          "target_questions": 8
+        },
+        {
+          "chapter": 21,
+          "target_questions": 11
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 10
+        },
+        {
+          "chapter": 24,
+          "target_questions": 8
+        },
+        {
+          "chapter": 25,
+          "target_questions": 10
+        },
+        {
+          "chapter": 26,
+          "target_questions": 9
+        },
+        {
+          "chapter": 27,
+          "target_questions": 8
+        },
+        {
+          "chapter": 28,
+          "target_questions": 12
+        },
+        {
+          "chapter": 29,
+          "target_questions": 12
+        },
+        {
+          "chapter": 30,
+          "target_questions": 11
+        },
+        {
+          "chapter": 31,
+          "target_questions": 8
+        },
+        {
+          "chapter": 32,
+          "target_questions": 10
+        },
+        {
+          "chapter": 33,
+          "target_questions": 9
+        },
+        {
+          "chapter": 34,
+          "target_questions": 10
+        },
+        {
+          "chapter": 35,
+          "target_questions": 10
+        },
+        {
+          "chapter": 36,
+          "target_questions": 11
+        },
+        {
+          "chapter": 37,
+          "target_questions": 8
+        },
+        {
+          "chapter": 38,
+          "target_questions": 10
+        },
+        {
+          "chapter": 39,
+          "target_questions": 10
+        },
+        {
+          "chapter": 40,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Lev",
+      "short_name": "Lévitique",
+      "testament": "AT",
+      "rank": 3,
+      "chapters": 27,
+      "verses": 859,
+      "target_questions": 261,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 10
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 11
+        },
+        {
+          "chapter": 8,
+          "target_questions": 11
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 8
+        },
+        {
+          "chapter": 11,
+          "target_questions": 12
+        },
+        {
+          "chapter": 12,
+          "target_questions": 5
+        },
+        {
+          "chapter": 13,
+          "target_questions": 14
+        },
+        {
+          "chapter": 14,
+          "target_questions": 13
+        },
+        {
+          "chapter": 15,
+          "target_questions": 10
+        },
+        {
+          "chapter": 16,
+          "target_questions": 10
+        },
+        {
+          "chapter": 17,
+          "target_questions": 8
+        },
+        {
+          "chapter": 18,
+          "target_questions": 9
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 9
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 12
+        },
+        {
+          "chapter": 24,
+          "target_questions": 7
+        },
+        {
+          "chapter": 25,
+          "target_questions": 13
+        },
+        {
+          "chapter": 26,
+          "target_questions": 12
+        },
+        {
+          "chapter": 27,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Num",
+      "short_name": "Nombres",
+      "testament": "AT",
+      "rank": 4,
+      "chapters": 36,
+      "verses": 1288,
+      "target_questions": 360,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 13
+        },
+        {
+          "chapter": 2,
+          "target_questions": 10
+        },
+        {
+          "chapter": 3,
+          "target_questions": 13
+        },
+        {
+          "chapter": 4,
+          "target_questions": 12
+        },
+        {
+          "chapter": 5,
+          "target_questions": 10
+        },
+        {
+          "chapter": 6,
+          "target_questions": 9
+        },
+        {
+          "chapter": 7,
+          "target_questions": 15
+        },
+        {
+          "chapter": 8,
+          "target_questions": 9
+        },
+        {
+          "chapter": 9,
+          "target_questions": 8
+        },
+        {
+          "chapter": 10,
+          "target_questions": 9
+        },
+        {
+          "chapter": 11,
+          "target_questions": 10
+        },
+        {
+          "chapter": 12,
+          "target_questions": 7
+        },
+        {
+          "chapter": 13,
+          "target_questions": 9
+        },
+        {
+          "chapter": 14,
+          "target_questions": 12
+        },
+        {
+          "chapter": 15,
+          "target_questions": 11
+        },
+        {
+          "chapter": 16,
+          "target_questions": 13
+        },
+        {
+          "chapter": 17,
+          "target_questions": 6
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 8
+        },
+        {
+          "chapter": 20,
+          "target_questions": 10
+        },
+        {
+          "chapter": 21,
+          "target_questions": 10
+        },
+        {
+          "chapter": 22,
+          "target_questions": 11
+        },
+        {
+          "chapter": 23,
+          "target_questions": 8
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        },
+        {
+          "chapter": 25,
+          "target_questions": 8
+        },
+        {
+          "chapter": 26,
+          "target_questions": 12
+        },
+        {
+          "chapter": 27,
+          "target_questions": 8
+        },
+        {
+          "chapter": 28,
+          "target_questions": 10
+        },
+        {
+          "chapter": 29,
+          "target_questions": 11
+        },
+        {
+          "chapter": 30,
+          "target_questions": 7
+        },
+        {
+          "chapter": 31,
+          "target_questions": 11
+        },
+        {
+          "chapter": 32,
+          "target_questions": 11
+        },
+        {
+          "chapter": 33,
+          "target_questions": 13
+        },
+        {
+          "chapter": 34,
+          "target_questions": 9
+        },
+        {
+          "chapter": 35,
+          "target_questions": 11
+        },
+        {
+          "chapter": 36,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Deut",
+      "short_name": "Deutéronome",
+      "testament": "AT",
+      "rank": 5,
+      "chapters": 34,
+      "verses": 959,
+      "target_questions": 314,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 12
+        },
+        {
+          "chapter": 2,
+          "target_questions": 11
+        },
+        {
+          "chapter": 3,
+          "target_questions": 10
+        },
+        {
+          "chapter": 4,
+          "target_questions": 12
+        },
+        {
+          "chapter": 5,
+          "target_questions": 10
+        },
+        {
+          "chapter": 6,
+          "target_questions": 9
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 10
+        },
+        {
+          "chapter": 10,
+          "target_questions": 8
+        },
+        {
+          "chapter": 11,
+          "target_questions": 10
+        },
+        {
+          "chapter": 12,
+          "target_questions": 10
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 10
+        },
+        {
+          "chapter": 15,
+          "target_questions": 9
+        },
+        {
+          "chapter": 16,
+          "target_questions": 8
+        },
+        {
+          "chapter": 17,
+          "target_questions": 8
+        },
+        {
+          "chapter": 18,
+          "target_questions": 8
+        },
+        {
+          "chapter": 19,
+          "target_questions": 8
+        },
+        {
+          "chapter": 20,
+          "target_questions": 8
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 9
+        },
+        {
+          "chapter": 24,
+          "target_questions": 8
+        },
+        {
+          "chapter": 25,
+          "target_questions": 8
+        },
+        {
+          "chapter": 26,
+          "target_questions": 8
+        },
+        {
+          "chapter": 27,
+          "target_questions": 8
+        },
+        {
+          "chapter": 28,
+          "target_questions": 12
+        },
+        {
+          "chapter": 29,
+          "target_questions": 10
+        },
+        {
+          "chapter": 30,
+          "target_questions": 8
+        },
+        {
+          "chapter": 31,
+          "target_questions": 10
+        },
+        {
+          "chapter": 32,
+          "target_questions": 12
+        },
+        {
+          "chapter": 33,
+          "target_questions": 10
+        },
+        {
+          "chapter": 34,
+          "target_questions": 6
+        }
+      ]
+    },
+    {
+      "book_id": "Josh",
+      "short_name": "Josué",
+      "testament": "AT",
+      "rank": 6,
+      "chapters": 24,
+      "verses": 658,
+      "target_questions": 211,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 9
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 9
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 10
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 12
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 10
+        },
+        {
+          "chapter": 14,
+          "target_questions": 7
+        },
+        {
+          "chapter": 15,
+          "target_questions": 12
+        },
+        {
+          "chapter": 16,
+          "target_questions": 6
+        },
+        {
+          "chapter": 17,
+          "target_questions": 8
+        },
+        {
+          "chapter": 18,
+          "target_questions": 9
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 5
+        },
+        {
+          "chapter": 21,
+          "target_questions": 10
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 7
+        },
+        {
+          "chapter": 24,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Judg",
+      "short_name": "Juges",
+      "testament": "AT",
+      "rank": 7,
+      "chapters": 21,
+      "verses": 618,
+      "target_questions": 199,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 11
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 10
+        },
+        {
+          "chapter": 4,
+          "target_questions": 9
+        },
+        {
+          "chapter": 5,
+          "target_questions": 10
+        },
+        {
+          "chapter": 6,
+          "target_questions": 11
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 10
+        },
+        {
+          "chapter": 9,
+          "target_questions": 12
+        },
+        {
+          "chapter": 10,
+          "target_questions": 8
+        },
+        {
+          "chapter": 11,
+          "target_questions": 11
+        },
+        {
+          "chapter": 12,
+          "target_questions": 7
+        },
+        {
+          "chapter": 13,
+          "target_questions": 9
+        },
+        {
+          "chapter": 14,
+          "target_questions": 8
+        },
+        {
+          "chapter": 15,
+          "target_questions": 8
+        },
+        {
+          "chapter": 16,
+          "target_questions": 10
+        },
+        {
+          "chapter": 17,
+          "target_questions": 6
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 10
+        },
+        {
+          "chapter": 20,
+          "target_questions": 12
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        }
+      ]
+    },
+    {
+      "book_id": "Ruth",
+      "short_name": "Ruth",
+      "testament": "AT",
+      "rank": 8,
+      "chapters": 4,
+      "verses": 85,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 5
+        },
+        {
+          "chapter": 2,
+          "target_questions": 5
+        },
+        {
+          "chapter": 3,
+          "target_questions": 5
+        },
+        {
+          "chapter": 4,
+          "target_questions": 5
+        }
+      ]
+    },
+    {
+      "book_id": "1Sam",
+      "short_name": "1 Samuel",
+      "testament": "AT",
+      "rank": 9,
+      "chapters": 31,
+      "verses": 811,
+      "target_questions": 274,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 11
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 6
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 9
+        },
+        {
+          "chapter": 11,
+          "target_questions": 7
+        },
+        {
+          "chapter": 12,
+          "target_questions": 9
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 13
+        },
+        {
+          "chapter": 15,
+          "target_questions": 10
+        },
+        {
+          "chapter": 16,
+          "target_questions": 8
+        },
+        {
+          "chapter": 17,
+          "target_questions": 13
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 9
+        },
+        {
+          "chapter": 20,
+          "target_questions": 12
+        },
+        {
+          "chapter": 21,
+          "target_questions": 7
+        },
+        {
+          "chapter": 22,
+          "target_questions": 8
+        },
+        {
+          "chapter": 23,
+          "target_questions": 9
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        },
+        {
+          "chapter": 25,
+          "target_questions": 13
+        },
+        {
+          "chapter": 26,
+          "target_questions": 10
+        },
+        {
+          "chapter": 27,
+          "target_questions": 6
+        },
+        {
+          "chapter": 28,
+          "target_questions": 9
+        },
+        {
+          "chapter": 29,
+          "target_questions": 6
+        },
+        {
+          "chapter": 30,
+          "target_questions": 10
+        },
+        {
+          "chapter": 31,
+          "target_questions": 6
+        }
+      ]
+    },
+    {
+      "book_id": "2Sam",
+      "short_name": "2 Samuel",
+      "testament": "AT",
+      "rank": 10,
+      "chapters": 24,
+      "verses": 695,
+      "target_questions": 223,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 10
+        },
+        {
+          "chapter": 3,
+          "target_questions": 10
+        },
+        {
+          "chapter": 4,
+          "target_questions": 6
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 9
+        },
+        {
+          "chapter": 7,
+          "target_questions": 10
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 6
+        },
+        {
+          "chapter": 10,
+          "target_questions": 8
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 10
+        },
+        {
+          "chapter": 13,
+          "target_questions": 11
+        },
+        {
+          "chapter": 14,
+          "target_questions": 10
+        },
+        {
+          "chapter": 15,
+          "target_questions": 11
+        },
+        {
+          "chapter": 16,
+          "target_questions": 9
+        },
+        {
+          "chapter": 17,
+          "target_questions": 10
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 9
+        },
+        {
+          "chapter": 21,
+          "target_questions": 8
+        },
+        {
+          "chapter": 22,
+          "target_questions": 11
+        },
+        {
+          "chapter": 23,
+          "target_questions": 10
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        }
+      ]
+    },
+    {
+      "book_id": "1Kgs",
+      "short_name": "1 Rois",
+      "testament": "AT",
+      "rank": 11,
+      "chapters": 22,
+      "verses": 817,
+      "target_questions": 233,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 13
+        },
+        {
+          "chapter": 2,
+          "target_questions": 12
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 9
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        },
+        {
+          "chapter": 6,
+          "target_questions": 11
+        },
+        {
+          "chapter": 7,
+          "target_questions": 13
+        },
+        {
+          "chapter": 8,
+          "target_questions": 13
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        },
+        {
+          "chapter": 11,
+          "target_questions": 12
+        },
+        {
+          "chapter": 12,
+          "target_questions": 10
+        },
+        {
+          "chapter": 13,
+          "target_questions": 10
+        },
+        {
+          "chapter": 14,
+          "target_questions": 10
+        },
+        {
+          "chapter": 15,
+          "target_questions": 10
+        },
+        {
+          "chapter": 16,
+          "target_questions": 10
+        },
+        {
+          "chapter": 17,
+          "target_questions": 9
+        },
+        {
+          "chapter": 18,
+          "target_questions": 12
+        },
+        {
+          "chapter": 19,
+          "target_questions": 8
+        },
+        {
+          "chapter": 20,
+          "target_questions": 12
+        },
+        {
+          "chapter": 21,
+          "target_questions": 10
+        },
+        {
+          "chapter": 22,
+          "target_questions": 13
+        }
+      ]
+    },
+    {
+      "book_id": "2Kgs",
+      "short_name": "2 Rois",
+      "testament": "AT",
+      "rank": 12,
+      "chapters": 25,
+      "verses": 719,
+      "target_questions": 235,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 10
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 10
+        },
+        {
+          "chapter": 7,
+          "target_questions": 8
+        },
+        {
+          "chapter": 8,
+          "target_questions": 10
+        },
+        {
+          "chapter": 9,
+          "target_questions": 10
+        },
+        {
+          "chapter": 10,
+          "target_questions": 11
+        },
+        {
+          "chapter": 11,
+          "target_questions": 8
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 9
+        },
+        {
+          "chapter": 14,
+          "target_questions": 10
+        },
+        {
+          "chapter": 15,
+          "target_questions": 11
+        },
+        {
+          "chapter": 16,
+          "target_questions": 8
+        },
+        {
+          "chapter": 17,
+          "target_questions": 11
+        },
+        {
+          "chapter": 18,
+          "target_questions": 11
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 8
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 8
+        },
+        {
+          "chapter": 23,
+          "target_questions": 11
+        },
+        {
+          "chapter": 24,
+          "target_questions": 8
+        },
+        {
+          "chapter": 25,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "1Chr",
+      "short_name": "1 Chroniques",
+      "testament": "AT",
+      "rank": 13,
+      "chapters": 29,
+      "verses": 942,
+      "target_questions": 259,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 11
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 10
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 12
+        },
+        {
+          "chapter": 7,
+          "target_questions": 10
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 10
+        },
+        {
+          "chapter": 10,
+          "target_questions": 7
+        },
+        {
+          "chapter": 11,
+          "target_questions": 11
+        },
+        {
+          "chapter": 12,
+          "target_questions": 11
+        },
+        {
+          "chapter": 13,
+          "target_questions": 7
+        },
+        {
+          "chapter": 14,
+          "target_questions": 6
+        },
+        {
+          "chapter": 15,
+          "target_questions": 10
+        },
+        {
+          "chapter": 16,
+          "target_questions": 10
+        },
+        {
+          "chapter": 17,
+          "target_questions": 9
+        },
+        {
+          "chapter": 18,
+          "target_questions": 7
+        },
+        {
+          "chapter": 19,
+          "target_questions": 8
+        },
+        {
+          "chapter": 20,
+          "target_questions": 5
+        },
+        {
+          "chapter": 21,
+          "target_questions": 10
+        },
+        {
+          "chapter": 22,
+          "target_questions": 8
+        },
+        {
+          "chapter": 23,
+          "target_questions": 9
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        },
+        {
+          "chapter": 25,
+          "target_questions": 9
+        },
+        {
+          "chapter": 26,
+          "target_questions": 10
+        },
+        {
+          "chapter": 27,
+          "target_questions": 10
+        },
+        {
+          "chapter": 28,
+          "target_questions": 8
+        },
+        {
+          "chapter": 29,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "2Chr",
+      "short_name": "2 Chroniques",
+      "testament": "AT",
+      "rank": 14,
+      "chapters": 36,
+      "verses": 822,
+      "target_questions": 299,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 11
+        },
+        {
+          "chapter": 7,
+          "target_questions": 8
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 10
+        },
+        {
+          "chapter": 10,
+          "target_questions": 9
+        },
+        {
+          "chapter": 11,
+          "target_questions": 8
+        },
+        {
+          "chapter": 12,
+          "target_questions": 7
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 7
+        },
+        {
+          "chapter": 15,
+          "target_questions": 8
+        },
+        {
+          "chapter": 16,
+          "target_questions": 7
+        },
+        {
+          "chapter": 17,
+          "target_questions": 8
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 6
+        },
+        {
+          "chapter": 20,
+          "target_questions": 11
+        },
+        {
+          "chapter": 21,
+          "target_questions": 8
+        },
+        {
+          "chapter": 22,
+          "target_questions": 6
+        },
+        {
+          "chapter": 23,
+          "target_questions": 8
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        },
+        {
+          "chapter": 25,
+          "target_questions": 9
+        },
+        {
+          "chapter": 26,
+          "target_questions": 8
+        },
+        {
+          "chapter": 27,
+          "target_questions": 5
+        },
+        {
+          "chapter": 28,
+          "target_questions": 9
+        },
+        {
+          "chapter": 29,
+          "target_questions": 11
+        },
+        {
+          "chapter": 30,
+          "target_questions": 9
+        },
+        {
+          "chapter": 31,
+          "target_questions": 8
+        },
+        {
+          "chapter": 32,
+          "target_questions": 10
+        },
+        {
+          "chapter": 33,
+          "target_questions": 9
+        },
+        {
+          "chapter": 34,
+          "target_questions": 10
+        },
+        {
+          "chapter": 35,
+          "target_questions": 9
+        },
+        {
+          "chapter": 36,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "Ezra",
+      "short_name": "Esdras",
+      "testament": "AT",
+      "rank": 15,
+      "chapters": 10,
+      "verses": 280,
+      "target_questions": 87,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 13
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 9
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 10
+        },
+        {
+          "chapter": 8,
+          "target_questions": 11
+        },
+        {
+          "chapter": 9,
+          "target_questions": 7
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Neh",
+      "short_name": "Néhémie",
+      "testament": "AT",
+      "rank": 16,
+      "chapters": 13,
+      "verses": 406,
+      "target_questions": 119,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 10
+        },
+        {
+          "chapter": 4,
+          "target_questions": 9
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 11
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 11
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 11
+        },
+        {
+          "chapter": 13,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Esth",
+      "short_name": "Esther",
+      "testament": "AT",
+      "rank": 17,
+      "chapters": 10,
+      "verses": 167,
+      "target_questions": 70,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 6
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 10
+        },
+        {
+          "chapter": 10,
+          "target_questions": 3
+        }
+      ]
+    },
+    {
+      "book_id": "Job",
+      "short_name": "Job",
+      "testament": "AT",
+      "rank": 18,
+      "chapters": 42,
+      "verses": 1069,
+      "target_questions": 325,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 7
+        },
+        {
+          "chapter": 11,
+          "target_questions": 7
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 7
+        },
+        {
+          "chapter": 15,
+          "target_questions": 9
+        },
+        {
+          "chapter": 16,
+          "target_questions": 7
+        },
+        {
+          "chapter": 17,
+          "target_questions": 6
+        },
+        {
+          "chapter": 18,
+          "target_questions": 7
+        },
+        {
+          "chapter": 19,
+          "target_questions": 8
+        },
+        {
+          "chapter": 20,
+          "target_questions": 8
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 8
+        },
+        {
+          "chapter": 23,
+          "target_questions": 6
+        },
+        {
+          "chapter": 24,
+          "target_questions": 8
+        },
+        {
+          "chapter": 25,
+          "target_questions": 4
+        },
+        {
+          "chapter": 26,
+          "target_questions": 6
+        },
+        {
+          "chapter": 27,
+          "target_questions": 7
+        },
+        {
+          "chapter": 28,
+          "target_questions": 8
+        },
+        {
+          "chapter": 29,
+          "target_questions": 9
+        },
+        {
+          "chapter": 30,
+          "target_questions": 10
+        },
+        {
+          "chapter": 31,
+          "target_questions": 11
+        },
+        {
+          "chapter": 32,
+          "target_questions": 7
+        },
+        {
+          "chapter": 33,
+          "target_questions": 9
+        },
+        {
+          "chapter": 34,
+          "target_questions": 9
+        },
+        {
+          "chapter": 35,
+          "target_questions": 6
+        },
+        {
+          "chapter": 36,
+          "target_questions": 9
+        },
+        {
+          "chapter": 37,
+          "target_questions": 8
+        },
+        {
+          "chapter": 38,
+          "target_questions": 9
+        },
+        {
+          "chapter": 39,
+          "target_questions": 9
+        },
+        {
+          "chapter": 40,
+          "target_questions": 8
+        },
+        {
+          "chapter": 41,
+          "target_questions": 8
+        },
+        {
+          "chapter": 42,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Ps",
+      "short_name": "Psaumes",
+      "testament": "AT",
+      "rank": 19,
+      "chapters": 150,
+      "verses": 2527,
+      "target_questions": 892,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 4
+        },
+        {
+          "chapter": 2,
+          "target_questions": 5
+        },
+        {
+          "chapter": 3,
+          "target_questions": 5
+        },
+        {
+          "chapter": 4,
+          "target_questions": 5
+        },
+        {
+          "chapter": 5,
+          "target_questions": 6
+        },
+        {
+          "chapter": 6,
+          "target_questions": 5
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 5
+        },
+        {
+          "chapter": 9,
+          "target_questions": 7
+        },
+        {
+          "chapter": 10,
+          "target_questions": 7
+        },
+        {
+          "chapter": 11,
+          "target_questions": 4
+        },
+        {
+          "chapter": 12,
+          "target_questions": 5
+        },
+        {
+          "chapter": 13,
+          "target_questions": 4
+        },
+        {
+          "chapter": 14,
+          "target_questions": 5
+        },
+        {
+          "chapter": 15,
+          "target_questions": 4
+        },
+        {
+          "chapter": 16,
+          "target_questions": 5
+        },
+        {
+          "chapter": 17,
+          "target_questions": 6
+        },
+        {
+          "chapter": 18,
+          "target_questions": 11
+        },
+        {
+          "chapter": 19,
+          "target_questions": 6
+        },
+        {
+          "chapter": 20,
+          "target_questions": 5
+        },
+        {
+          "chapter": 21,
+          "target_questions": 6
+        },
+        {
+          "chapter": 22,
+          "target_questions": 9
+        },
+        {
+          "chapter": 23,
+          "target_questions": 4
+        },
+        {
+          "chapter": 24,
+          "target_questions": 5
+        },
+        {
+          "chapter": 25,
+          "target_questions": 7
+        },
+        {
+          "chapter": 26,
+          "target_questions": 5
+        },
+        {
+          "chapter": 27,
+          "target_questions": 6
+        },
+        {
+          "chapter": 28,
+          "target_questions": 5
+        },
+        {
+          "chapter": 29,
+          "target_questions": 5
+        },
+        {
+          "chapter": 30,
+          "target_questions": 6
+        },
+        {
+          "chapter": 31,
+          "target_questions": 8
+        },
+        {
+          "chapter": 32,
+          "target_questions": 5
+        },
+        {
+          "chapter": 33,
+          "target_questions": 7
+        },
+        {
+          "chapter": 34,
+          "target_questions": 7
+        },
+        {
+          "chapter": 35,
+          "target_questions": 8
+        },
+        {
+          "chapter": 36,
+          "target_questions": 6
+        },
+        {
+          "chapter": 37,
+          "target_questions": 10
+        },
+        {
+          "chapter": 38,
+          "target_questions": 7
+        },
+        {
+          "chapter": 39,
+          "target_questions": 6
+        },
+        {
+          "chapter": 40,
+          "target_questions": 7
+        },
+        {
+          "chapter": 41,
+          "target_questions": 6
+        },
+        {
+          "chapter": 42,
+          "target_questions": 5
+        },
+        {
+          "chapter": 43,
+          "target_questions": 4
+        },
+        {
+          "chapter": 44,
+          "target_questions": 8
+        },
+        {
+          "chapter": 45,
+          "target_questions": 7
+        },
+        {
+          "chapter": 46,
+          "target_questions": 5
+        },
+        {
+          "chapter": 47,
+          "target_questions": 5
+        },
+        {
+          "chapter": 48,
+          "target_questions": 6
+        },
+        {
+          "chapter": 49,
+          "target_questions": 7
+        },
+        {
+          "chapter": 50,
+          "target_questions": 7
+        },
+        {
+          "chapter": 51,
+          "target_questions": 7
+        },
+        {
+          "chapter": 52,
+          "target_questions": 5
+        },
+        {
+          "chapter": 53,
+          "target_questions": 5
+        },
+        {
+          "chapter": 54,
+          "target_questions": 5
+        },
+        {
+          "chapter": 55,
+          "target_questions": 8
+        },
+        {
+          "chapter": 56,
+          "target_questions": 6
+        },
+        {
+          "chapter": 57,
+          "target_questions": 5
+        },
+        {
+          "chapter": 58,
+          "target_questions": 5
+        },
+        {
+          "chapter": 59,
+          "target_questions": 7
+        },
+        {
+          "chapter": 60,
+          "target_questions": 6
+        },
+        {
+          "chapter": 61,
+          "target_questions": 5
+        },
+        {
+          "chapter": 62,
+          "target_questions": 6
+        },
+        {
+          "chapter": 63,
+          "target_questions": 5
+        },
+        {
+          "chapter": 64,
+          "target_questions": 5
+        },
+        {
+          "chapter": 65,
+          "target_questions": 6
+        },
+        {
+          "chapter": 66,
+          "target_questions": 7
+        },
+        {
+          "chapter": 67,
+          "target_questions": 4
+        },
+        {
+          "chapter": 68,
+          "target_questions": 9
+        },
+        {
+          "chapter": 69,
+          "target_questions": 9
+        },
+        {
+          "chapter": 70,
+          "target_questions": 4
+        },
+        {
+          "chapter": 71,
+          "target_questions": 8
+        },
+        {
+          "chapter": 72,
+          "target_questions": 7
+        },
+        {
+          "chapter": 73,
+          "target_questions": 8
+        },
+        {
+          "chapter": 74,
+          "target_questions": 7
+        },
+        {
+          "chapter": 75,
+          "target_questions": 5
+        },
+        {
+          "chapter": 76,
+          "target_questions": 6
+        },
+        {
+          "chapter": 77,
+          "target_questions": 7
+        },
+        {
+          "chapter": 78,
+          "target_questions": 13
+        },
+        {
+          "chapter": 79,
+          "target_questions": 6
+        },
+        {
+          "chapter": 80,
+          "target_questions": 7
+        },
+        {
+          "chapter": 81,
+          "target_questions": 6
+        },
+        {
+          "chapter": 82,
+          "target_questions": 4
+        },
+        {
+          "chapter": 83,
+          "target_questions": 7
+        },
+        {
+          "chapter": 84,
+          "target_questions": 6
+        },
+        {
+          "chapter": 85,
+          "target_questions": 6
+        },
+        {
+          "chapter": 86,
+          "target_questions": 6
+        },
+        {
+          "chapter": 87,
+          "target_questions": 4
+        },
+        {
+          "chapter": 88,
+          "target_questions": 7
+        },
+        {
+          "chapter": 89,
+          "target_questions": 11
+        },
+        {
+          "chapter": 90,
+          "target_questions": 6
+        },
+        {
+          "chapter": 91,
+          "target_questions": 6
+        },
+        {
+          "chapter": 92,
+          "target_questions": 6
+        },
+        {
+          "chapter": 93,
+          "target_questions": 3
+        },
+        {
+          "chapter": 94,
+          "target_questions": 7
+        },
+        {
+          "chapter": 95,
+          "target_questions": 5
+        },
+        {
+          "chapter": 96,
+          "target_questions": 6
+        },
+        {
+          "chapter": 97,
+          "target_questions": 5
+        },
+        {
+          "chapter": 98,
+          "target_questions": 5
+        },
+        {
+          "chapter": 99,
+          "target_questions": 5
+        },
+        {
+          "chapter": 100,
+          "target_questions": 3
+        },
+        {
+          "chapter": 101,
+          "target_questions": 4
+        },
+        {
+          "chapter": 102,
+          "target_questions": 8
+        },
+        {
+          "chapter": 103,
+          "target_questions": 7
+        },
+        {
+          "chapter": 104,
+          "target_questions": 9
+        },
+        {
+          "chapter": 105,
+          "target_questions": 10
+        },
+        {
+          "chapter": 106,
+          "target_questions": 11
+        },
+        {
+          "chapter": 107,
+          "target_questions": 10
+        },
+        {
+          "chapter": 108,
+          "target_questions": 6
+        },
+        {
+          "chapter": 109,
+          "target_questions": 9
+        },
+        {
+          "chapter": 110,
+          "target_questions": 4
+        },
+        {
+          "chapter": 111,
+          "target_questions": 5
+        },
+        {
+          "chapter": 112,
+          "target_questions": 5
+        },
+        {
+          "chapter": 113,
+          "target_questions": 5
+        },
+        {
+          "chapter": 114,
+          "target_questions": 3
+        },
+        {
+          "chapter": 115,
+          "target_questions": 7
+        },
+        {
+          "chapter": 116,
+          "target_questions": 7
+        },
+        {
+          "chapter": 117,
+          "target_questions": 2
+        },
+        {
+          "chapter": 118,
+          "target_questions": 8
+        },
+        {
+          "chapter": 119,
+          "target_questions": 14
+        },
+        {
+          "chapter": 120,
+          "target_questions": 4
+        },
+        {
+          "chapter": 121,
+          "target_questions": 4
+        },
+        {
+          "chapter": 122,
+          "target_questions": 5
+        },
+        {
+          "chapter": 123,
+          "target_questions": 3
+        },
+        {
+          "chapter": 124,
+          "target_questions": 4
+        },
+        {
+          "chapter": 125,
+          "target_questions": 3
+        },
+        {
+          "chapter": 126,
+          "target_questions": 4
+        },
+        {
+          "chapter": 127,
+          "target_questions": 4
+        },
+        {
+          "chapter": 128,
+          "target_questions": 4
+        },
+        {
+          "chapter": 129,
+          "target_questions": 4
+        },
+        {
+          "chapter": 130,
+          "target_questions": 4
+        },
+        {
+          "chapter": 131,
+          "target_questions": 3
+        },
+        {
+          "chapter": 132,
+          "target_questions": 7
+        },
+        {
+          "chapter": 133,
+          "target_questions": 3
+        },
+        {
+          "chapter": 134,
+          "target_questions": 3
+        },
+        {
+          "chapter": 135,
+          "target_questions": 7
+        },
+        {
+          "chapter": 136,
+          "target_questions": 8
+        },
+        {
+          "chapter": 137,
+          "target_questions": 5
+        },
+        {
+          "chapter": 138,
+          "target_questions": 4
+        },
+        {
+          "chapter": 139,
+          "target_questions": 8
+        },
+        {
+          "chapter": 140,
+          "target_questions": 6
+        },
+        {
+          "chapter": 141,
+          "target_questions": 5
+        },
+        {
+          "chapter": 142,
+          "target_questions": 4
+        },
+        {
+          "chapter": 143,
+          "target_questions": 5
+        },
+        {
+          "chapter": 144,
+          "target_questions": 6
+        },
+        {
+          "chapter": 145,
+          "target_questions": 7
+        },
+        {
+          "chapter": 146,
+          "target_questions": 5
+        },
+        {
+          "chapter": 147,
+          "target_questions": 7
+        },
+        {
+          "chapter": 148,
+          "target_questions": 6
+        },
+        {
+          "chapter": 149,
+          "target_questions": 5
+        },
+        {
+          "chapter": 150,
+          "target_questions": 4
+        }
+      ]
+    },
+    {
+      "book_id": "Prov",
+      "short_name": "Proverbes",
+      "testament": "AT",
+      "rank": 20,
+      "chapters": 31,
+      "verses": 915,
+      "target_questions": 259,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 9
+        },
+        {
+          "chapter": 7,
+          "target_questions": 8
+        },
+        {
+          "chapter": 8,
+          "target_questions": 9
+        },
+        {
+          "chapter": 9,
+          "target_questions": 7
+        },
+        {
+          "chapter": 10,
+          "target_questions": 9
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 9
+        },
+        {
+          "chapter": 15,
+          "target_questions": 9
+        },
+        {
+          "chapter": 16,
+          "target_questions": 9
+        },
+        {
+          "chapter": 17,
+          "target_questions": 8
+        },
+        {
+          "chapter": 18,
+          "target_questions": 8
+        },
+        {
+          "chapter": 19,
+          "target_questions": 8
+        },
+        {
+          "chapter": 20,
+          "target_questions": 8
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 8
+        },
+        {
+          "chapter": 23,
+          "target_questions": 9
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        },
+        {
+          "chapter": 25,
+          "target_questions": 8
+        },
+        {
+          "chapter": 26,
+          "target_questions": 8
+        },
+        {
+          "chapter": 27,
+          "target_questions": 8
+        },
+        {
+          "chapter": 28,
+          "target_questions": 8
+        },
+        {
+          "chapter": 29,
+          "target_questions": 8
+        },
+        {
+          "chapter": 30,
+          "target_questions": 9
+        },
+        {
+          "chapter": 31,
+          "target_questions": 9
+        }
+      ]
+    },
+    {
+      "book_id": "Eccl",
+      "short_name": "Ecclésiaste",
+      "testament": "AT",
+      "rank": 21,
+      "chapters": 12,
+      "verses": 222,
+      "target_questions": 86,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        },
+        {
+          "chapter": 6,
+          "target_questions": 6
+        },
+        {
+          "chapter": 7,
+          "target_questions": 8
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 8
+        },
+        {
+          "chapter": 10,
+          "target_questions": 7
+        },
+        {
+          "chapter": 11,
+          "target_questions": 5
+        },
+        {
+          "chapter": 12,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Song",
+      "short_name": "Cantique",
+      "testament": "AT",
+      "rank": 22,
+      "chapters": 8,
+      "verses": 117,
+      "target_questions": 51,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 6
+        },
+        {
+          "chapter": 7,
+          "target_questions": 6
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Isa",
+      "short_name": "Ésaïe",
+      "testament": "AT",
+      "rank": 23,
+      "chapters": 66,
+      "verses": 1291,
+      "target_questions": 503,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 10
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 4
+        },
+        {
+          "chapter": 5,
+          "target_questions": 10
+        },
+        {
+          "chapter": 6,
+          "target_questions": 6
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 8
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        },
+        {
+          "chapter": 11,
+          "target_questions": 7
+        },
+        {
+          "chapter": 12,
+          "target_questions": 4
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 10
+        },
+        {
+          "chapter": 15,
+          "target_questions": 5
+        },
+        {
+          "chapter": 16,
+          "target_questions": 7
+        },
+        {
+          "chapter": 17,
+          "target_questions": 7
+        },
+        {
+          "chapter": 18,
+          "target_questions": 5
+        },
+        {
+          "chapter": 19,
+          "target_questions": 9
+        },
+        {
+          "chapter": 20,
+          "target_questions": 4
+        },
+        {
+          "chapter": 21,
+          "target_questions": 7
+        },
+        {
+          "chapter": 22,
+          "target_questions": 9
+        },
+        {
+          "chapter": 23,
+          "target_questions": 8
+        },
+        {
+          "chapter": 24,
+          "target_questions": 8
+        },
+        {
+          "chapter": 25,
+          "target_questions": 6
+        },
+        {
+          "chapter": 26,
+          "target_questions": 8
+        },
+        {
+          "chapter": 27,
+          "target_questions": 6
+        },
+        {
+          "chapter": 28,
+          "target_questions": 10
+        },
+        {
+          "chapter": 29,
+          "target_questions": 9
+        },
+        {
+          "chapter": 30,
+          "target_questions": 10
+        },
+        {
+          "chapter": 31,
+          "target_questions": 5
+        },
+        {
+          "chapter": 32,
+          "target_questions": 7
+        },
+        {
+          "chapter": 33,
+          "target_questions": 9
+        },
+        {
+          "chapter": 34,
+          "target_questions": 7
+        },
+        {
+          "chapter": 35,
+          "target_questions": 6
+        },
+        {
+          "chapter": 36,
+          "target_questions": 8
+        },
+        {
+          "chapter": 37,
+          "target_questions": 11
+        },
+        {
+          "chapter": 38,
+          "target_questions": 8
+        },
+        {
+          "chapter": 39,
+          "target_questions": 5
+        },
+        {
+          "chapter": 40,
+          "target_questions": 11
+        },
+        {
+          "chapter": 41,
+          "target_questions": 11
+        },
+        {
+          "chapter": 42,
+          "target_questions": 9
+        },
+        {
+          "chapter": 43,
+          "target_questions": 9
+        },
+        {
+          "chapter": 44,
+          "target_questions": 9
+        },
+        {
+          "chapter": 45,
+          "target_questions": 9
+        },
+        {
+          "chapter": 46,
+          "target_questions": 6
+        },
+        {
+          "chapter": 47,
+          "target_questions": 7
+        },
+        {
+          "chapter": 48,
+          "target_questions": 8
+        },
+        {
+          "chapter": 49,
+          "target_questions": 9
+        },
+        {
+          "chapter": 50,
+          "target_questions": 6
+        },
+        {
+          "chapter": 51,
+          "target_questions": 8
+        },
+        {
+          "chapter": 52,
+          "target_questions": 7
+        },
+        {
+          "chapter": 53,
+          "target_questions": 6
+        },
+        {
+          "chapter": 54,
+          "target_questions": 7
+        },
+        {
+          "chapter": 55,
+          "target_questions": 6
+        },
+        {
+          "chapter": 56,
+          "target_questions": 6
+        },
+        {
+          "chapter": 57,
+          "target_questions": 8
+        },
+        {
+          "chapter": 58,
+          "target_questions": 7
+        },
+        {
+          "chapter": 59,
+          "target_questions": 8
+        },
+        {
+          "chapter": 60,
+          "target_questions": 8
+        },
+        {
+          "chapter": 61,
+          "target_questions": 6
+        },
+        {
+          "chapter": 62,
+          "target_questions": 6
+        },
+        {
+          "chapter": 63,
+          "target_questions": 8
+        },
+        {
+          "chapter": 64,
+          "target_questions": 6
+        },
+        {
+          "chapter": 65,
+          "target_questions": 9
+        },
+        {
+          "chapter": 66,
+          "target_questions": 9
+        }
+      ]
+    },
+    {
+      "book_id": "Jer",
+      "short_name": "Jérémie",
+      "testament": "AT",
+      "rank": 24,
+      "chapters": 52,
+      "verses": 1364,
+      "target_questions": 462,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 11
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 10
+        },
+        {
+          "chapter": 5,
+          "target_questions": 10
+        },
+        {
+          "chapter": 6,
+          "target_questions": 10
+        },
+        {
+          "chapter": 7,
+          "target_questions": 10
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 9
+        },
+        {
+          "chapter": 11,
+          "target_questions": 8
+        },
+        {
+          "chapter": 12,
+          "target_questions": 7
+        },
+        {
+          "chapter": 13,
+          "target_questions": 9
+        },
+        {
+          "chapter": 14,
+          "target_questions": 8
+        },
+        {
+          "chapter": 15,
+          "target_questions": 8
+        },
+        {
+          "chapter": 16,
+          "target_questions": 8
+        },
+        {
+          "chapter": 17,
+          "target_questions": 9
+        },
+        {
+          "chapter": 18,
+          "target_questions": 8
+        },
+        {
+          "chapter": 19,
+          "target_questions": 7
+        },
+        {
+          "chapter": 20,
+          "target_questions": 8
+        },
+        {
+          "chapter": 21,
+          "target_questions": 7
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 11
+        },
+        {
+          "chapter": 24,
+          "target_questions": 6
+        },
+        {
+          "chapter": 25,
+          "target_questions": 11
+        },
+        {
+          "chapter": 26,
+          "target_questions": 9
+        },
+        {
+          "chapter": 27,
+          "target_questions": 8
+        },
+        {
+          "chapter": 28,
+          "target_questions": 7
+        },
+        {
+          "chapter": 29,
+          "target_questions": 10
+        },
+        {
+          "chapter": 30,
+          "target_questions": 9
+        },
+        {
+          "chapter": 31,
+          "target_questions": 11
+        },
+        {
+          "chapter": 32,
+          "target_questions": 12
+        },
+        {
+          "chapter": 33,
+          "target_questions": 9
+        },
+        {
+          "chapter": 34,
+          "target_questions": 8
+        },
+        {
+          "chapter": 35,
+          "target_questions": 8
+        },
+        {
+          "chapter": 36,
+          "target_questions": 10
+        },
+        {
+          "chapter": 37,
+          "target_questions": 8
+        },
+        {
+          "chapter": 38,
+          "target_questions": 9
+        },
+        {
+          "chapter": 39,
+          "target_questions": 8
+        },
+        {
+          "chapter": 40,
+          "target_questions": 7
+        },
+        {
+          "chapter": 41,
+          "target_questions": 8
+        },
+        {
+          "chapter": 42,
+          "target_questions": 8
+        },
+        {
+          "chapter": 43,
+          "target_questions": 6
+        },
+        {
+          "chapter": 44,
+          "target_questions": 10
+        },
+        {
+          "chapter": 45,
+          "target_questions": 4
+        },
+        {
+          "chapter": 46,
+          "target_questions": 10
+        },
+        {
+          "chapter": 47,
+          "target_questions": 5
+        },
+        {
+          "chapter": 48,
+          "target_questions": 12
+        },
+        {
+          "chapter": 49,
+          "target_questions": 11
+        },
+        {
+          "chapter": 50,
+          "target_questions": 12
+        },
+        {
+          "chapter": 51,
+          "target_questions": 14
+        },
+        {
+          "chapter": 52,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Lam",
+      "short_name": "Lamentations",
+      "testament": "AT",
+      "rank": 25,
+      "chapters": 5,
+      "verses": 154,
+      "target_questions": 42,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Ezek",
+      "short_name": "Ézékiel",
+      "testament": "AT",
+      "rank": 26,
+      "chapters": 48,
+      "verses": 1273,
+      "target_questions": 430,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 6
+        },
+        {
+          "chapter": 10,
+          "target_questions": 8
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 9
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 8
+        },
+        {
+          "chapter": 15,
+          "target_questions": 5
+        },
+        {
+          "chapter": 16,
+          "target_questions": 14
+        },
+        {
+          "chapter": 17,
+          "target_questions": 9
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 7
+        },
+        {
+          "chapter": 20,
+          "target_questions": 12
+        },
+        {
+          "chapter": 21,
+          "target_questions": 11
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 12
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        },
+        {
+          "chapter": 25,
+          "target_questions": 7
+        },
+        {
+          "chapter": 26,
+          "target_questions": 8
+        },
+        {
+          "chapter": 27,
+          "target_questions": 11
+        },
+        {
+          "chapter": 28,
+          "target_questions": 9
+        },
+        {
+          "chapter": 29,
+          "target_questions": 8
+        },
+        {
+          "chapter": 30,
+          "target_questions": 9
+        },
+        {
+          "chapter": 31,
+          "target_questions": 8
+        },
+        {
+          "chapter": 32,
+          "target_questions": 10
+        },
+        {
+          "chapter": 33,
+          "target_questions": 10
+        },
+        {
+          "chapter": 34,
+          "target_questions": 10
+        },
+        {
+          "chapter": 35,
+          "target_questions": 7
+        },
+        {
+          "chapter": 36,
+          "target_questions": 11
+        },
+        {
+          "chapter": 37,
+          "target_questions": 9
+        },
+        {
+          "chapter": 38,
+          "target_questions": 8
+        },
+        {
+          "chapter": 39,
+          "target_questions": 10
+        },
+        {
+          "chapter": 40,
+          "target_questions": 12
+        },
+        {
+          "chapter": 41,
+          "target_questions": 9
+        },
+        {
+          "chapter": 42,
+          "target_questions": 8
+        },
+        {
+          "chapter": 43,
+          "target_questions": 9
+        },
+        {
+          "chapter": 44,
+          "target_questions": 10
+        },
+        {
+          "chapter": 45,
+          "target_questions": 10
+        },
+        {
+          "chapter": 46,
+          "target_questions": 10
+        },
+        {
+          "chapter": 47,
+          "target_questions": 8
+        },
+        {
+          "chapter": 48,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Dan",
+      "short_name": "Daniel",
+      "testament": "AT",
+      "rank": 27,
+      "chapters": 12,
+      "verses": 357,
+      "target_questions": 114,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 12
+        },
+        {
+          "chapter": 3,
+          "target_questions": 10
+        },
+        {
+          "chapter": 4,
+          "target_questions": 11
+        },
+        {
+          "chapter": 5,
+          "target_questions": 10
+        },
+        {
+          "chapter": 6,
+          "target_questions": 10
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 9
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 8
+        },
+        {
+          "chapter": 11,
+          "target_questions": 12
+        },
+        {
+          "chapter": 12,
+          "target_questions": 6
+        }
+      ]
+    },
+    {
+      "book_id": "Hos",
+      "short_name": "Osée",
+      "testament": "AT",
+      "rank": 28,
+      "chapters": 14,
+      "verses": 197,
+      "target_questions": 91,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 5
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 4
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 5
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 7
+        },
+        {
+          "chapter": 10,
+          "target_questions": 7
+        },
+        {
+          "chapter": 11,
+          "target_questions": 6
+        },
+        {
+          "chapter": 12,
+          "target_questions": 7
+        },
+        {
+          "chapter": 13,
+          "target_questions": 7
+        },
+        {
+          "chapter": 14,
+          "target_questions": 5
+        }
+      ]
+    },
+    {
+      "book_id": "Joel",
+      "short_name": "Joël",
+      "testament": "AT",
+      "rank": 29,
+      "chapters": 3,
+      "verses": 73,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        }
+      ]
+    },
+    {
+      "book_id": "Amos",
+      "short_name": "Amos",
+      "testament": "AT",
+      "rank": 30,
+      "chapters": 9,
+      "verses": 146,
+      "target_questions": 64,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 6
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Obad",
+      "short_name": "Abdias",
+      "testament": "AT",
+      "rank": 31,
+      "chapters": 1,
+      "verses": 21,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 20
+        }
+      ]
+    },
+    {
+      "book_id": "Jonah",
+      "short_name": "Jonas",
+      "testament": "AT",
+      "rank": 32,
+      "chapters": 4,
+      "verses": 48,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 4
+        },
+        {
+          "chapter": 3,
+          "target_questions": 5
+        },
+        {
+          "chapter": 4,
+          "target_questions": 5
+        }
+      ]
+    },
+    {
+      "book_id": "Mic",
+      "short_name": "Michée",
+      "testament": "AT",
+      "rank": 33,
+      "chapters": 7,
+      "verses": 105,
+      "target_questions": 48,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "Nah",
+      "short_name": "Nahum",
+      "testament": "AT",
+      "rank": 34,
+      "chapters": 3,
+      "verses": 47,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Hab",
+      "short_name": "Habacuc",
+      "testament": "AT",
+      "rank": 35,
+      "chapters": 3,
+      "verses": 56,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Zeph",
+      "short_name": "Sophonie",
+      "testament": "AT",
+      "rank": 36,
+      "chapters": 3,
+      "verses": 53,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Hag",
+      "short_name": "Aggée",
+      "testament": "AT",
+      "rank": 37,
+      "chapters": 2,
+      "verses": 38,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 11
+        }
+      ]
+    },
+    {
+      "book_id": "Zech",
+      "short_name": "Zacharie",
+      "testament": "AT",
+      "rank": 38,
+      "chapters": 14,
+      "verses": 211,
+      "target_questions": 95,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 6
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 8
+        },
+        {
+          "chapter": 9,
+          "target_questions": 7
+        },
+        {
+          "chapter": 10,
+          "target_questions": 6
+        },
+        {
+          "chapter": 11,
+          "target_questions": 7
+        },
+        {
+          "chapter": 12,
+          "target_questions": 7
+        },
+        {
+          "chapter": 13,
+          "target_questions": 5
+        },
+        {
+          "chapter": 14,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "Mal",
+      "short_name": "Malachie",
+      "testament": "AT",
+      "rank": 39,
+      "chapters": 4,
+      "verses": 55,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 5
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 3
+        }
+      ]
+    },
+    {
+      "book_id": "Matt",
+      "short_name": "Matthieu",
+      "testament": "NT",
+      "rank": 40,
+      "chapters": 28,
+      "verses": 1071,
+      "target_questions": 279,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 11
+        },
+        {
+          "chapter": 6,
+          "target_questions": 10
+        },
+        {
+          "chapter": 7,
+          "target_questions": 8
+        },
+        {
+          "chapter": 8,
+          "target_questions": 9
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        },
+        {
+          "chapter": 11,
+          "target_questions": 10
+        },
+        {
+          "chapter": 12,
+          "target_questions": 13
+        },
+        {
+          "chapter": 13,
+          "target_questions": 13
+        },
+        {
+          "chapter": 14,
+          "target_questions": 9
+        },
+        {
+          "chapter": 15,
+          "target_questions": 10
+        },
+        {
+          "chapter": 16,
+          "target_questions": 9
+        },
+        {
+          "chapter": 17,
+          "target_questions": 9
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 10
+        },
+        {
+          "chapter": 20,
+          "target_questions": 9
+        },
+        {
+          "chapter": 21,
+          "target_questions": 12
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 11
+        },
+        {
+          "chapter": 24,
+          "target_questions": 11
+        },
+        {
+          "chapter": 25,
+          "target_questions": 10
+        },
+        {
+          "chapter": 26,
+          "target_questions": 14
+        },
+        {
+          "chapter": 27,
+          "target_questions": 14
+        },
+        {
+          "chapter": 28,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Mark",
+      "short_name": "Marc",
+      "testament": "NT",
+      "rank": 41,
+      "chapters": 16,
+      "verses": 680,
+      "target_questions": 165,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 10
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 11
+        },
+        {
+          "chapter": 5,
+          "target_questions": 11
+        },
+        {
+          "chapter": 6,
+          "target_questions": 13
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 9
+        },
+        {
+          "chapter": 9,
+          "target_questions": 11
+        },
+        {
+          "chapter": 10,
+          "target_questions": 11
+        },
+        {
+          "chapter": 11,
+          "target_questions": 10
+        },
+        {
+          "chapter": 12,
+          "target_questions": 12
+        },
+        {
+          "chapter": 13,
+          "target_questions": 9
+        },
+        {
+          "chapter": 14,
+          "target_questions": 13
+        },
+        {
+          "chapter": 15,
+          "target_questions": 11
+        },
+        {
+          "chapter": 16,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Luke",
+      "short_name": "Luc",
+      "testament": "NT",
+      "rank": 42,
+      "chapters": 24,
+      "verses": 1151,
+      "target_questions": 271,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 14
+        },
+        {
+          "chapter": 2,
+          "target_questions": 11
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 10
+        },
+        {
+          "chapter": 5,
+          "target_questions": 11
+        },
+        {
+          "chapter": 6,
+          "target_questions": 12
+        },
+        {
+          "chapter": 7,
+          "target_questions": 14
+        },
+        {
+          "chapter": 8,
+          "target_questions": 13
+        },
+        {
+          "chapter": 9,
+          "target_questions": 14
+        },
+        {
+          "chapter": 10,
+          "target_questions": 11
+        },
+        {
+          "chapter": 11,
+          "target_questions": 13
+        },
+        {
+          "chapter": 12,
+          "target_questions": 14
+        },
+        {
+          "chapter": 13,
+          "target_questions": 10
+        },
+        {
+          "chapter": 14,
+          "target_questions": 10
+        },
+        {
+          "chapter": 15,
+          "target_questions": 9
+        },
+        {
+          "chapter": 16,
+          "target_questions": 10
+        },
+        {
+          "chapter": 17,
+          "target_questions": 9
+        },
+        {
+          "chapter": 18,
+          "target_questions": 10
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 11
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 13
+        },
+        {
+          "chapter": 23,
+          "target_questions": 12
+        },
+        {
+          "chapter": 24,
+          "target_questions": 11
+        }
+      ]
+    },
+    {
+      "book_id": "John",
+      "short_name": "Jean",
+      "testament": "NT",
+      "rank": 43,
+      "chapters": 21,
+      "verses": 879,
+      "target_questions": 215,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 11
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 11
+        },
+        {
+          "chapter": 5,
+          "target_questions": 11
+        },
+        {
+          "chapter": 6,
+          "target_questions": 13
+        },
+        {
+          "chapter": 7,
+          "target_questions": 11
+        },
+        {
+          "chapter": 8,
+          "target_questions": 12
+        },
+        {
+          "chapter": 9,
+          "target_questions": 10
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        },
+        {
+          "chapter": 11,
+          "target_questions": 12
+        },
+        {
+          "chapter": 12,
+          "target_questions": 11
+        },
+        {
+          "chapter": 13,
+          "target_questions": 9
+        },
+        {
+          "chapter": 14,
+          "target_questions": 9
+        },
+        {
+          "chapter": 15,
+          "target_questions": 9
+        },
+        {
+          "chapter": 16,
+          "target_questions": 10
+        },
+        {
+          "chapter": 17,
+          "target_questions": 8
+        },
+        {
+          "chapter": 18,
+          "target_questions": 11
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 10
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        }
+      ]
+    },
+    {
+      "book_id": "Acts",
+      "short_name": "Actes",
+      "testament": "NT",
+      "rank": 44,
+      "chapters": 28,
+      "verses": 1006,
+      "target_questions": 292,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 12
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 11
+        },
+        {
+          "chapter": 5,
+          "target_questions": 11
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 14
+        },
+        {
+          "chapter": 8,
+          "target_questions": 11
+        },
+        {
+          "chapter": 9,
+          "target_questions": 12
+        },
+        {
+          "chapter": 10,
+          "target_questions": 11
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 10
+        },
+        {
+          "chapter": 13,
+          "target_questions": 13
+        },
+        {
+          "chapter": 14,
+          "target_questions": 9
+        },
+        {
+          "chapter": 15,
+          "target_questions": 11
+        },
+        {
+          "chapter": 16,
+          "target_questions": 11
+        },
+        {
+          "chapter": 17,
+          "target_questions": 10
+        },
+        {
+          "chapter": 18,
+          "target_questions": 9
+        },
+        {
+          "chapter": 19,
+          "target_questions": 11
+        },
+        {
+          "chapter": 20,
+          "target_questions": 11
+        },
+        {
+          "chapter": 21,
+          "target_questions": 11
+        },
+        {
+          "chapter": 22,
+          "target_questions": 10
+        },
+        {
+          "chapter": 23,
+          "target_questions": 10
+        },
+        {
+          "chapter": 24,
+          "target_questions": 9
+        },
+        {
+          "chapter": 25,
+          "target_questions": 9
+        },
+        {
+          "chapter": 26,
+          "target_questions": 10
+        },
+        {
+          "chapter": 27,
+          "target_questions": 12
+        },
+        {
+          "chapter": 28,
+          "target_questions": 10
+        }
+      ]
+    },
+    {
+      "book_id": "Rom",
+      "short_name": "Romains",
+      "testament": "NT",
+      "rank": 45,
+      "chapters": 16,
+      "verses": 433,
+      "target_questions": 139,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 10
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 11
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 7
+        },
+        {
+          "chapter": 11,
+          "target_questions": 11
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 7
+        },
+        {
+          "chapter": 14,
+          "target_questions": 8
+        },
+        {
+          "chapter": 15,
+          "target_questions": 10
+        },
+        {
+          "chapter": 16,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "1Cor",
+      "short_name": "1 Corinthiens",
+      "testament": "NT",
+      "rank": 46,
+      "chapters": 16,
+      "verses": 437,
+      "target_questions": 136,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 6
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 11
+        },
+        {
+          "chapter": 8,
+          "target_questions": 7
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 9
+        },
+        {
+          "chapter": 11,
+          "target_questions": 9
+        },
+        {
+          "chapter": 12,
+          "target_questions": 9
+        },
+        {
+          "chapter": 13,
+          "target_questions": 6
+        },
+        {
+          "chapter": 14,
+          "target_questions": 11
+        },
+        {
+          "chapter": 15,
+          "target_questions": 12
+        },
+        {
+          "chapter": 16,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "2Cor",
+      "short_name": "2 Corinthiens",
+      "testament": "NT",
+      "rank": 47,
+      "chapters": 13,
+      "verses": 256,
+      "target_questions": 101,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 9
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 9
+        },
+        {
+          "chapter": 9,
+          "target_questions": 8
+        },
+        {
+          "chapter": 10,
+          "target_questions": 8
+        },
+        {
+          "chapter": 11,
+          "target_questions": 10
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 6
+        }
+      ]
+    },
+    {
+      "book_id": "Gal",
+      "short_name": "Galates",
+      "testament": "NT",
+      "rank": 48,
+      "chapters": 6,
+      "verses": 149,
+      "target_questions": 48,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 9
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Eph",
+      "short_name": "Éphésiens",
+      "testament": "NT",
+      "rank": 49,
+      "chapters": 6,
+      "verses": 155,
+      "target_questions": 48,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 9
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "Phil",
+      "short_name": "Philippiens",
+      "testament": "NT",
+      "rank": 50,
+      "chapters": 4,
+      "verses": 104,
+      "target_questions": 27,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Col",
+      "short_name": "Colossiens",
+      "testament": "NT",
+      "rank": 51,
+      "chapters": 4,
+      "verses": 95,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 5
+        },
+        {
+          "chapter": 2,
+          "target_questions": 5
+        },
+        {
+          "chapter": 3,
+          "target_questions": 5
+        },
+        {
+          "chapter": 4,
+          "target_questions": 5
+        }
+      ]
+    },
+    {
+      "book_id": "1Thess",
+      "short_name": "1 Thessaloniciens",
+      "testament": "NT",
+      "rank": 52,
+      "chapters": 5,
+      "verses": 89,
+      "target_questions": 36,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "2Thess",
+      "short_name": "2 Thessaloniciens",
+      "testament": "NT",
+      "rank": 53,
+      "chapters": 3,
+      "verses": 47,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "1Tim",
+      "short_name": "1 Timothée",
+      "testament": "NT",
+      "rank": 54,
+      "chapters": 6,
+      "verses": 113,
+      "target_questions": 43,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        },
+        {
+          "chapter": 4,
+          "target_questions": 6
+        },
+        {
+          "chapter": 5,
+          "target_questions": 9
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "2Tim",
+      "short_name": "2 Timothée",
+      "testament": "NT",
+      "rank": 55,
+      "chapters": 4,
+      "verses": 83,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 5
+        },
+        {
+          "chapter": 2,
+          "target_questions": 5
+        },
+        {
+          "chapter": 3,
+          "target_questions": 4
+        },
+        {
+          "chapter": 4,
+          "target_questions": 6
+        }
+      ]
+    },
+    {
+      "book_id": "Titus",
+      "short_name": "Tite",
+      "testament": "NT",
+      "rank": 56,
+      "chapters": 3,
+      "verses": 46,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 6
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "Phlm",
+      "short_name": "Philémon",
+      "testament": "NT",
+      "rank": 57,
+      "chapters": 1,
+      "verses": 25,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 20
+        }
+      ]
+    },
+    {
+      "book_id": "Heb",
+      "short_name": "Hébreux",
+      "testament": "NT",
+      "rank": 58,
+      "chapters": 13,
+      "verses": 303,
+      "target_questions": 106,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 7
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 8
+        },
+        {
+          "chapter": 7,
+          "target_questions": 9
+        },
+        {
+          "chapter": 8,
+          "target_questions": 6
+        },
+        {
+          "chapter": 9,
+          "target_questions": 9
+        },
+        {
+          "chapter": 10,
+          "target_questions": 10
+        },
+        {
+          "chapter": 11,
+          "target_questions": 10
+        },
+        {
+          "chapter": 12,
+          "target_questions": 10
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "Jas",
+      "short_name": "Jacques",
+      "testament": "NT",
+      "rank": 59,
+      "chapters": 5,
+      "verses": 108,
+      "target_questions": 39,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 8
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 7
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "1Pet",
+      "short_name": "1 Pierre",
+      "testament": "NT",
+      "rank": 60,
+      "chapters": 5,
+      "verses": 105,
+      "target_questions": 40,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        }
+      ]
+    },
+    {
+      "book_id": "2Pet",
+      "short_name": "2 Pierre",
+      "testament": "NT",
+      "rank": 61,
+      "chapters": 3,
+      "verses": 61,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 7
+        },
+        {
+          "chapter": 2,
+          "target_questions": 7
+        },
+        {
+          "chapter": 3,
+          "target_questions": 6
+        }
+      ]
+    },
+    {
+      "book_id": "1John",
+      "short_name": "1 Jean",
+      "testament": "NT",
+      "rank": 62,
+      "chapters": 5,
+      "verses": 105,
+      "target_questions": 40,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 6
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 9
+        },
+        {
+          "chapter": 4,
+          "target_questions": 8
+        },
+        {
+          "chapter": 5,
+          "target_questions": 8
+        }
+      ]
+    },
+    {
+      "book_id": "2John",
+      "short_name": "2 Jean",
+      "testament": "NT",
+      "rank": 63,
+      "chapters": 1,
+      "verses": 13,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 20
+        }
+      ]
+    },
+    {
+      "book_id": "3John",
+      "short_name": "3 Jean",
+      "testament": "NT",
+      "rank": 64,
+      "chapters": 1,
+      "verses": 15,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 20
+        }
+      ]
+    },
+    {
+      "book_id": "Jude",
+      "short_name": "Jude",
+      "testament": "NT",
+      "rank": 65,
+      "chapters": 1,
+      "verses": 25,
+      "target_questions": 20,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 20
+        }
+      ]
+    },
+    {
+      "book_id": "Rev",
+      "short_name": "Apocalypse",
+      "testament": "NT",
+      "rank": 66,
+      "chapters": 22,
+      "verses": 405,
+      "target_questions": 166,
+      "chapters_plan": [
+        {
+          "chapter": 1,
+          "target_questions": 8
+        },
+        {
+          "chapter": 2,
+          "target_questions": 9
+        },
+        {
+          "chapter": 3,
+          "target_questions": 8
+        },
+        {
+          "chapter": 4,
+          "target_questions": 6
+        },
+        {
+          "chapter": 5,
+          "target_questions": 7
+        },
+        {
+          "chapter": 6,
+          "target_questions": 7
+        },
+        {
+          "chapter": 7,
+          "target_questions": 7
+        },
+        {
+          "chapter": 8,
+          "target_questions": 6
+        },
+        {
+          "chapter": 9,
+          "target_questions": 8
+        },
+        {
+          "chapter": 10,
+          "target_questions": 6
+        },
+        {
+          "chapter": 11,
+          "target_questions": 8
+        },
+        {
+          "chapter": 12,
+          "target_questions": 8
+        },
+        {
+          "chapter": 13,
+          "target_questions": 8
+        },
+        {
+          "chapter": 14,
+          "target_questions": 8
+        },
+        {
+          "chapter": 15,
+          "target_questions": 5
+        },
+        {
+          "chapter": 16,
+          "target_questions": 8
+        },
+        {
+          "chapter": 17,
+          "target_questions": 8
+        },
+        {
+          "chapter": 18,
+          "target_questions": 9
+        },
+        {
+          "chapter": 19,
+          "target_questions": 8
+        },
+        {
+          "chapter": 20,
+          "target_questions": 7
+        },
+        {
+          "chapter": 21,
+          "target_questions": 9
+        },
+        {
+          "chapter": 22,
+          "target_questions": 8
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "AT": 7629,
+    "NT": 2371,
+    "books": 66,
+    "chapters": 1189
+  }
+}

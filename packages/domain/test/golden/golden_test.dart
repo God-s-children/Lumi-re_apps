@@ -67,7 +67,7 @@ void main() {
     ];
   });
 
-  for (final pattern in PatternId.values) {
+  for (final pattern in PatternId.values.where((p) => !p.isPreparedBank)) {
     test(
       '${pattern.name} : $generatorGoldenCount questions déterministes',
       () async {

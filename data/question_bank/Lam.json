@@ -1,0 +1,1088 @@
+{
+  "book_id": "Lam",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Lam-01-001",
+      "prompt": "Au début du livre, à quelle figure féminine la ville de Jérusalem est-elle comparée ?",
+      "reference": "Lamentations 1.1",
+      "verse_start": 1,
+      "choices": [
+        "Une veuve",
+        "Une reine captive",
+        "Une prophétesse",
+        "Une servante fugitive"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Jérusalem est assise solitaire, semblable à une veuve (Lamentations 1.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Jérusalem",
+        "comparaison"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Lam-01-002",
+      "prompt": "Qui, selon le verset 2, ne console plus la ville qui pleure durant la nuit ?",
+      "reference": "Lamentations 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Ses anciens",
+        "Ceux qui l'aimaient",
+        "Ses prophètes",
+        "Ses gardes"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Nul de ceux qui l'aimaient ne la console (Lamentations 1.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "consolation",
+        "deuil"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Lam-01-003",
+      "prompt": "Où Juda habite-t-il selon le verset 3, sans y trouver de repos ?",
+      "reference": "Lamentations 1.3",
+      "verse_start": 3,
+      "choices": [
+        "Dans le désert",
+        "Au milieu des nations",
+        "Sur les montagnes de Basan",
+        "Dans le pays d'Édom"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Juda habite au milieu des nations sans trouver de repos (Lamentations 1.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "exil",
+        "Juda"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Lam-01-004",
+      "prompt": "Pourquoi les chemins de Sion sont-ils en deuil selon le verset 4 ?",
+      "reference": "Lamentations 1.4",
+      "verse_start": 4,
+      "choices": [
+        "Parce qu'on ne va plus aux fêtes",
+        "Parce qu'une peste sévit",
+        "Parce que les récoltes ont échoué",
+        "Parce que la route est coupée par l'ennemi"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Les chemins de Sion sont dans le deuil car on ne va plus aux fêtes (Lamentations 1.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Sion",
+        "fêtes"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Lam-01-005",
+      "prompt": "Vrai ou faux : selon le verset 5, l'Éternel a humilié Jérusalem à cause de la multitude de ses péchés.",
+      "reference": "Lamentations 1.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "L'Éternel l'a humiliée à cause de la multitude de ses péchés (Lamentations 1.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "péché",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 6,
+      "answer": false,
+      "id": "Lam-01-006",
+      "prompt": "Vrai ou faux : au verset 6, les chefs de Sion sont comparés à des lions rugissant de force.",
+      "reference": "Lamentations 1.6",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "Les chefs sont comparés à des cerfs sans force qui ne trouvent pas de pâture (Lamentations 1.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Sion",
+        "image"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-01-007",
+      "pairs": [
+        {
+          "left": "Jérusalem",
+          "right": "Se souvient de ses biens passés"
+        },
+        {
+          "left": "Ses ennemis",
+          "right": "Rient de sa chute"
+        },
+        {
+          "left": "Son peuple",
+          "right": "Tombé sans secours"
+        }
+      ],
+      "prompt": "Associe chaque élément de la ville ou de son peuple à sa situation au verset 7 ou 8.",
+      "reference": "Lamentations 1.7",
+      "verse_start": 7,
+      "type": "match_pairs",
+      "book_id": "Lam",
+      "explanation": "Jérusalem se souvient de ses biens, ses ennemis rient de sa chute et son peuple tombe sans secours (Lamentations 1.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jérusalem",
+        "ennemis"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Lam-01-008",
+      "items": [
+        "Le peuple cherche du pain",
+        "Il donne ses choses précieuses pour de la nourriture",
+        "La ville s'adresse aux passants",
+        "Elle demande que l'on voie sa douleur"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites dans les versets 11 et 12 de la détresse de la ville.",
+      "reference": "Lamentations 1.11-12",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Lam",
+      "explanation": "Le peuple cherche du pain, donne ses biens, puis la ville appelle les passants à voir sa douleur (Lamentations 1.11-12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "détresse",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "Lam-01-009",
+      "prompt": "Le Seigneur a foulé au pressoir la vierge, fille de ____.",
+      "reference": "Lamentations 1.15",
+      "verse_start": 15,
+      "choices": [
+        "Juda",
+        "Benjamin",
+        "Lévi",
+        "Éphraïm"
+      ],
+      "type": "fill_fact",
+      "book_id": "Lam",
+      "explanation": "La vierge foulée au pressoir est la fille de Juda (Lamentations 1.15).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Juda",
+        "pressoir"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-02-001",
+      "pairs": [
+        {
+          "left": "la fille de Sion",
+          "right": "la communauté de Jérusalem"
+        },
+        {
+          "left": "la magnificence d'Israël",
+          "right": "la gloire du peuple"
+        },
+        {
+          "left": "son marchepied",
+          "right": "le temple, lieu de la présence divine"
+        }
+      ],
+      "prompt": "Associez chaque image ou expression de Lamentations 2.1 à ce qu'elle désigne dans le verset.",
+      "reference": "Lamentations 2.1",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Lam",
+      "explanation": "Le verset décrit la colère divine qui fait tomber la gloire de Jérusalem (Lamentations 2.1).",
+      "difficulty": 2,
+      "passage_hint": "Lamentations 2.1",
+      "tags": [
+        "Lamentations",
+        "image",
+        "colère"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Lam-02-002",
+      "prompt": "Dans Lamentations 2.2, qui a détruit sans pitié les demeures de Jacob ?",
+      "reference": "Lamentations 2.2",
+      "verse_start": 2,
+      "choices": [
+        "Les Babyloniens",
+        "Le Seigneur",
+        "Les rois de Juda",
+        "Les prophètes"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le texte affirme explicitement que c'est le Seigneur qui a détruit sans pitié les demeures de Jacob (Lamentations 2.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "Dieu",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Lam-02-003",
+      "prompt": "Selon Lamentations 2.3-4, quelle image illustre la colère ardente de Dieu contre Jacob ?",
+      "reference": "Lamentations 2.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Des flammes de feu qui dévorent de tous côtés",
+        "Une pluie abondante qui inonde la vallée",
+        "Un vent d'est qui dessèche les récoltes",
+        "Une source qui jaillit dans le désert"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le Seigneur allume dans Jacob des flammes de feu qui dévorent tout alentour (Lamentations 2.3).",
+      "difficulty": 2,
+      "passage_hint": "Lamentations 2.3",
+      "tags": [
+        "Lamentations",
+        "feu",
+        "colère"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-02-004",
+      "items": [
+        "Les enfants demandent du blé et du vin à leurs mères",
+        "Les enfants tombent comme des blessés dans les rues",
+        "Ils rendent l'âme sur le sein de leurs mères"
+      ],
+      "prompt": "Mettez dans l'ordre les étapes décrites dans Lamentations 2.11-12, de la plus ancienne à la plus récente.",
+      "reference": "Lamentations 2.11-12",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Lam",
+      "explanation": "Le récit suit la faim qui pousse les enfants à réclamer du pain, puis à défaillir dans les rues et enfin à mourir (Lamentations 2.12).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "famine",
+        "enfants"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 14,
+      "answer": false,
+      "id": "Lam-02-005",
+      "prompt": "Vrai ou faux : selon Lamentations 2.14, les prophètes de Jérusalem ont dévoilé l'iniquité du peuple afin de détourner la captivité.",
+      "reference": "Lamentations 2.14",
+      "verse_start": 14,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "Le verset dit qu'ils n'ont pas mis à nu l'iniquité et ont donné des oracles mensongers (Lamentations 2.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "prophètes",
+        "faux prophètes"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 20,
+      "answer": 0,
+      "id": "Lam-02-006",
+      "prompt": "Lamentations 2.20 : des sacrificateurs et des prophètes ont été massacrés dans le ____ du Seigneur.",
+      "reference": "Lamentations 2.20",
+      "verse_start": 20,
+      "choices": [
+        "sanctuaire",
+        "jardin",
+        "marché",
+        "désert"
+      ],
+      "type": "fill_fact",
+      "book_id": "Lam",
+      "explanation": "Le verset mentionne le massacre des sacrificateurs et des prophètes dans le sanctuaire du Seigneur (Lamentations 2.20).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "sanctuaire",
+        "massacre"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "Lam-02-007",
+      "prompt": "Dans Lamentations 2.6-7, quel objet du culte le Seigneur a-t-il dédaigné et repoussé ?",
+      "reference": "Lamentations 2.6-7",
+      "verse_start": 6,
+      "choices": [
+        "L'autel et le sanctuaire",
+        "La table des pains de proposition",
+        "Le chandelier d'or",
+        "L'arche de l'alliance"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le Seigneur a dédaigné son autel et repoussé son sanctuaire (Lamentations 2.7).",
+      "difficulty": 2,
+      "passage_hint": "Lamentations 2.7",
+      "tags": [
+        "Lamentations",
+        "culte",
+        "sanctuaire"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-02-008",
+      "pairs": [
+        {
+          "left": "les passants",
+          "right": "le spectacle de la ruine qui les moque"
+        },
+        {
+          "left": "les ennemis ouvrent la bouche",
+          "right": "des paroles de raillerie"
+        },
+        {
+          "left": "ils disent: nous l'avons engloutie",
+          "right": "la joie de l'ennemi devant la chute de la ville"
+        }
+      ],
+      "prompt": "Associez chaque groupe ou geste de Lamentations 2.15-16 à sa signification.",
+      "reference": "Lamentations 2.15-16",
+      "verse_start": 15,
+      "type": "match_pairs",
+      "book_id": "Lam",
+      "explanation": "Les passants et les ennemis se moquent de Jérusalem détruite (Lamentations 2.15-16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "moquerie",
+        "ennemis"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-02-009",
+      "items": [
+        "Tu as appelé de toutes parts l'épouvante comme à un jour de fête",
+        "Les enfants et les vieillards sont couchés par terre dans les rues",
+        "Mon ennemi a consumé ceux que j'avais soignés et élevés"
+      ],
+      "prompt": "Mettez dans l'ordre les événements évoqués dans Lamentations 2.21-22, du plus général au plus personnel.",
+      "reference": "Lamentations 2.21-22",
+      "verse_start": 21,
+      "type": "order_events",
+      "book_id": "Lam",
+      "explanation": "Le texte passe de l'épouvante générale aux morts dans les rues puis à la perte des enfants du poète (Lamentations 2.21-22).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "épouvante",
+        "deuil"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Lam-03-001",
+      "prompt": "Selon Lamentations 3.2, vers quoi le locuteur dit-il avoir été conduit par Dieu ?",
+      "reference": "Lamentations 3.2",
+      "verse_start": 2,
+      "choices": [
+        "Vers les ténèbres et non la lumière",
+        "Vers la mer Rouge",
+        "Vers le désert de Thébaïde",
+        "Vers la montagne de Sion"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le verset évoque une conduite dans les ténèbres plutôt que dans la lumière (Lamentations 3.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "image",
+        "souffrance"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": false,
+      "id": "Lam-03-002",
+      "prompt": "Vrai ou faux : selon Lamentations 3.3, Dieu tourne et retourne sa main contre le locuteur durant la nuit seulement.",
+      "reference": "Lamentations 3.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "Le texte dit « tout le jour », et non la nuit (Lamentations 3.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "detail",
+        "texte"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Lam-03-003",
+      "prompt": "Quelles parties du corps Lamentations 3.4 décrit-il comme affaiblies ou brisées ?",
+      "reference": "Lamentations 3.4",
+      "verse_start": 4,
+      "choices": [
+        "Les yeux et les oreilles",
+        "La chair, la peau et les os",
+        "Les mains et les pieds",
+        "Le cœur et le foie"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le verset mentionne la chair, la peau et les os (Lamentations 3.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "detail",
+        "souffrance"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "Lam-03-004",
+      "prompt": "Avec quoi le locuteur dit-il être environné en Lamentations 3.5 ?",
+      "reference": "Lamentations 3.5",
+      "verse_start": 5,
+      "choices": [
+        "De lumière et de joie",
+        "De poison et de douleur",
+        "De fleurs et de parfums",
+        "De vignes et d'oliviers"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Il dit avoir été environné de poison et de douleur (Lamentations 3.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "image",
+        "detail"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-03-005",
+      "pairs": [
+        {
+          "left": "Un ours en embuscade",
+          "right": "Un danger caché qui guette"
+        },
+        {
+          "left": "Un lion dans un lieu caché",
+          "right": "Une menace prédatrice et silencieuse"
+        },
+        {
+          "left": "Des voies détournées",
+          "right": "Un chemin perverti ou égaré"
+        }
+      ],
+      "prompt": "Associez chaque image à son sens dans Lamentations 3.10-11.",
+      "reference": "Lamentations 3.10-11",
+      "verse_start": 10,
+      "type": "match_pairs",
+      "book_id": "Lam",
+      "explanation": "Ces images décrivent Dieu comme un prédateur guettant, puis un chemin détourné (Lamentations 3.10-11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "image",
+        "texte"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 26,
+      "answer": true,
+      "id": "Lam-03-006",
+      "prompt": "Vrai ou faux : selon Lamentations 3.25-26, il est bon d'attendre en silence le secours de l'Éternel.",
+      "reference": "Lamentations 3.25-26",
+      "verse_start": 25,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "Ce passage affirme qu'il est bon d'attendre en silence le secours de l'Éternel (Lamentations 3.26).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "doctrine",
+        "espérance"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 48,
+      "answer": 0,
+      "id": "Lam-03-007",
+      "prompt": "Le locuteur pleure sur la ruine de la ____ de son peuple.",
+      "reference": "Lamentations 3.48",
+      "verse_start": 48,
+      "choices": [
+        "fille",
+        "maison",
+        "porte",
+        "tour"
+      ],
+      "type": "fill_fact",
+      "book_id": "Lam",
+      "explanation": "Lamentations 3.48 évoque la ruine de la fille de mon peuple, désignant Jérusalem.",
+      "difficulty": 1,
+      "passage_hint": "Cherchez la phrase sur les torrents d'eau qui coulent des yeux.",
+      "tags": [
+        "Lamentations",
+        "chagrin",
+        "Jérusalem"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 57,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Lam-03-008",
+      "items": [
+        "Les eaux inondent sa tête et il pense être perdu",
+        "Il invoque le nom de l'Éternel du fond de la fosse",
+        "Dieu entend sa voix et ne ferme pas l'oreille",
+        "Dieu s'approche au jour de l'appel et dit de ne pas craindre"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de la prière du locuteur au fond de la fosse.",
+      "reference": "Lamentations 3.54-57",
+      "verse_start": 54,
+      "type": "order_events",
+      "book_id": "Lam",
+      "explanation": "Lamentations 3.54-57 suit cet enchaînement : détresse, invocation, écoute divine puis parole de réconfort.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "prière",
+        "délivrance"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 65,
+      "answer": 0,
+      "id": "Lam-03-009",
+      "prompt": "Selon Lamentations 3.64, que fera l'Éternel à ceux qui persécutent le locuteur ?",
+      "reference": "Lamentations 3.64-65",
+      "verse_start": 64,
+      "choices": [
+        "Il leur donnera un salaire selon l'œuvre de leurs mains",
+        "Il leur accordera le pardon sans condition",
+        "Il les protégera de toute épreuve",
+        "Il les mettra à l'écart du temple"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Lamentations 3.64 affirme que l'Éternel donnera un salaire selon l'œuvre de leurs mains.",
+      "difficulty": 2,
+      "passage_hint": "Regardez le verset qui parle d'un salaire donné par l'Éternel.",
+      "tags": [
+        "Lamentations",
+        "jugement",
+        "justice divine"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Lam-04-001",
+      "prompt": "À quoi les nobles fils de Sion sont-ils comparés, avec amertume, dans ce verset ?",
+      "reference": "Lamentations 4.2",
+      "verse_start": 2,
+      "choices": [
+        "À des vases de terre, ouvrage du potier",
+        "À des pierres précieuses taillées",
+        "À des pierres de rivière polies",
+        "À des colonnes de bronze"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Estimés autrefois comme de l'or pur, ils sont désormais regardés comme des vases de terre, ouvrage du potier (Lamentations 4.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "comparaison",
+        "Sion"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Lam-04-002",
+      "prompt": "Selon le verset 3, quel animal sauvage est présenté comme plus tendre que la fille de Jérusalem ?",
+      "reference": "Lamentations 4.3",
+      "verse_start": 3,
+      "choices": [
+        "Le lion du désert",
+        "Le chacal",
+        "Le loup de la steppe",
+        "Le serpent des rochers"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Les chacals présentent la mamelle et allaitent leurs petits, alors que la fille de mon peuple est devenue cruelle comme les autruches (Lamentations 4.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "animaux",
+        "cruauté"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Lam-04-003",
+      "prompt": "Qu'est-ce qui est dit de la langue des nourrissons en période de famine ?",
+      "reference": "Lamentations 4.4",
+      "verse_start": 4,
+      "choices": [
+        "Elle s'attache à leur palais, desséchée par la soif",
+        "Elle devient rapide pour réclamer du lait",
+        "Elle s'enfle au point d'empêcher la parole",
+        "Elle se couvre de plaies et de sang"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "La langue du nourrisson s'attache à son palais, desséchée par la soif, et personne ne donne de pain aux enfants (Lamentations 4.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "famine",
+        "enfants"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-04-004",
+      "pairs": [
+        {
+          "left": "Ceux qui se nourrissaient de mets délicats",
+          "right": "Périssent dans les rues"
+        },
+        {
+          "left": "Ceux élevés dans la pourpre",
+          "right": "Embrassent les fumiers"
+        },
+        {
+          "left": "La fille de mon peuple",
+          "right": "Châtiment plus grand que Sodome"
+        }
+      ],
+      "prompt": "Associe chaque situation à sa description selon les versets 5 et 6.",
+      "reference": "Lamentations 4.5",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Lam",
+      "explanation": "Les anciens riches meurent dans les rues et ceux de la pourpre embrassent les fumiers ; le châtiment dépasse celui de Sodome (Lamentations 4.5-6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "contraste",
+        "Sodome"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "Lam-04-005",
+      "prompt": "Les princes de Sion étaient autrefois plus blancs que la neige et plus vermeils que le ____, mais leur aspect est devenu plus sombre que le noir.",
+      "reference": "Lamentations 4.7-8",
+      "verse_start": 7,
+      "choices": [
+        "corail",
+        "sable",
+        "bronze",
+        "vin"
+      ],
+      "type": "fill_fact",
+      "book_id": "Lam",
+      "explanation": "Leur teint était plus vermeil que le corail (Lamentations 4.7), et ensuite leur aspect devient plus sombre que le noir (Lamentations 4.8).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "couleurs",
+        "princes"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-04-006",
+      "items": [
+        "L'Éternel épuise sa fureur",
+        "L'Éternel répand son ardente colère",
+        "Un feu est allumé dans Sion"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites au verset 11 : la fureur de l'Éternel, puis le feu sur Sion.",
+      "reference": "Lamentations 4.11",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Lam",
+      "explanation": "L'Éternel épuise sa fureur, répand sa colère, puis allume un feu dans Sion qui dévore ses fondements (Lamentations 4.11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "jugement",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 12,
+      "answer": true,
+      "id": "Lam-04-007",
+      "prompt": "Vrai ou faux : selon Lamentations 4.12, les rois de la terre avaient cru que l'ennemi n'entrerait jamais dans les portes de Jérusalem.",
+      "reference": "Lamentations 4.12",
+      "verse_start": 12,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "Le verset affirme que les rois de la terre et les habitants du monde n'auraient jamais cru que l'adversaire entre dans les portes de Jérusalem (Lamentations 4.12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lamentations",
+        "Jérusalem",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 8,
+      "answer": true,
+      "id": "Lam-04-008",
+      "prompt": "Vrai ou faux : selon Lamentations 4.8, les princes de Sion ont la peau collée sur les os, sèche comme du bois.",
+      "reference": "Lamentations 4.8",
+      "verse_start": 8,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "Lamentations 4.8 décrit leur aspect devenu plus sombre que le noir, avec la peau collée sur les os, sèche comme du bois.",
+      "difficulty": 2,
+      "passage_hint": "Regarde comment le verset décrit l'état physique de ceux qui étaient autrefois éclatants.",
+      "tags": [
+        "Lamentations",
+        "chapitre 4",
+        "description",
+        "vrai-faux"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Lam-05-001",
+      "prompt": "Dans la prière du chapitre 5, à qui le poète demande-t-il de se souvenir de ce qui est arrivé à son peuple ?",
+      "reference": "Lamentations 5.1",
+      "verse_start": 1,
+      "choices": [
+        "À Moïse",
+        "À l'Éternel",
+        "Au roi David",
+        "Aux prophètes"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le poète invoque directement l'Éternel : « Souviens-toi, Éternel, de ce qui nous est arrivé » (Lamentations 5.1).",
+      "difficulty": 1,
+      "passage_hint": "Commence par l'invocation du premier verset.",
+      "tags": [
+        "prière",
+        "Éternel",
+        "souvenir"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Lam-05-002",
+      "prompt": "Selon le verset 2, à qui l'héritage du peuple et ses maisons ont-ils été transmis après la catastrophe ?",
+      "reference": "Lamentations 5.2",
+      "verse_start": 2,
+      "choices": [
+        "À des étrangers et des inconnus",
+        "Aux prêtres lévites",
+        "Aux descendants de Caleb",
+        "Aux tribus du nord"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le texte dit : « Notre héritage a passé à des étrangers, nos maisons à des inconnus » (Lamentations 5.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "héritage",
+        "maisons",
+        "perte"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Lam-05-003",
+      "prompt": "Quelle image le poète utilise-t-il pour décrire la condition des familles après la ruine, au verset 3 ?",
+      "reference": "Lamentations 5.3",
+      "verse_start": 3,
+      "choices": [
+        "Des enfants sans père et des mères devenues veuves",
+        "Des soldats enchaînés dans un camp",
+        "Des bergers errant sans troupeau",
+        "Des marchands ruinés au bord du port"
+      ],
+      "type": "mcq",
+      "book_id": "Lam",
+      "explanation": "Le verset 3 dit : « Nous sommes orphelins, sans père ; nos mères sont comme des veuves » (Lamentations 5.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "famille",
+        "orphelins",
+        "veuves"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-05-004",
+      "pairs": [
+        {
+          "left": "Eau",
+          "right": "Il faut la payer à prix d'argent"
+        },
+        {
+          "left": "Bois",
+          "right": "Il faut le payer pour le obtenir"
+        },
+        {
+          "left": "Joug sur le cou",
+          "right": "Poursuite incessante, sans repos"
+        }
+      ],
+      "prompt": "Associe chaque situation à la souffrance décrite dans les versets 4 et 5.",
+      "reference": "Lamentations 5.4-5",
+      "verse_start": 4,
+      "type": "match_pairs",
+      "book_id": "Lam",
+      "explanation": "Les versets 4 et 5 décrivent eau et bois payés, et un joug qui accable sans repos (Lamentations 5.4-5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "privation",
+        "joug",
+        "ressources"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Lam-05-005",
+      "prompt": "Au verset 11, le poète évoque le déshonneur fait aux femmes dans ____, et aux vierges dans les villes de Juda.",
+      "reference": "Lamentations 5.11",
+      "verse_start": 11,
+      "choices": [
+        "Sion",
+        "Babylone",
+        "Jérusalem",
+        "Samarie"
+      ],
+      "type": "fill_fact",
+      "book_id": "Lam",
+      "explanation": "Le verset 11 nomme Sion : « Ils ont déshonoré les femmes dans Sion » (Lamentations 5.11).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Sion",
+        "déshonneur",
+        "Juda"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 19,
+      "answer": true,
+      "id": "Lam-05-006",
+      "prompt": "Vrai ou faux : au verset 19, le poète affirme que le trône de l'Éternel subsiste de génération en génération.",
+      "reference": "Lamentations 5.19",
+      "verse_start": 19,
+      "type": "true_false",
+      "book_id": "Lam",
+      "explanation": "Le verset 19 déclare : « Toi, l'Éternel, tu règnes à jamais ; ton trône subsiste de génération en génération » (Lamentations 5.19).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "trône",
+        "règne",
+        "éternité"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Lam-05-007",
+      "items": [
+        "Les pères ont péché",
+        "Les pères ne sont plus",
+        "La génération présente porte la peine de leurs iniquités"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites au verset 7 : la faute des pères, leur disparition, puis la peine portée par la génération suivante.",
+      "reference": "Lamentations 5.7",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Lam",
+      "explanation": "Le verset 7 présente d'abord la faute des pères, puis leur disparition, et enfin le fardeau qui retombe sur le peuple présent (Lamentations 5.7).",
+      "difficulty": 2,
+      "passage_hint": "Le verset commence par « Nos pères ont péché ».",
+      "tags": [
+        "iniquité",
+        "génération",
+        "ordre des événements"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "book_id": "Zeph",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Zeph-01-001",
+      "prompt": "Sous quel roi de Juda la parole de l'Éternel fut-elle adressée à Sophonie ?",
+      "reference": "Sophonie 1.1",
+      "verse_start": 1,
+      "choices": [
+        "Ézéchias",
+        "Josias",
+        "Amon",
+        "Manassé"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Le verset 1 précise « au temps de Josias, fils d'Amon, roi de Juda ». Sophonie 1.1.",
+      "difficulty": 1,
+      "passage_hint": "Regarde la fin du premier verset.",
+      "tags": [
+        "contexte",
+        "roi"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 3,
+      "answer": true,
+      "id": "Zeph-01-002",
+      "prompt": "Vrai ou faux : Dans ce passage, l'Éternel annonce qu'il détruira aussi les oiseaux du ciel et les poissons de la mer.",
+      "reference": "Sophonie 1.2-3",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Zeph",
+      "explanation": "Au verset 3, l'Éternel dit qu'il détruira « les oiseaux du ciel et les poissons de la mer ». Sophonie 1.3.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jugement",
+        "création"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Zeph-01-003",
+      "prompt": "Quel faux dieu l'Éternel promet-il d'exterminer en Juda et à Jérusalem ?",
+      "reference": "Sophonie 1.4",
+      "verse_start": 4,
+      "choices": [
+        "Moloc",
+        "Baal",
+        "Astarté",
+        "Dagon"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Au verset 4, l'Éternel dit qu'il exterminera « les restes de Baal ». Sophonie 1.4.",
+      "difficulty": 2,
+      "passage_hint": "Le verset parle des restes d'un culte idolâtre.",
+      "tags": [
+        "idolâtrie"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zeph-01-004",
+      "pairs": [
+        {
+          "left": "Ceux qui se prosternent sur les toits",
+          "right": "devant l'armée des cieux"
+        },
+        {
+          "left": "Ceux qui jurent par leur roi",
+          "right": "en plus de l'Éternel"
+        },
+        {
+          "left": "Ceux qui ne le consultent pas",
+          "right": "l'Éternel lui-même"
+        }
+      ],
+      "prompt": "Associe chaque groupe à l'attitude que Sophonie lui reproche.",
+      "reference": "Sophonie 1.5-6",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Zeph",
+      "explanation": "Versets 5-6 : cultes astraux, serments mêlés à l'Éternel et refus de le chercher. Sophonie 1.5-6.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "idolâtrie",
+        "pratiques"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zeph-01-005",
+      "items": [
+        "Silence devant le Seigneur",
+        "Le jour de l'Éternel est proche",
+        "L'Éternel a préparé le sacrifice",
+        "Il a choisi ses conviés"
+      ],
+      "prompt": "Remets dans l'ordre les éléments annoncés au verset 7.",
+      "reference": "Sophonie 1.7",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Zeph",
+      "explanation": "Le verset 7 suit exactement cet enchaînement : silence, proximité du jour, préparation du sacrifice, choix des conviés. Sophonie 1.7.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jour de l'Éternel"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Zeph-01-006",
+      "prompt": "Au jour de l'Éternel, il y aura des cris à la porte des ____.",
+      "reference": "Sophonie 1.10-11",
+      "verse_start": 10,
+      "choices": [
+        "poissons",
+        "brebis",
+        "anges",
+        "ruines"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zeph",
+      "explanation": "Le verset 10 mentionne « la porte des poissons » à Jérusalem. Sophonie 1.10.",
+      "difficulty": 3,
+      "passage_hint": "Pense à une porte précise de la ville.",
+      "tags": [
+        "géographie",
+        "jérusalem"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 12,
+      "answer": 1,
+      "id": "Zeph-01-007",
+      "prompt": "Que disent dans leur cœur les hommes que l'Éternel veut châtier à Jérusalem ?",
+      "reference": "Sophonie 1.12",
+      "verse_start": 12,
+      "choices": [
+        "Le jour du Seigneur est loin",
+        "L'Éternel ne fait ni bien ni mal",
+        "Il n'y a plus de prophètes",
+        "Les richesses nous sauveront"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Au verset 12 : « L'Éternel ne fait ni bien ni mal ». Sophonie 1.12.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "incrédulité"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": true,
+      "id": "Zeph-02-001",
+      "prompt": "Vrai ou faux : Le prophète appelle les humbles du pays à chercher l'Éternel et à rechercher l'humilité.",
+      "reference": "Sophonie 2.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.3 exhorte les humbles du pays à chercher l'Éternel et la justice, avec l'humilité.",
+      "difficulty": 1,
+      "passage_hint": "Regardez le verset où l'appel s'adresse aux humbles du pays.",
+      "tags": [
+        "appel",
+        "humilité"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Zeph-02-002",
+      "prompt": "Quelle ville philistine doit être réduite en désert selon Sophonie 2.4 ?",
+      "reference": "Sophonie 2.4",
+      "verse_start": 4,
+      "choices": [
+        "Askalon",
+        "Tyr",
+        "Sidon",
+        "Jéricho"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.4 annonce qu'Askalon sera réduite en désert, parmi les villes philistines citées.",
+      "difficulty": 2,
+      "passage_hint": "Le verset énumère quatre villes philistines.",
+      "tags": [
+        "philistins",
+        "villes"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 9,
+      "answer": 2,
+      "id": "Zeph-02-003",
+      "prompt": "À quelle ville Moab est-il comparé pour sa ruine en Sophonie 2.9 ?",
+      "reference": "Sophonie 2.9",
+      "verse_start": 9,
+      "choices": [
+        "Ninive",
+        "Babylone",
+        "Sodome",
+        "Tyr"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.9 déclare que Moab sera comme Sodome, et les enfants d'Ammon comme Gomorrhe.",
+      "difficulty": 2,
+      "passage_hint": "Le verset associe Moab et Ammon à deux villes détruites jadis.",
+      "tags": [
+        "jugement",
+        "Moab"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Zeph-02-004",
+      "prompt": "Quelle grande cité du nord Dieu fera-t-il devenir une solitude selon Sophonie 2.13 ?",
+      "reference": "Sophonie 2.13",
+      "verse_start": 13,
+      "choices": [
+        "Ninive",
+        "Ékron",
+        "Askalon",
+        "Gaza"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.13 annonce la destruction de l'Assyrie et fait de Ninive une solitude, une terre aride.",
+      "difficulty": 2,
+      "passage_hint": "Le verset parle de l'Assyrie et de sa capitale.",
+      "tags": [
+        "Assyrie",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "Zeph-02-005",
+      "prompt": "Quelle attitude orgueilleuse la ville joyeuse exprime-t-elle en son cœur selon Sophonie 2.15 ?",
+      "reference": "Sophonie 2.15",
+      "verse_start": 15,
+      "choices": [
+        "Moi, et rien que moi",
+        "Qui est comme Dieu",
+        "Nous sommes libres",
+        "Le Seigneur est avec nous"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.15 cite la ville qui dit en son cœur : Moi, et rien que moi ! avant de tomber en ruines.",
+      "difficulty": 3,
+      "passage_hint": "La ville se croit à l'abri et sûre d'elle-même.",
+      "tags": [
+        "orgueil",
+        "ville"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zeph-02-006",
+      "items": [
+        "Gaza sera délaissée",
+        "Askalon sera réduite en désert",
+        "Les côtes deviendront des pâturages",
+        "Les restes de Juda y paîtront"
+      ],
+      "prompt": "Remets dans l'ordre les annonces de Sophonie 2.4-7.",
+      "reference": "Sophonie 2.4-7",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Zeph",
+      "explanation": "Dans Sophonie 2.4-7, l'annonce suit l'ordre des villes philistines, puis le sort des côtes et des restes de Juda.",
+      "difficulty": 2,
+      "passage_hint": "Suis l'ordre de lecture des versets.",
+      "tags": [
+        "ordre",
+        "philistins"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zeph-03-001",
+      "pairs": [
+        {
+          "left": "Elle n’écoute aucune voix",
+          "right": "refus de la correction"
+        },
+        {
+          "left": "Elle ne se confie pas en l’Éternel",
+          "right": "absence de confiance en Dieu"
+        },
+        {
+          "left": "Elle ne s’approche pas de son Dieu",
+          "right": "éloignement de Dieu"
+        }
+      ],
+      "prompt": "Associe chaque reproche de Sophonie à la ville de Jérusalem.",
+      "reference": "Sophonie 3.1-2",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Zeph",
+      "explanation": "Ces trois accusations décrivent la rébellion de la ville (Sophonie 3.2).",
+      "difficulty": 1,
+      "passage_hint": "Regarde le verset 2 qui énumère les fautes.",
+      "tags": [
+        "jérusalem",
+        "reproches"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Zeph-03-002",
+      "prompt": "Les juges de la ville sont décrits comme des loups du soir qui ne gardent rien pour le ____.",
+      "reference": "Sophonie 3.3",
+      "verse_start": 3,
+      "choices": [
+        "matin",
+        "soir",
+        "midi",
+        "jour"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zeph",
+      "explanation": "Les juges dévorent tout et ne laissent rien jusqu'au lendemain (Sophonie 3.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "juges",
+        "image"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": false,
+      "id": "Zeph-03-003",
+      "prompt": "Vrai ou faux : selon Sophonie 3.4, les prophètes de Jérusalem sont décrits comme fidèles et prudents.",
+      "reference": "Sophonie 3.4",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Zeph",
+      "explanation": "Le texte les qualifie de téméraires et infidèles (Sophonie 3.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prophètes"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Zeph-03-004",
+      "prompt": "Vrai ou faux : selon Sophonie 3.5, l’Éternel est juste au milieu de la ville et ne commet aucune iniquité.",
+      "reference": "Sophonie 3.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Zeph",
+      "explanation": "Dieu reste juste au milieu de son peuple malgré le mal (Sophonie 3.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "justice de dieu"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zeph-03-005",
+      "items": [
+        "Dieu rappelle qu’il a exterminé des nations",
+        "Dieu espérait que Jérusalem le craindrait",
+        "Dieu constate que la ville s’est hâtée de pervertir ses actions",
+        "Dieu annonce le jugement qui vient"
+      ],
+      "prompt": "Remets dans l’ordre les étapes du discours de Dieu selon Sophonie 3.6-7.",
+      "reference": "Sophonie 3.6-7",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Zeph",
+      "explanation": "Le texte expose d’abord les jugements passés, puis l’espoir déçu, la perversion, et enfin la conséquence (Sophonie 3.6-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zeph-03-006",
+      "pairs": [
+        {
+          "left": "des lèvres pures",
+          "right": "un langage purifié"
+        },
+        {
+          "left": "invoquent le nom de l’Éternel",
+          "right": "prière commune à Dieu"
+        },
+        {
+          "left": "servir d’un commun accord",
+          "right": "unité dans le culte"
+        }
+      ],
+      "prompt": "Associe chaque élément de Sophonie 3.9 à son sens.",
+      "reference": "Sophonie 3.9",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Zeph",
+      "explanation": "Dieu promet une purification et une adoration unie des peuples (Sophonie 3.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "promesse",
+        "adoration"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "Zeph-03-007",
+      "prompt": "Selon Sophonie 3.17, comment l’Éternel se présente-t-il au milieu de son peuple ?",
+      "reference": "Sophonie 3.17",
+      "verse_start": 17,
+      "choices": [
+        "Comme un héros qui sauve",
+        "Comme un juge qui se tait",
+        "Comme un roi absent",
+        "Comme un marchand qui compte"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Le verset le compare à un héros qui sauve, au milieu de Jérusalem (Sophonie 3.17).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "dieu",
+        "promesse"
+      ]
+    }
+  ]
+}

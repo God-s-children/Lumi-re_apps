@@ -1,0 +1,1245 @@
+{
+  "book_id": "Gal",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Gal-01-001",
+      "prompt": "Par qui Paul affirme-t-il avoir été envoyé comme apôtre, non par des hommes ?",
+      "reference": "Galates 1.1",
+      "verse_start": 1,
+      "choices": [
+        "Par Jésus-Christ et Dieu le Père",
+        "Par Pierre et Jacques",
+        "Par l'Église de Jérusalem",
+        "Par un ange de Galilée"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul précise que sa mission ne vient ni des hommes ni d'un homme, mais de Jésus-Christ et de Dieu le Père (Galates 1.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "apôtre",
+        "mission"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": true,
+      "id": "Gal-01-002",
+      "prompt": "Vrai ou faux : Paul s'étonne que les Galates se détournent rapidement vers un autre Évangile qui n'en est pas réellement un.",
+      "reference": "Galates 1.6-7",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Paul exprime son étonnement et précise qu'il n'existe pas d'autre Évangile, mais que certains troublent les croyants (Galates 1.6-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "évangile",
+        "avertissement"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Gal-01-003",
+      "prompt": "Quelle sanction Paul prononce-t-il contre quiconque annoncerait un autre Évangile, même un ange du ciel ?",
+      "reference": "Galates 1.8-9",
+      "verse_start": 8,
+      "choices": [
+        "Qu'il soit anathème",
+        "Qu'il soit chassé de la synagogue",
+        "Qu'il jeûne quarante jours",
+        "Qu'il soit lapidé à Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Par deux fois Paul déclare anathème celui qui annoncerait un autre Évangile (Galates 1.8-9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "évangile",
+        "anathème"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "Gal-01-004",
+      "prompt": "Dans quel domaine Paul dit-il avoir autrefois persécuté l'Église de Dieu avec un zèle excessif ?",
+      "reference": "Galates 1.13-14",
+      "verse_start": 13,
+      "choices": [
+        "Dans le judaïsme",
+        "Dans la philosophie grecque",
+        "Dans le culte de Rome",
+        "Dans le commerce de Tarse"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul rappelle sa conduite passée dans le judaïsme, où il persécutait l'Église avec un zèle excessif (Galates 1.13-14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "persécution"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 18,
+      "answer": false,
+      "id": "Gal-01-005",
+      "prompt": "Vrai ou faux : Après sa conversion, Paul monte aussitôt à Jérusalem consulter les apôtres qui l'ont précédé.",
+      "reference": "Galates 1.17-18",
+      "verse_start": 17,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Paul affirme qu'il ne monta pas à Jérusalem vers les apôtres, mais partit pour l'Arabie avant de revenir à Damas (Galates 1.17).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "conversion",
+        "Arabie"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 19,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-01-006",
+      "pairs": [
+        {
+          "left": "Céphas",
+          "right": "visité pendant quinze jours"
+        },
+        {
+          "left": "Jacques",
+          "right": "frère du Seigneur rencontré"
+        },
+        {
+          "left": "Damas",
+          "right": "ville où Paul revient"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou nom à sa mention dans le passage.",
+      "reference": "Galates 1.18-19",
+      "verse_start": 18,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Paul rencontre Céphas à Jérusalem, voit Jacques, frère du Seigneur, et revient à Damas (Galates 1.17-19).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Gal-01-007",
+      "prompt": "Paul affirme que Dieu l'a mis à part dès le sein de sa ____ pour annoncer son Fils aux païens.",
+      "reference": "Galates 1.15-16",
+      "verse_start": 15,
+      "choices": [
+        "mère",
+        "tente",
+        "maison",
+        "ville"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Paul dit que Dieu l'avait mis à part dès le sein de sa mère (Galates 1.15).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vocation",
+        "Paul"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-02-001",
+      "items": [
+        "Paul expose l'Évangile qu'il prêche aux païens",
+        "Paul monte à Jérusalem avec Barnabas et Tite",
+        "Paul monte à Jérusalem suivant une révélation"
+      ],
+      "prompt": "Remets ces étapes du voyage de Paul à Jérusalem dans l'ordre du récit.",
+      "reference": "Galates 2.1-2",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 2.1-2 : Paul raconte d'abord qu'il monte avec Barnabas et Tite, puis que c'est selon une révélation, avant d'exposer son Évangile.",
+      "difficulty": 2,
+      "passage_hint": "Commence par le voyage, puis la raison et enfin l'exposé.",
+      "tags": [
+        "Paul",
+        "Jérusalem",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-02-002",
+      "items": [
+        "Pierre mange avec les païens à Antioche",
+        "Des envoyés de Jacques arrivent à Antioche",
+        "Pierre se retire et se tient à l'écart par crainte"
+      ],
+      "prompt": "Remets ces événements de l'incident d'Antioche dans l'ordre chronologique.",
+      "reference": "Galates 2.11-14",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 2.12 : Pierre mangeait avec les païens, puis, à l'arrivée des envoyés de Jacques, il s'est retiré par crainte des circoncis.",
+      "difficulty": 2,
+      "passage_hint": "Pense à ce que faisait Pierre avant l'arrivée des envoyés.",
+      "tags": [
+        "Pierre",
+        "Antioche",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Gal-02-003",
+      "prompt": "Qui n'a pas été contraint de se faire circoncire lors du concile de Jérusalem ?",
+      "reference": "Galates 2.3",
+      "verse_start": 3,
+      "choices": [
+        "Tite",
+        "Barnabas",
+        "Jean-Marc",
+        "Silas"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 2.3 : Tite, qui était avec Paul et était Grec, ne fut pas même contraint de se faire circoncire.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Tite",
+        "circoncision"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Gal-02-004",
+      "prompt": "Qui sont désignés comme des « colonnes » de l'Église à Jérusalem ?",
+      "reference": "Galates 2.9",
+      "verse_start": 9,
+      "choices": [
+        "Jacques, Céphas et Jean",
+        "Étienne, Philippe et Matthias",
+        "Tite, Silas et Timothée",
+        "Luc, Marc et Barnabas"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 2.9 : Jacques, Céphas et Jean, qui sont regardés comme des colonnes, donnent la main d'association à Paul et Barnabas.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "colonnes",
+        "Jacques",
+        "Pierre",
+        "Jean"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Gal-02-005",
+      "prompt": "Par quoi l'homme est-il justifié selon ce verset ?",
+      "reference": "Galates 2.16",
+      "verse_start": 16,
+      "choices": [
+        "Par la foi en Jésus-Christ",
+        "Par les œuvres de la loi",
+        "Par la circoncision",
+        "Par la fidélité aux traditions"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 2.16 : ce n'est pas par les œuvres de la loi que l'homme est justifié, mais par la foi en Jésus-Christ.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "justification",
+        "foi",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-02-006",
+      "pairs": [
+        {
+          "left": "Pierre",
+          "right": "apôtre des circoncis"
+        },
+        {
+          "left": "Paul",
+          "right": "apôtre des païens"
+        },
+        {
+          "left": "Tite",
+          "right": "incirconcis non contraint"
+        }
+      ],
+      "prompt": "Associe chaque personne à la mission confiée selon le texte.",
+      "reference": "Galates 2.6-8",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Galates 2.7-8 : Pierre est apôtre des circoncis, Paul apôtre des païens ; Tite, grec, ne fut pas contraint à la circoncision (2.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "apôtres",
+        "mission"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 20,
+      "answer": 0,
+      "id": "Gal-02-007",
+      "prompt": "Paul écrit : « J'ai été ____ avec Christ ; et si je vis, ce n'est plus moi qui vis. »",
+      "reference": "Galates 2.20",
+      "verse_start": 20,
+      "choices": [
+        "crucifié",
+        "baptisé",
+        "guéri",
+        "envoyé"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Galates 2.20 : Paul affirme avoir été crucifié avec Christ, et que c'est Christ qui vit en lui.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "crucifixion",
+        "vie en Christ"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 21,
+      "answer": true,
+      "id": "Gal-02-008",
+      "prompt": "Vrai ou faux : selon Galates 2.21, si la justice s'obtient par la loi, Christ est donc mort en vain.",
+      "reference": "Galates 2.21",
+      "verse_start": 21,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 2.21 : Paul écrit que si la justice s'obtient par la loi, Christ est donc mort en vain.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "grâce",
+        "loi",
+        "mort du Christ"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Gal-03-001",
+      "prompt": "Paul reproche aux Galates d'avoir été « fascinés » : aux yeux de qui Jésus-Christ avait-il été présenté comme crucifié ?",
+      "reference": "Galates 3.1",
+      "verse_start": 1,
+      "choices": [
+        "Aux yeux des Galates eux-mêmes",
+        "Aux yeux des apôtres de Jérusalem",
+        "Aux yeux des Romains",
+        "Aux yeux de Moïse"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul rappelle que la croix du Christ avait été clairement exposée aux Galates (Galates 3.1).",
+      "difficulty": 1,
+      "passage_hint": "Verset qui commence par « O Galates, dépourvus de sens ».",
+      "tags": [
+        "Galates",
+        "crucifixion",
+        "reproche"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Gal-03-002",
+      "prompt": "Par quoi les Galates ont-ils reçu l'Esprit, selon la question posée par Paul ?",
+      "reference": "Galates 3.2",
+      "verse_start": 2,
+      "choices": [
+        "Par la prédication de la foi",
+        "Par le sacrifice du temple",
+        "Par l'observation du sabbat",
+        "Par la circoncision seule"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul oppose les œuvres de la loi à la prédication de la foi comme moyen de recevoir l'Esprit (Galates 3.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "foi",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-03-003",
+      "items": [
+        "Ils ont commencé par l'Esprit",
+        "Ils ont été fascinés par un faux enseignement",
+        "Ils veulent finir par la chair",
+        "Ils ont entendu la prédication de la foi"
+      ],
+      "prompt": "Mettez dans l'ordre le parcours spirituel dénoncé par Paul chez les Galates.",
+      "reference": "Galates 3.3",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Selon Galates 3.1-3, ils ont entendu la foi, commencé par l'Esprit, puis risquent de finir par la chair.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "Esprit",
+        "chair"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 6,
+      "answer": 2,
+      "id": "Gal-03-004",
+      "prompt": "Quel patriarche « crut à Dieu, et cela lui fut imputé à justice » ?",
+      "reference": "Galates 3.6",
+      "verse_start": 6,
+      "choices": [
+        "Isaac",
+        "Jacob",
+        "Abraham",
+        "Noé"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul cite Abraham comme modèle de justification par la foi (Galates 3.6).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Abraham",
+        "foi",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "Gal-03-005",
+      "prompt": "Que l'Écriture avait-elle d'avance annoncé à Abraham comme bonne nouvelle ?",
+      "reference": "Galates 3.8",
+      "verse_start": 8,
+      "choices": [
+        "Que Dieu justifierait les païens par la foi",
+        "Que le temple serait détruit",
+        "Que la loi serait donnée sur le Sinaï",
+        "Que sa postérité habiterait en Égypte"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul rapporte que l'Écriture prévoyait la justification des païens par la foi (Galates 3.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "promesse",
+        "nations",
+        "Abraham"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Gal-03-006",
+      "prompt": "Selon Paul, de quoi le Christ nous a-t-il rachetés en devenant malédiction pour nous ?",
+      "reference": "Galates 3.13",
+      "verse_start": 13,
+      "choices": [
+        "De la malédiction de la loi",
+        "De la mort des anciens",
+        "Du péché d'Adam seulement",
+        "De la captivité en Égypte"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Christ nous a rachetés de la malédiction de la loi (Galates 3.13).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "rédemption",
+        "malédiction",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 19,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-03-007",
+      "pairs": [
+        {
+          "left": "La loi",
+          "right": "Donnée à cause des transgressions"
+        },
+        {
+          "left": "Les anges",
+          "right": "Ont promulgué la loi"
+        },
+        {
+          "left": "Le médiateur",
+          "right": "Intermédiaire de la loi"
+        },
+        {
+          "left": "La postérité",
+          "right": "Destinataire de la promesse"
+        }
+      ],
+      "prompt": "Associez chaque élément à son rôle dans la donation de la loi selon Galates 3.19.",
+      "reference": "Galates 3.19",
+      "verse_start": 19,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Galates 3.19 précise ces quatre rôles dans la donation de la loi.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "médiateur",
+        "anges"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 28,
+      "answer": true,
+      "id": "Gal-03-008",
+      "prompt": "Vrai ou faux : selon Galates 3.28, en Jésus-Christ il n'y a plus ni Juif ni Grec, ni esclave ni libre, ni homme ni femme.",
+      "reference": "Galates 3.28",
+      "verse_start": 28,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Paul affirme l'unité en Christ au-delà des distinctions sociales, ethniques et de genre (Galates 3.28).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "unité",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Gal-04-001",
+      "prompt": "Tant que l'héritier est enfant, il est sous des tuteurs et des ____ jusqu'au temps marqué par le père.",
+      "reference": "Galates 4.1-2",
+      "verse_start": 1,
+      "choices": [
+        "administrateurs",
+        "navires",
+        "juges",
+        "bergers"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Paul compare l'héritier mineur à un esclave, placé sous tuteurs et administrateurs (Galates 4.1-2).",
+      "difficulty": 1,
+      "passage_hint": "Regardez la comparaison entre l'enfant héritier et l'esclave.",
+      "tags": [
+        "loi",
+        "héritage"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Gal-04-002",
+      "prompt": "Lorsque les temps ont été accomplis, Dieu a envoyé son Fils, né d'une femme, né sous la ____, afin de racheter ceux qui étaient sous elle.",
+      "reference": "Galates 4.4-5",
+      "verse_start": 4,
+      "choices": [
+        "loi",
+        "couronne",
+        "promesse",
+        "sagesse"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Le Fils est né sous la loi pour racheter ceux qui y étaient soumis (Galates 4.4-5).",
+      "difficulty": 2,
+      "passage_hint": "Pensez au cadre dans lequel le Fils est venu racheter les hommes.",
+      "tags": [
+        "christologie",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-04-003",
+      "pairs": [
+        {
+          "left": "Esprit du Fils",
+          "right": "crie Abba, Père, dans nos cœurs"
+        },
+        {
+          "left": "Dieu",
+          "right": "envoie son Esprit"
+        },
+        {
+          "left": "Croyants",
+          "right": "sont fils et non plus esclaves"
+        }
+      ],
+      "prompt": "Associez chaque élément à sa fonction dans le texte.",
+      "reference": "Galates 4.6",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "L'Esprit de son Fils est envoyé dans nos cœurs et nous fait crier Abba, Père (Galates 4.6-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "adoption"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-04-004",
+      "items": [
+        "Ils ne connaissaient pas Dieu et servaient des dieux qui ne le sont pas",
+        "Ils ont connu Dieu et ont été connus de lui",
+        "Ils veulent retourner aux faibles rudiments",
+        "Ils se remettent à observer jours et mois"
+      ],
+      "prompt": "Mettez ces étapes dans l'ordre chronologique décrit par Paul pour les Galates.",
+      "reference": "Galates 4.8-9",
+      "verse_start": 8,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Paul décrit d'abord le paganisme, puis la connaissance de Dieu, puis le risque de retour aux rudiments (Galates 4.8-10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "histoire",
+        "paganisme"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 14,
+      "answer": false,
+      "id": "Gal-04-005",
+      "prompt": "Vrai ou faux : Paul affirme que les Galates l'ont méprisé à cause de son infirmité de la chair.",
+      "reference": "Galates 4.13-14",
+      "verse_start": 13,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Au contraire, ils n'ont témoigné ni mépris ni dégoût et l'ont reçu comme un ange de Dieu (Galates 4.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "accueil"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 19,
+      "answer": 0,
+      "id": "Gal-04-006",
+      "prompt": "Paul compare sa peine pour les Galates à quelle douleur ?",
+      "reference": "Galates 4.19",
+      "verse_start": 19,
+      "choices": [
+        "Les douleurs de l'enfantement",
+        "La faim dans le désert",
+        "Les coups de fouet",
+        "La fatigue de la moisson"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul dit éprouver de nouveau les douleurs de l'enfantement jusqu'à ce que Christ soit formé en eux (Galates 4.19).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "image"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "Gal-04-007",
+      "prompt": "Abraham eut deux fils : celui de la femme libre naquit en vertu de la ____.",
+      "reference": "Galates 4.22-23",
+      "verse_start": 22,
+      "choices": [
+        "promesse",
+        "guerre",
+        "circoncision",
+        "loi"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Isaac, fils de la femme libre, est né en vertu de la promesse, tandis qu'Ismaël est né selon la chair (Galates 4.23).",
+      "difficulty": 2,
+      "passage_hint": "Comparez les deux fils d'Abraham selon leur origine.",
+      "tags": [
+        "Abraham",
+        "alliance"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 26,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-04-008",
+      "pairs": [
+        {
+          "left": "Agar",
+          "right": "alliance du mont Sinaï pour la servitude"
+        },
+        {
+          "left": "Sara",
+          "right": "Jérusalem d'en haut, libre"
+        },
+        {
+          "left": "Jérusalem actuelle",
+          "right": "dans la servitude avec ses enfants"
+        }
+      ],
+      "prompt": "Associez chaque figure allégorique à sa correspondance.",
+      "reference": "Galates 4.24-26",
+      "verse_start": 24,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Paul applique l'allégorie d'Agar et de Sara aux deux alliances (Galates 4.24-26).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "allégorie",
+        "alliances"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 31,
+      "answer": 0,
+      "id": "Gal-04-009",
+      "prompt": "Selon le verset de l'Écriture cité par Paul, qui n'héritera pas avec le fils de la femme libre ?",
+      "reference": "Galates 4.30-31",
+      "verse_start": 30,
+      "choices": [
+        "Le fils de l'esclave",
+        "Le serviteur de Dieu",
+        "Le fils cadet",
+        "L'étranger de passage"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul cite : chasse l'esclave et son fils, car le fils de l'esclave n'héritera pas (Galates 4.30).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Écriture",
+        "héritage"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Gal-05-001",
+      "prompt": "Vrai ou faux : Paul affirme que c'est pour la liberté que Christ nous a affranchis.",
+      "reference": "Galates 5.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 5.1 : « C'est pour la liberté que Christ nous a affranchis. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "liberté",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Gal-05-002",
+      "prompt": "Vrai ou faux : Selon Paul, se faire circoncire ne change rien pour la relation avec Christ.",
+      "reference": "Galates 5.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 5.2 : si l'on se fait circoncire, Christ ne sert de rien.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "circoncision",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-05-003",
+      "items": [
+        "Les Galates couraient bien",
+        "Quelqu'un les a arrêtés",
+        "Cette influence ne vient pas de celui qui les appelle"
+      ],
+      "prompt": "Remettez ces étapes de l'avertissement de Paul aux Galates dans l'ordre du texte.",
+      "reference": "Galates 5.7-8",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 5.7-8 décrit d'abord leur bon départ, puis l'obstacle, puis l'origine de cette influence.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "avertissement"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 18,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-05-004",
+      "items": [
+        "Marchez selon l'Esprit",
+        "Vous n'accomplirez pas les désirs de la chair",
+        "La chair a des désirs contraires à l'Esprit",
+        "Si vous êtes conduits par l'Esprit, vous n'êtes pas sous la loi"
+      ],
+      "prompt": "Remettez ces mots-clés de l'exhortation de Paul dans l'ordre où ils apparaissent.",
+      "reference": "Galates 5.16-18",
+      "verse_start": 16,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 5.16-18 présente d'abord l'exhortation, puis le conflit chair/Esprit, puis la conclusion.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "chair"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "Gal-05-005",
+      "prompt": "Paul écrit que toute la loi est accomplie dans une seule parole : Tu aimeras ton ____ comme toi-même.",
+      "reference": "Galates 5.14",
+      "verse_start": 14,
+      "choices": [
+        "prochain",
+        "frère",
+        "père",
+        "roi"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Galates 5.14 cite Lévitique 19.18 : « Tu aimeras ton prochain comme toi-même. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "amour"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 22,
+      "answer": 0,
+      "id": "Gal-05-006",
+      "prompt": "Quel est le premier élément listé dans le fruit de l'Esprit selon Galates 5.22 ?",
+      "reference": "Galates 5.22",
+      "verse_start": 22,
+      "choices": [
+        "L'amour",
+        "La joie",
+        "La paix",
+        "La patience"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 5.22 commence la liste du fruit de l'Esprit par « l'amour ».",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "fruit de l'Esprit"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 21,
+      "answer": 1,
+      "id": "Gal-05-007",
+      "prompt": "Selon Galates 5.21, que disent Paul de ceux qui commettent les œuvres de la chair ?",
+      "reference": "Galates 5.19-21",
+      "verse_start": 19,
+      "choices": [
+        "Ils seront jugés par les anges",
+        "Ils n'hériteront pas le royaume de Dieu",
+        "Ils seront rétablis dans la foi",
+        "Ils recevront la circoncision"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 5.21 : ceux qui commettent de telles choses n'hériteront point le royaume de Dieu.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chair",
+        "royaume"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 24,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-05-008",
+      "pairs": [
+        {
+          "left": "Ceux qui sont à Jésus-Christ",
+          "right": "sujet"
+        },
+        {
+          "left": "ont crucifié",
+          "right": "action"
+        },
+        {
+          "left": "la chair",
+          "right": "objet"
+        }
+      ],
+      "prompt": "Associez chaque élément de Galates 5.24 à sa fonction dans la phrase.",
+      "reference": "Galates 5.24",
+      "verse_start": 24,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Galates 5.24 : « Ceux qui sont à Jésus-Christ ont crucifié la chair avec ses passions et ses désirs. »",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chair",
+        "crucifixion"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Gal-06-001",
+      "prompt": "Paul demande de redresser celui qui est surpris en faute « avec un esprit de ____ ».",
+      "reference": "Galates 6.1",
+      "verse_start": 1,
+      "choices": [
+        "douceur",
+        "colère",
+        "sagesse",
+        "crainte"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Galates 6.1 : la correction fraternelle se fait avec un esprit de douceur.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "correction fraternelle",
+        "vertu"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Gal-06-002",
+      "prompt": "Selon Galates 6.2, quelle loi les croyants accomplissent-ils en portant les fardeaux les uns des autres ?",
+      "reference": "Galates 6.2",
+      "verse_start": 2,
+      "choices": [
+        "la loi de Moïse",
+        "la loi de Christ",
+        "la loi du sabbat",
+        "la loi royale des Juifs"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.2 : porter les fardeaux les uns des autres accomplit la loi de Christ.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "amour fraternel",
+        "loi de Christ"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Gal-06-003",
+      "prompt": "Que chacun doit-il examiner, selon Galates 6.4, pour avoir sujet de se glorifier ?",
+      "reference": "Galates 6.3-4",
+      "verse_start": 3,
+      "choices": [
+        "les œuvres des autres",
+        "ses propres œuvres",
+        "les richesses de sa famille",
+        "les paroles des anciens"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.4 : chacun doit examiner ses propres œuvres, sans se comparer à autrui.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "humilité",
+        "examen de soi"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 6,
+      "answer": 1,
+      "id": "Gal-06-004",
+      "prompt": "À qui celui qui reçoit l'enseignement de la parole doit-il faire part de ses biens ?",
+      "reference": "Galates 6.6",
+      "verse_start": 6,
+      "choices": [
+        "aux pauvres de la ville",
+        "à celui qui l'enseigne",
+        "aux anciens de la synagogue",
+        "aux veuves seulement"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.6 : celui qui est instruit doit partager ses biens avec son enseignant.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "enseignement",
+        "générosité"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 8,
+      "answer": 2,
+      "id": "Gal-06-005",
+      "prompt": "Que moissonne celui qui sème pour l'Esprit, selon Galates 6.8 ?",
+      "reference": "Galates 6.7-8",
+      "verse_start": 7,
+      "choices": [
+        "la corruption",
+        "la richesse terrestre",
+        "la vie éternelle",
+        "la gloire des hommes"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.8 : celui qui sème pour l'Esprit moissonne de l'Esprit la vie éternelle.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "semer et moissonner",
+        "Esprit"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 14,
+      "answer": true,
+      "id": "Gal-06-006",
+      "prompt": "Vrai ou faux : Paul affirme ne vouloir se glorifier que de la croix de notre Seigneur Jésus-Christ.",
+      "reference": "Galates 6.14",
+      "verse_start": 14,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 6.14 : Paul refuse de se glorifier d'autre chose que de la croix de Christ.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "croix",
+        "glorification"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-06-007",
+      "items": [
+        "Paul écrit de sa propre main en grandes lettres",
+        "Certains veulent faire circoncire les Galates",
+        "Les circoncis n'observent pas la loi",
+        "Les Galates sont exhortés à la douceur"
+      ],
+      "prompt": "Remettez dans l'ordre les actions évoquées dans ce passage, de la première à la dernière.",
+      "reference": "Galates 6.11-13",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Le passage présente d'abord l'écriture de Paul (6.11), puis les pressions de circoncision (6.12-13) ; l'ordre proposé suit la lecture du texte.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "lecture du texte",
+        "circoncision"
+      ]
+    },
+    {
+      "explanation": "Paul présente ces étapes après sa révélation, en insistant sur son indépendance vis-à-vis de Jérusalem (Galates 1.15-17).",
+      "chapter": 1,
+      "reference": "Galates 1.15-17",
+      "prompt": "Associe chaque élément à ce qu'il désigne dans le passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": "Regarde comment Paul décrit son appel et ses premiers déplacements.",
+      "pairs": [
+        {
+          "left": "Paul",
+          "right": "Celui qui a été mis à part dès le sein de sa mère"
+        },
+        {
+          "left": "L'Arabie",
+          "right": "Le lieu où Paul se rend après sa conversion"
+        },
+        {
+          "left": "Damas",
+          "right": "La ville où Paul revient après l'Arabie"
+        },
+        {
+          "left": "Jérusalem",
+          "right": "La ville que Paul ne rejoint pas immédiatement pour consulter les apôtres"
+        }
+      ],
+      "verse_start": 15,
+      "id": "Gal-01-008",
+      "tags": [
+        "Paul",
+        "conversion",
+        "géographie"
+      ],
+      "book_id": "Gal",
+      "verse_end": 17,
+      "difficulty": 2
+    }
+  ]
+}

@@ -77,6 +77,23 @@ class LexicalAnswerValidator implements AnswerValidator {
           extraWords: _distinct([for (final r in results) ...r.extra]),
           referenceVerseIds: references,
         );
+      case (
+        MatchingAnswerKey(
+          :final left,
+          :final right,
+          :final correctRightIndices,
+        ),
+        MatchingUserAnswer(:final rightIndices),
+      ):
+        final ok = _sameList(rightIndices, correctRightIndices);
+        return ValidationResult(
+          status: _status(ok),
+          expectedAnswer: [
+            for (var i = 0; i < left.length; i++)
+              '${left[i]} ↔ ${right[correctRightIndices[i]]}',
+          ].join(' ; '),
+          referenceVerseIds: references,
+        );
       default:
         throw ArgumentError(
           'réponse ${answer.runtimeType} pour une question en mode '

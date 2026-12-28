@@ -1,0 +1,525 @@
+{
+  "book_id": "Ruth",
+  "version": 1,
+  "questions": [
+    {
+      "passage_hint": "Cherche le lieu de séjour choisi pendant la famine.",
+      "difficulty": 1,
+      "choices": [
+        "Le pays de Moab",
+        "Le pays d'Égypte",
+        "Le pays de Canaan",
+        "Le pays de Basan"
+      ],
+      "verse_end": 2,
+      "type": "mcq",
+      "tags": [
+        "Ruth",
+        "famille",
+        "Moab"
+      ],
+      "book_id": "Ruth",
+      "chapter": 1,
+      "verse_start": 1,
+      "explanation": "Élimélec quitte Bethléhem de Juda pour séjourner au pays de Moab. Référence : Ruth 1.1.",
+      "answer": 0,
+      "id": "Ruth-01-001",
+      "prompt": "Pendant la famine, dans quel pays Élimélec et sa famille s'installent-ils ?",
+      "reference": "Ruth 1.1-2"
+    },
+    {
+      "passage_hint": "Les deux belles-filles moabites portent des noms différents ; repère celle qui reste.",
+      "difficulty": 2,
+      "choices": [
+        "Orpa",
+        "Tamar",
+        "Abigaïl",
+        "Michal"
+      ],
+      "verse_end": 5,
+      "type": "mcq",
+      "tags": [
+        "Ruth",
+        "personnages"
+      ],
+      "book_id": "Ruth",
+      "chapter": 1,
+      "verse_start": 4,
+      "explanation": "Ruth, l'une des deux épouses moabites, reste attachée à Naomi. Référence : Ruth 1.4.",
+      "answer": 1,
+      "id": "Ruth-01-002",
+      "prompt": "Comment s'appelle la belle-fille de Naomi qui choisit de la suivre jusqu'à Bethléhem ?",
+      "reference": "Ruth 1.4-5"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 20,
+      "type": "true_false",
+      "tags": [
+        "Ruth",
+        "noms",
+        "amertume"
+      ],
+      "book_id": "Ruth",
+      "chapter": 1,
+      "verse_start": 20,
+      "explanation": "Naomi signifie « agréable » et elle se fait appeler Mara (amertume). Référence : Ruth 1.20.",
+      "answer": true,
+      "id": "Ruth-01-003",
+      "prompt": "Vrai ou faux : Naomi demande qu'on l'appelle Mara parce que le Tout-Puissant l'a remplie d'amertume.",
+      "reference": "Ruth 1.20"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 4,
+      "type": "match_pairs",
+      "tags": [
+        "Ruth",
+        "famille"
+      ],
+      "book_id": "Ruth",
+      "chapter": 1,
+      "verse_start": 2,
+      "explanation": "Élimélec meurt au pays de Moab, et ses deux fils Machlon et Kiljon prennent des femmes moabites. Référence : Ruth 1.2-4.",
+      "pairs": [
+        {
+          "left": "Élimélec",
+          "right": "mari de Naomi, mort au pays de Moab"
+        },
+        {
+          "left": "Machlon",
+          "right": "l'un des deux fils de Naomi"
+        },
+        {
+          "left": "Kiljon",
+          "right": "l'autre fils de Naomi"
+        }
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Ruth-01-004",
+      "prompt": "Associe chaque personnage de la famille à sa description dans ce chapitre.",
+      "reference": "Ruth 1.2-4"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 3,
+      "verse_end": 8,
+      "type": "order_events",
+      "tags": [
+        "Ruth",
+        "chronologie"
+      ],
+      "book_id": "Ruth",
+      "items": [
+        "Naomi apprend que l'Éternel a visité son peuple et donné du pain",
+        "Naomi et ses belles-filles se mettent en route pour le pays de Juda",
+        "Machlon et Kiljon meurent au pays de Moab",
+        "Naomi exhorte ses belles-filles à retourner dans la maison de leur mère"
+      ],
+      "chapter": 1,
+      "verse_start": 6,
+      "explanation": "Après la mort des fils, Naomi apprend la nouvelle, renvoie ses belles-filles, puis se met en route. Référence : Ruth 1.5-8.",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "id": "Ruth-01-005",
+      "prompt": "Remets dans l'ordre chronologique les événements qui conduisent Naomi à quitter le pays de Moab.",
+      "reference": "Ruth 1.6-8"
+    },
+    {
+      "passage_hint": "Le chapitre s'ouvre sur la présentation d'un proche de la famille d'Élimélec.",
+      "difficulty": 1,
+      "choices": [
+        "Élimélec",
+        "Boaz",
+        "Mahlon",
+        "Kilion"
+      ],
+      "verse_end": 1,
+      "type": "mcq",
+      "tags": [
+        "personnages",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 1,
+      "explanation": "Boaz est présenté comme un homme puissant et riche, parent du mari de Naomi (Ruth 2.1).",
+      "answer": 1,
+      "id": "Ruth-02-001",
+      "prompt": "Comment s'appelle le parent riche de Naomi, de la famille d'Élimélec, qui apparaît au début du chapitre 2 ?",
+      "reference": "Ruth 2.1"
+    },
+    {
+      "passage_hint": "Le geste est lié au droit accordé aux pauvres lors de la moisson.",
+      "difficulty": 1,
+      "choices": [
+        "Filer de la laine au marché",
+        "Glaner des épis dans un champ",
+        "Garder des troupeaux de chèvres",
+        "Vendre des fruits sur la route"
+      ],
+      "verse_end": 3,
+      "type": "mcq",
+      "tags": [
+        "actions",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 2,
+      "explanation": "Ruth demande à aller glaner des épis et se rend dans un champ derrière les moissonneurs (Ruth 2.2-3).",
+      "answer": 1,
+      "id": "Ruth-02-002",
+      "prompt": "Que va faire Ruth la Moabite pour subvenir aux besoins de Naomi, selon le récit ?",
+      "reference": "Ruth 2.2-3"
+    },
+    {
+      "passage_hint": "C'est la ville qui deviendra célèbre comme lieu de naissance de David.",
+      "difficulty": 2,
+      "choices": [
+        "Jérusalem",
+        "Bethléhem",
+        "Moab",
+        "Samarie"
+      ],
+      "verse_end": 4,
+      "type": "fill_fact",
+      "tags": [
+        "lieux",
+        "salutations"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 4,
+      "explanation": "Le texte précise que Boaz vint de Bethléhem avant de saluer ses moissonneurs (Ruth 2.4).",
+      "answer": 1,
+      "id": "Ruth-02-003",
+      "prompt": "Boaz vint de ____ et salua les moissonneurs en disant : Que l'Éternel soit avec vous !",
+      "reference": "Ruth 2.4"
+    },
+    {
+      "passage_hint": "Observe le ton des paroles de Boaz à l'égard des choix de Ruth.",
+      "difficulty": 2,
+      "verse_end": 12,
+      "type": "true_false",
+      "tags": [
+        "vrai-faux",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 11,
+      "explanation": "Boaz loue au contraire la fidélité de Ruth et lui souhaite une récompense entière de la part de l'Éternel (Ruth 2.11-12).",
+      "answer": false,
+      "id": "Ruth-02-004",
+      "prompt": "Vrai ou faux : Boaz reproche à Ruth d'avoir quitté son pays et sa famille pour suivre Naomi.",
+      "reference": "Ruth 2.11-12"
+    },
+    {
+      "passage_hint": "Pense aux échanges entre Ruth et Naomi après la journée de glanage.",
+      "difficulty": 3,
+      "verse_end": 20,
+      "type": "match_pairs",
+      "tags": [
+        "dialogues",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 19,
+      "explanation": "Naomi bénit l'homme inconnu, Ruth révèle le nom de Boaz, et l'ordre de laisser tomber des épis est donné par Boaz (Ruth 2.16, 2.19-20).",
+      "pairs": [
+        {
+          "left": "Naomi",
+          "right": "Bénit soit celui qui s'est intéressé à toi"
+        },
+        {
+          "left": "Ruth",
+          "right": "Le nom de l'homme chez qui elle a travaillé : Boaz"
+        },
+        {
+          "left": "Boaz",
+          "right": "Ordonne de laisser des épis pour Ruth"
+        }
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Ruth-02-005",
+      "prompt": "Associe chaque personne à la parole ou au fait qui lui est attribué dans le récit de Ruth 2.19-20.",
+      "reference": "Ruth 2.19-20"
+    },
+    {
+      "passage_hint": "Une femme âgée, mère de son époux défunt, s'adresse à sa belle-fille.",
+      "difficulty": 2,
+      "choices": [
+        "Orpa",
+        "Naomi",
+        "Rachel",
+        "Abigaïl"
+      ],
+      "verse_end": 4,
+      "type": "mcq",
+      "tags": [
+        "personnages",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 1,
+      "explanation": "C'est Naomi, sa belle-mère, qui lui donne ces instructions précises (Ruth 3.1-4).",
+      "answer": 1,
+      "id": "Ruth-03-001",
+      "prompt": "Qui conseille à Ruth de se rendre à l'aire de battage pour attirer l'attention de Boaz ?",
+      "reference": "Ruth 3.1-4"
+    },
+    {
+      "passage_hint": "Le lieu n'est pas une maison : c'est l'endroit où l'on bat et vanne les céréales.",
+      "difficulty": 2,
+      "choices": [
+        "Près de la porte de la ville",
+        "À l'extrémité d'un tas de gerbes",
+        "Dans la tente de ses serviteurs",
+        "Sous un figuier près du puits"
+      ],
+      "verse_end": 8,
+      "type": "mcq",
+      "tags": [
+        "lieux",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 7,
+      "explanation": "Le texte précise qu'il alla se coucher à l'extrémité d'un tas de gerbes (Ruth 3.7).",
+      "answer": 1,
+      "id": "Ruth-03-002",
+      "prompt": "Où Boaz se couche-t-il après avoir mangé et bu, dans le récit de la nuit à l'aire ?",
+      "reference": "Ruth 3.7-8"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 13,
+      "type": "order_events",
+      "tags": [
+        "chronologie",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "items": [
+        "Ruth découvre les pieds de Boaz et se couche",
+        "Boaz se réveille au milieu de la nuit et découvre Ruth",
+        "Boaz mange, boit et s'endort à l'extrémité du tas de gerbes",
+        "Ruth demande à Boaz d'étendre son aile sur elle"
+      ],
+      "chapter": 3,
+      "verse_start": 10,
+      "explanation": "Ruth 3.7-9 raconte cette séquence : repas, coucher, frayeur de Boaz, puis la demande de Ruth.",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Ruth-03-003",
+      "prompt": "Remettez ces étapes de la nuit à l'aire dans l'ordre où elles surviennent dans le récit.",
+      "reference": "Ruth 3.10-13"
+    },
+    {
+      "passage_hint": "Une céréale moins noble que le froment, souvent associée à la moisson du printemps.",
+      "difficulty": 3,
+      "choices": [
+        "froment",
+        "orge",
+        "lentilles",
+        "huile"
+      ],
+      "verse_end": 15,
+      "type": "fill_fact",
+      "tags": [
+        "objets",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 15,
+      "explanation": "Il mesure six mesures d'orge pour Ruth avant de rentrer à la ville (Ruth 3.15).",
+      "answer": 1,
+      "id": "Ruth-03-004",
+      "prompt": "Boaz remplit le manteau de Ruth de six mesures d'____, qu'il lui charge sur les épaules.",
+      "reference": "Ruth 3.15"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 1,
+      "verse_end": 18,
+      "type": "true_false",
+      "tags": [
+        "paroles",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 18,
+      "explanation": "Naomi déclare que cet homme ne se donnera point de repos qu'il n'ait terminé cette affaire aujourd'hui (Ruth 3.18).",
+      "answer": true,
+      "id": "Ruth-03-005",
+      "prompt": "Vrai ou faux : Naomi affirme que Boaz ne se donnera point de repos avant d'avoir réglé l'affaire ce jour-là.",
+      "reference": "Ruth 3.18"
+    },
+    {
+      "passage_hint": "Boaz monte à la porte de la ville.",
+      "difficulty": 1,
+      "choices": [
+        "Dix hommes parmi les anciens de la ville",
+        "Douze prêtres du temple",
+        "Sept femmes du village",
+        "Trois juges venus de Jérusalem"
+      ],
+      "verse_end": 2,
+      "type": "mcq",
+      "tags": [
+        "Boaz",
+        "rachat",
+        "témoins"
+      ],
+      "book_id": "Ruth",
+      "chapter": 4,
+      "verse_start": 1,
+      "explanation": "Boaz prit dix hommes parmi les anciens pour témoigner (Ruth 4.2).",
+      "answer": 0,
+      "id": "Ruth-04-001",
+      "prompt": "À la porte de la ville, qui Boaz fit-il asseoir avec lui comme témoins de l'affaire du rachat ?",
+      "reference": "Ruth 4.1-2"
+    },
+    {
+      "passage_hint": "Une coutume ancienne liée aux affaires de rachat.",
+      "difficulty": 2,
+      "choices": [
+        "Donner un sceau d'anneau",
+        "Ôter son soulier et le donner à l'autre",
+        "Se couper une mèche de cheveux",
+        "Prononcer un serment devant le temple"
+      ],
+      "verse_end": 8,
+      "type": "mcq",
+      "tags": [
+        "coutume",
+        "rachat",
+        "témoignage"
+      ],
+      "book_id": "Ruth",
+      "chapter": 4,
+      "verse_start": 7,
+      "explanation": "L'un ôtait son soulier et le donnait à l'autre, ce qui servait de témoignage (Ruth 4.7).",
+      "answer": 1,
+      "id": "Ruth-04-002",
+      "prompt": "Selon l'usage ancien d'Israël, quel geste servait de témoignage pour valider un rachat ou un échange ?",
+      "reference": "Ruth 4.7-8"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 22,
+      "type": "match_pairs",
+      "tags": [
+        "généalogie",
+        "David",
+        "Pérets"
+      ],
+      "book_id": "Ruth",
+      "chapter": 4,
+      "verse_start": 18,
+      "explanation": "La généalogie de Ruth 4.18-22 relie Pérets à David en passant par Boaz, Obed et Isaï.",
+      "pairs": [
+        {
+          "left": "Pérets",
+          "right": "ancêtre initial de la lignée à Juda"
+        },
+        {
+          "left": "Salmon",
+          "right": "père de Boaz"
+        },
+        {
+          "left": "Obed",
+          "right": "père d'Isaï"
+        },
+        {
+          "left": "Isaï",
+          "right": "père de David"
+        }
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Ruth-04-003",
+      "prompt": "Associe chaque personnage à la place qu'il occupe dans la généalogie qui mène à David.",
+      "reference": "Ruth 4.18-22"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 17,
+      "type": "order_events",
+      "tags": [
+        "chronologie",
+        "mariage",
+        "naissance"
+      ],
+      "book_id": "Ruth",
+      "items": [
+        "Boaz prend Ruth pour femme",
+        "Ruth enfante un fils",
+        "Les femmes bénissent l'Éternel devant Naomi",
+        "Naomi prend l'enfant sur son sein"
+      ],
+      "chapter": 4,
+      "verse_start": 13,
+      "explanation": "Ruth 4.13-16 présente successivement le mariage, la naissance, la bénédiction des femmes puis Naomi prenant l'enfant.",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Ruth-04-004",
+      "prompt": "Remets dans l'ordre les événements de la fin du récit de Ruth.",
+      "reference": "Ruth 4.13-17"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 3,
+      "verse_end": 6,
+      "type": "true_false",
+      "tags": [
+        "rachat",
+        "Ruth",
+        "droit"
+      ],
+      "book_id": "Ruth",
+      "chapter": 4,
+      "verse_start": 4,
+      "explanation": "Il répond d'abord « je rachèterai », puis renonce en Ruth 4.6 quand il apprend la condition liée à Ruth la Moabite.",
+      "answer": true,
+      "id": "Ruth-04-005",
+      "prompt": "Vrai ou faux : le parent qui avait le droit de rachat accepte d'abord d'acheter le champ, puis renonce quand il apprend qu'il doit aussi prendre Ruth pour femme.",
+      "reference": "Ruth 4.4-6"
+    }
+  ]
+}

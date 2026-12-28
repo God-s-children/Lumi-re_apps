@@ -1,0 +1,513 @@
+{
+  "book_id": "Col",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 2,
+      "id": "Col-01-001",
+      "prompt": "Qui se présente comme l'auteur de la lettre aux Colossiens, en qualité d'apôtre de Jésus-Christ ?",
+      "reference": "Colossiens 1.1-2",
+      "verse_start": 1,
+      "choices": [
+        "Pierre",
+        "Jean",
+        "Paul",
+        "Barnabas"
+      ],
+      "type": "mcq",
+      "book_id": "Col",
+      "explanation": "Paul se présente comme apôtre de Jésus-Christ par la volonté de Dieu, avec le frère Timothée (Colossiens 1.1).",
+      "difficulty": 1,
+      "passage_hint": "Lis les premiers mots de la lettre.",
+      "tags": [
+        "auteur",
+        "introduction"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Col-01-002",
+      "prompt": "Selon le passage, qui est « le premier-né de toute la création » ?",
+      "reference": "Colossiens 1.15-16",
+      "verse_start": 15,
+      "choices": [
+        "Le Fils, image du Dieu invisible",
+        "Le premier homme créé",
+        "L'archange Michel",
+        "L'Esprit de sainteté"
+      ],
+      "type": "mcq",
+      "book_id": "Col",
+      "explanation": "Christ est présenté comme l'image du Dieu invisible et le premier-né de toute la création (Colossiens 1.15).",
+      "difficulty": 2,
+      "passage_hint": "Regarde le sujet du verset qui parle de l'image du Dieu invisible.",
+      "tags": [
+        "christologie",
+        "création"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 14,
+      "answer": true,
+      "id": "Col-01-003",
+      "prompt": "Vrai ou faux : selon Colossiens 1.13-14, les croyants ont la rédemption et la rémission des péchés en Christ.",
+      "reference": "Colossiens 1.13-14",
+      "verse_start": 13,
+      "type": "true_false",
+      "book_id": "Col",
+      "explanation": "Il est dit qu'en Christ nous avons la rédemption, la rémission des péchés (Colossiens 1.14).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "salut",
+        "rédemption"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Col-01-004",
+      "pairs": [
+        {
+          "left": "Épaphras",
+          "right": "fidèle ministre de Christ à Colosses"
+        },
+        {
+          "left": "Timothée",
+          "right": "frère qui écrit avec Paul"
+        },
+        {
+          "left": "Paul",
+          "right": "apôtre de Jésus-Christ"
+        }
+      ],
+      "prompt": "Associe chaque personne à son rôle dans la communauté de Colosses.",
+      "reference": "Colossiens 1.7-8",
+      "verse_start": 7,
+      "type": "match_pairs",
+      "book_id": "Col",
+      "explanation": "Épaphras est décrit comme fidèle ministre (Colossiens 1.7), Timothée comme frère (1.1) et Paul comme apôtre (1.1).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Col-01-005",
+      "items": [
+        "Dieu nous rend capables d'avoir part à l'héritage des saints",
+        "Dieu nous délivre de la puissance des ténèbres",
+        "Dieu nous transporte dans le royaume du Fils de son amour",
+        "Nous obtenons la rédemption et la rémission des péchés"
+      ],
+      "prompt": "Remets dans l'ordre logique l'action de Dieu envers les croyants décrite dans ce passage.",
+      "reference": "Colossiens 1.12-14",
+      "verse_start": 12,
+      "type": "order_events",
+      "book_id": "Col",
+      "explanation": "Le texte suit l'ordre : rendus capables (1.12), délivrés (1.13), transportés (1.13), rédemption (1.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "salut",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 9,
+      "answer": 1,
+      "id": "Col-02-001",
+      "prompt": "Selon Colossiens 2.9, en qui habite corporellement toute la plénitude de la divinité ?",
+      "reference": "Colossiens 2.9",
+      "verse_start": 9,
+      "choices": [
+        "Dans le temple de Jérusalem",
+        "En Christ",
+        "Dans la loi de Moïse",
+        "Dans les anges"
+      ],
+      "type": "mcq",
+      "book_id": "Col",
+      "explanation": "Paul affirme qu'en Christ habite corporellement toute la plénitude de la divinité (Colossiens 2.9).",
+      "difficulty": 2,
+      "passage_hint": "Chercher la mention de la plénitude de la divinité dans le verset 9.",
+      "tags": [
+        "christologie",
+        "divinité"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 12,
+      "answer": 1,
+      "id": "Col-02-002",
+      "prompt": "Par quel moyen les croyants ont-ils été ensevelis avec Christ, selon Colossiens 2.12 ?",
+      "reference": "Colossiens 2.12",
+      "verse_start": 12,
+      "choices": [
+        "Par la circoncision",
+        "Par le baptême",
+        "Par l'imposition des mains",
+        "Par le jeûne"
+      ],
+      "type": "mcq",
+      "book_id": "Col",
+      "explanation": "Colossiens 2.12 relie l'ensevelissement avec Christ au baptême, image de la mort et de la résurrection avec lui.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "baptême",
+        "résurrection"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "Col-02-003",
+      "prompt": "Paul dit que les fêtes, nouvelles lunes et sabbats étaient l'____ des choses à venir.",
+      "reference": "Colossiens 2.16-17",
+      "verse_start": 16,
+      "choices": [
+        "ombre",
+        "lumière",
+        "promesse",
+        "figure gravée"
+      ],
+      "type": "fill_fact",
+      "book_id": "Col",
+      "explanation": "Colossiens 2.17 présente ces prescriptions comme l'ombre des choses à venir, le corps étant en Christ.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ordonnances",
+        "typologie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 14,
+      "answer": true,
+      "id": "Col-02-004",
+      "prompt": "Vrai ou faux : selon Colossiens 2.14, Christ a effacé l'acte qui nous condamnait en le clouant à la croix.",
+      "reference": "Colossiens 2.14",
+      "verse_start": 14,
+      "type": "true_false",
+      "book_id": "Col",
+      "explanation": "Colossiens 2.14 dit que Christ a effacé l'acte des ordonnances contraires à nous et l'a détruit en le clouant à la croix.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "croix",
+        "rédemption"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 19,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Col-02-005",
+      "pairs": [
+        {
+          "left": "Le chef",
+          "right": "Christ"
+        },
+        {
+          "left": "Les jointures et liens",
+          "right": "L'assemblage et la cohésion du corps"
+        },
+        {
+          "left": "L'accroissement",
+          "right": "Ce que Dieu donne"
+        }
+      ],
+      "prompt": "Associez chaque élément de l'image du corps (Colossiens 2.19) à son sens.",
+      "reference": "Colossiens 2.19",
+      "verse_start": 19,
+      "type": "match_pairs",
+      "book_id": "Col",
+      "explanation": "Colossiens 2.19 décrit le corps tenant au chef, Christ, et recevant de lui l'accroissement que Dieu donne.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "église",
+        "image du corps"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Col-03-001",
+      "prompt": "Selon Colossiens 3.1, où Christ est-il assis ?",
+      "reference": "Colossiens 3.1",
+      "verse_start": 1,
+      "choices": [
+        "À la droite de Dieu",
+        "Sur le trône de David",
+        "Au milieu des anges",
+        "Dans le temple de Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "Col",
+      "explanation": "Paul invite les croyants ressuscités avec Christ à chercher les choses d'en haut, là où Christ est assis à la droite de Dieu (Colossiens 3.1).",
+      "difficulty": 1,
+      "passage_hint": "Le verset commence par « Si donc vous êtes ressuscités avec Christ ».",
+      "tags": [
+        "christologie",
+        "ascension"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "id": "Col-03-002",
+      "items": [
+        "Votre vie est cachée avec Christ en Dieu",
+        "Vous êtes morts",
+        "Christ, votre vie, paraîtra",
+        "Vous paraîtrez avec lui dans la gloire"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites en Colossiens 3.3-4 pour la vie du croyant.",
+      "reference": "Colossiens 3.3-4",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "Col",
+      "explanation": "Le croyant est d'abord mort (3.3), sa vie est cachée en Dieu avec Christ, puis Christ paraîtra et le croyant paraîtra avec lui dans la gloire (3.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "eschatologie",
+        "union avec Christ"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Col-03-003",
+      "prompt": "En Colossiens 3.5, Paul appelle la cupidité une forme de quoi ?",
+      "reference": "Colossiens 3.5",
+      "verse_start": 5,
+      "choices": [
+        "Idolâtrie",
+        "Hypocrisie",
+        "Orgueil spirituel",
+        "Paresse"
+      ],
+      "type": "mcq",
+      "book_id": "Col",
+      "explanation": "Paul qualifie la cupidité d'idolâtrie, la plaçant parmi les membres terrestres à faire mourir (Colossiens 3.5).",
+      "difficulty": 2,
+      "passage_hint": "Le verset énumère plusieurs vices, dont la cupidité.",
+      "tags": [
+        "morale",
+        "idolâtrie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Col-03-004",
+      "prompt": "De même que Christ vous a pardonné, ____ aussi.",
+      "reference": "Colossiens 3.13",
+      "verse_start": 13,
+      "choices": [
+        "pardonnez-vous",
+        "jugez-vous",
+        "séparez-vous",
+        "fuyez-vous"
+      ],
+      "type": "fill_fact",
+      "book_id": "Col",
+      "explanation": "Le modèle du pardon est le pardon reçu du Christ, qui doit être imité entre croyants (Colossiens 3.13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "pardon",
+        "éthique"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 11,
+      "answer": true,
+      "id": "Col-03-005",
+      "prompt": "Vrai ou faux : selon Colossiens 3.11, Christ est tout et en tous.",
+      "reference": "Colossiens 3.11",
+      "verse_start": 11,
+      "type": "true_false",
+      "book_id": "Col",
+      "explanation": "Paul affirme qu'il n'y a plus de distinction de groupes, car Christ est tout et en tous (Colossiens 3.11).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "unité",
+        "christologie"
+      ]
+    },
+    {
+      "explanation": "Paul exhorte à persévérer dans la prière, en veillant avec actions de grâces (Colossiens 4.2).",
+      "chapter": 4,
+      "reference": "Colossiens 4.2",
+      "prompt": "Quelle attitude Paul recommande-t-il à propos de la prière ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "Col-04-001",
+      "tags": [
+        "prière",
+        "exhortation"
+      ],
+      "book_id": "Col",
+      "choices": [
+        "Persévérer dans la prière avec actions de grâces",
+        "Prier seulement lors des fêtes",
+        "Prier en silence sans jamais la formuler",
+        "Confier la prière uniquement aux anciens"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Paul demande des prières afin que Dieu ouvre une porte à la parole et qu'il puisse faire connaître le mystère de Christ (Colossiens 4.3-4).",
+      "chapter": 4,
+      "reference": "Colossiens 4.3-4",
+      "prompt": "Pour quel objectif Paul demande-t-il à être soutenu par la prière de l'Église ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 3,
+      "id": "Col-04-002",
+      "tags": [
+        "prière",
+        "mission",
+        "mystère"
+      ],
+      "book_id": "Col",
+      "choices": [
+        "Être libéré de sa captivité sans condition",
+        "Que Dieu ouvre une porte pour la parole et qu'il puisse annoncer le mystère de Christ",
+        "Obtenir l'argent nécessaire à son voyage",
+        "Recevoir des visiteurs plus nombreux à Rome"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Tychique est appelé bien-aimé frère et fidèle ministre, Onésime fidèle et bien-aimé frère, Épaphras serviteur de Jésus-Christ (Colossiens 4.7-9, 12).",
+      "chapter": 4,
+      "reference": "Colossiens 4.7-9",
+      "prompt": "Associez chaque personnage à la fonction ou au qualificatif que Paul lui donne dans ce passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Tychique",
+          "right": "bien-aimé frère et fidèle ministre"
+        },
+        {
+          "left": "Onésime",
+          "right": "fidèle et bien-aimé frère, qui est des vôtres"
+        },
+        {
+          "left": "Épaphras",
+          "right": "serviteur de Jésus-Christ qui combat dans la prière"
+        }
+      ],
+      "verse_start": 7,
+      "id": "Col-04-003",
+      "tags": [
+        "personnages",
+        "ministère"
+      ],
+      "book_id": "Col",
+      "verse_end": 9,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le passage suit cet ordre : salutations de Luc et Démas, saluts aux frères de Laodicée, lecture croisée des lettres, puis salut autographe de Paul (Colossiens 4.14-18).",
+      "chapter": 4,
+      "reference": "Colossiens 4.14-18",
+      "items": [
+        "Salutations de Luc, le médecin bien-aimé, et de Démas",
+        "Demande de saluer les frères de Laodicée et Nymphas",
+        "Recommandation de lire la lettre aussi à Laodicée",
+        "Salutation finale de la main de Paul et prière de grâce"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de la fin de la lettre aux Colossiens telles qu'elles apparaissent dans le texte.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 14,
+      "id": "Col-04-004",
+      "tags": [
+        "structure",
+        "fin de lettre"
+      ],
+      "book_id": "Col",
+      "verse_end": 18,
+      "difficulty": 2
+    },
+    {
+      "explanation": "C'est Aristarque, et non Marc, que Paul désigne comme son compagnon de captivité (Colossiens 4.10).",
+      "chapter": 4,
+      "reference": "Colossiens 4.10-11",
+      "prompt": "Vrai ou faux : Paul désigne Marc, cousin de Barnabas, comme un compagnon de captivité qui vous salue.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 10,
+      "id": "Col-04-005",
+      "tags": [
+        "personnages",
+        "salutations"
+      ],
+      "book_id": "Col",
+      "verse_end": 11,
+      "difficulty": 3
+    }
+  ]
+}

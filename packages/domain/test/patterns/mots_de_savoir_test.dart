@@ -119,43 +119,26 @@ void main() {
     });
   });
 
-  group('leurres après une élision', () {
-    final v = _verse('Béni soit l’Éternel, dit le peuple.');
-    final ann = VerseAnnotation(
-      verseId: v.id,
-      eligible: true,
-      maskableWords: [
-        MaskableWord(
-          start: v.text.indexOf('Éternel'),
-          end: v.text.indexOf('Éternel') + 'Éternel'.length - 1,
-          category: MaskableCategory.divineTitle,
-          score: 1,
-        ),
-      ],
-      notoriety: 0,
-      difficulty: 0,
-    );
-    DistractorCandidate c(
-      String form,
-      MaskableCategory category, [
-      String left = '',
-    ]) => DistractorCandidate(
-      verseId: 'Mark.2.1',
-      chapter: 2,
-      ordinal: 40,
-      form: form,
-      category: category,
-      leftWord: left,
-    );
-    final titres = [
-      for (final t in ['Dieu', 'Seigneur', 'Très-Haut', 'Saint', 'Esprit'])
-        c(t, MaskableCategory.divineTitle),
-    ];
-    // Ligne 1 : trois choix, donc deux leurres.
-    Set<String> leurres(List<DistractorCandidate> pool, int seed) {
+  group('trous réservés aux noms propres', () {
+    test('un titre divin ne produit plus de trou', () {
+      final v = _verse('Béni soit l’Éternel, dit le peuple.');
+      final start = v.text.indexOf('Éternel');
       final q = generateFillBlankChoice(
         verse: v,
-        annotation: ann,
+        annotation: VerseAnnotation(
+          verseId: v.id,
+          eligible: true,
+          maskableWords: [
+            MaskableWord(
+              start: start,
+              end: start + 'Éternel'.length - 1,
+              category: MaskableCategory.divineTitle,
+              score: 1,
+            ),
+          ],
+          notoriety: 0,
+          difficulty: 0,
+        ),
         book: const Book(
           id: 'Mark',
           rank: 41,
@@ -169,44 +152,78 @@ void main() {
           levelCount: 10,
         ),
         gridRow: 1,
-        seed: seed,
+        seed: 1,
         corpusVersion: 'test',
-        bookCandidates: pool,
-      )!;
-      final key = q.answerKey as ChoiceAnswerKey;
-      return {for (final x in key.choices) x.label}..remove('Éternel');
-    }
-
-    test(
-      '« l’Éternel » : complétés par une autre catégorie, jamais « Dieu »',
-      () {
-        final pool = [
-          ...titres,
-          c('Égypte', MaskableCategory.properName, "l'"),
-          c('homme', MaskableCategory.other, "l'"),
-          c('Galilée', MaskableCategory.properName, 'la'),
-        ];
-        for (var seed = 0; seed < 30; seed++) {
-          // La majuscule ne trahit pas non plus la réponse.
-          expect(leurres(pool, seed), {'Esprit', 'Égypte'});
-        }
-      },
-    );
-
-    test('un nom à majuscule passe avant un mot vu après « l’ »', () {
-      final pool = [
-        ...titres,
-        c('Israël', MaskableCategory.properName, 'enfants'),
-        c('homme', MaskableCategory.other, "l'"),
-        c('ange', MaskableCategory.other, "l'"),
-      ];
-      for (var seed = 0; seed < 30; seed++) {
-        expect(leurres(pool, seed), {'Esprit', 'Israël'});
-      }
+        bookCandidates: [
+          DistractorCandidate(
+            verseId: 'Mark.2.1',
+            chapter: 2,
+            ordinal: 40,
+            form: 'Dieu',
+            category: MaskableCategory.divineTitle,
+          ),
+        ],
+      );
+      expect(q, isNull);
     });
 
-    test('livre trop petit : la question reste possible', () {
-      expect(leurres(titres, 1), hasLength(2));
+    test('un nom propre ne propose que des noms propres', () {
+      final v = _verse('Jésus dit à Pierre et à Jean.');
+      final start = v.text.indexOf('Pierre');
+      final q = generateFillBlankChoice(
+        verse: v,
+        annotation: VerseAnnotation(
+          verseId: v.id,
+          eligible: true,
+          maskableWords: [
+            MaskableWord(
+              start: start,
+              end: start + 'Pierre'.length - 1,
+              category: MaskableCategory.properName,
+              score: 1,
+            ),
+          ],
+          notoriety: 0,
+          difficulty: 0,
+        ),
+        book: const Book(
+          id: 'Mark',
+          rank: 41,
+          testament: Testament.newTestament,
+          categoryId: 'evangiles',
+          shortName: 'Marc',
+          longName: 'Évangile selon Marc',
+          nominalForm: "l'Évangile selon Marc",
+          genitiveForm: "de l'Évangile selon Marc",
+          chapterCount: 16,
+          levelCount: 10,
+        ),
+        gridRow: 1,
+        seed: 1,
+        corpusVersion: 'test',
+        bookCandidates: [
+          for (final t in [
+            ('Jean', MaskableCategory.properName),
+            ('Jacques', MaskableCategory.properName),
+            ('André', MaskableCategory.properName),
+            ('dit', MaskableCategory.other),
+            ('homme', MaskableCategory.other),
+          ])
+            DistractorCandidate(
+              verseId: 'Mark.2.1',
+              chapter: 2,
+              ordinal: 40,
+              form: t.$1,
+              category: t.$2,
+            ),
+        ],
+      );
+      expect(q, isNotNull);
+      final key = q!.answerKey as ChoiceAnswerKey;
+      final labels = {for (final c in key.choices) c.label};
+      expect(labels.contains('dit'), isFalse);
+      expect(labels.contains('homme'), isFalse);
+      expect(labels, contains('Pierre'));
     });
   });
 
@@ -285,14 +302,46 @@ void main() {
       expect({'Capernaüm', 'Sidon', 'Tyr', 'Jéricho'}.containsAll(vus), isTrue);
     });
 
-    test('un rang avec des rangs, pas avec des quantités', () {
-      const nb = MaskableCategory.number;
-      final vus = choix('Il vint le troisième jour.', 'troisième', [
-        c('troisième', nb, 'Mark.1.1'),
-        for (final f in ['sept', 'dix', 'quatrième', 'sixième', 'neuvième'])
-          c(f, nb, 'Mark.1.2'),
-      ]);
-      expect(vus.every((f) => f.endsWith('ième')), isTrue, reason: '$vus');
+    test('un nombre ne produit plus de trou (réservé aux noms propres)', () {
+      final v = _verse('Il vint le troisième jour.');
+      final start = v.text.indexOf('troisième');
+      final q = generateFillBlankChoice(
+        verse: v,
+        annotation: VerseAnnotation(
+          verseId: v.id,
+          eligible: true,
+          maskableWords: [
+            MaskableWord(
+              start: start,
+              end: start + 'troisième'.length - 1,
+              category: MaskableCategory.number,
+              score: 1,
+            ),
+          ],
+          notoriety: 0,
+          difficulty: 0,
+        ),
+        book: const Book(
+          id: 'Mark',
+          rank: 41,
+          shortName: 'Marc',
+          longName: 'Évangile selon Marc',
+          nominalForm: 'l’Évangile selon Marc',
+          genitiveForm: 'de l’Évangile selon Marc',
+          testament: Testament.newTestament,
+          categoryId: 'evangiles',
+          chapterCount: 1,
+          levelCount: 1,
+        ),
+        gridRow: 1,
+        seed: 3,
+        corpusVersion: 'test',
+        bookCandidates: [
+          c('troisième', MaskableCategory.number, 'Mark.1.1'),
+          c('quatrième', MaskableCategory.number, 'Mark.1.2'),
+        ],
+      );
+      expect(q, isNull);
     });
 
     test('un nombre n’a pas de pluriel (« les six », « les sept »)', () {

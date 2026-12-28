@@ -1,0 +1,2715 @@
+{
+  "book_id": "Heb",
+  "version": 1,
+  "questions": [
+    {
+      "explanation": "Hébreux 1.1 : Dieu a parlé à nos pères à plusieurs reprises par les prophètes.",
+      "chapter": 1,
+      "reference": "Hébreux 1.1-2",
+      "prompt": "Par quel moyen Dieu a-t-il parlé à nos pères autrefois, selon l'auteur de l'épître aux Hébreux ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Heb-01-001",
+      "tags": [
+        "prophètes",
+        "révélation"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Par les prophètes",
+        "Par les anges seulement",
+        "Par des songes uniquement",
+        "Par une voix du ciel en écriture"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 1.2 : Dieu nous a parlé par le Fils, qu'il a établi héritier de toutes choses.",
+      "chapter": 1,
+      "reference": "Hébreux 1.2",
+      "prompt": "À qui Dieu a-t-il confié l'héritage de toutes choses dans ces derniers temps ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "Heb-01-002",
+      "tags": [
+        "Fils",
+        "héritage"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "À Moïse",
+        "Au Fils",
+        "Aux anges",
+        "À Abraham"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 1.3 : il s'est assis à la droite de la majesté divine dans les lieux très hauts.",
+      "chapter": 1,
+      "reference": "Hébreux 1.3-4",
+      "prompt": "Selon Hébreux 1.3-4, quelle position le Fils occupe-t-il après avoir fait la purification des péchés ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Heb-01-003",
+      "tags": [
+        "Fils",
+        "exaltation"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Il est assis à la droite de la majesté divine dans les lieux très hauts",
+        "Il est debout au pied du trône des anges",
+        "Il retourne sur la terre parmi les hommes",
+        "Il se tient au milieu d'une nuée de témoins"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 1.3 : il soutient toutes choses par sa parole puissante.",
+      "chapter": 1,
+      "reference": "Hébreux 1.3",
+      "prompt": "Vrai ou faux : le Fils soutient toutes choses par sa parole puissante.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 3,
+      "id": "Heb-01-004",
+      "tags": [
+        "Fils",
+        "création"
+      ],
+      "book_id": "Heb",
+      "verse_end": 3,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 1.8, 1.7 et 1.14 attribuent ces réalités respectivement au Fils, aux anges et aux héritiers du salut.",
+      "chapter": 1,
+      "reference": "Hébreux 1.5",
+      "prompt": "Associe chaque expression à la personne ou au sujet qu'elle désigne dans Hébreux 1.5-14.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Le trône éternel",
+          "right": "Le Fils"
+        },
+        {
+          "left": "Les serviteurs en flamme de feu",
+          "right": "Les anges"
+        },
+        {
+          "left": "L'héritage du salut",
+          "right": "Ceux qui doivent hériter du salut"
+        }
+      ],
+      "verse_start": 5,
+      "id": "Heb-01-005",
+      "tags": [
+        "anges",
+        "Fils"
+      ],
+      "book_id": "Heb",
+      "verse_end": 5,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 1.10-12 présente la fondation de la terre, puis le vieillissement des cieux, puis la permanence du Seigneur.",
+      "chapter": 1,
+      "reference": "Hébreux 1.10-12",
+      "items": [
+        "La terre est fondée au commencement",
+        "Les cieux sont l'ouvrage des mains du Seigneur",
+        "Les cieux vieillissent comme un vêtement",
+        "Le Seigneur demeure le même, sans fin"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites dans Hébreux 1.10-12 : (a) les cieux vieillissent comme un vêtement, (b) la terre est fondée au commencement, (c) le Seigneur subsiste toujours, (d) les cieux sont changés comme un manteau roulé.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 10,
+      "id": "Heb-01-006",
+      "tags": [
+        "création",
+        "éternité"
+      ],
+      "book_id": "Heb",
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 1.13 : Assieds-toi à ma droite, jusqu'à ce que je fasse de tes ennemis ton marchepied.",
+      "chapter": 1,
+      "reference": "Hébreux 1.13",
+      "prompt": "Dieu dit au Fils : Assieds-toi à ma ____, jusqu'à ce que je fasse de tes ennemis ton marchepied.",
+      "type": "fill_fact",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 13,
+      "id": "Heb-01-007",
+      "tags": [
+        "Fils",
+        "exaltation"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "gauche",
+        "droite",
+        "tête",
+        "main"
+      ],
+      "verse_end": 13,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 2.1 : « nous devons d'autant plus nous attacher aux choses que nous avons entendues, de peur que nous ne soyons emportés loin d'elles ».",
+      "chapter": 2,
+      "reference": "Hébreux 2.1",
+      "prompt": "Vrai ou faux : l'auteur exhorte ses lecteurs à s'attacher à ce qu'ils ont entendu, de peur de s'en éloigner.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Heb-02-001",
+      "tags": [
+        "exhortation",
+        "vigilance"
+      ],
+      "book_id": "Heb",
+      "verse_end": 1,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 2.2 : « la parole annoncée par des anges a eu son effet » ; le contraste porte ensuite sur le grand salut annoncé par le Seigneur (2.3).",
+      "chapter": 2,
+      "reference": "Hébreux 2.2-3",
+      "prompt": "Selon l'auteur, par qui la parole de Dieu a-t-elle d'abord été annoncée, avant le salut apporté par le Seigneur ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Compare la parole des anges et le salut annoncé par le Seigneur.",
+      "verse_start": 2,
+      "id": "Heb-02-002",
+      "tags": [
+        "anges",
+        "parole"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Par des anges",
+        "Par Moïse seul",
+        "Par les prophètes d'Élie",
+        "Par les apôtres de Pierre"
+      ],
+      "verse_end": 3,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 2.4 : Dieu appuie le témoignage « par des signes, des prodiges, et divers miracles, et par les dons du Saint-Esprit ».",
+      "chapter": 2,
+      "reference": "Hébreux 2.4",
+      "prompt": "Par quels moyens Dieu appuie-t-il le témoignage de ceux qui ont entendu le salut ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 4,
+      "id": "Heb-02-003",
+      "tags": [
+        "témoignage",
+        "Saint-Esprit"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Par des signes, des prodiges et des miracles, et les dons du Saint-Esprit",
+        "Par des lois écrites sur la pierre",
+        "Par des tremblements de terre sur les villes",
+        "Par la seule prédication des anciens"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 2.6-8 cite le Psaume 8 : l'homme, le fils de l'homme, est couronné de gloire et d'honneur, et toutes choses lui sont soumises.",
+      "chapter": 2,
+      "reference": "Hébreux 2.5-8",
+      "prompt": "Dans le psaume cité, à qui l'auteur dit-il que Dieu a soumis toutes choses sous les pieds de l'homme ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Relis la citation du psaume dans les versets 6 à 8.",
+      "verse_start": 5,
+      "id": "Heb-02-004",
+      "tags": [
+        "Psaume 8",
+        "homme"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "À l'homme, fils de l'homme",
+        "Aux anges du ciel",
+        "Aux rois de la terre",
+        "Aux cieux eux-mêmes"
+      ],
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 2.9 : Jésus, « abaissé pour un peu de temps au-dessous des anges », est « couronné de gloire et d'honneur à cause de la mort qu'il a soufferte ».",
+      "chapter": 2,
+      "reference": "Hébreux 2.9",
+      "prompt": "Vrai ou faux : Jésus a été couronné de gloire et d'honneur à cause de la mort qu'il a soufferte.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "Heb-02-005",
+      "tags": [
+        "Christ",
+        "gloire"
+      ],
+      "book_id": "Heb",
+      "verse_end": 9,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 2.11 : celui qui sanctifie et ceux qui sont sanctifiés sont issus d'un seul ; il n'a pas honte de les appeler frères.",
+      "chapter": 2,
+      "reference": "Hébreux 2.11-13",
+      "prompt": "Associe chaque notion à la bonne expression du passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Celui qui sanctifie",
+          "right": "Jésus"
+        },
+        {
+          "left": "Ceux qui sont sanctifiés",
+          "right": "les croyants"
+        },
+        {
+          "left": "Il n'a pas honte de les appeler",
+          "right": "frères"
+        }
+      ],
+      "verse_start": 11,
+      "id": "Heb-02-006",
+      "tags": [
+        "frères",
+        "sanctification"
+      ],
+      "book_id": "Heb",
+      "verse_end": 13,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 2.14-15 présente l'incarnation, puis la mort qui anéantit le diable, puis la délivrance qui en découle.",
+      "chapter": 2,
+      "reference": "Hébreux 2.14-15",
+      "items": [
+        "Il participe au sang et à la chair",
+        "Par la mort, il anéantit celui qui a la puissance de la mort",
+        "Il délivre ceux retenus dans la servitude par crainte de la mort"
+      ],
+      "prompt": "Remets dans l'ordre logique décrit par l'auteur.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "verse_start": 14,
+      "id": "Heb-02-007",
+      "tags": [
+        "rédemption",
+        "ordre"
+      ],
+      "book_id": "Heb",
+      "verse_end": 15,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 2.18 : ayant été tenté lui-même, il peut secourir ceux qui sont tentés.",
+      "chapter": 2,
+      "reference": "Hébreux 2.18",
+      "prompt": "Parce qu'il a lui-même été tenté dans ce qu'il a souffert, il peut ____ ceux qui sont tentés.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 18,
+      "id": "Heb-02-008",
+      "tags": [
+        "tentation",
+        "secours"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "secourir",
+        "condamner",
+        "ignorer",
+        "éprouver"
+      ],
+      "verse_end": 18,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jésus est fidèle à celui qui l'a établi, comme Moïse le fut dans toute la maison de Dieu (Hébreux 3.2).",
+      "chapter": 3,
+      "reference": "Hébreux 3.1-2",
+      "prompt": "Selon Hébreux 3.2, à qui Jésus a-t-il été fidèle, et avec quel autre serviteur de Dieu est-il comparé ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Regarde le verset 2 et la comparaison faite avec Moïse.",
+      "verse_start": 1,
+      "id": "Heb-03-001",
+      "tags": [
+        "Hébreux",
+        "fidélité",
+        "Moïse"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "À Dieu et à Élie",
+        "À celui qui l'a établi et à Moïse",
+        "À David et à Samuel",
+        "À Abraham et à Josué"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Moïse a été fidèle comme serviteur, tandis que Christ l'est comme Fils sur sa maison (Hébreux 3.5-6).",
+      "chapter": 3,
+      "reference": "Hébreux 3.5-6",
+      "prompt": "Dans Hébreux 3.5-6, quelle différence l'auteur établit-il entre Moïse et Christ dans la maison de Dieu ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Compare les deux statuts mentionnés aux versets 5 et 6.",
+      "verse_start": 5,
+      "id": "Heb-03-002",
+      "tags": [
+        "Hébreux",
+        "Moïse",
+        "Christ",
+        "Fils"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Moïse est le Fils, Christ est serviteur",
+        "Moïse est serviteur, Christ est Fils sur la maison",
+        "Tous deux sont serviteurs",
+        "Tous deux sont fils adoptifs"
+      ],
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Ces trois éléments décrivent la révolte d'Israël au désert, rapportée au Psaume 95 dans Hébreux 3.7-11.",
+      "chapter": 3,
+      "reference": "Hébreux 3.7-11",
+      "prompt": "Associe chaque élément de la révolte dans le désert à son sens selon Hébreux 3.7-11.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": "Relie chaque expression à ce qu'elle décrit dans le passage cité du psaume.",
+      "pairs": [
+        {
+          "left": "La tentation dans le désert",
+          "right": "Le jour où les pères ont éprouvé Dieu"
+        },
+        {
+          "left": "Quarante ans",
+          "right": "La durée où Dieu a vu les œuvres de ces hommes"
+        },
+        {
+          "left": "Ils n'ont pas connu mes voies",
+          "right": "Raison de la colère de Dieu"
+        }
+      ],
+      "verse_start": 7,
+      "id": "Heb-03-003",
+      "tags": [
+        "Hébreux",
+        "désert",
+        "révolte"
+      ],
+      "book_id": "Heb",
+      "verse_end": 11,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 3.19 conclut qu'ils ne purent entrer à cause de leur incrédulité.",
+      "chapter": 3,
+      "reference": "Hébreux 3.15-19",
+      "prompt": "Vrai ou faux : selon Hébreux 3.19, ceux de la génération du désert n'ont pu entrer dans le repos de Dieu à cause de leur incrédulité.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": "Lis la conclusion du chapitre au verset 19.",
+      "verse_start": 15,
+      "id": "Heb-03-004",
+      "tags": [
+        "Hébreux",
+        "incrédulité",
+        "repos"
+      ],
+      "book_id": "Heb",
+      "verse_end": 19,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 3.11 cite le serment de Dieu : ils n'entreront pas dans son repos.",
+      "chapter": 3,
+      "reference": "Hébreux 3.10-11",
+      "prompt": "Dieu déclare avoir juré dans sa colère : « Ils n'entreront pas dans mon ____ ! »",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Le serment est cité au verset 11.",
+      "verse_start": 10,
+      "id": "Heb-03-005",
+      "tags": [
+        "Hébreux",
+        "serment",
+        "repos"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "repos",
+        "temple",
+        "royaume",
+        "jugement"
+      ],
+      "verse_end": 11,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 3.13 : l'exhortation quotidienne est le moyen de protection contre l'endurcissement causé par la séduction du péché.",
+      "chapter": 3,
+      "reference": "Hébreux 3.13",
+      "items": [
+        "S'exhorter les uns les autres chaque jour",
+        "Tant qu'on peut dire « Aujourd'hui »",
+        "Pour qu'aucun ne s'endurcisse",
+        "Par la séduction du péché"
+      ],
+      "prompt": "Remets dans l'ordre les exhortations et conséquences décrites en Hébreux 3.13 : ce qu'il faut faire chaque jour, puis ce qu'on veut éviter.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 13,
+      "id": "Heb-03-006",
+      "tags": [
+        "exhortation",
+        "endurcissement",
+        "Hébreux 3"
+      ],
+      "book_id": "Heb",
+      "verse_end": 13,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 3.12 avertit contre un cœur mauvais et incrédule qui conduirait à s'éloigner du Dieu vivant.",
+      "chapter": 3,
+      "reference": "Hébreux 3.12",
+      "prompt": "Quel danger l'auteur met-il en garde contre en Hébreux 3.12 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 12,
+      "id": "Heb-03-007",
+      "tags": [
+        "avertissement",
+        "incrédulité",
+        "Hébreux 3"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Se détourner du Dieu vivant par un cœur mauvais et incrédule",
+        "Oublier de payer la dîme au temple de Jérusalem",
+        "Refuser de quitter la maison de ses parents",
+        "Négliger la lecture des psaumes le sabbat"
+      ],
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 4.1 exhorte à craindre qu'aucun ne paraisse être venu trop tard.",
+      "chapter": 4,
+      "reference": "Hébreux 4.1",
+      "prompt": "Quelle attitude l'auteur recommande-t-il au lecteur, tandis que la promesse d'entrer dans le repos subsiste encore ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Commence par « Craignons donc ».",
+      "verse_start": 1,
+      "id": "Heb-04-001",
+      "tags": [
+        "repos",
+        "promesse"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Se réjouir sans crainte",
+        "Craindre de paraître arrivé trop tard",
+        "Attendre sans rien faire",
+        "Demander un signe visible"
+      ],
+      "verse_end": 1,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 4.2 précise que la parole ne trouva pas de foi chez ceux qui l'entendirent.",
+      "chapter": 4,
+      "reference": "Hébreux 4.2",
+      "prompt": "Pourquoi la parole annoncée à ceux de l'Exode ne leur a-t-elle servi de rien ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "Heb-04-002",
+      "tags": [
+        "foi",
+        "parole"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Elle n'avait jamais été prononcée",
+        "Elle n'a pas trouvé de foi chez ceux qui l'ont entendue",
+        "Elle était écrite dans une langue inconnue",
+        "Elle était destinée à d'autres peuples"
+      ],
+      "verse_end": 2,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 4.3 affirme que les œuvres de Dieu étaient achevées depuis la création du monde.",
+      "chapter": 4,
+      "reference": "Hébreux 4.3",
+      "prompt": "Depuis quand les œuvres de Dieu étaient-elles achevées, selon ce passage ?",
+      "type": "mcq",
+      "answer": 2,
+      "passage_hint": null,
+      "verse_start": 3,
+      "id": "Heb-04-003",
+      "tags": [
+        "création",
+        "repos"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Depuis la sortie d'Égypte",
+        "Depuis la montée au Sinaï",
+        "Depuis la création du monde",
+        "Depuis la mort de Moïse"
+      ],
+      "verse_end": 3,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 4.1-3 relie la promesse de repos, la foi et l'achèvement des œuvres de Dieu.",
+      "chapter": 4,
+      "reference": "Hébreux 4.1-3",
+      "prompt": "Associez chaque expression à ce qu'elle désigne dans ce passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Le repos promis",
+          "right": "Entrer dans le repos de Dieu"
+        },
+        {
+          "left": "Ceux qui ont cru",
+          "right": "Ceux qui entrent dans le repos"
+        },
+        {
+          "left": "Les œuvres achevées",
+          "right": "Depuis la création du monde"
+        }
+      ],
+      "verse_start": 1,
+      "id": "Heb-04-004",
+      "tags": [
+        "repos",
+        "foi"
+      ],
+      "book_id": "Heb",
+      "verse_end": 3,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 4.3-6 : création, repos du septième jour, désobéissance du peuple, puis le repos reste réservé.",
+      "chapter": 4,
+      "reference": "Hébreux 4.4-6",
+      "items": [
+        "La création du monde et l'achèvement des œuvres",
+        "Dieu se repose le septième jour",
+        "La désobéissance de ceux à qui la promesse fut faite",
+        "La promesse de repos reste réservée à quelques-uns"
+      ],
+      "prompt": "Remettez dans l'ordre chronologique ces événements évoqués dans le passage.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 4,
+      "id": "Heb-04-005",
+      "tags": [
+        "chronologie",
+        "repos"
+      ],
+      "book_id": "Heb",
+      "verse_end": 6,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 4.12 affirme au contraire que la parole de Dieu est vivante et efficace.",
+      "chapter": 4,
+      "reference": "Hébreux 4.12",
+      "prompt": "Vrai ou faux : selon Hébreux 4.12, la parole de Dieu est morte et sans effet sur les cœurs.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 12,
+      "id": "Heb-04-006",
+      "tags": [
+        "parole"
+      ],
+      "book_id": "Heb",
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 4.14 présente Jésus comme le Fils de Dieu, grand souverain sacrificateur.",
+      "chapter": 4,
+      "reference": "Hébreux 4.14-15",
+      "prompt": "Nous avons un grand souverain sacrificateur qui a traversé les cieux : Jésus, le Fils de ____.",
+      "type": "fill_fact",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 14,
+      "id": "Heb-04-007",
+      "tags": [
+        "christologie",
+        "sacerdoce"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "David",
+        "Dieu",
+        "Abraham",
+        "Moïse"
+      ],
+      "verse_end": 15,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le souverain sacrificateur est pris parmi les hommes, offre des sacrifices pour les péchés et doit être appelé de Dieu comme Aaron (Hébreux 5.1-4).",
+      "chapter": 5,
+      "reference": "Hébreux 5.1-4",
+      "prompt": "Associe chaque élément à sa fonction ou à son caractère selon la description de l'épître aux Hébreux.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": "Lis les versets 1 à 4 sur le rôle du souverain sacrificateur.",
+      "pairs": [
+        {
+          "left": "Souverain sacrificateur",
+          "right": "Pris du milieu des hommes"
+        },
+        {
+          "left": "Offrandes et sacrifices",
+          "right": "Pour les péchés"
+        },
+        {
+          "left": "Aaron",
+          "right": "Appelé de Dieu"
+        }
+      ],
+      "verse_start": 1,
+      "id": "Heb-05-001",
+      "tags": [
+        "sacerdoce",
+        "Aaron",
+        "sacrifices"
+      ],
+      "book_id": "Heb",
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "L'auteur décrit le Christ qui offrit des prières avec de grands cris et avec larmes (Hébreux 5.7).",
+      "chapter": 5,
+      "reference": "Hébreux 5.7-8",
+      "prompt": "Dans les jours de sa chair, il a présenté des prières avec de grands cris et des ____ à celui qui pouvait le sauver de la mort.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 7,
+      "id": "Heb-05-002",
+      "tags": [
+        "prière",
+        "Christ",
+        "passion"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "larmes",
+        "chants",
+        "offrandes",
+        "louanges"
+      ],
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 5.7-9 présente la prière, l'exaucement, l'apprentissage par la souffrance puis la perfection qui mène au salut éternel.",
+      "chapter": 5,
+      "reference": "Hébreux 5.7-10",
+      "items": [
+        "Il offre des prières et supplications avec larmes",
+        "Il est exaucé à cause de sa piété",
+        "Il apprend l'obéissance par ses souffrances",
+        "Il est élevé à la perfection et devient l'auteur d'un salut éternel"
+      ],
+      "prompt": "Remets ces étapes de la vie du Christ décrites dans ce passage dans leur ordre logique.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 7,
+      "id": "Heb-05-003",
+      "tags": [
+        "Christ",
+        "obéissance",
+        "salut"
+      ],
+      "book_id": "Heb",
+      "verse_end": 10,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 5.5 précise que Christ ne s'est pas attribué cette gloire mais la tient de celui qui lui a dit : Tu es mon Fils.",
+      "chapter": 5,
+      "reference": "Hébreux 5.5",
+      "prompt": "Vrai ou faux : Christ s'est attribué lui-même la gloire de devenir souverain sacrificateur sans l'avoir reçue de Dieu.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "Heb-05-004",
+      "tags": [
+        "Christ",
+        "sacerdoce"
+      ],
+      "book_id": "Heb",
+      "verse_end": 5,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 5.13-14 dit que celui qui est au lait est un enfant, tandis que la nourriture solide est pour les hommes faits.",
+      "chapter": 5,
+      "reference": "Hébreux 5.12-14",
+      "prompt": "Vrai ou faux : Selon ce passage, les chrétiens qui n'ont besoin que de lait spirituel sont décrits comme des hommes faits.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 12,
+      "id": "Heb-05-005",
+      "tags": [
+        "maturité",
+        "enseignement"
+      ],
+      "book_id": "Heb",
+      "verse_end": 14,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 5.3 explique que c'est à cause de sa faiblesse qu'il doit offrir des sacrifices pour lui-même comme pour le peuple.",
+      "chapter": 5,
+      "reference": "Hébreux 5.2-3",
+      "prompt": "Pourquoi le souverain sacrificateur doit-il offrir des sacrifices pour ses propres péchés ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "Heb-05-006",
+      "tags": [
+        "faiblesse",
+        "sacerdoce"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Parce qu'il est lui-même faible",
+        "Parce qu'il n'a jamais été choisi par Dieu",
+        "Parce qu'il sert uniquement les anges",
+        "Parce qu'il ne connaît pas la loi"
+      ],
+      "verse_end": 3,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 5.11 dit qu'ils sont devenus lents à comprendre, alors qu'ils devraient déjà être des maîtres (5.12).",
+      "chapter": 5,
+      "reference": "Hébreux 5.11-12",
+      "prompt": "Quel reproche l'auteur adresse-t-il à ses lecteurs au sujet de leur compréhension ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 11,
+      "id": "Heb-05-007",
+      "tags": [
+        "compréhension",
+        "reproche"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Ils sont devenus lents à comprendre",
+        "Ils ont trop étudié les oracles",
+        "Ils refusent de prier",
+        "Ils ne connaissent pas Melchisédek"
+      ],
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 6.1 parle de ne pas poser de nouveau le fondement du renoncement aux œuvres mortes.",
+      "chapter": 6,
+      "reference": "Hébreux 6.1-2",
+      "prompt": "Les auteurs énumèrent des « éléments » de la doctrine : la foi en Dieu, la doctrine des baptêmes, l'imposition des mains, la résurrection des morts et le jugement éternel, qu'il ne faut pas poser de nouveau comme ____ de la vie chrétienne.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Hébreux 6.1-2 : éléments de la parole de Christ",
+      "verse_start": 1,
+      "id": "Heb-06-001",
+      "tags": [
+        "doctrine",
+        "fondement"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "fondement",
+        "bâtiment",
+        "toit",
+        "rideau"
+      ],
+      "verse_end": 2,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 6.4-5 énumère ces expériences spirituelles avant la chute évoquée au verset 6.",
+      "chapter": 6,
+      "reference": "Hébreux 6.4-6",
+      "prompt": "Associe chaque élément à la notion correspondante dans le passage sur ceux qui sont tombés.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "le don céleste",
+          "right": "une grâce reçue de Dieu"
+        },
+        {
+          "left": "la bonne parole de Dieu",
+          "right": "la vérité entendue"
+        },
+        {
+          "left": "les puissances du siècle à venir",
+          "right": "les réalités de la vie future"
+        }
+      ],
+      "verse_start": 4,
+      "id": "Heb-06-002",
+      "tags": [
+        "expériences",
+        "chute"
+      ],
+      "book_id": "Heb",
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 6.8 : si elle produit des épines et des chardons, elle est réprouvée.",
+      "chapter": 6,
+      "reference": "Hébreux 6.7-8",
+      "prompt": "Dans l'image de la terre qui reçoit la pluie, que produit une terre réprouvée ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 7,
+      "id": "Heb-06-003",
+      "tags": [
+        "image",
+        "agriculture"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Des épines et des chardons",
+        "Une herbe utile",
+        "Du blé mûr",
+        "Des fleurs"
+      ],
+      "verse_end": 8,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 6.13 : ne pouvant jurer par un plus grand que lui, il jura par lui-même.",
+      "chapter": 6,
+      "reference": "Hébreux 6.13-15",
+      "prompt": "Par qui Dieu a-t-il juré lorsqu'il a fait la promesse à Abraham ?",
+      "type": "mcq",
+      "answer": 2,
+      "passage_hint": null,
+      "verse_start": 13,
+      "id": "Heb-06-004",
+      "tags": [
+        "abraham",
+        "serment"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Par un plus grand que lui",
+        "Par la terre",
+        "Par lui-même",
+        "Par les anges"
+      ],
+      "verse_end": 15,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 6.19 présente l'espérance comme une ancre de l'âme, sûre et solide.",
+      "chapter": 6,
+      "reference": "Hébreux 6.19-20",
+      "prompt": "À quoi l'espérance est-elle comparée dans ce passage ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 18,
+      "id": "Heb-06-005",
+      "tags": [
+        "image",
+        "espérance"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Une ancre de l'âme",
+        "Un bouclier",
+        "Une lampe",
+        "Un trône"
+      ],
+      "verse_end": 20,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 6.12 exhorte à imiter ceux qui héritent des promesses par la foi et la persévérance.",
+      "chapter": 6,
+      "reference": "Hébreux 6.11-12",
+      "prompt": "Que doivent imiter les destinataires, selon l'exhortation ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 11,
+      "id": "Heb-06-006",
+      "tags": [
+        "exhortation",
+        "foi"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Ceux qui, par la foi et la persévérance, héritent des promesses",
+        "Les rois de la terre",
+        "Les prêtres lévitiques",
+        "Les marchands de Tyr"
+      ],
+      "verse_end": 12,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 6.9-10 suit cet enchaînement : après les avertissements, l'espérance puis l'assurance de la justice de Dieu.",
+      "chapter": 6,
+      "reference": "Hébreux 6.9-10",
+      "items": [
+        "Les auteurs parlent avec sévérité",
+        "Ils disent attendre des choses meilleures pour leurs lecteurs",
+        "Ils affirment que Dieu n'oublie pas le travail accompli",
+        "Ils rappellent l'amour montré pour le nom de Dieu"
+      ],
+      "prompt": "Remets dans l'ordre les étapes du raisonnement de l'auteur tel qu'il apparaît dans ces versets.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "Heb-06-007",
+      "tags": [
+        "raisonnement"
+      ],
+      "book_id": "Heb",
+      "verse_end": 10,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 6.20 précise qu'il est souverain sacrificateur selon l'ordre de Melchisédek, et non d'Aaron.",
+      "chapter": 6,
+      "reference": "Hébreux 6.20",
+      "prompt": "Vrai ou faux : Jésus est entré au-delà du voile comme sacrificateur selon l'ordre d'Aaron.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": "Hébreux 6.20 : ordre de Melchisédek",
+      "verse_start": 20,
+      "id": "Heb-06-008",
+      "tags": [
+        "melchisédek",
+        "sacerdoce"
+      ],
+      "book_id": "Heb",
+      "verse_end": 20,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Le nom Melchisédek signifie roi de justice, et Salem signifie paix (Hébreux 7.2).",
+      "chapter": 7,
+      "reference": "Hébreux 7.1-2",
+      "prompt": "Associez chaque titre ou fonction de Melchisédek à sa signification selon le texte.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": "Pensez aux versets où l'auteur explique la signification du nom de ce roi.",
+      "pairs": [
+        {
+          "left": "Roi de justice",
+          "right": "Sens de son nom"
+        },
+        {
+          "left": "Roi de Salem",
+          "right": "Roi de paix"
+        },
+        {
+          "left": "Sacrificateur du Dieu Très-Haut",
+          "right": "Fonction sacerdotale"
+        }
+      ],
+      "verse_start": 1,
+      "id": "Heb-07-001",
+      "tags": [
+        "Melchisédek",
+        "titres"
+      ],
+      "book_id": "Heb",
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Abraham donne la dîme à Melchisédek, qui le bénit (Hébreux 7.4-6).",
+      "chapter": 7,
+      "reference": "Hébreux 7.4-6",
+      "prompt": "Associez chaque personnage à la relation qu'il entretient avec la dîme dans ce passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Abraham",
+          "right": "A donné la dîme du butin"
+        },
+        {
+          "left": "Melchisédek",
+          "right": "A reçu la dîme d'Abraham"
+        },
+        {
+          "left": "Lévi",
+          "right": "Perçoit la dîme sur ses frères"
+        }
+      ],
+      "verse_start": 4,
+      "id": "Heb-07-002",
+      "tags": [
+        "dîme",
+        "Lévi",
+        "Abraham"
+      ],
+      "book_id": "Heb",
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "L'auteur raisonne d'abord sur l'insuffisance lévitique, puis sur le nouveau sacerdoce et le changement de loi (Hébreux 7.11-12).",
+      "chapter": 7,
+      "reference": "Hébreux 7.11-12",
+      "items": [
+        "La perfection n'avait pu venir par le sacerdoce lévitique",
+        "Il faut un autre sacrificateur selon l'ordre de Melchisédek",
+        "Le sacerdoce étant changé, la loi change aussi"
+      ],
+      "prompt": "Remettez ces étapes de l'argumentation de l'auteur dans l'ordre où elles apparaissent.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "verse_start": 11,
+      "id": "Heb-07-003",
+      "tags": [
+        "argumentation",
+        "sacerdoce"
+      ],
+      "book_id": "Heb",
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le serment divin distingue Jésus des Lévites et fonde une alliance meilleure (Hébreux 7.20-22).",
+      "chapter": 7,
+      "reference": "Hébreux 7.20-22",
+      "items": [
+        "Les Lévites deviennent sacrificateurs sans serment",
+        "Jésus devient sacrificateur avec serment de Dieu",
+        "Jésus est le garant d'une alliance plus excellente"
+      ],
+      "prompt": "Placez ces éléments dans l'ordre logique du raisonnement sur le serment.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "verse_start": 20,
+      "id": "Heb-07-004",
+      "tags": [
+        "serment",
+        "alliance"
+      ],
+      "book_id": "Heb",
+      "verse_end": 22,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jésus s'est offert lui-même une fois pour toutes (Hébreux 7.27).",
+      "chapter": 7,
+      "reference": "Hébreux 7.26-27",
+      "prompt": "Le souverain sacrificateur Jésus n'a pas besoin d'offrir chaque jour des sacrifices, car il s'est offert lui-même une ____ pour toutes.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 26,
+      "id": "Heb-07-005",
+      "tags": [
+        "sacrifice",
+        "Jésus"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "fois",
+        "semaine",
+        "année",
+        "nuit"
+      ],
+      "verse_end": 27,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Le texte dit que Melchisédek est sans père, sans mère, sans généalogie (Hébreux 7.3).",
+      "chapter": 7,
+      "reference": "Hébreux 7.3",
+      "prompt": "Vrai ou faux : Le texte affirme que Melchisédek a un père et une mère connus.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 3,
+      "id": "Heb-07-006",
+      "tags": [
+        "Melchisédek"
+      ],
+      "book_id": "Heb",
+      "verse_end": 3,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Il est sorti de Juda, tribu dont Moïse n'a rien dit pour le sacerdoce (Hébreux 7.14).",
+      "chapter": 7,
+      "reference": "Hébreux 7.14",
+      "prompt": "Vrai ou faux : Il est notoire que notre Seigneur est sorti de la tribu de Lévi.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 14,
+      "id": "Heb-07-007",
+      "tags": [
+        "tribus",
+        "Juda"
+      ],
+      "book_id": "Heb",
+      "verse_end": 14,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Les percepteurs de dîme sont des hommes mortels, tandis que Melchisédek est attesté vivant (Hébreux 7.8).",
+      "chapter": 7,
+      "reference": "Hébreux 7.7-8",
+      "prompt": "Selon ce passage, qui perçoit la dîme dans le cas de Melchisédek, celui dont il est attesté qu'il est vivant ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 7,
+      "id": "Heb-07-008",
+      "tags": [
+        "dîme",
+        "mortalité"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Des hommes mortels",
+        "Abraham lui-même",
+        "Les fils de Lévi",
+        "Un ange du Seigneur"
+      ],
+      "verse_end": 8,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Jésus demeure éternellement et possède un sacerdoce non transmissible (Hébreux 7.24).",
+      "chapter": 7,
+      "reference": "Hébreux 7.24-25",
+      "prompt": "Pourquoi le sacerdoce de Jésus n'est-il pas transmissible selon ce passage ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 24,
+      "id": "Heb-07-009",
+      "tags": [
+        "sacerdoce",
+        "éternité"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Parce qu'il demeure éternellement",
+        "Parce qu'il est sans mère",
+        "Parce que la loi l'interdit",
+        "Parce qu'il vient de Lévi"
+      ],
+      "verse_end": 25,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 8.2 : le ministère se déroule dans le véritable tabernacle, dressé par le Seigneur et non par un homme.",
+      "chapter": 8,
+      "reference": "Hébreux 8.1-2",
+      "prompt": "Vrai ou faux : selon Hébreux 8, le souverain sacrificateur officie dans le sanctuaire terrestre, sur un autel fait de main d'homme.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Heb-08-001",
+      "tags": [
+        "sacerdoce",
+        "sanctuaire"
+      ],
+      "book_id": "Heb",
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 8.5 cite l'ordre donné à Moïse : faire toute chose d'après le modèle montré sur la montagne.",
+      "chapter": 8,
+      "reference": "Hébreux 8.5",
+      "prompt": "Le culte terrestre n'est qu'une image et une ombre des choses célestes ; Moïse devait faire tout d'après le ____ qui lui avait été montré sur la montagne.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Le verset 5 mentionne la montagne et le tabernacle.",
+      "verse_start": 5,
+      "id": "Heb-08-002",
+      "tags": [
+        "tabernacle",
+        "Moïse"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "modèle",
+        "rouleau",
+        "vêtement",
+        "prix"
+      ],
+      "verse_end": 5,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 8.6 : l'alliance plus excellente est établie sur de meilleures promesses.",
+      "chapter": 8,
+      "reference": "Hébreux 8.6",
+      "prompt": "Sur quoi, selon Hébreux 8.6, la nouvelle alliance a-t-elle été établie ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 6,
+      "id": "Heb-08-003",
+      "tags": [
+        "alliance",
+        "promesses"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Sur de meilleures promesses",
+        "Sur un nombre de sacrifices accru",
+        "Sur la richesse du temple",
+        "Sur la circoncision des enfants"
+      ],
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 8.9 : les pères n'ont pas persévéré dans l'alliance faite lors de la sortie d'Égypte.",
+      "chapter": 8,
+      "reference": "Hébreux 8.8-9",
+      "prompt": "Pourquoi l'auteur explique-t-il que l'alliance ancienne est ancienne, ou peut-être dépassée, dans le contexte de Jérémie cité en Hébreux 8 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 8,
+      "id": "Heb-08-004",
+      "tags": [
+        "alliance",
+        "Jérémie"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Parce que le peuple n'a pas persévéré dans l'alliance",
+        "Parce que Moïse est mort",
+        "Parce que la terre promise a été perdue",
+        "Parce que les lévites ont été supprimés"
+      ],
+      "verse_end": 9,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 8.10-12 développe ces trois promesses : loi intérieure, pardon des péchés et connaissance universelle du Seigneur.",
+      "chapter": 8,
+      "reference": "Hébreux 8.10-12",
+      "prompt": "Associe chaque élément de la nouvelle alliance à ce qui est dit en Hébreux 8.10-12.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Les lois",
+          "right": "Mises dans l'esprit et écrites dans le cœur"
+        },
+        {
+          "left": "Le pardon",
+          "right": "Les iniquités pardonnées"
+        },
+        {
+          "left": "La connaissance de Dieu",
+          "right": "Connue du plus petit au plus grand"
+        }
+      ],
+      "verse_start": 10,
+      "id": "Heb-08-005",
+      "tags": [
+        "nouvelle alliance",
+        "Jérémie"
+      ],
+      "book_id": "Heb",
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le modèle de Moïse (8.5) précède la promesse de Jérémie (8.8) ; le verset 13 conclut sur l'ancienne alliance.",
+      "chapter": 8,
+      "reference": "Hébreux 8.1-13",
+      "items": [
+        "Le souverain sacrificateur siège à la droite de la majesté",
+        "Moïse reçoit le modèle du tabernacle sur la montagne",
+        "Jérémie annonce une alliance nouvelle",
+        "L'ancienne alliance est déclarée vieillie et près de disparaître"
+      ],
+      "prompt": "Remets dans l'ordre les étapes du raisonnement de l'auteur en Hébreux 8.",
+      "type": "order_events",
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Heb-08-006",
+      "tags": [
+        "raisonnement",
+        "alliance"
+      ],
+      "book_id": "Heb",
+      "verse_end": 13,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Le lieu saint renfermait le chandelier, la table et les pains de proposition (Hébreux 9.2).",
+      "chapter": 9,
+      "reference": "Hébreux 9.2",
+      "prompt": "Dans la partie antérieure du tabernacle, appelée le lieu saint, quels objets se trouvent ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "Heb-09-001",
+      "tags": [
+        "tabernacle",
+        "lieu saint"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Le chandelier, la table et les pains de proposition",
+        "L'arche, la manne et la verge d'Aaron",
+        "Les chérubins, le propitiatoire et l'autel",
+        "Le voile, les tables et le vase d'or"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Dans l'arche se trouvaient le vase d'or avec la manne, la verge d'Aaron qui avait fleuri et les tables de l'alliance (Hébreux 9.4).",
+      "chapter": 9,
+      "reference": "Hébreux 9.4",
+      "prompt": "Que contenait l'arche de l'alliance selon Hébreux 9.4 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 4,
+      "id": "Heb-09-002",
+      "tags": [
+        "arche",
+        "alliance"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Le vase de manne, la verge d'Aaron et les tables de l'alliance",
+        "Seulement les pains de proposition",
+        "Le chandelier et l'autel des parfums",
+        "Les sacrifices d'animaux et l'eau de purification"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le souverain sacrificateur entrait seul une fois par an dans le saint des saints (Hébreux 9.7).",
+      "chapter": 9,
+      "reference": "Hébreux 9.7",
+      "prompt": "Combien de fois par an le souverain sacrificateur entrait-il dans la seconde partie du tabernacle ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 7,
+      "id": "Heb-09-003",
+      "tags": [
+        "souverain sacrificateur",
+        "culte"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Une fois par an",
+        "Une fois par mois",
+        "Chaque jour de sabbat",
+        "Une fois par semaine"
+      ],
+      "verse_end": 7,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Christ est entré une fois pour toutes avec son propre sang, obtenant une rédemption éternelle (Hébreux 9.12).",
+      "chapter": 9,
+      "reference": "Hébreux 9.12",
+      "prompt": "Avec quoi Christ est-il entré dans le lieu très saint, selon Hébreux 9.12 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Pensez au contraste avec les sacrifices de l'ancienne alliance.",
+      "verse_start": 12,
+      "id": "Heb-09-004",
+      "tags": [
+        "Christ",
+        "rédemption"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Avec son propre sang",
+        "Avec le sang des boucs",
+        "Avec le sang des veaux",
+        "Avec de l'eau et de l'hysope"
+      ],
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Moïse prit le sang des veaux et des boucs et en fit l'aspersion sur le livre et sur le peuple (Hébreux 9.19-20).",
+      "chapter": 9,
+      "reference": "Hébreux 9.19-20",
+      "prompt": "Qui a fait l'aspersion du sang sur le livre et sur tout le peuple lors de l'inauguration de la première alliance ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 19,
+      "id": "Heb-09-005",
+      "tags": [
+        "Moïse",
+        "alliance"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Moïse",
+        "Aaron",
+        "Josué",
+        "Samuel"
+      ],
+      "verse_end": 20,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Sans effusion de sang il n'y a pas de pardon (Hébreux 9.22).",
+      "chapter": 9,
+      "reference": "Hébreux 9.22",
+      "prompt": "Selon la loi, sans quel élément n'y a-t-il pas de pardon ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 22,
+      "id": "Heb-09-006",
+      "tags": [
+        "pardon",
+        "sang"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Sans effusion de sang",
+        "Sans offrande de grains",
+        "Sans jeûne et sans prière",
+        "Sans encens brûlé"
+      ],
+      "verse_end": 22,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Le passage suit l'ordre : création, apparition unique de Christ à la fin des siècles, mort unique de l'homme, puis seconde apparition (Hébreux 9.26-28).",
+      "chapter": 9,
+      "reference": "Hébreux 9.26-28",
+      "items": [
+        "La création du monde",
+        "Christ paraît une seule fois à la fin des siècles",
+        "Il est réservé aux hommes de mourir une seule fois",
+        "Christ apparaîtra une seconde fois pour le salut"
+      ],
+      "prompt": "Remettez dans l'ordre les événements évoqués dans Hébreux 9.26-28.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 26,
+      "id": "Heb-09-007",
+      "tags": [
+        "chronologie",
+        "fin des temps"
+      ],
+      "book_id": "Heb",
+      "verse_end": 28,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Christ est médiateur, la mort intervient pour le rachat des transgressions, et les appelés reçoivent l'héritage (Hébreux 9.15).",
+      "chapter": 9,
+      "reference": "Hébreux 9.15",
+      "prompt": "Associez chaque élément à sa fonction selon Hébreux 9.15.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Christ",
+          "right": "médiateur de la nouvelle alliance"
+        },
+        {
+          "left": "Ceux qui sont appelés",
+          "right": "reçoivent l'héritage éternel"
+        },
+        {
+          "left": "La mort",
+          "right": "rachat des transgressions de la première alliance"
+        }
+      ],
+      "verse_start": 15,
+      "id": "Heb-09-008",
+      "tags": [
+        "alliance",
+        "médiateur"
+      ],
+      "book_id": "Heb",
+      "verse_end": 15,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Le texte dit que les hommes meurent une seule fois, après quoi vient le jugement (Hébreux 9.27).",
+      "chapter": 9,
+      "reference": "Hébreux 9.27",
+      "prompt": "Vrai ou faux : selon Hébreux 9.27, il est réservé aux hommes de mourir plusieurs fois avant le jugement.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 27,
+      "id": "Heb-09-009",
+      "tags": [
+        "jugement",
+        "mort"
+      ],
+      "book_id": "Heb",
+      "verse_end": 27,
+      "difficulty": 1
+    },
+    {
+      "explanation": "La loi n'est qu'une ombre des biens à venir, non leur image parfaite (Hébreux 10.1).",
+      "chapter": 10,
+      "reference": "Hébreux 10.1",
+      "prompt": "Vrai ou faux : selon Hébreux 10.1, la loi possède une ombre des biens à venir, et non l'exacte représentation des choses.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Heb-10-001",
+      "tags": [
+        "loi",
+        "ombre",
+        "typologie"
+      ],
+      "book_id": "Heb",
+      "verse_end": 1,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Il est impossible que le sang des taureaux et des boucs ôte les péchés (Hébreux 10.4).",
+      "chapter": 10,
+      "reference": "Hébreux 10.4",
+      "prompt": "Vrai ou faux : selon Hébreux 10.4, le sang des taureaux et des boucs peut ôter les péchés.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 4,
+      "id": "Heb-10-002",
+      "tags": [
+        "sacrifices",
+        "péché"
+      ],
+      "book_id": "Heb",
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le Christ dit : « Voici, je viens (…) pour faire, ô Dieu, ta volonté » (Hébreux 10.7).",
+      "chapter": 10,
+      "reference": "Hébreux 10.5-7",
+      "prompt": "Selon le passage cité en Hébreux 10.5-7, quelle parole du Christ entrant dans le monde exprime son obéissance ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "Heb-10-003",
+      "tags": [
+        "Christ",
+        "volonté de Dieu"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "« Voici, je viens pour faire ta volonté, ô Dieu »",
+        "« Que ta main soit forte sur moi »",
+        "« Mon Père, éloigne cette coupe de moi »",
+        "« Tu seras mon témoin à Jérusalem »"
+      ],
+      "verse_end": 7,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Il s'est assis pour toujours à la droite de Dieu (Hébreux 10.12).",
+      "chapter": 10,
+      "reference": "Hébreux 10.12",
+      "prompt": "Après avoir offert un seul sacrifice pour les péchés, où le Christ s'est-il assis ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 12,
+      "id": "Heb-10-004",
+      "tags": [
+        "ascension",
+        "sacrifice unique"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "À la droite de Dieu, pour toujours",
+        "Au pied de la croix, en prière",
+        "Dans le temple, près du voile",
+        "Sur le mont des Oliviers, en attente"
+      ],
+      "verse_end": 12,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Dieu dit : « Je ne me souviendrai plus de leurs péchés ni de leurs iniquités » (Hébreux 10.17).",
+      "chapter": 10,
+      "reference": "Hébreux 10.17",
+      "prompt": "Dans la nouvelle alliance annoncée en Hébreux 10.16-17, de quoi Dieu dit-il qu'il ne se souviendra plus ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 17,
+      "id": "Heb-10-005",
+      "tags": [
+        "alliance",
+        "pardon"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Des péchés et des iniquités du peuple",
+        "Des promesses faites à Abraham",
+        "Des noms des douze tribus",
+        "Des sacrifices offerts au temple"
+      ],
+      "verse_end": 17,
+      "difficulty": 2
+    },
+    {
+      "explanation": "« Souvenez-vous de ces premiers jours (…) » (Hébreux 10.32).",
+      "chapter": 10,
+      "reference": "Hébreux 10.32-34",
+      "prompt": "Quel souvenir l'auteur demande-t-il à ses lecteurs de garder, en Hébreux 10.32-34 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 32,
+      "id": "Heb-10-006",
+      "tags": [
+        "persévérance",
+        "souvenir"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Leurs premiers jours après avoir été éclairés, dans la souffrance et la compassion",
+        "Leur baptême au bord du Jourdain",
+        "Le départ de leur premier pasteur",
+        "La destruction de Jérusalem par les Romains"
+      ],
+      "verse_end": 34,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le texte suit cet ordre logique : route, entrée par le sang, approche sincère, corps lavé (Hébreux 10.19-22).",
+      "chapter": 10,
+      "reference": "Hébreux 10.19-22",
+      "items": [
+        "Le Christ inaugure une route nouvelle au travers du voile",
+        "Nous avons une libre entrée dans le sanctuaire par son sang",
+        "Nous nous approchons avec un cœur sincère et la foi",
+        "Notre corps est lavé d'une eau pure"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites en Hébreux 10.19-22 pour l'approche de Dieu.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 19,
+      "id": "Heb-10-007",
+      "tags": [
+        "approche de Dieu",
+        "sanctuaire"
+      ],
+      "book_id": "Heb",
+      "verse_end": 22,
+      "difficulty": 2
+    },
+    {
+      "explanation": "L'auteur enchaîne ces exhortations dans cet ordre (Hébreux 10.23-25).",
+      "chapter": 10,
+      "reference": "Hébreux 10.24-25",
+      "items": [
+        "Retenir fermement la profession de notre espérance",
+        "Veiller les uns sur les autres",
+        "Exciter à la charité et aux bonnes œuvres",
+        "Ne pas abandonner notre assemblée"
+      ],
+      "prompt": "Remets dans l'ordre les exhortations pratiques d'Hébreux 10.23-25.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 24,
+      "id": "Heb-10-008",
+      "tags": [
+        "exhortation",
+        "assemblée"
+      ],
+      "book_id": "Heb",
+      "verse_end": 25,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Ces trois affirmations sont citées en Hébreux 10.30-31 dans cet ordre de sens.",
+      "chapter": 10,
+      "reference": "Hébreux 10.30-31",
+      "prompt": "Associe chaque citation à sa signification dans Hébreux 10.30-31.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "« A moi la vengeance »",
+          "right": "Dieu se réserve le jugement"
+        },
+        {
+          "left": "« Le Seigneur jugera son peuple »",
+          "right": "Dieu exerce la justice envers les siens"
+        },
+        {
+          "left": "« Tomber entre les mains du Dieu vivant »",
+          "right": "Une chose terrible à vivre"
+        }
+      ],
+      "verse_start": 30,
+      "id": "Heb-10-009",
+      "tags": [
+        "jugement",
+        "vengeance"
+      ],
+      "book_id": "Heb",
+      "verse_end": 31,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 10.38 cite Habacuc : « Et mon juste vivra par la foi ».",
+      "chapter": 10,
+      "reference": "Hébreux 10.36-39",
+      "prompt": "Et mon juste vivra par la ____ ; mais, s'il se retire, mon âme ne prend pas plaisir en lui.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 36,
+      "id": "Heb-10-010",
+      "tags": [
+        "foi",
+        "citation"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "foi",
+        "loi",
+        "crainte",
+        "prière"
+      ],
+      "verse_end": 39,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 11.1 définit la foi comme une ferme assurance des choses espérées et une démonstration de celles qu'on ne voit pas.",
+      "chapter": 11,
+      "reference": "Hébreux 11.1",
+      "prompt": "Vrai ou faux : selon Hébreux 11.1, la foi est la ferme assurance des choses qu'on espère.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": "Définition de la foi au début du chapitre.",
+      "verse_start": 1,
+      "id": "Heb-11-001",
+      "tags": [
+        "foi",
+        "définition"
+      ],
+      "book_id": "Heb",
+      "verse_end": 1,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 11.4 mentionne qu'Abel offrit un sacrifice plus excellent que celui de Caïn.",
+      "chapter": 11,
+      "reference": "Hébreux 11.4",
+      "prompt": "Quel fils d'Adam offrit à Dieu un sacrifice plus excellent que celui de son frère, par la foi ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Premier exemple de foi cité après Hénoch… pardon, après la définition.",
+      "verse_start": 4,
+      "id": "Heb-11-002",
+      "tags": [
+        "Abel",
+        "sacrifice"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Seth",
+        "Abel",
+        "Énoch",
+        "Noé"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 11.5 rapporte qu'Énoch fut enlevé pour ne point voir la mort.",
+      "chapter": 11,
+      "reference": "Hébreux 11.5",
+      "prompt": "Quel patriarche fut enlevé par Dieu sans voir la mort, par la foi ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "Heb-11-003",
+      "tags": [
+        "Énoch",
+        "enlèvement"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Énoch",
+        "Élie",
+        "Mathusalem",
+        "Lamek"
+      ],
+      "verse_end": 5,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 11.7 désigne Noé, qui construisit l'arche pour sauver sa famille.",
+      "chapter": 11,
+      "reference": "Hébreux 11.7",
+      "prompt": "Divinement averti, il construisit une arche pour sauver sa famille : c'était ____.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 7,
+      "id": "Heb-11-004",
+      "tags": [
+        "Noé",
+        "arche"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Noé",
+        "Abraham",
+        "Moïse",
+        "Joseph"
+      ],
+      "verse_end": 7,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 11.9-10 décrit les patriarches vivant sous des tentes et attendant la cité bâtie par Dieu.",
+      "chapter": 11,
+      "reference": "Hébreux 11.9-10",
+      "prompt": "Vrai ou faux : Abraham, Isaac et Jacob habitaient sous des tentes dans la terre promise, attendant une cité aux solides fondements.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "Heb-11-005",
+      "tags": [
+        "patriarches",
+        "tentes"
+      ],
+      "book_id": "Heb",
+      "verse_end": 10,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 11.17, 20, 21 et 22 rapportent ces actes de foi respectifs.",
+      "chapter": 11,
+      "reference": "Hébreux 11.17-19",
+      "prompt": "Associe chaque personnage à l'acte de foi rapporté dans Hébreux 11.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Abraham",
+          "right": "offrit Isaac lors de l'épreuve"
+        },
+        {
+          "left": "Isaac",
+          "right": "bénit Jacob et Ésaü"
+        },
+        {
+          "left": "Jacob",
+          "right": "bénit les fils de Joseph en mourant"
+        },
+        {
+          "left": "Joseph",
+          "right": "donna des ordres au sujet de ses os"
+        }
+      ],
+      "verse_start": 17,
+      "id": "Heb-11-006",
+      "tags": [
+        "patriarches",
+        "foi"
+      ],
+      "book_id": "Heb",
+      "verse_end": 19,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 11.24 précise que Moïse refusa d'être appelé fils de la fille de Pharaon.",
+      "chapter": 11,
+      "reference": "Hébreux 11.23-24",
+      "prompt": "Par la foi, Moïse refusa d'être appelé fils de la fille de ____.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 23,
+      "id": "Heb-11-007",
+      "tags": [
+        "Moïse",
+        "Égypte"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Pharaon",
+        "Hérode",
+        "Nabuchodonosor",
+        "Cyrus"
+      ],
+      "verse_end": 24,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 11.31 cite Rahab la prostituée, épargnée pour avoir accueilli les espions.",
+      "chapter": 11,
+      "reference": "Hébreux 11.30-31",
+      "prompt": "Quelle femme, qui avait reçu les espions avec bienveillance, ne périt pas avec les rebelles ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 30,
+      "id": "Heb-11-008",
+      "tags": [
+        "Rahab",
+        "Jéricho"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Déborah",
+        "Rahab",
+        "Ruth",
+        "Hulda"
+      ],
+      "verse_end": 31,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 11.23-28 suit l'ordre naissance, refus à la cour, sortie d'Égypte, puis la Pâque.",
+      "chapter": 11,
+      "reference": "Hébreux 11.32-34",
+      "items": [
+        "Moïse caché trois mois à sa naissance",
+        "Moïse refuse d'être fils de la fille de Pharaon",
+        "Moïse quitte l'Égypte",
+        "Moïse fait la Pâque"
+      ],
+      "prompt": "Remets dans l'ordre chronologique ces épisodes de la vie de Moïse tels qu'évoqués en Hébreux 11.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 32,
+      "id": "Heb-11-009",
+      "tags": [
+        "Moïse",
+        "chronologie"
+      ],
+      "book_id": "Heb",
+      "verse_end": 34,
+      "difficulty": 3
+    },
+    {
+      "explanation": "La foi d'Abraham le conduisit à offrir Isaac, puis Isaac et Jacob posèrent des bénédictions par la foi (Hébreux 11.17, 20, 21).",
+      "chapter": 11,
+      "reference": "Hébreux 11.17-19",
+      "prompt": "Associe chaque patriarche ou prophète à l'épreuve ou au fait de foi qui lui est attribué dans Hébreux 11.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Abraham",
+          "right": "offrit Isaac lors de l'épreuve"
+        },
+        {
+          "left": "Isaac",
+          "right": "bénit Jacob et Ésaü en vue des choses à venir"
+        },
+        {
+          "left": "Jacob",
+          "right": "bénit chacun des fils de Joseph en mourant"
+        }
+      ],
+      "verse_start": 17,
+      "id": "Heb-11-010",
+      "tags": [
+        "patriarches",
+        "foi",
+        "bénédictions"
+      ],
+      "book_id": "Heb",
+      "verse_end": 19,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 12.2 : nous devons avoir les regards sur Jésus, le chef et le consommateur de la foi.",
+      "chapter": 12,
+      "reference": "Hébreux 12.1-2",
+      "prompt": "D'après l'épître aux Hébreux, qui est « le chef et le consommateur de la foi » vers qui il faut tourner son regard ?",
+      "type": "mcq",
+      "answer": 2,
+      "passage_hint": "Pensez au passage où l'auteur invite à courir avec persévérance.",
+      "verse_start": 1,
+      "id": "Heb-12-001",
+      "tags": [
+        "foi",
+        "persévérance"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Abraham",
+        "Moïse",
+        "Jésus",
+        "David"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Hébreux 12.2 : il a souffert la croix en vue de la joie qui lui était réservée.",
+      "chapter": 12,
+      "reference": "Hébreux 12.2",
+      "prompt": "En vue de quelle réalité Jésus a-t-il enduré la croix, selon Hébreux 12.2 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "Heb-12-002",
+      "tags": [
+        "croix",
+        "joie"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "La joie qui lui était réservée",
+        "La gloire de David",
+        "La paix avec les nations",
+        "Le pardon de Pierre"
+      ],
+      "verse_end": 2,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 12.5-6 cite Proverbes 3.11-12 : « Mon fils, ne méprise pas le châtiment du Seigneur ».",
+      "chapter": 12,
+      "reference": "Hébreux 12.5-6",
+      "prompt": "Quel livre de l'Ancien Testament est cité pour rappeler que le Seigneur châtie ceux qu'il aime ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Le passage cite une exhortation adressée « comme à des fils ».",
+      "verse_start": 5,
+      "id": "Heb-12-003",
+      "tags": [
+        "châtiment",
+        "citation"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Les Proverbes",
+        "Le Lévitique",
+        "Le Deutéronome",
+        "Les Psaumes"
+      ],
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 12.16 : Ésaü, qui pour un mets vendit son droit d'aînesse.",
+      "chapter": 12,
+      "reference": "Hébreux 12.16-17",
+      "prompt": "Quel fils d'Isaac vendit son droit d'aînesse pour un plat de nourriture ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 16,
+      "id": "Heb-12-004",
+      "tags": [
+        "Ésaü",
+        "droit d'aînesse"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Jacob",
+        "Ésaü",
+        "Ismaël",
+        "Benjamin"
+      ],
+      "verse_end": 17,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 12.24 : Jésus est le médiateur de la nouvelle alliance.",
+      "chapter": 12,
+      "reference": "Hébreux 12.22-24",
+      "prompt": "Quel est, selon Hébreux 12.24, le médiateur de la nouvelle alliance ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 22,
+      "id": "Heb-12-005",
+      "tags": [
+        "alliance",
+        "médiateur"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Moïse",
+        "Jésus",
+        "Élie",
+        "Melchisédek"
+      ],
+      "verse_end": 24,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 12.18-21 décrit la montagne embrasée, le retentissement de la trompette et la frayeur de Moïse.",
+      "chapter": 12,
+      "reference": "Hébreux 12.18-21",
+      "prompt": "Associez chaque élément de la scène du Sinaï à sa description en Hébreux 12.18-21.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Une montagne embrasée par le feu",
+          "right": "Le lieu qu'on ne pouvait toucher"
+        },
+        {
+          "left": "La trompette",
+          "right": "Le signal retentissant"
+        },
+        {
+          "left": "Moïse",
+          "right": "Celui qui dit être épouvanté et tout tremblant"
+        }
+      ],
+      "verse_start": 18,
+      "id": "Heb-12-006",
+      "tags": [
+        "Sinaï",
+        "frayeur"
+      ],
+      "book_id": "Heb",
+      "verse_end": 21,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 12.22-24 associe Sion, les anges et le sang de l'aspersion qui parle mieux que celui d'Abel.",
+      "chapter": 12,
+      "reference": "Hébreux 12.22-24",
+      "prompt": "Associez chaque réalité de la cité céleste à ce qui la décrit en Hébreux 12.22-24.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "La montagne de Sion",
+          "right": "La cité du Dieu vivant"
+        },
+        {
+          "left": "Les myriades",
+          "right": "Le chœur des anges"
+        },
+        {
+          "left": "Le sang de l'aspersion",
+          "right": "Il parle mieux que celui d'Abel"
+        }
+      ],
+      "verse_start": 22,
+      "id": "Heb-12-007",
+      "tags": [
+        "Sion",
+        "anges"
+      ],
+      "book_id": "Heb",
+      "verse_end": 24,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 12.12-14 suit cet ordre : fortifier, suivre des voies droites, rechercher la paix puis la sanctification.",
+      "chapter": 12,
+      "reference": "Hébreux 12.12-14",
+      "items": [
+        "Fortifier les mains languissantes et les genoux affaiblis",
+        "Suivre des voies droites avec les pieds",
+        "Rechercher la paix avec tous",
+        "Rechercher la sanctification"
+      ],
+      "prompt": "Remettez dans l'ordre les exhortations pratiques de Hébreux 12.12-14.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 12,
+      "id": "Heb-12-008",
+      "tags": [
+        "exhortation"
+      ],
+      "book_id": "Heb",
+      "verse_end": 14,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 12.25-27 présente d'abord l'ébranlement passé, puis la promesse, le changement et enfin la permanence.",
+      "chapter": 12,
+      "reference": "Hébreux 12.25-27",
+      "items": [
+        "La voix de Dieu ébranle la terre",
+        "Dieu promet d'ébranler encore la terre et le ciel",
+        "Les choses ébranlables sont changées",
+        "Les choses inébranlables subsistent"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de l'annonce divine de Hébreux 12.25-27.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 25,
+      "id": "Heb-12-009",
+      "tags": [
+        "ébranlement",
+        "promesse"
+      ],
+      "book_id": "Heb",
+      "verse_end": 27,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Hébreux 12.29 : car notre Dieu est aussi un feu dévorant.",
+      "chapter": 12,
+      "reference": "Hébreux 12.29",
+      "prompt": "Vrai ou faux : selon Hébreux 12.29, notre Dieu est aussi un feu dévorant.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 29,
+      "id": "Heb-12-010",
+      "tags": [
+        "Dieu",
+        "feu"
+      ],
+      "book_id": "Heb",
+      "verse_end": 29,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Le verset parle de l'hospitalité exercée sans savoir qu'il s'agit d'anges (Hébreux 13.2).",
+      "chapter": 13,
+      "reference": "Hébreux 13.2",
+      "prompt": "Vrai ou faux : Hébreux 13.2 affirme que certains ont logé des anges sans le savoir grâce à leur hospitalité.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "Heb-13-001",
+      "tags": [
+        "hospitalité",
+        "anges"
+      ],
+      "book_id": "Heb",
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Le texte exhorte au contraire à ne pas se livrer à l'amour de l'argent (Hébreux 13.5).",
+      "chapter": 13,
+      "reference": "Hébreux 13.5",
+      "prompt": "Vrai ou faux : selon Hébreux 13.5, il faut se livrer à l'amour de l'argent pour être heureux.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "Heb-13-002",
+      "tags": [
+        "argent",
+        "contentement"
+      ],
+      "book_id": "Heb",
+      "verse_end": 5,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Le verset dit « et éternellement » (Hébreux 13.8).",
+      "chapter": 13,
+      "reference": "Hébreux 13.8",
+      "prompt": "Jésus-Christ est le même hier, aujourd'hui, et ____.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 8,
+      "id": "Heb-13-003",
+      "tags": [
+        "Christ",
+        "éternité"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "éternellement",
+        "demain",
+        "pour toujours ici-bas",
+        "jusqu'à la fin des temps"
+      ],
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 13.14 parle de la cité « qui est à venir ».",
+      "chapter": 13,
+      "reference": "Hébreux 13.14",
+      "prompt": "Nous n'avons point ici-bas de cité permanente, mais nous cherchons celle qui est à ____.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 14,
+      "id": "Heb-13-004",
+      "tags": [
+        "espérance",
+        "cité"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "venir",
+        "Jérusalem",
+        "la droite de Dieu",
+        "Babylone"
+      ],
+      "verse_end": 14,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le verset demande d'imiter leur foi, après avoir considéré la fin de leur vie (Hébreux 13.7).",
+      "chapter": 13,
+      "reference": "Hébreux 13.7",
+      "prompt": "Que doivent imiter les fidèles selon Hébreux 13.7 chez leurs conducteurs ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 7,
+      "id": "Heb-13-005",
+      "tags": [
+        "conducteurs",
+        "foi"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Leur foi",
+        "Leurs richesses",
+        "Leur origine",
+        "Leur éloquence"
+      ],
+      "verse_end": 7,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le texte dit qu'ils veillent « comme devant en rendre compte » (Hébreux 13.17).",
+      "chapter": 13,
+      "reference": "Hébreux 13.17",
+      "prompt": "Pourquoi les conducteurs veillent-ils sur les âmes selon Hébreux 13.17 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 17,
+      "id": "Heb-13-006",
+      "tags": [
+        "conducteurs",
+        "responsabilité"
+      ],
+      "book_id": "Heb",
+      "choices": [
+        "Comme devant en rendre compte",
+        "Pour obtenir des offrandes",
+        "Par simple devoir de charge",
+        "Pour rester à la tête de l'assemblée"
+      ],
+      "verse_end": 17,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Chaque exhortation correspond au verset indiqué (Hébreux 13.1, 13.3, 13.15).",
+      "chapter": 13,
+      "reference": "Hébreux 13.1-16",
+      "prompt": "Associe chaque exhortation à son verset dans le chapitre 13.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Persévérer dans l'amour fraternel",
+          "right": "Hébreux 13.1"
+        },
+        {
+          "left": "Souvenir des prisonniers",
+          "right": "Hébreux 13.3"
+        },
+        {
+          "left": "Offrir sans cesse un sacrifice de louange",
+          "right": "Hébreux 13.15"
+        }
+      ],
+      "verse_start": 1,
+      "id": "Heb-13-007",
+      "tags": [
+        "exhortations"
+      ],
+      "book_id": "Heb",
+      "verse_end": 16,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Hébreux 13.9 : ne pas se laisser entraîner par des doctrines étrangères, car le cœur doit être affermi par la grâce et non par des aliments.",
+      "chapter": 13,
+      "reference": "Hébreux 13.9",
+      "items": [
+        "Ne pas se laisser entraîner par des doctrines diverses et étrangères",
+        "Le cœur est affermi par la grâce",
+        "Les aliments extérieurs n'ont servi de rien à ceux qui s'y attachaient"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de l'avertissement d'Hébreux 13.9 : une exhortation, sa raison, puis son fondement.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": "Lire la phrase complète de Hébreux 13.9.",
+      "verse_start": 9,
+      "id": "Heb-13-008",
+      "tags": [
+        "doctrine",
+        "grâce",
+        "exhortation"
+      ],
+      "book_id": "Heb",
+      "verse_end": 9,
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,6024 @@
+{
+  "book_id": "1Kgs",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "Qui est la jeune fille choisie pour réchauffer le roi David vieillissant ?",
+      "id": "1Kgs-01-001",
+      "explanation": "Abischag, la Sunamite, est recherchée dans tout Israël pour soigner le roi (1 Rois 1.3-4).",
+      "chapter": 1,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Cherche la jeune fille belle trouvée dans le territoire d'Israël.",
+      "reference": "1 Rois 1.1-4",
+      "verse_start": 1,
+      "choices": [
+        "Abischag la Sunamite",
+        "Bath-Schéba",
+        "Haggith",
+        "Rizpa"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "David",
+        "personnages"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel fils de David s'empare du pouvoir en se proclamant roi ?",
+      "id": "1Kgs-01-002",
+      "explanation": "Adonija, fils de Haggith, se dit : « C'est moi qui serai roi ! » (1 Rois 1.5).",
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Le fils né après Absalom.",
+      "reference": "1 Rois 1.5-6",
+      "verse_start": 5,
+      "choices": [
+        "Absalom",
+        "Adonija",
+        "Salomon",
+        "Amnon"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "Adonija",
+        "usurpation"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : le sacrificateur Tsadok et le prophète Nathan soutiennent le parti d'Adonija.",
+      "id": "1Kgs-01-003",
+      "explanation": "Tsadok, Nathan, Benaja et les vaillants hommes de David ne suivent pas Adonija (1 Rois 1.8).",
+      "chapter": 1,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 1.7-8",
+      "verse_start": 7,
+      "verse_end": 8,
+      "tags": [
+        "Tsadok",
+        "Nathan"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Près de quelle pierre Adonija organise-t-il son banquet de sacrifices ?",
+      "id": "1Kgs-01-004",
+      "explanation": "Adonija tue des animaux près de la pierre de Zohéleth, à côté d'En-Roguel (1 Rois 1.9).",
+      "chapter": 1,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Près de la source En-Roguel.",
+      "reference": "1 Rois 1.9-10",
+      "verse_start": 9,
+      "choices": [
+        "La pierre de Zohéleth",
+        "La pierre d'Ebenezer",
+        "La pierre de Béthel",
+        "La pierre de Guihon"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "lieux",
+        "Adonija"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : David promet solennellement que Salomon régnera après lui.",
+      "id": "1Kgs-01-005",
+      "explanation": "David jure par l'Éternel que Salomon régnera et s'assiéra sur son trône (1 Rois 1.30).",
+      "chapter": 1,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 1.28-31",
+      "verse_start": 28,
+      "verse_end": 31,
+      "tags": [
+        "David",
+        "serment"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les actions ordonnées par David pour l'intronisation de Salomon.",
+      "id": "1Kgs-01-006",
+      "explanation": "David ordonne de faire monter Salomon sur sa mule, descendre à Guihon, l'oindre, puis sonner de la trompette (1 Rois 1.33-34).",
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Faire monter Salomon sur la mule du roi",
+        "Descendre à Guihon",
+        "Sonner de la trompette et crier « Vive le roi Salomon ! »",
+        "L'oindre pour roi sur Israël"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 1.33-35",
+      "verse_start": 33,
+      "verse_end": 35,
+      "tags": [
+        "Salomon",
+        "intronisation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque personnage à son rôle dans l'onction de Salomon.",
+      "id": "1Kgs-01-007",
+      "explanation": "Tsadok oint Salomon avec la corne d'huile ; Nathan et Benaja l'accompagnent (1 Rois 1.38-39).",
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Tsadok",
+          "right": "Prend la corne d'huile et oint Salomon"
+        },
+        {
+          "left": "Nathan",
+          "right": "Accompagne Tsadok pour l'onction à Guihon"
+        },
+        {
+          "left": "Benaja",
+          "right": "Commande l'escorte avec les Kéréthiens et les Péléthiens"
+        }
+      ],
+      "reference": "1 Rois 1.38-40",
+      "verse_start": 38,
+      "verse_end": 40,
+      "tags": [
+        "onction",
+        "personnages"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel fils du sacrificateur Abiathar annonce à Adonija la proclamation de Salomon ?",
+      "id": "1Kgs-01-008",
+      "explanation": "Jonathan, fils d'Abiathar, rapporte à Adonija que Salomon a été fait roi (1 Rois 1.42-43).",
+      "chapter": 1,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Le messager qui apporte les nouvelles.",
+      "reference": "1 Rois 1.41-45",
+      "verse_start": 41,
+      "choices": [
+        "Jonathan",
+        "Ahimaaz",
+        "Guéber",
+        "Éliab"
+      ],
+      "verse_end": 45,
+      "tags": [
+        "Jonathan",
+        "Adonija"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Adonija, craignant Salomon, saisit les ____ de l'autel.",
+      "id": "1Kgs-01-009",
+      "explanation": "Adonija saisit les cornes de l'autel par peur de Salomon (1 Rois 1.50).",
+      "chapter": 1,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 1.49-50",
+      "verse_start": 49,
+      "choices": [
+        "cornes",
+        "portes",
+        "pierres",
+        "marches"
+      ],
+      "verse_end": 50,
+      "tags": [
+        "Adonija",
+        "autel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle condition Salomon pose-t-il pour épargner Adonija ?",
+      "id": "1Kgs-01-010",
+      "explanation": "Salomon déclare : « S'il se montre un honnête homme, il ne tombera pas à terre un de ses cheveux » (1 Rois 1.52).",
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Une condition sur la conduite future d'Adonija.",
+      "reference": "1 Rois 1.51-52",
+      "verse_start": 51,
+      "choices": [
+        "Qu'il quitte Jérusalem",
+        "Qu'il se montre un honnête homme",
+        "Qu'il rende les troupeaux",
+        "Qu'il épouse Abischag"
+      ],
+      "verse_end": 52,
+      "tags": [
+        "Salomon",
+        "Adonija"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Que demande le roi Salomon à Adonija après l'avoir fait descendre de l'autel ?",
+      "id": "1Kgs-01-011",
+      "explanation": "Salomon lui dit : « Va dans ta maison » (1 Rois 1.53).",
+      "chapter": 1,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 1.53",
+      "verse_start": 53,
+      "choices": [
+        "D'aller dans sa maison",
+        "De partir en exil",
+        "De servir dans l'armée",
+        "De se présenter devant le sacrificateur"
+      ],
+      "verse_end": 53,
+      "tags": [
+        "Salomon",
+        "Adonija"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Remets dans l'ordre les actions accomplies pour l'intronisation de Salomon.",
+      "id": "1Kgs-01-012",
+      "explanation": "Après l'ordre de David (v. 33-35) et l'acquiescement de Benaja (v. 36), Salomon est mené à Guihon, oint par Tsadok, puis acclamé (v. 38-39).",
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Benaja acquiesce : « Amen ! »",
+        "Salomon est conduit à Guihon sur la mule du roi",
+        "Tsadok prend la corne d'huile et oint Salomon",
+        "Le peuple crie : « Vive le roi Salomon ! »"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 1.33-39",
+      "verse_start": 33,
+      "verse_end": 39,
+      "tags": [
+        "David",
+        "Salomon",
+        "Guihon",
+        "intronisation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque personnage à son rôle dans le passage.",
+      "id": "1Kgs-02-001",
+      "explanation": "David donne ses ordres à Salomon (1 Rois 2.1) ; les rôles des autres sont rappelés plus loin (2.5, 2.8).",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "David",
+          "right": "roi mourant qui donne ses instructions"
+        },
+        {
+          "left": "Salomon",
+          "right": "fils appelé à succéder à David"
+        },
+        {
+          "left": "Joab",
+          "right": "chef de l'armée dont David rappelle les crimes"
+        },
+        {
+          "left": "Schimeï",
+          "right": "homme qui a maudit David"
+        }
+      ],
+      "reference": "1 Rois 2.1-4",
+      "verse_start": 1,
+      "verse_end": 4,
+      "tags": [
+        "personnages",
+        "instructions"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Associe chaque victime de Joab au chef qu'il représentait.",
+      "id": "1Kgs-02-002",
+      "explanation": "Abner et Amasa sont présentés comme chefs militaires (2.5, 2.32) ; Barzillaï et Schimeï sont décrits en 2.7-8.",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Abner",
+          "right": "chef de l'armée d'Israël"
+        },
+        {
+          "left": "Amasa",
+          "right": "chef de l'armée de Juda"
+        },
+        {
+          "left": "Barzillaï",
+          "right": "Galaadite qui a soutenu David"
+        },
+        {
+          "left": "Schimeï",
+          "right": "Benjamite qui a maudit David"
+        }
+      ],
+      "reference": "1 Rois 2.5-9",
+      "verse_start": 5,
+      "verse_end": 9,
+      "tags": [
+        "personnages",
+        "militaire"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque acteur de la scène au rôle qu'il joue lors de la mort de Joab.",
+      "id": "1Kgs-02-003",
+      "explanation": "Joab saisit les cornes de l'autel (2.28), Benaja le frappe (2.34), Salomon l'ordonne (2.29), Abiathar est destitué (2.27).",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Joab",
+          "right": "se réfugie auprès de l'autel"
+        },
+        {
+          "left": "Benaja",
+          "right": "exécute l'ordre du roi"
+        },
+        {
+          "left": "Salomon",
+          "right": "donne l'ordre de frapper"
+        },
+        {
+          "left": "Abiathar",
+          "right": "sacrificateur déposé"
+        }
+      ],
+      "reference": "1 Rois 2.28-34",
+      "verse_start": 28,
+      "verse_end": 34,
+      "tags": [
+        "personnages",
+        "autel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "David fut enterré dans la ville de ____.",
+      "id": "1Kgs-02-004",
+      "explanation": "Il est dit que David fut enterré dans la ville de David, c'est-à-dire Jérusalem (1 Rois 2.10).",
+      "chapter": 2,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 2.10-12",
+      "verse_start": 10,
+      "choices": [
+        "Hébron",
+        "Jérusalem",
+        "Silo",
+        "Gath"
+      ],
+      "verse_end": 12,
+      "tags": [
+        "lieux",
+        "mort"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "David régna sur Israël pendant ____ ans au total.",
+      "id": "1Kgs-02-005",
+      "explanation": "Sept ans à Hébron et trente-trois à Jérusalem font quarante ans (1 Rois 2.11).",
+      "chapter": 2,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 2.11",
+      "verse_start": 11,
+      "choices": [
+        "sept",
+        "trente-trois",
+        "quarante",
+        "soixante"
+      ],
+      "verse_end": 11,
+      "tags": [
+        "chiffres",
+        "règne"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Adonija vient voir Bath-Schéba en lui annonçant de mauvaises intentions.",
+      "id": "1Kgs-02-006",
+      "explanation": "Il répond qu'il vient dans des intentions paisibles (1 Rois 2.13).",
+      "chapter": 2,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 2.13-14",
+      "verse_start": 13,
+      "verse_end": 14,
+      "tags": [
+        "dialogue",
+        "Adonija"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Salomon reste assis sur son trône lorsque sa mère arrive, sans se lever pour elle.",
+      "id": "1Kgs-02-007",
+      "explanation": "Salomon se lève, se prosterne devant elle et lui fait place à sa droite (1 Rois 2.19).",
+      "chapter": 2,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 2.19",
+      "verse_start": 19,
+      "verse_end": 19,
+      "tags": [
+        "honneur",
+        "Salomon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui Salomon place-t-il comme sacrificateur à la place d'Abiathar ?",
+      "id": "1Kgs-02-008",
+      "explanation": "Le roi met le sacrificateur Tsadok à la place d'Abiathar (1 Rois 2.35).",
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 2.35",
+      "verse_start": 35,
+      "choices": [
+        "Tsadok",
+        "Nathan",
+        "Jehojada",
+        "Schimeï"
+      ],
+      "verse_end": 35,
+      "tags": [
+        "sacerdoce"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ordre donné à Schimeï pour éviter la mort ?",
+      "id": "1Kgs-02-009",
+      "explanation": "Schimeï doit rester à Jérusalem et ne pas passer le torrent de Cédron (1 Rois 2.36-37).",
+      "chapter": 2,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 2.36-38",
+      "verse_start": 36,
+      "choices": [
+        "Quitter Jérusalem pour toujours",
+        "Rester à Jérusalem et ne pas franchir le torrent de Cédron",
+        "Aller vivre à Gath",
+        "Servir dans l'armée de Benaja"
+      ],
+      "verse_end": 38,
+      "tags": [
+        "Schimeï",
+        "interdit"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets ces événements dans l'ordre chronologique.",
+      "id": "1Kgs-02-010",
+      "explanation": "Les serviteurs s'enfuient (2.39), Schimeï part à Gath (2.40), il est convoqué (2.42), puis exécuté (2.46).",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Schimeï part chercher ses serviteurs à Gath",
+        "Deux serviteurs de Schimeï s'enfuient chez Akisch",
+        "Salomon fait convoquer Schimeï pour le confronter",
+        "Benaja frappe Schimeï"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 2.39-46",
+      "verse_start": 39,
+      "verse_end": 46,
+      "tags": [
+        "chronologie",
+        "Schimeï"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Combien d'années David régna-t-il sur Israël au total, selon ce passage ?",
+      "id": "1Kgs-02-011",
+      "explanation": "Le texte précise que le règne de David fut de quarante ans, dont sept à Hébron et trente-trois à Jérusalem (1 Rois 2.11).",
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Regarde le verset qui fait le total des années de règne.",
+      "reference": "1 Rois 2.10-11",
+      "verse_start": 10,
+      "choices": [
+        "Quarante ans",
+        "Trente ans",
+        "Sept ans",
+        "Trente-trois ans"
+      ],
+      "verse_end": 11,
+      "tags": [
+        "David",
+        "règne",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur quel trône Salomon s'assit-il au début de son règne, selon ce verset ?",
+      "id": "1Kgs-02-012",
+      "explanation": "Le verset indique que Salomon s'assit sur le trône de David, son père, et que son règne fut très affermi (1 Rois 2.12).",
+      "chapter": 2,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 2.12",
+      "verse_start": 12,
+      "choices": [
+        "Le trône de Saül, son grand-père",
+        "Le trône d'Adonija, son frère",
+        "Le trône de David, son père",
+        "Le trône de Tsadok, le sacrificateur"
+      ],
+      "verse_end": 12,
+      "tags": [
+        "Salomon",
+        "trône",
+        "règne"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Mets dans l'ordre les étapes suivantes du songe de Salomon à Gabaon.",
+      "id": "1Kgs-03-001",
+      "explanation": "Le récit suit cet ordre : sacrifices (3.4), apparition en songe (3.5), demande de Salomon (3.9), promesse divine (3.13).",
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Salomon offre mille holocaustes à Gabaon",
+        "L'Éternel apparaît à Salomon en songe",
+        "Salomon répond en demandant un cœur intelligent",
+        "Dieu promet richesse et gloire à Salomon"
+      ],
+      "passage_hint": "Commence par le sacrifice à Gabaon.",
+      "reference": "1 Rois 3.5",
+      "verse_start": 5,
+      "verse_end": 5,
+      "tags": [
+        "Salomon",
+        "Gabaon",
+        "songe"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Mets dans l'ordre les événements du jugement entre les deux femmes.",
+      "id": "1Kgs-03-002",
+      "explanation": "Les femmes arrivent (3.16), le roi propose la coupure (3.25), la mère intercède (3.26), le roi tranche (3.27).",
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Le roi ordonne de couper l'enfant en deux",
+        "La vraie mère renonce à son droit pour sauver l'enfant",
+        "Le roi attribue l'enfant à la mère qui intercède",
+        "Les deux femmes se présentent devant le roi"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 3.16-28",
+      "verse_start": 16,
+      "verse_end": 28,
+      "tags": [
+        "Salomon",
+        "jugement",
+        "sagesse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Salomon offrait ses sacrifices uniquement dans le temple de Jérusalem.",
+      "id": "1Kgs-03-003",
+      "explanation": "Selon 1 Rois 3.3, il sacrifiait sur les hauts lieux, le temple n'étant pas encore bâti.",
+      "chapter": 3,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 3.3",
+      "verse_start": 3,
+      "verse_end": 3,
+      "tags": [
+        "Salomon",
+        "hauts lieux"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Dieu accorde à Salomon un cœur sage sans équivalent avant ou après lui.",
+      "id": "1Kgs-03-004",
+      "explanation": "Dieu déclare qu'il n'y aura eu personne avant Salomon et qu'on ne verra jamais personne de semblable (1 Rois 3.12).",
+      "chapter": 3,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 3.12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "tags": [
+        "Salomon",
+        "sagesse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans quelle localité Salomon offrit-il mille holocaustes ?",
+      "id": "1Kgs-03-005",
+      "explanation": "Le roi se rendit à Gabaon, principal des hauts lieux, et y offrit mille holocaustes (1 Rois 3.4).",
+      "chapter": 3,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 3.4",
+      "verse_start": 4,
+      "choices": [
+        "Jérusalem",
+        "Gabaon",
+        "Hébron",
+        "Sichem"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "Salomon",
+        "Gabaon"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avec quel souverain Salomon contracta-t-il une alliance par mariage ?",
+      "id": "1Kgs-03-006",
+      "explanation": "Salomon s'allia avec Pharaon, roi d'Égypte, et prit sa fille pour femme (1 Rois 3.1).",
+      "chapter": 3,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 3.1",
+      "verse_start": 1,
+      "choices": [
+        "Le roi de Tyr",
+        "Le roi de Pharaon d'Égypte",
+        "Le roi de Moab",
+        "Le roi d'Assyrie"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "Salomon",
+        "alliance"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que demande Salomon à Dieu au songe de Gabaon ?",
+      "id": "1Kgs-03-007",
+      "explanation": "Salomon demande un cœur intelligent pour juger le peuple et discerner le bien du mal (1 Rois 3.9).",
+      "chapter": 3,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 3.9",
+      "verse_start": 9,
+      "choices": [
+        "Une longue vie et la richesse",
+        "Un cœur intelligent pour juger le peuple",
+        "La défaite de ses ennemis",
+        "La construction rapide du temple"
+      ],
+      "verse_end": 9,
+      "tags": [
+        "Salomon",
+        "songe",
+        "sagesse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque personnage ou élément à son rôle dans le récit du jugement.",
+      "id": "1Kgs-03-008",
+      "explanation": "Les femmes plaident (3.16-22), l'enfant est objet du litige (3.23), l'épée est apportée (3.24), Israël apprend le jugement (3.28).",
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Les deux femmes prostituées",
+          "right": "Plaignantes devant le roi"
+        },
+        {
+          "left": "L'enfant vivant",
+          "right": "Objet du litige"
+        },
+        {
+          "left": "L'épée",
+          "right": "Instrument proposé par le roi"
+        },
+        {
+          "left": "Tout Israël",
+          "right": "Témoin du jugement"
+        }
+      ],
+      "reference": "1 Rois 3.16-28",
+      "verse_start": 16,
+      "verse_end": 28,
+      "tags": [
+        "jugement",
+        "Salomon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour trancher le litige, le roi fait apporter une ____ devant lui et ordonne de couper en deux l'enfant vivant.",
+      "id": "1Kgs-03-009",
+      "explanation": "Salomon demande qu'on lui apporte une épée pour exécuter son jugement (1 Rois 3.24-25).",
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "Le roi ordonne de partager l'enfant en deux.",
+      "reference": "1 Rois 3.24-25",
+      "verse_start": 24,
+      "choices": [
+        "épée",
+        "lance",
+        "hache",
+        "corde"
+      ],
+      "verse_end": 25,
+      "tags": [
+        "jugement",
+        "Salomon",
+        "épée"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel fils du sacrificateur Tsadok est cité en tête de la liste des chefs de Salomon ?",
+      "id": "1Kgs-04-001",
+      "explanation": "Azaria, fils du sacrificateur Tsadok, figure en premier dans la liste des chefs (1 Rois 4.2).",
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 4.2-4",
+      "verse_start": 2,
+      "choices": [
+        "Azaria",
+        "Benaja",
+        "Achischar",
+        "Zabud"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "personnages",
+        "cour de Salomon"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel officier commandait l'armée de Salomon ?",
+      "id": "1Kgs-04-002",
+      "explanation": "Benaja, fils de Jehojada, commandait l'armée (1 Rois 4.4).",
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 4.4",
+      "verse_start": 4,
+      "choices": [
+        "Benaja, fils de Jehojada",
+        "Adoniram, fils d'Abda",
+        "Josaphat, fils d'Achilud",
+        "Achischar"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "fonctions",
+        "armée"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de cors de fleur de farine Salomon consommait-il chaque jour en vivres ?",
+      "id": "1Kgs-04-003",
+      "explanation": "Chaque jour Salomon consommait trente cors de fleur de farine (1 Rois 4.22).",
+      "chapter": 4,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 4.22-23",
+      "verse_start": 22,
+      "choices": [
+        "Dix cors",
+        "Trente cors",
+        "Soixante cors",
+        "Cent cors"
+      ],
+      "verse_end": 23,
+      "tags": [
+        "vie de cour",
+        "nombres"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : pendant le règne de Salomon, Juda et Israël habitaient en sécurité, chacun sous sa vigne et sous son figuier.",
+      "id": "1Kgs-04-004",
+      "explanation": "Le verset décrit la paix et la sécurité de Juda et Israël, de Dan à Beer-Schéba (1 Rois 4.25).",
+      "chapter": 4,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 4.25",
+      "verse_start": 25,
+      "verse_end": 25,
+      "tags": [
+        "paix",
+        "prospérité"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Salomon disposait de quatre mille crèches pour ses chevaux de char.",
+      "id": "1Kgs-04-005",
+      "explanation": "Le texte mentionne quarante mille crèches pour les chevaux destinés à ses chars (1 Rois 4.26).",
+      "chapter": 4,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 4.26",
+      "verse_start": 26,
+      "verse_end": 26,
+      "tags": [
+        "richesses",
+        "chevaux"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage à sa fonction à la cour de Salomon.",
+      "id": "1Kgs-04-006",
+      "explanation": "Chaque personnage occupe la fonction indiquée dans la liste des chefs (1 Rois 4.3-6).",
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Benaja, fils de Jehojada",
+          "right": "commandant de l'armée"
+        },
+        {
+          "left": "Achischar",
+          "right": "chef de la maison du roi"
+        },
+        {
+          "left": "Josaphat, fils d'Achilud",
+          "right": "archiviste"
+        },
+        {
+          "left": "Adoniram, fils d'Abda",
+          "right": "préposé sur les impôts"
+        }
+      ],
+      "reference": "1 Rois 4.2-6",
+      "verse_start": 2,
+      "verse_end": 6,
+      "tags": [
+        "fonctions",
+        "cour de Salomon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre les éléments décrits au sujet de la sagesse de Salomon.",
+      "id": "1Kgs-04-007",
+      "explanation": "Dieu accorde d'abord la sagesse (1 Rois 4.29), la renommée se répand (4.31), puis Salomon compose ses sentences (4.32) et les peuples viennent l'écouter (4.34).",
+      "chapter": 4,
+      "answer": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Dieu donne à Salomon la sagesse et une grande intelligence",
+        "Salomon prononce trois mille sentences et compose mille cinq cantiques",
+        "Des peuples de toute la terre viennent entendre sa sagesse",
+        "Sa renommée se répand parmi les nations d'alentour"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 4.29-34",
+      "verse_start": 29,
+      "verse_end": 34,
+      "tags": [
+        "sagesse",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Juda et Israël étaient très nombreux, pareils au ____ qui est sur le bord de la mer.",
+      "id": "1Kgs-04-008",
+      "explanation": "Le texte compare le nombre du peuple au sable du bord de la mer (1 Rois 4.20).",
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 4.20",
+      "verse_start": 20,
+      "choices": [
+        "sable",
+        "gravier",
+        "rocher",
+        "limon"
+      ],
+      "verse_end": 20,
+      "tags": [
+        "comparaisons",
+        "peuple"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Parmi les intendants de Salomon, quel est le nom de la localité qui apparaît dans la liste du fils de Déker ?",
+      "id": "1Kgs-04-009",
+      "explanation": "Le fils de Déker avait notamment Makats parmi ses localités (1 Rois 4.9).",
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Cherchez la liste des villes attribuées au fils de Déker.",
+      "reference": "1 Rois 4.9",
+      "verse_start": 9,
+      "choices": [
+        "Makats",
+        "Arubboth",
+        "Ramoth",
+        "Mahanaïm"
+      ],
+      "verse_end": 9,
+      "tags": [
+        "intendants",
+        "géographie",
+        "salomon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans le récit de 1 Rois 5.1-6.",
+      "id": "1Kgs-05-001",
+      "explanation": "Hiram, roi de Tyr, avait toujours aimé David (1 Rois 5.1).",
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": "Regardez les premiers versets du chapitre 5.",
+      "pairs": [
+        {
+          "left": "Hiram",
+          "right": "roi de Tyr"
+        },
+        {
+          "left": "Salomon",
+          "right": "fils de David, roi d'Israël"
+        },
+        {
+          "left": "David",
+          "right": "père de Salomon, qui aimait Hiram"
+        }
+      ],
+      "reference": "1 Rois 5.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "tags": [
+        "personnages",
+        "alliance"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi David n'a-t-il pas pu bâtir la maison de l'Éternel, selon Salomon ?",
+      "id": "1Kgs-05-002",
+      "explanation": "David ne put bâtir la maison à cause des guerres, jusqu'à ce que l'Éternel mette ses ennemis sous ses pieds (1 Rois 5.3).",
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Salomon rappelle à Hiram la situation de son père.",
+      "reference": "1 Rois 5.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Il manquait de bois de cèdre",
+        "Les guerres qui l'enveloppaient l'en ont empêché",
+        "Le roi Hiram refusait de l'aider",
+        "Dieu lui avait interdit toute construction"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "David",
+        "temple"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel peuple, selon Salomon, est le plus habile à couper les bois du Liban ?",
+      "id": "1Kgs-05-003",
+      "explanation": "Salomon déclare que personne parmi son peuple ne s'entend à couper les bois comme les Sidoniens (1 Rois 5.6).",
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Salomon demande des cèdres à Hiram.",
+      "reference": "1 Rois 5.6",
+      "verse_start": 6,
+      "choices": [
+        "Les Philistins",
+        "Les Sidoniens",
+        "Les Moabites",
+        "Les Ammonites"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "Liban",
+        "peuples"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qu'éprouve Hiram en entendant les paroles de Salomon ?",
+      "id": "1Kgs-05-004",
+      "explanation": "Hiram eut une grande joie et bénit l'Éternel d'avoir donné à David un fils sage (1 Rois 5.7).",
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Attention à la réaction de Hiram.",
+      "reference": "1 Rois 5.7",
+      "verse_start": 7,
+      "choices": [
+        "De la colère",
+        "De la grande joie",
+        "De la crainte",
+        "De l'indifférence"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "Hiram",
+        "réaction"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Remettez ces étapes dans l'ordre chronologique du récit de 1 Rois 5.",
+      "id": "1Kgs-05-005",
+      "explanation": "Hiram fournit d'abord les bois (5.10), puis Salomon lève la corvée (5.13) et envoie les hommes (5.14); Adoniram est nommé (5.14).",
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Salomon lève trente mille hommes de corvée sur Israël",
+        "Les hommes sont envoyés au Liban, dix mille par mois",
+        "Hiram fournit les bois de cèdre et de cyprès",
+        "Adoniram est préposé sur les hommes de corvée"
+      ],
+      "passage_hint": "Suivez l'ordre des événements dans les versets 10 à 14.",
+      "reference": "1 Rois 5.13-14",
+      "verse_start": 13,
+      "verse_end": 14,
+      "tags": [
+        "chronologie",
+        "corvée"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le roi ordonna d'extraire de grandes et magnifiques pierres de ____ pour les fondements de la maison.",
+      "id": "1Kgs-05-006",
+      "explanation": "Il s'agit de pierres de taille destinées aux fondements de la maison (1 Rois 5.17).",
+      "chapter": 5,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "Le texte parle de pierres travaillées.",
+      "reference": "1 Rois 5.17",
+      "verse_start": 17,
+      "choices": [
+        "taille",
+        "marbre",
+        "bronze",
+        "granit"
+      ],
+      "verse_end": 17,
+      "tags": [
+        "construction",
+        "temple"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque groupe d'ouvriers à sa tâche selon 1 Rois 5.15-16.",
+      "id": "1Kgs-05-007",
+      "explanation": "Ces effectifs sont donnés en 1 Rois 5.15-16.",
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": "Comptez les hommes assignés à chaque tâche.",
+      "pairs": [
+        {
+          "left": "Porteurs de fardeaux",
+          "right": "soixante-dix mille hommes"
+        },
+        {
+          "left": "Tailleurs de pierres",
+          "right": "quatre-vingt mille hommes"
+        },
+        {
+          "left": "Chefs surveillants",
+          "right": "trois mille trois cents"
+        }
+      ],
+      "reference": "1 Rois 5.15-16",
+      "verse_start": 15,
+      "verse_end": 16,
+      "tags": [
+        "effectifs",
+        "organisation"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : Hiram et Salomon firent alliance ensemble après que l'Éternel eut donné la sagesse à Salomon.",
+      "id": "1Kgs-05-008",
+      "explanation": "Il y eut paix entre Hiram et Salomon, et ils firent alliance ensemble (1 Rois 5.12).",
+      "chapter": 5,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 5.12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "tags": [
+        "alliance",
+        "sagesse"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "La construction du temple commence la quatrième année du règne de Salomon, quelle année après la sortie d'Égypte ?",
+      "id": "1Kgs-06-001",
+      "explanation": "Le verset indique la quatre cent quatre-vingtième année après la sortie d'Égypte (1 Rois 6.1).",
+      "chapter": 6,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 6.1",
+      "verse_start": 1,
+      "choices": [
+        "la 300e année",
+        "la 380e année",
+        "la 480e année",
+        "la 580e année"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "temple",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelles sont les dimensions de la maison bâtie pour l'Éternel (longueur, largeur, hauteur en coudées) ?",
+      "id": "1Kgs-06-002",
+      "explanation": "La maison mesurait soixante coudées de longueur, vingt de largeur et trente de hauteur (1 Rois 6.2).",
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 6.2",
+      "verse_start": 2,
+      "choices": [
+        "40, 20, 20",
+        "60, 20, 30",
+        "50, 25, 30",
+        "60, 30, 20"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "temple",
+        "mesures"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Comment s'appelle la structure placée devant le temple, dont la largeur correspond à celle de la maison ?",
+      "id": "1Kgs-06-003",
+      "explanation": "Le portique devant le temple avait vingt coudées de longueur et dix de profondeur (1 Rois 6.3).",
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 6.3",
+      "verse_start": 3,
+      "choices": [
+        "le parvis",
+        "le portique",
+        "le sanctuaire",
+        "l'autel"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "temple",
+        "architecture"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que Salomon bâtit-il contre le mur de la maison, entourant le temple et le sanctuaire ?",
+      "id": "1Kgs-06-004",
+      "explanation": "Il bâtit des étages circulaires qui entouraient les murs, avec des chambres latérales (1 Rois 6.5).",
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 6.5",
+      "verse_start": 5,
+      "choices": [
+        "des terrasses carrées",
+        "des étages circulaires",
+        "des tours fortifiées",
+        "des portiques en pierre"
+      ],
+      "verse_end": 5,
+      "tags": [
+        "temple",
+        "architecture"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi aucun bruit d'outil de fer ne se fit-il entendre pendant la construction de la maison ?",
+      "id": "1Kgs-06-005",
+      "explanation": "On utilisa des pierres toutes taillées, et aucun marteau ni hache ne fut entendu (1 Rois 6.7).",
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 6.7",
+      "verse_start": 7,
+      "choices": [
+        "Les ouvriers travaillaient la nuit",
+        "Les pierres étaient déjà taillées avant d'arriver sur place",
+        "Les outils étaient interdits par le roi",
+        "Le bois de cèdre était assemblé sans clous"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "temple",
+        "construction"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets ces étapes de la construction du temple dans l'ordre chronologique.",
+      "id": "1Kgs-06-006",
+      "explanation": "Les fondements furent posés la quatrième année (6.37), puis le revêtement, la dorure, et l'achèvement la onzième année (6.38).",
+      "chapter": 6,
+      "answer": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Achèvement de la maison dans toutes ses parties",
+        "Pose des fondements de la maison de l'Éternel",
+        "Revêtement intérieur des murs de cèdre",
+        "Dorure de tout le sol"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 6.37-38",
+      "verse_start": 37,
+      "verse_end": 38,
+      "tags": [
+        "temple",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets ces événements du chapitre 6 dans leur ordre d'apparition dans le récit.",
+      "id": "1Kgs-06-007",
+      "explanation": "Le récit suit l'ordre : construction des étages (6.5-6), achèvement et revêtement (6.9-10), parole de l'Éternel (6.11), puis les chérubins (6.23).",
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Salomon achève la maison et la revêt de cèdre",
+        "L'Éternel adresse la parole à Salomon",
+        "Les chérubins de bois d'olivier sont sculptés",
+        "Salomon construit l'étage du milieu"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 6.11-13",
+      "verse_start": 11,
+      "verse_end": 13,
+      "tags": [
+        "temple",
+        "récit"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : l'Éternel promet d'habiter au milieu des enfants d'Israël si Salomon marche selon ses lois.",
+      "id": "1Kgs-06-008",
+      "explanation": "L'Éternel dit qu'il habitera au milieu d'Israël et n'abandonnera pas son peuple si Salomon observe ses commandements (1 Rois 6.12-13).",
+      "chapter": 6,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 6.12-13",
+      "verse_start": 12,
+      "verse_end": 13,
+      "tags": [
+        "alliance",
+        "promesse"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : les deux chérubins du sanctuaire étaient faits de cèdre du Liban.",
+      "id": "1Kgs-06-009",
+      "explanation": "Les chérubins étaient en bois d'olivier sauvage et mesuraient dix coudées de hauteur (1 Rois 6.23).",
+      "chapter": 6,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 6.23",
+      "verse_start": 23,
+      "verse_end": 23,
+      "tags": [
+        "temple",
+        "chérubins"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Salomon couvrit le sanctuaire d'____ pur, ainsi que l'autel de bois de cèdre qui était devant lui.",
+      "id": "1Kgs-06-010",
+      "explanation": "Le sanctuaire fut couvert d'or pur, et l'autel de cèdre fut aussi couvert d'or (1 Rois 6.20).",
+      "chapter": 6,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 6.20",
+      "verse_start": 20,
+      "choices": [
+        "argent",
+        "bronze",
+        "or",
+        "ivoire"
+      ],
+      "verse_end": 20,
+      "tags": [
+        "temple",
+        "or"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque élément de décoration du temple à sa description.",
+      "id": "1Kgs-06-011",
+      "explanation": "Salomon fit sculpter des chérubins, des palmes et des fleurs épanouies sur les murs et les portes (1 Rois 6.29, 6.32).",
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Chérubins",
+          "right": "figures ailées sculptées sur les murs"
+        },
+        {
+          "left": "Palmes",
+          "right": "motifs végétaux sculptés"
+        },
+        {
+          "left": "Fleurs épanouies",
+          "right": "ornements floraux sculptés"
+        }
+      ],
+      "reference": "1 Rois 6.29-30",
+      "verse_start": 29,
+      "verse_end": 30,
+      "tags": [
+        "temple",
+        "décoration"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Salomon mit treize ans à achever sa propre maison.",
+      "id": "1Kgs-07-001",
+      "explanation": "Le verset indique que la construction dura treize ans jusqu'à son achèvement complet (1 Rois 7.1).",
+      "chapter": 7,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": "Chapitre 7, premier verset",
+      "reference": "1 Rois 7.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "tags": [
+        "salomon",
+        "construction"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "De quel bois principal la maison de la forêt du Liban était-elle couverte et soutenue ?",
+      "id": "1Kgs-07-002",
+      "explanation": "Les colonnes et les poutres de la maison de la forêt du Liban sont en cèdre (1 Rois 7.2).",
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Mentions de la forêt du Liban",
+      "reference": "1 Rois 7.2",
+      "verse_start": 2,
+      "choices": [
+        "Le chêne",
+        "Le cèdre",
+        "Le sycomore",
+        "L'olivier"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "architecture",
+        "cèdre"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "On compte quarante-cinq ____ de la maison de la forêt du Liban, disposées quinze par étage.",
+      "id": "1Kgs-07-003",
+      "explanation": "Le texte mentionne quarante-cinq chambres, quinze par étage, couvertes de cèdre (1 Rois 7.3).",
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "Décompte par étage",
+      "reference": "1 Rois 7.3",
+      "verse_start": 3,
+      "choices": [
+        "fenêtres",
+        "chambres",
+        "portes",
+        "colonnes"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "architecture"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien d'étages comptait la maison de la forêt du Liban ?",
+      "id": "1Kgs-07-004",
+      "explanation": "Le verset précise qu'il y avait trois étages, chacun avec des fenêtres (1 Rois 7.4).",
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 7.4",
+      "verse_start": 4,
+      "choices": [
+        "Deux",
+        "Trois",
+        "Quatre",
+        "Cinq"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "architecture",
+        "nombres"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Remets dans l'ordre les parties de la construction telles qu'elles apparaissent dans le récit.",
+      "id": "1Kgs-07-005",
+      "explanation": "Le texte décrit d'abord la maison du Liban, puis le portique des colonnes, le portique du trône et enfin la maison de la fille de Pharaon (1 Rois 7.2-8).",
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "La maison de la forêt du Liban",
+        "Le portique des colonnes",
+        "Le portique du trône",
+        "La maison pour la fille de Pharaon"
+      ],
+      "passage_hint": "Suivre l'ordre des constructions",
+      "reference": "1 Rois 7.6",
+      "verse_start": 6,
+      "verse_end": 6,
+      "tags": [
+        "ordre",
+        "architecture"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "De quelle ville venait l'artisan Hiram appelé par Salomon ?",
+      "id": "1Kgs-07-006",
+      "explanation": "Salomon fit venir Hiram de Tyr ; il était fils d'une veuve de Nephthali (1 Rois 7.13-14).",
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 7.13-14",
+      "verse_start": 13,
+      "choices": [
+        "Sidon",
+        "Tyr",
+        "Byblos",
+        "Jérusalem"
+      ],
+      "verse_end": 14,
+      "tags": [
+        "hiram",
+        "tyr"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Hiram fondit les deux colonnes d'____ du temple, avec leurs chapiteaux.",
+      "id": "1Kgs-07-007",
+      "explanation": "Les colonnes et les chapiteaux sont d'airain, c'est-à-dire de bronze (1 Rois 7.15-16).",
+      "chapter": 7,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "Matériau des colonnes",
+      "reference": "1 Rois 7.15-16",
+      "verse_start": 15,
+      "choices": [
+        "or",
+        "argent",
+        "airain",
+        "bois"
+      ],
+      "verse_end": 16,
+      "tags": [
+        "hiram",
+        "airain"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la contenance approximative de la mer de fonte selon la mesure donnée ?",
+      "id": "1Kgs-07-008",
+      "explanation": "La mer mesure dix coudées d'un bord à l'autre et cinq de hauteur (1 Rois 7.23).",
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Dimensions de la mer",
+      "reference": "1 Rois 7.23",
+      "verse_start": 23,
+      "choices": [
+        "Dix coudées de diamètre",
+        "Vingt coudées de diamètre",
+        "Cent coudées de diamètre",
+        "Cinq coudées de diamètre"
+      ],
+      "verse_end": 23,
+      "tags": [
+        "mer de fonte",
+        "mesures"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : la mer de fonte reposait sur douze taureaux.",
+      "id": "1Kgs-07-009",
+      "explanation": "Le verset dit qu'elle était posée sur douze bœufs, trois tournés vers chaque direction (1 Rois 7.25).",
+      "chapter": 7,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 7.25",
+      "verse_start": 25,
+      "verse_end": 25,
+      "tags": [
+        "mer de fonte"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Où Salomon plaça-t-il l'argent, l'or et les ustensiles consacrés par David son père ?",
+      "id": "1Kgs-07-010",
+      "explanation": "Ces objets consacrés furent mis dans les trésors de la maison de l'Éternel (1 Rois 7.51).",
+      "chapter": 7,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 7.51",
+      "verse_start": 51,
+      "choices": [
+        "Dans le parvis extérieur",
+        "Dans les trésors de la maison de l'Éternel",
+        "Dans la maison de la forêt du Liban",
+        "Dans la plaine du Jourdain"
+      ],
+      "verse_end": 51,
+      "tags": [
+        "trésors",
+        "david"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque élément architectural du temple à sa dimension ou description donnée dans le texte.",
+      "id": "1Kgs-07-011",
+      "explanation": "Les colonnes et chapiteaux d'airain sont mesurés en coudées (1 Rois 7.15-16).",
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": "Regarde la description des deux colonnes d'airain et de leurs chapiteaux.",
+      "pairs": [
+        {
+          "left": "Première colonne d'airain",
+          "right": "dix-huit coudées de hauteur"
+        },
+        {
+          "left": "Chapiteau d'airain",
+          "right": "cinq coudées de hauteur"
+        },
+        {
+          "left": "Seconde colonne d'airain",
+          "right": "circonférence de douze coudées"
+        }
+      ],
+      "reference": "1 Rois 7.15-16",
+      "verse_start": 15,
+      "verse_end": 16,
+      "tags": [
+        "temple",
+        "colonnes",
+        "mesures"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque élément de la mer de fonte à sa caractéristique décrite dans le récit.",
+      "id": "1Kgs-07-012",
+      "explanation": "La mer de fonte est décrite avec ses dimensions et ses douze bœufs (1 Rois 7.23-26).",
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": "Cherche la description de la mer de fonte et de son support.",
+      "pairs": [
+        {
+          "left": "Diamètre d'un bord à l'autre",
+          "right": "dix coudées"
+        },
+        {
+          "left": "Hauteur de la mer",
+          "right": "cinq coudées"
+        },
+        {
+          "left": "Nombre de bœufs qui la soutiennent",
+          "right": "douze"
+        }
+      ],
+      "reference": "1 Rois 7.23-26",
+      "verse_start": 23,
+      "verse_end": 26,
+      "tags": [
+        "temple",
+        "mer de fonte",
+        "mesures"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les étapes de la fabrication des ouvrages d'airain du temple, telles qu'elles sont présentées dans le récit.",
+      "id": "1Kgs-07-013",
+      "explanation": "Le récit présente d'abord les bases, puis les bassins, puis leur placement dans le temple (1 Rois 7.27-39).",
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Fabrication des dix bases d'airain",
+        "Fabrication des dix bassins d'airain",
+        "Placement des bases du côté droit et gauche de la maison",
+        "Mise en place de la mer du côté droit, au sud-est"
+      ],
+      "passage_hint": "Suis l'ordre dans lequel l'auteur décrit la fabrication puis l'installation des ouvrages.",
+      "reference": "1 Rois 7.27-39",
+      "verse_start": 27,
+      "verse_end": 39,
+      "tags": [
+        "temple",
+        "airain",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans quelle ville Salomon rassembla-t-il les anciens d'Israël pour transporter l'arche de l'alliance ?",
+      "id": "1Kgs-08-001",
+      "explanation": "Salomon assembla les anciens à Jérusalem, dans la cité de David (1 Rois 8.1).",
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 8.1",
+      "verse_start": 1,
+      "choices": [
+        "Hébron",
+        "Jérusalem",
+        "Béthel",
+        "Silo"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "arche",
+        "Salomon",
+        "Jérusalem"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel mois de l'année est mentionné pour la réunion auprès du roi Salomon pendant la fête ?",
+      "id": "1Kgs-08-002",
+      "explanation": "Le texte cite le mois d'Éthanim, le septième mois, pendant la fête (1 Rois 8.2).",
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Pense au septième mois de l'année sacrée.",
+      "reference": "1 Rois 8.2",
+      "verse_start": 2,
+      "choices": [
+        "Nisan",
+        "Éthanim",
+        "Tischri",
+        "Sivan"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "fêtes",
+        "calendrier"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui portait l'arche de l'Éternel lors de son transport vers le temple ?",
+      "id": "1Kgs-08-003",
+      "explanation": "Les sacrificateurs portèrent l'arche, avec les Lévites pour les ustensiles (1 Rois 8.3-4).",
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 8.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Les rois d'Israël",
+        "Les sacrificateurs et les Lévites",
+        "Les anciens seulement",
+        "Les chérubins"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "arche",
+        "lévites",
+        "sacrificateurs"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sous quoi l'arche fut-elle placée dans le lieu très saint ?",
+      "id": "1Kgs-08-004",
+      "explanation": "Les prêtres placèrent l'arche sous les ailes des chérubins, qui la couvraient (1 Rois 8.6-7).",
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 8.6-7",
+      "verse_start": 6,
+      "choices": [
+        "Sous un voile de lin",
+        "Sous les ailes des chérubins",
+        "Sous un autel d'airain",
+        "Sous la table des pains"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "arche",
+        "chérubins",
+        "sanctuaire"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que contenait l'arche selon le verset qui rappelle l'alliance faite en Horeb ?",
+      "id": "1Kgs-08-005",
+      "explanation": "Il n'y avait dans l'arche que les deux tables de pierre déposées par Moïse en Horeb (1 Rois 8.9).",
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 8.9",
+      "verse_start": 9,
+      "choices": [
+        "Une coupe d'or et une manne",
+        "Les deux tables de pierre",
+        "Le bâton d'Aaron",
+        "Le livre de la loi entier"
+      ],
+      "verse_end": 9,
+      "tags": [
+        "arche",
+        "Moïse",
+        "Horeb"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel phénomène remplit la maison de l'Éternel lorsque les sacrificateurs sortirent du lieu saint ?",
+      "id": "1Kgs-08-006",
+      "explanation": "La nuée remplit la maison, et la gloire de l'Éternel empêcha les sacrificateurs de rester (1 Rois 8.10-11).",
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 8.10-11",
+      "verse_start": 10,
+      "choices": [
+        "Un feu descendant du ciel",
+        "Une nuée",
+        "Une pluie abondante",
+        "Un tremblement de terre"
+      ],
+      "verse_end": 11,
+      "tags": [
+        "gloire",
+        "nuée",
+        "temple"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Salomon déclara que l'Éternel voulait habiter dans l'obscurité.",
+      "id": "1Kgs-08-007",
+      "explanation": "Salomon dit : L'Éternel veut habiter dans l'obscurité (1 Rois 8.12).",
+      "chapter": 8,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 8.12-13",
+      "verse_start": 12,
+      "verse_end": 13,
+      "tags": [
+        "prière",
+        "Salomon",
+        "nuée"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : Dieu avait choisi une ville particulière parmi les tribus pour y bâtir sa maison dès la sortie d'Égypte.",
+      "id": "1Kgs-08-008",
+      "explanation": "Dieu dit n'avoir choisi aucune ville avant David, mais David pour régner (1 Rois 8.16).",
+      "chapter": 8,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 8.16",
+      "verse_start": 16,
+      "verse_end": 16,
+      "tags": [
+        "choix",
+        "David",
+        "temple"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ce ne sera pas David qui bâtira la maison, mais ton fils sorti de tes ____.",
+      "id": "1Kgs-08-009",
+      "explanation": "Le fils sorti des entrailles de David bâtira la maison au nom de l'Éternel (1 Rois 8.19).",
+      "chapter": 8,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 8.19-20",
+      "verse_start": 19,
+      "choices": [
+        "mains",
+        "entrailles",
+        "rangs",
+        "tentes"
+      ],
+      "verse_end": 20,
+      "tags": [
+        "David",
+        "Salomon",
+        "promesse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque élément à sa place dans la prière de Salomon.",
+      "id": "1Kgs-08-010",
+      "explanation": "Salomon se tient devant l'autel, étend ses mains vers le ciel et loue l'Éternel fidèle à l'alliance (1 Rois 8.22-23).",
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Salomon",
+          "right": "se plaça devant l'autel"
+        },
+        {
+          "left": "Ses mains",
+          "right": "étendues vers le ciel"
+        },
+        {
+          "left": "L'Éternel",
+          "right": "garde l'alliance et la miséricorde"
+        }
+      ],
+      "reference": "1 Rois 8.22-23",
+      "verse_start": 22,
+      "verse_end": 23,
+      "tags": [
+        "prière",
+        "alliance"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les étapes de la prière de Salomon.",
+      "id": "1Kgs-08-011",
+      "explanation": "Après s'être placé devant l'autel, Salomon déclare l'immensité de Dieu, puis demande l'attention divine et l'exaucement (1 Rois 8.22-30).",
+      "chapter": 8,
+      "answer": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Salomon se tient devant l'autel",
+        "Salomon demande que les yeux de Dieu restent ouverts sur la maison",
+        "Salomon affirme que les cieux ne peuvent contenir Dieu",
+        "Salomon demande d'exaucer la prière faite en ce lieu"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 8.27-30",
+      "verse_start": 27,
+      "verse_end": 30,
+      "tags": [
+        "prière",
+        "temple"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets dans l'ordre les situations évoquées par Salomon lorsque le peuple pèche.",
+      "id": "1Kgs-08-012",
+      "explanation": "Salomon évoque d'abord la défaite, puis le retour vers Dieu, la sécheresse et enfin la repentance après le châtiment (1 Rois 8.33-35).",
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Le peuple est battu par l'ennemi",
+        "Le peuple revient à Dieu et prie dans la maison",
+        "Le ciel se ferme et la pluie cesse",
+        "Le peuple se détourne de ses péchés après le châtiment"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 8.33-35",
+      "verse_start": 33,
+      "verse_end": 35,
+      "tags": [
+        "prière",
+        "châtiment",
+        "repentance"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associe chaque demandeur à la demande que Salomon formule pour lui dans sa prière.",
+      "id": "1Kgs-08-013",
+      "explanation": "Salomon élargit la prière du temple aux étrangers, aux captifs et aux combattants israélites (1 Rois 8.41-43, 8.44-45, 8.50).",
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "L'étranger venu d'un pays lointain",
+          "right": "Être exaucé afin que tous les peuples connaissent le nom de l'Éternel"
+        },
+        {
+          "left": "Le peuple vaincu emmené en captivité",
+          "right": "Être pardonné et trouver compassion auprès de ceux qui le retiennent"
+        },
+        {
+          "left": "Le peuple sortant combattre son ennemi",
+          "right": "Que ses prières soient entendues des cieux et qu'il obtienne justice"
+        }
+      ],
+      "reference": "1 Rois 8.41-43",
+      "verse_start": 41,
+      "verse_end": 43,
+      "tags": [
+        "prière",
+        "Salomon",
+        "temple",
+        "étranger"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Après avoir achevé la maison de l'Éternel, Salomon reçut une seconde apparition de l'Éternel, comme à Gabaon.",
+      "id": "1Kgs-09-001",
+      "explanation": "Après l'achèvement du temple, l'Éternel apparaît à Salomon une seconde fois, comme à Gabaon (1 Rois 9.2).",
+      "chapter": 9,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": "Repère le moment où Salomon a achevé ses constructions.",
+      "reference": "1 Rois 9.1-2",
+      "verse_start": 1,
+      "verse_end": 2,
+      "tags": [
+        "apparition",
+        "salomon"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'Éternel dit à Salomon qu'il a sanctifié la maison bâtie pour y mettre à jamais son ____.",
+      "id": "1Kgs-09-002",
+      "explanation": "Il sanctifie la maison pour y placer à jamais son nom (1 Rois 9.3).",
+      "chapter": 9,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "La prière de Salomon est exaucée : quel élément spirituel réside dans la maison ?",
+      "reference": "1 Rois 9.3",
+      "verse_start": 3,
+      "choices": [
+        "temple",
+        "nom",
+        "trône",
+        "autel"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "temple",
+        "promesse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "À quel roi l'Éternel compare-t-il la sincérité de cœur demandée à Salomon ?",
+      "id": "1Kgs-09-003",
+      "explanation": "Salomon est exhorté à marcher comme David son père, avec sincérité et droiture (1 Rois 9.4).",
+      "chapter": 9,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 9.4-5",
+      "verse_start": 4,
+      "choices": [
+        "Saül",
+        "David",
+        "Samuel",
+        "Josué"
+      ],
+      "verse_end": 5,
+      "tags": [
+        "david",
+        "fidélité"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle menace l'Éternel formule-t-il si Israël se détourne de lui pour servir d'autres dieux ?",
+      "id": "1Kgs-09-004",
+      "explanation": "L'Éternel dit qu'il exterminera Israël et rejettera la maison consacrée à son nom (1 Rois 9.7).",
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 9.6-7",
+      "verse_start": 6,
+      "choices": [
+        "Il rejettera la maison consacrée à son nom et exterminera Israël du pays",
+        "Il enverra une famine seulement sur Jérusalem",
+        "Il fera mourir David",
+        "Il donnera le pays aux Égyptiens"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "alliance",
+        "jugement"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque personnage ou lieu à son rôle dans le récit.",
+      "id": "1Kgs-09-005",
+      "explanation": "Hiram fournit cèdres, cyprès et or (9.11), Salomon donne vingt villes en Galilée, Pharaon est beau-père de Salomon (9.16).",
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Hiram",
+          "right": "roi de Tyr qui fournit bois et or"
+        },
+        {
+          "left": "Salomon",
+          "right": "roi qui donne vingt villes en Galilée"
+        },
+        {
+          "left": "Pharaon",
+          "right": "roi d'Égypte, beau-père de Salomon"
+        }
+      ],
+      "reference": "1 Rois 9.10-11",
+      "verse_start": 10,
+      "verse_end": 11,
+      "tags": [
+        "personnages",
+        "alliances"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre chronologique ces événements du récit de Salomon.",
+      "id": "1Kgs-09-006",
+      "explanation": "Corvée pour le temple (9.15), puis vingt ans de construction (9.10), Pharaon capture Guézer (9.16), puis Hiram envoie l'or (9.14).",
+      "chapter": 9,
+      "answer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Pharaon s'empare de Guézer et la donne à sa fille",
+        "Hiram envoie cent vingt talents d'or au roi",
+        "Salomon bâtit les deux maisons en vingt ans",
+        "Salomon lève des hommes de corvée pour le temple"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 9.15-19",
+      "verse_start": 15,
+      "verse_end": 19,
+      "tags": [
+        "chronologie",
+        "construction"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Salomon fit travailler comme esclaves de corvée les descendants des peuples cananéens, mais non les enfants d'____.",
+      "id": "1Kgs-09-007",
+      "explanation": "Les Israélites ne furent pas réduits en esclavage : ils étaient hommes de guerre et officiers (1 Rois 9.22).",
+      "chapter": 9,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "Distingue les peuples autochtones des fils de Jacob.",
+      "reference": "1 Rois 9.20-22",
+      "verse_start": 20,
+      "choices": [
+        "Juda",
+        "Moab",
+        "Israël",
+        "Édom"
+      ],
+      "verse_end": 22,
+      "tags": [
+        "corvée",
+        "peuples"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de fois par an Salomon offrait-il des holocaustes et sacrifices d'actions de grâces sur l'autel ?",
+      "id": "1Kgs-09-008",
+      "explanation": "Salomon offrait trois fois dans l'année holocaustes et sacrifices d'actions de grâces (1 Rois 9.25).",
+      "chapter": 9,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 9.25",
+      "verse_start": 25,
+      "choices": [
+        "Une fois",
+        "Deux fois",
+        "Trois fois",
+        "Quatre fois"
+      ],
+      "verse_end": 25,
+      "tags": [
+        "culte",
+        "sacrifices"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vers quelle région les navires de Salomon et d'Hiram se dirigent-ils pour rapporter de l'or ?",
+      "id": "1Kgs-09-009",
+      "explanation": "Les matelots allèrent à Ophir et en rapportèrent quatre cent vingt talents d'or (1 Rois 9.28).",
+      "chapter": 9,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 9.28",
+      "verse_start": 28,
+      "choices": [
+        "Tarsis",
+        "Ophir",
+        "Saba",
+        "Havila"
+      ],
+      "verse_end": 28,
+      "tags": [
+        "géographie",
+        "or"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : la reine de Séba vint à Jérusalem pour éprouver Salomon par des énigmes.",
+      "id": "1Kgs-10-001",
+      "explanation": "La reine de Séba vint pour l'éprouver par des énigmes, et Salomon put répondre à toutes ses questions (1 Rois 10.1-3).",
+      "chapter": 10,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 10.1-3",
+      "verse_start": 1,
+      "verse_end": 3,
+      "tags": [
+        "reine de Séba",
+        "sagesse",
+        "énigmes"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : la reine de Séba n'eut le temps d'admirer ni la maison de Salomon ni les vêtements de ses serviteurs.",
+      "id": "1Kgs-10-002",
+      "explanation": "Elle vit la sagesse de Salomon, sa maison, ses mets, la demeure de ses serviteurs et leurs vêtements (1 Rois 10.4-5).",
+      "chapter": 10,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 10.4-5",
+      "verse_start": 4,
+      "verse_end": 5,
+      "tags": [
+        "reine de Séba",
+        "maison de Salomon",
+        "serviteurs"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : la reine de Séba affirma qu'on lui avait tout raconté de la sagesse de Salomon, sans rien omettre.",
+      "id": "1Kgs-10-003",
+      "explanation": "Elle déclara qu'on ne lui en avait pas dit la moitié (1 Rois 10.7).",
+      "chapter": 10,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 10.7",
+      "verse_start": 7,
+      "verse_end": 7,
+      "tags": [
+        "reine de Séba",
+        "renommée",
+        "témoignage"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage ou élément à son rôle dans le récit.",
+      "id": "1Kgs-10-004",
+      "explanation": "La reine vient éprouver Salomon, qui répond à tout, et elle bénit l'Éternel (1 Rois 10.1-9).",
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Reine de Séba",
+          "right": "visiteuse venue éprouver Salomon"
+        },
+        {
+          "left": "Salomon",
+          "right": "roi qui répond à toutes ses questions"
+        },
+        {
+          "left": "Éternel",
+          "right": "Dieu béni pour la place de Salomon"
+        }
+      ],
+      "reference": "1 Rois 10.1-10",
+      "verse_start": 1,
+      "verse_end": 10,
+      "tags": [
+        "personnages",
+        "reine de Séba",
+        "Salomon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque don ou objet à ce qui le concerne dans le récit.",
+      "id": "1Kgs-10-005",
+      "explanation": "La reine offre de l'or, le bois de sandal orne le temple et les harpes, et Salomon fait des présents à la reine (1 Rois 10.10-13).",
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Cent vingt talents d'or",
+          "right": "offert par la reine au roi"
+        },
+        {
+          "left": "Bois de sandal",
+          "right": "employé pour les balustrades et les harpes"
+        },
+        {
+          "left": "Présents royaux",
+          "right": "donnés par Salomon à la reine avant son départ"
+        }
+      ],
+      "reference": "1 Rois 10.10-13",
+      "verse_start": 10,
+      "verse_end": 13,
+      "tags": [
+        "richesses",
+        "dons",
+        "bois de sandal"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre les étapes de la richesse d'or de Salomon telles que décrites dans ce passage.",
+      "id": "1Kgs-10-006",
+      "explanation": "Le texte décrit d'abord l'or annuel, puis la fabrication des boucliers, puis leur dépôt (1 Rois 10.14-17).",
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Réception annuelle de six cent soixante-six talents d'or",
+        "Fabrication de deux cents grands boucliers d'or battu",
+        "Fabrication de trois cents autres boucliers d'or battu",
+        "Dépôt des boucliers dans la maison de la forêt du Liban"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 10.14-17",
+      "verse_start": 14,
+      "verse_end": 17,
+      "tags": [
+        "or",
+        "boucliers",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre les éléments décrivant le grand trône de Salomon, du bas vers le haut.",
+      "id": "1Kgs-10-007",
+      "explanation": "Le trône a d'abord ses degrés, puis les bras du siège, et enfin la partie supérieure arrondie (1 Rois 10.18-20).",
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Six degrés menant au siège",
+        "Bras de chaque côté du siège, avec des lions près des bras",
+        "Partie supérieure arrondie par derrière"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 10.18-20",
+      "verse_start": 18,
+      "verse_end": 20,
+      "tags": [
+        "trône",
+        "description",
+        "ordre"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quels animaux exotiques les navires de Tarsis apportaient-ils tous les trois ans à Salomon ?",
+      "id": "1Kgs-10-008",
+      "explanation": "Les navires de Tarsis apportaient de l'or, de l'argent, de l'ivoire, des singes et des paons (1 Rois 10.22).",
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 10.22",
+      "verse_start": 22,
+      "choices": [
+        "Des singes et des paons",
+        "Des lions et des aigles",
+        "Des chameaux et des ânes",
+        "Des chevaux et des taureaux"
+      ],
+      "verse_end": 22,
+      "tags": [
+        "Tarsis",
+        "animaux",
+        "navires"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "De quel pays Salomon tirait-il ses chevaux selon ce passage ?",
+      "id": "1Kgs-10-009",
+      "explanation": "Les chevaux de Salomon venaient d'Égypte, achetés par une caravane de marchands du roi (1 Rois 10.28).",
+      "chapter": 10,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 10.26-29",
+      "verse_start": 26,
+      "choices": [
+        "De Syrie",
+        "D'Égypte",
+        "De Tarsis",
+        "D'Ophir"
+      ],
+      "verse_end": 29,
+      "tags": [
+        "chevaux",
+        "Égypte",
+        "commerce"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le roi Salomon fut plus grand que tous les rois de la terre par les richesses et par la ____.",
+      "id": "1Kgs-10-010",
+      "explanation": "Le texte souligne sa grandeur par les richesses et par la sagesse (1 Rois 10.23).",
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 10.23",
+      "verse_start": 23,
+      "choices": [
+        "sagesse",
+        "guerre",
+        "musique",
+        "construction"
+      ],
+      "verse_end": 23,
+      "tags": [
+        "sagesse",
+        "richesses",
+        "Salomon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle femme étrangère Salomon aimait-il en plus de la fille de Pharaon, selon 1 Rois 11.1 ?",
+      "id": "1Kgs-11-001",
+      "explanation": "Salomon aima beaucoup de femmes étrangères, parmi lesquelles des Moabites, des Ammonites, des Édomites, des Sidoniennes et des Héthiennes (1 Rois 11.1).",
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 11.1-3",
+      "verse_start": 1,
+      "choices": [
+        "Des Moabites",
+        "Des Perses",
+        "Des Égyptiennes uniquement",
+        "Des Grecques"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "Salomon",
+        "femmes étrangères",
+        "Moab"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Combien de princesses Salomon eut-il pour femmes, selon 1 Rois 11.3 ?",
+      "id": "1Kgs-11-002",
+      "explanation": "Il eut sept cents princesses pour femmes et trois cents concubines (1 Rois 11.3).",
+      "chapter": 11,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 11.3",
+      "verse_start": 3,
+      "choices": [
+        "Sept",
+        "Soixante-dix",
+        "Sept cents",
+        "Trois mille"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "Salomon",
+        "nombre",
+        "épouses"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "À quelle divinité des Sidoniens Salomon se mit-il à rendre culte, selon 1 Rois 11.5 ?",
+      "id": "1Kgs-11-003",
+      "explanation": "Salomon alla après Astarté, divinité des Sidoniens (1 Rois 11.5).",
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 11.4-5",
+      "verse_start": 4,
+      "choices": [
+        "Astarté",
+        "Baal-Peor",
+        "Dagon",
+        "Mardouk"
+      ],
+      "verse_end": 5,
+      "tags": [
+        "idolâtrie",
+        "Astarté",
+        "Sidoniens"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour quel dieu Salomon bâtit-il un haut lieu sur la montagne en face de Jérusalem, selon 1 Rois 11.7 ?",
+      "id": "1Kgs-11-004",
+      "explanation": "Il bâtit un haut lieu pour Kemosch, l'abomination de Moab (1 Rois 11.7).",
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 11.7",
+      "verse_start": 7,
+      "choices": [
+        "Kemosch",
+        "Dagon",
+        "Nebo",
+        "Hadad"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "haut lieu",
+        "Kemosch",
+        "Moab"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi l'Éternel fut-il irrité contre Salomon, selon 1 Rois 11.9 ?",
+      "id": "1Kgs-11-005",
+      "explanation": "L'Éternel fut irrité parce que Salomon avait détourné son cœur de lui, lui qui lui était apparu deux fois (1 Rois 11.9).",
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 11.9",
+      "verse_start": 9,
+      "choices": [
+        "Il avait détourné son cœur de l'Éternel",
+        "Il avait conquis Édom",
+        "Il avait construit trop de villes",
+        "Il avait refusé de payer le tribut"
+      ],
+      "verse_end": 9,
+      "tags": [
+        "colère de Dieu",
+        "Salomon",
+        "apostasie"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel adversaire l'Éternel suscita-t-il à Salomon, selon 1 Rois 11.14 ?",
+      "id": "1Kgs-11-006",
+      "explanation": "L'Éternel suscita un ennemi à Salomon : Hadad, l'Édomite, de la race royale d'Édom (1 Rois 11.14).",
+      "chapter": 11,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 11.14",
+      "verse_start": 14,
+      "choices": [
+        "Rezon de Damas",
+        "Hadad l'Édomite",
+        "Jéroboam d'Éphraïm",
+        "Schischak d'Égypte"
+      ],
+      "verse_end": 14,
+      "tags": [
+        "adversaires",
+        "Hadad",
+        "Édom"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Jéroboam s'enfuit en Égypte auprès de Schischak pour échapper à Salomon qui voulait le faire mourir.",
+      "id": "1Kgs-11-007",
+      "explanation": "Salomon chercha à faire mourir Jéroboam, qui s'enfuit en Égypte auprès de Schischak jusqu'à la mort de Salomon (1 Rois 11.40).",
+      "chapter": 11,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 11.40",
+      "verse_start": 40,
+      "verse_end": 40,
+      "tags": [
+        "Jéroboam",
+        "exil",
+        "Égypte"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Salomon régna quarante ans à Jérusalem sur tout Israël.",
+      "id": "1Kgs-11-008",
+      "explanation": "Salomon régna quarante ans à Jérusalem sur tout Israël (1 Rois 11.42).",
+      "chapter": 11,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 11.42",
+      "verse_start": 42,
+      "verse_end": 42,
+      "tags": [
+        "Salomon",
+        "règne",
+        "durée"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Associez chaque personnage à sa fonction ou son origine dans le récit.",
+      "id": "1Kgs-11-009",
+      "explanation": "Jéroboam fut surveillant de la corvée de Joseph (1 Rois 11.28), Achija est prophète de Silo (11.29) et Hadad est édomite (11.14).",
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Jéroboam",
+          "right": "serviteur de Salomon, surveillant des gens de corvée"
+        },
+        {
+          "left": "Achija",
+          "right": "prophète de Silo"
+        },
+        {
+          "left": "Hadad",
+          "right": "Édomite de la race royale d'Édom"
+        }
+      ],
+      "reference": "1 Rois 11.26-28",
+      "verse_start": 26,
+      "verse_end": 28,
+      "tags": [
+        "personnages",
+        "Jéroboam",
+        "Achija"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque élément de la scène prophétique à son sens symbolique ou à son acteur.",
+      "id": "1Kgs-11-010",
+      "explanation": "Achija déchire un manteau neuf en douze morceaux et en donne dix à Jéroboam, signifiant dix tribus (1 Rois 11.30-31).",
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Le manteau neuf",
+          "right": "le royaume d'Israël divisé"
+        },
+        {
+          "left": "Les douze morceaux",
+          "right": "les douze tribus"
+        },
+        {
+          "left": "Les dix morceaux",
+          "right": "les dix tribus données à Jéroboam"
+        }
+      ],
+      "reference": "1 Rois 11.29-31",
+      "verse_start": 29,
+      "verse_end": 31,
+      "tags": [
+        "symbole",
+        "Achija",
+        "division du royaume"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez ces événements de la vie d'Hadad dans l'ordre chronologique.",
+      "id": "1Kgs-11-011",
+      "explanation": "David bat Édom (11.15), Joab tue les mâles (11.15-16), Hadad fuit en Égypte (11.17) puis apprend la mort de David (11.21).",
+      "chapter": 11,
+      "answer": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Joab tue les mâles d'Édom",
+        "Hadad s'enfuit avec des Édomites vers l'Égypte",
+        "David bat Édom",
+        "Hadad apprend la mort de David et demande à rentrer"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 11.15-17",
+      "verse_start": 15,
+      "verse_end": 17,
+      "tags": [
+        "chronologie",
+        "Hadad",
+        "Édom"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remettez ces étapes de la fin du règne de Salomon dans l'ordre chronologique.",
+      "id": "1Kgs-11-012",
+      "explanation": "Après quarante ans de règne (11.42), Salomon se coucha avec ses pères et fut enterré (11.43), puis Roboam régna à sa place (11.43).",
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Salomon régna quarante ans à Jérusalem",
+        "Salomon se coucha avec ses pères",
+        "Roboam régna à sa place",
+        "Salomon fut enterré dans la ville de David"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 11.41-43",
+      "verse_start": 41,
+      "verse_end": 43,
+      "tags": [
+        "chronologie",
+        "fin du règne",
+        "Roboam"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Roboam se rendit à ____ pour y être fait roi par tout Israël.",
+      "id": "1Kgs-12-001",
+      "explanation": "Tout Israël était venu à Sichem pour faire roi Roboam (1 Rois 12.1).",
+      "chapter": 12,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 12.1",
+      "verse_start": 1,
+      "choices": [
+        "Jérusalem",
+        "Sichem",
+        "Béthel",
+        "Dan"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "royaume-divise",
+        "roboam"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Jéroboam se trouvait au pays de Moab lorsqu'il apprit la nouvelle de l'intronisation de Roboam.",
+      "id": "1Kgs-12-002",
+      "explanation": "Jéroboam était encore en Égypte, où il s'était enfui loin de Salomon (1 Rois 12.2).",
+      "chapter": 12,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 12.2",
+      "verse_start": 2,
+      "verse_end": 2,
+      "tags": [
+        "jeroboam",
+        "egypte"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au nom du peuple, quelle demande Jéroboam adresse-t-il à Roboam ?",
+      "id": "1Kgs-12-003",
+      "explanation": "Le peuple demande que Roboam allège la rude servitude et le joug pesant de son père (1 Rois 12.4).",
+      "chapter": 12,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 12.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Abolir le culte à Jérusalem",
+        "Alléger le joug imposé par Salomon",
+        "Partager le trésor royal",
+        "Rendre les terres aux Cananéens"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "joug",
+        "demande-du-peuple"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel groupe Roboam consulte-t-il en premier, avant de décider ?",
+      "id": "1Kgs-12-004",
+      "explanation": "Roboam consulte d'abord les vieillards qui avaient été auprès de Salomon, son père (1 Rois 12.6).",
+      "chapter": 12,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 12.6-7",
+      "verse_start": 6,
+      "choices": [
+        "Les jeunes gens élevés avec lui",
+        "Les prêtres de Lévi",
+        "Les vieillards qui avaient servi Salomon",
+        "Les chefs des armées"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "conseil",
+        "roboam"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel conseil les jeunes gens donnent-ils à Roboam ?",
+      "id": "1Kgs-12-005",
+      "explanation": "Les jeunes gens conseillent une réponse dure : mon petit doigt est plus gros que les reins de mon père (1 Rois 12.10).",
+      "chapter": 12,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 12.8-10",
+      "verse_start": 8,
+      "choices": [
+        "Répondre avec douceur et céder au peuple",
+        "Répondre que son petit doigt est plus gros que les reins de son père",
+        "Fuir immédiatement en Égypte",
+        "Consulter à nouveau les vieillards"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "conseil",
+        "jeunes-gens"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi le roi n'écoute-t-il pas le peuple, selon le récit ?",
+      "id": "1Kgs-12-006",
+      "explanation": "Cela fut dirigé par l'Éternel pour accomplir la parole dite par Achija de Silo à Jéroboam (1 Rois 12.15).",
+      "chapter": 12,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 12.15",
+      "verse_start": 15,
+      "choices": [
+        "Parce qu'il était sourd",
+        "Parce que cela venait de l'Éternel, pour accomplir sa parole par Achija",
+        "Parce que Jéroboam l'en avait empêché",
+        "Parce que les vieillards l'avaient ordonné"
+      ],
+      "verse_end": 15,
+      "tags": [
+        "providence",
+        "achija"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associez chaque personnage à sa fonction ou à son sort dans ce passage.",
+      "id": "1Kgs-12-007",
+      "explanation": "Adoram, préposé aux impôts, est lapidé ; Roboam fuit à Jérusalem en char (1 Rois 12.18).",
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Roboam",
+          "right": "roi qui s'enfuit sur un char"
+        },
+        {
+          "left": "Adoram",
+          "right": "préposé aux impôts, lapidé"
+        },
+        {
+          "left": "Jéroboam",
+          "right": "revenu d'Égypte, fait roi d'Israël"
+        }
+      ],
+      "reference": "1 Rois 12.18",
+      "verse_start": 18,
+      "verse_end": 18,
+      "tags": [
+        "personnages",
+        "schisme"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre chronologique ces actes de Jéroboam.",
+      "id": "1Kgs-12-008",
+      "explanation": "Jéroboam réfléchit (12.26-27), fait les veaux (12.28), les place (12.29), puis crée des sacrificateurs (12.31).",
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Il consulte son cœur et s'inquiète du retour vers Jérusalem",
+        "Il fait deux veaux d'or",
+        "Il place un veau à Béthel et l'autre à Dan",
+        "Il institue des sacrificateurs pris parmi tout le peuple"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 12.28-29",
+      "verse_start": 28,
+      "verse_end": 29,
+      "tags": [
+        "jeroboam",
+        "idolatrie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Jéroboam confie le sacerdoce uniquement aux fils de Lévi.",
+      "id": "1Kgs-12-009",
+      "explanation": "Jéroboam crée des sacrificateurs pris parmi tout le peuple, n'appartenant pas aux fils de Lévi (1 Rois 12.31).",
+      "chapter": 12,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 12.31",
+      "verse_start": 31,
+      "verse_end": 31,
+      "tags": [
+        "sacerdoce",
+        "jeroboam"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Après délibération, Jéroboam fabrique deux ____ en or et les place à Béthel et à Dan.",
+      "id": "1Kgs-12-010",
+      "explanation": "Jéroboam fait deux veaux d'or pour détourner le peuple de Jérusalem (1 Rois 12.28-29).",
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "Regardez la décision prise par le roi après s'être consulté.",
+      "reference": "1 Rois 12.28-29",
+      "verse_start": 28,
+      "choices": [
+        "veaux",
+        "lions",
+        "chérubins",
+        "boucs"
+      ],
+      "verse_end": 29,
+      "tags": [
+        "Jéroboam",
+        "idolâtrie",
+        "Béthel",
+        "Dan"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'homme de Dieu venu de Juda cria contre l'autel de Béthel et annonça la naissance d'un fils de la maison de David nommé ____.",
+      "id": "1Kgs-13-001",
+      "explanation": "Le nom annoncé à l'autel est Josias, qui immolera sur lui les prêtres des hauts lieux (1 Rois 13.2).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": "Regarde le cri contre l'autel de Béthel.",
+      "reference": "1 Rois 13.1-2",
+      "verse_start": 1,
+      "choices": [
+        "Josias",
+        "Ézéchias",
+        "Salomon",
+        "Achab"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "prophétie",
+        "Josias"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Associe chaque personnage ou élément à son rôle dans le récit de Béthel.",
+      "id": "1Kgs-13-002",
+      "explanation": "Jéroboam étend la main, l'homme de Dieu vient de Juda, et l'autel se fend selon le signe (1 Rois 13.1-5).",
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Jéroboam",
+          "right": "roi qui tend la main contre le prophète"
+        },
+        {
+          "left": "Homme de Dieu",
+          "right": "prophète venu de Juda"
+        },
+        {
+          "left": "Autel de Béthel",
+          "right": "lieu où se fend l'autel sous le signe donné"
+        }
+      ],
+      "reference": "1 Rois 13.1-4",
+      "verse_start": 1,
+      "verse_end": 4,
+      "tags": [
+        "personnages",
+        "Béthel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que se passe-t-il à la main de Jéroboam lorsqu'il la tend pour ordonner d'arrêter le prophète ?",
+      "id": "1Kgs-13-003",
+      "explanation": "Sa main se dessèche et il ne peut la retirer jusqu'à ce que l'homme de Dieu implore l'Éternel (1 Rois 13.4-6).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 13.4-6",
+      "verse_start": 4,
+      "choices": [
+        "Elle devient sèche et il ne peut la ramener à lui",
+        "Elle se couvre de sang",
+        "Elle s'enflamme sans se consumer",
+        "Elle tremble sans cesse"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "miracle",
+        "Jéroboam"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle offre le roi fait-il à l'homme de Dieu, et comment celui-ci la refuse-t-il ?",
+      "id": "1Kgs-13-004",
+      "explanation": "Jéroboam l'invite à manger et à recevoir un présent ; l'homme de Dieu refuse, selon l'ordre de l'Éternel (1 Rois 13.7-9).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 13.7-10",
+      "verse_start": 7,
+      "choices": [
+        "Entrer manger et recevoir un présent ; il refuse, même pour la moitié de la maison",
+        "Recevoir une terre ; il accepte à condition de ne rien manger",
+        "Être nommé conseiller ; il refuse en citant un songe",
+        "Recevoir de l'or ; il accepte et le remet au temple"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "refus",
+        "ordre divin"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui retrouve l'homme de Dieu assis sous un térébinthe et l'interroge ?",
+      "id": "1Kgs-13-005",
+      "explanation": "C'est le vieux prophète demeurant à Béthel qui le rejoint et lui demande s'il est l'homme de Dieu venu de Juda (1 Rois 13.11-14).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 13.11-14",
+      "verse_start": 11,
+      "choices": [
+        "Un vieux prophète de Béthel",
+        "Un ange envoyé par Dieu",
+        "Le roi Jéroboam en personne",
+        "Un marchand de Juda"
+      ],
+      "verse_end": 14,
+      "tags": [
+        "personnages",
+        "vieux prophète"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : le vieux prophète dit avoir reçu un ordre d'un ange, et il ment en disant cela.",
+      "id": "1Kgs-13-006",
+      "explanation": "Le texte précise que le prophète mentait en affirmant qu'un ange lui avait parlé (1 Rois 13.18).",
+      "chapter": 13,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 13.18-19",
+      "verse_start": 18,
+      "verse_end": 19,
+      "tags": [
+        "mensonge",
+        "prophète"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets dans l'ordre les étapes qui conduisent à la condamnation de l'homme de Dieu.",
+      "id": "1Kgs-13-007",
+      "explanation": "Il mange d'abord, puis la parole vient pendant le repas, suivie du jugement et de l'annonce de son sort (1 Rois 13.20-22).",
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Il mange et boit dans la maison du vieux prophète",
+        "La parole de l'Éternel est adressée au prophète à table",
+        "Il est déclaré rebelle à l'ordre de l'Éternel",
+        "Son cadavre n'entrera pas dans le sépulcre de ses pères"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 13.20-22",
+      "verse_start": 20,
+      "verse_end": 22,
+      "tags": [
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : l'homme de Dieu meurt dévoré par un lion qui se tient ensuite à côté de son cadavre sans le manger.",
+      "id": "1Kgs-13-008",
+      "explanation": "Un lion le tue ; l'animal reste près du cadavre sans le dévorer (1 Rois 13.24-25 et 28).",
+      "chapter": 13,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 13.24-25",
+      "verse_start": 24,
+      "verse_end": 25,
+      "tags": [
+        "jugement",
+        "lion"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les actes du vieux prophète après la mort de l'homme de Dieu.",
+      "id": "1Kgs-13-009",
+      "explanation": "Il relève le corps, le ramène, le pleure et l'enterre, puis donne ses dernières instructions (1 Rois 13.29-32).",
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Il relève le cadavre et le place sur l'âne",
+        "Il rentre dans la ville pour pleurer et enterrer le corps",
+        "Il demande à être enterré à côté des os de l'homme de Dieu",
+        "Il affirme que la parole contre l'autel de Béthel s'accomplira"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 13.29-32",
+      "verse_start": 29,
+      "verse_end": 32,
+      "tags": [
+        "chronologie",
+        "sépulture"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Malgré l'avertissement, quelle conduite Jéroboam continue-t-il à adopter ?",
+      "id": "1Kgs-13-010",
+      "explanation": "Jéroboam ne se détourne pas de sa voie et consacre prêtres des hauts lieux quiconque le désire (1 Rois 13.33).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 13.33-34",
+      "verse_start": 33,
+      "choices": [
+        "Il crée de nouveau des prêtres des hauts lieux pris parmi tout le peuple",
+        "Il rétablit le culte à Jérusalem",
+        "Il fait détruire tous les autels de Béthel",
+        "Il se repent publiquement devant l'autel"
+      ],
+      "verse_end": 34,
+      "tags": [
+        "idolâtrie",
+        "Jéroboam"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : Abija, le fils de Jéroboam, tombe malade au début du chapitre 14.",
+      "id": "1Kgs-14-001",
+      "explanation": "Le chapitre s'ouvre sur la maladie d'Abija, fils de Jéroboam (1 Rois 14.1).",
+      "chapter": 14,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 14.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "tags": [
+        "personnages",
+        "Jéroboam"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel prophète Jéroboam envoie-t-il sa femme consulter à Silo ?",
+      "id": "1Kgs-14-002",
+      "explanation": "Jéroboam envoie sa femme auprès d'Achija, le prophète de Silo (1 Rois 14.2).",
+      "chapter": 14,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Déguisement et offrandes de pain et de miel.",
+      "reference": "1 Rois 14.2-3",
+      "verse_start": 2,
+      "choices": [
+        "Élie",
+        "Achija",
+        "Nathan",
+        "Samuel"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "personnages",
+        "prophètes"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Achija ne pouvait plus voir, car ses yeux étaient fixes à cause de la ____.",
+      "id": "1Kgs-14-003",
+      "explanation": "Achija était aveugle par suite de sa vieillesse (1 Rois 14.4).",
+      "chapter": 14,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 14.4",
+      "verse_start": 4,
+      "choices": [
+        "vieillesse",
+        "guerre",
+        "famine",
+        "fièvre"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "détails"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que déclare Achija à la femme de Jéroboam lorsqu'il entend ses pas ?",
+      "id": "1Kgs-14-004",
+      "explanation": "Achija lui annonce qu'il porte des paroles dures (1 Rois 14.6).",
+      "chapter": 14,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 14.6",
+      "verse_start": 6,
+      "choices": [
+        "Qu'il a une bonne nouvelle pour Israël",
+        "Qu'il est chargé de lui annoncer des choses dures",
+        "Qu'il doit partir pour Juda",
+        "Qu'il attend la visite du roi"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "dialogue"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque personnage à ce qui lui est reproché ou attribué.",
+      "id": "1Kgs-14-005",
+      "explanation": "L'Éternel rappelle l'élévation de Jéroboam et la fidélité de David (1 Rois 14.7-8).",
+      "chapter": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Jéroboam",
+          "right": "élevé du milieu du peuple"
+        },
+        {
+          "left": "David",
+          "right": "a observé les commandements de Dieu"
+        },
+        {
+          "left": "la maison de David",
+          "right": "royaume arraché"
+        }
+      ],
+      "reference": "1 Rois 14.7-8",
+      "verse_start": 7,
+      "verse_end": 8,
+      "tags": [
+        "personnages"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Jéroboam a agi moins mal que ceux qui l'ont précédé.",
+      "id": "1Kgs-14-006",
+      "explanation": "Jéroboam a agi plus mal que tous ses prédécesseurs (1 Rois 14.9).",
+      "chapter": 14,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 14.9",
+      "verse_start": 9,
+      "verse_end": 9,
+      "tags": [
+        "jugement"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Tout Israël le pleurera, car il est le seul de la maison de Jéroboam en qui s'est trouvé quelque chose de ____ devant l'Éternel.",
+      "id": "1Kgs-14-007",
+      "explanation": "L'enfant est le seul de la maison de Jéroboam à avoir fait quelque chose de bon (1 Rois 14.13).",
+      "chapter": 14,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 14.12-13",
+      "verse_start": 12,
+      "choices": [
+        "bon",
+        "sacré",
+        "juste",
+        "pur"
+      ],
+      "verse_end": 13,
+      "tags": [
+        "jugement",
+        "Abija"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans quelle ville arrive la femme de Jéroboam au moment où l'enfant meurt ?",
+      "id": "1Kgs-14-008",
+      "explanation": "Elle arrive à Thirtsa, où l'enfant meurt sur le seuil (1 Rois 14.17).",
+      "chapter": 14,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 14.17-18",
+      "verse_start": 17,
+      "choices": [
+        "Silo",
+        "Thirtsa",
+        "Jérusalem",
+        "Sichem"
+      ],
+      "verse_end": 18,
+      "tags": [
+        "lieux"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le nom de la mère de Roboam ?",
+      "id": "1Kgs-14-009",
+      "explanation": "Sa mère s'appelle Naama, l'Ammonite (1 Rois 14.21).",
+      "chapter": 14,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 14.21",
+      "verse_start": 21,
+      "choices": [
+        "Maaca",
+        "Naama",
+        "Abihaïl",
+        "Bath-Schéba"
+      ],
+      "verse_end": 21,
+      "tags": [
+        "personnages",
+        "Juda"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets ces événements dans l'ordre chronologique du récit.",
+      "id": "1Kgs-14-010",
+      "explanation": "Schischak attaque Jérusalem, prend les trésors, puis Roboam remplace les boucliers avant sa mort (1 Rois 14.25-31).",
+      "chapter": 14,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Schischak monte contre Jérusalem",
+        "Schischak prend les boucliers d'or",
+        "Roboam fait faire des boucliers d'airain",
+        "Roboam se couche avec ses pères"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 14.25-26",
+      "verse_start": 25,
+      "verse_end": 26,
+      "tags": [
+        "événements",
+        "Juda"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque roi de Juda à la durée de son règne à Jérusalem.",
+      "id": "1Kgs-15-001",
+      "explanation": "Abijam régna trois ans (1 Rois 15.2) ; Asa quarante et un ans (1 Rois 15.10) ; Josaphat est mentionné sans durée dans ce chapitre, donc ce couple doit être retiré si la vérification l'exige.",
+      "chapter": 15,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Abijam",
+          "right": "trois ans"
+        },
+        {
+          "left": "Asa",
+          "right": "quarante et un ans"
+        },
+        {
+          "left": "Josaphat",
+          "right": "vingt-cinq ans"
+        }
+      ],
+      "reference": "1 Rois 15.1-2",
+      "verse_start": 1,
+      "verse_end": 2,
+      "tags": [
+        "rois de Juda",
+        "règnes"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "À cause de qui l'Éternel donna-t-il une lampe à Jérusalem malgré les péchés d'Abijam ?",
+      "id": "1Kgs-15-002",
+      "explanation": "L'Éternel agit « à cause de David », son père, malgré le cœur d'Abijam non entièrement tourné vers lui (1 Rois 15.4).",
+      "chapter": 15,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Regardez le verset où Dieu accorde une lampe à Jérusalem.",
+      "reference": "1 Rois 15.3-5",
+      "verse_start": 3,
+      "choices": [
+        "Salomon",
+        "David",
+        "Ézéchias",
+        "Samuel"
+      ],
+      "verse_end": 5,
+      "tags": [
+        "Abijam",
+        "David",
+        "grâce"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle louange est donnée au roi Asa au début de son règne ?",
+      "id": "1Kgs-15-003",
+      "explanation": "Asa fit ce qui est droit aux yeux de l'Éternel, comme David son père (1 Rois 15.11).",
+      "chapter": 15,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 15.9-11",
+      "verse_start": 9,
+      "choices": [
+        "Il bâtit le temple",
+        "Il fit ce qui est droit aux yeux de l'Éternel",
+        "Il vainquit les Philistins",
+        "Il fit traduire la Loi"
+      ],
+      "verse_end": 11,
+      "tags": [
+        "Asa",
+        "fidélité"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Asa fit disparaître tous les hauts lieux de Juda.",
+      "id": "1Kgs-15-004",
+      "explanation": "Les hauts lieux ne disparurent point, même si le cœur d'Asa fut entier envers l'Éternel (1 Rois 15.14).",
+      "chapter": 15,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 15.12-14",
+      "verse_start": 12,
+      "verse_end": 14,
+      "tags": [
+        "Asa",
+        "hauts lieux"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez ces événements dans l'ordre chronologique du récit.",
+      "id": "1Kgs-15-005",
+      "explanation": "Baescha bâtit Rama (15.17), Asa envoie l'or à Ben-Hadad (15.18), Ben-Hadad frappe Israël (15.20), puis Asa récupère les matériaux (15.22).",
+      "chapter": 15,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Baescha bâtit Rama",
+        "Asa envoie l'argent du Temple à Ben-Hadad",
+        "Ben-Hadad attaque les villes d'Israël",
+        "Asa utilise les pierres de Rama pour bâtir Guéba et Mitspa"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 15.16-22",
+      "verse_start": 16,
+      "verse_end": 22,
+      "tags": [
+        "Asa",
+        "Baescha",
+        "Ben-Hadad"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans la chute de la maison de Nadab.",
+      "id": "1Kgs-15-006",
+      "explanation": "Baescha, fils d'Achija, tua Nadab à Guibbethon et régna à sa place (1 Rois 15.27-28).",
+      "chapter": 15,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Nadab",
+          "right": "roi d'Israël tué"
+        },
+        {
+          "left": "Baescha",
+          "right": "meurtrier qui devient roi"
+        },
+        {
+          "left": "Achija",
+          "right": "père de Baescha"
+        }
+      ],
+      "reference": "1 Rois 15.25-28",
+      "verse_start": 25,
+      "verse_end": 28,
+      "tags": [
+        "Nadab",
+        "Baescha"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Par quel prophète la parole de l'Éternel contre la maison de Jéroboam fut-elle annoncée ?",
+      "id": "1Kgs-15-007",
+      "explanation": "Baescha détruisit la maison de Jéroboam selon la parole d'Achija de Silo (1 Rois 15.29).",
+      "chapter": 15,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 15.29-30",
+      "verse_start": 29,
+      "choices": [
+        "Élie",
+        "Nathan",
+        "Achija de Silo",
+        "Élisée"
+      ],
+      "verse_end": 30,
+      "tags": [
+        "Achija",
+        "Jéroboam",
+        "prophétie"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remettez ces étapes de la succession royale d'Israël dans l'ordre.",
+      "id": "1Kgs-15-008",
+      "explanation": "Nadab succède à Jéroboam (15.25), Baescha le tue (15.27-28) puis règne à Thirtsa (15.33).",
+      "chapter": 15,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Jéroboam règne sur Israël",
+        "Nadab succède à Jéroboam",
+        "Baescha tue Nadab",
+        "Baescha règne vingt-quatre ans à Thirtsa"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 15.33-34",
+      "verse_start": 33,
+      "verse_end": 34,
+      "tags": [
+        "Israël",
+        "succession"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "À la fin de sa vie, Asa eut les pieds ____.",
+      "id": "1Kgs-15-009",
+      "explanation": "À l'époque de sa vieillesse, Asa eut les pieds malades (1 Rois 15.23).",
+      "chapter": 15,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 15.23-24",
+      "verse_start": 23,
+      "choices": [
+        "malades",
+        "brûlés",
+        "enchaînés",
+        "blessés"
+      ],
+      "verse_end": 24,
+      "tags": [
+        "Asa",
+        "vieillesse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Entre quels deux rois une guerre eut-elle lieu pendant toute la vie de Roboam ?",
+      "id": "1Kgs-15-010",
+      "explanation": "Il y eut guerre entre Roboam et Jéroboam, tant que vécut Roboam (1 Rois 15.6).",
+      "chapter": 15,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 15.6-8",
+      "verse_start": 6,
+      "choices": [
+        "Asa et Baescha",
+        "Abijam et Jéroboam",
+        "Roboam et Jéroboam",
+        "Nadab et Baescha"
+      ],
+      "verse_end": 8,
+      "tags": [
+        "Roboam",
+        "Jéroboam",
+        "guerre"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Dieu reproche à Baescha d'avoir suivi la voie de Salomon.",
+      "id": "1Kgs-16-001",
+      "explanation": "Le reproche porte sur la voie de Jéroboam, et non de Salomon (1 Rois 16.2).",
+      "chapter": 16,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 16.2-3",
+      "verse_start": 2,
+      "verse_end": 3,
+      "tags": [
+        "Baescha",
+        "Jéroboam"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Selon la menace divine, que deviendront les morts de la maison de Baescha dans les champs ?",
+      "id": "1Kgs-16-002",
+      "explanation": "Ceux qui meurent dans les champs seront mangés par les oiseaux du ciel (1 Rois 16.4).",
+      "chapter": 16,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 16.4",
+      "verse_start": 4,
+      "choices": [
+        "Ils seront enterrés honorablement",
+        "Ils seront mangés par les oiseaux du ciel",
+        "Ils seront emportés en captivité",
+        "Ils seront brûlés par le feu du ciel"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "jugement",
+        "Baescha"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Baescha fut enterré à ____, et Éla, son fils, régna à sa place.",
+      "id": "1Kgs-16-003",
+      "explanation": "Baescha est enterré à Thirtsa (1 Rois 16.6).",
+      "chapter": 16,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 16.6",
+      "verse_start": 6,
+      "choices": [
+        "Thirtsa",
+        "Samarie",
+        "Guibbethon",
+        "Jéricho"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "sépulture",
+        "Thirtsa"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Zimri épargne quelques parents et amis de la maison de Baescha.",
+      "id": "1Kgs-16-004",
+      "explanation": "Zimri frappe toute la maison de Baescha sans rien laisser échapper (1 Rois 16.11).",
+      "chapter": 16,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 16.11-12",
+      "verse_start": 11,
+      "verse_end": 12,
+      "tags": [
+        "Zimri",
+        "Baescha"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associe chaque personnage à son rôle dans le récit.",
+      "id": "1Kgs-16-005",
+      "explanation": "Zimri règne sept jours, Omri est proclamé roi par le camp, Guibbethon est la ville des Philistins (1 Rois 16.15-16).",
+      "chapter": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Zimri",
+          "right": "usurpateur qui règne sept jours"
+        },
+        {
+          "left": "Omri",
+          "right": "chef de l'armée élu roi par le camp"
+        },
+        {
+          "left": "Guibbethon",
+          "right": "ville assiégée par l'armée"
+        }
+      ],
+      "reference": "1 Rois 16.15-16",
+      "verse_start": 15,
+      "verse_end": 16,
+      "tags": [
+        "Zimri",
+        "Omri"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Comment Zimri meurt-il lorsque la ville est prise ?",
+      "id": "1Kgs-16-006",
+      "explanation": "Zimri se retire dans le palais, qu'il brûle sur lui (1 Rois 16.18).",
+      "chapter": 16,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 16.18",
+      "verse_start": 18,
+      "choices": [
+        "Il est tué par l'épée d'Omri",
+        "Il se retire dans le palais et y met le feu",
+        "Il s'enfuit à Samarie et meurt de maladie",
+        "Il est capturé et exécuté à Guibbethon"
+      ],
+      "verse_end": 18,
+      "tags": [
+        "Zimri",
+        "mort"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe le lieu ou l'objet à ce qui s'y rattache dans l'achat d'Omri.",
+      "id": "1Kgs-16-007",
+      "explanation": "Omri achète la montagne à Schémer pour deux talents d'argent et y bâtit Samarie (1 Rois 16.24).",
+      "chapter": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Schémer",
+          "right": "propriétaire de la montagne vendue"
+        },
+        {
+          "left": "Deux talents d'argent",
+          "right": "prix de la montagne"
+        },
+        {
+          "left": "Samarie",
+          "right": "ville bâtie sur la montagne"
+        }
+      ],
+      "reference": "1 Rois 16.24",
+      "verse_start": 24,
+      "verse_end": 24,
+      "tags": [
+        "Omri",
+        "Samarie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel nom Omri donne-t-il à la montagne qu'il achète pour y bâtir sa capitale ?",
+      "id": "1Kgs-16-008",
+      "explanation": "Omri achète la montagne à Schémer et la ville qu'il bâtit reçoit le nom de Samarie (1 Rois 16.24).",
+      "chapter": 16,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 16.23-24",
+      "verse_start": 23,
+      "choices": [
+        "Thirtsa",
+        "Guibbethon",
+        "Samarie",
+        "Béthel"
+      ],
+      "verse_end": 24,
+      "tags": [
+        "Omri",
+        "Samarie",
+        "capitale"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle princesse étrangère Achab épouse-t-il, l'entraînant dans le culte de Baal ?",
+      "id": "1Kgs-16-009",
+      "explanation": "Achab prend pour femme Jézabel, fille du roi des Sidoniens, et élève un autel à Baal à Samarie (1 Rois 16.31-32).",
+      "chapter": 16,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 16.31-32",
+      "verse_start": 31,
+      "choices": [
+        "Athalie",
+        "Jézabel",
+        "Hadassa",
+        "Thamar"
+      ],
+      "verse_end": 32,
+      "tags": [
+        "Achab",
+        "Jézabel",
+        "Baal"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les étapes de la retraite d'Élie près du torrent de Kerith.",
+      "id": "1Kgs-17-001",
+      "explanation": "Dieu donne d'abord l'ordre (v. 3), puis annonce l'eau et les corbeaux (v. 4), enfin Élie s'installe (v. 5).",
+      "chapter": 17,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Élie reçoit l'ordre de se cacher près du torrent de Kerith",
+        "Élie boit de l'eau du torrent",
+        "Des corbeaux sont chargés de le nourrir",
+        "Élie s'établit près du torrent"
+      ],
+      "passage_hint": "Cherche la consigne donnée à Élie juste après l'annonce de la sécheresse.",
+      "reference": "1 Rois 17.3-4",
+      "verse_start": 3,
+      "verse_end": 4,
+      "tags": [
+        "Élie",
+        "Kerith",
+        "ordre"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Élie annonce au roi Achab qu'il n'y aura ni rosée ni pluie pendant ces années-ci, sauf sur sa parole.",
+      "id": "1Kgs-17-002",
+      "explanation": "Élie prononce cette annonce solennelle devant Achab au verset 1.",
+      "chapter": 17,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 17.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "tags": [
+        "Élie",
+        "Achab",
+        "sécheresse"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Élie reçoit du pain et de la viande des hommes de la ville chaque matin et chaque soir.",
+      "id": "1Kgs-17-003",
+      "explanation": "Ce sont des corbeaux qui lui apportent pain et viande, selon le verset 6.",
+      "chapter": 17,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 17.6-7",
+      "verse_start": 6,
+      "verse_end": 7,
+      "tags": [
+        "Élie",
+        "corbeaux",
+        "Kerith"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "De quelle région Élie est-il dit originaire ?",
+      "id": "1Kgs-17-005",
+      "explanation": "Élie est présenté comme l'un des habitants de Galaad (1 Rois 17.1).",
+      "chapter": 17,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 17.1",
+      "verse_start": 1,
+      "choices": [
+        "Galaad",
+        "Sidon",
+        "Thischbé",
+        "Jourdain"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "Élie",
+        "origine"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vers quelle ville l'Éternel envoie-t-il Élie pour y être nourri par une veuve ?",
+      "id": "1Kgs-17-006",
+      "explanation": "L'Éternel ordonne à Élie d'aller à Sarepta, qui appartient à Sidon (1 Rois 17.9).",
+      "chapter": 17,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 17.9",
+      "verse_start": 9,
+      "choices": [
+        "Sarepta",
+        "Samarie",
+        "Jéricho",
+        "Béthel"
+      ],
+      "verse_end": 9,
+      "tags": [
+        "Sarepta",
+        "veuve"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de fois Élie s'étend-il sur l'enfant mort avant qu'il revive ?",
+      "id": "1Kgs-17-007",
+      "explanation": "Élie s'étend trois fois sur l'enfant en invoquant l'Éternel (1 Rois 17.21).",
+      "chapter": 17,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 17.21-22",
+      "verse_start": 21,
+      "choices": [
+        "Une fois",
+        "Deux fois",
+        "Trois fois",
+        "Sept fois"
+      ],
+      "verse_end": 22,
+      "tags": [
+        "miracle",
+        "enfant"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après la résurrection de son fils, la femme dit : « Je reconnais maintenant que tu es un homme de ____. »",
+      "id": "1Kgs-17-008",
+      "explanation": "La femme reconnaît qu'Élie est un homme de Dieu (1 Rois 17.24).",
+      "chapter": 17,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 17.24",
+      "verse_start": 24,
+      "choices": [
+        "Dieu",
+        "Galaad",
+        "Sidon",
+        "Israël"
+      ],
+      "verse_end": 24,
+      "tags": [
+        "Élie",
+        "veuve",
+        "reconnaissance"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les étapes qui suivent la mort apparente de l'enfant de la veuve de Sarepta.",
+      "id": "1Kgs-17-009",
+      "explanation": "Le miracle est suivi de la remise de l'enfant à sa mère puis de la confession de la femme (1 Rois 17.22-24).",
+      "chapter": 17,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "L'âme de l'enfant revient en lui et il reprend vie",
+        "Élie prend l'enfant et le descend de la chambre haute dans la maison",
+        "Élie remet l'enfant à sa mère en disant : « Vois, ton fils est vivant »",
+        "La femme déclare qu'Élie est un homme de Dieu et que la parole de l'Éternel est vérité"
+      ],
+      "passage_hint": "Lis la fin du chapitre : la résurrection, puis la remise de l'enfant.",
+      "reference": "1 Rois 17.22-24",
+      "verse_start": 22,
+      "verse_end": 24,
+      "tags": [
+        "Élie",
+        "miracle",
+        "veuve de Sarepta",
+        "résurrection"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la troisième année, la parole de l'Éternel est adressée à Élie pour qu'il aille se présenter devant ____, afin que la pluie revienne.",
+      "id": "1Kgs-18-001",
+      "explanation": "L'Éternel envoie Élie se présenter devant le roi Achab (1 Rois 18.1-2).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 18.1-2",
+      "verse_start": 1,
+      "choices": [
+        "Achab",
+        "Ben-Hadad",
+        "Jéroboam",
+        "Jéhu"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "Élie",
+        "Achab",
+        "sécheresse"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel intendant de la maison d'Achab craignait beaucoup l'Éternel et cacha des prophètes pendant la persécution de Jézabel ?",
+      "id": "1Kgs-18-002",
+      "explanation": "Abdias, chef de la maison d'Achab, cacha cent prophètes dans une caverne (1 Rois 18.3-4).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Pense au chef de la maison royale.",
+      "reference": "1 Rois 18.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Abdias",
+        "Obadia le Juif",
+        "Guéhazi",
+        "Tobie"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "Abdias",
+        "prophètes",
+        "Jézabel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Abdias cacha les prophètes de l'Éternel dans une caverne, cinquante par cinquante, et les nourrit de pain et d'eau.",
+      "id": "1Kgs-18-003",
+      "explanation": "Ce fait est rapporté en 1 Rois 18.4 : cent prophètes, par groupes de cinquante, nourris de pain et d'eau.",
+      "chapter": 18,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 18.4",
+      "verse_start": 4,
+      "verse_end": 4,
+      "tags": [
+        "Abdias",
+        "caverne"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour quelle raison le roi Achab envoie-t-il ses hommes parcourir le pays ?",
+      "id": "1Kgs-18-004",
+      "explanation": "Achab cherche de l'herbe et de l'eau pour conserver chevaux et mulets (1 Rois 18.5-6).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 18.5-6",
+      "verse_start": 5,
+      "choices": [
+        "Chercher de l'herbe pour les bêtes",
+        "Trouver Élie pour le tuer",
+        "Lever une armée contre Aram",
+        "Chercher un trésor caché"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "famine",
+        "chevaux"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Associe chaque personnage à son rôle dans la rencontre du chemin.",
+      "id": "1Kgs-18-005",
+      "explanation": "Abdias se prosterne, Élie lui demande d'annoncer sa présence, et Achab explore un autre chemin (1 Rois 18.6-8).",
+      "chapter": 18,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Abdias",
+          "right": "tombe sur son visage devant Élie"
+        },
+        {
+          "left": "Élie",
+          "right": "envoie dire à Achab qu'il est là"
+        },
+        {
+          "left": "Achab",
+          "right": "part explorer le pays seul"
+        }
+      ],
+      "reference": "1 Rois 18.7-8",
+      "verse_start": 7,
+      "verse_end": 8,
+      "tags": [
+        "rencontre",
+        "Élie",
+        "Abdias"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle crainte Abdias exprime-t-il à Élie en refusant d'aller annoncer sa présence à Achab ?",
+      "id": "1Kgs-18-006",
+      "explanation": "Abdias craint qu'après son départ l'Esprit ne transporte Élie et qu'Achab ne le fasse périr (1 Rois 18.12).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 18.9-12",
+      "verse_start": 9,
+      "choices": [
+        "Que l'Esprit de l'Éternel emporte Élie ailleurs et qu'Achab le tue lui-même",
+        "Que Jézabel le fasse exécuter publiquement",
+        "Que les Baals lui retirent sa place",
+        "Que le peuple l'accuse de trahison"
+      ],
+      "verse_end": 12,
+      "tags": [
+        "Abdias",
+        "Esprit"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Achab accuse Élie de jeter le trouble en Israël, mais Élie retourne l'accusation contre lui et la maison de son ____.",
+      "id": "1Kgs-18-007",
+      "explanation": "Élie accuse Achab et la maison de son père d'avoir abandonné les commandements de l'Éternel (1 Rois 18.18).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 18.17-18",
+      "verse_start": 17,
+      "choices": [
+        "père",
+        "fils",
+        "frère",
+        "serviteur"
+      ],
+      "verse_end": 18,
+      "tags": [
+        "Achab",
+        "Élie",
+        "Baals"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de prophètes de Baal et d'Astarté sont convoqués au mont Carmel ?",
+      "id": "1Kgs-18-008",
+      "explanation": "Élie convoque 450 prophètes de Baal et 400 prophètes d'Astarté (1 Rois 18.19).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 18.19-20",
+      "verse_start": 19,
+      "choices": [
+        "450 prophètes de Baal et 400 d'Astarté",
+        "400 prophètes de Baal et 450 d'Astarté",
+        "450 prophètes de Baal et 50 d'Astarté",
+        "850 prophètes de Baal seulement"
+      ],
+      "verse_end": 20,
+      "tags": [
+        "Carmel",
+        "Baal",
+        "Astarté"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Mets dans l'ordre les étapes de la proposition d'Élie au peuple sur le mont Carmel.",
+      "id": "1Kgs-18-009",
+      "explanation": "Ces étapes suivent la progression du récit de 1 Rois 18.21-24 ; l'invocation des prophètes de Baal viendra après la proposition.",
+      "chapter": 18,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Élie demande jusqu'à quand le peuple clochera des deux côtés",
+        "Élie propose de couper un taureau et de le placer sur le bois sans feu",
+        "Les prophètes de Baal invoquent leur dieu depuis le matin",
+        "Élie invoque le nom de l'Éternel et le dieu qui répondra par le feu sera Dieu"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 18.21-24",
+      "verse_start": 21,
+      "verse_end": 24,
+      "tags": [
+        "Carmel",
+        "sacrifice"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Élie rétablit l'autel de l'Éternel en prenant ____ pierres, selon le nombre des tribus des fils de Jacob.",
+      "id": "1Kgs-18-010",
+      "explanation": "Élie prend douze pierres selon le nombre des tribus d'Israël (1 Rois 18.31).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 18.30-32",
+      "verse_start": 30,
+      "choices": [
+        "douze",
+        "sept",
+        "dix",
+        "quarante"
+      ],
+      "verse_end": 32,
+      "tags": [
+        "autel",
+        "Carmel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Après la prière d'Élie, l'eau versée autour de l'autel reste à la surface et ne s'évapore pas.",
+      "id": "1Kgs-18-011",
+      "explanation": "Le feu de l'Éternel tombe, consume l'holocauste et absorbe l'eau du fossé (1 Rois 18.38).",
+      "chapter": 18,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 18.38-40",
+      "verse_start": 38,
+      "verse_end": 40,
+      "tags": [
+        "feu",
+        "miracle"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de fois le serviteur d'Élie doit-il regarder vers la mer avant de voir le petit nuage ?",
+      "id": "1Kgs-18-012",
+      "explanation": "Élie envoie son serviteur regarder sept fois ; à la septième fois apparaît un petit nuage (1 Rois 18.43-44).",
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 18.41-46",
+      "verse_start": 41,
+      "choices": [
+        "Sept fois",
+        "Trois fois",
+        "Cinq fois",
+        "Dix fois"
+      ],
+      "verse_end": 46,
+      "tags": [
+        "pluie",
+        "Carmel"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans le récit.",
+      "id": "1Kgs-19-001",
+      "explanation": "Achab informe Jézabel, qui envoie une menace à Élie (1 Rois 19.1-2).",
+      "chapter": 19,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Élie",
+          "right": "prophète qui fuit la menace"
+        },
+        {
+          "left": "Jézabel",
+          "right": "reine qui menace de mort"
+        },
+        {
+          "left": "Achab",
+          "right": "roi qui rapporte à sa femme"
+        }
+      ],
+      "reference": "1 Rois 19.1-3",
+      "verse_start": 1,
+      "verse_end": 3,
+      "tags": [
+        "personnages",
+        "Élie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez ces étapes d'Élie dans l'ordre du récit.",
+      "id": "1Kgs-19-002",
+      "explanation": "Le récit suit cet enchaînement en 1 Rois 19.4-6.",
+      "chapter": 19,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Élie s'assoit sous un genêt et demande la mort",
+        "Élie se couche et s'endort sous le genêt",
+        "Un ange le touche et lui apporte un gâteau et de l'eau",
+        "Élie mange, boit, puis se recouche"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 19.4-6",
+      "verse_start": 4,
+      "verse_end": 6,
+      "tags": [
+        "chronologie",
+        "Élie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de jours et de nuits Élie marche-t-il grâce à la nourriture reçue de l'ange ?",
+      "id": "1Kgs-19-003",
+      "explanation": "Il marche quarante jours et quarante nuits jusqu'à Horeb (1 Rois 19.8).",
+      "chapter": 19,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 19.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Sept jours et sept nuits",
+        "Quarante jours et quarante nuits",
+        "Douze jours et douze nuits",
+        "Trois jours et trois nuits"
+      ],
+      "verse_end": 8,
+      "tags": [
+        "nombres",
+        "Élie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre les actions d'Élie à Horeb.",
+      "id": "1Kgs-19-004",
+      "explanation": "Ces quatre étapes sont successives en 1 Rois 19.8-10.",
+      "chapter": 19,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Élie arrive à la montagne de Dieu, à Horeb",
+        "Élie entre dans une caverne et y passe la nuit",
+        "La parole de l'Éternel lui demande ce qu'il fait là",
+        "Élie répond qu'il a seul déployé son zèle"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 19.9-10",
+      "verse_start": 9,
+      "verse_end": 10,
+      "tags": [
+        "chronologie",
+        "Horeb"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : l'Éternel se manifeste dans le vent fort, le tremblement de terre et le feu.",
+      "id": "1Kgs-19-005",
+      "explanation": "L'Éternel n'est ni dans le vent, ni dans le tremblement, ni dans le feu, mais dans un murmure doux et léger (1 Rois 19.11-12).",
+      "chapter": 19,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 19.11-12",
+      "verse_start": 11,
+      "verse_end": 12,
+      "tags": [
+        "théophanie",
+        "Horeb"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'Éternel dit à Élie d'oindre Jéhu, fils de Nimschi, pour roi d'____.",
+      "id": "1Kgs-19-006",
+      "explanation": "Élie doit oindre Jéhu pour roi d'Israël (1 Rois 19.16).",
+      "chapter": 19,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 19.15-16",
+      "verse_start": 15,
+      "choices": [
+        "Juda",
+        "Israël",
+        "Syrie",
+        "Moab"
+      ],
+      "verse_end": 16,
+      "tags": [
+        "rois",
+        "onction"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associez chaque élément de l'appel d'Élisée à sa signification.",
+      "id": "1Kgs-19-007",
+      "explanation": "Élisée abandonne ses bœufs et suit Élie après l'appel (1 Rois 19.19-21).",
+      "chapter": 19,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Manteau jeté sur Élisée",
+          "right": "appel à succéder à Élie"
+        },
+        {
+          "left": "Douze paires de bœufs",
+          "right": "Élisée labourait avec ses bœufs"
+        },
+        {
+          "left": "Bœufs offerts en sacrifice",
+          "right": "rupture avec son ancienne vie"
+        }
+      ],
+      "reference": "1 Rois 19.19-21",
+      "verse_start": 19,
+      "verse_end": 21,
+      "tags": [
+        "Élisée",
+        "vocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien d'hommes l'Éternel dit-il avoir laissés en Israël qui n'ont pas fléchi le genou devant Baal ?",
+      "id": "1Kgs-19-008",
+      "explanation": "L'Éternel dit qu'il laissera sept mille hommes fidèles en Israël (1 Rois 19.18).",
+      "chapter": 19,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 19.18",
+      "verse_start": 18,
+      "choices": [
+        "Sept cents",
+        "Sept mille",
+        "Soixante-dix",
+        "Dix mille"
+      ],
+      "verse_end": 18,
+      "tags": [
+        "nombres",
+        "fidèles"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel roi assiège Samarie avec une armée et trente-deux rois alliés ?",
+      "id": "1Kgs-20-001",
+      "explanation": "Ben-Hadad, roi de Syrie, rassemble son armée et attaque Samarie (1 Rois 20.1).",
+      "chapter": 20,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 20.1",
+      "verse_start": 1,
+      "choices": [
+        "Ben-Hadad, roi de Syrie",
+        "Nabuchodonosor, roi de Babylone",
+        "Hazaël, roi d'Aram",
+        "Hiram, roi de Tyr"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "personnage",
+        "Achab"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Achab répond à Ben-Hadad qu'il lui cède tout ce qu'il possède en refusant de se soumettre.",
+      "id": "1Kgs-20-002",
+      "explanation": "Achab répond qu'il est au roi avec tout ce qu'il a, il accepte donc la première demande (1 Rois 20.4).",
+      "chapter": 20,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 20.4",
+      "verse_start": 4,
+      "verse_end": 4,
+      "tags": [
+        "Achab",
+        "dialogue"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Qui conseille à Achab de ne pas écouter les exigences de Ben-Hadad ?",
+      "id": "1Kgs-20-003",
+      "explanation": "Les anciens et tout le peuple disent à Achab de ne pas l'écouter et de ne pas consentir (1 Rois 20.8).",
+      "chapter": 20,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": "Regarde la réaction des anciens face aux demandes.",
+      "reference": "1 Rois 20.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Les anciens du pays et tout le peuple",
+        "Les prophètes de Baal",
+        "Les chefs de son armée",
+        "La reine Jézabel"
+      ],
+      "verse_end": 8,
+      "tags": [
+        "conseil",
+        "Achab"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui s'approche d'Achab pour lui annoncer la victoire promise par l'Éternel ?",
+      "id": "1Kgs-20-004",
+      "explanation": "Un prophète s'approche d'Achab et annonce que l'Éternel livrera la multitude entre ses mains (1 Rois 20.13).",
+      "chapter": 20,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 20.13",
+      "verse_start": 13,
+      "choices": [
+        "Un prophète",
+        "Un prêtre de Baal",
+        "Un chef d'armée syrien",
+        "Un messager de Ben-Hadad"
+      ],
+      "verse_end": 13,
+      "tags": [
+        "prophète",
+        "victoire"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de serviteurs des chefs des provinces Achab passe-t-il en revue pour le combat ?",
+      "id": "1Kgs-20-005",
+      "explanation": "Achab passe en revue deux cent trente-deux serviteurs des chefs des provinces (1 Rois 20.15).",
+      "chapter": 20,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 20.15",
+      "verse_start": 15,
+      "choices": [
+        "Deux cent trente-deux",
+        "Sept mille",
+        "Trente-deux",
+        "Cent mille"
+      ],
+      "verse_end": 15,
+      "tags": [
+        "chiffres",
+        "armée"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'Éternel déclare : « Parce que les Syriens ont dit : L'Éternel est un dieu des ____ et non un dieu des vallées ».",
+      "id": "1Kgs-20-006",
+      "explanation": "Le texte dit que l'Éternel est un dieu des montagnes et non un dieu des vallées (1 Rois 20.28).",
+      "chapter": 20,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 20.28",
+      "verse_start": 28,
+      "choices": [
+        "montagnes",
+        "fleuves",
+        "déserts",
+        "cieux"
+      ],
+      "verse_end": 28,
+      "tags": [
+        "Dieu",
+        "Syriens"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets ces événements de la campagne contre Aphek dans l'ordre chronologique.",
+      "id": "1Kgs-20-007",
+      "explanation": "Le campement dure sept jours, puis le combat, la chute de la muraille et la fuite de Ben-Hadad (1 Rois 20.29-30).",
+      "chapter": 20,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Le combat s'engage et Israël tue cent mille hommes de pied",
+        "Les deux armées campent face à face pendant sept jours",
+        "La muraille d'Aphek tombe sur vingt-sept mille hommes",
+        "Ben-Hadad se réfugie dans la ville et va de chambre en chambre"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 20.29-30",
+      "verse_start": 29,
+      "verse_end": 30,
+      "tags": [
+        "chronologie",
+        "Aphek"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque élément à ce qu'il représente dans la supplication de Ben-Hadad.",
+      "id": "1Kgs-20-008",
+      "explanation": "Les serviteurs de Ben-Hadad adoptent ces signes d'humilité pour demander la vie sauve (1 Rois 20.31-32).",
+      "chapter": 20,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Sacs autour des reins",
+          "right": "signe de humilité et de supplication"
+        },
+        {
+          "left": "Cordes autour de la tête",
+          "right": "signe de soumission"
+        },
+        {
+          "left": "Parole « Ton serviteur Ben-Hadad »",
+          "right": "reconnaissance de vassalité"
+        }
+      ],
+      "reference": "1 Rois 20.31-32",
+      "verse_start": 31,
+      "verse_end": 32,
+      "tags": [
+        "humilité",
+        "Ben-Hadad"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Un fils des prophètes est dévoré par un lion après avoir refusé de frapper son compagnon, faute d'avoir obéi à la voix de l'Éternel.",
+      "id": "1Kgs-20-009",
+      "explanation": "Le lion frappe l'homme qui a refusé de frapper le prophète, pas le prophète qui avait demandé à être frappé (1 Rois 20.35-36).",
+      "chapter": 20,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": "Attention au rôle de chacun des deux hommes.",
+      "reference": "1 Rois 20.35-36",
+      "verse_start": 35,
+      "verse_end": 36,
+      "tags": [
+        "prophète",
+        "jugement"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Comment le prophète se présente-t-il au roi pour lui exposer son cas ?",
+      "id": "1Kgs-20-010",
+      "explanation": "Le prophète se déguise avec un bandeau sur les yeux pour se placer sur le chemin du roi (1 Rois 20.38).",
+      "chapter": 20,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 20.38-41",
+      "verse_start": 38,
+      "choices": [
+        "Déguisé avec un bandeau sur les yeux",
+        "Vêtu d'un sac et portant des cendres",
+        "Sous les traits d'un soldat syrien",
+        "En tenant une corne de bélier"
+      ],
+      "verse_end": 41,
+      "tags": [
+        "prophète",
+        "déguisement"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : Achab est condamné parce qu'il a épargné Ben-Hadad, l'homme que l'Éternel avait dévoué par interdit.",
+      "id": "1Kgs-20-011",
+      "explanation": "Achab a laissé échapper l'homme dévoué par interdit, il devra donc payer de sa vie (1 Rois 20.42).",
+      "chapter": 20,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 20.42",
+      "verse_start": 42,
+      "verse_end": 42,
+      "tags": [
+        "jugement",
+        "Achab"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets ces étapes du retour d'Achab dans l'ordre.",
+      "id": "1Kgs-20-012",
+      "explanation": "Après le jugement annoncé par le prophète, Achab repart triste et irrité pour Samarie (1 Rois 20.42-43).",
+      "chapter": 20,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Achab s'en va chez lui, triste et irrité",
+        "Il arrive à Samarie",
+        "Le prophète lui a annoncé le jugement"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 20.43",
+      "verse_start": 43,
+      "verse_end": 43,
+      "tags": [
+        "chronologie",
+        "Achab"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans le récit de la vigne de Naboth.",
+      "id": "1Kgs-21-001",
+      "explanation": "Naboth refuse de céder sa vigne, Achab la convoite, Jézabel agit à sa place (1 Rois 21.1-2 ; 21.7).",
+      "chapter": 21,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": "Lisez 1 Rois 21.1-2.",
+      "pairs": [
+        {
+          "left": "Naboth",
+          "right": "propriétaire de la vigne"
+        },
+        {
+          "left": "Achab",
+          "right": "roi qui veut la vigne"
+        },
+        {
+          "left": "Jézabel",
+          "right": "épouse qui organise la machination"
+        }
+      ],
+      "reference": "1 Rois 21.1-2",
+      "verse_start": 1,
+      "verse_end": 2,
+      "tags": [
+        "personnages",
+        "récit"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la réponse de Naboth à la demande d'Achab concernant sa vigne ?",
+      "id": "1Kgs-21-002",
+      "explanation": "Naboth déclare que l'Éternel le garde de céder l'héritage de ses pères (1 Rois 21.3).",
+      "chapter": 21,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 21.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Il accepte d'échanger contre une meilleure vigne",
+        "Il refuse, invoquant l'héritage de ses pères",
+        "Il demande un prix trois fois supérieur",
+        "Il propose de la vendre au roi de Tyr"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "Naboth",
+        "héritage"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Qui propose à Achab de s'emparer de la vigne par la ruse ?",
+      "id": "1Kgs-21-003",
+      "explanation": "Jézabel s'étonne de l'abattement d'Achab et lui promet la vigne de Naboth (1 Rois 21.7).",
+      "chapter": 21,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 21.5-7",
+      "verse_start": 5,
+      "choices": [
+        "Élie le Thischbite",
+        "Jézabel, sa femme",
+        "Un des anciens de Jizreel",
+        "Benhadad, roi de Syrie"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "Jézabel",
+        "intrigue"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Jézabel écrit les lettres au nom de Naboth lui-même.",
+      "id": "1Kgs-21-004",
+      "explanation": "Elle écrit au nom d'Achab et les scelle de son sceau (1 Rois 21.8).",
+      "chapter": 21,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 21.8-10",
+      "verse_start": 8,
+      "verse_end": 10,
+      "tags": [
+        "lettres",
+        "Jézabel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez ces étapes de la machination dans l'ordre chronologique.",
+      "id": "1Kgs-21-005",
+      "explanation": "Le jeûne précède le faux témoignage, puis la lapidation et enfin l'annonce à Jézabel (1 Rois 21.12-14).",
+      "chapter": 21,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Publication d'un jeûne et installation de Naboth à la tête du peuple",
+        "Faux témoignage des deux méchants hommes",
+        "Lapidation de Naboth hors de la ville",
+        "Annonce à Jézabel que Naboth est mort"
+      ],
+      "passage_hint": "Lisez 1 Rois 21.11-14.",
+      "reference": "1 Rois 21.11-14",
+      "verse_start": 11,
+      "verse_end": 14,
+      "tags": [
+        "chronologie",
+        "machination"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Jézabel dit à Achab : lève-toi, prends possession de la vigne de ____ de Jizreel.",
+      "id": "1Kgs-21-006",
+      "explanation": "Le texte désigne explicitement Naboth comme propriétaire de la vigne (1 Rois 21.15).",
+      "chapter": 21,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 21.15-16",
+      "verse_start": 15,
+      "choices": [
+        "Naboth",
+        "Élie",
+        "Jéroboam",
+        "Baescha"
+      ],
+      "verse_end": 16,
+      "tags": [
+        "Naboth",
+        "vigne"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel prophète reçoit la parole de l'Éternel pour confronter Achab dans la vigne de Naboth ?",
+      "id": "1Kgs-21-007",
+      "explanation": "La parole de l'Éternel est adressée à Élie le Thischbite (1 Rois 21.17-18).",
+      "chapter": 21,
+      "answer": 2,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 21.17-19",
+      "verse_start": 17,
+      "choices": [
+        "Nathan",
+        "Michée",
+        "Élie le Thischbite",
+        "Élisée"
+      ],
+      "verse_end": 19,
+      "tags": [
+        "Élie",
+        "prophète"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque maison ou dynastie citée par Élie à la menace qui la concerne.",
+      "id": "1Kgs-21-008",
+      "explanation": "Élie annonce que la maison d'Achab sera rendue semblable à celles de Jéroboam et de Baescha (1 Rois 21.21-22).",
+      "chapter": 21,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": "Lisez 1 Rois 21.21-22.",
+      "pairs": [
+        {
+          "left": "Maison de Jéroboam",
+          "right": "comparée à la maison d'Achab pour sa chute"
+        },
+        {
+          "left": "Maison de Baescha",
+          "right": "autre dynastie évoquée comme exemple de ruine"
+        },
+        {
+          "left": "Achab",
+          "right": "exterminé avec quiconque lui appartient"
+        }
+      ],
+      "reference": "1 Rois 21.20-22",
+      "verse_start": 20,
+      "verse_end": 22,
+      "tags": [
+        "dynasties",
+        "jugement"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel sort Élie annonce-t-il pour Jézabel ?",
+      "id": "1Kgs-21-009",
+      "explanation": "L'Éternel déclare que les chiens mangeront Jézabel près du rempart de Jizreel (1 Rois 21.23).",
+      "chapter": 21,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 21.23-24",
+      "verse_start": 23,
+      "choices": [
+        "Elle sera brûlée dans le palais de Samarie",
+        "Elle sera mangée par les chiens près du rempart de Jizreel",
+        "Elle mourra de maladie dans sa chambre",
+        "Elle sera emmenée captive en Assyrie"
+      ],
+      "verse_end": 24,
+      "tags": [
+        "Jézabel",
+        "jugement"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Comment l'Éternel réagit-il à l'humiliation d'Achab après la parole d'Élie ?",
+      "id": "1Kgs-21-010",
+      "explanation": "Parce qu'Achab s'est humilié, le malheur ne viendra pas pendant sa vie mais pendant celle de son fils (1 Rois 21.29).",
+      "chapter": 21,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 21.27-29",
+      "verse_start": 27,
+      "choices": [
+        "Il retire immédiatement toute menace sur la dynastie",
+        "Il diffère le malheur à la vie d'Achab et le fait venir sur sa maison sous son fils",
+        "Il ordonne la mort d'Achab le jour même",
+        "Il pardonne entièrement la maison d'Achab"
+      ],
+      "verse_end": 29,
+      "tags": [
+        "humiliation",
+        "grâce"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associe chaque roi à son royaume ou rôle dans ce récit.",
+      "id": "1Kgs-22-001",
+      "explanation": "Achab règne sur Israël et Josaphat sur Juda, tandis que la Syrie est dirigée par son roi (1 Rois 22.1-4).",
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": "Les trois rois sont mentionnés dans les premiers versets.",
+      "pairs": [
+        {
+          "left": "Achab",
+          "right": "roi d'Israël"
+        },
+        {
+          "left": "Josaphat",
+          "right": "roi de Juda"
+        },
+        {
+          "left": "Ben-Hadad",
+          "right": "roi de Syrie"
+        }
+      ],
+      "reference": "1 Rois 22.1-4",
+      "verse_start": 1,
+      "verse_end": 4,
+      "tags": [
+        "rois",
+        "personnages"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Associe chaque personnage à sa parole ou son attitude face à la question de la guerre.",
+      "id": "1Kgs-22-002",
+      "explanation": "Sédécias agit ostensiblement, Michée est appelé pour parler, Josaphat réclame la parole de l'Éternel (1 Rois 22.6-12).",
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Sédécias, fils de Kenaana",
+          "right": "se fait des cornes de fer"
+        },
+        {
+          "left": "Michée, fils de Jimla",
+          "right": "hésite à répondre dans le sens du roi"
+        },
+        {
+          "left": "Josaphat",
+          "right": "demande une parole de l'Éternel"
+        }
+      ],
+      "reference": "1 Rois 22.6-12",
+      "verse_start": 6,
+      "verse_end": 12,
+      "tags": [
+        "prophètes",
+        "dialogue"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque élément de la mort du roi Achab à sa description dans le récit.",
+      "id": "1Kgs-22-003",
+      "explanation": "Le récit décrit le tir au hasard, le maintien du roi dans son char et le retour à Samarie (1 Rois 22.34-37).",
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Kgs",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Un archer tire au hasard",
+          "right": "frappe le roi au défaut de la cuirasse"
+        },
+        {
+          "left": "Le roi reste debout dans son char",
+          "right": "soutenu face aux Syriens"
+        },
+        {
+          "left": "Le roi est ramené à Samarie",
+          "right": "où il est enterré"
+        }
+      ],
+      "reference": "1 Rois 22.34-37",
+      "verse_start": 34,
+      "verse_end": 37,
+      "tags": [
+        "bataille",
+        "mort"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les étapes de la vision de Michée.",
+      "id": "1Kgs-22-004",
+      "explanation": "La vision suit cet ordre : le trône, la question, la proposition de l'esprit, puis son engagement (1 Rois 22.19-22).",
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Michée voit l'Éternel assis sur son trône",
+        "Un esprit se présente devant l'Éternel",
+        "L'Éternel demande qui séduira Achab",
+        "L'esprit promet d'être un esprit de mensonge"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 22.19-22",
+      "verse_start": 19,
+      "verse_end": 22,
+      "tags": [
+        "vision",
+        "prophétie"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets dans l'ordre les événements qui suivent l'intervention de Sédécias.",
+      "id": "1Kgs-22-005",
+      "explanation": "Après la gifle, Michée répond, le roi ordonne sa détention, puis Michée prononce sa déclaration finale (1 Rois 22.24-28).",
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "type": "order_events",
+      "items": [
+        "Sédécias frappe Michée sur la joue",
+        "Michée répond qu'on le verra au jour de la cachette",
+        "Le roi ordonne d'emprisonner Michée",
+        "Michée proclame que l'Éternel n'a point parlé par lui"
+      ],
+      "passage_hint": null,
+      "reference": "1 Rois 22.24-28",
+      "verse_start": 24,
+      "verse_end": 28,
+      "tags": [
+        "prophète",
+        "conflit"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Michée répond qu'il annoncera ce que l'Éternel lui dira.",
+      "id": "1Kgs-22-006",
+      "explanation": "Michée affirme qu'il dira uniquement ce que l'Éternel lui communique (1 Rois 22.14).",
+      "chapter": 22,
+      "answer": true,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 22.13-14",
+      "verse_start": 13,
+      "verse_end": 14,
+      "tags": [
+        "prophète",
+        "parole"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Le roi de Syrie ordonne d'attaquer seulement Josaphat.",
+      "id": "1Kgs-22-007",
+      "explanation": "Le roi de Syrie ordonne d'attaquer uniquement le roi d'Israël, non Josaphat (1 Rois 22.31).",
+      "chapter": 22,
+      "answer": false,
+      "book_id": "1Kgs",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Rois 22.31-33",
+      "verse_start": 31,
+      "verse_end": 33,
+      "tags": [
+        "bataille",
+        "ordres"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel stratagème le roi d'Israël décide-t-il avant le combat ?",
+      "id": "1Kgs-22-008",
+      "explanation": "Achab dit qu'il va se déguiser pour aller au combat (1 Rois 22.30).",
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 22.30",
+      "verse_start": 30,
+      "choices": [
+        "Se déguiser",
+        "Fuir la nuit",
+        "Demander une trêve",
+        "Envoyer un messager"
+      ],
+      "verse_end": 30,
+      "tags": [
+        "bataille",
+        "stratégie"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Qu'arrive-t-il au char d'Achab lorsqu'on le lave à l'étang de Samarie ?",
+      "id": "1Kgs-22-009",
+      "explanation": "Les chiens lèchent le sang d'Achab selon la parole de l'Éternel (1 Rois 22.38).",
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 22.38",
+      "verse_start": 38,
+      "choices": [
+        "Les chiens lèchent le sang du roi",
+        "Les soldats gardent le char",
+        "Le char est brûlé",
+        "Le char est offert au temple"
+      ],
+      "verse_end": 38,
+      "tags": [
+        "mort",
+        "prophétie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel était l'âge de Josaphat lorsqu'il devint roi ?",
+      "id": "1Kgs-22-010",
+      "explanation": "Josaphat avait trente-cinq ans lorsqu'il devint roi (1 Rois 22.42).",
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 22.42-43",
+      "verse_start": 42,
+      "choices": [
+        "Trente-cinq ans",
+        "Vingt-cinq ans",
+        "Quarante ans",
+        "Trente ans"
+      ],
+      "verse_end": 43,
+      "tags": [
+        "rois",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui Achazia imite-t-il dans ses voies selon ce passage ?",
+      "id": "1Kgs-22-011",
+      "explanation": "Achazia marche dans la voie de Jéroboam, fils de Nebath (1 Rois 22.53).",
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Rois 22.52-53",
+      "verse_start": 52,
+      "choices": [
+        "Jéroboam, fils de Nebath",
+        "Asa, roi de Juda",
+        "David, son ancêtre",
+        "Salomon, roi d'Israël"
+      ],
+      "verse_end": 53,
+      "tags": [
+        "rois",
+        "idolâtrie"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Josaphat marcha dans toute la voie d'Asa, son père, faisant ce qui est ____ aux yeux de l'Éternel.",
+      "id": "1Kgs-22-012",
+      "explanation": "Le texte dit qu'il faisait ce qui est droit aux yeux de l'Éternel (1 Rois 22.43).",
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Kgs",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Rois 22.43",
+      "verse_start": 43,
+      "choices": [
+        "droit",
+        "mauvais",
+        "faux",
+        "nouveau"
+      ],
+      "verse_end": 43,
+      "tags": [
+        "rois",
+        "piété"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel fils de David, né de Haggith, se proclame roi en se procurant un char et des cavaliers ?",
+      "explanation": "Adonija, fils de Haggith, déclare « C'est moi qui serai roi ! » et s'entoure d'un char et de cinquante coureurs (1 Rois 1.5).",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 1,
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "1Kgs",
+      "reference": "1 Rois 1.5",
+      "passage_hint": "Cherchez le fils qui se laisse emporter par l'orgueil.",
+      "tags": [
+        "David",
+        "succession",
+        "Adonija"
+      ],
+      "id": "1Kgs-01-013",
+      "choices": [
+        "Absalom",
+        "Adonija",
+        "Salomon",
+        "Amnon"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Achab bâtit un autel à Baal dans la maison de Baal à Samarie.",
+        "Achab prend pour femme Jézabel, fille d'Ethbaal, roi des Sidoniens.",
+        "Achab fait une idole d'Astarté.",
+        "Hiel de Béthel bâtit Jéricho au prix de ses fils."
+      ],
+      "prompt": "Remets ces événements du règne d'Achab dans l'ordre chronologique du récit.",
+      "explanation": "Le récit suit l'ordre : mariage avec Jézabel (v.31), autel à Baal (v.32), idole d'Astarté (v.33), puis l'épisode de Hiel (v.34). Réf. 1 Rois 16.31-34.",
+      "verse_start": 29,
+      "verse_end": 34,
+      "difficulty": 2,
+      "chapter": 16,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Kgs",
+      "reference": "1 Rois 16.29-34",
+      "passage_hint": "Cherche l'énumération des actes d'Achab fils d'Omri à partir du verset 31.",
+      "tags": [
+        "Achab",
+        "Baal",
+        "Jézabel",
+        "chronologie"
+      ],
+      "id": "1Kgs-16-010",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : le roi de Syrie avait ordonné à ses chefs de chars de ne pas attaquer les petits ni les grands, mais de viser uniquement le roi d'Israël.",
+      "explanation": "Le roi de Syrie ordonne d'attaquer uniquement le roi d'Israël, et non de n'attaquer ni petits ni grands ; la phrase inverse la consigne. Référence : 1 Rois 22.31.",
+      "verse_start": 31,
+      "verse_end": 31,
+      "difficulty": 2,
+      "chapter": 22,
+      "answer": false,
+      "book_id": "1Kgs",
+      "reference": "1 Rois 22.31",
+      "passage_hint": null,
+      "tags": [
+        "guerre",
+        "Syrie",
+        "Israël",
+        "Ramoth"
+      ],
+      "id": "1Kgs-22-013",
+      "type": "true_false"
+    },
+    {
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "chapter": 17,
+      "difficulty": 2,
+      "verse_start": 3,
+      "passage_hint": "Regarde les versets où l'Éternel donne ses instructions à Élie après la déclaration devant Achab.",
+      "verse_end": 5,
+      "book_id": "1Kgs",
+      "id": "1Kgs-17-004",
+      "prompt": "Associe chaque lieu ou élément de la retraite d'Élie à sa description dans le récit.",
+      "pairs": [
+        {
+          "left": "Torrent de Kerith",
+          "right": "Cours d'eau situé en face du Jourdain, où Élie se cache"
+        },
+        {
+          "left": "Corbeaux",
+          "right": "Oiseaux que Dieu charge de nourrir Élie"
+        },
+        {
+          "left": "Orient",
+          "right": "Direction vers laquelle Élie doit se diriger pour se cacher"
+        }
+      ],
+      "tags": [
+        "Élie",
+        "Kerith",
+        "corbeaux",
+        "retraite"
+      ],
+      "explanation": "Dieu ordonne à Élie de partir vers l'orient et de se cacher près du torrent de Kerith, où des corbeaux le nourrissent (1 Rois 17.3-5).",
+      "type": "match_pairs",
+      "reference": "1 Rois 17.3-5"
+    }
+  ]
+}

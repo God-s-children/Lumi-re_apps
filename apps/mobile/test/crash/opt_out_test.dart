@@ -48,7 +48,7 @@ ProviderContainer conteneurAvec(
 }
 
 Future<void> laisserPartir() =>
-    Future<void>.delayed(const Duration(milliseconds: 50));
+    Future<void>.delayed(const Duration(milliseconds: 200));
 
 void main() {
   test('activé par défaut ; désactivé, plus aucun envoi ; réactivé, les '

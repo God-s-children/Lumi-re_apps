@@ -32,7 +32,15 @@ Question? generateFillBlankTyped({
   if (severity == null) return null;
   final rng = Prng(seed);
 
-  final words = knowledgeWords(verse, annotation, contextTexts: contextTexts);
+  // Qualité : uniquement des noms propres bibliques.
+  final words = [
+    for (final w in knowledgeWords(
+      verse,
+      annotation,
+      contextTexts: contextTexts,
+    ))
+      if (w.category == MaskableCategory.properName) w,
+  ];
   if (words.isEmpty) return null;
 
   final count = blankCountFor(settings, words.length, rng);

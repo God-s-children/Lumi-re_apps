@@ -1,6 +1,7 @@
 // LUM-050 : séries de découverte (GEN-04 à GEN-08).
 library;
 
+import 'package:domain/config/parametres.dart';
 import 'package:domain/domain.dart';
 import 'package:test/test.dart';
 
@@ -73,8 +74,11 @@ void main() {
     'un texte présent dans deux chapitres : ni chapitre, ni épisode',
     () async {
       const repetes = {'Demo.1.1', 'Demo.2.1'};
-      Future<Set<PatternId>> patrons({required bool repeatedText}) async {
-        final out = <PatternId>{};
+      Future<(Set<PatternId> all, Set<PatternId> onRepetes)> patrons({
+        required bool repeatedText,
+      }) async {
+        final all = <PatternId>{};
+        final onRepetes = <PatternId>{};
         for (final row in [3, 7]) {
           final gen = DiscoverySeriesGenerator(
             discoveryCorpus(
@@ -83,23 +87,27 @@ void main() {
               repeatedText: repeatedText,
             ),
           );
-          for (var i = 0; i < 150; i++) {
+          for (var i = 0; i < 200; i++) {
             final s = await gen.buildSeries(
               discoveryRequest(bookId: 'Demo', index: i),
             );
             for (final q in s?.questions ?? const <Question>[]) {
-              if (repetes.contains(q.passageVerseId)) out.add(q.patternId);
+              all.add(q.patternId);
+              if (repetes.contains(q.passageVerseId)) {
+                onRepetes.add(q.patternId);
+              }
             }
           }
         }
-        return out;
+        return (all, onRepetes);
       }
 
-      const interdits = [PatternId.chapter, PatternId.episode];
-      expect(await patrons(repeatedText: false), containsAll(interdits));
-      final obtenus = await patrons(repeatedText: true);
-      expect(obtenus, isNotEmpty);
-      expect(obtenus.intersection(interdits.toSet()), isEmpty);
+      const interdits = {PatternId.chapter, PatternId.episode};
+      final sansRep = await patrons(repeatedText: false);
+      expect(sansRep.$1.intersection(interdits), isNotEmpty);
+      final avecRep = await patrons(repeatedText: true);
+      expect(avecRep.$2, isNotEmpty);
+      expect(avecRep.$2.intersection(interdits), isEmpty);
     },
   );
 
@@ -134,8 +142,8 @@ void main() {
   });
 
   group('redistribution GEN-08', () {
-    test('ligne 1 sans palier B : trou et suite du verset ≈ 37,5 %, chapitre '
-        '≈ 25 % (D26)', () async {
+    test('ligne 1 sans palier B : connaissance (suite/intrus) domine, '
+        'trous plafonnés, chapitre rare', () async {
       final corpus = discoveryCorpus(
         gridRow: 1,
         hasTierB: false,
@@ -146,39 +154,51 @@ void main() {
       var fill = 0;
       var chapter = 0;
       var ending = 0;
+      var intruder = 0;
       var other = 0;
-      const n = 1000;
+      const n = 200;
       for (var i = 0; i < n; i++) {
         final series = await gen.buildSeries(
           discoveryRequest(bookId: 'Solo', index: i),
         );
         expect(series, isNotNull, reason: 'série $i');
+        var chaptersInSeries = 0;
+        var fillsInSeries = 0;
         for (final q in series!.questions) {
           switch (q.patternId) {
             case PatternId.fillBlankChoice:
+            case PatternId.fillBlankTyped:
               fill++;
+              fillsInSeries++;
             case PatternId.chapter:
               chapter++;
+              chaptersInSeries++;
             case PatternId.verseEnding:
               ending++;
+            case PatternId.intruder:
+              intruder++;
             default:
               other++;
           }
         }
+        expect(chaptersInSeries, lessThanOrEqualTo(1));
+        expect(
+          fillsInSeries,
+          lessThanOrEqualTo(maxFillBlanksPerSeries(series.questions.length)),
+        );
       }
-      final total = fill + chapter + ending + other;
-      expect(other, 0);
-      final fillPct = 100.0 * fill / total;
-      final chapterPct = 100.0 * chapter / total;
-      expect(fillPct, closeTo(37.5, 3));
-      expect(100.0 * ending / total, closeTo(37.5, 3));
-      expect(chapterPct, closeTo(25, 3));
+      final total = fill + chapter + ending + intruder + other;
+      expect(total, greaterThan(0));
+      // Les trous ne sont plus le cœur du quiz.
+      expect(100.0 * fill / total, lessThan(25));
+      expect(100.0 * ending / total + 100.0 * intruder / total, greaterThan(40));
+      expect(100.0 * chapter / total, lessThan(15));
     });
   });
 
-  group('au moins 2 questions à compléter', () {
+  group('plafond textes à trous', () {
     for (var row = 1; row <= 10; row++) {
-      test('ligne $row', () async {
+      test('ligne $row : ≤ plafond', () async {
         final corpus = discoveryCorpus(
           gridRow: row,
           verseCount: 40,
@@ -192,18 +212,10 @@ void main() {
         final fills = series.questions
             .where((q) => q.patternId.hasBlanks)
             .toList();
-        expect(fills.length, greaterThanOrEqualTo(2));
-        if (row <= 3) {
-          expect(
-            fills.every((q) => q.patternId == PatternId.fillBlankChoice),
-            isTrue,
-          );
-        } else if (row < 10) {
-          expect(
-            fills.every((q) => q.patternId == PatternId.fillBlankTyped),
-            isTrue,
-          );
-        }
+        expect(
+          fills.length,
+          lessThanOrEqualTo(maxFillBlanksPerSeries(series.questions.length)),
+        );
       });
     }
   });

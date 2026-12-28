@@ -104,6 +104,24 @@ TrueFalseAnswerKey _$TrueFalseAnswerKeyFromJson(Map<String, dynamic> json) =>
 Map<String, dynamic> _$TrueFalseAnswerKeyToJson(TrueFalseAnswerKey instance) =>
     <String, dynamic>{'is_true': instance.isTrue, 'mode': instance.$type};
 
+MatchingAnswerKey _$MatchingAnswerKeyFromJson(Map<String, dynamic> json) =>
+    MatchingAnswerKey(
+      left: (json['left'] as List<dynamic>).map((e) => e as String).toList(),
+      right: (json['right'] as List<dynamic>).map((e) => e as String).toList(),
+      correctRightIndices: (json['correct_right_indices'] as List<dynamic>)
+          .map((e) => (e as num).toInt())
+          .toList(),
+      $type: json['mode'] as String?,
+    );
+
+Map<String, dynamic> _$MatchingAnswerKeyToJson(MatchingAnswerKey instance) =>
+    <String, dynamic>{
+      'left': instance.left,
+      'right': instance.right,
+      'correct_right_indices': instance.correctRightIndices,
+      'mode': instance.$type,
+    };
+
 _Question _$QuestionFromJson(Map<String, dynamic> json) => _Question(
   fingerprint: json['fingerprint'] as String,
   patternId: $enumDecode(_$PatternIdEnumMap, json['pattern_id']),
@@ -127,6 +145,7 @@ _Question _$QuestionFromJson(Map<String, dynamic> json) => _Question(
   seed: (json['seed'] as num).toInt(),
   generatorVersion: json['generator_version'] as String,
   corpusVersion: json['corpus_version'] as String,
+  explanation: json['explanation'] as String?,
 );
 
 Map<String, dynamic> _$QuestionToJson(_Question instance) => <String, dynamic>{
@@ -142,6 +161,7 @@ Map<String, dynamic> _$QuestionToJson(_Question instance) => <String, dynamic>{
   'seed': instance.seed,
   'generator_version': instance.generatorVersion,
   'corpus_version': instance.corpusVersion,
+  'explanation': instance.explanation,
 };
 
 const _$PatternIdEnumMap = {
@@ -154,4 +174,10 @@ const _$PatternIdEnumMap = {
   PatternId.trueFalse: 'true_false',
   PatternId.verseEnding: 'verse_ending',
   PatternId.nextVerse: 'next_verse',
+  PatternId.intruder: 'intruder',
+  PatternId.bankMcq: 'bank_mcq',
+  PatternId.bankTrueFalse: 'bank_true_false',
+  PatternId.bankMatch: 'bank_match',
+  PatternId.bankOrder: 'bank_order',
+  PatternId.bankFillFact: 'bank_fill_fact',
 };

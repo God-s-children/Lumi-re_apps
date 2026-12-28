@@ -22,7 +22,9 @@ Map<String, Object?> questionPublique(Question question) {
   final cle = question.answerKey;
   final versetsSansReponse = question.patternId != PatternId.chapter;
   final contexteSansReponse =
-      versetsSansReponse && question.patternId != PatternId.order;
+      versetsSansReponse &&
+      question.patternId != PatternId.order &&
+      question.patternId != PatternId.bankOrder;
   return {
     'patternId': question.patternId.name,
     'gridRow': question.gridRow,
@@ -33,10 +35,15 @@ Map<String, Object?> questionPublique(Question question) {
     'generatorVersion': question.generatorVersion,
     'corpusVersion': question.corpusVersion,
     'mode': question.answerMode.name,
+    if (question.explanation != null) 'explanation': question.explanation,
     if (cle is ChoiceAnswerKey)
       'choix': [for (final choix in cle.choices) choix.label],
     if (cle is TypingAnswerKey) 'trous': cle.blanks.length,
     if (cle is OrderingAnswerKey) 'elements': cle.items,
+    if (cle is MatchingAnswerKey) ...{
+      'gauche': cle.left,
+      'droite': cle.right,
+    },
   };
 }
 

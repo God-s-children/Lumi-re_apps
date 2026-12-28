@@ -1,0 +1,519 @@
+{
+  "book_id": "Joel",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Joel-01-001",
+      "prompt": "À qui la parole de l'Éternel fut-elle adressée au début du livre de Joël ?",
+      "reference": "Joël 1.1",
+      "verse_start": 1,
+      "choices": [
+        "À Joël, fils de Pethuel",
+        "À Osée, fils de Béeri",
+        "À Amos, berger de Tekoa",
+        "À Michée, de Morésheth"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "La parole de l'Éternel fut adressée à Joël, fils de Pethuel (Joël 1.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "prophète",
+        "introduction"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Joel-01-002",
+      "prompt": "À qui le prophète s'adresse-t-il en premier lieu en demandant de prêter l'oreille ?",
+      "reference": "Joël 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Aux rois de Juda",
+        "Aux vieillards et aux habitants du pays",
+        "Aux prêtres de Baal",
+        "Aux étrangers installés à Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Le prophète interpelle les vieillards et tous les habitants du pays (Joël 1.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "auditoire"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Joel-01-003",
+      "prompt": "Quel fléau est décrit en Joël 1.4 comme ayant dévoré ce que le gazam avait laissé ?",
+      "reference": "Joël 1.4",
+      "verse_start": 4,
+      "choices": [
+        "La sécheresse",
+        "La sauterelle",
+        "La grêle",
+        "Le feu du ciel"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Le texte énumère gazam, sauterelle, jélek et hasil comme quatre vagues successives de dévastation (Joël 1.4).",
+      "difficulty": 2,
+      "passage_hint": "Les quatre noms hébreux désignent des insectes ravageurs.",
+      "tags": [
+        "fléau",
+        "sauterelles"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Joel-01-004",
+      "prompt": "Vrai ou faux : le prophète appelle les ivrognes et les buveurs de vin à pleurer, parce que le moût leur est enlevé de la bouche.",
+      "reference": "Joël 1.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Joel",
+      "explanation": "Joël 1.5 appelle les ivrognes et les buveurs de vin à se réveiller, pleurer et gémir (Joël 1.5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "appel"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Joel-01-005",
+      "pairs": [
+        {
+          "left": "Offrandes et libations",
+          "right": "disparaissent de la maison de l'Éternel"
+        },
+        {
+          "left": "Les sacrificateurs",
+          "right": "sont dans le deuil"
+        },
+        {
+          "left": "Les serviteurs de l'Éternel",
+          "right": "sont plongés dans le chagrin"
+        }
+      ],
+      "prompt": "Associez chaque élément du culte ou du sanctuaire à ce qui lui arrive selon Joël 1.9.",
+      "reference": "Joël 1.9",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Joel",
+      "explanation": "Joël 1.9 décrit la disparition des offrandes et le deuil des sacrificateurs dans la maison de l'Éternel.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "culte",
+        "deuil"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 15,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Joel-01-006",
+      "items": [
+        "Le prophète s'exclame : « Ah ! Quel jour ! »",
+        "Publication d'un jeûne et d'une convocation solennelle",
+        "Assemblée des vieillards et des habitants dans la maison de l'Éternel",
+        "Cri adressé à l'Éternel"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes décrites dans les appels du prophète : d'abord l'annonce du jour, puis la convocation du peuple, puis le cri vers l'Éternel, enfin la proclamation du jeûne.",
+      "reference": "Joël 1.15",
+      "verse_start": 15,
+      "type": "order_events",
+      "book_id": "Joel",
+      "explanation": "Le chapitre suit l'ordre : cri sur le jour proche (1.15), puis jeûne et convocation (1.14 développée), assemblée puis cri à l'Éternel (1.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ordre",
+        "jeûne"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Joel-02-001",
+      "prompt": "Le prophète ordonne de sonner de la ____ en Sion, car le jour de l'Éternel est proche.",
+      "reference": "Joël 2.1",
+      "verse_start": 1,
+      "choices": [
+        "trompette",
+        "harpe",
+        "flûte",
+        "cymbale"
+      ],
+      "type": "fill_fact",
+      "book_id": "Joel",
+      "explanation": "Joël 2.1 : « Sonnez de la trompette en Sion ! » L'appel d'alarme retentit sur la montagne sainte.",
+      "difficulty": 1,
+      "passage_hint": "Chercher l'instrument d'alerte utilisé pour annoncer un danger.",
+      "tags": [
+        "jour de l'Éternel",
+        "alarme",
+        "Sion"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Joel-02-002",
+      "prompt": "Le jour de l'Éternel est un jour de ténèbres, de nuées et de ____, comme une aurore qui se répand sur les montagnes.",
+      "reference": "Joël 2.2",
+      "verse_start": 2,
+      "choices": [
+        "brouillards",
+        "tempêtes",
+        "poussière",
+        "tonnerre"
+      ],
+      "type": "fill_fact",
+      "book_id": "Joel",
+      "explanation": "Joël 2.2 décrit un jour de ténèbres et d'obscurité, de nuées et de brouillards.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jour de l'Éternel",
+        "ténèbres",
+        "image"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": true,
+      "id": "Joel-02-003",
+      "prompt": "Vrai ou faux : selon Joël 2.3, le pays était auparavant comparé à un jardin d'Éden avant de devenir un désert affreux.",
+      "reference": "Joël 2.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Joel",
+      "explanation": "Joël 2.3 : « Le pays était auparavant comme un jardin d'Éden, et depuis, c'est un désert affreux. »",
+      "difficulty": 2,
+      "passage_hint": "Lire la description du pays avant et après l'invasion.",
+      "tags": [
+        "dévastation",
+        "Éden",
+        "ravage"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Joel-02-004",
+      "prompt": "À quoi le prophète compare-t-il l'aspect des envahisseurs en Joël 2.4 ?",
+      "reference": "Joël 2.4",
+      "verse_start": 4,
+      "choices": [
+        "À des chevaux",
+        "À des lions",
+        "À des sauterelles",
+        "À des serpents"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Joël 2.4 : « A les voir, on dirait des chevaux, et ils courent comme des cavaliers. »",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "envahisseurs",
+        "comparaison",
+        "cavaliers"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Joel-02-005",
+      "prompt": "Quel bruit Joël 2.5 associe-t-il au passage de l'armée ?",
+      "reference": "Joël 2.5",
+      "verse_start": 5,
+      "choices": [
+        "Un bruit de chars sur les montagnes",
+        "Un chant de moissonneurs",
+        "Le fracas d'une cascade",
+        "Le grondement d'un tremblement de terre"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Joël 2.5 : « on dirait un bruit de chars sur le sommet des montagnes où ils bondissent. »",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "armée",
+        "chars",
+        "bruit"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Joel-02-006",
+      "prompt": "Quelle est la réaction des peuples devant l'armée décrite en Joël 2.6 ?",
+      "reference": "Joël 2.6",
+      "verse_start": 6,
+      "choices": [
+        "Ils tremblent et leurs visages pâlissent",
+        "Ils chantent des cantiques",
+        "Ils se réjouissent de la victoire",
+        "Ils offrent des sacrifices"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Joël 2.6 : « Devant eux les peuples tremblent, tous les visages pâlissent. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "peuples",
+        "effroi",
+        "réaction"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Joel-02-007",
+      "pairs": [
+        {
+          "left": "Ils escaladent les murs",
+          "right": "comme des gens de guerre"
+        },
+        {
+          "left": "Chacun va son chemin",
+          "right": "sans s'écarter de sa route"
+        },
+        {
+          "left": "Ils se précipitent au travers des traits",
+          "right": "sans arrêter leur marche"
+        }
+      ],
+      "prompt": "Associe chaque élément de la vision à la caractéristique décrite en Joël 2.7-8.",
+      "reference": "Joël 2.7-8",
+      "verse_start": 7,
+      "type": "match_pairs",
+      "book_id": "Joel",
+      "explanation": "Joël 2.7-8 décrit une armée disciplinée, qui avance sans se détourner ni se presser.",
+      "difficulty": 3,
+      "passage_hint": "Observer la discipline et la marche de l'armée.",
+      "tags": [
+        "armée",
+        "discipline",
+        "marche"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Joel-02-008",
+      "items": [
+        "Ils se répandent dans la ville",
+        "Ils courent sur les murailles",
+        "Ils montent sur les maisons",
+        "Ils entrent par les fenêtres comme un voleur"
+      ],
+      "prompt": "Remets dans l'ordre les actions de l'armée telles que décrites en Joël 2.9-10.",
+      "reference": "Joël 2.9-10",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "Joel",
+      "explanation": "Joël 2.9 présente l'invasion progressive : la ville, les murailles, les maisons, puis les fenêtres.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "invasion",
+        "ville",
+        "progression"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": true,
+      "id": "Joel-03-001",
+      "prompt": "Vrai ou faux : Dieu annonce qu'il rassemblera toutes les nations dans la vallée de Josaphat pour entrer en jugement avec elles.",
+      "reference": "Joël 3.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Joel",
+      "explanation": "Joël 3.2 : l'Éternel rassemble les nations dans la vallée de Josaphat pour un jugement au sujet de son peuple.",
+      "difficulty": 1,
+      "passage_hint": "Cherchez le moment où l'Éternel parle de rassembler les nations.",
+      "tags": [
+        "jugement",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": false,
+      "id": "Joel-03-002",
+      "prompt": "Vrai ou faux : Selon ce verset, les nations ont vendu une jeune fille en échange de bétail.",
+      "reference": "Joël 3.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Joel",
+      "explanation": "Joël 3.3 : la jeune fille est vendue pour du vin, et non pour du bétail.",
+      "difficulty": 2,
+      "passage_hint": "Relisez la phrase sur la jeune fille et ce qui est donné en échange.",
+      "tags": [
+        "peuple",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Joel-03-003",
+      "prompt": "Ils ont tiré mon peuple au ____ ; ils ont donné le jeune garçon pour une prostituée.",
+      "reference": "Joël 3.3",
+      "verse_start": 3,
+      "choices": [
+        "sort",
+        "feu",
+        "fleuve",
+        "commerce"
+      ],
+      "type": "fill_fact",
+      "book_id": "Joel",
+      "explanation": "Joël 3.3 : le peuple de Dieu a été traité comme un objet de tirage au sort.",
+      "difficulty": 2,
+      "passage_hint": "Pensez à la manière dont on décide d'un partage sans choix humain.",
+      "tags": [
+        "peuple",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Joel-03-004",
+      "pairs": [
+        {
+          "left": "Tyr et Sidon",
+          "right": "ont pris l'argent et l'or de Dieu"
+        },
+        {
+          "left": "Les Philistins",
+          "right": "sont interpellés pour leur vengeance"
+        },
+        {
+          "left": "Les enfants de Juda",
+          "right": "ont été vendus aux Javanais"
+        }
+      ],
+      "prompt": "Associez chaque peuple ou lieu cité à ce qui lui est reproché ou attribué dans ces versets.",
+      "reference": "Joël 3.4-5",
+      "verse_start": 4,
+      "type": "match_pairs",
+      "book_id": "Joel",
+      "explanation": "Joël 3.4-6 : Tyr, Sidon et les Philistins sont interpellés, et Juda est vendu aux enfants de Javan.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "nations",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 11,
+      "answer": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "id": "Joel-03-005",
+      "items": [
+        "Publier l'appel parmi les nations",
+        "Forger les hoyaux en épées",
+        "Réveiller les héros",
+        "Que le faible dise : je suis fort"
+      ],
+      "prompt": "Remettez dans l'ordre les appels successifs lancés aux nations pour la guerre.",
+      "reference": "Joël 3.9-11",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "Joel",
+      "explanation": "Joël 3.9-10 : l'appel est publié, les héros sont réveillés, puis les outils agricoles sont transformés en armes.",
+      "difficulty": 2,
+      "passage_hint": "Commencez par ce qui est proclamé à l'extérieur avant la préparation concrète.",
+      "tags": [
+        "guerre",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 17,
+      "answer": 1,
+      "id": "Joel-03-006",
+      "prompt": "Selon Joël 3.17, que deviendra Jérusalem ?",
+      "reference": "Joël 3.17",
+      "verse_start": 17,
+      "choices": [
+        "Elle sera détruite par le feu",
+        "Elle sera sainte et les étrangers n'y passeront plus",
+        "Elle sera donnée aux Sabéens",
+        "Elle sera reconstruite par Édom"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Joël 3.17 : Jérusalem sera sainte et les étrangers n'y passeront plus.",
+      "difficulty": 3,
+      "passage_hint": "Cherchez la promesse concernant la sainteté de la ville.",
+      "tags": [
+        "Jérusalem",
+        "promesse"
+      ]
+    }
+  ]
+}

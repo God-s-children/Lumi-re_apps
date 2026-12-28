@@ -566,6 +566,9 @@ class JeuPartie {
         order: correctOrder,
       ),
       TrueFalseAnswerKey(:final isTrue) => UserAnswer.trueFalse(value: isTrue),
+      MatchingAnswerKey(:final correctRightIndices) => UserAnswer.matching(
+        rightIndices: correctRightIndices,
+      ),
     };
   }
 

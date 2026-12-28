@@ -510,6 +510,7 @@ void _build(List<String> options) {
     sortie: File(p.join(racine.path, 'build', nom)),
     encouragements: banque,
     dossierAnnotations: Directory(p.join(data, 'annotations')),
+    dossierQuestionBank: Directory(p.join(data, 'question_bank')),
   );
 
   final manifeste = construire('corpus.sqlite');

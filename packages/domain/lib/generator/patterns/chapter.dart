@@ -1,6 +1,7 @@
 /// Patron CHAPITRE (LUM-045).
 library;
 
+import '../../config/parametres.dart';
 import '../../model/corpus.dart';
 import '../../model/question.dart';
 import '../generator_version.dart';
@@ -18,6 +19,8 @@ Question? generateChapter({
   List<String> contextVerseIds = const [],
 }) {
   if (book.chapterCount <= 1) return null;
+  // Livres trop longs (Psaumes…) : un numéro de chapitre n'enseigne rien.
+  if (book.chapterCount > chapterPatternMaxBookChapters) return null;
 
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);

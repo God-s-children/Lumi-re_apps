@@ -41,7 +41,7 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
     for (final s in q.passage)
       if (s case BlankSegment(:final blankIndex)) blankIndex,
   ];
-  if (q.patternId == PatternId.order) {
+  if (q.patternId == PatternId.order || q.patternId == PatternId.bankOrder) {
     if (q.passage.isNotEmpty || q.passageVerseId != null) {
       problem('le patron order n\'affiche pas de passage');
     }
@@ -117,16 +117,43 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
       if (items.toSet().length != items.length) {
         problem('deux éléments identiques');
       }
-      // Les événements d'un autre niveau sont en contexte : pas « vus ».
-      if (items.length != q.supportVerseIds.length + q.contextVerseIds.length) {
+      // Générateur v10 : un verset clé par élément. Banque préparée : les
+      // supports couvrent la référence, pas un événement chacun.
+      if (q.patternId != PatternId.bankOrder &&
+          items.length !=
+              q.supportVerseIds.length + q.contextVerseIds.length) {
         problem('un verset clé par élément attendu');
       }
     case TrueFalseAnswerKey():
       break;
+    case MatchingAnswerKey(
+      :final left,
+      :final right,
+      :final correctRightIndices,
+    ):
+      if (left.length < 2 || right.length < 2) {
+        problem('moins de 2 paires');
+      }
+      if (left.length != right.length ||
+          left.length != correctRightIndices.length) {
+        problem('paires gauche/droite incohérentes');
+      }
+      final sorted = [...correctRightIndices]..sort();
+      if (!_sameList(sorted, [for (var i = 0; i < right.length; i++) i])) {
+        problem('correctRightIndices n\'est pas une permutation');
+      }
+      if (left.toSet().length != left.length ||
+          right.toSet().length != right.length) {
+        problem('deux libellés identiques dans les paires');
+      }
   }
 
   // Règle de vérité : le texte affiché est celui du verset, mot pour mot.
-  if (verses != null && q.passageVerseId != null) {
+  // Banque préparée : la vérité est validée hors ligne (validate_bank.py) ;
+  // le passage peut être un extrait / hint sans reconstruire tout le verset.
+  if (verses != null &&
+      q.passageVerseId != null &&
+      !q.patternId.isPreparedBank) {
     final verse = verses[q.passageVerseId];
     if (verse == null) {
       problem('verset ${q.passageVerseId} introuvable');
@@ -147,10 +174,17 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
       if (q.patternId == PatternId.verseEnding && fill != null) {
         rebuilt.writeAll(fill);
       }
-      if (rebuilt.toString() != verse.text) {
+      final shown = rebuilt.toString();
+      // QUI locuteur : le passage peut être la parole seule (extrait exact
+      // Segond), sans l'amorce narrative — toujours du texte du verset.
+      final whoSpeechExcerpt =
+          q.patternId == PatternId.who &&
+          shown.isNotEmpty &&
+          verse.text.contains(shown);
+      if (shown != verse.text && !whoSpeechExcerpt) {
         problem(
           'le passage ne redonne pas le texte exact de ${verse.id} : '
-          '« $rebuilt »',
+          '« $shown »',
         );
       }
     }

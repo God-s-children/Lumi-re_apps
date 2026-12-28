@@ -41,6 +41,9 @@ UserAnswer _bonneReponse(AnswerKey key) => switch (key) {
     order: correctOrder,
   ),
   TrueFalseAnswerKey(:final isTrue) => UserAnswer.trueFalse(value: isTrue),
+  MatchingAnswerKey(:final correctRightIndices) => UserAnswer.matching(
+    rightIndices: correctRightIndices,
+  ),
 };
 
 List<UserAnswer> _distracteurs(AnswerKey key) => switch (key) {
@@ -59,6 +62,15 @@ List<UserAnswer> _distracteurs(AnswerKey key) => switch (key) {
   ],
   TrueFalseAnswerKey(:final isTrue) => [UserAnswer.trueFalse(value: !isTrue)],
   TypingAnswerKey() => const [],
+  MatchingAnswerKey(:final correctRightIndices) => [
+    if (correctRightIndices.length >= 2)
+      UserAnswer.matching(
+        rightIndices: [
+          correctRightIndices.last,
+          ...correctRightIndices.sublist(0, correctRightIndices.length - 1),
+        ],
+      ),
+  ],
 };
 
 void _verifierEncouragement({

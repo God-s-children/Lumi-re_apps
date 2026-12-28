@@ -13,6 +13,7 @@ import '../widgets/raccourcis_clavier.dart';
 import 'carte_retour.dart';
 import 'reponse_choix.dart';
 import 'reponse_ordre.dart';
+import 'reponse_paires.dart';
 import 'reponse_saisie.dart';
 import 'reponse_vrai_faux.dart';
 
@@ -83,6 +84,7 @@ class _VueQuestionState extends State<VueQuestion> {
   bool? _vraiFaux;
   late List<TextEditingController> _saisies;
   late List<int> _ordre;
+  late List<int?> _paires;
 
   /// Vrai dès que la réponse est envoyée : plus rien ne la change ni ne
   /// l'envoie deux fois, même avant l'arrivée du résultat.
@@ -174,6 +176,9 @@ class _VueQuestionState extends State<VueQuestion> {
     _ordre = key is OrderingAnswerKey
         ? [for (var i = 0; i < key.items.length; i++) i]
         : const [];
+    _paires = key is MatchingAnswerKey
+        ? [for (var i = 0; i < key.left.length; i++) null]
+        : const [];
   }
 
   void _rafraichir() {
@@ -205,6 +210,12 @@ class _VueQuestionState extends State<VueQuestion> {
           : UserAnswer.typing(blanks: [for (final c in _saisies) c.text]),
     OrderingAnswerKey() => UserAnswer.ordering(order: _ordre),
     TrueFalseAnswerKey() => null, // validée directement par les boutons
+    MatchingAnswerKey() =>
+      _paires.any((i) => i == null)
+          ? null
+          : UserAnswer.matching(
+              rightIndices: [for (final i in _paires) i!],
+            ),
   };
 
   void _valider() {
@@ -347,7 +358,10 @@ class _VueQuestionState extends State<VueQuestion> {
   List<Widget> _passage() {
     final q = widget.question;
     // Pour l'ordre, ces versets donneraient la réponse (D26).
-    if (q.patternId == PatternId.order) return const [];
+    if (q.patternId == PatternId.order ||
+        q.patternId == PatternId.bankOrder) {
+      return const [];
+    }
     final lecture = StylesLecture.of(context);
     final ids = {...q.contextVerseIds, ?q.passageVerseId}.toList()
       ..sort((a, b) {
@@ -436,6 +450,20 @@ class _VueQuestionState extends State<VueQuestion> {
         choisie: _vraiFaux,
         bonne: _repondu ? isTrue : null,
         onAnswer: _repondu ? null : _repondreVraiFaux,
+      ),
+      MatchingAnswerKey(
+        :final left,
+        :final right,
+        :final correctRightIndices,
+      ) => ReponsePaires(
+        key: ValueKey(widget.question.fingerprint),
+        left: left,
+        right: right,
+        selectedRightIndices: _paires,
+        correctRightIndices: _repondu ? correctRightIndices : null,
+        onChanged: _repondu
+            ? (_) {}
+            : (v) => setState(() => _paires = v),
       ),
     };
   }

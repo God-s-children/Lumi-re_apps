@@ -25,12 +25,11 @@ class FakeSeriesGenerator implements SeriesGenerator {
   @override
   String get version => generatorVersion;
 
-  /// Les 7 questions, dans l'ordre des patrons de [PatternId].
+  /// Les 7 questions, dans l'ordre des premiers patrons de [PatternId].
   static List<Question> sampleQuestions() => _questions;
 
-  /// Une question « suite du verset » et une « verset suivant » (D26). À
-  /// part : l'échantillon n'a plus de verset libre pour les servir en série
-  /// (GEN-05).
+  /// Suite du verset, verset suivant, et intrus (D26). À part : l'échantillon
+  /// n'a plus de verset libre pour les servir en série (GEN-05).
   static List<Question> longChoiceQuestions() => _longChoiceQuestions;
 
   /// En découverte : les questions dont aucun verset support n'est déjà vu.
@@ -304,5 +303,26 @@ final List<Question> _longChoiceQuestions = List.unmodifiable([
       correctIndex: 3,
     ),
     seed: 9,
+  ),
+  // Intrus (ligne 2) : personnages du récit vs un nom hors livre.
+  _question(
+    patternId: PatternId.intruder,
+    gridRow: 2,
+    prompt:
+        'Lequel de ces personnages n’apparaît PAS dans l’Évangile selon Marc ?',
+    passage: _whole('Mark.4.41'),
+    passageVerseId: 'Mark.4.41',
+    contextVerseIds: ['Mark.4.40'],
+    supportVerseIds: ['Mark.4.41'],
+    answerKey: AnswerKey.choice(
+      choices: [
+        _choice('Jésus'),
+        _choice('Abraham'),
+        _choice('Jean-Baptiste'),
+        _choice('Ésaïe'),
+      ],
+      correctIndex: 1,
+    ),
+    seed: 10,
   ),
 ]);

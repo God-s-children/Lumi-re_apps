@@ -121,13 +121,13 @@ Future<EchantillonQuestions> tirerQuestions(
     ajouter: ajouter,
     assez: () => _quotasAtteints(retenues),
   );
-  for (final patron in PatternId.values) {
+  for (final patron in _patronsClassiques) {
     if (_compte(retenues, patron) >= questionsPalierBParPatron) continue;
     await _completerPatron(ctx, patron, graine, ajouter, retenues);
   }
 
   final questions = <Question>[
-    for (final patron in PatternId.values)
+    for (final patron in _patronsClassiques)
       ...retenues
           .where((q) => q.patternId == patron)
           .take(questionsPalierBParPatron),
@@ -137,14 +137,19 @@ Future<EchantillonQuestions> tirerQuestions(
     palierB: true,
     questions: questions,
     manquants: {
-      for (final patron in PatternId.values)
+      for (final patron in _patronsClassiques)
         if (_compte(questions, patron) < questionsPalierBParPatron)
           patron.name: questionsPalierBParPatron - _compte(questions, patron),
     },
   );
 }
 
-bool _quotasAtteints(List<Question> questions) => PatternId.values.every(
+/// Patrons du générateur v10 (hors banque préparée).
+final _patronsClassiques = PatternId.values
+    .where((p) => !p.isPreparedBank)
+    .toList(growable: false);
+
+bool _quotasAtteints(List<Question> questions) => _patronsClassiques.every(
   (patron) => _compte(questions, patron) >= questionsPalierBParPatron,
 );
 
@@ -378,6 +383,14 @@ Question? _generer({
       );
     case PatternId.order:
       return null;
+    case PatternId.intruder:
+    case PatternId.bankMcq:
+    case PatternId.bankTrueFalse:
+    case PatternId.bankMatch:
+    case PatternId.bankOrder:
+    case PatternId.bankFillFact:
+      // Intrus : généré ailleurs ; patrons banque : hors relecture corpus_tools.
+      return null;
   }
 }
 
@@ -540,6 +553,19 @@ LigneQuestion ligneQuestion(String livre, Question question) {
     TrueFalseAnswerKey(:final isTrue) => (
       'Vrai | Faux',
       isTrue ? 'Vrai' : 'Faux',
+    ),
+    MatchingAnswerKey(
+      :final left,
+      :final right,
+      :final correctRightIndices,
+    ) => (
+      [
+        for (var i = 0; i < left.length; i++) '${left[i]} / ${right[i]}',
+      ].join(' | '),
+      [
+        for (var i = 0; i < left.length; i++)
+          '${left[i]} ↔ ${right[correctRightIndices[i]]}',
+      ].join(' | '),
     ),
   };
   return (

@@ -60,5 +60,8 @@ Future<InMemoryCorpus> chargerInstantane(
     pericopes: await corpus.pericopes(bookId),
     // Les leurres se trient par type de nom : personne, lieu… (D26).
     properNames: await corpus.properNames(),
+    // Banque préparée du livre : même source que le générateur direct
+    // (GEN-01), sinon hors-fil retomberait toujours sur le v10.
+    preparedQuestions: await corpus.preparedQuestions(bookId),
   );
 }

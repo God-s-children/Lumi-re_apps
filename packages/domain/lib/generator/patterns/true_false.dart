@@ -85,6 +85,17 @@ Question? generateTrueFalse({
     return null;
   }
 
+  // Amorce narrative (« Pilate leur dit : ») : le locuteur est déjà à
+  // l'écran — la question VF devient triviale. On laisse tomber ce cas.
+  if (subject == TrueFalseSubject.speaker && start > 0) {
+    final prefix = verse.text.substring(0, start);
+    if (nameVisible(correct, [prefix])) return null;
+    for (final o in bookOccurrences) {
+      if (o.entity.id == correct.id) continue;
+      if (nameVisible(o.entity, [prefix])) return null;
+    }
+  }
+
   late final Entity named;
   if (isTrue) {
     named = correct;
@@ -104,10 +115,12 @@ Question? generateTrueFalse({
     named = falseEntity;
   }
 
+  // D24 : le verset reste affiché tel quel. L'énoncé ne recopie plus la
+  // citation (déjà dans le passage) pour éviter le doublon.
   final prompt = switch (subject) {
     TrueFalseSubject.speaker =>
-      'Vrai ou faux : c’est ${nameBeforeQui(named.displayName)} qui dit '
-          '« $quoteOrForm »${endsSentence(quoteOrForm) ? '' : '.'}',
+      'Vrai ou faux : c’est ${nameBeforeQui(named.displayName)} '
+          'qui dit cette parole.',
     TrueFalseSubject.mention =>
       'Vrai ou faux : dans ce verset, « $quoteOrForm » désigne '
           '${named.displayName}.',

@@ -136,6 +136,7 @@ void runCorpusContract(
       expect(await corpus.speakers('Gen'), isEmpty);
       expect(await corpus.storyEvents('Gen'), isEmpty);
       expect(await corpus.pericopes('Gen'), isEmpty);
+      expect(await corpus.preparedQuestions('Gen'), isEmpty);
     },
   );
 

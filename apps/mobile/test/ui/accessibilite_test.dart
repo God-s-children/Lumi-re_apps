@@ -255,7 +255,7 @@ void main() {
     'catalogue': () => VueCatalogue(sections: _catalogue, onLivre: (_) {}),
     'livre': () => VueLivre(etat: _marc, onSerie: (_) {}, onRevision: () {}),
     'bilan': () => VueBilan(report: _bilan, bookName: 'Marc', onBack: () {}),
-    for (final p in PatternId.values) ...{
+    for (final p in PatternId.values.where((p) => !p.isPreparedBank)) ...{
       'question ${p.name}': () => _question(questionDu(p)),
       'question ${p.name}, juste': () => _question(questionDu(p), juste: true),
       'question ${p.name}, fausse': () =>

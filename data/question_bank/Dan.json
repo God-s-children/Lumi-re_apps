@@ -1,0 +1,2941 @@
+{
+  "book_id": "Dan",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Dan-01-001",
+      "prompt": "Quel roi de Babylone assiégea Jérusalem durant le règne de Jojakim, roi de Juda ?",
+      "reference": "Daniel 1.1-2",
+      "verse_start": 1,
+      "choices": [
+        "Nebucadnetsar",
+        "Cyrus",
+        "Darius",
+        "Balthazar"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Nebucadnetsar, roi de Babylone, marcha contre Jérusalem la troisième année de Jojakim (Daniel 1.1).",
+      "difficulty": 1,
+      "passage_hint": "Commence par la troisième année du règne de Jojakim.",
+      "tags": [
+        "babylone",
+        "jérusalem",
+        "jojakim"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Dan-01-002",
+      "prompt": "Où Nebucadnetsar emporta-t-il les ustensiles de la maison de Dieu ?",
+      "reference": "Daniel 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Au pays de Schinear, dans la maison de son dieu",
+        "À Ninive, dans le palais royal",
+        "En Égypte, dans le temple de Pharaon",
+        "À Tyr, dans le trésor des marchands"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Les ustensiles furent emportés au pays de Schinear, dans la maison du trésor du dieu du roi (Daniel 1.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ustensiles",
+        "schinear",
+        "temple"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Dan-01-003",
+      "prompt": "Quel chef des eunuques reçut l'ordre d'amener de jeunes Israélites au palais ?",
+      "reference": "Daniel 1.3-4",
+      "verse_start": 3,
+      "choices": [
+        "Aschpenaz",
+        "Melzar",
+        "Arioc",
+        "Potiphar"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Le roi donna l'ordre à Aschpenaz, chef de ses eunuques, de lui amener des jeunes gens d'Israël de race royale ou de famille noble (Daniel 1.3).",
+      "difficulty": 2,
+      "passage_hint": "Cherche le nom du chef des eunuques au verset 3.",
+      "tags": [
+        "eunuques",
+        "aschpenaz"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Dan-01-004",
+      "prompt": "Vrai ou faux : le roi assigna à ces jeunes gens une portion des mets de sa table et du vin dont il buvait.",
+      "reference": "Daniel 1.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Le roi leur assigna pour chaque jour une portion de ses mets et de son vin, pendant trois ans (Daniel 1.5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "nourriture",
+        "formation"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 8,
+      "answer": true,
+      "id": "Dan-01-005",
+      "prompt": "Vrai ou faux : Daniel refusa de se souiller par les mets du roi et demanda à ne pas être obligé de le faire.",
+      "reference": "Daniel 1.7-8",
+      "verse_start": 7,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel résolut de ne pas se souiller et pria le chef des eunuques de ne pas l'y obliger (Daniel 1.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "daniel",
+        "fidélité"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-01-006",
+      "pairs": [
+        {
+          "left": "Daniel",
+          "right": "Beltschatsar"
+        },
+        {
+          "left": "Hanania",
+          "right": "Schadrac"
+        },
+        {
+          "left": "Mischaël",
+          "right": "Méschac"
+        },
+        {
+          "left": "Azaria",
+          "right": "Abed-Nego"
+        }
+      ],
+      "prompt": "Associe chaque jeune Israélite à son nouveau nom babylonien.",
+      "reference": "Daniel 1.6-7",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Le chef des eunuques leur donna ces nouveaux noms (Daniel 1.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "noms",
+        "babylone"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 15,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-01-007",
+      "items": [
+        "Daniel demande un régime de légumes et d'eau",
+        "L'intendant accepte d'éprouver les serviteurs pendant dix jours",
+        "Au bout de dix jours, ils ont meilleur visage",
+        "L'intendant leur donne des légumes au lieu des mets du roi"
+      ],
+      "prompt": "Remets ces étapes de l'épreuve de Daniel dans l'ordre du récit.",
+      "reference": "Daniel 1.12-15",
+      "verse_start": 12,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Daniel propose l'épreuve, elle est acceptée pour dix jours, puis le résultat est visible (Daniel 1.12-16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "épreuve",
+        "régime"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "Dan-01-008",
+      "prompt": "Dieu accorda à ces quatre jeunes gens la science, l'intelligence et la ____ dans toutes les lettres.",
+      "reference": "Daniel 1.17",
+      "verse_start": 17,
+      "choices": [
+        "sagesse",
+        "richesse",
+        "force",
+        "beauté"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Dieu leur accorda de la science, de l'intelligence dans toutes les lettres et de la sagesse (Daniel 1.17).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "dons"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Dan-02-001",
+      "prompt": "Quel roi fit un songe qui agita son esprit au cours de la seconde année de son règne ?",
+      "reference": "Daniel 2.1",
+      "verse_start": 1,
+      "choices": [
+        "Nebucadnetsar",
+        "Belschatsar",
+        "Darius",
+        "Cyrus"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Nebucadnetsar eut des songes et ne pouvait dormir (Daniel 2.1).",
+      "difficulty": 1,
+      "passage_hint": "Commence la seconde année du règne.",
+      "tags": [
+        "songe",
+        "Nebucadnetsar"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Dan-02-002",
+      "prompt": "Qui le roi fit-il appeler pour lui révéler ses songes ?",
+      "reference": "Daniel 2.2",
+      "verse_start": 2,
+      "choices": [
+        "Des bergers et des laboureurs",
+        "Les magiciens, astrologues, enchanteurs et Chaldéens",
+        "Les prophètes d'Israël",
+        "Les juges du peuple"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Le roi convoqua magiciens, astrologues, enchanteurs et Chaldéens (Daniel 2.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "magiciens",
+        "Chaldéens"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 2,
+      "id": "Dan-02-003",
+      "prompt": "Dans quelle langue les Chaldéens répondirent-ils au roi ?",
+      "reference": "Daniel 2.4",
+      "verse_start": 4,
+      "choices": [
+        "En hébreu",
+        "En grec",
+        "En langue araméenne",
+        "En latin"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Ils répondirent en langue araméenne (Daniel 2.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "langue",
+        "araméen"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "Dan-02-004",
+      "prompt": "Quelle menace le roi adressa-t-il aux Chaldéens s'ils ne révélaient pas le songe ?",
+      "reference": "Daniel 2.5",
+      "verse_start": 5,
+      "choices": [
+        "Ils seraient exilés en Égypte",
+        "Ils seraient mis en pièces et leurs maisons réduites en immondices",
+        "Ils seraient jetés dans la fournaise",
+        "Ils perdraient leurs troupeaux"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Le roi menaça de les mettre en pièces et de réduire leurs maisons en tas d'immondices (Daniel 2.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "menace",
+        "Chaldéens"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 12,
+      "answer": 1,
+      "id": "Dan-02-005",
+      "prompt": "Quelle décision le roi prit-il, irrité, à l'encontre des sages de Babylone ?",
+      "reference": "Daniel 2.12",
+      "verse_start": 12,
+      "choices": [
+        "Il les envoya en exil",
+        "Il ordonna de les faire périr",
+        "Il leur accorda des terres",
+        "Il les nomma gouverneurs"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Il ordonna qu'on fasse périr tous les sages de Babylone (Daniel 2.12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sentence",
+        "sages"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 49,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-02-006",
+      "pairs": [
+        {
+          "left": "Schadrac",
+          "right": "intendance de la province de Babylone"
+        },
+        {
+          "left": "Méschac",
+          "right": "intendance de la province de Babylone"
+        },
+        {
+          "left": "Abed-Nego",
+          "right": "intendance de la province de Babylone"
+        }
+      ],
+      "prompt": "Associe chaque compagnon de Daniel à la fonction confiée par le roi.",
+      "reference": "Daniel 2.49",
+      "verse_start": 49,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel obtint pour Schadrac, Méschac et Abed-Nego l'intendance de la province de Babylone (Daniel 2.49).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "compagnons",
+        "intendance"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-02-007",
+      "pairs": [
+        {
+          "left": "Daniel",
+          "right": "demande au roi du temps pour donner l'explication"
+        },
+        {
+          "left": "Arjoc",
+          "right": "chef des gardes chargé de mettre à mort les sages"
+        },
+        {
+          "left": "Nebucadnetsar",
+          "right": "auteur de la sentence contre les sages"
+        }
+      ],
+      "prompt": "Associe chaque personnage à son rôle dans le récit.",
+      "reference": "Daniel 2.14-16",
+      "verse_start": 14,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel sollicita un délai, Arjoc commandait les gardes, Nebucadnetsar prononça la sentence (Daniel 2.14-16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "rôles"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 19,
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-02-008",
+      "items": [
+        "Daniel informe ses compagnons de la situation",
+        "Le secret est révélé à Daniel dans une vision nocturne",
+        "Daniel bénit le Dieu des cieux",
+        "Arjoc expose la sentence à Daniel"
+      ],
+      "prompt": "Remets ces événements dans l'ordre où ils se sont produits.",
+      "reference": "Daniel 2.17-19",
+      "verse_start": 17,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Arjoc expose la chose, puis Daniel instruit ses compagnons, le secret lui est révélé la nuit et il bénit Dieu (Daniel 2.15-19).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "vision"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 35,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-02-009",
+      "items": [
+        "La pierre se détache sans le secours d'aucune main",
+        "La pierre frappe les pieds de fer et d'argile",
+        "La statue est pulvérisée et emportée par le vent",
+        "La pierre devient une grande montagne qui remplit la terre"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la vision de la statue.",
+      "reference": "Daniel 2.31-35",
+      "verse_start": 31,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "La pierre se détache, frappe les pieds, la statue est réduite en poussière et la pierre devient une montagne (Daniel 2.34-35).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "statue"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 33,
+      "answer": 0,
+      "id": "Dan-02-010",
+      "prompt": "La tête de la statue du songe était d'____ pur.",
+      "reference": "Daniel 2.32-33",
+      "verse_start": 32,
+      "choices": [
+        "or",
+        "argent",
+        "airain",
+        "fer"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "La tête de la statue était d'or pur (Daniel 2.32).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "statue",
+        "métaux"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 44,
+      "answer": true,
+      "id": "Dan-02-011",
+      "prompt": "Vrai ou faux : le Dieu des cieux suscitera un royaume qui ne sera jamais détruit.",
+      "reference": "Daniel 2.44",
+      "verse_start": 44,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel annonce un royaume qui ne sera jamais détruit (Daniel 2.44).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "royaume",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 47,
+      "answer": true,
+      "id": "Dan-02-012",
+      "prompt": "Vrai ou faux : après avoir entendu le songe, le roi Nebucadnetsar se prosterna devant Daniel.",
+      "reference": "Daniel 2.46-47",
+      "verse_start": 46,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Le roi tomba sur sa face et se prosterna devant Daniel (Daniel 2.46).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prosternation",
+        "Nebucadnetsar"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Dan-03-001",
+      "prompt": "Dans quelle vallée Nebucadnetsar dressa-t-il sa statue d'or ?",
+      "reference": "Daniel 3.1",
+      "verse_start": 1,
+      "choices": [
+        "La vallée de Dura",
+        "La vallée du Jourdain",
+        "La vallée d'Hinnom",
+        "La vallée de Josaphat"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "La statue fut dressée dans la vallée de Dura, dans la province de Babylone (Daniel 3.1).",
+      "difficulty": 1,
+      "passage_hint": "Regarde le début du chapitre.",
+      "tags": [
+        "statue",
+        "lieu"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Dan-03-002",
+      "prompt": "Nebucadnetsar fit une statue d'or haute de soixante ____ .",
+      "reference": "Daniel 3.1",
+      "verse_start": 1,
+      "choices": [
+        "coudées",
+        "stades",
+        "talents",
+        "cabits"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "La statue mesurait soixante coudées de haut et six de large (Daniel 3.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "statue",
+        "mesure"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Dan-03-003",
+      "prompt": "Quel sort est annoncé à celui qui ne se prosternera pas devant la statue ?",
+      "reference": "Daniel 3.4-6",
+      "verse_start": 4,
+      "choices": [
+        "Être jeté au milieu d'une fournaise ardente",
+        "Être banni de Babylone",
+        "Être lapidé sur la place publique",
+        "Être enfermé dans la fosse aux lions"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Quiconque ne se prosterne pas sera jeté à l'instant dans une fournaise ardente (Daniel 3.6).",
+      "difficulty": 2,
+      "passage_hint": "Le héraut parle au verset 6.",
+      "tags": [
+        "ordre royal",
+        "fournaise"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-03-004",
+      "pairs": [
+        {
+          "left": "Schadrac",
+          "right": "intendant de la province de Babylone"
+        },
+        {
+          "left": "Méschac",
+          "right": "compagnon refusant de servir les dieux du roi"
+        },
+        {
+          "left": "Abed-Nego",
+          "right": "jeté dans la fournaise avec ses amis"
+        }
+      ],
+      "prompt": "Associe chaque compagnon de Daniel à la charge ou au rôle indiqué dans le récit.",
+      "reference": "Daniel 3.8-12",
+      "verse_start": 8,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Les trois Juifs à qui le roi avait confié l'intendance de Babylone refusent d'adorer la statue (Daniel 3.12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 15,
+      "answer": true,
+      "id": "Dan-03-005",
+      "prompt": "Vrai ou faux : Nebucadnetsar, furieux, fit amener Schadrac, Méschac et Abed-Nego devant lui.",
+      "reference": "Daniel 3.13-15",
+      "verse_start": 13,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Le roi, irrité et furieux, ordonna qu'on amène les trois hommes devant lui (Daniel 3.13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "roi",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 18,
+      "answer": 0,
+      "id": "Dan-03-006",
+      "prompt": "Que répondent les trois hommes au roi qui menace de les jeter dans la fournaise ?",
+      "reference": "Daniel 3.16-18",
+      "verse_start": 16,
+      "choices": [
+        "Leur Dieu peut les délivrer, mais sinon ils ne serviront pas les dieux du roi",
+        "Ils acceptent de se prosterner une seule fois",
+        "Ils demandent un délai de sept jours",
+        "Ils proposent de payer une amende"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Ils affirment que leur Dieu peut les délivrer et refusent de servir les dieux du roi (Daniel 3.17-18).",
+      "difficulty": 2,
+      "passage_hint": "Lis la réponse des trois hommes au verset 17.",
+      "tags": [
+        "foi",
+        "réponse"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-03-007",
+      "items": [
+        "Le roi ordonne de chauffer la fournaise sept fois plus",
+        "Les trois hommes sont liés puis jetés dans la fournaise",
+        "Les soldats qui les ont jetés sont tués par la flamme",
+        "Nebucadnetsar voit quatre hommes marcher dans le feu"
+      ],
+      "prompt": "Remets ces événements dans l'ordre chronologique du récit.",
+      "reference": "Daniel 3.19-23",
+      "verse_start": 19,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Le roi ordonne le chauffage, puis les hommes sont jetés, les soldats meurent, et le roi voit les quatre hommes (Daniel 3.19-25).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "fournaise"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 25,
+      "answer": 0,
+      "id": "Dan-03-008",
+      "prompt": "Nebucadnetsar dit voir quatre hommes sans liens, dont la figure ressemble à celle d'un fils des ____ .",
+      "reference": "Daniel 3.24-25",
+      "verse_start": 24,
+      "choices": [
+        "dieux",
+        "rois",
+        "anges",
+        "prophètes"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Le roi dit que le quatrième ressemble à un fils des dieux (Daniel 3.25).",
+      "difficulty": 3,
+      "passage_hint": "Le roi parle au verset 25.",
+      "tags": [
+        "miracle",
+        "vision"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 27,
+      "answer": 0,
+      "id": "Dan-03-009",
+      "prompt": "Qu'observent les satrapes et conseillers après la sortie des trois hommes du feu ?",
+      "reference": "Daniel 3.26-27",
+      "verse_start": 26,
+      "choices": [
+        "Le feu n'a eu aucun pouvoir sur leurs corps ni sur leurs vêtements",
+        "Leurs vêtements ont été entièrement consumés",
+        "Ils sont couverts de brûlures profondes",
+        "Ils sont aveugles à cause de la fumée"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Ils constatent que le feu n'a pas touché leurs corps, cheveux ni vêtements (Daniel 3.27).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "miracle",
+        "témoins"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 30,
+      "answer": 0,
+      "id": "Dan-03-010",
+      "prompt": "Quelle décision le roi prend-il à la fin du chapitre ?",
+      "reference": "Daniel 3.28-30",
+      "verse_start": 28,
+      "choices": [
+        "Il loue le Dieu de Schadrac, Méschac et Abed-Nego et fait prospérer ces hommes",
+        "Il fait ériger une seconde statue plus grande",
+        "Il bannit les trois hommes de Babylone",
+        "Il ordonne la destruction de Babylone"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Le roi bénit le Dieu des trois hommes et les fait prospérer dans la province (Daniel 3.28-30).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "conclusion",
+        "roi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Dan-04-001",
+      "prompt": "Qui est l'auteur de la lettre adressée à tous les peuples au début du chapitre 4 ?",
+      "reference": "Daniel 4.1-3",
+      "verse_start": 1,
+      "choices": [
+        "Nebucadnetsar",
+        "Daniel",
+        "Belschatsar",
+        "Darius"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Le roi Nebucadnetsar s'adresse à tous les peuples et nations (Daniel 4.1).",
+      "difficulty": 1,
+      "passage_hint": "Commence par « Nebucadnetsar, roi, à tous les peuples ».",
+      "tags": [
+        "roi",
+        "lettre",
+        "Nebucadnetsar"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Dan-04-002",
+      "prompt": "Vrai ou faux : avant son songe, le roi vivait dans l'inquiétude et l'angoisse.",
+      "reference": "Daniel 4.4-5",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Le roi dit qu'il vivait tranquille et heureux ; c'est le songe qui l'effraya ensuite (Daniel 4.4-5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "songe",
+        "tranquillité"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "Dan-04-003",
+      "prompt": "Quels groupes de sages le roi convoque-t-il d'abord pour interpréter son songe ?",
+      "reference": "Daniel 4.6-7",
+      "verse_start": 6,
+      "choices": [
+        "Les magiciens, astrologues, Chaldéens et devins",
+        "Les prophètes d'Israël uniquement",
+        "Les juges et les scribes du temple",
+        "Les gardes du palais et les musiciens"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Les magiciens, astrologues, Chaldéens et devins sont convoqués sans succès (Daniel 4.6-7).",
+      "difficulty": 2,
+      "passage_hint": "Ils échouent tous à donner l'explication.",
+      "tags": [
+        "sages",
+        "magiciens"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Dan-04-004",
+      "prompt": "Quel nom babylonien reçoit Daniel, d'après le nom du dieu du roi ?",
+      "reference": "Daniel 4.8-9",
+      "verse_start": 8,
+      "choices": [
+        "Beltschatsar",
+        "Schadrach",
+        "Abed-Nego",
+        "Méschac"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel est nommé Beltschatsar d'après le nom du dieu du roi (Daniel 4.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "noms",
+        "Beltschatsar"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-04-005",
+      "items": [
+        "Un arbre d'une grande hauteur au milieu de la terre",
+        "Sa cime s'élève jusqu'aux cieux",
+        "Son feuillage est beau et ses fruits abondants",
+        "Les oiseaux du ciel font leur demeure dans ses branches"
+      ],
+      "prompt": "Remets dans l'ordre les éléments de la vision de l'arbre tels qu'ils apparaissent dans le texte.",
+      "reference": "Daniel 4.10-12",
+      "verse_start": 10,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "La vision décrit d'abord l'arbre, puis sa cime, son feuillage, et enfin les oiseaux (Daniel 4.10-12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "arbre"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-04-006",
+      "pairs": [
+        {
+          "left": "L'arbre",
+          "right": "Le roi Nebucadnetsar"
+        },
+        {
+          "left": "Celui qui descend des cieux",
+          "right": "Un des veilleurs saints"
+        },
+        {
+          "left": "Le tronc avec les racines",
+          "right": "Ce qui est laissé en terre"
+        }
+      ],
+      "prompt": "Associe chaque élément de la vision à sa signification ou à son rôle.",
+      "reference": "Daniel 4.13-14",
+      "verse_start": 13,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Ces correspondances sont données par l'interprétation de Daniel (Daniel 4.13-14 et 4.20-23).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "interprétation"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 16,
+      "answer": false,
+      "id": "Dan-04-007",
+      "prompt": "Vrai ou faux : selon la sentence, le tronc doit être libéré de toute chaîne.",
+      "reference": "Daniel 4.15-16",
+      "verse_start": 15,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Le tronc doit être lié avec des chaînes de fer et d'airain (Daniel 4.15).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sentence",
+        "chaînes"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "Dan-04-008",
+      "prompt": "Quel est le but final de cette sentence selon le verset 17 ?",
+      "reference": "Daniel 4.17",
+      "verse_start": 17,
+      "choices": [
+        "Que les vivants sachent que le Très-Haut domine sur le règne des hommes",
+        "Que le roi construise un nouveau temple",
+        "Que les veilleurs quittent le ciel",
+        "Que Babylone soit reconstruite"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "La sentence a pour but que les vivants reconnaissent la souveraineté du Très-Haut (Daniel 4.17).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "souveraineté",
+        "but"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 25,
+      "answer": 0,
+      "id": "Dan-04-009",
+      "prompt": "Daniel annonce que le roi sera chassé du milieu des ____ et vivra avec les bêtes des champs.",
+      "reference": "Daniel 4.24-25",
+      "verse_start": 24,
+      "choices": [
+        "hommes",
+        "rois",
+        "anges",
+        "prophètes"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Le roi sera chassé du milieu des hommes et mangera comme les bœufs (Daniel 4.25).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jugement",
+        "hommes"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 31,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-04-010",
+      "items": [
+        "Le roi se promène dans le palais royal",
+        "Le roi s'exprime sur sa Babylone bâtie par sa force",
+        "Une voix descend du ciel",
+        "Le royaume est retiré au roi"
+      ],
+      "prompt": "Remets dans l'ordre les événements qui surviennent à Babylone dans ce passage.",
+      "reference": "Daniel 4.30-31",
+      "verse_start": 30,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Le roi se promène, parle avec orgueil, puis la voix céleste annonce le jugement (Daniel 4.29-31).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "orgueil",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 34,
+      "answer": 0,
+      "id": "Dan-04-011",
+      "prompt": "Que fait Nebucadnetsar lorsque la raison lui revient après le temps marqué ?",
+      "reference": "Daniel 4.34",
+      "verse_start": 34,
+      "choices": [
+        "Il lève les yeux vers le ciel et bénit le Très-Haut",
+        "Il ordonne la construction d'une nouvelle statue",
+        "Il décrète la destruction de tous les sages",
+        "Il quitte définitivement Babylone"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Le roi lève les yeux au ciel, bénit le Très-Haut et le loue (Daniel 4.34).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "restauration",
+        "louange"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 28,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-05-001",
+      "pairs": [
+        {
+          "left": "Compté",
+          "right": "Dieu a compté le règne et y a mis fin"
+        },
+        {
+          "left": "Pesé",
+          "right": "Belschatsar a été trouvé léger"
+        },
+        {
+          "left": "Divisé",
+          "right": "le royaume sera donné aux Mèdes et aux Perses"
+        }
+      ],
+      "prompt": "Associez chaque mot de l'écriture mystérieuse à son explication.",
+      "reference": "Daniel 5.25-28",
+      "verse_start": 25,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel interprète chaque mot de l'écriture (Dan 5.26-28).",
+      "difficulty": 2,
+      "passage_hint": "Lisez la fin du chapitre 5, où Daniel explique les trois mots.",
+      "tags": [
+        "interprétation",
+        "écriture"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-05-002",
+      "pairs": [
+        {
+          "left": "Belschatsar",
+          "right": "roi qui donne le festin"
+        },
+        {
+          "left": "Nebucadnetsar",
+          "right": "père de Belschatsar, qui avait pillé le temple"
+        },
+        {
+          "left": "les vases sacrés",
+          "right": "objets volés au temple de Jérusalem"
+        }
+      ],
+      "prompt": "Associez chaque personnage ou objet du festin à son rôle dans le récit.",
+      "reference": "Daniel 5.1-4",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Le festin profane utilise les vases du temple pris par Nebucadnetsar (Dan 5.2-3).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "festin",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-05-003",
+      "pairs": [
+        {
+          "left": "la reine",
+          "right": "fait appeler Daniel"
+        },
+        {
+          "left": "Daniel",
+          "right": "reçoit la capacité d'interpréter les songes et les énigmes"
+        },
+        {
+          "left": "Nebucadnetsar",
+          "right": "l'établit chef des magiciens et des devins"
+        }
+      ],
+      "prompt": "Associez chaque personne à ce qu'elle propose ou recommande au roi.",
+      "reference": "Daniel 5.10-12",
+      "verse_start": 10,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "La reine rappelle le rôle de Daniel sous Nebucadnetsar (Dan 5.11-12).",
+      "difficulty": 2,
+      "passage_hint": "Repérez qui parle au début de la scène du banquet.",
+      "tags": [
+        "personnages",
+        "conseil"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 31,
+      "answer": true,
+      "id": "Dan-05-004",
+      "prompt": "Vrai ou faux : Belschatsar est tué la nuit même où l'écriture est interprétée.",
+      "reference": "Daniel 5.30-31",
+      "verse_start": 30,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Cette même nuit, Belschatsar, roi des Chaldéens, fut tué (Dan 5.30).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "fin",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 21,
+      "answer": false,
+      "id": "Dan-05-005",
+      "prompt": "Vrai ou faux : Nebucadnetsar reste humble toute sa vie et ne connaît jamais d'abaissement.",
+      "reference": "Daniel 5.18-21",
+      "verse_start": 18,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Son cœur s'éleva, il fut chassé et vécut avec les bêtes jusqu'à reconnaître Dieu (Dan 5.20-21).",
+      "difficulty": 2,
+      "passage_hint": "Lisez Daniel 5.18-21 pour le rappel de l'histoire de Nebucadnetsar.",
+      "tags": [
+        "Nebucadnetsar",
+        "orgueil"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-05-006",
+      "items": [
+        "Une main écrit sur la chaux du mur",
+        "Le roi change de couleur et ses genoux s'entrechoquent",
+        "Les sages sont appelés pour lire l'écriture",
+        "Daniel est revêtu de pourpre"
+      ],
+      "prompt": "Remettez ces événements dans l'ordre chronologique du récit.",
+      "reference": "Daniel 5.5-6",
+      "verse_start": 5,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Ordre du récit : écriture (5.5), frayeur (5.6), appel des sages (5.7-8), honneurs à Daniel (5.29).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "récit",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Dan-05-007",
+      "prompt": "Quels objets Belschatsar fait-il apporter pour que ses invités boivent dedans ?",
+      "reference": "Daniel 5.2-3",
+      "verse_start": 2,
+      "choices": [
+        "Des vases d'or et d'argent pris au temple de Jérusalem",
+        "Des coupes de bronze venant de Ninive",
+        "Des amphores de terre cuite de Babylone",
+        "Des calices de verre d'Égypte"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Ces vases avaient été enlevés du temple de Jérusalem (Dan 5.2-3).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "festin"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 8,
+      "answer": 1,
+      "id": "Dan-05-008",
+      "prompt": "Que promet le roi à celui qui lira l'écriture et en donnera l'explication ?",
+      "reference": "Daniel 5.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Une place dans son armée et des terres",
+        "La pourpre, un collier d'or et la troisième place dans le royaume",
+        "Une libération de tous ses impôts",
+        "La moitié de ses trésors"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Le roi promet pourpre, collier d'or et troisième place dans le gouvernement (Dan 5.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "récompense",
+        "royaume"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 24,
+      "answer": 0,
+      "id": "Dan-05-009",
+      "prompt": "Quel reproche Daniel adresse-t-il à Belschatsar au sujet de son attitude envers Dieu ?",
+      "reference": "Daniel 5.23-24",
+      "verse_start": 23,
+      "choices": [
+        "Il n'a pas humilié son cœur malgré la connaissance de l'histoire de son père",
+        "Il a construit des temples à des idoles étrangères",
+        "Il a refusé de payer le tribut à Darius",
+        "Il a enfermé les prophètes de Juda"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Malgré ce qu'il savait, il ne s'est pas humilié et s'est élevé contre le Seigneur (Dan 5.22-23).",
+      "difficulty": 3,
+      "passage_hint": "Repérez le mot « humilié » dans le discours de Daniel.",
+      "tags": [
+        "orgueil",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 28,
+      "answer": 0,
+      "id": "Dan-05-010",
+      "prompt": "Daniel interprète l'écriture : « Compté, compté, pesé, et divisé ». Le mot « pesé » signifie que Belschatsar a été pesé dans la balance et trouvé ____.",
+      "reference": "Daniel 5.25-28",
+      "verse_start": 25,
+      "choices": [
+        "léger",
+        "lourd",
+        "pur",
+        "riche"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Daniel explique que le roi a été pesé et trouvé léger (Daniel 5.27).",
+      "difficulty": 2,
+      "passage_hint": "Lisez la explication détaillée donnée par Daniel au verset 27.",
+      "tags": [
+        "écriture",
+        "Belschatsar",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-06-001",
+      "items": [
+        "Darius établit cent vingt satrapes sur le royaume",
+        "Darius place trois chefs à leur tête, dont Daniel",
+        "Daniel surpasse les chefs et les satrapes par son esprit supérieur",
+        "Darius pense à établir Daniel sur tout le royaume"
+      ],
+      "prompt": "Mets dans l'ordre les étapes de l'ascension de Daniel à la cour de Darius.",
+      "reference": "Daniel 6.1-3",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Ces étapes suivent le récit de Daniel 6.1-3 : organisation du royaume, nomination des chefs, supériorité de Daniel, projet du roi.",
+      "difficulty": 2,
+      "passage_hint": "Le roi organise d'abord son royaume avant de choisir ses chefs.",
+      "tags": [
+        "Daniel",
+        "Darius",
+        "royaume"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-06-002",
+      "items": [
+        "Les chefs et satrapes cherchent en vain un motif d'accusation",
+        "Ils concluent qu'il faut attaquer Daniel par la loi de son Dieu",
+        "Ils se présentent tumultueusement auprès du roi avec un projet d'édit",
+        "Daniel apprend la signature du décret et prie trois fois par jour"
+      ],
+      "prompt": "Mets dans l'ordre les actions qui mènent Daniel à prier malgré le décret.",
+      "reference": "Daniel 6.4-10",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.4-10 présente d'abord la recherche de faute, puis le complot, la requête au roi et enfin la fidélité de Daniel.",
+      "difficulty": 2,
+      "passage_hint": "Commence par les adversaires qui cherchent une faille.",
+      "tags": [
+        "Daniel",
+        "décret",
+        "prière"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 4,
+      "answer": false,
+      "id": "Dan-06-003",
+      "prompt": "Vrai ou faux : les adversaires de Daniel parviennent à trouver une faute à lui reprocher dans les affaires du royaume.",
+      "reference": "Daniel 6.4",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.4 précise qu'ils ne purent trouver aucune occasion ni aucune chose à reprendre.",
+      "difficulty": 1,
+      "passage_hint": "Lis la fin du verset 4.",
+      "tags": [
+        "Daniel",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 10,
+      "answer": true,
+      "id": "Dan-06-004",
+      "prompt": "Vrai ou faux : Daniel prie trois fois par jour, les fenêtres de sa chambre étant ouvertes vers Jérusalem.",
+      "reference": "Daniel 6.10",
+      "verse_start": 10,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.10 décrit ses trois prières quotidiennes tournées vers Jérusalem.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Daniel",
+        "prière"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 7,
+      "answer": 1,
+      "id": "Dan-06-005",
+      "prompt": "Pendant combien de jours le décret interdit-il de prier un autre que le roi ?",
+      "reference": "Daniel 6.7",
+      "verse_start": 7,
+      "choices": [
+        "Quinze jours",
+        "Trente jours",
+        "Quarante jours",
+        "Soixante jours"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Selon Daniel 6.7, la défense porte sur un espace de trente jours.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "décret",
+        "durée"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Dan-06-006",
+      "prompt": "Quelle parole le roi adresse-t-il à Daniel avant qu'on le jette dans la fosse ?",
+      "reference": "Daniel 6.16",
+      "verse_start": 16,
+      "choices": [
+        "Que ton Dieu te délivre, toi qui le sers avec persévérance",
+        "Tu ne reverras jamais ta maison",
+        "Que ton peuple te pardonne",
+        "Je te gracierai demain matin"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.16 rapporte ces paroles d'espérance du roi envers Daniel.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Darius",
+        "fosse"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 22,
+      "answer": 0,
+      "id": "Dan-06-007",
+      "prompt": "Qu'affirme Daniel pour expliquer que les lions ne lui ont fait aucun mal ?",
+      "reference": "Daniel 6.22",
+      "verse_start": 22,
+      "choices": [
+        "Il avait été trouvé innocent devant son Dieu",
+        "Il avait caché des armes",
+        "Le roi avait ordonné aux lions de dormir",
+        "Les lions étaient rassasiés depuis la veille"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.22 affirme avoir été trouvé innocent devant Dieu, qui a fermé la gueule des lions.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Daniel",
+        "lions"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 27,
+      "answer": 0,
+      "id": "Dan-06-008",
+      "prompt": "Quelle qualité le roi attribue-t-il au Dieu de Daniel dans son édit final ?",
+      "reference": "Daniel 6.26-27",
+      "verse_start": 26,
+      "choices": [
+        "Il est le Dieu vivant qui subsiste éternellement",
+        "Il est le dieu des seules montagnes",
+        "Il est un dieu qui a besoin d'être apaisé",
+        "Il est le dieu d'un seul peuple"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.26 déclare que le Dieu de Daniel est le Dieu vivant, qui subsiste éternellement.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Darius",
+        "édit"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "Dan-06-009",
+      "prompt": "Pour sceller l'ouverture de la fosse, le roi appose son ____ sur une pierre.",
+      "reference": "Daniel 6.17",
+      "verse_start": 17,
+      "choices": [
+        "anneau",
+        "sceau de cire",
+        "bâton",
+        "diadème"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.17 précise que la pierre fut scellée avec l'anneau du roi et celui de ses grands.",
+      "difficulty": 2,
+      "passage_hint": "Pense à un objet porté au doigt.",
+      "tags": [
+        "Darius",
+        "sceau"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 24,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-06-010",
+      "pairs": [
+        {
+          "left": "Darius",
+          "right": "interroge Daniel d'une voix triste à la fosse"
+        },
+        {
+          "left": "Daniel",
+          "right": "répond qu'il a été trouvé innocent"
+        },
+        {
+          "left": "Les lions",
+          "right": "n'ont fait aucun mal à Daniel"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou élément à son rôle dans le dénouement.",
+      "reference": "Daniel 6.20-24",
+      "verse_start": 20,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 6.20-22 présente l'appel du roi, la réponse de Daniel et l'intervention protectrice de Dieu.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Daniel",
+        "lions",
+        "dénouement"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Dan-07-001",
+      "prompt": "Daniel voit les quatre vents des cieux se jeter sur la grande ____ , d'où sortent quatre grands animaux.",
+      "reference": "Daniel 7.2-3",
+      "verse_start": 2,
+      "choices": [
+        "mer",
+        "montagne",
+        "terre",
+        "rivière"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.2-3 : les quatre vents font irruption sur la grande mer, et quatre animaux en sortent.",
+      "difficulty": 1,
+      "passage_hint": "Le songe commence par une scène marine.",
+      "tags": [
+        "vision",
+        "animaux"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Dan-07-002",
+      "prompt": "À quel animal est d'abord comparé le premier animal de la vision de Daniel ?",
+      "reference": "Daniel 7.4",
+      "verse_start": 4,
+      "choices": [
+        "Un lion ailé",
+        "Un ours",
+        "Un léopard",
+        "Un bélier"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.4 : le premier est semblable à un lion et possède des ailes d'aigle.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "animaux"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 5,
+      "answer": 2,
+      "id": "Dan-07-003",
+      "prompt": "Combien de côtes le second animal, semblable à un ours, tient-il entre ses dents ?",
+      "reference": "Daniel 7.5",
+      "verse_start": 5,
+      "choices": [
+        "Une",
+        "Deux",
+        "Trois",
+        "Quatre"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.5 : il a trois côtes dans la gueule entre les dents.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "détail"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Dan-07-004",
+      "prompt": "Quel animal de la vision possède quatre têtes et quatre ailes d'oiseau ?",
+      "reference": "Daniel 7.6",
+      "verse_start": 6,
+      "choices": [
+        "Le troisième animal, semblable à un léopard",
+        "Le premier animal, semblable à un lion",
+        "Le second animal, semblable à un ours",
+        "Le quatrième animal, terrible"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.6 : le troisième ressemble à un léopard, avec quatre ailes et quatre têtes.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "animaux"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 7,
+      "answer": 2,
+      "id": "Dan-07-005",
+      "prompt": "Combien de cornes porte le quatrième animal, terrible et extraordinairement fort ?",
+      "reference": "Daniel 7.7",
+      "verse_start": 7,
+      "choices": [
+        "Quatre",
+        "Sept",
+        "Dix",
+        "Douze"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.7 : le quatrième animal a dix cornes et de grandes dents de fer.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "cornes"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-07-006",
+      "pairs": [
+        {
+          "left": "Le songe",
+          "right": "Eu la première année de Belschatsar"
+        },
+        {
+          "left": "Les quatre vents",
+          "right": "Font irruption sur la grande mer"
+        },
+        {
+          "left": "Le narrateur",
+          "right": "Daniel"
+        }
+      ],
+      "prompt": "Associe chaque élément de la vision à sa description.",
+      "reference": "Daniel 7.1-2",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.1-2 : Daniel reçoit le songe la première année de Belschatsar et voit les quatre vents.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-07-007",
+      "pairs": [
+        {
+          "left": "L'ancien des jours",
+          "right": "Vêtement blanc comme la neige"
+        },
+        {
+          "left": "Son trône",
+          "right": "Flammes de feu"
+        },
+        {
+          "left": "Un fleuve",
+          "right": "De feu sortant devant lui"
+        },
+        {
+          "left": "Les livres",
+          "right": "Ouverts pour le jugement"
+        }
+      ],
+      "prompt": "Associe chaque élément de la scène du jugement à sa description.",
+      "reference": "Daniel 7.9-10",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.9-10 : l'ancien des jours s'assied, son trône est de flammes, un fleuve de feu coule, et les livres sont ouverts.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jugement",
+        "vision"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-07-008",
+      "items": [
+        "Quelqu'un comme un fils de l'homme arrive sur les nuées des cieux",
+        "Il s'avance vers l'ancien des jours",
+        "On le fait approcher de lui",
+        "On lui donne la domination, la gloire et le règne"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la scène du fils de l'homme.",
+      "reference": "Daniel 7.13-14",
+      "verse_start": 13,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.13-14 : l'arrivée sur les nuées, l'approche de l'ancien des jours, puis la remise de la domination.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "messie",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 18,
+      "answer": true,
+      "id": "Dan-07-009",
+      "prompt": "Vrai ou faux : selon l'explication de la vision, les saints du Très-Haut recevront le royaume et le posséderont éternellement.",
+      "reference": "Daniel 7.17-18",
+      "verse_start": 17,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 7.18 : les saints du Très-Haut recevront le royaume et le posséderont d'éternité en éternité.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "explication",
+        "royaume"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 2,
+      "answer": true,
+      "id": "Dan-08-001",
+      "prompt": "Vrai ou faux : Daniel reçoit cette vision à Suse, capitale de la province d'Élam, la troisième année du règne de Belschatsar.",
+      "reference": "Daniel 8.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 8.1-2 situe la vision à Suse, dans la province d'Élam, la troisième année de Belschatsar.",
+      "difficulty": 1,
+      "passage_hint": "Le cadre géographique et chronologique est donné au début du chapitre.",
+      "tags": [
+        "chronologie",
+        "lieux"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 21,
+      "answer": false,
+      "id": "Dan-08-002",
+      "prompt": "Vrai ou faux : Dans l'interprétation donnée, le bouc représente le roi de Babylone.",
+      "reference": "Daniel 8.20-21",
+      "verse_start": 20,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 8.21 identifie le bouc au roi de Javan, et le bélier aux rois des Mèdes et des Perses.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "interprétation",
+        "symboles"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 16,
+      "answer": 1,
+      "id": "Dan-08-003",
+      "prompt": "Qui est appelé par son nom pour expliquer la vision à Daniel ?",
+      "reference": "Daniel 8.15-16",
+      "verse_start": 15,
+      "choices": [
+        "Michel",
+        "Gabriel",
+        "Raphaël",
+        "Élie"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 8.16 : une voix d'homme sur l'Ulaï crie « Gabriel, explique-lui la vision ».",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "anges"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 4,
+      "answer": 2,
+      "id": "Dan-08-004",
+      "prompt": "Quel animal Daniel voit-il d'abord se tenir devant le fleuve ?",
+      "reference": "Daniel 8.3-4",
+      "verse_start": 3,
+      "choices": [
+        "un lion",
+        "un bouc",
+        "un bélier",
+        "un ours"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 8.3 : un bélier à cornes, dont l'une est plus haute, se tient devant le fleuve.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "animaux"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 14,
+      "answer": 1,
+      "id": "Dan-08-005",
+      "prompt": "Combien de « soirs et matins » sont mentionnés avant que le sanctuaire soit purifié ?",
+      "reference": "Daniel 8.13-14",
+      "verse_start": 13,
+      "choices": [
+        "mille deux cents",
+        "deux mille trois cents",
+        "mille cinq cents",
+        "sept cents"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 8.14 mentionne deux mille trois cents soirs et matins avant la purification du sanctuaire.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "sanctuaire"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "Dan-08-006",
+      "prompt": "Gabriel appelle Daniel « fils de l'____ » et lui dit que la vision concerne le temps de la fin.",
+      "reference": "Daniel 8.17",
+      "verse_start": 17,
+      "choices": [
+        "homme",
+        "roi",
+        "prophète",
+        "prêtre"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Daniel 8.17 : « Sois attentif, fils de l'homme, car la vision concerne un temps qui sera la fin. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "vocabulaire",
+        "anges"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 22,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-08-007",
+      "pairs": [
+        {
+          "left": "le bélier aux deux cornes",
+          "right": "les rois des Mèdes et des Perses"
+        },
+        {
+          "left": "le bouc",
+          "right": "le roi de Javan"
+        },
+        {
+          "left": "la grande corne du bouc",
+          "right": "le premier roi"
+        },
+        {
+          "left": "les quatre cornes",
+          "right": "quatre royaumes issus de cette nation"
+        }
+      ],
+      "prompt": "Associe chaque symbole de la vision à ce qu'il représente selon l'interprétation.",
+      "reference": "Daniel 8.20-22",
+      "verse_start": 20,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 8.20-22 donne ces correspondances entre symboles et royaumes.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "interprétation",
+        "symboles"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 22,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-08-008",
+      "items": [
+        "Le bélier aux deux cornes figure les rois des Mèdes et des Perses",
+        "Le bouc venu de l'occident figure le roi de Javan",
+        "La grande corne brisée est suivie de quatre cornes qui s'élèvent à sa place",
+        "Ces quatre cornes annoncent quatre royaumes issus de cette nation, sans leur force"
+      ],
+      "prompt": "Remets dans l'ordre chronologique les étapes de l'interprétation donnée à Daniel concernant la vision du bélier et du bouc.",
+      "reference": "Daniel 8.20-22",
+      "verse_start": 20,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "L'ange explique successivement le bélier, le bouc, la corne brisée puis les quatre royaumes (Daniel 8.20-22).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "interprétation",
+        "empires"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-08-009",
+      "items": [
+        "Daniel voit un bélier qui se tient devant le fleuve",
+        "Daniel voit un bouc venir de l'occident sans toucher le sol",
+        "Le bouc court sur le bélier dans toute sa fureur",
+        "Le bouc brise les deux cornes du bélier et le foule aux pieds"
+      ],
+      "prompt": "Remets dans l'ordre les actions décrites dans la vision de Daniel, du premier événement vu au dernier.",
+      "reference": "Daniel 8.3-7",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "La séquence de la vision suit l'apparition du bélier, l'arrivée du bouc, sa charge puis la défaite du bélier (Daniel 8.3-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "bélier",
+        "bouc"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Dan-09-001",
+      "prompt": "Daniel comprend par les livres que la durée des ruines de Jérusalem sera de ____ ans, selon la parole donnée à Jérémie.",
+      "reference": "Daniel 9.2",
+      "verse_start": 2,
+      "choices": [
+        "soixante-dix",
+        "quarante",
+        "sept",
+        "cent"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Daniel lit dans les livres que les ruines dureront soixante-dix ans, comme annoncé à Jérémie (Daniel 9.2).",
+      "difficulty": 2,
+      "passage_hint": "Le prophète médite les écrits concernant la durée de la désolation de Jérusalem.",
+      "tags": [
+        "Jérémie",
+        "exil",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Dan-09-002",
+      "prompt": "Quelle attitude Daniel adopte-t-il pour se tourner vers Dieu dans sa prière ?",
+      "reference": "Daniel 9.3",
+      "verse_start": 3,
+      "choices": [
+        "Il jeûne et prend le sac et la cendre",
+        "Il organise une grande fête au temple",
+        "Il part en voyage vers l'Égypte",
+        "Il consulte les astrologues de Babylone"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel jeûne, prend le sac et la cendre et s'adonne à la prière et aux supplications (Daniel 9.3).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "jeûne",
+        "repentance"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Dan-09-003",
+      "prompt": "Comment Daniel désigne-t-il Dieu au début de sa confession ?",
+      "reference": "Daniel 9.4",
+      "verse_start": 4,
+      "choices": [
+        "Seigneur, Dieu grand et redoutable",
+        "Roi des armées célestes",
+        "Juge de toute la terre",
+        "Père des lumières"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel s'adresse à « Seigneur, Dieu grand et redoutable », qui garde son alliance (Daniel 9.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "confession",
+        "alliance",
+        "titres de Dieu"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 6,
+      "answer": false,
+      "id": "Dan-09-004",
+      "prompt": "Vrai ou faux : Dans sa confession, Daniel affirme que le peuple a bien écouté les prophètes envoyés par Dieu.",
+      "reference": "Daniel 9.6",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel reconnaît au contraire : « Nous n'avons pas écouté tes serviteurs, les prophètes » (Daniel 9.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prophètes",
+        "confession",
+        "désobéissance"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 9,
+      "answer": true,
+      "id": "Dan-09-005",
+      "prompt": "Vrai ou faux : Daniel affirme que la miséricorde et le pardon appartiennent au Seigneur notre Dieu.",
+      "reference": "Daniel 9.9",
+      "verse_start": 9,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "« Auprès du Seigneur, notre Dieu, la miséricorde et le pardon » (Daniel 9.9).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "miséricorde",
+        "pardon",
+        "Dieu"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Dan-09-006",
+      "prompt": "Quelle loi est citée comme source des malédictions tombées sur Israël ?",
+      "reference": "Daniel 9.11",
+      "verse_start": 11,
+      "choices": [
+        "La loi de Moïse",
+        "Le code de Hammourabi",
+        "Les lois de Salomon",
+        "Les décrets de Cyrus"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Les malédictions écrites dans la loi de Moïse se sont répandues sur le peuple (Daniel 9.11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "loi de Moïse",
+        "malédiction",
+        "alliance"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-09-007",
+      "pairs": [
+        {
+          "left": "Gabriel",
+          "right": "messager qui vient instruire Daniel"
+        },
+        {
+          "left": "Daniel",
+          "right": "homme bien-aimé qui prie"
+        },
+        {
+          "left": "L'offrande du soir",
+          "right": "moment où Gabriel s'approche"
+        }
+      ],
+      "prompt": "Associe chaque élément de la vision à son rôle dans le récit.",
+      "reference": "Daniel 9.21-23",
+      "verse_start": 21,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Gabriel vient au moment de l'offrande du soir pour instruire Daniel, qu'il appelle bien-aimé (Daniel 9.21-23).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Gabriel",
+        "vision",
+        "Daniel"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 25,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-09-008",
+      "items": [
+        "La parole annonce que Jérusalem sera rebâtie",
+        "Sept semaines s'écoulent jusqu'à l'Oint, le Conducteur",
+        "Soixante-deux semaines suivent, les places et fossés sont rétablis",
+        "Des temps fâcheux surviennent"
+      ],
+      "prompt": "Mets dans l'ordre les étapes annoncées dans la prophétie concernant Jérusalem.",
+      "reference": "Daniel 9.25",
+      "verse_start": 25,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Selon Daniel 9.25, l'annonce du rétablissement précède les sept semaines, puis les soixante-deux semaines, dans des temps fâcheux.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "soixante-dix semaines",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 26,
+      "answer": 0,
+      "id": "Dan-09-009",
+      "prompt": "Après les soixante-deux semaines, un ____ sera retranché, et il n'aura pas de successeur.",
+      "reference": "Daniel 9.26",
+      "verse_start": 26,
+      "choices": [
+        "Oint",
+        "prophète",
+        "roi",
+        "prêtre"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Après les soixante-deux semaines, un Oint sera retranché, sans successeur (Daniel 9.26).",
+      "difficulty": 3,
+      "passage_hint": "Le verset suit immédiatement l'annonce du rétablissement de Jérusalem.",
+      "tags": [
+        "prophétie",
+        "Oint",
+        "Messie"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Dan-10-001",
+      "prompt": "La troisième année de quel roi de Perse une parole fut-elle révélée à Daniel ?",
+      "reference": "Daniel 10.1",
+      "verse_start": 1,
+      "choices": [
+        "Darius le Mède",
+        "Cyrus",
+        "Artaxerxès",
+        "Xerxès"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.1 situe la révélation la troisième année de Cyrus, roi de Perse.",
+      "difficulty": 1,
+      "passage_hint": "Regarde le premier verset du chapitre.",
+      "tags": [
+        "chronologie",
+        "rois"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Dan-10-002",
+      "prompt": "Pendant trois semaines, quel genre de vie Daniel adopte-t-il en signe de deuil ?",
+      "reference": "Daniel 10.3",
+      "verse_start": 3,
+      "choices": [
+        "Il jeûne et s'abstient de nourriture délicate",
+        "Il prend un bain chaque matin",
+        "Il voyage vers Jérusalem",
+        "Il chante des psaumes toute la nuit"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.2-3 : il ne mange aucun mets délicat, ni viande ni vin, et ne s'oint pas.",
+      "difficulty": 2,
+      "passage_hint": "Pense au deuil décrit au verset 2 et aux restrictions du verset 3.",
+      "tags": [
+        "jeûne",
+        "deuil"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 5,
+      "answer": 3,
+      "id": "Dan-10-003",
+      "prompt": "Au bord de quel fleuve Daniel se trouve-t-il lorsqu'il lève les yeux et voit l'homme vêtu de lin ?",
+      "reference": "Daniel 10.4-5",
+      "verse_start": 4,
+      "choices": [
+        "Le Nil",
+        "L'Euphrate",
+        "Le Tigre",
+        "L'Hiddékel"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.4 indique qu'il était au bord du grand fleuve, nommé Hiddékel (le Tigre).",
+      "difficulty": 2,
+      "passage_hint": "Le nom du fleuve apparaît au verset 4.",
+      "tags": [
+        "lieux",
+        "vision"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 13,
+      "answer": 2,
+      "id": "Dan-10-004",
+      "prompt": "Combien de jours le chef du royaume de Perse a-t-il résisté à l'envoyé céleste ?",
+      "reference": "Daniel 10.12-13",
+      "verse_start": 12,
+      "choices": [
+        "Sept jours",
+        "Douze jours",
+        "Vingt et un jours",
+        "Quarante jours"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.13 précise que le chef du royaume de Perse lui a résisté vingt et un jours.",
+      "difficulty": 3,
+      "passage_hint": "Le nombre est donné dans la phrase qui parle du chef de Perse.",
+      "tags": [
+        "anges",
+        "chiffres"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 13,
+      "answer": 2,
+      "id": "Dan-10-005",
+      "prompt": "Quel chef céleste est venu au secours de l'envoyé qui parlait à Daniel ?",
+      "reference": "Daniel 10.13",
+      "verse_start": 13,
+      "choices": [
+        "Gabriel",
+        "Raphaël",
+        "Micaël",
+        "Uriel"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.13 nomme Micaël, l'un des principaux chefs, comme renfort.",
+      "difficulty": 2,
+      "passage_hint": "Ce chef est nommé au milieu du verset 13.",
+      "tags": [
+        "anges",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-10-006",
+      "pairs": [
+        {
+          "left": "Ceinture",
+          "right": "or d'Uphaz"
+        },
+        {
+          "left": "Visage",
+          "right": "éclair"
+        },
+        {
+          "left": "Yeux",
+          "right": "flammes de feu"
+        }
+      ],
+      "prompt": "Associe chaque élément de la vision à ce qu'il décrit.",
+      "reference": "Daniel 10.5-9",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.5-6 décrit la ceinture d'or d'Uphaz, le visage brillant comme l'éclair et les yeux comme des flammes.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "descriptions"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-10-007",
+      "items": [
+        "Une main le touche et secoue ses genoux",
+        "Il lui dit de ne pas craindre",
+        "Il lui dit de se tenir debout",
+        "Daniel tombe la face contre terre"
+      ],
+      "prompt": "Remets dans l'ordre les actions de l'envoyé envers Daniel.",
+      "reference": "Daniel 10.10-12",
+      "verse_start": 10,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.9-12 : il tombe face contre terre, puis une main le touche, puis il est invité à se lever et rassuré.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "récit",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 12,
+      "answer": 0,
+      "id": "Dan-10-008",
+      "prompt": "Daniel, ne crains rien ; car dès le premier jour où tu as eu à cœur de comprendre, et de t'humilier devant ton ____, tes paroles ont été entendues.",
+      "reference": "Daniel 10.12",
+      "verse_start": 12,
+      "choices": [
+        "Dieu",
+        "roi",
+        "père",
+        "peuple"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Daniel 10.12 : « devant ton Dieu » ; c'est l'humilité devant Dieu qui est soulignée.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "humilité"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Dan-11-001",
+      "prompt": "Vrai ou faux : Daniel affirme avoir soutenu Darius le Mède dès la première année de son règne.",
+      "reference": "Daniel 11.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.1 : « j'étais auprès de lui pour l'aider et le soutenir ».",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Daniel",
+        "Darius",
+        "Mède"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Dan-11-002",
+      "prompt": "Vrai ou faux : l'ange annonce qu'après la Perse viendront cinq rois de Perse avant la grande guerre contre Javan.",
+      "reference": "Daniel 11.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.2 annonce trois rois en Perse, suivis d'un quatrième plus riche.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Perse",
+        "prophétie",
+        "rois"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 3,
+      "answer": true,
+      "id": "Dan-11-003",
+      "prompt": "Vrai ou faux : le roi vaillant qui s'élève domine avec une grande puissance et fait ce qu'il veut.",
+      "reference": "Daniel 11.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.3 décrit ce roi vaillant dominant avec grande puissance.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prophétie",
+        "roi vaillant"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 4,
+      "answer": false,
+      "id": "Dan-11-004",
+      "prompt": "Vrai ou faux : selon la vision, le royaume du roi vaillant reste intact et passe à ses descendants directs.",
+      "reference": "Daniel 11.4",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.4 : son royaume se brise, est divisé vers les quatre vents et ne passe pas à ses descendants.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "division",
+        "royaume",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-11-005",
+      "pairs": [
+        {
+          "left": "Roi du midi",
+          "right": "devient fort au début"
+        },
+        {
+          "left": "Un de ses chefs",
+          "right": "le surpasse et domine"
+        },
+        {
+          "left": "Fille du roi du midi",
+          "right": "envoyée pour rétablir la concorde"
+        }
+      ],
+      "prompt": "Associe chaque acteur à son rôle dans la prophétie des rois du midi et du septentrion.",
+      "reference": "Daniel 11.5-6",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.5-6 présente ces trois acteurs successivement.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "midi",
+        "septentrion",
+        "alliance"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-11-006",
+      "pairs": [
+        {
+          "left": "Un rejeton de ses racines",
+          "right": "s'empare des forteresses du septentrion"
+        },
+        {
+          "left": "Leurs dieux de fonte",
+          "right": "transportés en Égypte"
+        },
+        {
+          "left": "Objets d'or et d'argent",
+          "right": "emportés comme butin"
+        }
+      ],
+      "prompt": "Associe chaque action au personnage ou objet concerné dans l'épisode du rejeton et de l'Égypte.",
+      "reference": "Daniel 11.7-8",
+      "verse_start": 7,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.7-8 décrit ces actions successives.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Égypte",
+        "butin",
+        "rejeton"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 21,
+      "answer": 1,
+      "id": "Dan-11-007",
+      "prompt": "Qui est décrit comme un homme méprisé prenant le pouvoir par l'intrigue au milieu de la paix ?",
+      "reference": "Daniel 11.20-21",
+      "verse_start": 20,
+      "choices": [
+        "Un exacteur envoyé dans la plus belle province",
+        "Un homme méprisé sans dignité royale",
+        "Le roi du midi vaincu",
+        "Un chef de l'alliance"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.21 désigne cet homme méprisé qui s'empare du royaume par l'intrigue.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prophétie",
+        "intrigue"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 24,
+      "answer": 0,
+      "id": "Dan-11-008",
+      "prompt": "Que fait ce roi qu'aucun de ses pères n'avait fait, dans les provinces fertiles en temps de paix ?",
+      "reference": "Daniel 11.24",
+      "verse_start": 24,
+      "choices": [
+        "Il distribue le butin et les richesses",
+        "Il construit un temple",
+        "Il conclut une alliance sainte",
+        "Il rend le royaume à ses fils"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.24 : il distribue butin, dépouilles et richesses.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "butin",
+        "paix",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 31,
+      "answer": 0,
+      "id": "Dan-11-009",
+      "prompt": "Quelle abomination est dressée par les troupes qui profanent le sanctuaire ?",
+      "reference": "Daniel 11.31",
+      "verse_start": 31,
+      "choices": [
+        "L'abomination du dévastateur",
+        "Une statue de Darius",
+        "Un autel à Édom",
+        "Un temple de Javan"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 11.31 : elles dressent l'abomination du dévastateur et font cesser le sacrifice perpétuel.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sanctuaire",
+        "abomination"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-11-010",
+      "items": [
+        "Trois rois encore en Perse",
+        "Le quatrième amasse de grandes richesses et soulève tout contre Javan",
+        "Un vaillant roi s'élève et domine avec grande puissance"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes annoncées par l'ange : trois rois perses, puis le quatrième qui soulève tout contre Javan, puis le vaillant roi qui domine.",
+      "reference": "Daniel 11.2-3",
+      "verse_start": 2,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "L'ange annonce d'abord trois rois perses, puis un quatrième plus riche qui attaque Javan, puis un vaillant roi (Daniel 11.2-3).",
+      "difficulty": 2,
+      "passage_hint": "Cherche l'annonce faite à Daniel au chapitre 11, verset 2.",
+      "tags": [
+        "prophétie",
+        "empires",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-11-011",
+      "items": [
+        "Le vaillant roi s'élève",
+        "Son royaume se brise et se divise vers les quatre vents des cieux",
+        "Le royaume passe à d'autres qu'à ses descendants"
+      ],
+      "prompt": "Remettez dans l'ordre ce qui arrive au royaume du vaillant roi après son élévation.",
+      "reference": "Daniel 11.4",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Après son élévation, son royaume se brise et est divisé, puis il passe à d'autres qu'à ses descendants (Daniel 11.4).",
+      "difficulty": 2,
+      "passage_hint": "Lis la suite de la vision au verset 4 du chapitre 11.",
+      "tags": [
+        "prophétie",
+        "royaume",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Dan-11-012",
+      "prompt": "Le quatrième roi perse amassera plus de ____ que tous les autres et soulèvera tout contre Javan.",
+      "reference": "Daniel 11.2",
+      "verse_start": 2,
+      "choices": [
+        "richesses",
+        "chevaux",
+        "armées",
+        "forteresses"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Le quatrième roi amasse plus de richesses que tous les autres avant d'attaquer Javan (Daniel 11.2).",
+      "difficulty": 2,
+      "passage_hint": "Regarde la description du quatrième roi au verset 2.",
+      "tags": [
+        "prophétie",
+        "Perse",
+        "richesses"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Dan-12-001",
+      "prompt": "Vrai ou faux : Selon Daniel 12.1, ce sont les enfants du peuple de Daniel qui, inscrits dans le livre, seront sauvés lors de la détresse.",
+      "reference": "Daniel 12.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Dan",
+      "explanation": "Daniel 12.1 : « ceux de ton peuple qui seront trouvés inscrits dans le livre seront sauvés ».",
+      "difficulty": 1,
+      "passage_hint": "Regarde la fin du verset 1.",
+      "tags": [
+        "prophétie",
+        "livre de vie"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Dan-12-002",
+      "pairs": [
+        {
+          "left": "Micaël",
+          "right": "grand chef défenseur du peuple"
+        },
+        {
+          "left": "ceux qui ont enseigné la justice",
+          "right": "brillent comme les étoiles"
+        },
+        {
+          "left": "Daniel",
+          "right": "reçoit l'ordre de sceller le livre"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou groupe à son rôle dans la vision de Daniel 12.",
+      "reference": "Daniel 12.1-3",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Dan",
+      "explanation": "Daniel 12.1 (Micaël), 12.3 (les enseignants de la justice), 12.4 (Daniel scelle le livre).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Dan-12-003",
+      "prompt": "Selon Daniel 12.2, à quoi sont destinés ceux qui se réveilleront de la poussière de la terre ?",
+      "reference": "Daniel 12.2",
+      "verse_start": 2,
+      "choices": [
+        "Seulement au repos des justes sur la terre",
+        "Les uns à la vie éternelle, les autres à la honte éternelle",
+        "À disparaître sans jugement",
+        "À être transformés en étoiles sans réveil"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 12.2 oppose la vie éternelle et la honte éternelle pour ceux qui se réveilleront.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 7,
+      "answer": 1,
+      "id": "Dan-12-004",
+      "prompt": "Qui se tient au-dessus des eaux du fleuve et lève ses deux mains vers les cieux en prêtant serment ?",
+      "reference": "Daniel 12.5-7",
+      "verse_start": 5,
+      "choices": [
+        "Gabriel, vêtu de pourpre",
+        "L'homme vêtu de lin",
+        "Un des deux hommes debout sur la rive",
+        "Nebucadnetsar, roi de Babylone"
+      ],
+      "type": "mcq",
+      "book_id": "Dan",
+      "explanation": "Daniel 12.7 : l'homme vêtu de lin, au-dessus des eaux, lève les mains et jure par celui qui vit éternellement.",
+      "difficulty": 2,
+      "passage_hint": "Repère le vêtement mentionné au verset 6.",
+      "tags": [
+        "visions",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Dan-12-005",
+      "items": [
+        "Daniel reçoit l'ordre de tenir secrètes ces paroles et de sceller le livre",
+        "L'homme vêtu de lin jure par celui qui vit éternellement",
+        "Daniel entend sans comprendre et demande l'issue de ces choses",
+        "Plusieurs seront purifiés, blanchis et épurés"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la révélation faite à Daniel dans ce chapitre.",
+      "reference": "Daniel 12.4-10",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Dan",
+      "explanation": "Daniel 12.4 (scellement), 12.7 (serment), 12.8 (question de Daniel), 12.10 (purification).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "visions"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Dan-12-006",
+      "prompt": "Depuis le temps où cessera le sacrifice perpétuel, et où sera dressée l'abomination du dévastateur, il y aura mille deux cent quatre-vingt-dix ____.",
+      "reference": "Daniel 12.11",
+      "verse_start": 11,
+      "choices": [
+        "jours",
+        "années",
+        "mois",
+        "semaines"
+      ],
+      "type": "fill_fact",
+      "book_id": "Dan",
+      "explanation": "Daniel 12.11 précise mille deux cent quatre-vingt-dix jours entre la cessation du sacrifice et l'abomination du dévastateur.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "prophétie"
+      ]
+    }
+  ]
+}

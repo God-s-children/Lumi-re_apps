@@ -14,14 +14,22 @@ List<MaskableWord> usableMaskableWords(Verse verse, VerseAnnotation ann) => [
 ];
 
 /// Mots qu'on devine sans connaître le verset (#229) : interjections,
-/// auxiliaires, verbes et adverbes très fréquents. Formes normalisées.
+/// auxiliaires, verbes et adverbes très fréquents, mots-outils et
+/// interrogatifs. Formes normalisées.
 ///
 /// Un trou sur « Dieu a ____ croître » se résout par la grammaire seule ;
-/// on ne masque donc jamais ces mots, et on ne les propose pas non plus
-/// comme leurres.
+/// « ____ est ton nom ? » avec « Quel » n'enseigne rien. On ne masque
+/// donc jamais ces mots, et on ne les propose pas non plus comme leurres.
 const Set<String> motsBanals = {
   // Interjections et présentatifs.
   'o', 'ah', 'oh', 'he', 'helas', 'voici', 'voila',
+  // Interrogatifs, relatifs, déterminants et mots-outils (#229 / phase 1).
+  'quel', 'quelle', 'quels', 'quelles', 'qui', 'que', 'dont', 'ou',
+  'combien', 'plusieurs', 'quelques', 'chaque', 'certain', 'certaine',
+  'certains', 'certaines', 'tout', 'toute', 'tous', 'toutes', 'aucun',
+  'aucune', 'autre', 'autres', 'meme', 'memes', 'tel', 'telle', 'tels',
+  'telles', 'lequel', 'laquelle', 'lesquels', 'lesquelles', 'duquel',
+  'desquels', 'auquel', 'auxquels',
   // être, avoir.
   'est', 'sont', 'etait', 'etaient', 'fut', 'furent', 'sera', 'seront',
   'serait', 'soit', 'soient', 'etre', 'ete', 'ai', 'as', 'a', 'avons',
@@ -38,7 +46,7 @@ const Set<String> motsBanals = {
   'prenez', 'pris', 'mit', 'mirent', 'mettre', 'mis', 'repondit',
   'repondirent', 'parla', 'parlerent', 'parle',
   // Adverbes et quantifieurs.
-  'ainsi', 'alors', 'aussi', 'encore', 'tous', 'tout', 'toute', 'toutes',
+  'ainsi', 'alors', 'aussi', 'encore',
   'rien', 'bien', 'tres', 'plus', 'moins', 'pourquoi', 'maintenant',
   'comment',
 };
@@ -239,14 +247,26 @@ int blankCountFor(GridRowSettings settings, int available, Prng rng) {
   return min + rng.nextInt(max - min + 1);
 }
 
-/// Tirage pondéré par score, sans chevauchement de positions.
+/// Poids de tirage : les noms propres, titres divins et nombres passent
+/// devant les noms communs, à score corpus égal.
+double _poidsTrou(MaskableWord w) {
+  final bonus = switch (w.category) {
+    MaskableCategory.properName => 3.0,
+    MaskableCategory.divineTitle => 2.5,
+    MaskableCategory.number => 2.0,
+    MaskableCategory.other => 1.0,
+  };
+  return (w.score * bonus).clamp(0.1, 50.0);
+}
+
+/// Tirage pondéré par score et catégorie, sans chevauchement de positions.
 List<MaskableWord> pickBlanks(List<MaskableWord> words, int count, Prng rng) {
   final remaining = List<MaskableWord>.of(words)
-    ..sort((a, b) => b.score.compareTo(a.score));
+    ..sort((a, b) => _poidsTrou(b).compareTo(_poidsTrou(a)));
   final picked = <MaskableWord>[];
   while (picked.length < count && remaining.isNotEmpty) {
     final weights = [
-      for (final w in remaining) ((w.score * 1000).round().clamp(1, 1000)),
+      for (final w in remaining) (_poidsTrou(w) * 1000).round().clamp(1, 50000),
     ];
     final i = rng.weightedIndex(weights);
     final w = remaining.removeAt(i);

@@ -12,10 +12,10 @@ import 'prng.dart';
 const int versePartMinWords = 4;
 
 /// Mots au plus dans la fin proposée.
-const int verseEndingMaxWords = 20;
+const int verseEndingMaxWords = 12;
 
 /// Longueur maximale d'un verset proposé comme choix.
-const int nextVerseMaxLength = 200;
+const int nextVerseMaxLength = 120;
 
 /// Une façon de couper un verset en deux, à une ponctuation.
 class VerseCut {

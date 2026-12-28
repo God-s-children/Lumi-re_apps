@@ -121,6 +121,8 @@ void main() {
         await toucher(tester, find.text('Valider'));
       case TrueFalseAnswerKey(:final isTrue):
         await toucher(tester, find.text(juste == isTrue ? 'Vrai' : 'Faux'));
+      case MatchingAnswerKey():
+        await toucher(tester, find.text('Valider'));
     }
     // Le retour : une phrase, et la réponse attendue, sauf après une
     // réponse juste que l'écran montre déjà (une case verte, l'ordre remis).

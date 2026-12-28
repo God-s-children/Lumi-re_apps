@@ -76,7 +76,16 @@ Question? generateFillBlankChoice({
   final settings = gridRowSettings(gridRow);
   final rng = Prng(seed);
 
-  final words = knowledgeWords(verse, annotation, contextTexts: contextTexts);
+  // Qualité : uniquement des noms propres bibliques (jamais un verbe /
+  // adjectif / nom commun devinable par le français).
+  final words = [
+    for (final w in knowledgeWords(
+      verse,
+      annotation,
+      contextTexts: contextTexts,
+    ))
+      if (w.category == MaskableCategory.properName) w,
+  ];
   if (words.isEmpty) return null;
 
   final blankCount = blankCountFor(settings, words.length, rng);
@@ -89,13 +98,20 @@ Question? generateFillBlankChoice({
     for (final p in correctParts) ...[p, normaliser(p)],
   };
 
+  // Distracteurs : noms propres seulement (même catégorie forcée).
+  final properCandidates = [
+    for (final c in bookCandidates)
+      if (c.category == MaskableCategory.properName) c,
+  ];
+  if (properCandidates.isEmpty) return null;
+
   final choices = _buildChoices(
     blanks: blanks,
     correctParts: correctParts,
     forbidden: forbidden,
     verse: verse,
     settings: settings,
-    bookCandidates: bookCandidates,
+    bookCandidates: properCandidates,
     pericopes: pericopes,
     rng: rng,
   );
@@ -151,6 +167,13 @@ _ChoiceSet? _buildChoices({
   final need = settings.choiceCount - 1;
   if (need < 1) return null;
 
+  final lefts = [
+    for (final b in blanks) leftWordBefore(verse.text, b.start),
+  ];
+  final nombres = [
+    for (final b in blanks) b.category == MaskableCategory.number,
+  ];
+
   final perBlank = <List<String>>[];
   for (var i = 0; i < blanks.length; i++) {
     final pool = _distractorsFor(
@@ -162,60 +185,92 @@ _ChoiceSet? _buildChoices({
       pericopes: pericopes,
       forbidden: forbidden,
       need: need,
+      // Multi-trous : jamais de leurre non accordé (sinon triplets absurdes).
+      requireAgreement: blanks.length > 1,
     );
     if (pool.isEmpty) return null;
-    final shuffled = rng.shuffle(pool);
-    perBlank.add(shuffled);
+    perBlank.add(rng.shuffle(pool));
   }
 
   final wrong = <List<String>>[];
   final seen = {normaliser(correctParts.join(' … '))};
   var guard = 0;
-  while (wrong.length < need && guard < 200) {
+
+  // D'abord : combinaisons tirées d'un même verset (co-occurrence).
+  if (blanks.length > 1) {
+    final fromSameVerse = _coherentFromSameVerse(
+      blanks: blanks,
+      correctParts: correctParts,
+      lefts: lefts,
+      nombres: nombres,
+      forbidden: forbidden,
+      bookCandidates: bookCandidates,
+      need: need,
+      rng: rng,
+    );
+    for (final parts in fromSameVerse) {
+      final key = normaliser(parts.join(' … '));
+      if (!seen.add(key)) continue;
+      wrong.add(parts);
+      if (wrong.length >= need) break;
+    }
+  }
+
+  // Multi-trous : chaque leurre doit s'accorder avec sa gauche. Sur un
+  // seul trou, le pool de `_distractorsFor` a déjà priorisé l'accord et
+  // n'inclut des non-accordés que si le livre est trop petit (#229).
+  final enforceAgreement = blanks.length > 1;
+  while (wrong.length < need && guard < 400) {
     guard++;
     final parts = <String>[
       for (var i = 0; i < blanks.length; i++)
         perBlank[i][rng.nextInt(perBlank[i].length)],
     ];
-    // Au moins un trou différent de la bonne réponse.
     if (_sameParts(parts, correctParts)) continue;
     if (_repeatsWord(parts, correctParts)) continue;
+    if (enforceAgreement &&
+        !_partsAccordent(parts, lefts, correctParts, nombres)) {
+      continue;
+    }
     final key = normaliser(parts.join(' … '));
     if (seen.contains(key)) continue;
-    // Homonyme d'affichage (GEN-06) : déjà évité via forbidden / pool.
     seen.add(key);
     wrong.add(parts);
   }
+
   if (wrong.length < need) {
-    // Relâchement : compléter avec d'autres formes du pool élargi.
+    // Relâchement : multi-trous restent accordés ; un trou peut élargir.
     final loose = [
       for (var i = 0; i < blanks.length; i++)
         _loosePool(
           bookCandidates,
           blanks[i].category,
           forbidden,
-          left: leftWordBefore(verse.text, blanks[i].start),
+          left: lefts[i],
           correct: correctParts[i],
           need: need,
+          requireAgreement: enforceAgreement,
         ),
     ];
     if (loose.any((p) => p.isEmpty)) return null;
-    while (wrong.length < need) {
+    while (wrong.length < need && guard < 800) {
+      guard++;
       final parts = [
         for (var i = 0; i < blanks.length; i++)
           loose[i][rng.nextInt(loose[i].length)],
       ];
       if (_sameParts(parts, correctParts)) continue;
-      if (_repeatsWord(parts, correctParts) && guard++ < 400) continue;
-      final key = normaliser(parts.join(' … '));
-      if (seen.contains(key)) {
-        if (guard++ > 400) return null;
+      if (_repeatsWord(parts, correctParts)) continue;
+      if (enforceAgreement &&
+          !_partsAccordent(parts, lefts, correctParts, nombres)) {
         continue;
       }
-      seen.add(key);
+      final key = normaliser(parts.join(' … '));
+      if (!seen.add(key)) continue;
       wrong.add(parts);
     }
   }
+  if (wrong.length < need) return null;
 
   final all = [
     Choice(parts: correctParts),
@@ -225,6 +280,83 @@ _ChoiceSet? _buildChoices({
   final shuffled = [for (final i in order) all[i]];
   final correctIndex = order.indexOf(0);
   return _ChoiceSet(shuffled, correctIndex);
+}
+
+/// Vrai si chaque leurre s'accorde avec le mot à gauche de son trou.
+bool _partsAccordent(
+  List<String> parts,
+  List<String> lefts,
+  List<String> correctParts,
+  List<bool> nombres,
+) {
+  for (var i = 0; i < parts.length; i++) {
+    if (!accordeAvecGauche(
+      lefts[i],
+      normaliser(parts[i]),
+      normaliser(correctParts[i]),
+      nombre: nombres[i],
+    )) {
+      return false;
+    }
+  }
+  return true;
+}
+
+/// Leurres multi-trous pris dans un même autre verset (phrase cohérente).
+List<List<String>> _coherentFromSameVerse({
+  required List<MaskableWord> blanks,
+  required List<String> correctParts,
+  required List<String> lefts,
+  required List<bool> nombres,
+  required Set<String> forbidden,
+  required List<DistractorCandidate> bookCandidates,
+  required int need,
+  required Prng rng,
+}) {
+  final byVerse = <String, List<DistractorCandidate>>{};
+  for (final c in bookCandidates) {
+    if (c.exclu) continue;
+    if (forbidden.contains(c.form) || forbidden.contains(c.normalized)) {
+      continue;
+    }
+    (byVerse[c.verseId] ??= []).add(c);
+  }
+
+  final out = <List<String>>[];
+  final seen = <String>{};
+  final verseIds = rng.shuffle(byVerse.keys.toList());
+  for (final verseId in verseIds) {
+    if (out.length >= need) break;
+    final cands = byVerse[verseId]!;
+    final parts = <String>[];
+    var ok = true;
+    for (var i = 0; i < blanks.length; i++) {
+      final blank = blanks[i];
+      final correctNorm = normaliser(correctParts[i]);
+      final match = cands.where(
+        (c) =>
+            c.category == blank.category &&
+            c.normalized != correctNorm &&
+            accordeAvecGauche(
+              lefts[i],
+              c.normalized,
+              correctNorm,
+              nombre: nombres[i],
+            ),
+      );
+      if (match.isEmpty) {
+        ok = false;
+        break;
+      }
+      parts.add(match.first.form);
+    }
+    if (!ok || _sameParts(parts, correctParts)) continue;
+    if (_repeatsWord(parts, correctParts)) continue;
+    final key = normaliser(parts.join(' … '));
+    if (!seen.add(key)) continue;
+    out.add(parts);
+  }
+  return out;
 }
 
 /// Un leurre à plusieurs trous ne répète pas un mot (#229), sauf si la
@@ -254,6 +386,7 @@ List<String> _distractorsFor({
   required List<Pericope> pericopes,
   required Set<String> forbidden,
   int need = 1,
+  bool requireAgreement = false,
 }) {
   final category = blank.category;
   final verseOrd = _ordinalOf(verse.id, bookCandidates) ?? 0;
@@ -268,15 +401,14 @@ List<String> _distractorsFor({
     ...DistractorProximity.values.where((p) => p.index < proximity.index),
   ];
 
-  // #229 : à chaque niveau de proximité, on préfère les leurres vus après
-  // le même mot à gauche, puis ceux qui s'accordent avec lui (élision,
-  // pluriel), puis des mots accordés d'une autre catégorie. Faute de mieux
-  // seulement, n'importe quel leurre du niveau.
-  List<String>? loose;
+  // #229 / phase 1 : on ne retient un leurre « non accordé » que s'il n'existe
+  // aucun candidat compatible à aucun niveau de proximité.
+  List<String>? bestCompatible;
+  List<String>? looseSameCategory;
   for (final level in levels) {
-    final out = <String>[];
     final sameLeft = <String>[];
     final compatible = <String>[];
+    final sameCategory = <String>[];
     final seen = <String>{};
     for (final c in bookCandidates) {
       if (c.category != category || !_sameKind(c, kinds)) continue;
@@ -297,7 +429,7 @@ List<String> _distractorsFor({
         continue;
       }
       if (!seen.add(c.normalized)) continue;
-      out.add(c.form);
+      sameCategory.add(c.form);
       if (accordeAvecGauche(left, c.normalized, correctNorm, nombre: nombre)) {
         compatible.add(c.form);
         if (left.isNotEmpty && c.leftWord == left) sameLeft.add(c.form);
@@ -305,18 +437,32 @@ List<String> _distractorsFor({
     }
     if (sameLeft.length >= need) return sameLeft;
     if (compatible.length >= need) return compatible;
-    if (out.isNotEmpty) loose ??= out;
+    if (compatible.isNotEmpty) bestCompatible ??= compatible;
+    if (sameCategory.isNotEmpty) looseSameCategory ??= sameCategory;
   }
-  if (loose == null) return const [];
-  return _accordes(
-        bookCandidates,
-        category,
-        forbidden,
-        left: left,
-        correct: correct,
-        need: need,
-      ) ??
-      loose;
+
+  final accordes = _accordes(
+    bookCandidates,
+    category,
+    forbidden,
+    left: left,
+    correct: correct,
+    need: need,
+  );
+  final merged = <String>{
+    ...?bestCompatible,
+    ...?accordes,
+  }.toList();
+  if (merged.length >= need) return merged;
+  if ((bestCompatible?.length ?? 0) >= need) return bestCompatible!;
+  if ((accordes?.length ?? 0) >= need) return accordes!;
+  if (requireAgreement) {
+    // Multi-trous : plutôt échouer que proposer un leurre non accordé.
+    return merged;
+  }
+  // Livre trop petit / pool maigre : même catégorie, même sans accord.
+  if ((looseSameCategory?.length ?? 0) >= need) return looseSameCategory!;
+  return merged.isNotEmpty ? merged : (looseSameCategory ?? const []);
 }
 
 /// Leurres du livre accordés avec le mot à gauche, complétés par d'autres
@@ -393,6 +539,7 @@ List<String> _loosePool(
   required String left,
   required String correct,
   required int need,
+  bool requireAgreement = false,
 }) {
   final accordes = _accordes(
     bookCandidates,
@@ -403,6 +550,8 @@ List<String> _loosePool(
     need: need,
   );
   if (accordes != null) return accordes;
+  if (requireAgreement) return const [];
+  // Livre trop petit : même catégorie, sans exiger l'accord.
   final seen = <String>{};
   final out = <String>[];
   for (final c in bookCandidates) {

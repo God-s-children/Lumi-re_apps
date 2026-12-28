@@ -50,6 +50,20 @@ Map<String, dynamic> _$TrueFalseUserAnswerToJson(
   TrueFalseUserAnswer instance,
 ) => <String, dynamic>{'value': instance.value, 'mode': instance.$type};
 
+MatchingUserAnswer _$MatchingUserAnswerFromJson(Map<String, dynamic> json) =>
+    MatchingUserAnswer(
+      rightIndices: (json['right_indices'] as List<dynamic>)
+          .map((e) => (e as num).toInt())
+          .toList(),
+      $type: json['mode'] as String?,
+    );
+
+Map<String, dynamic> _$MatchingUserAnswerToJson(MatchingUserAnswer instance) =>
+    <String, dynamic>{
+      'right_indices': instance.rightIndices,
+      'mode': instance.$type,
+    };
+
 _ValidationResult _$ValidationResultFromJson(Map<String, dynamic> json) =>
     _ValidationResult(
       status: $enumDecode(_$AnswerStatusEnumMap, json['status']),

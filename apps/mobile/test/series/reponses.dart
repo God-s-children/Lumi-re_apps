@@ -13,4 +13,7 @@ UserAnswer bonneReponse(Question q) => switch (q.answerKey) {
     order: correctOrder,
   ),
   TrueFalseAnswerKey(:final isTrue) => UserAnswer.trueFalse(value: isTrue),
+  MatchingAnswerKey(:final correctRightIndices) => UserAnswer.matching(
+    rightIndices: correctRightIndices,
+  ),
 };

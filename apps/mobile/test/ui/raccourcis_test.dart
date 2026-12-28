@@ -189,6 +189,8 @@ void main() {
             await tester.tap(find.byIcon(Icons.arrow_downward).first);
             await tester.pumpAndSettle();
             await touche(tester, LogicalKeyboardKey.enter);
+          case MatchingAnswerKey():
+            await touche(tester, LogicalKeyboardKey.enter);
         }
         expect(
           find.text(n == 5 ? 'Voir le bilan' : 'Question suivante'),

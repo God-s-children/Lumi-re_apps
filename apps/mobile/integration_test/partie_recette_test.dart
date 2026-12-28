@@ -120,6 +120,9 @@ UserAnswer _juste(Question question) => switch (question.answerKey) {
     order: correctOrder,
   ),
   TrueFalseAnswerKey(:final isTrue) => UserAnswer.trueFalse(value: isTrue),
+  MatchingAnswerKey(:final correctRightIndices) => UserAnswer.matching(
+    rightIndices: correctRightIndices,
+  ),
 };
 
 UserAnswer _fausse(Question question) => switch (question.answerKey) {
@@ -133,6 +136,11 @@ UserAnswer _fausse(Question question) => switch (question.answerKey) {
     order: correctOrder.reversed.toList(),
   ),
   TrueFalseAnswerKey(:final isTrue) => UserAnswer.trueFalse(value: !isTrue),
+  MatchingAnswerKey(:final correctRightIndices) => UserAnswer.matching(
+    rightIndices: [
+      for (final i in correctRightIndices) (i + 1) % correctRightIndices.length,
+    ],
+  ),
 };
 
 void main() => recettePartie(const String.fromEnvironment('API_ESSAI'));
@@ -331,5 +339,13 @@ Future<bool> _repondreALEcran(
     case TrueFalseAnswerKey(:final isTrue):
       await toucher(tester, find.text(isTrue != fausse ? 'Vrai' : 'Faux'));
       return !fausse;
+    case MatchingAnswerKey(:final correctRightIndices):
+      // Le widget paires exige une sélection complète ; on valide après
+      // avoir laissé l'ordre initial (souvent incomplet → Valider inactif).
+      // Pour la recette, on envoie via Valider seulement si tout est rempli ;
+      // sinon on considère le cas hors périmètre UI actuelle.
+      await toucher(tester, find.text('Valider'));
+      return !fausse &&
+          correctRightIndices.indexed.every((e) => e.$1 == e.$2);
   }
 }

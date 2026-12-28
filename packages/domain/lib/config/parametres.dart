@@ -66,6 +66,33 @@ const int seriesMaxLength = 20;
 /// (`SERIE_MIN_COURT`, GEN-04).
 const int seriesMinLengthSingleLevel = 5;
 
+/// Notoriété minimale (centile dans le livre, 0..1) pour qu'un verset entre
+/// dans une série de découverte sur un grand livre. En dessous, le verset
+/// reste éligible pour la couverture, mais le générateur le laisse de côté
+/// s'il reste assez de candidats (phase 1 qualité).
+const double quizMinNotoriety = 0.35;
+
+/// Nombre minimal de versets candidats dans le niveau avant d'appliquer
+/// [quizMinNotoriety]. Les petits livres / niveaux gardent le comportement
+/// précédent.
+const int quizNotorietyFilterMinCandidates = 60;
+
+/// Au-delà de ce nombre de chapitres, le patron CHAPITRE est désactivé
+/// (Psaumes, etc.) : mémoriser un numéro parmi 150 n'enseigne rien.
+const int chapterPatternMaxBookChapters = 40;
+
+/// Nombre maximal de questions CHAPITRE dans une même série de découverte.
+const int maxChapterQuestionsPerSeries = 1;
+
+/// Plafond de textes à trous (`fillBlankChoice` + `fillBlankTyped`) par série.
+/// Séries courtes (≤12) : 1 ; séries longues (≥15) : 2 ; entre les deux : 1.
+int maxFillBlanksPerSeries(int seriesLength) => seriesLength >= 15 ? 2 : 1;
+
+/// Nombre maximal de questions « Qui… » dont la bonne réponse est Jésus
+/// dans une même série (Évangiles) : au-delà, on privilégie d'autres
+/// interlocuteurs.
+const int maxJesusWhoPerSeries = 2;
+
 /// Nombre minimal de versets de contexte affichés autour d'un verset
 /// sensible hors contexte (`CONTEXTE_MIN_SENSIBLE`, GEN-07).
 const int sensitiveMinContext = 2;

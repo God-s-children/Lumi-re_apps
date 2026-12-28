@@ -1,0 +1,5510 @@
+{
+  "book_id": "John",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "John-01-001",
+      "prompt": "Selon Jean 1.1, qui était la Parole au commencement ?",
+      "reference": "Jean 1.1",
+      "verse_start": 1,
+      "choices": [
+        "Dieu",
+        "Jean-Baptiste",
+        "Moïse",
+        "Abraham"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 1.1 affirme que la Parole était avec Dieu et qu'elle était Dieu.",
+      "difficulty": 1,
+      "passage_hint": "Au commencement",
+      "tags": [
+        "prologue",
+        "divinité"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "John-01-002",
+      "prompt": "Par qui, selon Jean 1.3, toutes choses ont-elles été faites ?",
+      "reference": "Jean 1.3",
+      "verse_start": 3,
+      "choices": [
+        "Par la Parole",
+        "Par les anges",
+        "Par Moïse",
+        "Par la loi"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 1.3 dit que toutes choses ont été faites par la Parole, et rien sans elle.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "création",
+        "prologue"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
+      "answer": false,
+      "id": "John-01-003",
+      "prompt": "Vrai ou faux : selon Jean 1.5, les ténèbres ont totalement reçu la lumière.",
+      "reference": "Jean 1.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jean 1.5 précise que les ténèbres ne l'ont point reçue.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "lumière",
+        "ténèbres"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "John-01-004",
+      "prompt": "Quel homme, envoyé de Dieu, est venu rendre témoignage à la lumière ?",
+      "reference": "Jean 1.6-8",
+      "verse_start": 6,
+      "choices": [
+        "Jean",
+        "Élie",
+        "Pierre",
+        "Nathanaël"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 1.6-8 présente Jean comme envoyé de Dieu pour témoigner de la lumière.",
+      "difficulty": 1,
+      "passage_hint": "Un homme envoyé de Dieu",
+      "tags": [
+        "témoin",
+        "Jean"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "John-01-005",
+      "prompt": "Que dit Jean 1.14 de la Parole devenue homme ?",
+      "reference": "Jean 1.14",
+      "verse_start": 14,
+      "choices": [
+        "Elle a habité parmi nous, pleine de grâce et de vérité",
+        "Elle a quitté la terre aussitôt",
+        "Elle a été envoyée aux seuls Juifs",
+        "Elle a été vue par tous les rois"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 1.14 affirme que la Parole a été faite chair et a habité parmi nous.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "incarnation"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 17,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-01-006",
+      "pairs": [
+        {
+          "left": "La loi",
+          "right": "donnée par Moïse"
+        },
+        {
+          "left": "La grâce et la vérité",
+          "right": "venues par Jésus-Christ"
+        },
+        {
+          "left": "Le témoin",
+          "right": "Jean"
+        }
+      ],
+      "prompt": "Associez chaque élément à celui qui lui correspond dans Jean 1.17.",
+      "reference": "Jean 1.17",
+      "verse_start": 17,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jean 1.17 oppose la loi donnée par Moïse à la grâce et la vérité venues par Jésus-Christ.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "grâce"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 18,
+      "answer": false,
+      "id": "John-01-007",
+      "prompt": "Vrai ou faux : selon Jean 1.18, quelqu'un a déjà vu Dieu de ses yeux.",
+      "reference": "Jean 1.18",
+      "verse_start": 18,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jean 1.18 affirme que personne n'a jamais vu Dieu, c'est le Fils qui l'a fait connaître.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Dieu",
+        "Fils"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 29,
+      "answer": 0,
+      "id": "John-01-008",
+      "prompt": "Quelle expression Jean-Baptiste emploie-t-il en voyant Jésus venir à lui ?",
+      "reference": "Jean 1.29",
+      "verse_start": 29,
+      "choices": [
+        "L'Agneau de Dieu qui ôte le péché du monde",
+        "Le Roi des cieux",
+        "Le fils de David",
+        "Le Berger d'Israël"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 1.29 rapporte que Jean le désigne comme l'Agneau de Dieu qui ôte le péché du monde.",
+      "difficulty": 1,
+      "passage_hint": "Le lendemain",
+      "tags": [
+        "Agneau",
+        "péché"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 42,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-01-009",
+      "items": [
+        "André trouve son frère Simon",
+        "André dit : Nous avons trouvé le Messie",
+        "André conduit Simon vers Jésus",
+        "Jésus regarde Simon et lui donne le nom de Céphas"
+      ],
+      "prompt": "Remettez dans l'ordre chronologique ces étapes des versets 41 à 42.",
+      "reference": "Jean 1.41-42",
+      "verse_start": 41,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jean 1.41-42 décrit successivement la rencontre, l'annonce, la conduite vers Jésus puis le nom donné.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "André",
+        "Simon"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 46,
+      "answer": 0,
+      "id": "John-01-010",
+      "prompt": "De quelle ville Nathanaël doute-t-il qu'un bon personnage puisse venir ?",
+      "reference": "Jean 1.45-46",
+      "verse_start": 45,
+      "choices": [
+        "Nazareth",
+        "Bethléem",
+        "Béthanie",
+        "Capernaüm"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 1.46 rapporte que Nathanaël demande si de Nazareth peut venir quelque chose de bon.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Nathanaël",
+        "Nazareth"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 49,
+      "answer": 0,
+      "id": "John-01-011",
+      "prompt": "Nathanaël répond à Jésus : tu es le Fils de Dieu, tu es le roi d'____.",
+      "reference": "Jean 1.49",
+      "verse_start": 49,
+      "choices": [
+        "Israël",
+        "Juda",
+        "Moab",
+        "Édom"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jean 1.49 : Nathanaël proclame Jésus roi d'Israël.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "royauté",
+        "Nathanaël"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-02-001",
+      "pairs": [
+        {
+          "left": "Les noces",
+          "right": "Cana en Galilée"
+        },
+        {
+          "left": "Le manque",
+          "right": "Plus de vin"
+        },
+        {
+          "left": "Les vases",
+          "right": "Six vases de pierre pour les purifications"
+        },
+        {
+          "left": "L'ordonnateur",
+          "right": "Goûte l'eau devenue vin"
+        }
+      ],
+      "prompt": "Associez chaque élément du récit des noces de Cana à sa description.",
+      "reference": "Jean 2.1-11",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Le récit se déroule à Cana (Jean 2.1), où le vin vient à manquer (2.3) et où se trouvent six vases de pierre (2.6).",
+      "difficulty": 2,
+      "passage_hint": "Regardez les noces et le miracle de l'eau changée en vin.",
+      "tags": [
+        "miracle",
+        "Cana"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 12,
+      "answer": false,
+      "id": "John-02-002",
+      "prompt": "Vrai ou faux : après les noces de Cana, Jésus descend à Jérusalem avec ses disciples.",
+      "reference": "Jean 2.12",
+      "verse_start": 12,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jean 2.12 précise qu'il descend à Capernaüm, et non à Jérusalem.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "géographie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 11,
+      "answer": 1,
+      "id": "John-02-003",
+      "prompt": "Selon Jean 2.11, quel effet le premier miracle de Jésus à Cana produit-il sur ses disciples ?",
+      "reference": "Jean 2.11",
+      "verse_start": 11,
+      "choices": [
+        "Ils se dispersent",
+        "Ils croient en lui",
+        "Ils quittent Capernaüm",
+        "Ils demandent un signe"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Il manifeste sa gloire, et ses disciples crurent en lui (Jean 2.11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "miracle",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "John-02-004",
+      "prompt": "Quelle parole de l'Écriture les disciples se rappellent-ils lorsque Jésus chasse les vendeurs du temple ?",
+      "reference": "Jean 2.17",
+      "verse_start": 17,
+      "choices": [
+        "Le zèle de ta maison me dévore",
+        "Heureux l'homme qui craint l'Éternel",
+        "Tu aimeras ton prochain",
+        "La parole s'est faite chair"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Les disciples se souviennent qu'il est écrit : Le zèle de ta maison me dévore (Jean 2.17).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Écriture",
+        "temple"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-02-005",
+      "pairs": [
+        {
+          "left": "La résurrection",
+          "right": "Fait se souvenir les disciples"
+        },
+        {
+          "left": "L'Écriture",
+          "right": "Objet de leur foi"
+        },
+        {
+          "left": "La parole de Jésus",
+          "right": "Ce qu'il avait dit"
+        }
+      ],
+      "prompt": "Associez les éléments de Jean 2.22 à leur sens dans le récit.",
+      "reference": "Jean 2.22",
+      "verse_start": 22,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Après la résurrection, les disciples se souviennent de la parole et croient à l'Écriture et à la parole de Jésus (Jean 2.22).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-02-006",
+      "items": [
+        "Jésus ordonne de remplir d'eau les vases",
+        "Les serviteurs puisent et portent à l'ordonnateur",
+        "Le lecteur apprend la présence des six vases de pierre"
+      ],
+      "prompt": "Mettez dans l'ordre les actions de Jésus à Cana, telles que racontées par Jean.",
+      "reference": "Jean 2.6-8",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Les six vases sont d'abord décrits, puis Jésus ordonne de les remplir d'eau, puis de puiser pour le maître du repas (Jean 2.6-8).",
+      "difficulty": 2,
+      "passage_hint": "Regardez l'ordre des versets 6 à 8.",
+      "tags": [
+        "Cana",
+        "miracle",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-02-007",
+      "items": [
+        "L'ordonnateur goûte l'eau changée en vin",
+        "Il appelle l'époux",
+        "Il lui fait remarquer qu'on garde le bon vin jusqu'à présent",
+        "Jean conclut que Jésus manifesta sa gloire"
+      ],
+      "prompt": "Mettez dans l'ordre ce qui se passe après que l'eau est devenue vin à Cana.",
+      "reference": "Jean 2.9-11",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "L'ordonnateur goûte le vin, appelle l'époux, reçoit son commentaire, puis Jean note la manifestation de la gloire (Jean 2.9-11).",
+      "difficulty": 2,
+      "passage_hint": "Suivez le goût, l'appel, la parole, puis la conclusion de Jean.",
+      "tags": [
+        "Cana",
+        "gloire",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 21,
+      "answer": 0,
+      "id": "John-02-008",
+      "prompt": "Jésus dit : Détruisez ce temple, et en trois jours je le ____.",
+      "reference": "Jean 2.19-21",
+      "verse_start": 19,
+      "choices": [
+        "relèverai",
+        "bâtirai",
+        "détruirai",
+        "viendrai"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus annonce qu'il relèvera le temple en trois jours ; Jean précise qu'il parlait du temple de son corps (Jean 2.19-21).",
+      "difficulty": 2,
+      "passage_hint": "Le verbe est celui de la reconstruction, employé par Jésus au verset 19.",
+      "tags": [
+        "temple",
+        "résurrection",
+        "parole"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": false,
+      "id": "John-03-001",
+      "prompt": "Vrai ou faux : Nicodème vint trouver Jésus de jour, en plein midi, devant tout le monde.",
+      "reference": "Jean 3.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Nicodème vient de nuit auprès de Jésus (Jean 3.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "nicodeme",
+        "nuit"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": true,
+      "id": "John-03-002",
+      "prompt": "Vrai ou faux : Selon Jésus, un homme qui ne naît pas de nouveau ne peut voir le royaume de Dieu.",
+      "reference": "Jean 3.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus affirme cela en Jean 3.3 : sans nouvelle naissance, pas de vision du royaume.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "nouvelle-naissance",
+        "royaume"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "John-03-003",
+      "prompt": "Que demande Nicodème à Jésus au sujet de la naissance d'un homme âgé ?",
+      "reference": "Jean 3.4",
+      "verse_start": 4,
+      "choices": [
+        "Si un vieillard peut rentrer dans le sein de sa mère et naître",
+        "Quel est le nom de la ville où Jésus enseigne",
+        "Combien de disciples Jésus a choisis",
+        "Si le vent peut être vu par les yeux"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Nicodème, perplexe, questionne la possibilité de rentrer dans le sein maternel (Jean 3.4).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "nicodeme",
+        "dialogue"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "John-03-004",
+      "prompt": "Par quel épisode de l'Ancien Testament Jésus illustre-t-il son élévation ?",
+      "reference": "Jean 3.14-15",
+      "verse_start": 14,
+      "choices": [
+        "Le serpent d'airain élevé par Moïse dans le désert",
+        "La traversée de la mer Rouge par Israël",
+        "La chute des murailles de Jéricho",
+        "Le sacrifice d'Abraham sur le mont Moriya"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus compare son élévation au serpent que Moïse éleva dans le désert (Jean 3.14).",
+      "difficulty": 2,
+      "passage_hint": "Pense au récit du désert des Nombres.",
+      "tags": [
+        "type",
+        "serpent"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "John-03-005",
+      "prompt": "Car Dieu a tant aimé le monde qu'il a donné son ____ unique.",
+      "reference": "Jean 3.16",
+      "verse_start": 16,
+      "choices": [
+        "Fils",
+        "serviteur",
+        "prophète",
+        "messager"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jean 3.16 : Dieu a donné son Fils unique par amour pour le monde.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "amour",
+        "fils"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 20,
+      "answer": 0,
+      "id": "John-03-006",
+      "prompt": "Selon Jésus, pourquoi les hommes préfèrent-ils les ténèbres à la lumière ?",
+      "reference": "Jean 3.19-20",
+      "verse_start": 19,
+      "choices": [
+        "Parce que leurs œuvres sont mauvaises",
+        "Parce qu'ils ignorent où se trouve la lumière",
+        "Parce que la lumière est trop chaude",
+        "Parce qu'ils sont tous aveugles de naissance"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 3.19 : leurs œuvres étaient mauvaises, d'où le rejet de la lumière.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jugement",
+        "lumiere"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "John-03-007",
+      "prompt": "Dans quelle région Jean baptisait-il, près de Salim, parce qu'il y avait là beaucoup d'eau ?",
+      "reference": "Jean 3.22-23",
+      "verse_start": 22,
+      "choices": [
+        "À Énon",
+        "À Béthanie",
+        "À Capharnaüm",
+        "À Bethléem"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 3.23 situe Jean à Énon, près de Salim.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "lieu",
+        "baptême"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-03-008",
+      "pairs": [
+        {
+          "left": "Nicodème",
+          "right": "docteur d'Israël interrogé"
+        },
+        {
+          "left": "Jésus",
+          "right": "celui qui parle des choses célestes"
+        },
+        {
+          "left": "Jean-Baptiste",
+          "right": "témoin qui s'efface devant l'époux"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou thème à son rôle dans le dialogue de Jean 3.",
+      "reference": "Jean 3.9-12",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus reproche à Nicodème d'ignorer ces choses (Jean 3.10) ; Jean-Baptiste dit qu'il faut que l'autre croisse (Jean 3.30).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "dialogue"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 50,
+      "answer": 0,
+      "id": "John-04-001",
+      "prompt": "Un officier du roi vient trouver Jésus à Cana pour que celui-ci descende guérir son ____ qui est près de mourir.",
+      "reference": "Jean 4.46-50",
+      "verse_start": 46,
+      "choices": [
+        "fils",
+        "serviteur",
+        "père",
+        "frère"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "L'officier demande la guérison de son fils malade, près de mourir (Jean 4.46-50).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean 4",
+        "miracle",
+        "Capernaüm"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-04-002",
+      "pairs": [
+        {
+          "left": "Sychar",
+          "right": "ville de Samarie près du champ de Joseph"
+        },
+        {
+          "left": "Le puits",
+          "right": "puits de Jacob"
+        },
+        {
+          "left": "La femme",
+          "right": "Samaritaine qui vient puiser de l'eau"
+        }
+      ],
+      "prompt": "Associe chaque lieu ou personne à sa place dans le récit du puits.",
+      "reference": "Jean 4.4-9",
+      "verse_start": 4,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Sychar est la ville, le puits est celui de Jacob, et la femme vient puiser (Jean 4.5-9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean 4",
+        "lieux",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 38,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-04-003",
+      "pairs": [
+        {
+          "left": "Nourriture de Jésus",
+          "right": "faire la volonté de celui qui l'a envoyé"
+        },
+        {
+          "left": "Champs blanchis",
+          "right": "moisson prête à être récoltée"
+        },
+        {
+          "left": "Celui qui sème",
+          "right": "ceux qui ont préparé le travail"
+        }
+      ],
+      "prompt": "Associe chaque image à son sens dans l'enseignement sur la moisson.",
+      "reference": "Jean 4.34-38",
+      "verse_start": 34,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus parle de sa nourriture, des champs prêts et de semeurs et moissonneurs (Jean 4.34-38).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean 4",
+        "moisson",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 24,
+      "answer": 1,
+      "id": "John-04-004",
+      "prompt": "Selon Jean 4.24, comment doit-on adorer Dieu ?",
+      "reference": "Jean 4.24",
+      "verse_start": 24,
+      "choices": [
+        "Dans un temple de Jérusalem",
+        "En esprit et en vérité",
+        "Sur la montagne des ancêtres",
+        "Par des sacrifices d'animaux"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus affirme que Dieu est Esprit et qu'il faut l'adorer en esprit et en vérité (Jean 4.24).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean 4",
+        "adoration"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 26,
+      "answer": 0,
+      "id": "John-04-005",
+      "prompt": "Qui la femme samaritaine dit-elle que Jésus est peut-être, avant qu'il se révèle à elle ?",
+      "reference": "Jean 4.25-26",
+      "verse_start": 25,
+      "choices": [
+        "Le Messie qui doit venir",
+        "Un simple prophète de Galilée",
+        "Le fils de Jacob",
+        "Un officier du roi"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "La femme évoque le Messie attendu, et Jésus se révèle à elle comme celui qui lui parle (Jean 4.25-26).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean 4",
+        "Messie"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 45,
+      "answer": false,
+      "id": "John-04-006",
+      "prompt": "Vrai ou faux : Jésus déclare qu'un prophète est toujours honoré dans sa propre patrie.",
+      "reference": "Jean 4.44-45",
+      "verse_start": 44,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus affirme qu'un prophète n'est pas honoré dans sa propre patrie (Jean 4.44).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean 4",
+        "prophète"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 53,
+      "answer": true,
+      "id": "John-04-007",
+      "prompt": "Vrai ou faux : le père de l'enfant guéri reconnaît que la guérison correspond à l'heure où Jésus avait dit « Ton fils vit ».",
+      "reference": "Jean 4.53",
+      "verse_start": 53,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Le père reconnaît que c'est à cette même heure que Jésus avait dit « Ton fils vit » (Jean 4.53).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Jean 4",
+        "miracle",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 50,
+      "answer": 0,
+      "id": "John-04-008",
+      "prompt": "Quel est l'objet de la demande de l'officier du roi à Jésus à Capernaüm ?",
+      "reference": "Jean 4.46-50",
+      "verse_start": 46,
+      "choices": [
+        "Qu'il descende guérir son fils qui est près de mourir",
+        "Qu'il lui donne de l'eau vive pour sa famille",
+        "Qu'il bénisse la moisson de la ville de Cana",
+        "Qu'il chasse un esprit mauvais hors de sa maison"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "L'officier prie Jésus de descendre guérir son fils, qui est près de mourir (Jean 4.46-47).",
+      "difficulty": 2,
+      "passage_hint": "Regarde le verset 47.",
+      "tags": [
+        "guérison",
+        "officier",
+        "Capernaüm"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 5,
+      "answer": 2,
+      "id": "John-05-001",
+      "prompt": "Combien de portiques entourent la piscine de Béthesda ?",
+      "reference": "Jean 5.2-5",
+      "verse_start": 2,
+      "choices": [
+        "Trois",
+        "Quatre",
+        "Cinq",
+        "Sept"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean précise que la piscine possède cinq portiques (Jean 5.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "lieu",
+        "Béthesda"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 5,
+      "answer": 2,
+      "id": "John-05-002",
+      "prompt": "Depuis combien d'années cet homme est-il malade ?",
+      "reference": "Jean 5.5",
+      "verse_start": 5,
+      "choices": [
+        "Douze ans",
+        "Vingt-quatre ans",
+        "Trente-huit ans",
+        "Quarante ans"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 5.5 indique qu'il était malade depuis trente-huit ans.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "personnage",
+        "guérison"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 13,
+      "answer": 1,
+      "id": "John-05-003",
+      "prompt": "Quel jour survient la guérison qui provoque la controverse ?",
+      "reference": "Jean 5.10-13",
+      "verse_start": 10,
+      "choices": [
+        "Le jour de la Pâque",
+        "Le jour du sabbat",
+        "Le jour de la Pentecôte",
+        "Le premier jour de la semaine"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Les Juifs reprochent à l'homme guéri de porter son lit un jour de sabbat (Jean 5.10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sabbat",
+        "controverse"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 14,
+      "answer": 1,
+      "id": "John-05-004",
+      "prompt": "Où Jésus retrouve-t-il l'homme guéri ensuite ?",
+      "reference": "Jean 5.14",
+      "verse_start": 14,
+      "choices": [
+        "Sur le bord de la piscine",
+        "Dans le temple",
+        "À la porte des brebis",
+        "Dans la maison de Marie"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus le trouve dans le temple et l'exhorte à ne plus pécher (Jean 5.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "avertissement"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 20,
+      "answer": false,
+      "id": "John-05-005",
+      "prompt": "Vrai ou faux : Selon Jésus, le Fils peut accomplir de lui-même des œuvres indépendamment du Père.",
+      "reference": "Jean 5.19-20",
+      "verse_start": 19,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus déclare que le Fils ne peut rien faire de lui-même, il ne fait que ce qu'il voit faire au Père (Jean 5.19).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Fils",
+        "Père"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "John-05-006",
+      "prompt": "Jésus dit que le Père a remis tout jugement au ____.",
+      "reference": "Jean 5.21-23",
+      "verse_start": 21,
+      "choices": [
+        "Fils",
+        "Prophète",
+        "Saint-Esprit",
+        "Ange"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Le Père ne juge personne, il a remis tout jugement au Fils (Jean 5.22).",
+      "difficulty": 3,
+      "passage_hint": "Jean 5.22",
+      "tags": [
+        "jugement",
+        "Fils"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 24,
+      "answer": 1,
+      "id": "John-05-007",
+      "prompt": "Qu'obtient celui qui écoute la parole de Jésus et croit à celui qui l'a envoyé ?",
+      "reference": "Jean 5.24",
+      "verse_start": 24,
+      "choices": [
+        "Une récompense terrestre",
+        "La vie éternelle",
+        "Le pardon de sa famille",
+        "Une place au temple"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Celui qui croit a la vie éternelle et ne vient pas en jugement (Jean 5.24).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vie éternelle",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 37,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-05-008",
+      "pairs": [
+        {
+          "left": "Les œuvres du Père",
+          "right": "Que le Père a envoyé Jésus"
+        },
+        {
+          "left": "Jean-Baptiste",
+          "right": "La vérité, comme une lampe"
+        },
+        {
+          "left": "Le Père",
+          "right": "Son propre témoignage sur le Fils"
+        }
+      ],
+      "prompt": "Associez chaque témoin à ce qu'il atteste au sujet de Jésus.",
+      "reference": "Jean 5.36-37",
+      "verse_start": 36,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus cite trois témoignages : les œuvres, Jean, et le Père lui-même (Jean 5.33-37).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "témoignage"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 47,
+      "answer": 2,
+      "id": "John-05-009",
+      "prompt": "Quel personnage les Juifs ont-ils mis en espérance selon Jésus, mais qui les accuse ?",
+      "reference": "Jean 5.39-47",
+      "verse_start": 39,
+      "choices": [
+        "Abraham",
+        "Élie",
+        "Moïse",
+        "David"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Moïse, en qui ils ont mis leur espérance, est celui qui les accuse (Jean 5.45).",
+      "difficulty": 3,
+      "passage_hint": "Jean 5.45",
+      "tags": [
+        "Moïse",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 12,
+      "answer": false,
+      "id": "John-06-001",
+      "prompt": "Vrai ou faux : Jésus demande à ses disciples de jeter les restes du repas.",
+      "reference": "Jean 6.12",
+      "verse_start": 12,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus leur demande de ramasser les morceaux restants pour que rien ne se perde (Jean 6.12).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "pains",
+        "restes"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 15,
+      "answer": false,
+      "id": "John-06-002",
+      "prompt": "Vrai ou faux : Jésus accepte la proposition de la foule de le faire roi.",
+      "reference": "Jean 6.15",
+      "verse_start": 15,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus, sachant qu'ils voulaient l'enlever pour le faire roi, se retire seul sur la montagne (Jean 6.15).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "royauté",
+        "retrait"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "John-06-003",
+      "prompt": "Jésus prit les pains, rendit grâces, et les distribua à ceux qui étaient assis ; il leur donna de même des ____, autant qu'ils en voulurent.",
+      "reference": "Jean 6.11",
+      "verse_start": 11,
+      "choices": [
+        "poissons",
+        "olives",
+        "figues",
+        "raisins"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Le verset mentionne des poissons distribués en quantité suffisante (Jean 6.11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "miracle",
+        "nourriture"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "John-06-004",
+      "prompt": "Ils remplirent ____ paniers avec les morceaux restés après que tous eurent mangé.",
+      "reference": "Jean 6.13",
+      "verse_start": 13,
+      "choices": [
+        "douze",
+        "sept",
+        "trois",
+        "cinq"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Les disciples remplissent douze paniers avec les restes des cinq pains (Jean 6.13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chiffres",
+        "pains"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-06-005",
+      "pairs": [
+        {
+          "left": "André",
+          "right": "Signale un jeune garçon avec des pains"
+        },
+        {
+          "left": "Philippe",
+          "right": "Répond sur le coût des pains"
+        },
+        {
+          "left": "Le jeune garçon",
+          "right": "Possède cinq pains d'orge et deux poissons"
+        }
+      ],
+      "prompt": "Associez chaque personnage à ce qu'il apporte ou signale dans le récit.",
+      "reference": "Jean 6.8-9",
+      "verse_start": 8,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Chacun joue un rôle précis dans la scène des pains (Jean 6.7-9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "John-06-006",
+      "prompt": "Après le miracle des pains, comment la foule désigne-t-elle Jésus ?",
+      "reference": "Jean 6.14",
+      "verse_start": 14,
+      "choices": [
+        "Le prophète qui doit venir dans le monde",
+        "Le roi d'Israël attendu",
+        "Le fils de David ressuscité",
+        "Le berger de Galilée"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Ayant vu le miracle, les gens disent : celui-ci est vraiment le prophète qui doit venir (Jean 6.14).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "identité"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 35,
+      "answer": 0,
+      "id": "John-06-007",
+      "prompt": "Quelle affirmation Jésus fait-il à propos de celui qui vient à lui ?",
+      "reference": "Jean 6.35",
+      "verse_start": 35,
+      "choices": [
+        "Il n'aura jamais faim ni soif",
+        "Il recevra une couronne d'or",
+        "Il sera guéri de toute maladie",
+        "Il verra la fin du monde"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus déclare que celui qui vient à lui n'aura jamais faim et que celui qui croit n'aura jamais soif (Jean 6.35).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "pain de vie"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 71,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-06-008",
+      "pairs": [
+        {
+          "left": "Les douze",
+          "right": "Ceux que Jésus a choisis"
+        },
+        {
+          "left": "Judas Iscariot",
+          "right": "Celui qui doit livrer Jésus"
+        },
+        {
+          "left": "Simon",
+          "right": "Père de Judas Iscariot"
+        }
+      ],
+      "prompt": "Associez chaque personnage ou désignation à ce qu'elle représente dans ce passage.",
+      "reference": "Jean 6.70-71",
+      "verse_start": 70,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus a choisi les douze ; Judas, fils de Simon, est celui qui doit le livrer (Jean 6.70-71).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "disciples",
+        "trahison"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-06-009",
+      "items": [
+        "Jésus demande de faire asseoir la foule",
+        "Jésus prend les pains et rend grâces",
+        "Les disciples ramassent les morceaux restants",
+        "La foule dit : celui-ci est le prophète"
+      ],
+      "prompt": "Mettez ces étapes du miracle des pains dans l'ordre du récit.",
+      "reference": "Jean 6.1-14",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Le récit suit cet ordre : installation de la foule (6.10), action de grâces (6.11), ramassage des restes (6.12-13), puis réaction de la foule (6.14).",
+      "difficulty": 2,
+      "passage_hint": "Commencez par l'ordre donné à la foule.",
+      "tags": [
+        "miracle",
+        "pains",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 21,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-06-010",
+      "items": [
+        "Les disciples descendent au bord de la mer",
+        "Ils montent dans une barque vers Capernaüm",
+        "Le vent souffle et la mer s'agite",
+        "Jésus marche sur la mer et leur dit : c'est moi"
+      ],
+      "prompt": "Mettez ces événements de la traversée nocturne dans l'ordre chronologique.",
+      "reference": "Jean 6.16-21",
+      "verse_start": 16,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Le texte décrit d'abord la descente au bord de la mer (6.16), la montée dans la barque (6.17), la tempête (6.18) puis l'apparition de Jésus (6.19-20).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "traversée",
+        "mer",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 25,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-06-011",
+      "items": [
+        "La foule remarque qu'il n'y a qu'une barque",
+        "D'autres barques arrivent de Tibériade",
+        "La foule monte dans ces barques pour Capernaüm",
+        "Elle trouve Jésus au-delà de la mer"
+      ],
+      "prompt": "Mettez ces démarches de la foule après le miracle dans l'ordre.",
+      "reference": "Jean 6.22-25",
+      "verse_start": 22,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "La foule constate l'absence de Jésus (6.22), reçoit des barques (6.23), les prend pour Capernaüm (6.24) et finalement retrouve Jésus (6.25).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "foule",
+        "recherche",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 35,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-06-012",
+      "items": [
+        "La foule demande quel miracle Jésus fait",
+        "Les pères ont mangé la manne dans le désert",
+        "Jésus déclare que Moïse n'a pas donné le vrai pain",
+        "Jésus se dit le pain de vie"
+      ],
+      "prompt": "Mettez ces répliques du dialogue sur le pain dans l'ordre où elles apparaissent.",
+      "reference": "Jean 6.30-35",
+      "verse_start": 30,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "La demande de signe (6.30) précède la citation de la manne (6.31), puis la correction de Jésus (6.32) et sa déclaration « je suis le pain de vie » (6.35).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "dialogue",
+        "pain de vie",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 40,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-06-013",
+      "items": [
+        "Tous ceux que le Père lui donne viendront à lui",
+        "Il ne mettra pas dehors celui qui vient à lui",
+        "Il est descendu du ciel pour faire la volonté du Père",
+        "Il ressuscitera au dernier jour celui qui croit"
+      ],
+      "prompt": "Mettez ces affirmations de Jésus sur la volonté du Père dans l'ordre du texte.",
+      "reference": "Jean 6.37-40",
+      "verse_start": 37,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Ces affirmations se suivent en 6.37 (venue des élus), 6.37b (accueil), 6.38 (descente du ciel) et 6.40 (résurrection des croyants).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "volonté du Père",
+        "élection",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "John-07-001",
+      "prompt": "Qui pousse Jésus à aller en Judée pour que ses œuvres soient vues ?",
+      "reference": "Jean 7.3-5",
+      "verse_start": 3,
+      "choices": [
+        "Ses frères",
+        "Les pharisiens",
+        "Nicodème",
+        "Les huissiers"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Ce sont ses frères qui lui disent de partir en Judée (7.3).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "John-07-002",
+      "prompt": "Selon Jésus, pourquoi le monde ne peut-il pas haïr ses frères ?",
+      "reference": "Jean 7.6-7",
+      "verse_start": 6,
+      "choices": [
+        "Parce qu'ils appartiennent au monde",
+        "Parce qu'ils dénoncent ses œuvres",
+        "Parce qu'ils ne sont pas encore venus",
+        "Parce qu'ils sont dispersés chez les Grecs"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus dit que le monde ne peut haïr ses frères, car ils appartiennent au monde (7.7 et 7.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "John-07-003",
+      "prompt": "Au milieu de la fête, où Jésus se rend-il pour enseigner ?",
+      "reference": "Jean 7.14-15",
+      "verse_start": 14,
+      "choices": [
+        "Au temple",
+        "Sur la montagne",
+        "Au bord du lac",
+        "Dans la maison de Nicodème"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Vers le milieu de la fête, Jésus monte au temple et y enseigne (7.14).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "lieux"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 18,
+      "answer": 0,
+      "id": "John-07-004",
+      "prompt": "D'après Jésus, de qui vient sa doctrine ?",
+      "reference": "Jean 7.16-18",
+      "verse_start": 16,
+      "choices": [
+        "De celui qui l'a envoyé",
+        "De Moïse",
+        "De lui-même",
+        "Des patriarches"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus affirme que sa doctrine n'est pas de lui mais de celui qui l'a envoyé (7.16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "John-07-005",
+      "prompt": "Quelle œuvre Jésus rappelle-t-il pour justifier son action le jour du sabbat ?",
+      "reference": "Jean 7.21-23",
+      "verse_start": 21,
+      "choices": [
+        "La guérison d'un homme tout entier",
+        "La multiplication des pains",
+        "La purification du temple",
+        "La résurrection de Lazare"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus rappelle qu'il a guéri un homme tout entier le jour du sabbat (7.23).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "miracles"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 27,
+      "answer": 0,
+      "id": "John-07-006",
+      "prompt": "Que demande Jésus à ses auditeurs au sujet du jugement ?",
+      "reference": "Jean 7.24-26",
+      "verse_start": 24,
+      "choices": [
+        "Ne pas juger selon l'apparence",
+        "Juger selon la tradition des anciens",
+        "Juger selon le nombre des témoins",
+        "Ne jamais juger"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus demande de ne pas juger selon l'apparence mais selon la justice (7.24).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 4,
+      "answer": false,
+      "id": "John-07-007",
+      "prompt": "Vrai ou faux : les frères de Jésus croient en lui dès le début de ce chapitre.",
+      "reference": "Jean 7.3-4",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Le texte précise que ses frères ne croyaient pas en lui (7.5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 38,
+      "answer": true,
+      "id": "John-07-008",
+      "prompt": "Vrai ou faux : le dernier jour de la fête, Jésus invite celui qui a soif à venir boire auprès de lui.",
+      "reference": "Jean 7.37-38",
+      "verse_start": 37,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Le dernier jour, le grand jour de la fête, Jésus s'écrie que celui qui a soif doit venir et boire (7.37).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 52,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-07-009",
+      "pairs": [
+        {
+          "left": "Ses frères",
+          "right": "ne croyaient pas en lui"
+        },
+        {
+          "left": "Nicodème",
+          "right": "était venu de nuit vers Jésus"
+        },
+        {
+          "left": "Les huissiers",
+          "right": "déclarent que jamais homme n'a parlé comme lui"
+        }
+      ],
+      "prompt": "Associez chaque personnage à sa caractéristique dans ce chapitre.",
+      "reference": "Jean 7.50-52",
+      "verse_start": 50,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jean 7.5 (frères), 7.50 (Nicodème), 7.46 (huissiers) donnent ces caractéristiques.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Jean",
+        "chapitre 7",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 38,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-07-010",
+      "items": [
+        "Jésus se tient debout et s'écrie qu'il faut venir à lui pour boire.",
+        "Il annonce que des fleuves d'eau vive couleront de celui qui croit.",
+        "Les Juifs cherchent à savoir où il ira, sans le trouver."
+      ],
+      "prompt": "Remettez dans l'ordre chronologique les événements de la dernière journée de la fête des Tabernacles.",
+      "reference": "Jean 7.37-38",
+      "verse_start": 37,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Le dernier jour de la fête, Jésus crie son invitation à boire (Jean 7.37), puis en précise la portée (Jean 7.38).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "fête des Tabernacles",
+        "Esprit",
+        "eau vive"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 47,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-07-011",
+      "items": [
+        "Les principaux sacrificateurs demandent pourquoi Jésus n'a pas été amené.",
+        "Les huissiers répondent que jamais homme n'a parlé comme lui.",
+        "Les pharisiens leur demandent s'ils ont aussi été séduits."
+      ],
+      "prompt": "Remettez dans l'ordre les réactions au retour des huissiers envoyés pour arrêter Jésus.",
+      "reference": "Jean 7.45-47",
+      "verse_start": 45,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Les chefs interrogent les huissiers (Jean 7.45), qui répondent (Jean 7.46), puis les pharisiens les raillent (Jean 7.47).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "huissiers",
+        "pharisiens",
+        "arrestation"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "John-08-001",
+      "prompt": "Jésus se rendit à la montagne des ____.",
+      "reference": "Jean 8.1",
+      "verse_start": 1,
+      "choices": [
+        "oliviers",
+        "cèdres",
+        "sycomores",
+        "figuiers"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus se retire sur la montagne des Oliviers (Jean 8.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "lieux",
+        "chapitre-8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "John-08-002",
+      "prompt": "Dès le matin, où Jésus retourne-t-il pour enseigner le peuple ?",
+      "reference": "Jean 8.2",
+      "verse_start": 2,
+      "choices": [
+        "Dans le temple",
+        "Au bord du lac",
+        "Sur le mont Thabor",
+        "Dans la synagogue de Capharnaüm"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Il alla de nouveau dans le temple, et tout le peuple vint à lui (Jean 8.2).",
+      "difficulty": 1,
+      "passage_hint": "Regarde le début du récit du matin.",
+      "tags": [
+        "lieux",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "John-08-003",
+      "prompt": "Qui amène la femme surprise en adultère devant Jésus ?",
+      "reference": "Jean 8.3-6",
+      "verse_start": 3,
+      "choices": [
+        "Les scribes et les pharisiens",
+        "Les disciples",
+        "Les publicains",
+        "Les prêtres sadducéens"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Les scribes et les pharisiens la placent au milieu du peuple (Jean 8.3-4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "récit-adultère"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 6,
+      "answer": false,
+      "id": "John-08-004",
+      "prompt": "Vrai ou faux : Jésus répond immédiatement en prononçant une sentence.",
+      "reference": "Jean 8.6",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus s'étant baissé, écrivait avec le doigt sur la terre (Jean 8.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "gestes",
+        "récit-adultère"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "John-08-005",
+      "prompt": "Que celui de vous qui est sans ____ jette le premier la pierre.",
+      "reference": "Jean 8.7",
+      "verse_start": 7,
+      "choices": [
+        "péché",
+        "reproche",
+        "tache",
+        "faute"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus invite celui qui est sans péché à lancer la première pierre (Jean 8.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "paroles",
+        "récit-adultère"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-08-006",
+      "pairs": [
+        {
+          "left": "Scribes et pharisiens",
+          "right": "accusateurs"
+        },
+        {
+          "left": "La femme",
+          "right": "accusée"
+        },
+        {
+          "left": "Jésus",
+          "right": "juge souverain"
+        }
+      ],
+      "prompt": "Associe chaque élément à sa place dans le récit de la femme adultère.",
+      "reference": "Jean 8.9",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Les accusateurs se retirent un à un, la femme reste seule avec Jésus (Jean 8.9-10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "récit-adultère"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 9,
+      "answer": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "id": "John-08-007",
+      "items": [
+        "Les accusateurs se retirent un à un",
+        "Jésus se relève et parle",
+        "Jésus écrit sur la terre",
+        "Jésus reste seul avec la femme"
+      ],
+      "prompt": "Remets ces étapes du récit de la femme adultère dans l'ordre.",
+      "reference": "Jean 8.9",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jésus écrit, se relève et parle, puis les accusateurs partent et Jésus reste seul (Jean 8.6-9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "récit-adultère"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 12,
+      "answer": 0,
+      "id": "John-08-008",
+      "prompt": "Je suis la ____ du monde.",
+      "reference": "Jean 8.12",
+      "verse_start": 12,
+      "choices": [
+        "lumière",
+        "source",
+        "porte",
+        "vigne"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus se déclare lumière du monde (Jean 8.12).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "déclarations",
+        "ego-eimi"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "John-08-009",
+      "prompt": "Quelle objection les pharisiens opposent-ils à Jésus à propos de son témoignage ?",
+      "reference": "Jean 8.13-14",
+      "verse_start": 13,
+      "choices": [
+        "Il témoigne de lui-même",
+        "Il ne témoigne jamais",
+        "Il témoigne contre Moïse",
+        "Il témoigne au nom d'Élie"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Ils disent : tu rends témoignage de toi-même, ton témoignage n'est pas vrai (Jean 8.13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "débat",
+        "témoignage"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 58,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-08-010",
+      "pairs": [
+        {
+          "left": "Avant qu'Abraham fût",
+          "right": "antériorité éternelle"
+        },
+        {
+          "left": "Je suis",
+          "right": "identité divine"
+        },
+        {
+          "left": "En vérité, en vérité",
+          "right": "affirmation solennelle"
+        }
+      ],
+      "prompt": "Associe chaque expression à ce qu'elle désigne dans ce verset.",
+      "reference": "Jean 8.58",
+      "verse_start": 58,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus affirme son existence antérieure à Abraham et son identité divine (Jean 8.58).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "théologie",
+        "ego-eimi"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 59,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-08-011",
+      "items": [
+        "Jésus déclare : avant qu'Abraham fût, je suis",
+        "Les Juifs prennent des pierres",
+        "Jésus se cache et sort du temple"
+      ],
+      "prompt": "Remets ces réactions dans l'ordre chronologique du récit.",
+      "reference": "Jean 8.58-59",
+      "verse_start": 58,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Après la déclaration, ils prennent des pierres, puis Jésus se cache et sort (Jean 8.58-59).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "fin-chapitre"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 32,
+      "answer": 0,
+      "id": "John-08-012",
+      "prompt": "Que promet Jésus à ceux qui demeurent dans sa parole ?",
+      "reference": "Jean 8.32",
+      "verse_start": 32,
+      "choices": [
+        "Ils connaîtront la vérité qui les affranchit",
+        "Ils recevront des richesses",
+        "Ils ne mourront jamais de maladie",
+        "Ils seront élevés au rang de prophètes"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Vous connaîtrez la vérité, et la vérité vous affranchira (Jean 8.32).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "promesses",
+        "liberté"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 1,
+      "answer": true,
+      "id": "John-09-001",
+      "prompt": "Vrai ou faux : Jésus rencontre un aveugle depuis sa naissance au moment où il passe.",
+      "reference": "Jean 9.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus vit en passant un homme aveugle de naissance (Jean 9.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "miracle",
+        "guérison"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 3,
+      "answer": 2,
+      "id": "John-09-002",
+      "prompt": "Selon Jésus, pourquoi cet homme est-il né aveugle ?",
+      "reference": "Jean 9.2-3",
+      "verse_start": 2,
+      "choices": [
+        "À cause de son propre péché",
+        "À cause du péché de ses parents",
+        "Afin que les œuvres de Dieu soient manifestées en lui",
+        "Par une malédiction du sabbat"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus répond que ni lui ni ses parents n'ont péché, mais que les œuvres de Dieu sont manifestées (Jean 9.3).",
+      "difficulty": 2,
+      "passage_hint": "Écoutez la réponse de Jésus à la question des disciples.",
+      "tags": [
+        "question",
+        "souffrance"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 5,
+      "answer": true,
+      "id": "John-09-003",
+      "prompt": "Vrai ou faux : Jésus déclare être la lumière du monde tant qu'il est dans le monde.",
+      "reference": "Jean 9.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus dit : pendant que je suis dans le monde, je suis la lumière du monde (Jean 9.5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "enseignement",
+        "identité"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 7,
+      "answer": 1,
+      "id": "John-09-004",
+      "prompt": "Où l'aveugle est-il envoyé pour se laver après avoir reçu la boue sur les yeux ?",
+      "reference": "Jean 9.6-7",
+      "verse_start": 6,
+      "choices": [
+        "Au Jourdain",
+        "Au réservoir de Siloé",
+        "Au temple de Jérusalem",
+        "À la fontaine de Hébron"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus envoie l'aveugle au réservoir de Siloé, nom qui signifie envoyé (Jean 9.7).",
+      "difficulty": 2,
+      "passage_hint": "Le nom du lieu signifie « envoyé ».",
+      "tags": [
+        "lieu",
+        "miracle"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 14,
+      "answer": 1,
+      "id": "John-09-005",
+      "prompt": "Quel jour la guérison a-t-elle eu lieu, provoquant la controverse ?",
+      "reference": "Jean 9.13-14",
+      "verse_start": 13,
+      "choices": [
+        "Un jour de fête",
+        "Un jour de sabbat",
+        "Un jour de nouvelle lune",
+        "Un jour de Pâque"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean précise que c'était un jour de sabbat (Jean 9.14).",
+      "difficulty": 2,
+      "passage_hint": "Le contexte religieux du jour est déterminant.",
+      "tags": [
+        "sabbat",
+        "controverse"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-09-006",
+      "pairs": [
+        {
+          "left": "Les Juifs",
+          "right": "Ne croient pas d'abord qu'il ait été aveugle"
+        },
+        {
+          "left": "Les parents",
+          "right": "Disent qu'il a de l'âge et qu'il parlera lui-même"
+        },
+        {
+          "left": "Les pharisiens",
+          "right": "Demandent à l'aveugle de donner gloire à Dieu"
+        }
+      ],
+      "prompt": "Associez chaque personne à ce qu'elle dit ou fait dans le récit.",
+      "reference": "Jean 9.18-23",
+      "verse_start": 18,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Les Juifs doutent (9.18), les parents renvoient à leur fils (9.21, 9.23), les pharisiens l'exhortent (9.24).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "tension"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 25,
+      "answer": 0,
+      "id": "John-09-007",
+      "prompt": "L'homme guéri répond : « Je sais une chose, c'est que j'étais aveugle et que maintenant je ____. »",
+      "reference": "Jean 9.25",
+      "verse_start": 25,
+      "choices": [
+        "vois",
+        "marche",
+        "chante",
+        "mange"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Il déclare : j'étais aveugle et que maintenant je vois (Jean 9.25).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "témoignage"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 35,
+      "answer": 1,
+      "id": "John-09-008",
+      "prompt": "Qu'arrive-t-il à l'homme guéri après qu'on l'a chassé ?",
+      "reference": "Jean 9.34-35",
+      "verse_start": 34,
+      "choices": [
+        "Il retourne à Siloé",
+        "Jésus le rencontre et lui demande s'il croit au Fils de Dieu",
+        "Il part vivre à Béthanie",
+        "Il est jeté en prison"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus apprend son exclusion, le rencontre et lui demande s'il croit au Fils de Dieu (Jean 9.35).",
+      "difficulty": 2,
+      "passage_hint": "Jésus prend l'initiative de le retrouver.",
+      "tags": [
+        "foi",
+        "rencontre"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 38,
+      "answer": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "id": "John-09-009",
+      "items": [
+        "L'homme dit : « Je crois, Seigneur. »",
+        "Jésus dit : « C'est celui qui te parle. »",
+        "L'homme demande qui est le Fils de Dieu.",
+        "L'homme se prosterne devant Jésus."
+      ],
+      "prompt": "Remettez ces étapes dans l'ordre où elles surviennent dans le récit.",
+      "reference": "Jean 9.36-38",
+      "verse_start": 36,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Il demande qui est le Fils (9.36), Jésus répond (9.37), il croit (9.38a), puis se prosterne (9.38b).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "foi",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 41,
+      "answer": true,
+      "id": "John-09-010",
+      "prompt": "Vrai ou faux : Selon Jésus, ceux qui disent voir gardent leur péché parce qu'ils se croient clairvoyants.",
+      "reference": "Jean 9.39-41",
+      "verse_start": 39,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus dit que si vous étiez aveugles vous n'auriez pas de péché, mais vous dites : nous voyons, donc votre péché subsiste (Jean 9.41).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "jugement",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-10-001",
+      "pairs": [
+        {
+          "left": "La porte de la bergerie",
+          "right": "Celui qui entre légitimement"
+        },
+        {
+          "left": "Le berger",
+          "right": "Celui qui conduit les brebis"
+        },
+        {
+          "left": "Le voleur",
+          "right": "Celui qui monte par ailleurs"
+        }
+      ],
+      "prompt": "Associe chaque image du discours à sa signification dans la parabole.",
+      "reference": "Jean 10.1-2",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus compare la légitimité d'accès à la bergerie ; voir Jean 10.1-2.",
+      "difficulty": 1,
+      "passage_hint": "Commence par le verset 1 pour repérer la porte et le voleur.",
+      "tags": [
+        "parabole",
+        "bergerie"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-10-002",
+      "items": [
+        "Le portier lui ouvre",
+        "Il appelle ses brebis par leur nom",
+        "Il les conduit dehors",
+        "Il marche devant elles"
+      ],
+      "prompt": "Remets dans l'ordre les gestes du berger décrits dans la parabole.",
+      "reference": "Jean 10.3-4",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "La séquence d'ouverture, d'appel, de sortie puis de marche est donnée en Jean 10.3-4.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "parabole",
+        "berger"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 9,
+      "answer": true,
+      "id": "John-10-003",
+      "prompt": "Vrai ou faux : Jésus se désigne comme la porte des brebis et affirme que celui qui entre par lui sera sauvé.",
+      "reference": "Jean 10.7-9",
+      "verse_start": 7,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus dit « je suis la porte » et « si quelqu'un entre par moi, il sera sauvé » (Jean 10.7-9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "porte",
+        "salut"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 10,
+      "answer": 0,
+      "id": "John-10-004",
+      "prompt": "Selon Jésus, quel est le but unique du voleur ?",
+      "reference": "Jean 10.10",
+      "verse_start": 10,
+      "choices": [
+        "Dérober, égorger et détruire",
+        "Guider les brebis vers les pâturages",
+        "Donner la vie à ses disciples",
+        "Protéger le troupeau des loups"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Le voleur ne vient que pour dérober, égorger et détruire (Jean 10.10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "voleur",
+        "vie"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "John-10-005",
+      "prompt": "Quelle différence Jésus établit-il entre le bon berger et le mercenaire lorsque le loup survient ?",
+      "reference": "Jean 10.11-13",
+      "verse_start": 11,
+      "choices": [
+        "Le mercenaire ne se soucie pas des brebis et fuit",
+        "Le mercenaire combat le loup jusqu'à la mort",
+        "Le bon berger abandonne le troupeau",
+        "Les deux restent avec les brebis"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Le mercenaire s'enfuit car il ne se met point en peine des brebis (Jean 10.12-13).",
+      "difficulty": 2,
+      "passage_hint": "Regarde l'attitude du mercenaire face au loup.",
+      "tags": [
+        "berger",
+        "mercenaire"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "John-10-006",
+      "prompt": "Quelle relation Jésus compare-t-il à la connaissance mutuelle entre lui et ses brebis ?",
+      "reference": "Jean 10.14-15",
+      "verse_start": 14,
+      "choices": [
+        "La connaissance entre le Père et le Fils",
+        "La relation entre un maître et son serviteur",
+        "L'amitié entre deux bergers voisins",
+        "Le lien entre un prophète et le peuple"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Comme le Père le connaît et comme il connaît le Père (Jean 10.14-15).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "connaissance",
+        "Père"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "John-10-007",
+      "prompt": "Jésus dit : J'ai encore d'autres ____ qui ne sont pas de cette bergerie.",
+      "reference": "Jean 10.16",
+      "verse_start": 16,
+      "choices": [
+        "brebis",
+        "chèvres",
+        "bergers",
+        "portes"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus annonce d'autres brebis à amener, formant un seul troupeau (Jean 10.16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "troupeau",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "John-10-008",
+      "prompt": "Pendant quelle fête Jésus se promène-t-il dans le temple sous le portique de Salomon ?",
+      "reference": "Jean 10.22-23",
+      "verse_start": 22,
+      "choices": [
+        "La fête de la Dédicace",
+        "La Pâque",
+        "La fête des Tabernacles",
+        "La Pentecôte"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "On célébrait la fête de la Dédicace à Jérusalem, en hiver (Jean 10.22-23).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "fête",
+        "temple"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 29,
+      "answer": false,
+      "id": "John-10-009",
+      "prompt": "Vrai ou faux : Selon Jésus, ses brebis peuvent périr si elles s'éloignent de lui.",
+      "reference": "Jean 10.27-29",
+      "verse_start": 27,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Il leur donne la vie éternelle et elles ne périront jamais (Jean 10.28).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vie éternelle",
+        "sécurité"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 33,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-10-010",
+      "pairs": [
+        {
+          "left": "Moi et le Père nous sommes un",
+          "right": "Tentative de lapidation"
+        },
+        {
+          "left": "Jésus fait de bonnes œuvres venant du Père",
+          "right": "Demande de la raison des pierres"
+        },
+        {
+          "left": "Tu te fais Dieu",
+          "right": "Accusation de blasphème"
+        }
+      ],
+      "prompt": "Associe chaque affirmation à la réaction qu'elle suscite chez les Juifs.",
+      "reference": "Jean 10.30-33",
+      "verse_start": 30,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Les Juifs veulent le lapider pour blasphème parce qu'il se fait Dieu (Jean 10.30-33).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "blasphème",
+        "unité"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 17,
+      "answer": true,
+      "id": "John-11-001",
+      "prompt": "Vrai ou faux : Lorsque Jésus arrive à Béthanie, Lazare est déjà mort et enterré depuis quatre jours.",
+      "reference": "Jean 11.17",
+      "verse_start": 17,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jean précise que Lazare était déjà depuis quatre jours dans le sépulcre (Jean 11.17).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Lazare",
+        "sépulcre"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 21,
+      "answer": false,
+      "id": "John-11-002",
+      "prompt": "Vrai ou faux : Marthe reste assise à la maison lorsque Jésus arrive, tandis que Marie part à sa rencontre.",
+      "reference": "Jean 11.20-21",
+      "verse_start": 20,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "C'est Marthe qui va au-devant de Jésus, tandis que Marie reste assise à la maison (Jean 11.20).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Marthe",
+        "Marie"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 26,
+      "answer": 1,
+      "id": "John-11-003",
+      "prompt": "Qui déclare à Marthe : « Je suis la résurrection et la vie » ?",
+      "reference": "Jean 11.25-26",
+      "verse_start": 25,
+      "choices": [
+        "Pierre",
+        "Jésus",
+        "Thomas",
+        "Caïphe"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus se présente comme la résurrection et la vie (Jean 11.25).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "Marthe"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "John-11-004",
+      "prompt": "Quel disciple, surnommé Didyme, propose d'aller mourir avec Jésus auprès de Lazare ?",
+      "reference": "Jean 11.16",
+      "verse_start": 16,
+      "choices": [
+        "Thomas",
+        "André",
+        "Philippe",
+        "Matthieu"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Thomas, appelé Didyme, s'exprime ainsi (Jean 11.16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Thomas",
+        "disciples"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 35,
+      "answer": 0,
+      "id": "John-11-005",
+      "prompt": "Quel est le verset le plus bref du chapitre, qui décrit une réaction de Jésus face au deuil ?",
+      "reference": "Jean 11.35",
+      "verse_start": 35,
+      "choices": [
+        "Jésus pleura",
+        "Jésus sourit",
+        "Jésus chanta",
+        "Jésus se tut"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 11.35 se limite à « Jésus pleura ».",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "émotion",
+        "Jésus"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 44,
+      "answer": 0,
+      "id": "John-11-006",
+      "prompt": "Que demande Jésus après que Lazare est sorti du tombeau, les pieds et les mains liés ?",
+      "reference": "Jean 11.43-44",
+      "verse_start": 43,
+      "choices": [
+        "Déliez-le et laissez-le aller",
+        "Portez-le au temple",
+        "Couvrez-le d'un nouveau linge",
+        "Ramenez-le à Béthanie"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus ordonne de délier Lazare et de le laisser aller (Jean 11.44).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Lazare",
+        "miracle"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 50,
+      "answer": 0,
+      "id": "John-11-007",
+      "prompt": "Qui, selon le conseil de Caïphe, doit mourir pour le peuple ?",
+      "reference": "Jean 11.47-50",
+      "verse_start": 47,
+      "choices": [
+        "Un seul homme",
+        "Les anciens",
+        "Un prophète",
+        "Un sacrificateur"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Caïphe affirme qu'un seul homme doit mourir pour le peuple (Jean 11.50).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Caïphe",
+        "sanhédrin"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-11-008",
+      "pairs": [
+        {
+          "left": "Marthe",
+          "right": "sœur aimée de Jésus"
+        },
+        {
+          "left": "Lazare",
+          "right": "homme malade de Béthanie"
+        },
+        {
+          "left": "Marie",
+          "right": "sœur qui essuya les pieds de Jésus"
+        }
+      ],
+      "prompt": "Associe chaque personne à la relation que Jean lui attribue avec Jésus ou avec les autres personnages.",
+      "reference": "Jean 11.5-6",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jean présente Marthe, Marie et Lazare comme aimés de Jésus, et Lazare comme le malade (Jean 11.1-5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 42,
+      "answer": 0,
+      "id": "John-11-009",
+      "prompt": "Avant l'appel de Lazare, Jésus lève les yeux et prie : « Père, je te rends grâces de ce que tu m'as ____ . »",
+      "reference": "Jean 11.41-42",
+      "verse_start": 41,
+      "choices": [
+        "exaucé",
+        "abandonné",
+        "jugé",
+        "envoyé"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus remercie le Père de l'avoir exaucé (Jean 11.41).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "Lazare"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 44,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-11-010",
+      "pairs": [
+        {
+          "left": "Béthanie",
+          "right": "village de Marie, de Marthe et de Lazare"
+        },
+        {
+          "left": "Thomas, appelé Didyme",
+          "right": "disciple qui propose de mourir avec Jésus"
+        },
+        {
+          "left": "Éphraïm",
+          "right": "ville où Jésus se retire après la décision de le faire mourir"
+        },
+        {
+          "left": "Caïphe",
+          "right": "souverain sacrificateur cette année-là"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou lieu du récit de Lazare à la description que Jean en donne.",
+      "reference": "Jean 11.1-44",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Ces correspondances sont données en Jean 11.1, 11.16, 11.54 et 11.49.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "lieux",
+        "correspondance"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-12-001",
+      "items": [
+        "Jésus arrive à Béthanie",
+        "Un souper est préparé en son honneur",
+        "Lazare est assis à table avec lui",
+        "Marthe sert le repas"
+      ],
+      "prompt": "Mettez ces événements dans l'ordre chronologique du récit.",
+      "reference": "Jean 12.1-2",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Le récit suit l'arrivée de Jésus, puis le souper où Marthe sert et Lazare est à table (Jean 12.1-2).",
+      "difficulty": 1,
+      "passage_hint": "Regardez le début du chapitre 12.",
+      "tags": [
+        "Béthanie",
+        "souper",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-12-002",
+      "items": [
+        "Marie prend une livre de parfum de nard",
+        "Marie oint les pieds de Jésus",
+        "Marie essuie les pieds de Jésus avec ses cheveux",
+        "La maison se remplit de l'odeur du parfum"
+      ],
+      "prompt": "Mettez ces gestes de Marie dans l'ordre du récit.",
+      "reference": "Jean 12.3",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Marie prend le parfum, oint les pieds, les essuie avec ses cheveux, et l'odeur remplit la maison (Jean 12.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Marie",
+        "parfum",
+        "onction"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-12-003",
+      "items": [
+        "Judas proteste contre le gaspillage du parfum",
+        "Judas suggère de vendre le parfum pour les pauvres",
+        "L'évangéliste révèle que Judas était voleur",
+        "Jésus intervient en faveur de Marie"
+      ],
+      "prompt": "Mettez ces étapes de la réaction de Judas dans l'ordre du récit.",
+      "reference": "Jean 12.4-6",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Judas s'exprime, propose la vente pour les pauvres, puis l'évangéliste révèle son vol avant que Jésus réponde (Jean 12.4-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Judas",
+        "parfum",
+        "pauvres"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-12-004",
+      "items": [
+        "La foule apprend que Jésus se rend à Jérusalem",
+        "La foule prend des branches de palmiers",
+        "La foule sort au-devant de Jésus en criant Hosanna",
+        "La foule proclame le roi d'Israël"
+      ],
+      "prompt": "Mettez ces faits de l'entrée à Jérusalem dans l'ordre du récit.",
+      "reference": "Jean 12.12-13",
+      "verse_start": 12,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "La foule apprend la nouvelle, prend des palmes, sort à sa rencontre et crie Hosanna (Jean 12.12-13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jérusalem",
+        "palmiers",
+        "Hosanna"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "John-12-005",
+      "prompt": "Une grande multitude de Juifs vient à Béthanie non seulement pour Jésus, mais aussi pour voir ____, qu'il avait ressuscité des morts.",
+      "reference": "Jean 12.9",
+      "verse_start": 9,
+      "choices": [
+        "Lazare",
+        "Marthe",
+        "Marie",
+        "Judas"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Le verset 9 désigne Lazare comme celui que la foule voulait voir (Jean 12.9).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Lazare",
+        "Béthanie"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 15,
+      "answer": false,
+      "id": "John-12-006",
+      "prompt": "Vrai ou faux : Jésus entre à Jérusalem monté sur un cheval blanc.",
+      "reference": "Jean 12.14-15",
+      "verse_start": 14,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus trouve un ânon et s'assoit dessus, en accord avec la prophétie (Jean 12.14-15).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ânon",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 24,
+      "answer": true,
+      "id": "John-12-007",
+      "prompt": "Vrai ou faux : Jésus compare sa mort à un grain de blé qui tombe en terre et porte beaucoup de fruit.",
+      "reference": "Jean 12.23-24",
+      "verse_start": 23,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Le grain doit mourir pour porter beaucoup de fruit, image de la mort de Jésus (Jean 12.24).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "grain de blé",
+        "fruit"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 21,
+      "answer": 1,
+      "id": "John-12-008",
+      "prompt": "Qui s'adresse à Philippe pour demander à voir Jésus ?",
+      "reference": "Jean 12.20-21",
+      "verse_start": 20,
+      "choices": [
+        "Des Samaritains",
+        "Des Grecs",
+        "Des pharisiens",
+        "Des soldats romains"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Quelques Grecs, montés pour adorer pendant la fête, demandent à voir Jésus (Jean 12.20-21).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Philippe",
+        "Grecs"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 28,
+      "answer": 1,
+      "id": "John-12-009",
+      "prompt": "Quelle prière Jésus prononce-t-il lorsque son âme est troublée ?",
+      "reference": "Jean 12.27-28",
+      "verse_start": 27,
+      "choices": [
+        "Seigneur, pardonne-leur",
+        "Père, glorifie ton nom",
+        "Dieu, sauve-moi",
+        "Esprit, conduis-moi"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus dit : Père, glorifie ton nom, et une voix vient du ciel (Jean 12.28).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "gloire"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 33,
+      "answer": 1,
+      "id": "John-12-010",
+      "prompt": "Quelle affirmation Jésus fait-il à propos de son élévation de la terre ?",
+      "reference": "Jean 12.32-33",
+      "verse_start": 32,
+      "choices": [
+        "Elle chassera le prince de ce monde",
+        "Elle attirera tous les hommes à lui",
+        "Elle ramènera Israël",
+        "Elle fera cesser les ténèbres"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Quand il sera élevé de la terre, Jésus attirera tous les hommes à lui (Jean 12.32).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "élévation",
+        "attirer"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 43,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-12-011",
+      "pairs": [
+        {
+          "left": "Des chefs qui croient en secret",
+          "right": "Crainte d'être exclus de la synagogue"
+        },
+        {
+          "left": "Ces mêmes chefs",
+          "right": "Amour de la gloire des hommes"
+        },
+        {
+          "left": "Les pharisiens",
+          "right": "Pression qui empêche l'aveu public"
+        }
+      ],
+      "prompt": "Associez chaque groupe à ce qui le motive selon ces versets.",
+      "reference": "Jean 12.42-43",
+      "verse_start": 42,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Ils craignent d'être exclus de la synagogue et aiment la gloire des hommes plus que celle de Dieu (Jean 12.42-43).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chefs",
+        "gloire des hommes",
+        "synagogue"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "John-13-001",
+      "prompt": "Jésus savait que son heure était venue de passer de ce monde au ____.",
+      "reference": "Jean 13.1",
+      "verse_start": 1,
+      "choices": [
+        "Père",
+        "Temple",
+        "désert",
+        "Jourdain"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus, conscient que son heure est venue, quitte ce monde pour retourner auprès du Père (Jean 13.1).",
+      "difficulty": 1,
+      "passage_hint": "Avant la fête de Pâque",
+      "tags": [
+        "passion",
+        "amour"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "John-13-002",
+      "prompt": "Jésus se leva de table, ôta ses vêtements, prit un linge et se mit à laver les ____ des disciples.",
+      "reference": "Jean 13.4-5",
+      "verse_start": 4,
+      "choices": [
+        "mains",
+        "pieds",
+        "visages",
+        "cheveux"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Geste de service accompli par Jésus envers ses disciples lors du dernier repas (Jean 13.4-5).",
+      "difficulty": 1,
+      "passage_hint": "Il se ceignit d'un linge",
+      "tags": [
+        "service",
+        "humilité"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 8,
+      "answer": 2,
+      "id": "John-13-003",
+      "prompt": "Quel disciple refuse d'abord que Jésus lui lave les pieds ?",
+      "reference": "Jean 13.6-8",
+      "verse_start": 6,
+      "choices": [
+        "André",
+        "Jacques",
+        "Simon Pierre",
+        "Philippe"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Pierre proteste vivement avant d'accepter, après l'avertissement de Jésus (Jean 13.6-8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "disciples",
+        "Pierre"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "John-13-004",
+      "prompt": "Selon Jésus, qui dans le groupe n'est pas pur ?",
+      "reference": "Jean 13.10-11",
+      "verse_start": 10,
+      "choices": [
+        "Un seul disciple, celui qui le livrera",
+        "Tous les disciples sans exception",
+        "Seulement Jean le bien-aimé",
+        "Personne, car tous sont lavés"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus sait qui le livre et précise que tous ne sont pas purs (Jean 13.10-11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Judas",
+        "pureté"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "John-13-005",
+      "prompt": "Quel commandement Jésus tire-t-il de son geste de service ?",
+      "reference": "Jean 13.14-15",
+      "verse_start": 14,
+      "choices": [
+        "Se laver les pieds les uns aux autres",
+        "Jeûner chaque semaine",
+        "Offrir des sacrifices au temple",
+        "Observer le sabbat strictement"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus demande à ses disciples de se laver mutuellement les pieds, à son exemple (Jean 13.14-15).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "exemple",
+        "service"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 27,
+      "answer": 2,
+      "id": "John-13-006",
+      "prompt": "À qui Jésus donne-t-il le morceau trempé, signe de celui qui le trahira ?",
+      "reference": "Jean 13.26-27",
+      "verse_start": 26,
+      "choices": [
+        "Pierre",
+        "Jean",
+        "Judas Iscariot",
+        "Thomas"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Après avoir trempé le morceau, Jésus le donne à Judas, qui sort ensuite (Jean 13.26-27).",
+      "difficulty": 2,
+      "passage_hint": "Le morceau trempé",
+      "tags": [
+        "trahison",
+        "Judas"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 38,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-13-007",
+      "pairs": [
+        {
+          "left": "Simon Pierre",
+          "right": "protestations et reniement annoncé"
+        },
+        {
+          "left": "Le disciple que Jésus aimait",
+          "right": "couché sur le sein de Jésus"
+        },
+        {
+          "left": "Judas Iscariot",
+          "right": "celui qui va livrer Jésus"
+        }
+      ],
+      "prompt": "Associe chaque personnage à son rôle dans ce chapitre.",
+      "reference": "Jean 13.1-38",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Pierre proteste puis est averti de son reniement, le disciple bien-aimé s'appuie sur Jésus, Judas va le livrer (Jean 13.8, 23, 26, 38).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 33,
+      "answer": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "id": "John-13-008",
+      "items": [
+        "Judas reçoit le morceau et sort dans la nuit",
+        "Jésus annonce que le Fils de l'homme est glorifié",
+        "Jésus lave les pieds des disciples",
+        "Jésus annonce qu'il sera bientôt avec eux pour peu de temps"
+      ],
+      "prompt": "Remets ces événements dans l'ordre chronologique du récit.",
+      "reference": "Jean 13.30-33",
+      "verse_start": 30,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Lavement des pieds, puis sortie de Judas, puis annonce de la glorification, puis parole sur son départ imminent (Jean 13.5, 30-33).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 35,
+      "answer": true,
+      "id": "John-13-009",
+      "prompt": "Vrai ou faux : Jésus donne à ses disciples un commandement nouveau, celui de s'aimer les uns les autres comme il les a aimés.",
+      "reference": "Jean 13.34-35",
+      "verse_start": 34,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus énonce ce commandement nouveau à ses disciples (Jean 13.34-35).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "amour",
+        "commandement"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-14-001",
+      "pairs": [
+        {
+          "left": "Ne pas se troubler",
+          "right": "le cœur"
+        },
+        {
+          "left": "Croire en Dieu",
+          "right": "la foi demandée"
+        },
+        {
+          "left": "Croire en moi",
+          "right": "la foi au Christ"
+        }
+      ],
+      "prompt": "Associe chaque expression à ce qu'elle désigne dans le texte.",
+      "reference": "Jean 14.1",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus demande à ses disciples de ne pas se troubler et de croire en Dieu comme en lui (Jean 14.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "consolation",
+        "foi"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 6,
+      "answer": 1,
+      "id": "John-14-002",
+      "prompt": "Qui demande à Jésus comment connaître le chemin, et reçoit en réponse qu'il est lui-même le chemin ?",
+      "reference": "Jean 14.5-6",
+      "verse_start": 5,
+      "choices": [
+        "Pierre",
+        "Thomas",
+        "Philippe",
+        "Jude"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Thomas pose la question et Jésus répond qu'il est le chemin, la vérité et la vie (Jean 14.5-6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "chemin"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 9,
+      "answer": true,
+      "id": "John-14-003",
+      "prompt": "Vrai ou faux : Philippe demande à Jésus de montrer le Père, et Jésus répond que celui qui l'a vu a vu le Père.",
+      "reference": "Jean 14.8-9",
+      "verse_start": 8,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus affirme que voir le Fils revient à voir le Père (Jean 14.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Père",
+        "Fils"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "John-14-004",
+      "prompt": "Jésus promet à ses disciples un autre ____, l'Esprit de vérité.",
+      "reference": "Jean 14.16-17",
+      "verse_start": 16,
+      "choices": [
+        "consolateur",
+        "prophète",
+        "berger",
+        "témoin"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus annonce qu'il priera le Père pour qu'il donne un autre consolateur (Jean 14.16).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "promesse"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 26,
+      "answer": false,
+      "id": "John-14-005",
+      "prompt": "Vrai ou faux : Selon Jésus, le Saint-Esprit enverra ses disciples prêcher dans le monde entier.",
+      "reference": "Jean 14.26",
+      "verse_start": 26,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus dit que le consolateur enseignera toutes choses et rappellera ce qu'il a dit (Jean 14.26).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "enseignement"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 27,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-14-006",
+      "pairs": [
+        {
+          "left": "Ce que Jésus donne",
+          "right": "sa paix"
+        },
+        {
+          "left": "Ce que le monde donne",
+          "right": "une paix différente"
+        },
+        {
+          "left": "Attitude demandée",
+          "right": "ne pas se troubler"
+        }
+      ],
+      "prompt": "Associe chaque don ou attitude à ce que Jésus dit de sa paix.",
+      "reference": "Jean 14.27",
+      "verse_start": 27,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus donne sa paix, différente de celle du monde, et invite à ne pas s'alarmer (Jean 14.27).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "paix",
+        "consolation"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 28,
+      "answer": 0,
+      "id": "John-14-007",
+      "prompt": "Pourquoi Jésus dit-il que ses disciples devraient se réjouir de son départ vers le Père ?",
+      "reference": "Jean 14.28",
+      "verse_start": 28,
+      "choices": [
+        "Parce que le Père est plus grand que lui",
+        "Parce qu'ils seront délivrés de Rome",
+        "Parce que Judas partira avec lui",
+        "Parce que le monde deviendra juste"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus déclare que le Père est plus grand que lui (Jean 14.28).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Père",
+        "départ"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-14-008",
+      "items": [
+        "Jésus dit que la maison de son Père a plusieurs demeures",
+        "Jésus s'en va préparer une place pour ses disciples",
+        "Jésus reviendra et prendra ses disciples avec lui",
+        "Jésus dit à ses disciples qu'ils savent où il va"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la promesse de Jésus aux disciples concernant sa demeure.",
+      "reference": "Jean 14.1-4",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jésus parle d'abord des demeures, puis de son départ pour préparer une place, de son retour et enfin de la connaissance du chemin (Jean 14.2-4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "promesse",
+        "demeure",
+        "retour"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "John-14-009",
+      "prompt": "Selon Jésus, à quelle condition les disciples montrent-ils qu'ils l'aiment ?",
+      "reference": "Jean 14.15-17",
+      "verse_start": 15,
+      "choices": [
+        "En gardant ses commandements",
+        "En jeûnant chaque semaine",
+        "En offrant des sacrifices au temple",
+        "En voyageant jusqu'à Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus déclare : « Si vous m'aimez, gardez mes commandements » (Jean 14.15).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "amour",
+        "commandements",
+        "obéissance"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 2,
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "id": "John-15-001",
+      "items": [
+        "Le vigneron émonde le sarment",
+        "Jésus se présente comme le vrai cep",
+        "Le sarment qui ne porte pas de fruit est retranché",
+        "Le sarment porte encore plus de fruit"
+      ],
+      "prompt": "Remets dans l'ordre les images utilisées par Jésus dans la parabole de la vigne.",
+      "reference": "Jean 15.1-2",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Le cep, puis la taille (retrait ou émondage), enfin la fécondité accrue. Référence : Jean 15.1-2.",
+      "difficulty": 1,
+      "passage_hint": "Jean 15.1-2",
+      "tags": [
+        "vigne",
+        "parabole"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "John-15-002",
+      "prompt": "Par quoi Jésus dit-il à ses disciples qu'ils sont déjà purs ?",
+      "reference": "Jean 15.3",
+      "verse_start": 3,
+      "choices": [
+        "Par la parole qu'il leur a annoncée",
+        "Par le baptême de Jean",
+        "Par le jeûne qu'ils ont observé",
+        "Par les sacrifices du temple"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "La pureté vient de la parole annoncée par Jésus. Référence : Jean 15.3.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "pureté",
+        "parole"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "John-15-003",
+      "prompt": "Sans moi, vous ne pouvez rien ____ , dit Jésus.",
+      "reference": "Jean 15.4-5",
+      "verse_start": 4,
+      "choices": [
+        "faire",
+        "savoir",
+        "dire",
+        "donner"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Sans Jésus, aucune fécondité réelle n'est possible. Référence : Jean 15.5.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "demeurer",
+        "fruit"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 10,
+      "answer": true,
+      "id": "John-15-004",
+      "prompt": "Vrai ou faux : Jésus demande à ses disciples de demeurer dans son amour en gardant ses commandements.",
+      "reference": "Jean 15.9-10",
+      "verse_start": 9,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "L'obéissance aux commandements conduit à demeurer dans l'amour de Jésus. Référence : Jean 15.10.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "amour",
+        "commandements"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "John-15-005",
+      "prompt": "Quel est le commandement central que Jésus donne dans ce passage ?",
+      "reference": "Jean 15.12-13",
+      "verse_start": 12,
+      "choices": [
+        "Aimez-vous les uns les autres comme je vous ai aimés",
+        "Construisez un temple en mon nom",
+        "Partagez vos biens avec les pauvres",
+        "Jeûnez une fois par semaine"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus demande l'amour mutuel à l'image du sien. Référence : Jean 15.12.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "commandement",
+        "amour"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-15-006",
+      "pairs": [
+        {
+          "left": "Je ne vous appelle plus serviteurs",
+          "right": "Relation d'intimité"
+        },
+        {
+          "left": "Vous êtes mes amis",
+          "right": "Révélation de ce que le Père a dit"
+        },
+        {
+          "left": "Je vous ai choisis",
+          "right": "Initiative de Jésus"
+        }
+      ],
+      "prompt": "Associe chaque expression à sa signification dans ce passage.",
+      "reference": "Jean 15.15-16",
+      "verse_start": 15,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus élève ses disciples au rang d'amis en les associant à sa connaissance. Référence : Jean 15.15-16.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "amitié",
+        "choix"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 19,
+      "answer": true,
+      "id": "John-15-007",
+      "prompt": "Vrai ou faux : Jésus affirme que le monde aimerait ses disciples s'ils étaient du monde.",
+      "reference": "Jean 15.18-19",
+      "verse_start": 18,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Si les disciples appartenaient au monde, celui-ci les aimerait ; leur haine vient de leur choix. Référence : Jean 15.19.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "monde",
+        "haine"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 21,
+      "answer": 0,
+      "id": "John-15-008",
+      "prompt": "Selon Jésus, pour quelle raison le monde persécutera-t-il les disciples ?",
+      "reference": "Jean 15.20-21",
+      "verse_start": 20,
+      "choices": [
+        "À cause de son nom",
+        "Pour leurs richesses",
+        "Par jalousie envers le temple",
+        "Pour leur origine galiléenne"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "La persécution naît du rejet de Jésus et de celui qui l'a envoyé. Référence : Jean 15.21.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "persécution",
+        "nom"
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_end": 27,
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "id": "John-15-009",
+      "items": [
+        "Jésus envoie le consolateur depuis le Père",
+        "L'Esprit de vérité rend témoignage de Jésus",
+        "Les disciples rendent témoignage",
+        "Les disciples sont avec Jésus depuis le commencement"
+      ],
+      "prompt": "Remets dans l'ordre les étapes annoncées par Jésus concernant le témoignage.",
+      "reference": "Jean 15.26-27",
+      "verse_start": 26,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Les disciples ont accompagné Jésus dès le début, puis l'Esprit est envoyé, témoigne, et les disciples témoignent à leur tour. Référence : Jean 15.26-27.",
+      "difficulty": 3,
+      "passage_hint": "Jean 15.26-27",
+      "tags": [
+        "Esprit",
+        "témoignage"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "John-16-001",
+      "prompt": "Selon Jésus, pourquoi est-il avantageux pour les disciples qu'il s'en aille ?",
+      "reference": "Jean 16.7",
+      "verse_start": 7,
+      "choices": [
+        "Parce que le Consolateur ne viendra pas sans son départ",
+        "Parce qu'il veut échapper à ses persécuteurs",
+        "Parce que le Père doit lui donner un nouveau royaume",
+        "Parce que les disciples seront libérés de toute prière"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus affirme que si lui ne s'en va pas, le Consolateur ne viendra pas vers eux (Jean 16.7).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "consolateur",
+        "départ"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "John-16-002",
+      "prompt": "Qui est appelé « l'Esprit de vérité » qui doit conduire les disciples dans toute la vérité ?",
+      "reference": "Jean 16.13",
+      "verse_start": 13,
+      "choices": [
+        "Le Consolateur",
+        "Jean-Baptiste",
+        "Pierre",
+        "Le prince de ce monde"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Le Consolateur, l'Esprit de vérité, est celui qui conduira les disciples dans toute la vérité (Jean 16.13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "consolateur"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 21,
+      "answer": 0,
+      "id": "John-16-003",
+      "prompt": "À quelle image Jésus compare-t-il la tristesse de ses disciples puis leur joie ?",
+      "reference": "Jean 16.21",
+      "verse_start": 21,
+      "choices": [
+        "Une femme qui enfante",
+        "Un berger qui retrouve sa brebis",
+        "Un semeur qui sème dans la terre",
+        "Un marchand qui trouve une perle"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus compare la douleur des disciples à celle d'une femme qui enfante, puis à la joie de la naissance (Jean 16.21).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "image",
+        "joie"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 33,
+      "answer": 0,
+      "id": "John-16-004",
+      "prompt": "Quelle parole Jésus adresse-t-il à ses disciples au terme de ce discours, face aux tribulations du monde ?",
+      "reference": "Jean 16.33",
+      "verse_start": 33,
+      "choices": [
+        "Prenez courage, j'ai vaincu le monde",
+        "Fuyez la ville et cachez-vous",
+        "Attendez sans rien dire jusqu'au jugement",
+        "Retournez dans vos barques de pêche"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus encourage ses disciples : ils auront des tribulations mais il a vaincu le monde (Jean 16.33).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "encouragement",
+        "victoire"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-16-005",
+      "pairs": [
+        {
+          "left": "Le péché",
+          "right": "parce qu'ils ne croient pas en moi"
+        },
+        {
+          "left": "La justice",
+          "right": "parce que je vais au Père"
+        },
+        {
+          "left": "Le jugement",
+          "right": "parce que le prince de ce monde est jugé"
+        }
+      ],
+      "prompt": "Associe chaque domaine à la raison donnée par Jésus pour laquelle le Consolateur convaincra le monde.",
+      "reference": "Jean 16.8-11",
+      "verse_start": 8,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus explique successivement le péché, la justice et le jugement (Jean 16.8-11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Consolateur",
+        "conviction"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 17,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-16-006",
+      "items": [
+        "Jésus dit : encore un peu de temps, et vous ne me verrez plus",
+        "Jésus dit : encore un peu de temps, et vous me verrez",
+        "Jésus dit qu'il va au Père",
+        "Quelques disciples se demandent entre eux ce que cela signifie"
+      ],
+      "prompt": "Remets dans l'ordre les étapes annoncées par Jésus et commentées par ses disciples.",
+      "reference": "Jean 16.16-17",
+      "verse_start": 16,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Les disciples commentent la parole de Jésus après qu'il a parlé de son départ et de son retour (Jean 16.16-17).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "discours"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 22,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-16-007",
+      "items": [
+        "Les disciples pleurent et se lamentent",
+        "Le monde se réjouit",
+        "La tristesse se transforme en joie",
+        "Jésus les reverra et leur cœur se réjouira"
+      ],
+      "prompt": "Remets dans l'ordre les moments évoqués par Jésus dans sa comparaison avec la femme qui enfante.",
+      "reference": "Jean 16.20-22",
+      "verse_start": 20,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jésus décrit d'abord la tristesse des disciples, puis le contraste avec le monde, puis la transformation de la tristesse en joie (Jean 16.20-22).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "image",
+        "joie"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 32,
+      "answer": true,
+      "id": "John-16-008",
+      "prompt": "Vrai ou faux : Jésus affirme qu'il ne sera pas seul, car le Père est avec lui.",
+      "reference": "Jean 16.32",
+      "verse_start": 32,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus déclare que le Père est avec lui et qu'il n'est pas seul (Jean 16.32).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Père",
+        "solitude"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 25,
+      "answer": 0,
+      "id": "John-16-009",
+      "prompt": "Jésus dit : je vous ai parlé en paraboles, mais l'heure vient où je vous parlerai ____ du Père.",
+      "reference": "Jean 16.25",
+      "verse_start": 25,
+      "choices": [
+        "ouvertement",
+        "en secret",
+        "en songe",
+        "par écrit"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus annonce qu'il parlera ouvertement du Père et non plus en paraboles (Jean 16.25).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "paraboles",
+        "Père"
+      ]
+    },
+    {
+      "chapter": 16,
+      "verse_end": 24,
+      "answer": 0,
+      "id": "John-16-010",
+      "prompt": "Que promet Jésus à ses disciples concernant leurs demandes adressées au Père ?",
+      "reference": "Jean 16.23-24",
+      "verse_start": 23,
+      "choices": [
+        "Qu'il leur donnera ce qu'ils demanderont en son nom",
+        "Qu'il ne répondra à aucune prière",
+        "Qu'ils devront attendre mille ans",
+        "Qu'ils recevront seulement des paraboles"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus promet que ce que les disciples demanderont au Père en son nom leur sera donné (Jean 16.23-24).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "nom"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-17-001",
+      "pairs": [
+        {
+          "left": "Jésus lève les yeux",
+          "right": "vers le ciel"
+        },
+        {
+          "left": "« L'heure est venue »",
+          "right": "le moment de la glorification"
+        },
+        {
+          "left": "Le destinataire de la prière",
+          "right": "le Père"
+        }
+      ],
+      "prompt": "Associe chaque expression de la prière de Jésus à ce qu'elle désigne.",
+      "reference": "Jean 17.1",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus commence sa prière en levant les yeux au ciel et en demandant au Père de glorifier son Fils (Jean 17.1).",
+      "difficulty": 1,
+      "passage_hint": "Commence par le verset 1.",
+      "tags": [
+        "prière",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 3,
+      "answer": true,
+      "id": "John-17-002",
+      "prompt": "Vrai ou faux : selon Jean 17.3, la vie éternelle consiste à connaître le Père et Jésus-Christ comme seuls vrais Dieu et envoyé.",
+      "reference": "Jean 17.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus définit la vie éternelle comme la connaissance du seul vrai Dieu et de celui qu'il a envoyé (Jean 17.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vie éternelle",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "John-17-003",
+      "prompt": "Quelle affirmation Jésus fait-il au sujet de l'œuvre que le Père lui a confiée ?",
+      "reference": "Jean 17.4",
+      "verse_start": 4,
+      "choices": [
+        "Il l'a laissée inachevée pour ses disciples",
+        "Il déclare l'avoir achevée sur la terre",
+        "Il demande au Père d'en choisir un autre",
+        "Il affirme qu'elle commencera après sa mort"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus dit avoir glorifié le Père sur la terre et achevé l'œuvre qui lui était donnée à faire (Jean 17.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "œuvre",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "John-17-004",
+      "prompt": "Quelle gloire Jésus demande-t-il au Père en Jean 17.5 ?",
+      "reference": "Jean 17.5",
+      "verse_start": 5,
+      "choices": [
+        "Une gloire nouvelle obtenue par ses miracles",
+        "La gloire qu'il avait auprès du Père avant la création du monde",
+        "La gloire que les hommes lui rendront à Jérusalem",
+        "Une gloire réservée aux anges du ciel"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus demande à être glorifié auprès du Père de la gloire qu'il avait avant que le monde fût (Jean 17.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "gloire",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 8,
+      "answer": true,
+      "id": "John-17-005",
+      "prompt": "Vrai ou faux : selon Jean 17.6-8, les disciples ont reçu les paroles de Jésus et cru qu'il était envoyé par le Père.",
+      "reference": "Jean 17.6-8",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jésus affirme que ses disciples ont reçu ses paroles, ont vraiment connu qu'il était sorti du Père et ont cru qu'il était envoyé (Jean 17.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "disciples",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 12,
+      "answer": 0,
+      "id": "John-17-006",
+      "prompt": "Jésus dit avoir gardé ses disciples en son Père, et aucun d'eux ne s'est perdu, sauf le fils de ____.",
+      "reference": "Jean 17.11-12",
+      "verse_start": 11,
+      "choices": [
+        "perdition",
+        "lumière",
+        "promesse",
+        "paix"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Le seul disciple perdu est désigné comme « le fils de perdition », afin que l'Écriture soit accomplie (Jean 17.12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "préservation",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 17,
+      "answer": 2,
+      "id": "John-17-007",
+      "prompt": "Par quoi Jésus demande-t-il au Père de sanctifier ses disciples ?",
+      "reference": "Jean 17.17",
+      "verse_start": 17,
+      "choices": [
+        "Par la circoncision",
+        "Par l'offrande des sacrifices",
+        "Par la vérité, qui est sa parole",
+        "Par l'eau du baptême"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus demande que ses disciples soient sanctifiés par la vérité, et il ajoute que la parole de Dieu est la vérité (Jean 17.17).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "sanctification",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 17,
+      "verse_end": 24,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-17-008",
+      "items": [
+        "Le Père aime le Fils avant la fondation du monde",
+        "Le Fils reçoit la gloire qu'il avait auprès du Père",
+        "Le monde est créé",
+        "Les croyants sont appelés à être avec le Fils et à voir sa gloire"
+      ],
+      "prompt": "Remets dans l'ordre chronologique les moments évoqués dans la prière de Jésus.",
+      "reference": "Jean 17.21-24",
+      "verse_start": 21,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jésus évoque l'amour du Père avant la fondation du monde (Jean 17.24), puis la gloire qu'il avait auprès du Père (Jean 17.5), et enfin la contemplation de sa gloire par les siens.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "Jean 17"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-18-001",
+      "pairs": [
+        {
+          "left": "Le torrent du Cédron",
+          "right": "Lieu franchi avant d'entrer au jardin"
+        },
+        {
+          "left": "Judas",
+          "right": "Celui qui livre Jésus"
+        },
+        {
+          "left": "La cohorte",
+          "right": "Troupe envoyée pour arrêter Jésus"
+        }
+      ],
+      "prompt": "Associe chaque lieu ou personne à son rôle dans l'arrestation au jardin.",
+      "reference": "Jean 18.1-3",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus traverse le Cédron, Judas le livre et une cohorte vient l'arrêter (Jean 18.1-3).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "arrestation",
+        "jardin",
+        "Judas"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 6,
+      "answer": 1,
+      "id": "John-18-002",
+      "prompt": "Lorsque Jésus dit « C'est moi », quelle est la réaction de ceux qui venaient l'arrêter ?",
+      "reference": "Jean 18.4-6",
+      "verse_start": 4,
+      "choices": [
+        "Ils s'enfuient aussitôt dans la nuit",
+        "Ils reculent et tombent par terre",
+        "Ils se mettent à genoux en priant",
+        "Ils lient immédiatement Pierre"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Au mot « C'est moi », ils reculent et tombent par terre (Jean 18.6).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "arrestation",
+        "réaction"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 11,
+      "answer": 2,
+      "id": "John-18-003",
+      "prompt": "Quel disciple tire son épée et coupe l'oreille du serviteur du souverain sacrificateur ?",
+      "reference": "Jean 18.10-11",
+      "verse_start": 9,
+      "choices": [
+        "André",
+        "Jacques",
+        "Simon Pierre",
+        "Jean"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Simon Pierre frappe Malchus et lui coupe l'oreille droite (Jean 18.10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Pierre",
+        "épée",
+        "Malchus"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 18,
+      "answer": 0,
+      "id": "John-18-004",
+      "prompt": "Quelle servante demande à Pierre s'il est aussi disciple de cet homme ?",
+      "reference": "Jean 18.15-18",
+      "verse_start": 15,
+      "choices": [
+        "La servante qui garde la porte",
+        "Une femme qui puise de l'eau",
+        "La mère de Jean",
+        "La sœur de Malchus"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "La servante, la portière, interroge Pierre (Jean 18.17).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Pierre",
+        "reniement"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 27,
+      "answer": true,
+      "id": "John-18-005",
+      "prompt": "Vrai ou faux : Pierre renie Jésus trois fois avant que le coq chante.",
+      "reference": "Jean 18.25-27",
+      "verse_start": 25,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Pierre renie Jésus à trois reprises, et aussitôt le coq chante (Jean 18.27).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Pierre",
+        "reniement",
+        "coq"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 31,
+      "answer": false,
+      "id": "John-18-006",
+      "prompt": "Vrai ou faux : Les Juifs entrent dans le prétoire pour ne pas se souiller avant de manger la Pâque.",
+      "reference": "Jean 18.28-31",
+      "verse_start": 28,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Ils n'entrent pas dans le prétoire, afin de ne pas se souiller et de pouvoir manger la Pâque (Jean 18.28).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Pâque",
+        "prétoire",
+        "pureté"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 37,
+      "answer": 1,
+      "id": "John-18-007",
+      "prompt": "Quelle affirmation Jésus fait-il au sujet de son royaume devant Pilate ?",
+      "reference": "Jean 18.33-37",
+      "verse_start": 33,
+      "choices": [
+        "Son royaume est de ce monde",
+        "Son royaume n'est pas de ce monde",
+        "Son royaume est situé à Jérusalem",
+        "Son royaume sera conquis par les armes"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jésus déclare : « Mon royaume n'est pas de ce monde » (Jean 18.36).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Pilate",
+        "royaume"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 40,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-18-008",
+      "pairs": [
+        {
+          "left": "Pilate",
+          "right": "Gouverneur qui interroge Jésus"
+        },
+        {
+          "left": "Barabbas",
+          "right": "Brigand relâché à la place de Jésus"
+        },
+        {
+          "left": "La fête de Pâque",
+          "right": "Occasion de la coutume de libération"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou élément à sa place dans le choix final de la foule.",
+      "reference": "Jean 18.38-40",
+      "verse_start": 38,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Pilate propose de relâcher Jésus pour la Pâque, mais la foule réclame Barabbas (Jean 18.38-40).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Pilate",
+        "Barabbas",
+        "Pâque"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-18-009",
+      "items": [
+        "Anne interroge Jésus sur ses disciples et sa doctrine",
+        "Jésus répond qu'il a parlé ouvertement au monde",
+        "Un huissier frappe Jésus d'un soufflet",
+        "Jésus demande pourquoi il est frappé"
+      ],
+      "prompt": "Remets ces événements de l'interrogatoire devant Anne dans leur ordre.",
+      "reference": "Jean 18.19-23",
+      "verse_start": 19,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "L'interrogatoire suit cet ordre : question, réponse, soufflet, puis protestation de Jésus (Jean 18.19-23).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Anne",
+        "interrogatoire"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "John-18-010",
+      "prompt": "Jésus dit qu'il n'a perdu aucun de ceux que le Père lui a ____.",
+      "reference": "Jean 18.9",
+      "verse_start": 9,
+      "choices": [
+        "donnés",
+        "envoyés",
+        "appelés",
+        "instruits"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Il rappelle : « Je n'ai perdu aucun de ceux que tu m'as donnés » (Jean 18.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "accomplissement",
+        "disciples"
+      ]
+    },
+    {
+      "chapter": 18,
+      "verse_end": 18,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-18-011",
+      "pairs": [
+        {
+          "left": "Simon Pierre",
+          "right": "reste dehors près de la porte puis entre grâce à un autre disciple"
+        },
+        {
+          "left": "L'autre disciple",
+          "right": "connu du souverain sacrificateur, il fait entrer Pierre"
+        },
+        {
+          "left": "La servante, la portière",
+          "right": "interroge Pierre sur son appartenance aux disciples"
+        }
+      ],
+      "prompt": "Associe chaque personne de la cour du souverain sacrificateur à ce qu'elle fait ou dit dans le récit du reniement de Pierre.",
+      "reference": "Jean 18.15-18",
+      "verse_start": 15,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Pierre est d'abord resté dehors ; l'autre disciple, connu du grand prêtre, l'a fait entrer, puis la portière l'a interpellé (Jean 18.15-17).",
+      "difficulty": 2,
+      "passage_hint": "Regarde qui fait entrer Pierre et qui le questionne à la porte.",
+      "tags": [
+        "Pierre",
+        "reniement",
+        "cour du souverain sacrificateur"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 18,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-19-001",
+      "items": [
+        "Pilate livre Jésus pour être crucifié",
+        "Jésus porte sa croix",
+        "Les soldats emmènent Jésus",
+        "Jésus arrive au lieu du crâne"
+      ],
+      "prompt": "Mettez dans l'ordre les étapes qui mènent Jésus au lieu de la crucifixion.",
+      "reference": "Jean 19.16-18",
+      "verse_start": 16,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jean 19.16-17 décrit la remise de Jésus, puis le portement de la croix jusqu'au lieu du crâne (Golgotha).",
+      "difficulty": 2,
+      "passage_hint": "Lis les versets 16 à 17.",
+      "tags": [
+        "passion",
+        "chemin de croix"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-19-002",
+      "items": [
+        "Les soldats tressent une couronne d'épines",
+        "Pilate fait battre Jésus de verges",
+        "Les soldats le revêtent d'un manteau de pourpre",
+        "Les soldats lui donnent des soufflets"
+      ],
+      "prompt": "Mettez dans l'ordre les sévices subis par Jésus avant sa condamnation finale.",
+      "reference": "Jean 19.1-3",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jean 19.1-3 présente d'abord la flagellation, puis la couronne d'épines, le manteau de pourpre et les soufflets.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "passion",
+        "flagellation"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 19,
+      "answer": 0,
+      "id": "John-19-003",
+      "prompt": "Quelle inscription Pilate fit-il placer sur la croix de Jésus ?",
+      "reference": "Jean 19.19",
+      "verse_start": 19,
+      "choices": [
+        "Jésus de Nazareth, roi des Juifs",
+        "Jésus, fils de David",
+        "Le Fils de Dieu",
+        "Le Maître de Galilée"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 19.19 rapporte l'inscription rédigée par Pilate : « Jésus de Nazareth, roi des Juifs ».",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "croix",
+        "inscription"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 25,
+      "answer": 3,
+      "id": "John-19-004",
+      "prompt": "Laquelle de ces femmes ne figure pas parmi celles qui se tenaient près de la croix ?",
+      "reference": "Jean 19.25",
+      "verse_start": 25,
+      "choices": [
+        "Marie, mère de Jésus",
+        "Marie, femme de Clopas",
+        "Marie de Magdala",
+        "Marthe de Béthanie"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 19.25 nomme la mère de Jésus, sa tante Marie femme de Clopas et Marie de Magdala ; Marthe n'est pas citée.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "croix",
+        "femmes"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 38,
+      "answer": 1,
+      "id": "John-19-005",
+      "prompt": "Qui demanda à Pilate la permission de prendre le corps de Jésus ?",
+      "reference": "Jean 19.38",
+      "verse_start": 38,
+      "choices": [
+        "Nicodème",
+        "Joseph d'Arimathée",
+        "Pierre",
+        "Jean l'évangéliste"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 19.38 indique que Joseph d'Arimathée, disciple secret de Jésus, obtint de Pilate le corps.",
+      "difficulty": 2,
+      "passage_hint": "Lis le verset 38.",
+      "tags": [
+        "ensevelissement"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 39,
+      "answer": 0,
+      "id": "John-19-006",
+      "prompt": "Quel disciple, venu de nuit auprès de Jésus, apporta environ cent livres de myrrhe et d'aloès ?",
+      "reference": "Jean 19.39",
+      "verse_start": 39,
+      "choices": [
+        "Nicodème",
+        "Joseph d'Arimathée",
+        "Lazare",
+        "Jacques"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 19.39 désigne Nicodème, qui avait déjà rencontré Jésus de nuit (Jean 3).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "ensevelissement",
+        "Nicodème"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 34,
+      "answer": 0,
+      "id": "John-19-007",
+      "prompt": "Qu'est-il sorti du côté de Jésus après qu'un soldat l'eut percé ?",
+      "reference": "Jean 19.34",
+      "verse_start": 34,
+      "choices": [
+        "Du sang et de l'eau",
+        "Du vinaigre et du sang",
+        "De l'eau pure",
+        "Du vin et de la myrrhe"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 19.34 dit qu'aussitôt il sortit du sang et de l'eau.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "crucifixion"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 24,
+      "answer": 0,
+      "id": "John-19-008",
+      "prompt": "Les soldats tirèrent au sort la tunique de Jésus, qui était sans ____.",
+      "reference": "Jean 19.23-24",
+      "verse_start": 23,
+      "choices": [
+        "couture",
+        "tache",
+        "ornement",
+        "déchirure"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jean 19.23 précise que la tunique était sans couture, d'un seul tissu.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "crucifixion",
+        "tunique"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 41,
+      "answer": 0,
+      "id": "John-19-009",
+      "prompt": "Le corps de Jésus fut déposé dans un ____ neuf situé dans un jardin.",
+      "reference": "Jean 19.41",
+      "verse_start": 41,
+      "choices": [
+        "sépulcre",
+        "temple",
+        "palais",
+        "grenier"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jean 19.41 mentionne un sépulcre neuf, où personne n'avait encore été mis.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ensevelissement",
+        "sépulcre"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 30,
+      "answer": true,
+      "id": "John-19-010",
+      "prompt": "Vrai ou faux : après avoir bu le vinaigre, Jésus dit « Tout est accompli » avant de rendre l'esprit.",
+      "reference": "Jean 19.30",
+      "verse_start": 30,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jean 19.30 rapporte exactement cette succession : « Tout est accompli », puis il rendit l'esprit.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "croix",
+        "dernières paroles"
+      ]
+    },
+    {
+      "chapter": 19,
+      "verse_end": 15,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-19-011",
+      "pairs": [
+        {
+          "left": "Pilate",
+          "right": "Voici votre roi"
+        },
+        {
+          "left": "Les principaux sacrificateurs",
+          "right": "Nous n'avons de roi que César"
+        },
+        {
+          "left": "Les Juifs",
+          "right": "Si tu le relâches, tu n'es pas ami de César"
+        }
+      ],
+      "prompt": "Associez chaque personne à la déclaration qu'elle prononce.",
+      "reference": "Jean 19.15",
+      "verse_start": 15,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jean 19.14-15 et 19.12 donnent ces déclarations ; Pilate présente le roi, les sacrificateurs reconnaissent César.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "procès",
+        "paroles"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 2,
+      "answer": true,
+      "id": "John-20-001",
+      "prompt": "Vrai ou faux : Marie de Magdala découvre le sépulcre ouvert alors qu'il fait encore sombre le premier jour de la semaine.",
+      "reference": "Jean 20.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jean 20.1 précise qu'elle se rend au sépulcre dès le matin, alors qu'il fait encore obscur, et voit la pierre ôtée.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "Marie de Magdala"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 6,
+      "answer": false,
+      "id": "John-20-002",
+      "prompt": "Vrai ou faux : c'est Pierre qui arrive le premier au sépulcre, et l'autre disciple y entre aussitôt après lui.",
+      "reference": "Jean 20.4-6",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Jean 20.4 indique que l'autre disciple court plus vite que Pierre et arrive le premier ; Pierre entre ensuite (20.6).",
+      "difficulty": 2,
+      "passage_hint": "Regarde qui court le plus vite.",
+      "tags": [
+        "résurrection",
+        "disciples"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-20-003",
+      "pairs": [
+        {
+          "left": "Les bandes",
+          "right": "posées à terre"
+        },
+        {
+          "left": "Le linge de la tête",
+          "right": "plié à part"
+        },
+        {
+          "left": "Le sépulcre vide",
+          "right": "preuve de la résurrection"
+        }
+      ],
+      "prompt": "Associe chaque élément du tombeau à ce que Pierre et l'autre disciple y voient.",
+      "reference": "Jean 20.3-8",
+      "verse_start": 3,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jean 20.5-7 décrit les bandes à terre et le linge plié à part ; 20.8 dit que l'autre disciple vit et crut.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "tombeau"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 16,
+      "answer": 2,
+      "id": "John-20-004",
+      "prompt": "Quelle parole de Jésus fait reconnaître Marie au sépulcre ?",
+      "reference": "Jean 20.11-16",
+      "verse_start": 11,
+      "choices": [
+        "Femme, pourquoi pleures-tu ?",
+        "Ne crains pas, je suis là.",
+        "Marie !",
+        "La paix soit avec vous."
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 20.16 : Jésus l'appelle « Marie ! », et elle le reconnaît aussitôt en disant « Rabbouni ».",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "Marie de Magdala"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 18,
+      "answer": 0,
+      "id": "John-20-005",
+      "prompt": "Que demande Jésus à Marie après sa résurrection ?",
+      "reference": "Jean 20.17-18",
+      "verse_start": 17,
+      "choices": [
+        "De ne pas le toucher, car il n'est pas encore monté vers le Père",
+        "De prévenir Pierre seul",
+        "De rester auprès du tombeau",
+        "De ramener les anges à Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 20.17 : « Ne me touche pas ; car je ne suis pas encore monté vers mon Père » ; elle doit ensuite annoncer aux disciples.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "Marie de Magdala"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "id": "John-20-006",
+      "items": [
+        "Jésus se présente au milieu des disciples aux portes closes",
+        "Jésus montre ses mains et son côté, et les disciples se réjouissent",
+        "Jésus souffle sur eux et dit : Recevez le Saint-Esprit",
+        "Jésus dit : Comme le Père m'a envoyé, moi aussi je vous envoie"
+      ],
+      "prompt": "Remets dans l'ordre les événements du soir du premier jour de la semaine.",
+      "reference": "Jean 20.19-23",
+      "verse_start": 19,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jean 20.19-22 : apparition et salut de paix, puis signes des mains et du côté, envoi, puis souffle et don du Saint-Esprit.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "apparition",
+        "disciples"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 29,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-20-007",
+      "items": [
+        "Thomas n'était pas présent lors de la première apparition",
+        "Thomas déclare qu'il ne croira pas sans voir les marques des clous",
+        "Huit jours plus tard, Jésus se présente à nouveau aux disciples",
+        "Thomas s'écrie : Mon Seigneur et mon Dieu !"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de l'incrédulité de Thomas et de sa profession de foi.",
+      "reference": "Jean 20.24-29",
+      "verse_start": 24,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Jean 20.24-28 décrit cette progression, Jésus apparaissant de nouveau huit jours après la première apparition.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Thomas",
+        "apparition"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 25,
+      "answer": 0,
+      "id": "John-20-008",
+      "prompt": "Quel surnom est donné à Thomas dans ce passage ?",
+      "reference": "Jean 20.25",
+      "verse_start": 25,
+      "choices": [
+        "Didyme",
+        "Barnabé",
+        "Nathanaël",
+        "Matthias"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 20.24 précise : Thomas, appelé Didyme, l'un des douze.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Thomas",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 31,
+      "answer": 0,
+      "id": "John-20-009",
+      "prompt": "Jean indique que ces choses sont écrites afin que vous croyiez que Jésus est le Christ, le Fils de ____.",
+      "reference": "Jean 20.30-31",
+      "verse_start": 30,
+      "choices": [
+        "Dieu",
+        "l'homme",
+        "David",
+        "Abraham"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jean 20.31 : « le Christ, le Fils de Dieu », but affirmé de l'Évangile.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "but de l'évangile",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 20,
+      "verse_end": 29,
+      "answer": 0,
+      "id": "John-20-010",
+      "prompt": "Qui Jésus proclame-t-il heureux à la fin du chapitre ?",
+      "reference": "Jean 20.29",
+      "verse_start": 29,
+      "choices": [
+        "Ceux qui n'ont pas vu et qui ont cru",
+        "Ceux qui ont vu les miracles et ont fui",
+        "Ceux qui ont touché ses plaies",
+        "Les anges assis au tombeau"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Jean 20.29 : « Heureux ceux qui n'ont pas vu, et qui ont cru ! »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "foi",
+        "Thomas"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 3,
+      "answer": false,
+      "id": "John-21-001",
+      "prompt": "Vrai ou faux : cette nuit-là, les disciples prirent beaucoup de poissons sur le lac.",
+      "reference": "Jean 21.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Ils ne prirent rien cette nuit-là (Jean 21.3).",
+      "difficulty": 1,
+      "passage_hint": "Pêche de nuit sans résultat.",
+      "tags": [
+        "pêche",
+        "disciples"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 11,
+      "answer": false,
+      "id": "John-21-002",
+      "prompt": "Vrai ou faux : le filet se rompit à cause du grand nombre de poissons qu'il contenait.",
+      "reference": "Jean 21.11",
+      "verse_start": 11,
+      "type": "true_false",
+      "book_id": "John",
+      "explanation": "Le filet ne se rompit point malgré les 153 grands poissons (Jean 21.11).",
+      "difficulty": 2,
+      "passage_hint": "Attention au détail de la fin du verset.",
+      "tags": [
+        "miracle",
+        "filet"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 17,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-21-003",
+      "pairs": [
+        {
+          "left": "Première question : « M'aimes-tu plus que ceux-ci ? »",
+          "right": "Pais mes agneaux"
+        },
+        {
+          "left": "Deuxième question : « M'aimes-tu ? »",
+          "right": "Pais mes brebis"
+        },
+        {
+          "left": "Troisième question : « M'aimes-tu ? »",
+          "right": "Pais mes brebis (répétée)"
+        }
+      ],
+      "prompt": "Associe chaque question de Jésus à Pierre à la charge qu'il lui confie ensuite.",
+      "reference": "Jean 21.15-17",
+      "verse_start": 15,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Jésus répète l'appel à paître ses agneaux et ses brebis (Jean 21.15-17).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Pierre",
+        "dialogue"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "John-21-004",
+      "pairs": [
+        {
+          "left": "Simon Pierre",
+          "right": "Tire le filet à terre"
+        },
+        {
+          "left": "Le disciple que Jésus aimait",
+          "right": "Reconnaît le Seigneur"
+        },
+        {
+          "left": "Jésus",
+          "right": "Prépare le repas sur le rivage"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou groupe à l'action qu'il accomplit dans le récit de la pêche miraculeuse.",
+      "reference": "Jean 21.1-14",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "John",
+      "explanation": "Pierre tire le filet, le disciple bien-aimé identifie Jésus, et Jésus donne du pain et du poisson (Jean 21.7, 11-13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "disciples",
+        "repas"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "John-21-005",
+      "prompt": "Lequel de ces disciples est nommé Didyme dans le récit de la pêche ?",
+      "reference": "Jean 21.2",
+      "verse_start": 2,
+      "choices": [
+        "Thomas",
+        "Nathanaël",
+        "Jacques",
+        "André"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Thomas est appelé Didyme (Jean 21.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "disciples",
+        "noms"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 8,
+      "answer": 1,
+      "id": "John-21-006",
+      "prompt": "À quelle distance environ de la terre se trouvaient les autres disciples dans la barque ?",
+      "reference": "Jean 21.8",
+      "verse_start": 8,
+      "choices": [
+        "Environ cent coudées",
+        "Environ deux cents coudées",
+        "Environ cinq cents coudées",
+        "Environ dix stades"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "Ils n'étaient éloignés de terre que d'environ deux cents coudées (Jean 21.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "détail",
+        "barque"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 14,
+      "answer": 1,
+      "id": "John-21-007",
+      "prompt": "Combien de fois Jésus s'est-il montré à ses disciples après sa résurrection, selon ce passage ?",
+      "reference": "Jean 21.14",
+      "verse_start": 14,
+      "choices": [
+        "Deux fois",
+        "Trois fois",
+        "Quatre fois",
+        "Cinq fois"
+      ],
+      "type": "mcq",
+      "book_id": "John",
+      "explanation": "C'était la troisième fois que Jésus se montrait à ses disciples après sa résurrection (Jean 21.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "résurrection",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 19,
+      "answer": 0,
+      "id": "John-21-008",
+      "prompt": "Jésus dit à Pierre : « Suis-____ ». Quel mot complète cet appel ?",
+      "reference": "Jean 21.19",
+      "verse_start": 19,
+      "choices": [
+        "moi",
+        "lui",
+        "nous",
+        "eux"
+      ],
+      "type": "fill_fact",
+      "book_id": "John",
+      "explanation": "Jésus conclut par « Suis-moi » (Jean 21.19).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "appel",
+        "Pierre"
+      ]
+    },
+    {
+      "chapter": 21,
+      "verse_end": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "John-21-009",
+      "items": [
+        "Les disciples descendent à terre et voient des charbons allumés avec du poisson et du pain",
+        "Jésus demande d'apporter quelques-uns des poissons que les disciples viennent de prendre",
+        "Simon Pierre monte dans la barque et tire à terre le filet plein de cent cinquante-trois grands poissons",
+        "Jésus s'approche, prend le pain et le donne aux disciples, puis fait de même avec le poisson"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes du repas préparé par Jésus sur le rivage après la pêche.",
+      "reference": "Jean 21.9-13",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "John",
+      "explanation": "Le repas est préparé à terre, puis Jésus demande des poissons, Pierre tire le filet, et enfin Jésus distribue le pain et le poisson (Jean 21.9-13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "pêche miraculeuse",
+        "repas",
+        "résurrection"
+      ]
+    },
+    {
+      "explanation": "Nicodème déclare que les miracles de Jésus attestent la présence de Dieu avec lui (Jean 3.2).",
+      "chapter": 3,
+      "reference": "Jean 3.2",
+      "prompt": "Vrai ou faux : Nicodème reconnaît en Jésus un docteur venu de Dieu, parce que personne ne peut faire les miracles qu'il fait si Dieu n'est pas avec lui.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 2,
+      "id": "John-03-009",
+      "tags": [
+        "nicodème",
+        "miracles",
+        "dialogue"
+      ],
+      "book_id": "John",
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Les Juifs n'avaient pas de relations avec les Samaritains, ce qui rendait la demande surprenante (Jean 4.9).",
+      "chapter": 4,
+      "reference": "Jean 4.9",
+      "prompt": "Pourquoi la femme samaritaine s'étonne-t-elle que Jésus lui demande à boire ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "John-04-009",
+      "tags": [
+        "samarie",
+        "puits",
+        "relations"
+      ],
+      "book_id": "John",
+      "choices": [
+        "Parce qu'il n'avait pas de récipient pour puiser",
+        "Parce qu'un Juif ne fréquentait pas les Samaritains",
+        "Parce qu'il était trop fatigué pour marcher jusqu'au puits",
+        "Parce que le puits appartenait à un autre peuple"
+      ],
+      "verse_end": 9,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jésus oppose l'eau du puits, qui laisse encore soif, à l'eau vive qu'il donne (Jean 4.13-14).",
+      "chapter": 4,
+      "reference": "Jean 4.13-14",
+      "prompt": "Que promet Jésus à celui qui boira l'eau qu'il donne ?",
+      "type": "mcq",
+      "answer": 2,
+      "passage_hint": null,
+      "verse_start": 13,
+      "id": "John-04-010",
+      "tags": [
+        "eau vive",
+        "vie éternelle",
+        "dialogue"
+      ],
+      "book_id": "John",
+      "choices": [
+        "Qu'il ne retournera plus jamais au puits de Jacob",
+        "Qu'il ne sera plus jamais malade",
+        "Qu'il n'aura jamais soif et que l'eau deviendra en lui une source jaillissant jusqu'à la vie éternelle",
+        "Qu'il recevra la royauté sur Israël"
+      ],
+      "verse_end": 14,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jésus compare la mission à une moisson où les uns sèment et les autres récoltent (Jean 4.35-38).",
+      "chapter": 4,
+      "reference": "Jean 4.35-38",
+      "prompt": "Associe chaque élément de l'image de la moisson à son sens dans l'enseignement de Jésus.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Les champs qui blanchissent",
+          "right": "Les personnes prêtes à recevoir l'Évangile"
+        },
+        {
+          "left": "Celui qui sème",
+          "right": "Ceux qui ont préparé le terrain par leur travail"
+        },
+        {
+          "left": "Celui qui moissonne",
+          "right": "Les envoyés qui recueillent les fruits"
+        }
+      ],
+      "verse_start": 35,
+      "id": "John-04-011",
+      "tags": [
+        "moisson",
+        "mission",
+        "image"
+      ],
+      "book_id": "John",
+      "verse_end": 38,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Après la guérison, les Juifs réprimandent d'abord l'homme (5.10), qui se justifie (5.11), puis ils l'interrogent (5.12) ; il ignore alors l'identité de son guérisseur (5.13).",
+      "chapter": 5,
+      "reference": "Jean 5.10-13",
+      "items": [
+        "Les Juifs reprochent à l'homme guéri de porter son lit un jour de sabbat",
+        "L'homme répond que celui qui l'a guéri lui a dit de prendre son lit",
+        "Les Juifs demandent qui est cet homme qui lui a ordonné de marcher",
+        "L'homme ignore qui l'a guéri, car Jésus avait disparu de la foule"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes qui suivent la guérison de l'homme au jour du sabbat.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": "Lisez les versets 10 à 13 : c'est la suite immédiate de la guérison.",
+      "verse_start": 10,
+      "id": "John-05-010",
+      "tags": [
+        "sabbat",
+        "guérison",
+        "Béthesda"
+      ],
+      "book_id": "John",
+      "verse_end": 13,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jésus reproche à ses interlocuteurs de sonder les Écritures, qui rendent témoignage de lui (Jean 5.39).",
+      "chapter": 5,
+      "reference": "Jean 5.39",
+      "prompt": "Jésus dit à ses auditeurs qu'ils sondent les ____ parce qu'ils pensent y trouver la vie éternelle.",
+      "type": "fill_fact",
+      "answer": 2,
+      "passage_hint": "Cherchez la parole de Jésus sur ceux qui sondent ce qui témoigne de lui.",
+      "verse_start": 39,
+      "id": "John-05-011",
+      "tags": [
+        "Écritures",
+        "témoignage",
+        "vie éternelle"
+      ],
+      "book_id": "John",
+      "choices": [
+        "prophètes",
+        "lois",
+        "Écritures",
+        "psaumes"
+      ],
+      "verse_end": 39,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean précise que Lazare était de Béthanie, village de Marie et de Marthe (Jean 11.1).",
+      "chapter": 11,
+      "reference": "Jean 11.1-2",
+      "prompt": "Dans quel village habitent Lazare, Marie et Marthe selon Jean ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Regarde le premier verset du chapitre.",
+      "verse_start": 1,
+      "id": "John-11-011",
+      "tags": [
+        "lieux",
+        "Lazare"
+      ],
+      "book_id": "John",
+      "choices": [
+        "Béthanie",
+        "Capharnaüm",
+        "Nazareth",
+        "Béthesda"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Marthe objecte que le corps sent déjà, puisqu'il y a quatre jours qu'il est dans le sépulcre (Jean 11.39).",
+      "chapter": 11,
+      "reference": "Jean 11.39",
+      "prompt": "Vrai ou faux : lorsque Jésus ordonne d'ôter la pierre du tombeau, Marthe fait remarquer que Lazare sent déjà, car il est là depuis quatre jours.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 39,
+      "id": "John-11-012",
+      "tags": [
+        "miracle",
+        "Marthe"
+      ],
+      "book_id": "John",
+      "verse_end": 39,
+      "difficulty": 2
+    }
+  ]
+}

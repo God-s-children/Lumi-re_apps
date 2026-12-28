@@ -4,6 +4,7 @@ import '../encouragements/bank.dart';
 import '../model/corpus.dart';
 import '../model/tier_b.dart';
 import '../ports/corpus_repository.dart';
+import '../question_bank/prepared_question.dart';
 import 'sql_reader.dart';
 
 /// [CorpusRepository] sur une base au schéma de la section 3.4 d :
@@ -285,6 +286,45 @@ class SqlCorpusRepository implements CorpusRepository {
         'active': true,
       }),
   ];
+
+  /// `null` = pas encore testé ; évite un SELECT en échec à chaque série
+  /// quand le corpus embarqué n'a pas encore `prepared_questions`.
+  bool? _hasPreparedQuestionsTable;
+
+  Future<bool> _preparedQuestionsTableExists() async {
+    final cached = _hasPreparedQuestionsTable;
+    if (cached != null) return cached;
+    try {
+      final rows = await _db.select(
+        "SELECT 1 AS ok FROM sqlite_master "
+        "WHERE type = 'table' AND name = 'prepared_questions' LIMIT 1",
+      );
+      final ok = rows.isNotEmpty;
+      _hasPreparedQuestionsTable = ok;
+      return ok;
+    } on Object {
+      _hasPreparedQuestionsTable = false;
+      return false;
+    }
+  }
+
+  @override
+  Future<List<PreparedQuestion>> preparedQuestions(String bookId) async {
+    if (!await _preparedQuestionsTableExists()) return const [];
+    try {
+      final rows = await _db.select(
+        'SELECT id, book_id, chapter, verse_start, verse_end, reference, '
+        'difficulty, type, prompt, passage_hint, payload_json, explanation, '
+        'tags_json FROM prepared_questions WHERE book_id = ? ORDER BY id',
+        [bookId],
+      );
+      return [for (final r in rows) PreparedQuestion.fromSqlRow(r)];
+    } on Object {
+      // Schéma partiel / lecture impossible : fallback générateur.
+      _hasPreparedQuestionsTable = false;
+      return const [];
+    }
+  }
 
   static Testament _testament(Object? id) => switch (id) {
     'AT' => Testament.oldTestament,

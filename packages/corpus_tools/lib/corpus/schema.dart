@@ -82,6 +82,24 @@ CREATE TABLE pericopes (id TEXT PRIMARY KEY, book_id TEXT NOT NULL REFERENCES bo
 CREATE TABLE encouragements (id TEXT PRIMARY KEY, evenement TEXT NOT NULL,
                              conditions_json TEXT NOT NULL, texte TEXT NOT NULL);
 
+-- Banque de questions préparées (formats Biblolingo / 66 livres)
+CREATE TABLE prepared_questions (
+  id TEXT PRIMARY KEY,
+  book_id TEXT NOT NULL REFERENCES books(id),
+  chapter INTEGER NOT NULL,
+  verse_start INTEGER NOT NULL,
+  verse_end INTEGER NOT NULL,
+  reference TEXT NOT NULL,
+  difficulty INTEGER NOT NULL,
+  type TEXT NOT NULL,
+  prompt TEXT NOT NULL,
+  passage_hint TEXT,
+  payload_json TEXT NOT NULL,
+  explanation TEXT NOT NULL,
+  tags_json TEXT NOT NULL
+);
+CREATE INDEX idx_prepared_book_diff ON prepared_questions(book_id, difficulty);
+
 -- Métadonnées
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
   -- corpus_version, allocation_version, source_sha256, generated_from, attribution_openbible

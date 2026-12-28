@@ -1,0 +1,2224 @@
+{
+  "book_id": "Eccl",
+  "version": 1,
+  "questions": [
+    {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 2,
+      "id": "Eccl-01-001",
+      "prompt": "Qui se présente comme l'auteur des paroles de ce livre ?",
+      "reference": "Ecclésiaste 1.1",
+      "verse_start": 1,
+      "choices": [
+        "Salomon, fils de David",
+        "Ésaïe, prophète de Juda",
+        "L'Ecclésiaste, fils de David, roi de Jérusalem",
+        "Jérémie, prêtre d'Anathoth"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le livre s'ouvre sur les paroles de l'Ecclésiaste, fils de David, roi de Jérusalem (Ecclésiaste 1.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "auteur",
+        "introduction"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Eccl-01-002",
+      "prompt": "Quel mot revient comme refrain dans la formule d'ouverture du livre ?",
+      "reference": "Ecclésiaste 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Sagesse",
+        "Vanité",
+        "Crainte",
+        "Sagesse de Dieu"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "La formule « Vanité des vanités, tout est vanité » ouvre la réflexion de l'Ecclésiaste (Ecclésiaste 1.2).",
+      "difficulty": 1,
+      "passage_hint": "Regarde la formule répétée au début du verset 2.",
+      "tags": [
+        "thème",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Eccl-01-003",
+      "prompt": "Quel contraste le verset 4 oppose-t-il entre l'homme et la terre ?",
+      "reference": "Ecclésiaste 1.4",
+      "verse_start": 4,
+      "choices": [
+        "L'homme demeure, la terre passe",
+        "Les générations passent, la terre subsiste toujours",
+        "La terre change, l'homme reste identique",
+        "Le soleil passe, la mer demeure"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Une génération s'en va, une autre vient, mais la terre subsiste toujours (Ecclésiaste 1.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "création",
+        "génération"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 6,
+      "answer": false,
+      "id": "Eccl-01-004",
+      "prompt": "Vrai ou faux : selon le verset 6, le vent suit une trajectoire droite et ne revient jamais sur ses pas.",
+      "reference": "Ecclésiaste 1.6",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Le vent tourne, revient et reprend les mêmes circuits (Ecclésiaste 1.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "nature",
+        "observation"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-01-005",
+      "pairs": [
+        {
+          "left": "Ce qui se fait sous le soleil",
+          "right": "Vanité et poursuite du vent"
+        },
+        {
+          "left": "Ce que l'Ecclésiaste a vu",
+          "right": "Tout est vanité"
+        },
+        {
+          "left": "Ce qu'il a observé",
+          "right": "Des œuvres sans lendemain"
+        }
+      ],
+      "prompt": "Associe chaque élément de la phrase à sa vision selon l'Ecclésiaste.",
+      "reference": "Ecclésiaste 1.14",
+      "verse_start": 14,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "L'Ecclésiaste déclare avoir vu tout ce qui se fait sous le soleil et conclut que tout est vanité et poursuite du vent (Ecclésiaste 1.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "observation",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-01-006",
+      "items": [
+        "Le soleil se lève",
+        "Le soleil se couche",
+        "Le vent tourne vers le midi",
+        "Les fleuves vont à la mer"
+      ],
+      "prompt": "Remets dans l'ordre les mouvements de la nature décrits dans ce passage.",
+      "reference": "Ecclésiaste 1.5-7",
+      "verse_start": 5,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Le passage décrit successivement le lever puis le coucher du soleil, le mouvement du vent, puis le cours des fleuves (Ecclésiaste 1.5-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "nature",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 9,
+      "answer": 1,
+      "id": "Eccl-01-007",
+      "prompt": "Selon le verset 9, il n'y a rien de nouveau sous le ____.",
+      "reference": "Ecclésiaste 1.9",
+      "verse_start": 9,
+      "choices": [
+        "ciel",
+        "soleil",
+        "vent",
+        "jour"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Le verset 9 affirme qu'il n'y a rien de nouveau sous le soleil (Ecclésiaste 1.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "nouveauté",
+        "soleil"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Eccl-02-001",
+      "prompt": "Vrai ou faux : le narrateur se dit décidé à éprouver la joie pour trouver le bonheur, et il conclut aussitôt que cela reste une vanité.",
+      "reference": "Ecclésiaste 2.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Le narrateur essaie la joie, mais il qualifie aussitôt cette tentative de vanité (Ecclésiaste 2.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "joie",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Eccl-02-002",
+      "prompt": "Comment le narrateur qualifie-t-il le rire ?",
+      "reference": "Ecclésiaste 2.2",
+      "verse_start": 2,
+      "choices": [
+        "Une sagesse certaine",
+        "Un signe de folie",
+        "Un commandement divin",
+        "Une coutume royale"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Il dit du rire : « Insensé ! » (Ecclésiaste 2.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "rire",
+        "folie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 6,
+      "answer": 2,
+      "id": "Eccl-02-003",
+      "prompt": "Parmi ces réalisations, laquelle le narrateur ne mentionne-t-il pas dans ses grands ouvrages ?",
+      "reference": "Ecclésiaste 2.4-6",
+      "verse_start": 4,
+      "choices": [
+        "Des maisons",
+        "Des vignes",
+        "Un temple pour l'Éternel",
+        "Des étangs pour arroser la forêt"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Il cite maisons, vignes, jardins, vergers et étangs, mais aucun temple (Ecclésiaste 2.4-6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ouvrages",
+        "inventaire"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": 1,
+      "id": "Eccl-02-004",
+      "prompt": "Quel type de richesse humaine le narrateur accumule-t-il en plus de l'or et de l'argent ?",
+      "reference": "Ecclésiaste 2.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Des navires marchands",
+        "Des chanteurs et des chanteuses",
+        "Des chevaux de guerre",
+        "Des livres anciens"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Il se procure des chanteurs et des chanteuses et les délices des fils de l'homme (Ecclésiaste 2.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "richesses",
+        "plaisirs"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 9,
+      "answer": false,
+      "id": "Eccl-02-005",
+      "prompt": "Vrai ou faux : le narrateur affirme que sa sagesse l'a quitté à mesure qu'il devenait grand.",
+      "reference": "Ecclésiaste 2.9",
+      "verse_start": 9,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Au contraire, il dit que sa sagesse demeura avec lui (Ecclésiaste 2.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "grandeur"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-02-006",
+      "pairs": [
+        {
+          "left": "Les ouvrages des mains",
+          "right": "vanité et poursuite du vent"
+        },
+        {
+          "left": "La peine prise",
+          "right": "sans avantage sous le soleil"
+        },
+        {
+          "left": "Le plaisir du cœur",
+          "right": "part revenue à l'homme"
+        }
+      ],
+      "prompt": "Associe chaque élément à sa qualification dans le texte.",
+      "reference": "Ecclésiaste 2.11",
+      "verse_start": 11,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 2.11 déclare tout vanité et sans avantage ; le plaisir est dit « part » en 2.10.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vanité",
+        "travail"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 24,
+      "answer": 0,
+      "id": "Eccl-02-007",
+      "prompt": "Il n'y a de bonheur pour l'homme qu'à manger et à boire, et à faire jouir son âme du bien-être : cela aussi vient de la main de ____.",
+      "reference": "Ecclésiaste 2.24",
+      "verse_start": 24,
+      "choices": [
+        "Dieu",
+        "l'homme",
+        "la sagesse",
+        "le roi"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Le narrateur affirme que cela vient de la main de Dieu (Ecclésiaste 2.24).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "bonheur",
+        "Dieu"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": 3,
+      "id": "Eccl-02-008",
+      "prompt": "Parmi ces possessions, laquelle le narrateur ne mentionne-t-il pas parmi ses acquisitions ?",
+      "reference": "Ecclésiaste 2.4-8",
+      "verse_start": 4,
+      "choices": [
+        "Des vignes et des jardins",
+        "Des serviteurs et des servantes",
+        "Des troupeaux de bœufs et de brebis",
+        "Une couronne et un trône royal"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Il cite vignes, jardins, serviteurs et troupeaux, mais jamais de couronne ni de trône. Voir Ecclésiaste 2.4-8.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "richesses",
+        "possessions",
+        "narrateur"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-03-001",
+      "pairs": [
+        {
+          "left": "Un temps pour naître",
+          "right": "un temps pour mourir"
+        },
+        {
+          "left": "Un temps pour pleurer",
+          "right": "un temps pour rire"
+        },
+        {
+          "left": "Un temps pour aimer",
+          "right": "un temps pour haïr"
+        },
+        {
+          "left": "Un temps pour la guerre",
+          "right": "un temps pour la paix"
+        }
+      ],
+      "prompt": "Associe chaque action à l'alternative qui lui est opposée dans le passage des temps :",
+      "reference": "Ecclésiaste 3.1-8",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ces couples d'opposés sont présentés en parallèle dans les versets 2, 4, 8. Référence : Ecclésiaste 3.2,4,8.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "opposés",
+        "structure"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 11,
+      "answer": 1,
+      "id": "Eccl-03-002",
+      "prompt": "Selon le verset 11, qu'a Dieu mis dans le cœur de l'homme, en plus du sens du temps présent ?",
+      "reference": "Ecclésiaste 3.11",
+      "verse_start": 11,
+      "choices": [
+        "La crainte du jugement",
+        "La pensée de l'éternité",
+        "Le désir de richesse",
+        "La mémoire des fautes"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le verset 11 dit qu'il a mis dans leur cœur la pensée de l'éternité. Référence : Ecclésiaste 3.11.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "doctrine",
+        "éternité"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 20,
+      "answer": 1,
+      "id": "Eccl-03-003",
+      "prompt": "Au verset 20, à quoi tout retourne-t-il, selon l'auteur ?",
+      "reference": "Ecclésiaste 3.20",
+      "verse_start": 20,
+      "choices": [
+        "Au ciel",
+        "À la poussière",
+        "Aux eaux",
+        "Au silence"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le verset 20 affirme que tout a été fait de la poussière et y retourne. Référence : Ecclésiaste 3.20.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "mortalité",
+        "création"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 19,
+      "answer": false,
+      "id": "Eccl-03-004",
+      "prompt": "Vrai ou faux : au verset 19, l'auteur affirme que l'homme a une supériorité réelle sur la bête.",
+      "reference": "Ecclésiaste 3.19",
+      "verse_start": 19,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Le verset 19 déclare que la supériorité de l'homme sur la bête est nulle, car tout est vanité. Référence : Ecclésiaste 3.19.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "vanité",
+        "homme et bête"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 22,
+      "answer": 0,
+      "id": "Eccl-03-005",
+      "prompt": "Au verset 22, l'auteur conseille à l'homme de se réjouir de ses ____ : c'est là sa part.",
+      "reference": "Ecclésiaste 3.22",
+      "verse_start": 22,
+      "choices": [
+        "œuvres",
+        "richesses",
+        "années",
+        "paroles"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Le verset 22 parle de se réjouir de ses œuvres, qui constituent sa part. Référence : Ecclésiaste 3.22.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "joie",
+        "travail"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-03-006",
+      "items": [
+        "un temps pour naître",
+        "un temps pour planter",
+        "un temps pour arracher ce qui a été planté",
+        "un temps pour mourir"
+      ],
+      "prompt": "Remets dans l'ordre les quatre étapes de la vie et de l'activité humaine évoquées dans le passage des temps (verset 2), du premier au dernier.",
+      "reference": "Eccl. 3.2",
+      "verse_start": 2,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Le verset 2 énumère successivement la naissance, la plantation, l'arrachement de ce qui a été planté, puis la mort. Référence : Eccl. 3.2.",
+      "difficulty": 2,
+      "passage_hint": "Lis le verset 2 en suivant l'ordre des mots.",
+      "tags": [
+        "temps",
+        "vie",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-03-007",
+      "items": [
+        "un temps pour pleurer",
+        "un temps pour rire",
+        "un temps pour embrasser",
+        "un temps pour s'éloigner des embrassements"
+      ],
+      "prompt": "Remets dans l'ordre les quatre actions mentionnées aux versets 4 et 5 du passage des temps, selon l'ordre dans lequel le texte les présente.",
+      "reference": "Eccl. 3.4-5",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Le verset 4 cite pleurer puis rire, le verset 5 cite embrasser puis s'éloigner des embrassements. Référence : Eccl. 3.4-5.",
+      "difficulty": 2,
+      "passage_hint": "Repère l'ordre d'apparition des expressions « un temps pour » dans ces deux versets.",
+      "tags": [
+        "temps",
+        "émotions",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Eccl-04-001",
+      "prompt": "Quel sentiment l'auteur attribue-t-il aux opprimés qu'il observe sous le soleil ?",
+      "reference": "Ecclésiaste 4.1",
+      "verse_start": 1,
+      "choices": [
+        "La joie de la liberté retrouvée",
+        "Les larmes, sans personne pour les consoler",
+        "La colère contre Dieu seul",
+        "L'indifférence totale envers leur sort"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 4.1 : les opprimés sont dans les larmes, et personne ne les console.",
+      "difficulty": 1,
+      "passage_hint": "Regarde le constat sur les oppressions du premier verset.",
+      "tags": [
+        "oppression",
+        "consolation"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Eccl-04-002",
+      "prompt": "Selon l'auteur, qui est le plus heureux dans le constat qu'il fait sur la vie humaine ?",
+      "reference": "Ecclésiaste 4.2-3",
+      "verse_start": 2,
+      "choices": [
+        "Les vivants, car ils voient encore le soleil",
+        "Les morts, et surtout celui qui n'a jamais existé",
+        "Les riches, qui échappent aux oppressions",
+        "Les sages, qui savent se détacher du monde"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 4.2-3 : les morts sont plus heureux que les vivants, et celui qui n'a point existé plus heureux encore.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vie",
+        "mort",
+        "constat"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Eccl-04-003",
+      "prompt": "Quelle motivation profonde l'auteur identifie-t-il derrière tout travail et toute habileté ?",
+      "reference": "Ecclésiaste 4.4",
+      "verse_start": 4,
+      "choices": [
+        "Le désir de servir Dieu fidèlement",
+        "La jalousie de l'homme envers son prochain",
+        "La recherche de la sagesse pure",
+        "Le besoin de reconnaissance des enfants"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 4.4 : tout travail et toute habileté ne sont que jalousie de l'homme à l'égard de son prochain.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "travail",
+        "jalousie"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 8,
+      "answer": 1,
+      "id": "Eccl-04-004",
+      "prompt": "Quel portrait l'auteur dresse-t-il de l'homme qui travaille sans fin ?",
+      "reference": "Ecclésiaste 4.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Un homme entouré d'une famille nombreuse",
+        "Un homme seul, sans fils ni frère, dont les yeux ne sont jamais rassasiés",
+        "Un homme honoré par le roi de son royaume",
+        "Un homme qui partage son travail avec ses voisins"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 4.8 : cet homme est seul, sans fils ni frère, et ses yeux ne sont jamais rassasiés de richesses.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "solitude",
+        "richesse"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-04-005",
+      "pairs": [
+        {
+          "left": "Deux personnes qui travaillent ensemble",
+          "right": "Elles retirent un bon salaire de leur travail"
+        },
+        {
+          "left": "L'un qui tombe et l'autre qui le relève",
+          "right": "Le compagnon aide à se relever"
+        },
+        {
+          "left": "Deux personnes couchées ensemble",
+          "right": "Elles ont chaud ensemble"
+        },
+        {
+          "left": "Un cordon à trois fils",
+          "right": "Il ne se rompt pas facilement"
+        }
+      ],
+      "prompt": "Associe chaque situation à l'avantage que l'auteur y voit pour la vie à deux ou à plusieurs.",
+      "reference": "Ecclésiaste 4.9-12",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 4.9-12 : l'auteur énumère les bénéfices de la communauté face au travail, à la chute, au froid et à la force.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "communauté",
+        "entraide"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 16,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "id": "Eccl-04-006",
+      "items": [
+        "Il sort de prison pour régner",
+        "Il est né pauvre dans son royaume",
+        "La foule l'entoure sans fin",
+        "Les générations suivantes ne se réjouissent pas de lui"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de l'ascension et de la chute du jeune homme dont parle l'auteur.",
+      "reference": "Ecclésiaste 4.13-16",
+      "verse_start": 13,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 4.14-16 : né pauvre, il sort de prison pour régner ; la foule le suit, mais ceux qui viendront après ne s'en réjouissent pas.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "roi",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 17,
+      "answer": true,
+      "id": "Eccl-04-007",
+      "prompt": "Vrai ou faux : l'auteur conseille d'approcher la maison de Dieu pour écouter plutôt que d'offrir le sacrifice des insensés.",
+      "reference": "Ecclésiaste 4.17",
+      "verse_start": 17,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 4.17 : prends garde à ton pied, approche-toi pour écouter plutôt que pour offrir le sacrifice des insensés.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "culte",
+        "sagesse"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Eccl-05-001",
+      "prompt": "Ne te presse pas d’ouvrir la bouche devant Dieu, car Dieu est au ciel et toi sur la ____.",
+      "reference": "Ecclésiaste 5.1",
+      "verse_start": 1,
+      "choices": [
+        "terre",
+        "mer",
+        "montagne",
+        "nuée"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Le contraste entre le ciel de Dieu et la terre de l'homme invite à la retenue dans la parole. Référence : Ecclésiaste 5.1.",
+      "difficulty": 1,
+      "passage_hint": "Versets 1 : parole prononcée devant Dieu.",
+      "tags": [
+        "prudence",
+        "parole"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-05-002",
+      "pairs": [
+        {
+          "left": "les songes",
+          "right": "naissent de la multitude des occupations"
+        },
+        {
+          "left": "la voix de l'insensé",
+          "right": "se fait entendre dans la multitude des paroles"
+        },
+        {
+          "left": "la multitude des paroles",
+          "right": "révèle la folie de celui qui parle trop"
+        }
+      ],
+      "prompt": "Associe chaque élément à ce qu'il illustre dans le verset 2.",
+      "reference": "Ecclésiaste 5.2",
+      "verse_start": 2,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Le verset 2 met en parallèle les songes et le bavardage de l'insensé. Référence : Ecclésiaste 5.2.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "parole"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 4,
+      "answer": true,
+      "id": "Eccl-05-003",
+      "prompt": "Vrai ou faux : Selon l'Ecclésiaste, il vaut mieux ne pas faire de vœu que de faire un vœu et ne pas l'accomplir.",
+      "reference": "Ecclésiaste 5.3-4",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Le verset 4 affirme qu'il vaut mieux ne point faire de vœu que de ne pas l'accomplir. Référence : Ecclésiaste 5.4.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vœu",
+        "engagement"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Eccl-05-004",
+      "prompt": "Vrai ou faux : Le verset 5 conseille de se justifier devant l'envoyé en disant que la faute était une inadvertance.",
+      "reference": "Ecclésiaste 5.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Le texte interdit au contraire de dire devant l'envoyé que c'était une inadvertance. Référence : Ecclésiaste 5.5.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vœu",
+        "responsabilité"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-05-005",
+      "pairs": [
+        {
+          "left": "le pauvre opprimé dans une province",
+          "right": "ne doit pas surprendre celui qui le voit"
+        },
+        {
+          "left": "un homme élevé",
+          "right": "est placé sous la surveillance d'un plus élevé"
+        },
+        {
+          "left": "un roi honoré du pays",
+          "right": "est un avantage pour le pays à tous égards"
+        }
+      ],
+      "prompt": "Associe chaque image à son sens dans les versets 7 et 8.",
+      "reference": "Ecclésiaste 5.7-8",
+      "verse_start": 7,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Les versets 7 et 8 décrivent une hiérarchie de surveillance et l'intérêt d'un roi honoré. Référence : Ecclésiaste 5.7-8.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "société",
+        "pouvoir"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 9,
+      "answer": false,
+      "id": "Eccl-05-006",
+      "prompt": "Vrai ou faux : Selon le verset 9, celui qui aime l'argent est pleinement rassasié par l'argent.",
+      "reference": "Ecclésiaste 5.9",
+      "verse_start": 9,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Le verset 9 dit que celui qui aime l'argent n'est pas rassasié par l'argent. Référence : Ecclésiaste 5.9.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "richesse",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Eccl-05-007",
+      "prompt": "Selon le verset 11, qu'est-ce qui empêche le riche de dormir ?",
+      "reference": "Ecclésiaste 5.11",
+      "verse_start": 11,
+      "choices": [
+        "Le rassasiement de ses richesses",
+        "Le bruit des travailleurs",
+        "La crainte des voleurs au dehors",
+        "La faim de son corps"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le verset 11 oppose le sommeil doux du travailleur au rassasiement du riche qui le prive de sommeil. Référence : Ecclésiaste 5.11.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "richesse",
+        "sommeil"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "Eccl-05-008",
+      "prompt": "Selon les versets 14 et 15, que peut emporter l'homme de son travail en quittant la vie ?",
+      "reference": "Ecclésiaste 5.14-15",
+      "verse_start": 14,
+      "choices": [
+        "Rien qu'il puisse prendre dans sa main",
+        "Une part de ses richesses pour l'au-delà",
+        "Ses fils et ses serviteurs",
+        "Le souvenir de ses œuvres"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le verset 14 affirme qu'il s'en retourne nu et n'emporte rien qu'il puisse prendre dans sa main. Référence : Ecclésiaste 5.14.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "vanité",
+        "mort"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-06-001",
+      "items": [
+        "Il engendre cent fils et vit de nombreuses années",
+        "Son âme ne se rassasie pas de bonheur",
+        "Il n'obtient pas de sépulture",
+        "Il s'en va dans les ténèbres, son nom couvert d'obscurité"
+      ],
+      "prompt": "Mets dans l'ordre les étapes décrites dans la réflexion sur l'homme qui a cent fils et de longues années.",
+      "reference": "Ecclésiaste 6.3-5",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Le texte décrit d'abord la fécondité et la longévité, puis le manque de satisfaction, l'absence de sépulture et enfin la fin dans les ténèbres (Ecclésiaste 6.3-4).",
+      "difficulty": 2,
+      "passage_hint": "Regarde les versets 3 et 4.",
+      "tags": [
+        "chronologie",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-06-002",
+      "items": [
+        "Le travail de l'homme est destiné à sa bouche",
+        "Ses désirs ne sont jamais satisfaits",
+        "Le sage et l'insensé finissent au même lieu",
+        "Le malheureux qui sait se conduire n'a guère d'avantage"
+      ],
+      "prompt": "Mets dans l'ordre les constats faits sur le travail et les désirs humains.",
+      "reference": "Ecclésiaste 6.6-8",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Le passage part du travail pour la nourriture, constate l'insatisfaction du désir, puis conclut que tous vont au même lieu (Ecclésiaste 6.6-8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "travail"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Eccl-06-003",
+      "prompt": "Vrai ou faux : selon Ecclésiaste 6.2, Dieu accorde toujours à l'homme riche la capacité de jouir de ses biens.",
+      "reference": "Ecclésiaste 6.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Le verset dit que Dieu ne laisse pas cet homme jouir de ses biens, qui profiteront à un étranger (Ecclésiaste 6.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "richesse",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Eccl-06-004",
+      "prompt": "Ce que les yeux voient est préférable à l'agitation des ____ : c'est encore là une vanité et la poursuite du vent.",
+      "reference": "Ecclésiaste 6.9",
+      "verse_start": 9,
+      "choices": [
+        "désirs",
+        "montagnes",
+        "rivières",
+        "songes"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Le verset oppose la vue des choses réelles à l'agitation des désirs, qualifiée de poursuite du vent (Ecclésiaste 6.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "désir",
+        "vanité"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Eccl-06-005",
+      "prompt": "Dans la comparaison avec l'avorton, quel est l'argument principal donné pour dire qu'il est plus heureux que l'homme décrit ?",
+      "reference": "Ecclésiaste 6.4-5",
+      "verse_start": 4,
+      "choices": [
+        "Il n'a jamais vu ni connu le soleil, donc il a plus de repos",
+        "Il a reçu davantage de richesses que cet homme",
+        "Il a vécu deux fois mille ans",
+        "Il a eu cent fils"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "L'avorton n'a point vu le soleil et a plus de repos que cet homme (Ecclésiaste 6.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "comparaison",
+        "repos"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-06-006",
+      "pairs": [
+        {
+          "left": "Ce qui existe",
+          "right": "a déjà été appelé par son nom"
+        },
+        {
+          "left": "Beaucoup de choses",
+          "right": "beaucoup de vanités"
+        },
+        {
+          "left": "L'homme face à plus fort",
+          "right": "ne peut contester avec lui"
+        }
+      ],
+      "prompt": "Associe chaque notion à l'idée exprimée dans les versets 10 et 11.",
+      "reference": "Ecclésiaste 6.10-11",
+      "verse_start": 10,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Le verset 10 affirme que tout est déjà nommé et que l'homme ne peut contester avec plus fort que lui ; le verset 11 relie beaucoup de choses à beaucoup de vanités (Ecclésiaste 6.10-11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vanité",
+        "destinée"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Eccl-07-001",
+      "prompt": "Vrai ou faux : selon l'Ecclésiaste, le jour de la mort est meilleur que le jour de la naissance.",
+      "reference": "Ecclésiaste 7.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.1 : « le jour de la mort que le jour de la naissance ».",
+      "difficulty": 1,
+      "passage_hint": "Comparaison entre deux jours de la vie.",
+      "tags": [
+        "sagesse",
+        "vie",
+        "mort"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Eccl-07-002",
+      "prompt": "Qu'est-ce que l'Ecclésiaste déclare valoir mieux que le bon parfum ?",
+      "reference": "Ecclésiaste 7.1",
+      "verse_start": 1,
+      "choices": [
+        "Une bonne réputation",
+        "Une longue vie",
+        "Une grande richesse",
+        "Un nom de famille illustre"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.1 : « Une bonne réputation vaut mieux que le bon parfum ».",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "réputation",
+        "proverbe"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Eccl-07-003",
+      "prompt": "Selon l'Ecclésiaste, où mieux vaut-il aller ?",
+      "reference": "Ecclésiaste 7.2",
+      "verse_start": 2,
+      "choices": [
+        "Dans une maison de festin",
+        "Dans une maison de deuil",
+        "Au marché de la ville",
+        "Au temple pour les offrandes"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.2 : « Mieux vaut aller dans une maison de deuil que d'aller dans une maison de festin ».",
+      "difficulty": 2,
+      "passage_hint": "Deux types de maisons sont comparés.",
+      "tags": [
+        "deuil",
+        "sagesse"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Eccl-07-004",
+      "prompt": "Selon l'Ecclésiaste, qu'est-ce qui vaut mieux que le rire ?",
+      "reference": "Ecclésiaste 7.3",
+      "verse_start": 3,
+      "choices": [
+        "Le chagrin",
+        "La richesse",
+        "Le silence",
+        "La prière"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.3 : « Mieux vaut le chagrin que le rire ».",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "émotion",
+        "sagesse"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Eccl-07-005",
+      "prompt": "Dans quelle maison se trouve le cœur des sages, selon l'Ecclésiaste ?",
+      "reference": "Ecclésiaste 7.4",
+      "verse_start": 4,
+      "choices": [
+        "Dans la maison de joie",
+        "Dans la maison de deuil",
+        "Dans la maison de Dieu",
+        "Dans la maison du roi"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.4 : « Le cœur des sages est dans la maison de deuil ».",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "deuil"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Eccl-07-006",
+      "prompt": "Qu'est-ce qui vaut mieux, selon ce verset, que le chant des insensés ?",
+      "reference": "Ecclésiaste 7.5",
+      "verse_start": 5,
+      "choices": [
+        "La réprimande du sage",
+        "Le silence du juste",
+        "Le conseil du roi",
+        "La musique des temples"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.5 : « Mieux vaut entendre la réprimande du sage que d'entendre le chant des insensés ».",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "réprimande"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Eccl-07-007",
+      "prompt": "À quoi l'Ecclésiaste compare-t-il le rire des insensés ?",
+      "reference": "Ecclésiaste 7.6",
+      "verse_start": 6,
+      "choices": [
+        "Au bruit des épines sous la chaudière",
+        "Au vent qui souffle dans le désert",
+        "Au torrent qui gronde dans la vallée",
+        "Aux cymbales du temple"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.6 : « Car comme le bruit des épines sous la chaudière, ainsi est le rire des insensés ».",
+      "difficulty": 3,
+      "passage_hint": "Image domestique et éphémère.",
+      "tags": [
+        "image",
+        "insensé"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-07-008",
+      "items": [
+        "Mieux vaut la fin d'une chose que son commencement",
+        "Mieux vaut un esprit patient",
+        "Qu'un esprit hautain",
+        "Ne te hâte pas"
+      ],
+      "prompt": "Remets dans l'ordre les éléments de la sentence de l'Ecclésiaste 7.8 (du premier au dernier énoncé du verset).",
+      "reference": "Ecclésiaste 7.8",
+      "verse_start": 8,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 7.8 présente d'abord la fin, puis le commencement, puis l'esprit patient face à l'esprit hautain.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "ordre",
+        "patience"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Eccl-08-001",
+      "prompt": "La sagesse d'un homme fait briller son ____ .",
+      "reference": "Ecclésiaste 8.1",
+      "verse_start": 1,
+      "choices": [
+        "visage",
+        "pas",
+        "nom",
+        "cœur"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "La sagesse rend le visage lumineux, selon Ecclésiaste 8.1.",
+      "difficulty": 2,
+      "passage_hint": "Verset 1 : la sagesse et l'apparence.",
+      "tags": [
+        "sagesse",
+        "visage"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Eccl-08-002",
+      "prompt": "Observe les ordres du roi, à cause du ____ fait à Dieu.",
+      "reference": "Ecclésiaste 8.2",
+      "verse_start": 2,
+      "choices": [
+        "serment",
+        "sacrifice",
+        "voyage",
+        "cantique"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Le motif de l'obéissance au roi est le serment fait à Dieu (Ecclésiaste 8.2).",
+      "difficulty": 2,
+      "passage_hint": "Verset 2 : l'obéissance motivée par un engagement religieux.",
+      "tags": [
+        "roi",
+        "serment"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-08-003",
+      "pairs": [
+        {
+          "left": "Le sage",
+          "right": "le temps et le jugement"
+        },
+        {
+          "left": "Celui qui observe le commandement",
+          "right": "ne connaît point de chose mauvaise"
+        },
+        {
+          "left": "Toute chose",
+          "right": "a un temps et un jugement"
+        }
+      ],
+      "prompt": "Associe chaque notion à ce que le sage connaît selon ce passage.",
+      "reference": "Ecclésiaste 8.5-6",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 8.5-6 associe sagesse, temps et jugement.",
+      "difficulty": 2,
+      "passage_hint": "Versets 5-6 : sagesse et temps.",
+      "tags": [
+        "sagesse",
+        "temps"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-08-004",
+      "pairs": [
+        {
+          "left": "Le souffle",
+          "right": "l'homme n'en est pas maître"
+        },
+        {
+          "left": "Le jour de la mort",
+          "right": "l'homme n'a aucune puissance dessus"
+        },
+        {
+          "left": "La méchanceté",
+          "right": "ne saurait sauver les méchants"
+        }
+      ],
+      "prompt": "Associe chaque affirmation à sa limite humaine selon Ecclésiaste 8.8.",
+      "reference": "Ecclésiaste 8.8",
+      "verse_start": 8,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 8.8 énumère les limites de l'homme face à la mort et au mal.",
+      "difficulty": 3,
+      "passage_hint": "Verset 8 : pouvoirs limités de l'homme.",
+      "tags": [
+        "mort",
+        "limites"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-08-005",
+      "items": [
+        "Ne pas se hâter de s'éloigner du roi",
+        "Ne pas persister dans une chose mauvaise",
+        "Reconnaître que la parole du roi est puissante",
+        "Se demander qui peut demander des comptes au roi"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites dans ce passage sur le roi.",
+      "reference": "Ecclésiaste 8.3-4",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 8.3-4 suit cet enchaînement de conduite face au roi.",
+      "difficulty": 2,
+      "passage_hint": "Versets 3-4 : conduite face au roi.",
+      "tags": [
+        "roi",
+        "conduite"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-08-006",
+      "items": [
+        "Qohélet applique son cœur à tout ce qui se fait sous le soleil",
+        "Il voit l'homme dominer sur l'homme pour le rendre malheureux",
+        "Il voit des méchants recevoir la sépulture",
+        "Il voit des justes être oubliés dans la ville"
+      ],
+      "prompt": "Remets dans l'ordre les observations de Qohélet dans ces versets.",
+      "reference": "Ecclésiaste 8.9-10",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 8.9-10 présente cette suite d'observations.",
+      "difficulty": 3,
+      "passage_hint": "Versets 9-10 : observations de Qohélet.",
+      "tags": [
+        "observation",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Eccl-08-007",
+      "prompt": "Selon Ecclésiaste 8.12-13, pour qui est le bonheur ?",
+      "reference": "Ecclésiaste 8.12-13",
+      "verse_start": 12,
+      "choices": [
+        "Pour ceux qui craignent Dieu",
+        "Pour les rois seulement",
+        "Pour ceux qui mangent beaucoup",
+        "Pour ceux qui ont beaucoup de richesses"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 8.12 affirme que le bonheur est pour ceux qui craignent Dieu.",
+      "difficulty": 2,
+      "passage_hint": "Versets 12-13 : bonheur et crainte de Dieu.",
+      "tags": [
+        "bonheur",
+        "crainte de Dieu"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Eccl-09-001",
+      "prompt": "Selon Ecclésiaste 9.1, où se trouvent les travaux des justes et des sages ?",
+      "reference": "Ecclésiaste 9.1",
+      "verse_start": 1,
+      "choices": [
+        "Dans la main de Dieu",
+        "Dans le séjour des morts",
+        "Dans le pouvoir des rois",
+        "Dans la mémoire des hommes"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.1 affirme que les justes, les sages et leurs travaux sont dans la main de Dieu.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "providence"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Eccl-09-002",
+      "prompt": "Vrai ou faux : selon Ecclésiaste 9.2, le juste et le méchant ont un sort différent devant la mort.",
+      "reference": "Ecclésiaste 9.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.2 dit que tout arrive également à tous, sans distinction entre le juste et le méchant.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "sort",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Eccl-09-003",
+      "prompt": "Que dit Ecclésiaste 9.3 de la folie qui habite le cœur des hommes pendant leur vie ?",
+      "reference": "Ecclésiaste 9.3",
+      "verse_start": 3,
+      "choices": [
+        "Elle disparaît à la vieillesse",
+        "Elle accompagne la vie jusqu'à leur départ chez les morts",
+        "Elle est guérie par la sagesse des rois",
+        "Elle ne concerne que les insensés"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.3 déclare que la folie est dans leur cœur pendant leur vie, après quoi ils vont chez les morts.",
+      "difficulty": 2,
+      "passage_hint": "Le verset parle du cœur des fils de l'homme.",
+      "tags": [
+        "folie",
+        "mort"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Eccl-09-004",
+      "prompt": "Pour tous ceux qui vivent il y a de l'____ ; et même un chien vivant vaut mieux qu'un lion mort.",
+      "reference": "Ecclésiaste 9.4",
+      "verse_start": 4,
+      "choices": [
+        "espérance",
+        "richesse",
+        "sagesse",
+        "puissance"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.4 affirme qu'il y a de l'espérance pour tous les vivants.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "espérance",
+        "vie"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Eccl-09-005",
+      "prompt": "Vrai ou faux : selon Ecclésiaste 9.5, les morts savent qu'ils vont mourir.",
+      "reference": "Ecclésiaste 9.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.5 précise que ce sont les vivants qui savent qu'ils mourront, tandis que les morts ne savent rien.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "mort",
+        "connaissance"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-09-006",
+      "pairs": [
+        {
+          "left": "Amour",
+          "right": "ont déjà péri"
+        },
+        {
+          "left": "Haine",
+          "right": "n'ont plus de part sous le soleil"
+        },
+        {
+          "left": "Envie",
+          "right": "ont déjà péri aussi"
+        }
+      ],
+      "prompt": "Associe chaque élément de Ecclésiaste 9.6 à sa notion correspondante.",
+      "reference": "Ecclésiaste 9.6",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.6 déclare que l'amour, la haine et l'envie ont déjà péri et que les morts n'ont plus part à ce qui se fait sous le soleil.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "mort",
+        "passions"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 7,
+      "answer": 1,
+      "id": "Eccl-09-007",
+      "prompt": "Que conseille Ecclésiaste 9.7 à celui qui vit sous le soleil ?",
+      "reference": "Ecclésiaste 9.7",
+      "verse_start": 7,
+      "choices": [
+        "Jeûner en silence jusqu'à la fin",
+        "Manger son pain avec joie et boire son vin gaiement",
+        "Fuir les plaisirs de la table",
+        "Amasser des trésors pour l'éternité"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.7 invite à manger son pain avec joie et boire gaiement son vin, car Dieu prend plaisir à ce que l'on fait.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "joie",
+        "conseil"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-09-008",
+      "items": [
+        "La course",
+        "La guerre",
+        "Le pain",
+        "La richesse"
+      ],
+      "prompt": "Remets dans l'ordre de Ecclésiaste 9.11 les éléments cités, du premier au dernier.",
+      "reference": "Ecclésiaste 9.11",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 9.11 énumère, dans cet ordre, la course, la guerre, le pain et la richesse, en précisant que tout dépend du temps et des circonstances.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "temps",
+        "hasard"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Eccl-10-001",
+      "prompt": "Quel élément de la parfumerie se corrompt à cause de mouches mortes selon Ecclésiaste 10.1 ?",
+      "reference": "Ecclésiaste 10.1",
+      "verse_start": 1,
+      "choices": [
+        "Le vin",
+        "L'huile du parfumeur",
+        "Le pain",
+        "Le miel"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Les mouches mortes font fermenter l'huile du parfumeur (Ecclésiaste 10.1).",
+      "difficulty": 1,
+      "passage_hint": "Image tirée de la vie quotidienne.",
+      "tags": [
+        "image",
+        "parfum"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Eccl-10-002",
+      "prompt": "Dans Ecclésiaste 10.2, où se trouve le cœur de l'insensé ?",
+      "reference": "Ecclésiaste 10.2-3",
+      "verse_start": 2,
+      "choices": [
+        "À sa droite",
+        "À sa gauche",
+        "Dans sa bouche",
+        "Sous ses pieds"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le cœur du sage est à sa droite, celui de l'insensé à sa gauche (Ecclésiaste 10.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "insensé"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Eccl-10-003",
+      "prompt": "Selon Ecclésiaste 10.3, que dit l'insensé de chacun qu'il croise sur son chemin ?",
+      "reference": "Ecclésiaste 10.3",
+      "verse_start": 3,
+      "choices": [
+        "Voilà un sage !",
+        "Voilà un fou !",
+        "Voilà un roi !",
+        "Voilà un serviteur !"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Quand l'insensé marche, il juge chacun en disant « Voilà un fou ! » (Ecclésiaste 10.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "insensé",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 6,
+      "answer": true,
+      "id": "Eccl-10-004",
+      "prompt": "Vrai ou faux : selon Ecclésiaste 10.6, la folie occupe parfois des postes très élevés tandis que des riches sont assis dans l'abaissement.",
+      "reference": "Ecclésiaste 10.5-6",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 10.6 décrit ce renversement d'ordre comme un mal observé sous le soleil.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "injustice",
+        "pouvoir"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 17,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-10-005",
+      "pairs": [
+        {
+          "left": "Roi enfant et princes qui mangent dès le matin",
+          "right": "Malheur au pays"
+        },
+        {
+          "left": "Roi de race illustre et princes qui mangent au temps convenable",
+          "right": "Heureux le pays"
+        },
+        {
+          "left": "Princes qui mangent pour se livrer à la boisson",
+          "right": "Contraire à la vraie force"
+        }
+      ],
+      "prompt": "Associe chaque situation de la royauté à la condition du pays décrite en Ecclésiaste 10.16-17.",
+      "reference": "Ecclésiaste 10.16-17",
+      "verse_start": 16,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 10.16-17 oppose la malédiction d'un pays mal gouverné à la bénédiction d'un pays bien dirigé.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "royauté",
+        "contraste"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-10-006",
+      "items": [
+        "Celui qui creuse une fosse",
+        "Celui qui renverse une muraille",
+        "Celui qui remue des pierres",
+        "Celui qui fend du bois"
+      ],
+      "prompt": "Remets dans l'ordre les actions décrites en Ecclésiaste 10.8-9, de la première à la dernière mentionnée.",
+      "reference": "Ecclésiaste 10.8-9",
+      "verse_start": 8,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 10.8-9 énumère ces quatre activités dans cet ordre, chacune comportant un danger.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "travail",
+        "danger"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 12,
+      "answer": 0,
+      "id": "Eccl-10-007",
+      "prompt": "Selon Ecclésiaste 10.12, les paroles de la bouche du sage sont pleines de ____.",
+      "reference": "Ecclésiaste 10.12",
+      "verse_start": 12,
+      "choices": [
+        "grâce",
+        "colère",
+        "silence",
+        "richesse"
+      ],
+      "type": "fill_fact",
+      "book_id": "Eccl",
+      "explanation": "Les paroles du sage sont pleines de grâce, alors que celles de l'insensé causent sa perte (Ecclésiaste 10.12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "paroles"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Eccl-11-001",
+      "prompt": "Selon Ecclésiaste 11.1, que doit-on jeter sur la face des eaux pour le retrouver avec le temps ?",
+      "reference": "Ecclésiaste 11.1",
+      "verse_start": 1,
+      "choices": [
+        "Des graines",
+        "Son pain",
+        "Une pierre",
+        "Des filets"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "L'auteur invite à « jeter son pain sur la face des eaux » : une image de générosité qui revient avec le temps (Ecclésiaste 11.1).",
+      "difficulty": 2,
+      "passage_hint": "Ce verset ouvre le chapitre par une image maritime.",
+      "tags": [
+        "générosité",
+        "image"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 2,
+      "answer": 2,
+      "id": "Eccl-11-002",
+      "prompt": "Selon Ecclésiaste 11.2, à combien de personnes faut-il donner une part, « et même à huit », en raison de l'incertitude du malheur sur la terre ?",
+      "reference": "Ecclésiaste 11.2",
+      "verse_start": 2,
+      "choices": [
+        "À trois",
+        "À cinq",
+        "À sept",
+        "À dix"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le verset dit : « donnes-en une part à sept et même à huit » (Ecclésiaste 11.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "sagesse",
+        "prudence"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 4,
+      "answer": true,
+      "id": "Eccl-11-003",
+      "prompt": "Vrai ou faux : selon Ecclésiaste 11.4, celui qui observe trop le vent ou regarde trop les nuages ne sème ni ne moissonne.",
+      "reference": "Ecclésiaste 11.4",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "« Celui qui observe le vent ne sèmera point, et celui qui regarde les nuages ne moissonnera point » (Ecclésiaste 11.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "travail",
+        "prudence"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-11-004",
+      "pairs": [
+        {
+          "left": "Les nuages pleins de pluie",
+          "right": "répandent la pluie sur la terre"
+        },
+        {
+          "left": "Un arbre tombé",
+          "right": "reste à la place où il est tombé"
+        },
+        {
+          "left": "Le chemin du vent",
+          "right": "reste inconnu de l'homme"
+        }
+      ],
+      "prompt": "Associe chaque élément de la nature évoqué ou l'action à son rôle dans Ecclésiaste 11.3-5.",
+      "reference": "Ecclésiaste 11.3-5",
+      "verse_start": 3,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Les versets 3 et 5 décrivent ces trois réalités comme hors de la maîtrise humaine (Ecclésiaste 11.3-5).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "nature",
+        "mystère de Dieu"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-11-005",
+      "items": [
+        "Semer dès le matin",
+        "Ne pas laisser reposer sa main le soir",
+        "Ignorer ce qui réussira",
+        "Accepter l'incertitude du résultat"
+      ],
+      "prompt": "Remets dans l'ordre les actions conseillées dans Ecclésiaste 11.6.",
+      "reference": "Ecclésiaste 11.6",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Le verset commence par semer le matin, poursuit le soir, puis reconnaît l'ignorance du succès (Ecclésiaste 11.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "travail",
+        "sagesse"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Eccl-12-001",
+      "prompt": "À qui s'adresse l'appel « réjouis-toi dans ta jeunesse » au début du chapitre 12 ?",
+      "reference": "Ecclésiaste 12.1",
+      "verse_start": 1,
+      "choices": [
+        "À un vieillard",
+        "Au jeune homme",
+        "À une veuve",
+        "Au roi"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le texte s'adresse directement au jeune homme : « Jeune homme, réjouis-toi dans ta jeunesse » (Ecclésiaste 12.1).",
+      "difficulty": 1,
+      "passage_hint": "Commence par le premier mot du verset.",
+      "tags": [
+        "ecclesiaste",
+        "jeunesse",
+        "adresse"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Eccl-12-002",
+      "prompt": "Pendant quelle période de la vie faut-il, selon ce verset, se souvenir de son créateur ?",
+      "reference": "Ecclésiaste 12.3",
+      "verse_start": 3,
+      "choices": [
+        "Pendant la vieillesse",
+        "Pendant les jours de la jeunesse",
+        "Au moment de la mort seulement",
+        "Après les épreuves"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 12.3 exhorte à se souvenir du créateur « pendant les jours de ta jeunesse », avant l'arrivée des jours mauvais.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ecclesiaste",
+        "createur",
+        "jeunesse"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 10,
+      "answer": 1,
+      "id": "Eccl-12-003",
+      "prompt": "Quel terme l'Ecclésiaste répète-t-il pour résumer sa conclusion sur la vanité des choses ?",
+      "reference": "Ecclésiaste 12.10",
+      "verse_start": 10,
+      "choices": [
+        "Sagesse",
+        "Vanité",
+        "Justice",
+        "Crainte"
+      ],
+      "type": "mcq",
+      "book_id": "Eccl",
+      "explanation": "Le verset 10 proclame « Vanité des vanités, dit l'Ecclésiaste, tout est vanité » (Ecclésiaste 12.10).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "ecclesiaste",
+        "vanite",
+        "refrain"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 13,
+      "answer": true,
+      "id": "Eccl-12-004",
+      "prompt": "Vrai ou faux : selon Ecclésiaste 12.13, le devoir de tout homme est de craindre Dieu et d'observer ses commandements.",
+      "reference": "Ecclésiaste 12.13",
+      "verse_start": 13,
+      "type": "true_false",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 12.13 affirme : « Crains Dieu et observe ses commandements. C'est là ce que doit faire tout homme. »",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ecclesiaste",
+        "crainte",
+        "commandements"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Eccl-12-005",
+      "pairs": [
+        {
+          "left": "L'Ecclésiaste",
+          "right": "auteur qui s'exprime sur la vanité"
+        },
+        {
+          "left": "Le jeune homme",
+          "right": "destinataire de l'exhortation"
+        },
+        {
+          "left": "Le Créateur",
+          "right": "celui qui doit être craint et servi"
+        }
+      ],
+      "prompt": "Associe chaque élément du texte à son rôle dans le chapitre 12.",
+      "reference": "Ecclésiaste 12.9-10",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Eccl",
+      "explanation": "Ecclésiaste 12.1 interpelle le jeune homme, 12.10 introduit l'Ecclésiaste, 12.3 et 12.13 désignent le Créateur à craindre.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "ecclesiaste",
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Eccl-12-006",
+      "items": [
+        "Les deux battants de la porte se ferment sur la rue",
+        "L'amandier fleurit",
+        "L'homme s'en va vers sa demeure éternelle",
+        "Les pleureurs parcourent les rues"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites avant le retour de la poussière à la terre (Ecclésiaste 12.6-7).",
+      "reference": "Ecclésiaste 12.6-7",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Eccl",
+      "explanation": "Le texte suit l'ordre : fermeture des portes, floraison de l'amandier, départ vers la demeure éternelle, puis les pleureurs (Ecclésiaste 12.6-7).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "ecclesiaste",
+        "vieillesse",
+        "ordre"
+      ]
+    },
+    {
+      "explanation": "Le narrateur se présente comme ayant surpassé en grandeur tous ses prédécesseurs dans la ville royale (Ecclésiaste 2.9).",
+      "chapter": 2,
+      "reference": "Ecclésiaste 2.9",
+      "prompt": "Le narrateur devint plus grand que tous ceux qui étaient avant lui dans ____, et même sa sagesse demeura avec lui.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Cherche la ville mentionnée à la fin de la phrase sur la grandeur du narrateur.",
+      "verse_start": 9,
+      "id": "Eccl-02-009",
+      "tags": [
+        "grandeur",
+        "sagesse",
+        "Jérusalem"
+      ],
+      "book_id": "Eccl",
+      "choices": [
+        "Jérusalem",
+        "Babylone",
+        "Samarie",
+        "Hébron"
+      ],
+      "verse_end": 9,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le verset affirme que la poussière retourne à la terre et que l'esprit retourne à Dieu qui l'a donné (Ecclésiaste 12.7 le confirme aussi).",
+      "chapter": 12,
+      "reference": "Ecclésiaste 12.9",
+      "prompt": "Selon Ecclésiaste 12.9, qu'arrive-t-il à l'esprit de l'homme lorsque la mort survient ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "Eccl-12-007",
+      "tags": [
+        "mort",
+        "esprit",
+        "Dieu",
+        "Ecclésiaste 12"
+      ],
+      "book_id": "Eccl",
+      "choices": [
+        "Il retourne à Dieu qui l'a donné",
+        "Il demeure dans la maison jusqu'à la résurrection",
+        "Il est absorbé par la poussière de la terre",
+        "Il reste auprès des pleureurs dans les rues"
+      ],
+      "verse_end": 9,
+      "difficulty": 2
+    }
+  ]
+}

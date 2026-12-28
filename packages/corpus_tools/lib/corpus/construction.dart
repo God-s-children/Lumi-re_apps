@@ -142,6 +142,9 @@ Manifeste construireCorpus({
   required File sortie,
   List<EncouragementMessage> encouragements = const [],
   Directory? dossierAnnotations,
+  /// Banque préparée (`data/question_bank/*.json`) injectée dans
+  /// `prepared_questions`. Ignorée si absente.
+  Directory? dossierQuestionBank,
 }) {
   for (final f in [sortie, File('${sortie.path}-journal')]) {
     if (f.existsSync()) f.deleteSync();
@@ -283,6 +286,11 @@ Manifeste construireCorpus({
       );
     }
 
+    // Banque préparée Biblolingo (66 livres) → prepared_questions.
+    if (dossierQuestionBank != null && dossierQuestionBank.existsSync()) {
+      insererQuestionBank(db, dossierQuestionBank: dossierQuestionBank);
+    }
+
     for (final (cle, valeur) in [
       ('allocation_version', '$versionAllocation'),
       ('attribution_openbible', attributionOpenBible),
@@ -313,6 +321,55 @@ Manifeste construireCorpus({
     versets: versets.length,
     eligibles: versets.where((v) => palier.statuts[v.id]!.eligible).length,
   );
+}
+
+/// Injecte `data/question_bank/<book_id>.json` dans `prepared_questions`.
+void insererQuestionBank(
+  Database db, {
+  required Directory dossierQuestionBank,
+}) {
+  final fichiers =
+      [
+        for (final f in dossierQuestionBank.listSync())
+          if (f is File &&
+              f.path.endsWith('.json') &&
+              !f.path.endsWith('schema.json') &&
+              !p.basename(f.path).startsWith('plan_'))
+            f,
+      ]..sort((a, b) => a.path.compareTo(b.path));
+  for (final fichier in fichiers) {
+    final raw = jsonDecode(fichier.readAsStringSync()) as Map<String, dynamic>;
+    final bookId = raw['book_id'] as String? ?? p.basenameWithoutExtension(fichier.path);
+    final questions = raw['questions'] as List? ?? const [];
+    for (final item in questions) {
+      final q = Map<String, dynamic>.from(item as Map);
+      final payload = <String, dynamic>{
+        'answer': q['answer'],
+        if (q['choices'] != null) 'choices': q['choices'],
+        if (q['pairs'] != null) 'pairs': q['pairs'],
+        if (q['items'] != null) 'items': q['items'],
+      };
+      db.execute(
+        'INSERT INTO prepared_questions VALUES '
+        '(?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [
+          q['id'],
+          q['book_id'] ?? bookId,
+          q['chapter'],
+          q['verse_start'],
+          q['verse_end'],
+          q['reference'],
+          q['difficulty'],
+          q['type'],
+          q['prompt'],
+          q['passage_hint'],
+          jsonEncode(payload),
+          q['explanation'],
+          jsonEncode(q['tags'] ?? const []),
+        ],
+      );
+    }
+  }
 }
 
 String _livre(String id) => id.substring(0, id.indexOf('.'));

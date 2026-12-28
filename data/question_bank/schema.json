@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lumiere.app/schemas/question_bank_book.json",
+  "title": "Lumière — banque de questions d'un livre",
+  "type": "object",
+  "required": ["book_id", "version", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "book_id": {
+      "type": "string",
+      "description": "Identifiant OSIS du livre (Mark, Gen, Ps…)."
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Version du fichier banque pour ce livre."
+    },
+    "questions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/question" }
+    }
+  },
+  "$defs": {
+    "question": {
+      "type": "object",
+      "required": [
+        "id",
+        "book_id",
+        "chapter",
+        "verse_start",
+        "verse_end",
+        "reference",
+        "difficulty",
+        "type",
+        "prompt",
+        "answer",
+        "explanation",
+        "tags"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9]+-[0-9]{2,3}-[0-9]{3}$",
+          "description": "Ex. Mark-02-001, 1Sam-01-001, Ps-119-001"
+        },
+        "book_id": { "type": "string" },
+        "chapter": { "type": "integer", "minimum": 1 },
+        "verse_start": { "type": "integer", "minimum": 1 },
+        "verse_end": { "type": "integer", "minimum": 1 },
+        "reference": {
+          "type": "string",
+          "description": "Référence affichée, ex. « Marc 2.3-4 »."
+        },
+        "difficulty": {
+          "type": "integer",
+          "enum": [1, 2, 3],
+          "description": "1 = Facile, 2 = Moyen, 3 = Difficile."
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "mcq",
+            "true_false",
+            "match_pairs",
+            "order_events",
+            "fill_fact"
+          ]
+        },
+        "prompt": { "type": "string", "minLength": 8 },
+        "passage_hint": {
+          "type": ["string", "null"],
+          "description": "Extrait optionnel Segond ; jamais un spoiler de la réponse."
+        },
+        "choices": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 4,
+          "maxItems": 4,
+          "description": "Pour mcq et fill_fact."
+        },
+        "pairs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["left", "right"],
+            "additionalProperties": false,
+            "properties": {
+              "left": { "type": "string" },
+              "right": { "type": "string" }
+            }
+          },
+          "minItems": 3,
+          "maxItems": 4,
+          "description": "Pour match_pairs."
+        },
+        "items": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 3,
+          "maxItems": 4,
+          "description": "Pour order_events, dans l'ordre chronologique correct."
+        },
+        "answer": {
+          "description": "Selon le type : index 0-3 (mcq/fill_fact), bool (true_false), liste d'index droits (match_pairs), liste ordonnée (order_events)."
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 12,
+          "description": "1–2 phrases + référence exacte."
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

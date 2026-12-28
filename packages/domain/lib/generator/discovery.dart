@@ -10,6 +10,7 @@ import '../model/series.dart';
 import '../model/tier_b.dart';
 import '../ports/corpus_repository.dart';
 import '../ports/series_generator.dart';
+import '../question_bank/prepared_question.dart';
 import 'distractor_pool.dart';
 import 'generator_version.dart';
 import 'grid.dart';
@@ -38,6 +39,10 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
   /// chaque série relirait tout le livre dans la base.
   final Map<String, Future<_BookData>> _books = {};
   static const int _maxBooks = 3;
+
+  /// Cache par livre : évite un SELECT à chaque série quand la banque
+  /// est absente ou trop courte (corpus embarqué sans `prepared_questions`).
+  final Map<String, Future<List<PreparedQuestion>>> _preparedByBook = {};
 
   Future<_BookData> _bookData(Book book) async {
     final known = _books.remove(book.id);
@@ -76,29 +81,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     }
     if (allocation == null || allocation.verseCount == 0) return null;
     final gridRow = allocation.gridRow;
-
-    final levelAnns = await corpus.levelAnnotations(
-      request.bookId,
-      request.level,
-    );
-    final seen = request.seenVerseIds.toSet();
-    final candidateIds = [
-      for (final a in levelAnns)
-        if (!seen.contains(a.verseId)) a.verseId,
-    ];
-
-    final minLen = book.levelCount <= 1
-        ? seriesMinLengthSingleLevel
-        : seriesMinLength;
-    // NiveauEpuise (GEN-04).
-    if (candidateIds.length < minLen) return null;
-
     final targetLen = seriesLengthForRow(gridRow);
-    final length = candidateIds.length < targetLen
-        ? candidateIds.length
-        : targetLen;
-    if (length < minLen) return null;
-
     final seed = seriesSeed(
       profileId: request.profileId,
       bookId: request.bookId,
@@ -106,6 +89,56 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       kind: request.kind,
       index: request.index,
     );
+
+    // Banque préparée : prioritaire dès qu'elle couvre le livre (indépendant
+    // du pool de versets non vus — la banque a ses propres supports).
+    final bankSeries = await _buildFromPreparedBank(
+      request: request,
+      book: book,
+      gridRow: gridRow,
+      length: targetLen,
+      seed: seed,
+    );
+    if (bankSeries != null) return bankSeries;
+
+    final levelAnns = await corpus.levelAnnotations(
+      request.bookId,
+      request.level,
+    );
+    final seen = request.seenVerseIds.toSet();
+    final allUnseen = [
+      for (final a in levelAnns)
+        if (!seen.contains(a.verseId)) a,
+    ];
+    // Grands livres : privilégier les versets marquants (notoriété). Les
+    // petits pools gardent tous les candidats pour ne pas épuiser le niveau.
+    final filteredUnseen =
+        allUnseen.length >= quizNotorietyFilterMinCandidates
+        ? [
+            for (final a in allUnseen)
+              if (a.notoriety >= quizMinNotoriety) a,
+          ]
+        : allUnseen;
+    final candidateAnns =
+        filteredUnseen.length >=
+            (book.levelCount <= 1
+                ? seriesMinLengthSingleLevel
+                : seriesMinLength)
+        ? filteredUnseen
+        : allUnseen;
+    final candidateIds = [for (final a in candidateAnns) a.verseId];
+
+    final minLen = book.levelCount <= 1
+        ? seriesMinLengthSingleLevel
+        : seriesMinLength;
+    // NiveauEpuise (GEN-04).
+    if (candidateIds.length < minLen) return null;
+
+    final length = candidateIds.length < targetLen
+        ? candidateIds.length
+        : targetLen;
+    if (length < minLen) return null;
+
     final shuffledIds = Prng(seed).shuffle(candidateIds);
 
     final data = await _bookData(book);
@@ -117,18 +150,29 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
 
     final remaining = shuffledIds.toSet();
     final questions = <Question>[];
-    final fill = fillPatternForRow(gridRow);
     var fillCount = 0;
-    const minFills = 2;
+    var chapterCount = 0;
+    var jesusWhoCount = 0;
+    final maxFills = maxFillBlanksPerSeries(length);
 
     for (var i = 0; i < length; i++) {
       if (i > 0) await pause?.call();
       final qSeed = questionSeed(seed, i);
-      final slotsLeft = length - i;
-      final fillsStillNeeded = minFills - fillCount;
-      final mustFill = fillsStillNeeded > 0 && fillsStillNeeded >= slotsLeft;
 
-      final baseWeights = mustFill ? {fill: 1} : patternWeightsForRow(gridRow);
+      var baseWeights = patternWeightsForRow(gridRow);
+      if (fillCount >= maxFills) {
+        baseWeights = {
+          for (final e in baseWeights.entries)
+            if (!e.key.hasBlanks) e.key: e.value,
+        };
+      }
+      if (chapterCount >= maxChapterQuestionsPerSeries) {
+        baseWeights = {
+          for (final e in baseWeights.entries)
+            if (e.key != PatternId.chapter) e.key: e.value,
+        };
+      }
+      ctx.jesusAnswered = jesusWhoCount >= maxJesusWhoPerSeries;
 
       final available = _availablePatterns(
         weights: baseWeights,
@@ -159,14 +203,64 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       for (final id in q.supportVerseIds) {
         remaining.remove(id);
       }
-      if (_answersJesus(q, ctx)) ctx.jesusAnswered = true;
+      if (_answersJesus(q, ctx)) jesusWhoCount++;
       if (q.patternId.hasBlanks) fillCount++;
+      if (q.patternId == PatternId.chapter) chapterCount++;
       questions.add(q);
     }
 
     if (questions.length < minLen) return null;
-    if (fillCount < minFills) return null;
 
+    return Series(
+      id: request.seriesId,
+      bookId: request.bookId,
+      level: request.level,
+      kind: SeriesKind.discovery,
+      index: request.index,
+      seed: seed,
+      questions: questions,
+    );
+  }
+
+  Future<List<PreparedQuestion>> _preparedPool(String bookId) =>
+      _preparedByBook[bookId] ??= corpus.preparedQuestions(bookId);
+
+  /// Série tirée de `prepared_questions` si le livre en a assez.
+  Future<Series?> _buildFromPreparedBank({
+    required SeriesRequest request,
+    required Book book,
+    required int gridRow,
+    required int length,
+    required int seed,
+  }) async {
+    final pool = await _preparedPool(request.bookId);
+    if (pool.length < length) return null;
+    final picked = pickPreparedForSeries(
+      pool: pool,
+      level: request.level,
+      length: length,
+      seed: seed,
+    );
+    if (picked.length < length) return null;
+
+    final corpusVersion = (await corpus.manifest()).corpusVersion;
+    final questions = <Question>[];
+    for (var i = 0; i < picked.length; i++) {
+      final p = picked[i];
+      final verse = await corpus.verse(p.supportVerseId);
+      final q = preparedToQuestion(
+        prepared: p,
+        gridRow: gridRow,
+        seed: questionSeed(seed, i),
+        corpusVersion: corpusVersion,
+        passageVerse: verse,
+      );
+      if (q == null) return null;
+      // La vérité des références est validée hors ligne (validate_bank.py) ;
+      // le fixture de test n'a pas tous les versets du livre.
+      if (questionProblems(q).isNotEmpty) return null;
+      questions.add(q);
+    }
     return Series(
       id: request.seriesId,
       bookId: request.bookId,
@@ -218,7 +312,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     };
 
     final questions = <Question>[];
-    var jesusAnswered = false;
+    var jesusWhoCount = 0;
     for (var i = 0; i < shuffled.length; i++) {
       if (questions.length >= reviewSeriesLength) break;
       final item = shuffled[i];
@@ -227,7 +321,8 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
 
       final level = ann.level ?? request.level;
       final gridRow = gridRowByLevel[level] ?? level.clamp(1, 10);
-      final ctx = baseCtx.withGridRow(gridRow)..jesusAnswered = jesusAnswered;
+      final ctx = baseCtx.withGridRow(gridRow)
+        ..jesusAnswered = jesusWhoCount >= maxJesusWhoPerSeries;
 
       final q = _reviewQuestion(
         item: item,
@@ -238,7 +333,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
         forbidden: forbidden,
       );
       if (q == null) continue;
-      if (_answersJesus(q, ctx)) jesusAnswered = true;
+      if (_answersJesus(q, ctx)) jesusWhoCount++;
       forbidden.add(q.fingerprint);
       questions.add(q);
       await pause?.call();
@@ -482,9 +577,13 @@ bool _patternPossible(
     case PatternId.fillBlankChoice:
     case PatternId.fillBlankTyped:
       final minWords = gridRowSettings(ctx.gridRow).minBlanks;
-      return remaining.any(
-        (id) => (annotations[id]?.maskableWords.length ?? 0) >= minWords,
-      );
+      return remaining.any((id) {
+        final words = annotations[id]?.maskableWords ?? const [];
+        final proper = words
+            .where((w) => w.category == MaskableCategory.properName)
+            .length;
+        return proper >= minWords;
+      });
     case PatternId.verseEnding:
     case PatternId.nextVerse:
       return _versePoolFor(
@@ -494,6 +593,7 @@ bool _patternPossible(
       ).isNotEmpty;
     case PatternId.chapter:
       return book.chapterCount > 1 &&
+          book.chapterCount <= chapterPatternMaxBookChapters &&
           remaining.any((id) => _hasOnePlace(id, ctx));
     case PatternId.episode:
       if (ctx.pericopes.isEmpty || !book.hasTierB) return false;
@@ -527,6 +627,15 @@ bool _patternPossible(
       }
       // Un événement du niveau suffit : les autres le complètent (#229).
       return inLevel.any((s) => bySeq[s]!.length >= need);
+    case PatternId.intruder:
+      return ctx.properNames.length >= gridRowSettings(ctx.gridRow).choiceCount &&
+          remaining.isNotEmpty;
+    case PatternId.bankMcq:
+    case PatternId.bankTrueFalse:
+    case PatternId.bankMatch:
+    case PatternId.bankOrder:
+    case PatternId.bankFillFact:
+      return false;
   }
 }
 
@@ -570,7 +679,12 @@ List<String> _versePoolFor({
       final minWords = gridRowSettings(ctx.gridRow).minBlanks;
       return [
         for (final id in remaining)
-          if ((annotations[id]?.maskableWords.length ?? 0) >= minWords) id,
+          if ((annotations[id]?.maskableWords
+                      .where((w) => w.category == MaskableCategory.properName)
+                      .length ??
+                  0) >=
+              minWords)
+            id,
       ];
     case PatternId.episode:
       return [
@@ -611,7 +725,14 @@ List<String> _versePoolFor({
           if (_hasOnePlace(id, ctx)) id,
       ];
     case PatternId.order:
+    case PatternId.intruder:
       return List<String>.of(remaining);
+    case PatternId.bankMcq:
+    case PatternId.bankTrueFalse:
+    case PatternId.bankMatch:
+    case PatternId.bankOrder:
+    case PatternId.bankFillFact:
+      return const [];
   }
 }
 
@@ -882,5 +1003,43 @@ Question? _generateOne({
       return null;
     case PatternId.order:
       return null;
+    case PatternId.bankMcq:
+    case PatternId.bankTrueFalse:
+    case PatternId.bankMatch:
+    case PatternId.bankOrder:
+    case PatternId.bankFillFact:
+      return null;
+    case PatternId.intruder:
+      // Préfère l'intrus d'épisode (palier B) ; sinon l'intrus de livre.
+      if (book.hasTierB && ctx.pericopes.isNotEmpty) {
+        for (final p in ctx.pericopes) {
+          if (!inPericope(verse.id, p)) continue;
+          final episodeTexts = [
+            for (final v in ctx.allVerses)
+              if (inPericope(v.id, p)) v.text,
+          ];
+          final q = generateIntruderInEpisode(
+            verse: verse,
+            book: book,
+            episodeTexts: episodeTexts,
+            lexicon: ctx.properNames,
+            gridRow: gridRow,
+            seed: seed,
+            corpusVersion: corpusVersion,
+            contextVerseIds: contextVerseIds,
+          );
+          if (q != null) return q;
+        }
+      }
+      return generateIntruder(
+        verse: verse,
+        book: book,
+        lexicon: ctx.properNames,
+        bookVerseTexts: [for (final v in ctx.allVerses) v.text],
+        gridRow: gridRow,
+        seed: seed,
+        corpusVersion: corpusVersion,
+        contextVerseIds: contextVerseIds,
+      );
   }
 }

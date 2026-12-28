@@ -32,6 +32,10 @@ UserAnswer _$UserAnswerFromJson(
           return TrueFalseUserAnswer.fromJson(
             json
           );
+                case 'matching':
+          return MatchingUserAnswer.fromJson(
+            json
+          );
         
           default:
             throw CheckedFromJsonException(
@@ -90,14 +94,15 @@ extension UserAnswerPatterns on UserAnswer {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ChoiceUserAnswer value)?  choice,TResult Function( TypingUserAnswer value)?  typing,TResult Function( OrderingUserAnswer value)?  ordering,TResult Function( TrueFalseUserAnswer value)?  trueFalse,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ChoiceUserAnswer value)?  choice,TResult Function( TypingUserAnswer value)?  typing,TResult Function( OrderingUserAnswer value)?  ordering,TResult Function( TrueFalseUserAnswer value)?  trueFalse,TResult Function( MatchingUserAnswer value)?  matching,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case ChoiceUserAnswer() when choice != null:
 return choice(_that);case TypingUserAnswer() when typing != null:
 return typing(_that);case OrderingUserAnswer() when ordering != null:
 return ordering(_that);case TrueFalseUserAnswer() when trueFalse != null:
-return trueFalse(_that);case _:
+return trueFalse(_that);case MatchingUserAnswer() when matching != null:
+return matching(_that);case _:
   return orElse();
 
 }
@@ -115,14 +120,15 @@ return trueFalse(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ChoiceUserAnswer value)  choice,required TResult Function( TypingUserAnswer value)  typing,required TResult Function( OrderingUserAnswer value)  ordering,required TResult Function( TrueFalseUserAnswer value)  trueFalse,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ChoiceUserAnswer value)  choice,required TResult Function( TypingUserAnswer value)  typing,required TResult Function( OrderingUserAnswer value)  ordering,required TResult Function( TrueFalseUserAnswer value)  trueFalse,required TResult Function( MatchingUserAnswer value)  matching,}){
 final _that = this;
 switch (_that) {
 case ChoiceUserAnswer():
 return choice(_that);case TypingUserAnswer():
 return typing(_that);case OrderingUserAnswer():
 return ordering(_that);case TrueFalseUserAnswer():
-return trueFalse(_that);}
+return trueFalse(_that);case MatchingUserAnswer():
+return matching(_that);}
 }
 /// A variant of `map` that fallback to returning `null`.
 ///
@@ -136,14 +142,15 @@ return trueFalse(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ChoiceUserAnswer value)?  choice,TResult? Function( TypingUserAnswer value)?  typing,TResult? Function( OrderingUserAnswer value)?  ordering,TResult? Function( TrueFalseUserAnswer value)?  trueFalse,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ChoiceUserAnswer value)?  choice,TResult? Function( TypingUserAnswer value)?  typing,TResult? Function( OrderingUserAnswer value)?  ordering,TResult? Function( TrueFalseUserAnswer value)?  trueFalse,TResult? Function( MatchingUserAnswer value)?  matching,}){
 final _that = this;
 switch (_that) {
 case ChoiceUserAnswer() when choice != null:
 return choice(_that);case TypingUserAnswer() when typing != null:
 return typing(_that);case OrderingUserAnswer() when ordering != null:
 return ordering(_that);case TrueFalseUserAnswer() when trueFalse != null:
-return trueFalse(_that);case _:
+return trueFalse(_that);case MatchingUserAnswer() when matching != null:
+return matching(_that);case _:
   return null;
 
 }
@@ -160,13 +167,14 @@ return trueFalse(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( int choiceIndex)?  choice,TResult Function( List<String> blanks)?  typing,TResult Function( List<int> order)?  ordering,TResult Function( bool value)?  trueFalse,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( int choiceIndex)?  choice,TResult Function( List<String> blanks)?  typing,TResult Function( List<int> order)?  ordering,TResult Function( bool value)?  trueFalse,TResult Function( List<int> rightIndices)?  matching,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case ChoiceUserAnswer() when choice != null:
 return choice(_that.choiceIndex);case TypingUserAnswer() when typing != null:
 return typing(_that.blanks);case OrderingUserAnswer() when ordering != null:
 return ordering(_that.order);case TrueFalseUserAnswer() when trueFalse != null:
-return trueFalse(_that.value);case _:
+return trueFalse(_that.value);case MatchingUserAnswer() when matching != null:
+return matching(_that.rightIndices);case _:
   return orElse();
 
 }
@@ -184,13 +192,14 @@ return trueFalse(_that.value);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( int choiceIndex)  choice,required TResult Function( List<String> blanks)  typing,required TResult Function( List<int> order)  ordering,required TResult Function( bool value)  trueFalse,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( int choiceIndex)  choice,required TResult Function( List<String> blanks)  typing,required TResult Function( List<int> order)  ordering,required TResult Function( bool value)  trueFalse,required TResult Function( List<int> rightIndices)  matching,}) {final _that = this;
 switch (_that) {
 case ChoiceUserAnswer():
 return choice(_that.choiceIndex);case TypingUserAnswer():
 return typing(_that.blanks);case OrderingUserAnswer():
 return ordering(_that.order);case TrueFalseUserAnswer():
-return trueFalse(_that.value);}
+return trueFalse(_that.value);case MatchingUserAnswer():
+return matching(_that.rightIndices);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -204,13 +213,14 @@ return trueFalse(_that.value);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( int choiceIndex)?  choice,TResult? Function( List<String> blanks)?  typing,TResult? Function( List<int> order)?  ordering,TResult? Function( bool value)?  trueFalse,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( int choiceIndex)?  choice,TResult? Function( List<String> blanks)?  typing,TResult? Function( List<int> order)?  ordering,TResult? Function( bool value)?  trueFalse,TResult? Function( List<int> rightIndices)?  matching,}) {final _that = this;
 switch (_that) {
 case ChoiceUserAnswer() when choice != null:
 return choice(_that.choiceIndex);case TypingUserAnswer() when typing != null:
 return typing(_that.blanks);case OrderingUserAnswer() when ordering != null:
 return ordering(_that.order);case TrueFalseUserAnswer() when trueFalse != null:
-return trueFalse(_that.value);case _:
+return trueFalse(_that.value);case MatchingUserAnswer() when matching != null:
+return matching(_that.rightIndices);case _:
   return null;
 
 }
@@ -524,6 +534,87 @@ class _$TrueFalseUserAnswerCopyWithImpl<$Res>
   return _then(TrueFalseUserAnswer(
 value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
 as bool,
+  ));
+}
+
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class MatchingUserAnswer implements UserAnswer {
+  const MatchingUserAnswer({required  List<int> rightIndices,  String? $type}): _rightIndices = rightIndices,$type = $type ?? 'matching';
+  factory MatchingUserAnswer.fromJson(Map<String, dynamic> json) => _$MatchingUserAnswerFromJson(json);
+
+ final  List<int> _rightIndices;
+ List<int> get rightIndices {
+  if (_rightIndices is EqualUnmodifiableListView) return _rightIndices;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_rightIndices);
+}
+
+
+@JsonKey(name: 'mode')
+final String $type;
+
+
+/// Create a copy of UserAnswer
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$MatchingUserAnswerCopyWith<MatchingUserAnswer> get copyWith => _$MatchingUserAnswerCopyWithImpl<MatchingUserAnswer>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$MatchingUserAnswerToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is MatchingUserAnswer&&const DeepCollectionEquality().equals(other.rightIndices, _rightIndices));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_rightIndices));
+}
+
+@override
+String toString() {
+    return 'UserAnswer.matching(rightIndices: $rightIndices)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $MatchingUserAnswerCopyWith<$Res> implements $UserAnswerCopyWith<$Res> {
+  factory $MatchingUserAnswerCopyWith(MatchingUserAnswer value, $Res Function(MatchingUserAnswer) _then) = _$MatchingUserAnswerCopyWithImpl;
+@useResult
+$Res call({
+ List<int> rightIndices
+});
+
+
+
+
+}
+/// @nodoc
+class _$MatchingUserAnswerCopyWithImpl<$Res>
+    implements $MatchingUserAnswerCopyWith<$Res> {
+  _$MatchingUserAnswerCopyWithImpl(this._self, this._then);
+
+  final MatchingUserAnswer _self;
+  final $Res Function(MatchingUserAnswer) _then;
+
+/// Create a copy of UserAnswer
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? rightIndices = null,}) {
+  return _then(MatchingUserAnswer(
+rightIndices: null == rightIndices ? _self._rightIndices : rightIndices // ignore: cast_nullable_to_non_nullable
+as List<int>,
   ));
 }
 

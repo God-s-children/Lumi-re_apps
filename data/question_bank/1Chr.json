@@ -1,0 +1,6748 @@
+{
+  "book_id": "1Chr",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "Lequel de ces noms ne figure pas dans la liste généalogique initiale d'Adam jusqu'à Noé ?",
+      "id": "1Chr-01-001",
+      "explanation": "Abraham n'apparaît qu'au verset 1 Chroniques 1.27, après les patriarches antédiluviens et la lignée de Sem.",
+      "chapter": 1,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 1.1-4",
+      "verse_start": 1,
+      "choices": [
+        "Seth",
+        "Hénoc",
+        "Abraham",
+        "Lémec"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "généalogie",
+        "patriarches"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi les descendants de Japhet cités, lequel est nommé en premier dans la liste ?",
+      "id": "1Chr-01-002",
+      "explanation": "Le verset 1 Chroniques 1.5 commence la liste des fils de Japhet par Gomer, suivi de Magog, Madaï, Javan, etc.",
+      "chapter": 1,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Regarde le verset qui commence par « Fils de Japhet ».",
+      "reference": "1 Chroniques 1.5-7",
+      "verse_start": 5,
+      "choices": [
+        "Gomer",
+        "Javan",
+        "Tubal",
+        "Tiras"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "japhet",
+        "table des nations"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel fils de Cusch est dit avoir commencé à être puissant sur la terre ?",
+      "id": "1Chr-01-003",
+      "explanation": "1 Chroniques 1.10 précise que Cusch engendra Nimrod, qui fut le premier à devenir puissant sur la terre.",
+      "chapter": 1,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 1.10",
+      "verse_start": 10,
+      "choices": [
+        "Saba",
+        "Raema",
+        "Nimrod",
+        "Canaan"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "nimrod",
+        "cusch"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : le nom de Péleg vient du fait que, de son temps, la terre fut partagée.",
+      "id": "1Chr-01-004",
+      "explanation": "1 Chroniques 1.19 explique que Péleg reçoit son nom parce que la terre fut partagée à son époque.",
+      "chapter": 1,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 1.19",
+      "verse_start": 19,
+      "verse_end": 19,
+      "tags": [
+        "péleg",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Ésaü et Jacob sont cités comme fils d'Abraham au verset 28.",
+      "id": "1Chr-01-005",
+      "explanation": "Le verset 1 Chroniques 1.28 cite Isaac et Ismaël comme fils d'Abraham ; Ésaü et Israël sont fils d'Isaac, au verset 34.",
+      "chapter": 1,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 1.28",
+      "verse_start": 28,
+      "verse_end": 28,
+      "tags": [
+        "abraham",
+        "isaac",
+        "ismaël"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Béla, fils de Beor, était le premier roi du pays d'____ avant qu'un roi règne sur Israël.",
+      "id": "1Chr-01-006",
+      "explanation": "Le verset 1 Chroniques 1.43 mentionne les rois qui ont régné dans le pays d'Édom, dont Béla fils de Beor.",
+      "chapter": 1,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 1.43",
+      "verse_start": 43,
+      "choices": [
+        "Moab",
+        "Édom",
+        "Madian",
+        "Amalek"
+      ],
+      "verse_end": 43,
+      "tags": [
+        "édom",
+        "rois"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associe chaque personnage à la lignée dont il est fils ou descendant direct.",
+      "id": "1Chr-01-007",
+      "explanation": "Les versets 1 Chroniques 1.34-36 donnent cette chaîne : Isaac, Ésaü, Éliphaz, puis Théman.",
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Ésaü",
+          "right": "fils d'Isaac"
+        },
+        {
+          "left": "Éliphaz",
+          "right": "fils d'Ésaü"
+        },
+        {
+          "left": "Théman",
+          "right": "fils d'Éliphaz"
+        }
+      ],
+      "reference": "1 Chroniques 1.34-36",
+      "verse_start": 34,
+      "verse_end": 36,
+      "tags": [
+        "ésaü",
+        "édom",
+        "généalogie"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets dans l'ordre les rois d'Édom tels qu'ils se succèdent dans le texte.",
+      "id": "1Chr-01-008",
+      "explanation": "Selon 1 Chroniques 1.43-46, Béla régna en premier, puis Jobab, puis Huscham, puis Hadad fils de Bedad.",
+      "chapter": 1,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Béla",
+        "Jobab",
+        "Huscham",
+        "Hadad"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 1.46-50",
+      "verse_start": 46,
+      "verse_end": 50,
+      "tags": [
+        "édom",
+        "rois"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Combien de tribus d'Israël sont énumérées au début du chapitre 2 ?",
+      "id": "1Chr-02-001",
+      "explanation": "Les versets 1 et 2 nomment les douze fils de Jacob, origine des douze tribus (1 Chroniques 2.1-2).",
+      "chapter": 2,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Les fils d'Israël sont énumérés en deux versets.",
+      "reference": "1 Chroniques 2.1-2",
+      "verse_start": 1,
+      "choices": [
+        "Six",
+        "Douze",
+        "Dix",
+        "Quatorze"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "genealogie",
+        "tribus"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel fils de Juda fut mis à mort par l'Éternel à cause de sa méchanceté ?",
+      "id": "1Chr-02-002",
+      "explanation": "Il est dit qu'Er, premier-né de Juda, était méchant aux yeux de l'Éternel, qui le fit mourir (1 Chroniques 2.3).",
+      "chapter": 2,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Le premier-né de Juda est au centre du verset.",
+      "reference": "1 Chroniques 2.3",
+      "verse_start": 3,
+      "choices": [
+        "Schéla",
+        "Onan",
+        "Er",
+        "Pérets"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "juda",
+        "jugement"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle femme donna naissance à Pérets et Zérach ?",
+      "id": "1Chr-02-003",
+      "explanation": "Tamar, belle-fille de Juda, enfanta Pérets et Zérach (1 Chroniques 2.4).",
+      "chapter": 2,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "C'est la belle-fille de Juda qui est nommée.",
+      "reference": "1 Chroniques 2.4",
+      "verse_start": 4,
+      "choices": [
+        "Abigaïl",
+        "Tamar",
+        "Abija",
+        "Azuba"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "juda",
+        "femmes"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le fils de Boaz dans cette lignée menant à David ?",
+      "id": "1Chr-02-004",
+      "explanation": "Boaz engendra Obed, qui engendra Isaï (1 Chroniques 2.12).",
+      "chapter": 2,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Suivez la lignée de Boaz vers Isaï.",
+      "reference": "1 Chroniques 2.10-12",
+      "verse_start": 10,
+      "choices": [
+        "Salma",
+        "Obed",
+        "Isaï",
+        "Nachschon"
+      ],
+      "verse_end": 12,
+      "tags": [
+        "davidide",
+        "genealogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel rang occupe David parmi les fils d'Isaï ?",
+      "id": "1Chr-02-005",
+      "explanation": "David est le septième fils d'Isaï (1 Chroniques 2.15).",
+      "chapter": 2,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Comptez les fils d'Isaï dans l'ordre.",
+      "reference": "1 Chroniques 2.13-15",
+      "verse_start": 13,
+      "choices": [
+        "Le premier",
+        "Le cinquième",
+        "Le septième",
+        "Le dernier"
+      ],
+      "verse_end": 15,
+      "tags": [
+        "david",
+        "famille"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel fils de Carmi troubla Israël par sa désobéissance concernant les choses vouées à l'interdit ?",
+      "id": "1Chr-02-006",
+      "explanation": "Acar troubla Israël en commettant une infidélité au sujet des choses dévouées par interdit (1 Chroniques 2.7).",
+      "chapter": 2,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Le fils de Carmi est nommé dans ce verset.",
+      "reference": "1 Chroniques 2.7",
+      "verse_start": 7,
+      "choices": [
+        "Acar",
+        "Éthan",
+        "Zimri",
+        "Hetsron"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "carmi",
+        "infidelite"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel nom désigne la femme que Caleb prit après la mort d'Azuba ?",
+      "id": "1Chr-02-007",
+      "explanation": "Après la mort d'Azuba, Caleb prit Éphrath, qui lui enfanta Hur (1 Chroniques 2.19).",
+      "chapter": 2,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Lisez ce qui suit la mort d'Azuba.",
+      "reference": "1 Chroniques 2.18-19",
+      "verse_start": 18,
+      "choices": [
+        "Jerioth",
+        "Éphrath",
+        "Abija",
+        "Athara"
+      ],
+      "verse_end": 19,
+      "tags": [
+        "caleb",
+        "mariage"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associez chaque personne à son rôle dans la lignée de Juda.",
+      "id": "1Chr-02-008",
+      "explanation": "Er est mort pour sa méchanceté, Tamar enfanta Pérets, qui est un fils de Juda (1 Chroniques 2.3-4).",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Er",
+          "right": "premier-né de Juda, mis à mort"
+        },
+        {
+          "left": "Tamar",
+          "right": "belle-fille de Juda, mère de Pérets"
+        },
+        {
+          "left": "Pérets",
+          "right": "fils de Tamar et ancêtre de lignée"
+        }
+      ],
+      "reference": "1 Chroniques 2.3-4",
+      "verse_start": 3,
+      "verse_end": 4,
+      "tags": [
+        "juda",
+        "personnes"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage à sa place dans l'histoire de Schéschan.",
+      "id": "1Chr-02-009",
+      "explanation": "Schéschan n'eut pas de fils, il donna sa fille à Jarcha, son esclave égyptien, dont naquit Attaï (1 Chroniques 2.34-35).",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Schéschan",
+          "right": "n'eut point de fils mais des filles"
+        },
+        {
+          "left": "Jarcha",
+          "right": "esclave égyptien"
+        },
+        {
+          "left": "Attaï",
+          "right": "fils né de la fille de Schéschan et de Jarcha"
+        }
+      ],
+      "reference": "1 Chroniques 2.34-35",
+      "verse_start": 34,
+      "verse_end": 35,
+      "tags": [
+        "schéschan",
+        "personnes"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remettez ces générations dans l'ordre de la lignée, en partant d'Attaï.",
+      "id": "1Chr-02-010",
+      "explanation": "La lignée descend d'Attaï à Nathan, puis Zabad, Éphlal et Obed (1 Chroniques 2.36-37).",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Nathan",
+        "Zabad",
+        "Éphlal",
+        "Obed"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 2.36-41",
+      "verse_start": 36,
+      "verse_end": 41,
+      "tags": [
+        "genealogie",
+        "ordre"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Mettez ces étapes dans l'ordre chronologique de la généalogie de Hetsron et de Jaïr.",
+      "id": "1Chr-02-011",
+      "explanation": "Hetsron prend la fille de Makir, qui lui enfante Segub ; Segub engendre Jaïr, qui possède vingt-trois villes (1 Chroniques 2.21-22).",
+      "chapter": 2,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Hetsron prend la fille de Makir",
+        "Segub naît",
+        "Jaïr naît",
+        "Jaïr reçoit vingt-trois villes"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 2.21-22",
+      "verse_start": 21,
+      "verse_end": 22,
+      "tags": [
+        "hetsron",
+        "jaïr"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : Amnon, le premier-né de David, est né d'Abigaïl de Carmel.",
+      "id": "1Chr-03-001",
+      "explanation": "Amnon est né d'Achinoam de Jizreel ; Abigaïl de Carmel est la mère de Daniel (1 Chroniques 3.1).",
+      "chapter": 3,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": "Regarde les mères citées pour les deux premiers fils.",
+      "reference": "1 Chroniques 3.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "tags": [
+        "David",
+        "fils",
+        "Hébron"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : David a régné à Hébron pendant trente-trois ans avant de s'établir à Jérusalem.",
+      "id": "1Chr-03-002",
+      "explanation": "David a régné sept ans et six mois à Hébron, puis trente-trois ans à Jérusalem (1 Chroniques 3.4).",
+      "chapter": 3,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 3.4",
+      "verse_start": 4,
+      "verse_end": 4,
+      "tags": [
+        "David",
+        "règne",
+        "Hébron",
+        "Jérusalem"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Tamar, sœur des fils de David, est mentionnée dans cette généalogie.",
+      "id": "1Chr-03-003",
+      "explanation": "Le verset précise que Tamar était leur sœur (1 Chroniques 3.9).",
+      "chapter": 3,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 3.9",
+      "verse_start": 9,
+      "verse_end": 9,
+      "tags": [
+        "David",
+        "Tamar",
+        "famille"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fils de Salomon qui lui succède sur le trône est ____.",
+      "id": "1Chr-03-004",
+      "explanation": "Roboam est le premier fils de Salomon nommé dans la liste (1 Chroniques 3.10).",
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 3.10",
+      "verse_start": 10,
+      "choices": [
+        "Roboam",
+        "Abija",
+        "Asa",
+        "Josaphat"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "Salomon",
+        "Roboam",
+        "rois"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le roi Achaz eut pour fils ____, qui régna après lui.",
+      "id": "1Chr-03-005",
+      "explanation": "Après Achaz vient Ézéchias, son fils (1 Chroniques 3.13).",
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 3.13",
+      "verse_start": 13,
+      "choices": [
+        "Ézéchias",
+        "Manassé",
+        "Amon",
+        "Josias"
+      ],
+      "verse_end": 13,
+      "tags": [
+        "Achaz",
+        "Ézéchias",
+        "rois"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque personnage à son lien de parenté avec le roi Josias.",
+      "id": "1Chr-03-006",
+      "explanation": "Josias eut quatre fils dont Jochanan (premier-né), Jojakim et Sédécias (1 Chroniques 3.15).",
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": "Le verset 15 énumère les fils de Josias par rang de naissance.",
+      "pairs": [
+        {
+          "left": "Jochanan",
+          "right": "fils aîné de Josias"
+        },
+        {
+          "left": "Jojakim",
+          "right": "deuxième fils de Josias"
+        },
+        {
+          "left": "Sédécias",
+          "right": "troisième fils de Josias"
+        }
+      ],
+      "reference": "1 Chroniques 3.15-16",
+      "verse_start": 15,
+      "verse_end": 16,
+      "tags": [
+        "Josias",
+        "fils",
+        "rois de Juda"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets dans l'ordre de la généalogie ces descendants de Jéconias.",
+      "id": "1Chr-03-007",
+      "explanation": "Assir est le premier nommé, suivi de son fils Schealthiel, puis Malkiram et Pedaja (1 Chroniques 3.17-18).",
+      "chapter": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Assir",
+        "Schealthiel",
+        "Malkiram",
+        "Pedaja"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 3.17-18",
+      "verse_start": 17,
+      "verse_end": 18,
+      "tags": [
+        "Jéconias",
+        "généalogie",
+        "exil"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Qui est le père de Zorobabel selon cette généalogie ?",
+      "id": "1Chr-03-008",
+      "explanation": "Zorobabel est fils de Pedaja (1 Chroniques 3.19).",
+      "chapter": 3,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 3.19",
+      "verse_start": 19,
+      "choices": [
+        "Pedaja",
+        "Schealthiel",
+        "Jéconias",
+        "Schimeï"
+      ],
+      "verse_end": 19,
+      "tags": [
+        "Zorobabel",
+        "généalogie",
+        "exil"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lequel de ces noms n'est pas l'un des fils de Juda mentionnés en 1 Chroniques 4.1 ?",
+      "id": "1Chr-04-001",
+      "explanation": "Les fils de Juda cités sont Pérets, Hetsron, Carmi, Hur et Schobal ; Jaebets apparaît plus loin, au verset 9.",
+      "chapter": 4,
+      "answer": 3,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Le verset énumère les premiers fils de Juda.",
+      "reference": "1 Chroniques 4.1",
+      "verse_start": 1,
+      "choices": [
+        "Pérets",
+        "Hetsron",
+        "Carmi",
+        "Jaebets"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "généalogie",
+        "Juda"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Selon 1 Chroniques 4.10, que demande Jaebets à Dieu ?",
+      "id": "1Chr-04-002",
+      "explanation": "Jaebets invoque le Dieu d'Israël pour la bénédiction, l'extension de ses limites et la protection contre la souffrance (1 Chroniques 4.10).",
+      "chapter": 4,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 4.9-10",
+      "verse_start": 9,
+      "choices": [
+        "La sagesse pour gouverner le pays",
+        "Qu'il le bénisse, étende ses limites et le préserve du malheur",
+        "La victoire sur les Amalécites",
+        "Une longue vie et de nombreux fils"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "prière",
+        "Jaebets"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel métier exerçaient les habitants mentionnés en 1 Chroniques 4.23 qui demeuraient près du roi ?",
+      "id": "1Chr-04-003",
+      "explanation": "Le verset 23 désigne ces hommes comme des potiers, habitant plantations et parcs et travaillant pour le roi.",
+      "chapter": 4,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 4.23",
+      "verse_start": 23,
+      "choices": [
+        "Charpentiers",
+        "Potiers",
+        "Bergers",
+        "Orfèvres"
+      ],
+      "verse_end": 23,
+      "tags": [
+        "métiers",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "En 1 Chroniques 4.27, combien de fils Schimeï a-t-il eus ?",
+      "id": "1Chr-04-004",
+      "explanation": "Le verset précise que Schimeï eut seize fils et six filles.",
+      "chapter": 4,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 4.27",
+      "verse_start": 27,
+      "choices": [
+        "Six",
+        "Seize",
+        "Douze",
+        "Cinq"
+      ],
+      "verse_end": 27,
+      "tags": [
+        "généalogie",
+        "Siméon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des fils de Siméon partirent vers la montagne de ____ au nombre de cinq cents hommes.",
+      "id": "1Chr-04-005",
+      "explanation": "Les versets 42-43 mentionnent la montagne de Séir comme destination de ce groupe de Siméonites.",
+      "chapter": 4,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 4.42-43",
+      "verse_start": 42,
+      "choices": [
+        "Séir",
+        "Hébron",
+        "Carmel",
+        "Sinaï"
+      ],
+      "verse_end": 43,
+      "tags": [
+        "géographie",
+        "Siméon"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associez chaque fils de Siméon ou de ses descendants à sa place dans la généalogie.",
+      "id": "1Chr-04-006",
+      "explanation": "Les versets 24 à 26 donnent cette filiation descendant de Siméon jusqu'à Mischma et Hammuel.",
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Nemuel",
+          "right": "fils de Siméon"
+        },
+        {
+          "left": "Saül",
+          "right": "fils de Siméon"
+        },
+        {
+          "left": "Schallum",
+          "right": "fils de Saül"
+        },
+        {
+          "left": "Hammuel",
+          "right": "fils de Mischma"
+        }
+      ],
+      "reference": "1 Chroniques 4.24-26",
+      "verse_start": 24,
+      "verse_end": 26,
+      "tags": [
+        "généalogie",
+        "Siméon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage à la liste dont il fait partie dans les versets 16 et 17.",
+      "id": "1Chr-04-007",
+      "explanation": "Les versets 16 et 17 listent les fils de Jehalléleel, les fils d'Esdras et les enfants de Méred.",
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Ziph",
+          "right": "fils de Jehalléleel"
+        },
+        {
+          "left": "Asareel",
+          "right": "fils de Jehalléleel"
+        },
+        {
+          "left": "Jéther",
+          "right": "fils d'Esdras"
+        },
+        {
+          "left": "Miriam",
+          "right": "fille de Méred"
+        }
+      ],
+      "reference": "1 Chroniques 4.16-17",
+      "verse_start": 16,
+      "verse_end": 17,
+      "tags": [
+        "généalogie",
+        "Juda"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre les étapes de la prière de Jaebets, selon 1 Chroniques 4.9-10.",
+      "id": "1Chr-04-008",
+      "explanation": "Le nom est donné au verset 9, puis la prière et enfin l'exaucement au verset 10.",
+      "chapter": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Sa mère lui donne le nom de Jaebets",
+        "Jaebets invoque le Dieu d'Israël",
+        "Jaebets demande la bénédiction et la protection",
+        "Dieu accorde ce qu'il avait demandé"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 4.9-10",
+      "verse_start": 9,
+      "verse_end": 10,
+      "tags": [
+        "chronologie",
+        "Jaebets"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : selon 1 Chroniques 4.40, les anciens habitants de la région descendaient de Cham.",
+      "id": "1Chr-04-009",
+      "explanation": "Le verset 40 précise que ceux qui habitaient auparavant ce pays descendaient de Cham.",
+      "chapter": 4,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 4.40-41",
+      "verse_start": 40,
+      "verse_end": 41,
+      "tags": [
+        "peuples",
+        "géographie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : selon 1 Chroniques 4.39, ces hommes allèrent chercher des pâturages du côté de Béthléhem.",
+      "id": "1Chr-04-010",
+      "explanation": "Le verset 39 dit qu'ils allèrent du côté de Guedor jusqu'à l'orient de la vallée, et non vers Béthléhem.",
+      "chapter": 4,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 4.39",
+      "verse_start": 39,
+      "verse_end": 39,
+      "tags": [
+        "géographie",
+        "pâturages"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Remettez dans l'ordre les événements concernant le droit d'aînesse de Ruben.",
+      "id": "1Chr-05-001",
+      "explanation": "Ruben perd son droit d'aînesse après avoir souillé la couche de son père (1 Chroniques 5.1), puis la prééminence de Juda et le droit d'aînesse de Joseph sont rappelés (5.2).",
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Ruben souille la couche de son père",
+        "Le droit d'aînesse est donné aux fils de Joseph",
+        "Juda devient puissant parmi ses frères",
+        "Un prince est issu de Juda"
+      ],
+      "passage_hint": "Lisez les versets 1 et 2 pour repérer ce qui arrive d'abord à Ruben.",
+      "reference": "1 Chroniques 5.1-2",
+      "verse_start": 1,
+      "verse_end": 2,
+      "tags": [
+        "Ruben",
+        "aînesse",
+        "chronologie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre les faits liés à la déportation de Béera et de sa famille.",
+      "id": "1Chr-05-002",
+      "explanation": "Béera est emmené en captivité (5.6), ses frères sont enregistrés (5.7), puis Béla est présenté et habite à Aroër (5.8).",
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Béera est emmené captif par Tilgath-Pilnéser",
+        "Béla, fils d'Azaz, est mentionné dans la généalogie",
+        "Béla habite à Aroër",
+        "Les descendants de Béera sont enregistrés selon leurs générations"
+      ],
+      "passage_hint": "Repérez l'ordre des mentions dans les versets 6 à 8.",
+      "reference": "1 Chroniques 5.6-8",
+      "verse_start": 6,
+      "verse_end": 8,
+      "tags": [
+        "Béera",
+        "généalogie",
+        "captivité"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien d'hommes de guerre les Rubénites, les Gadites et la demi-tribu de Manassé comptaient-ils, selon ce verset ?",
+      "id": "1Chr-05-003",
+      "explanation": "Le verset 18 mentionne quarante-quatre mille sept cent soixante hommes aptes au combat.",
+      "chapter": 5,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 5.18",
+      "verse_start": 18,
+      "choices": [
+        "Quarante-quatre mille sept cent soixante",
+        "Quatre-vingt-dix mille",
+        "Vingt-deux mille six cents",
+        "Cinquante mille cent"
+      ],
+      "verse_end": 18,
+      "tags": [
+        "recensement",
+        "guerriers",
+        "Ruben"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "À qui les tribus attribuent-elles leur victoire contre les Hagaréniens, d'après ce verset ?",
+      "id": "1Chr-05-004",
+      "explanation": "Ils crièrent à Dieu pendant le combat et furent exaucés parce qu'ils s'étaient confiés en lui (1 Chroniques 5.20).",
+      "chapter": 5,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 5.20",
+      "verse_start": 20,
+      "choices": [
+        "À leurs propres chars de guerre",
+        "À l'alliance avec le roi d'Assyrie",
+        "À Dieu, auquel ils ont crié pendant le combat",
+        "Au hasard du combat"
+      ],
+      "verse_end": 20,
+      "tags": [
+        "prière",
+        "victoire",
+        "Hagaréniens"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Selon ce verset, pourquoi le nombre de morts fut-il si élevé lors de ce combat ?",
+      "id": "1Chr-05-005",
+      "explanation": "Le verset 22 déclare explicitement que le combat venait de Dieu, d'où les nombreux morts.",
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 5.22",
+      "verse_start": 22,
+      "choices": [
+        "Parce que les Hagaréniens étaient plus nombreux",
+        "Parce que le combat venait de Dieu",
+        "Parce que les tribus manquaient d'armes",
+        "Parce que la nuit était tombée"
+      ],
+      "verse_end": 22,
+      "tags": [
+        "Dieu",
+        "combat",
+        "Hagaréniens"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle faute est reprochée aux tribus transjordaniennes dans ce verset ?",
+      "id": "1Chr-05-006",
+      "explanation": "Le verset 25 les accuse d'avoir péché contre le Dieu de leurs pères et de s'être prostitués après les dieux des peuples du pays.",
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 5.25",
+      "verse_start": 25,
+      "choices": [
+        "Elles ont refusé de combattre",
+        "Elles ont péché contre le Dieu de leurs pères en se prostituant aux dieux du pays",
+        "Elles ont trahi leur roi",
+        "Elles ont pillé le temple"
+      ],
+      "verse_end": 25,
+      "tags": [
+        "idolâtrie",
+        "péché",
+        "Ruben"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le Dieu d'Israël excita l'esprit de Pul, roi d'____, qui emmena les tribus captives.",
+      "id": "1Chr-05-007",
+      "explanation": "Le verset 26 mentionne Pul, roi d'Assyrie, et Tilgath-Pilnéser, roi d'Assyrie, comme instruments de la déportation.",
+      "chapter": 5,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 5.26",
+      "verse_start": 26,
+      "choices": [
+        "Babylone",
+        "Assyrie",
+        "Égypte",
+        "Moab"
+      ],
+      "verse_end": 26,
+      "tags": [
+        "Assyrie",
+        "captivité",
+        "Pul"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : les Rubénites, les Gadites et la demi-tribu de Manassé ont été emmenés captifs jusqu'au fleuve de Gozan, où ils sont demeurés jusqu'à ce jour.",
+      "id": "1Chr-05-008",
+      "explanation": "Le verset 26 affirme que ces tribus furent conduites au fleuve de Gozan, où elles sont demeurées jusqu'à ce jour.",
+      "chapter": 5,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 5.26",
+      "verse_start": 26,
+      "verse_end": 26,
+      "tags": [
+        "captivité",
+        "Gozan"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Associez chaque chef de la demi-tribu de Manassé à sa qualité mentionnée.",
+      "id": "1Chr-05-009",
+      "explanation": "Le verset 24 présente les chefs de Manassé comme vaillants hommes, gens de renom et chefs des maisons de leurs pères.",
+      "chapter": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": "Les versets 24 qualifient ces chefs de vaillants hommes et de gens de renom.",
+      "pairs": [
+        {
+          "left": "Épher",
+          "right": "vaillant homme, chef de maison de son père"
+        },
+        {
+          "left": "Jischeï",
+          "right": "homme de renom"
+        },
+        {
+          "left": "Azriel",
+          "right": "chef de maison de son père"
+        }
+      ],
+      "reference": "1 Chroniques 5.24",
+      "verse_start": 24,
+      "verse_end": 24,
+      "tags": [
+        "Manassé",
+        "chefs",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lévi eut trois fils : Guerschom, Kehath et ____.",
+      "id": "1Chr-06-001",
+      "explanation": "Les trois fils de Lévi sont Guerschom, Kehath et Merari (1 Chroniques 6.1).",
+      "chapter": 6,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 6.1",
+      "verse_start": 1,
+      "choices": [
+        "Merari",
+        "Libni",
+        "Jitsehar",
+        "Uziel"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "lévites",
+        "généalogie"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Marie, la sœur de Moïse et d'Aaron, est mentionnée dans cette généalogie.",
+      "id": "1Chr-06-002",
+      "explanation": "1 Chroniques 6.3 cite « et Marie » parmi les enfants d'Amram.",
+      "chapter": 6,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 6.3",
+      "verse_start": 3,
+      "verse_end": 3,
+      "tags": [
+        "généalogie",
+        "famille de Moïse"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Lequel de ces noms n'est PAS un fils d'Aaron cité au verset 3 ?",
+      "id": "1Chr-06-003",
+      "explanation": "Les fils d'Aaron sont Nadab, Abihu, Éléazar et Ithamar ; Phinées est le fils d'Éléazar (verset 4).",
+      "chapter": 6,
+      "answer": 3,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Verset 3, deuxième phrase.",
+      "reference": "1 Chroniques 6.3",
+      "verse_start": 3,
+      "choices": [
+        "Nadab",
+        "Abihu",
+        "Éléazar",
+        "Phinées"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "sacerdoce",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre la transmission généalogique de la lignée sacerdotale.",
+      "id": "1Chr-06-004",
+      "explanation": "Chaque génération suit la précédente selon 1 Chroniques 6.4-5.",
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Éléazar engendra Phinées",
+        "Phinées engendra Abischua",
+        "Abischua engendra Bukki",
+        "Bukki engendra Uzzi"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 6.4-5",
+      "verse_start": 4,
+      "verse_end": 5,
+      "tags": [
+        "généalogie",
+        "sacerdoce"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel roi fit bâtir la maison de l'Éternel dans laquelle Azaria exerça le sacerdoce ?",
+      "id": "1Chr-06-005",
+      "explanation": "1 Chroniques 6.10 précise que la maison fut bâtie par Salomon à Jérusalem.",
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Verset 10, fin de phrase.",
+      "reference": "1 Chroniques 6.10",
+      "verse_start": 10,
+      "choices": [
+        "David",
+        "Salomon",
+        "Ézéchias",
+        "Josias"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "temple",
+        "Salomon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Jehotsadak partit lorsque l'Éternel emmena Juda et Jérusalem en captivité par ____.",
+      "id": "1Chr-06-006",
+      "explanation": "1 Chroniques 6.15 nomme Nebucadnetsar comme instrument de la captivité.",
+      "chapter": 6,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 6.15",
+      "verse_start": 15,
+      "choices": [
+        "Nebucadnetsar",
+        "Sanchérib",
+        "Pharaon Néko",
+        "Cyrus"
+      ],
+      "verse_end": 15,
+      "tags": [
+        "exil",
+        "Nebucadnetsar"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associe chaque fils de Lévi à sa lignée.",
+      "id": "1Chr-06-007",
+      "explanation": "Les fils de chaque branche lévitique sont énumérés aux versets 17 à 19.",
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Guerschom",
+          "right": "Libni et Schimeï"
+        },
+        {
+          "left": "Kehath",
+          "right": "Amram, Jitsehar, Hébron et Uziel"
+        },
+        {
+          "left": "Merari",
+          "right": "Machli et Muschi"
+        }
+      ],
+      "reference": "1 Chroniques 6.19",
+      "verse_start": 19,
+      "verse_end": 19,
+      "tags": [
+        "lévites",
+        "familles"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui établit ces hommes pour diriger le chant dans la maison de l'Éternel ?",
+      "id": "1Chr-06-008",
+      "explanation": "Le verset 31 indique que David établit les responsables du chant.",
+      "chapter": 6,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Verset 31.",
+      "reference": "1 Chroniques 6.31-32",
+      "verse_start": 31,
+      "choices": [
+        "Salomon",
+        "Moïse",
+        "David",
+        "Asaph"
+      ],
+      "verse_end": 32,
+      "tags": [
+        "musique",
+        "David"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel chantre lévite est présenté comme fils de Joël et petit-fils de Samuel ?",
+      "id": "1Chr-06-009",
+      "explanation": "Héman, le chantre, est fils de Joël, fils de Samuel (1 Chroniques 6.33).",
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Verset 33.",
+      "reference": "1 Chroniques 6.33",
+      "verse_start": 33,
+      "choices": [
+        "Asaph",
+        "Héman",
+        "Éthan",
+        "Koré"
+      ],
+      "verse_end": 33,
+      "tags": [
+        "chantres",
+        "lévites"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui se tenait à la droite d'Héman dans le service du chant ?",
+      "id": "1Chr-06-010",
+      "explanation": "Le verset 39 nomme Asaph, frère d'Héman, qui se tenait à sa droite.",
+      "chapter": 6,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Verset 39.",
+      "reference": "1 Chroniques 6.39",
+      "verse_start": 39,
+      "choices": [
+        "Éthan",
+        "Asaph",
+        "Koré",
+        "Assir"
+      ],
+      "verse_end": 39,
+      "tags": [
+        "chantres",
+        "Asaph"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remets dans l'ordre les ascendants d'Héman en remontant vers le haut de la généalogie.",
+      "id": "1Chr-06-011",
+      "explanation": "Selon les versets 34 à 37, la lignée d'Héman remonte par Jerocham, Éliel et d'autres jusqu'à Samuel.",
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Éliel",
+        "Jerocham",
+        "Elkana",
+        "Samuel"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 6.34-37",
+      "verse_start": 34,
+      "verse_end": 37,
+      "tags": [
+        "chantres",
+        "généalogie"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Associe chaque ancêtre à son rang dans la lignée d'Héman.",
+      "id": "1Chr-06-012",
+      "explanation": "Verset 38 donne la descente : Jitsehar, Kehath, Lévi, Israël.",
+      "chapter": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Jitsehar",
+          "right": "fils de Kehath"
+        },
+        {
+          "left": "Kehath",
+          "right": "fils de Lévi"
+        },
+        {
+          "left": "Lévi",
+          "right": "fils d'Israël"
+        }
+      ],
+      "reference": "1 Chroniques 6.38",
+      "verse_start": 38,
+      "verse_end": 38,
+      "tags": [
+        "généalogie",
+        "lévites"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : Issacar eut quatre fils nommés Thola, Pua, Jaschub et Schimron.",
+      "id": "1Chr-07-001",
+      "explanation": "Le verset 1 énumère exactement quatre fils d'Issacar : Thola, Pua, Jaschub et Schimron (1 Chroniques 7.1).",
+      "chapter": 7,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 7.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "tags": [
+        "Issacar",
+        "généalogie"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel fils de Jizrachja figure dans la liste donnée au verset 3 ?",
+      "id": "1Chr-07-002",
+      "explanation": "Les fils de Jizrachja sont Micaël, Abdias, Joël et Jischija (1 Chroniques 7.3).",
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Regarde la descendance d'Uzzi.",
+      "reference": "1 Chroniques 7.3",
+      "verse_start": 3,
+      "choices": [
+        "Micaël",
+        "Béla",
+        "Jediaël",
+        "Benjamin"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "Issacar",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Benjamin eut trois fils mentionnés au verset 6, dont Béla, Béker et Jediaël.",
+      "id": "1Chr-07-003",
+      "explanation": "Le verset 6 nomme Béla, Béker et Jediaël, trois fils de Benjamin (1 Chroniques 7.6).",
+      "chapter": 7,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 7.6",
+      "verse_start": 6,
+      "verse_end": 6,
+      "tags": [
+        "Benjamin",
+        "généalogie"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Qui est nommé comme fils d'Acher au verset 12 ?",
+      "id": "1Chr-07-004",
+      "explanation": "Le verset 12 mentionne Huschim, fils d'Acher, à côté de Schuppim et Huppim, fils d'Ir (1 Chroniques 7.12).",
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Cherche le nom associé à Acher.",
+      "reference": "1 Chroniques 7.12",
+      "verse_start": 12,
+      "choices": [
+        "Huschim",
+        "Schuppim",
+        "Huppim",
+        "Ir"
+      ],
+      "verse_end": 12,
+      "tags": [
+        "Aser",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est l'origine de Makir, père de Galaad, selon le verset 14 ?",
+      "id": "1Chr-07-005",
+      "explanation": "Asriel et Makir sont enfantés par la concubine syrienne de Manassé (1 Chroniques 7.14).",
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Pense à la mère de ces fils de Manassé.",
+      "reference": "1 Chroniques 7.14",
+      "verse_start": 14,
+      "choices": [
+        "Il est né d'une concubine syrienne de Manassé",
+        "Il est né de Tselophchad",
+        "Il est né d'Éphraïm",
+        "Il est né d'une femme de Huppim"
+      ],
+      "verse_end": 14,
+      "tags": [
+        "Manassé",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel descendant d'Éphraïm est nommé en premier au verset 20 ?",
+      "id": "1Chr-07-006",
+      "explanation": "Le verset 20 commence la généalogie d'Éphraïm par Schutélach (1 Chroniques 7.20).",
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Il s'agit du premier nom après « Fils d'Éphraïm ».",
+      "reference": "1 Chroniques 7.20",
+      "verse_start": 20,
+      "choices": [
+        "Schutélach",
+        "Béred",
+        "Thachath",
+        "Éleada"
+      ],
+      "verse_end": 20,
+      "tags": [
+        "Éphraïm",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au verset 21, les hommes de Gath, nés dans le pays, tuèrent les fils d'Éphraïm parce qu'ils étaient descendus pour prendre leurs ____.",
+      "id": "1Chr-07-007",
+      "explanation": "Le verset 21 précise qu'ils étaient descendus pour prendre leurs troupeaux (1 Chroniques 7.21).",
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 7.21",
+      "verse_start": 21,
+      "choices": [
+        "troupeaux",
+        "greniers",
+        "navires",
+        "chars"
+      ],
+      "verse_end": 21,
+      "tags": [
+        "Éphraïm",
+        "Gath"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel nom Éphraïm donne-t-il à son fils au verset 23, en lien avec le malheur de sa maison ?",
+      "id": "1Chr-07-008",
+      "explanation": "Éphraïm appelle son fils Beria, car le malheur était dans sa maison (1 Chroniques 7.23).",
+      "chapter": 7,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Le nom évoque le malheur.",
+      "reference": "1 Chroniques 7.23",
+      "verse_start": 23,
+      "choices": [
+        "Beria",
+        "Schééra",
+        "Réphach",
+        "Nun"
+      ],
+      "verse_end": 23,
+      "tags": [
+        "Éphraïm",
+        "nom"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque nom à sa place dans la généalogie d'Aser au verset 30.",
+      "id": "1Chr-07-009",
+      "explanation": "Jimna, Jischva, Jischvi et Beria sont fils d'Aser ; Sérach est leur sœur (1 Chroniques 7.30).",
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Jimna",
+          "right": "fils d'Aser"
+        },
+        {
+          "left": "Sérach",
+          "right": "sœur d'Aser"
+        },
+        {
+          "left": "Beria",
+          "right": "fils d'Aser"
+        }
+      ],
+      "reference": "1 Chroniques 7.30",
+      "verse_start": 30,
+      "verse_end": 30,
+      "tags": [
+        "Aser",
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre les éléments de la description finale des fils d'Aser au verset 40 : d'abord les chefs des maisons de leurs pères, puis...",
+      "id": "1Chr-07-010",
+      "explanation": "Le verset 40 énumère dans cet ordre : chefs des maisons, hommes d'élite, chefs des princes, puis le nombre de vingt-six mille hommes (1 Chroniques 7.40).",
+      "chapter": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "chefs des maisons de leurs pères",
+        "hommes d'élite et vaillants",
+        "chefs des princes",
+        "vingt-six mille hommes en état de porter les armes"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 7.40",
+      "verse_start": 40,
+      "verse_end": 40,
+      "tags": [
+        "Aser",
+        "dénombrement"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : Béla est le premier-né de Benjamin.",
+      "id": "1Chr-08-001",
+      "explanation": "Benjamin engendra Béla, son premier-né (1 Chroniques 8.1).",
+      "chapter": 8,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": "Généalogie de Benjamin",
+      "reference": "1 Chroniques 8.1-2",
+      "verse_start": 1,
+      "verse_end": 2,
+      "tags": [
+        "généalogie",
+        "Benjamin"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Guéra transporta les fils d'Échud à Manachath.",
+      "id": "1Chr-08-002",
+      "explanation": "Guéra, qui les transporta, est mentionné en 1 Chroniques 8.7 après les fils d'Échud (8.6).",
+      "chapter": 8,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 8.6-7",
+      "verse_start": 6,
+      "verse_end": 7,
+      "tags": [
+        "généalogie",
+        "Manachath"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Elpaal est un fils de Huschim.",
+      "id": "1Chr-08-003",
+      "explanation": "Huschim eut Abithub et Elpaal : Elpaal est fils de Huschim, donc l'affirmation est vraie, à vérifier attentivement dans le verset 8.11.",
+      "chapter": 8,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 8.11",
+      "verse_start": 11,
+      "verse_end": 11,
+      "tags": [
+        "généalogie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage à son lien de filiation direct.",
+      "id": "1Chr-08-004",
+      "explanation": "Saül engendra Jonathan et Abinadab ; Ner engendra Kis, père de Saül (1 Chroniques 8.33).",
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Jonathan",
+          "right": "fils de Saül"
+        },
+        {
+          "left": "Abinadab",
+          "right": "fils de Saül"
+        },
+        {
+          "left": "Kis",
+          "right": "père de Saül"
+        }
+      ],
+      "reference": "1 Chroniques 8.33",
+      "verse_start": 33,
+      "verse_end": 33,
+      "tags": [
+        "généalogie",
+        "Saül"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le père de Gabaon habitait à Gabaon, et sa femme se nommait ____.",
+      "id": "1Chr-08-005",
+      "explanation": "Le nom de la femme du père de Gabaon est Maaca (1 Chroniques 8.29).",
+      "chapter": 8,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 8.29",
+      "verse_start": 29,
+      "choices": [
+        "Maaca",
+        "Rachel",
+        "Ruth",
+        "Abigaïl"
+      ],
+      "verse_end": 29,
+      "tags": [
+        "personnages",
+        "Gabaon"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de descendants les fils d'Ulam compte-t-on, selon le texte ?",
+      "id": "1Chr-08-006",
+      "explanation": "Les fils d'Ulam eurent cent cinquante fils et petits-fils (1 Chroniques 8.40).",
+      "chapter": 8,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Les vaillants hommes de Benjamin",
+      "reference": "1 Chroniques 8.40",
+      "verse_start": 40,
+      "choices": [
+        "Cinquante",
+        "Cent",
+        "Cent cinquante",
+        "Deux cents"
+      ],
+      "verse_end": 40,
+      "tags": [
+        "généalogie",
+        "Ulam"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Remettez dans l'ordre les étapes de l'histoire des fils d'Échud, d'après le récit.",
+      "id": "1Chr-08-007",
+      "explanation": "Le texte présente d'abord les chefs de famille de Guéba (v. 6), puis leur transport à Manachath, puis l'énumération de Naaman, Achija et Guéra (v. 7) — Guéra engendre ensuite Uzza et Achichud (1 Chroniques 8.7).",
+      "chapter": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Les fils d'Échud sont chefs de famille à Guéba",
+        "Ils sont transportés à Manachath",
+        "Guéra transporte ses frères et engendre Uzza et Achichud",
+        "Naaman, Achija et Guéra sont nommés"
+      ],
+      "passage_hint": "Commencez au verset 6 et lisez jusqu'au verset 7.",
+      "reference": "1 Chroniques 8.6-7",
+      "verse_start": 6,
+      "verse_end": 7,
+      "tags": [
+        "généalogie",
+        "Benjamin",
+        "Échud",
+        "Manachath"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour quelle raison Juda fut-il emmené captif à Babylone, selon 1 Chroniques 9.1 ?",
+      "id": "1Chr-09-001",
+      "explanation": "Le verset attribue la captivité de Juda à ses infidélités envers Dieu (1 Chroniques 9.1).",
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 9.1",
+      "verse_start": 1,
+      "choices": [
+        "À cause de ses infidélités",
+        "À cause de sa richesse",
+        "À cause de sa victoire sur les Philistins",
+        "À cause d'une famine prolongée"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "captivité",
+        "Juda",
+        "Babylone"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quels groupes sont cités parmi les premiers habitants qui demeuraient dans leurs villes, en 1 Chroniques 9.2 ?",
+      "id": "1Chr-09-002",
+      "explanation": "1 Chroniques 9.2 énumère les Israélites, les sacrificateurs, les Lévites et les Néthiniens.",
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 9.2",
+      "verse_start": 2,
+      "choices": [
+        "Les Israélites, les sacrificateurs, les Lévites et les Néthiniens",
+        "Les Philistins, les Amalécites et les Moabites",
+        "Les rois, les juges et les prophètes",
+        "Les Cananéens, les Hittites et les Amorites"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "habitants",
+        "Lévites",
+        "Néthiniens"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelles tribus sont citées comme habitant à Jérusalem en 1 Chroniques 9.3 ?",
+      "id": "1Chr-09-003",
+      "explanation": "Le texte mentionne des fils de Juda, de Benjamin, d'Éphraïm et de Manassé (1 Chroniques 9.3).",
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 9.3",
+      "verse_start": 3,
+      "choices": [
+        "Juda, Benjamin, Éphraïm et Manassé",
+        "Ruben, Siméon, Gad et Dan",
+        "Issacar, Zabulon, Nephtali et Aser",
+        "Lévi, Juda, Dan et Gad"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "Jérusalem",
+        "tribus"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel nombre d'hommes est donné pour les fils de Zérach et leurs frères en 1 Chroniques 9.6 ?",
+      "id": "1Chr-09-004",
+      "explanation": "1 Chroniques 9.6 indique six cent quatre-vingt-dix hommes pour les fils de Zérach.",
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 9.6",
+      "verse_start": 6,
+      "choices": [
+        "Six cent quatre-vingt-dix",
+        "Neuf cent cinquante-six",
+        "Mille sept cent soixante",
+        "Deux cent douze"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "généalogie",
+        "Zérach",
+        "chiffres"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage ou groupe à la lignée ou à la fonction indiquée en 1 Chroniques 9.4-5.",
+      "id": "1Chr-09-005",
+      "explanation": "Uthaï est nommé fils d'Ammihud, Asaja est le premier-né des Schilonites (1 Chroniques 9.4-5, 9.6).",
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Uthaï",
+          "right": "fils d'Ammihud, de la lignée de Pérets"
+        },
+        {
+          "left": "Asaja",
+          "right": "premier-né des Schilonites"
+        },
+        {
+          "left": "Jeuel",
+          "right": "chef des fils de Zérach avec ses frères"
+        }
+      ],
+      "reference": "1 Chroniques 9.4-5",
+      "verse_start": 4,
+      "verse_end": 5,
+      "tags": [
+        "généalogie",
+        "Pérets",
+        "Schilonites"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque portier à la fonction ou à la particularité que lui attribue le texte en 1 Chroniques 9.17-18.",
+      "id": "1Chr-09-006",
+      "explanation": "Schallum est désigné comme le chef des portiers, les autres sont cités parmi leurs frères (1 Chroniques 9.17).",
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Schallum",
+          "right": "chef des portiers"
+        },
+        {
+          "left": "Akkub",
+          "right": "portier avec ses frères"
+        },
+        {
+          "left": "Thalmon",
+          "right": "portier avec ses frères"
+        }
+      ],
+      "reference": "1 Chroniques 9.17-18",
+      "verse_start": 17,
+      "verse_end": 18,
+      "tags": [
+        "portiers",
+        "Lévites"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Mettez dans l'ordre les étapes décrites concernant l'établissement des portiers en 1 Chroniques 9.22.",
+      "id": "1Chr-09-007",
+      "explanation": "Le verset énumère d'abord le nombre, puis le choix, l'enregistrement et enfin l'établissement par David et Samuel.",
+      "chapter": 9,
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Les portiers sont enregistrés dans les généalogies selon leurs villages",
+        "David et Samuel le voyant les établissent dans leurs fonctions",
+        "Leur nombre total est de deux cent douze",
+        "Ils sont choisis pour garder les seuils"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 9.22",
+      "verse_start": 22,
+      "verse_end": 22,
+      "tags": [
+        "portiers",
+        "ordre"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Mettez dans l'ordre la transmission de la lignée de Gabaon, de 1 Chroniques 9.35-38.",
+      "id": "1Chr-09-008",
+      "explanation": "La généalogie suit l'ordre : Jeïel à Gabaon, Abdon, Mikloth engendre Schimeam, puis l'habitation à Jérusalem (9.35-38).",
+      "chapter": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Jeïel habite à Gabaon avec sa femme Maaca",
+        "Abdon, son fils premier-né, est nommé",
+        "Mikloth engendre Schimeam",
+        "Ils habitent aussi à Jérusalem près de leurs frères"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 9.35-38",
+      "verse_start": 35,
+      "verse_end": 38,
+      "tags": [
+        "généalogie",
+        "Gabaon",
+        "ordre"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : selon 1 Chroniques 9.30, les fils de sacrificateurs composaient les parfums aromatiques.",
+      "id": "1Chr-09-009",
+      "explanation": "Le verset précise que c'étaient des fils de sacrificateurs qui composaient les parfums aromatiques.",
+      "chapter": 9,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 9.30",
+      "verse_start": 30,
+      "verse_end": 30,
+      "tags": [
+        "sacrificateurs",
+        "parfums"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi les sacrificateurs de 1 Chroniques 9.10 figurent Jedaeja, Jehojarib et ____.",
+      "id": "1Chr-09-010",
+      "explanation": "Le verset 10 nomme Jedaeja, Jehojarib et Jakin parmi les sacrificateurs (1 Chroniques 9.10).",
+      "chapter": 9,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": "Regardez la liste des sacrificateurs au début du verset.",
+      "reference": "1 Chroniques 9.10",
+      "verse_start": 10,
+      "choices": [
+        "Jakin",
+        "Tsadok",
+        "Achithub",
+        "Phinées"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "sacrificateurs",
+        "généalogies",
+        "1 Chroniques 9"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur quelle montagne les hommes d'Israël tombèrent-ils morts lors de la bataille contre les Philistins ?",
+      "id": "1Chr-10-001",
+      "explanation": "Les hommes d'Israël tombèrent morts sur la montagne de Guilboa (1 Chroniques 10.1).",
+      "chapter": 10,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Pensez au lieu de la défaite face aux Philistins.",
+      "reference": "1 Chroniques 10.1",
+      "verse_start": 1,
+      "choices": [
+        "Le Carmel",
+        "Le Guilboa",
+        "Le Sinaï",
+        "L'Hermon"
+      ],
+      "verse_end": 1,
+      "tags": [
+        "Saül",
+        "Philistins",
+        "géographie"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Lequel de ces hommes n'est pas nommé parmi les fils de Saül tués par les Philistins ?",
+      "id": "1Chr-10-002",
+      "explanation": "Les fils de Saül tués sont Jonathan, Abinadab et Malki-Schua ; Absalom était un fils de David (1 Chroniques 10.2).",
+      "chapter": 10,
+      "answer": 3,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 10.2",
+      "verse_start": 2,
+      "choices": [
+        "Jonathan",
+        "Abinadab",
+        "Malki-Schua",
+        "Absalom"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "Saül",
+        "famille",
+        "personnages"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que fit Saül lorsqu'il fut gravement blessé et que son porte-armes refusa de le transpercer ?",
+      "id": "1Chr-10-003",
+      "explanation": "Saül prit son épée et se jeta dessus après le refus de son porte-armes (1 Chroniques 10.4).",
+      "chapter": 10,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "La scène se déroule après que les archers l'ont blessé.",
+      "reference": "1 Chroniques 10.4",
+      "verse_start": 4,
+      "choices": [
+        "Il s'enfuit dans le désert",
+        "Il se jeta sur son épée",
+        "Il demanda grâce aux Philistins",
+        "Il se cacha dans une caverne"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "Saül",
+        "mort",
+        "récit"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : Saül est mort parce qu'il a consulté l'Éternel avant chaque bataille et respecté scrupuleusement sa parole.",
+      "id": "1Chr-10-004",
+      "explanation": "Saül mourut à cause de son infidélité envers l'Éternel et parce qu'il consulta ceux qui évoquent les morts (1 Chroniques 10.13).",
+      "chapter": 10,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 10.13",
+      "verse_start": 13,
+      "verse_end": 13,
+      "tags": [
+        "Saül",
+        "infidélité",
+        "jugement"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après la bataille, les Philistins attachèrent le crâne de Saül dans le temple de ____.",
+      "id": "1Chr-10-005",
+      "explanation": "Les Philistins attachèrent le crâne de Saül dans le temple de leur dieu Dagon (1 Chroniques 10.10).",
+      "chapter": 10,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 10.9-10",
+      "verse_start": 9,
+      "choices": [
+        "Dagon",
+        "Baal",
+        "Astarté",
+        "Moloch"
+      ],
+      "verse_end": 10,
+      "tags": [
+        "Philistins",
+        "idolâtrie",
+        "Saül"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans le récit de la défaite de Saül.",
+      "id": "1Chr-10-006",
+      "explanation": "Ces trois personnages apparaissent dans le récit de la défaite à Guilboa (1 Chroniques 10.1-5).",
+      "chapter": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Saül",
+          "right": "roi vaincu, qui se donne la mort"
+        },
+        {
+          "left": "Celui qui portait ses armes",
+          "right": "refuse de frapper le roi, puis se tue"
+        },
+        {
+          "left": "Les Philistins",
+          "right": "vainqueurs qui poursuivent Israël"
+        }
+      ],
+      "reference": "1 Chroniques 10.1-4",
+      "verse_start": 1,
+      "verse_end": 4,
+      "tags": [
+        "Saül",
+        "personnages",
+        "récit"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez dans l'ordre chronologique les événements qui suivent la mort de Saül.",
+      "id": "1Chr-10-007",
+      "explanation": "Les Philistins annoncent la victoire, puis Jabès récupère les corps, les enterre, et l'Éternel transfère la royauté à David (1 Chroniques 10.9-14).",
+      "chapter": 10,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Les hommes vaillants de Jabès prennent les corps de Saül et de ses fils",
+        "Les Philistins apprennent la nouvelle et la font annoncer à leurs idoles",
+        "Les hommes vaillants enterrent les os sous le térébinthe à Jabès",
+        "L'Éternel transfère la royauté à David, fils d'Isaï"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 10.11-14",
+      "verse_start": 11,
+      "verse_end": 14,
+      "tags": [
+        "chronologie",
+        "Saül",
+        "David"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : tout Israël vint trouver David à Hébron en disant : « Nous sommes tes os et ta chair. »",
+      "id": "1Chr-11-001",
+      "explanation": "Les tribus d'Israël se rassemblent auprès de David à Hébron et affirment leur lien de parenté avec lui (1 Chroniques 11.1).",
+      "chapter": 11,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "tags": [
+        "David",
+        "Hébron",
+        "Israël"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Selon 1 Chroniques 11.2, qui avait conduit et ramené Israël déjà du temps de Saül ?",
+      "id": "1Chr-11-002",
+      "explanation": "Même sous Saül, c'était David qui conduisait Israël, comme le rappelle le peuple (1 Chroniques 11.2).",
+      "chapter": 11,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": "Regarder le verset 2 et la mention de Saül.",
+      "reference": "1 Chroniques 11.2",
+      "verse_start": 2,
+      "choices": [
+        "Samuel",
+        "Jonathan",
+        "David",
+        "Abner"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "David",
+        "Saül",
+        "chefferie"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "En quel lieu les anciens d'Israël firent-ils alliance avec David devant l'Éternel avant de l'oindre roi ?",
+      "id": "1Chr-11-003",
+      "explanation": "L'alliance et l'onction royale ont lieu à Hébron, devant l'Éternel (1 Chroniques 11.3).",
+      "chapter": 11,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.3",
+      "verse_start": 3,
+      "choices": [
+        "Jérusalem",
+        "Béthléem",
+        "Hébron",
+        "Guibea"
+      ],
+      "verse_end": 3,
+      "tags": [
+        "alliance",
+        "onction",
+        "Hébron"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Comment s'appelait Jérusalem à l'époque où David s'y dirige avec Israël, selon le verset 4 ?",
+      "id": "1Chr-11-004",
+      "explanation": "Le texte précise que Jérusalem est appelée Jebus, et ses habitants sont les Jébusiens (1 Chroniques 11.4).",
+      "chapter": 11,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.4",
+      "verse_start": 4,
+      "choices": [
+        "Sion",
+        "Jebus",
+        "Ephrata",
+        "Hébron"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "Jérusalem",
+        "Jébusiens"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : les Jébusiens laissèrent David entrer sans résistance dans leur ville.",
+      "id": "1Chr-11-005",
+      "explanation": "Les habitants refusent l'entrée à David, mais celui-ci s'empare pourtant de la forteresse de Sion (1 Chroniques 11.5).",
+      "chapter": 11,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.5",
+      "verse_start": 5,
+      "verse_end": 5,
+      "tags": [
+        "Jébusiens",
+        "Sion"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Qui fut le premier à monter contre les Jébusiens et devint ainsi chef, selon 1 Chroniques 11.6 ?",
+      "id": "1Chr-11-006",
+      "explanation": "Joab, fils de Tseruja, monte le premier et devient chef, conformément à la promesse de David (1 Chroniques 11.6).",
+      "chapter": 11,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.6",
+      "verse_start": 6,
+      "choices": [
+        "Abischaï",
+        "Benaja",
+        "Joab",
+        "Asaël"
+      ],
+      "verse_end": 6,
+      "tags": [
+        "Joab",
+        "Jébusiens"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pourquoi la forteresse prit-elle le nom de « cité de David » selon 1 Chroniques 11.7 ?",
+      "id": "1Chr-11-007",
+      "explanation": "David s'établit dans la forteresse, d'où le nom de cité de David (1 Chroniques 11.7).",
+      "chapter": 11,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.7",
+      "verse_start": 7,
+      "choices": [
+        "Parce que David y bâtit un temple",
+        "Parce que David s'y établit",
+        "Parce que David y fut enterré",
+        "Parce que David y reçut l'onction"
+      ],
+      "verse_end": 7,
+      "tags": [
+        "cité de David",
+        "Sion"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Joab répara le reste de la ville, tandis que David fit des constructions tout autour depuis ____ et aux environs.",
+      "id": "1Chr-11-008",
+      "explanation": "David fit des constructions autour de la ville, depuis Millo et aux environs (1 Chroniques 11.8).",
+      "chapter": 11,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.8",
+      "verse_start": 8,
+      "choices": [
+        "Millo",
+        "Siloé",
+        "Gabaon",
+        "Ramla"
+      ],
+      "verse_end": 8,
+      "tags": [
+        "constructions",
+        "Millo"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle est la raison donnée de la grandeur croissante de David au verset 9 ?",
+      "id": "1Chr-11-009",
+      "explanation": "David devient de plus en plus grand parce que l'Éternel des armées est avec lui (1 Chroniques 11.9).",
+      "chapter": 11,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.9",
+      "verse_start": 9,
+      "choices": [
+        "Ses richesses",
+        "La présence de l'Éternel des armées avec lui",
+        "Son alliance avec Hiram",
+        "La force de ses vaillants"
+      ],
+      "verse_end": 9,
+      "tags": [
+        "David",
+        "Éternel des armées"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque élément de la colonne de gauche à sa juste correspondance tirée du contexte de 1 Chroniques 11.",
+      "id": "1Chr-11-010",
+      "explanation": "Ces trois éléments sont présentés aux versets 10 à 5 : les chefs aident David, l'alliance se fait devant l'Éternel, Sion est conquise.",
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Les chefs des vaillants hommes",
+          "right": "Aidèrent David à établir sa royauté"
+        },
+        {
+          "left": "L'alliance à Hébron",
+          "right": "Eut lieu devant l'Éternel"
+        },
+        {
+          "left": "La forteresse de Sion",
+          "right": "Fut prise par David"
+        }
+      ],
+      "reference": "1 Chroniques 11.10",
+      "verse_start": 10,
+      "verse_end": 10,
+      "tags": [
+        "vaillants",
+        "alliance",
+        "Sion"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Remettez dans l'ordre chronologique les événements suivants tels qu'ils apparaissent dans 1 Chroniques 11.",
+      "id": "1Chr-11-011",
+      "explanation": "Selon le récit : onction à Hébron (v. 3), prise de Sion (v. 5), Joab monte le premier (v. 6), puis David s'établit dans la forteresse (v. 7).",
+      "chapter": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Les anciens d'Israël oignent David à Hébron",
+        "David s'empare de la forteresse de Sion",
+        "Joab monte le premier contre les Jébusiens",
+        "David s'établit dans la forteresse"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 11.11",
+      "verse_start": 11,
+      "verse_end": 11,
+      "tags": [
+        "chronologie",
+        "Sion",
+        "Hébron"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vrai ou faux : les premiers hommes qui rejoignent David à Tsiklag sont des archers de la tribu de Benjamin, parents de Saül.",
+      "id": "1Chr-12-001",
+      "explanation": "Les vaillants qui viennent à Tsiklag sont des archers, et ils sont de Benjamin, du nombre des frères de Saül (1 Chroniques 12.2).",
+      "chapter": 12,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": "Regarde comment l'auteur présente l'origine tribale des archers.",
+      "reference": "1 Chroniques 12.1-2",
+      "verse_start": 1,
+      "verse_end": 2,
+      "tags": [
+        "David",
+        "Benjamin",
+        "archers"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : les guerriers gadites qui rejoignent David dans la forteresse du désert sont décrits comme lents et peu armés.",
+      "id": "1Chr-12-002",
+      "explanation": "Ils sont armés du bouclier et de la lance, semblables à des lions et prompts comme des gazelles (1 Chroniques 12.8).",
+      "chapter": 12,
+      "answer": false,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 12.8",
+      "verse_start": 8,
+      "verse_end": 8,
+      "tags": [
+        "Gadites",
+        "désert",
+        "vaillance"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque groupe à la tribu ou à la fonction qui lui correspond dans le récit.",
+      "id": "1Chr-12-003",
+      "explanation": "Des hommes de Manassé se joignent à David ; les princes philistins le renvoient par méfiance (1 Chroniques 12.19).",
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Des hommes qui rejoignent David",
+          "right": "Manassé"
+        },
+        {
+          "left": "Les princes des Philistins",
+          "right": "Renvoient David"
+        },
+        {
+          "left": "Saül, adversaire de David",
+          "right": "Père de la guerre contre David"
+        }
+      ],
+      "reference": "1 Chroniques 12.19",
+      "verse_start": 19,
+      "verse_end": 19,
+      "tags": [
+        "Manassé",
+        "Philistins",
+        "Saül"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associe chaque tribu à la qualité qui lui est attribuée dans ce passage.",
+      "id": "1Chr-12-004",
+      "explanation": "Issacar comprend les temps, Zabulon est équipé pour la guerre, Nephthali fournit mille chefs (1 Chroniques 12.32-34).",
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Issacar",
+          "right": "Intelligence des temps"
+        },
+        {
+          "left": "Zabulon",
+          "right": "Armes de guerre en abondance"
+        },
+        {
+          "left": "Nephthali",
+          "right": "Mille chefs"
+        }
+      ],
+      "reference": "1 Chroniques 12.32",
+      "verse_start": 32,
+      "verse_end": 32,
+      "tags": [
+        "Issacar",
+        "Zabulon",
+        "Nephthali"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remets dans l'ordre chronologique ces étapes du ralliement des guerriers à David à Hébron.",
+      "id": "1Chr-12-005",
+      "explanation": "Les hommes arrivent à Hébron en sincérité, tout Israël s'unit, puis ils festoient trois jours (1 Chroniques 12.38-39).",
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Les guerriers arrivent à Hébron",
+        "Ils se réunissent avec un cœur sincère",
+        "Tout Israël s'accorde pour faire régner David",
+        "Ils festoient trois jours ensemble"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 12.38",
+      "verse_start": 38,
+      "verse_end": 38,
+      "tags": [
+        "Hébron",
+        "chronologie",
+        "royauté"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Range ces apports de vivres dans l'ordre où ils sont mentionnés dans le texte.",
+      "id": "1Chr-12-006",
+      "explanation": "Le texte énumère la farine, puis les figues et raisins secs, puis le vin et l'huile (1 Chroniques 12.40).",
+      "chapter": 12,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "Des mets de farine",
+        "Des masses de figues sèches et de raisins secs",
+        "Du vin",
+        "De l'huile"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 12.40",
+      "verse_start": 40,
+      "verse_end": 40,
+      "tags": [
+        "vivres",
+        "fête",
+        "Israël"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Amasaï, revêtu de l'____ , prononce une parole de paix à David.",
+      "id": "1Chr-12-007",
+      "explanation": "Amasaï est revêtu de l'esprit avant de prononcer sa parole de loyauté (1 Chroniques 12.18).",
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 12.18",
+      "verse_start": 18,
+      "choices": [
+        "esprit",
+        "épée",
+        "bouclier",
+        "onction royale"
+      ],
+      "verse_end": 18,
+      "tags": [
+        "Amasaï",
+        "esprit",
+        "David"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "De quelle tribu sont les archers qui rejoignent David à Tsiklag ?",
+      "id": "1Chr-12-008",
+      "explanation": "Ce sont des hommes de Benjamin, parents de Saül (1 Chroniques 12.2).",
+      "chapter": 12,
+      "answer": 1,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 12.2",
+      "verse_start": 2,
+      "choices": [
+        "Juda",
+        "Benjamin",
+        "Éphraïm",
+        "Siméon"
+      ],
+      "verse_end": 2,
+      "tags": [
+        "archers",
+        "Benjamin"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Au premier mois, quel fleuve ces guerriers traversent-ils en débordement pour mettre en fuite les habitants des vallées ?",
+      "id": "1Chr-12-009",
+      "explanation": "Il s'agit du Jourdain, qui déborde sur toutes ses rives (1 Chroniques 12.15).",
+      "chapter": 12,
+      "answer": 2,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 12.15",
+      "verse_start": 15,
+      "choices": [
+        "L'Euphrate",
+        "Le Nil",
+        "Le Jourdain",
+        "Le Cédron"
+      ],
+      "verse_end": 15,
+      "tags": [
+        "Jourdain",
+        "Gad"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "À quoi le camp de David est-il comparé lorsque les ralliements se multiplient de jour en jour ?",
+      "id": "1Chr-12-010",
+      "explanation": "Le texte dit qu'il devient un grand camp, comme un camp de Dieu (1 Chroniques 12.22).",
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 12.22",
+      "verse_start": 22,
+      "choices": [
+        "Un camp de Dieu",
+        "Une armée de Saül",
+        "Un rempart philistin",
+        "Une caravane de marchands"
+      ],
+      "verse_end": 22,
+      "tags": [
+        "David",
+        "camp"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les guerriers gadites rejoignent David dans la forteresse du désert ; ils sont décrits comme semblables à des ____ et aussi prompts que des gazelles sur les montagnes.",
+      "id": "1Chr-12-011",
+      "explanation": "Le texte compare la vaillance des Gadites à des lions, image de force et de courage (1 Chroniques 12.8).",
+      "chapter": 12,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": "Cherche la comparaison employée pour décrire les soldats armés de bouclier et de lance.",
+      "reference": "1 Chroniques 12.8",
+      "verse_start": 8,
+      "choices": [
+        "lions",
+        "aigles",
+        "loups",
+        "chevaux"
+      ],
+      "verse_end": 8,
+      "tags": [
+        "gadites",
+        "forteresse",
+        "comparaison",
+        "vaillance"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux : David propose d'envoyer des messagers vers les frères d'Israël restés dans les différentes régions du pays.",
+      "id": "1Chr-13-001",
+      "explanation": "David invite toute l'assemblée à envoyer des messagers vers les frères restés dans toutes les contrées d'Israël (1 Chroniques 13.2).",
+      "chapter": 13,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": null,
+      "reference": "1 Chroniques 13.2",
+      "verse_start": 2,
+      "verse_end": 2,
+      "tags": [
+        "David",
+        "assemblée",
+        "arche"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vrai ou faux : Uzza meurt parce qu'il a touché l'arche de Dieu alors que les bœufs risquaient de la faire tomber.",
+      "id": "1Chr-13-002",
+      "explanation": "Uzza étend la main vers l'arche et l'Éternel le frappe ; il meurt devant Dieu (1 Chroniques 13.9-10).",
+      "chapter": 13,
+      "answer": true,
+      "book_id": "1Chr",
+      "type": "true_false",
+      "passage_hint": "Observer le passage près de l'aire de Kidon.",
+      "reference": "1 Chroniques 13.9-10",
+      "verse_start": 9,
+      "verse_end": 10,
+      "tags": [
+        "Uzza",
+        "arche",
+        "jugement"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après l'incident, David fait conduire l'arche dans la maison d'____ de Gath.",
+      "id": "1Chr-13-003",
+      "explanation": "David fait déposer l'arche chez Obed-Édom de Gath, qui est béni par l'Éternel (1 Chroniques 13.13-14).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "fill_fact",
+      "passage_hint": null,
+      "reference": "1 Chroniques 13.13-14",
+      "verse_start": 13,
+      "choices": [
+        "Obed-Édom",
+        "Abinadab",
+        "Achjo",
+        "Kidon"
+      ],
+      "verse_end": 14,
+      "tags": [
+        "arche",
+        "Obed-Édom",
+        "bénédiction"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Associez chaque lieu ou élément à sa place dans le récit du transport de l'arche.",
+      "id": "1Chr-13-004",
+      "explanation": "L'arche est montée de Kirjath-Jearim, puis emportée de la maison d'Abinadab sur un char neuf (1 Chroniques 13.5-7).",
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "type": "match_pairs",
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Kirjath-Jearim",
+          "right": "ville d'où David fait monter l'arche"
+        },
+        {
+          "left": "Maison d'Abinadab",
+          "right": "maison d'où l'arche est emportée"
+        },
+        {
+          "left": "Char neuf",
+          "right": "moyen de transport de l'arche"
+        }
+      ],
+      "reference": "1 Chroniques 13.5-7",
+      "verse_start": 5,
+      "verse_end": 7,
+      "tags": [
+        "arche",
+        "lieux",
+        "transport"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Remettez ces événements dans leur ordre chronologique.",
+      "id": "1Chr-13-005",
+      "explanation": "Après la fête, Uzza touche l'arche, est frappé, puis David s'irrite et le lieu est nommé Pérets-Uzza (1 Chroniques 13.8-11).",
+      "chapter": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "type": "order_events",
+      "items": [
+        "David et Israël dansent devant Dieu avec instruments et chants",
+        "Uzza étend la main pour retenir l'arche",
+        "La colère de l'Éternel frappe Uzza",
+        "David s'irrite et le lieu reçoit le nom de Pérets-Uzza"
+      ],
+      "passage_hint": null,
+      "reference": "1 Chroniques 13.8-11",
+      "verse_start": 8,
+      "verse_end": 11,
+      "tags": [
+        "Uzza",
+        "chronologie",
+        "arche"
+      ],
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec qui David commence-t-il par tenir conseil avant de vouloir ramener l'arche ?",
+      "id": "1Chr-13-006",
+      "explanation": "David tient conseil avec les chefs de milliers et de centaines et tous les princes (1 Chroniques 13.1).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 13.1-4",
+      "verse_start": 1,
+      "choices": [
+        "Avec les chefs de milliers et de centaines, et les princes",
+        "Avec les seuls sacrificateurs",
+        "Avec Saül et ses fils",
+        "Avec les étrangers installés à Hamath"
+      ],
+      "verse_end": 4,
+      "tags": [
+        "David",
+        "conseil",
+        "décision"
+      ],
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle réaction David éprouve-t-il après la mort d'Uzza, avant de décider du sort de l'arche ?",
+      "id": "1Chr-13-007",
+      "explanation": "David a peur de Dieu ce jour-là et demande comment il pourrait faire entrer l'arche chez lui (1 Chroniques 13.12).",
+      "chapter": 13,
+      "answer": 0,
+      "book_id": "1Chr",
+      "type": "mcq",
+      "passage_hint": null,
+      "reference": "1 Chroniques 13.12",
+      "verse_start": 12,
+      "choices": [
+        "Il a peur de Dieu et se demande comment accueillir l'arche chez lui",
+        "Il ordonne aussitôt de placer l'arche dans le temple",
+        "Il se réjouit et repart à Kirjath-Jearim",
+        "Il accuse les Lévites et les renvoie"
+      ],
+      "verse_end": 12,
+      "tags": [
+        "David",
+        "crainte",
+        "arche"
+      ],
+      "difficulty": 2
+    },
+    {
+      "prompt": "Hiram envoya à David des messagers, du bois de cèdre et des artisans pour lui bâtir une ____.",
+      "explanation": "Hiram, roi de Tyr, veut bâtir une maison à David (1 Chroniques 14.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 14,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 14.1",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Hiram",
+        "construction"
+      ],
+      "id": "1Chr-14-001",
+      "choices": [
+        "maison",
+        "tour",
+        "muraille",
+        "tente"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Qui affermit David comme roi d'Israël, selon 1 Chroniques 14.2 ?",
+      "explanation": "David reconnaît que c'est l'Éternel qui l'affermit comme roi (1 Chroniques 14.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 14,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 14.2",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "royauté"
+      ],
+      "id": "1Chr-14-002",
+      "choices": [
+        "Le peuple d'Israël",
+        "L'Éternel",
+        "Hiram de Tyr",
+        "Le prophète Nathan"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel peuple monte à la recherche de David après avoir appris son onction comme roi sur tout Israël ?",
+      "explanation": "Les Philistins, informés de l'onction de David, montent tous à sa recherche (1 Chroniques 14.8).",
+      "verse_start": 8,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 14,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 14.8",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Philistins"
+      ],
+      "id": "1Chr-14-003",
+      "choices": [
+        "Les Moabites",
+        "Les Philistins",
+        "Les Ammonites",
+        "Les Amalécites"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque personnage ou lieu à son rôle dans ce passage.",
+      "explanation": "Hiram envoie des messagers et du bois, David prend des femmes et engendre des enfants à Jérusalem (1 Chroniques 14.1-3).",
+      "verse_start": 1,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 14.1-3",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Hiram",
+        "Jérusalem"
+      ],
+      "id": "1Chr-14-004",
+      "pairs": [
+        {
+          "left": "Hiram",
+          "right": "roi de Tyr qui envoie des messagers"
+        },
+        {
+          "left": "David",
+          "right": "roi d'Israël qui prend des femmes à Jérusalem"
+        },
+        {
+          "left": "Jérusalem",
+          "right": "ville où naissent les fils de David"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "David consulte Dieu et reçoit l'ordre de monter",
+        "Les Philistins se répandent dans la vallée",
+        "David bat les Philistins à Baal-Peratsim",
+        "David reçoit l'ordre de contourner et d'attendre le bruit dans les mûriers"
+      ],
+      "prompt": "Remets ces événements de la campagne contre les Philistins dans l'ordre où ils se produisent.",
+      "explanation": "Les Philistins se répandent, David consulte Dieu, puis bat l'ennemi à Baal-Peratsim, et enfin une seconde consultation donne l'ordre des mûriers (1 Chroniques 14.9-15).",
+      "verse_start": 10,
+      "verse_end": 16,
+      "difficulty": 3,
+      "chapter": 14,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 14.10-16",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Philistins",
+        "Dieu"
+      ],
+      "id": "1Chr-14-005",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : la renommée de David se répand dans tous les pays et l'Éternel le rend redoutable à toutes les nations.",
+      "explanation": "Le verset 17 affirme que la renommée de David se répand et que l'Éternel le rend redoutable (1 Chroniques 14.17).",
+      "verse_start": 17,
+      "verse_end": 17,
+      "difficulty": 1,
+      "chapter": 14,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 14.17",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "renommée"
+      ],
+      "id": "1Chr-14-006",
+      "type": "true_false"
+    },
+    {
+      "prompt": "David prépara pour l'arche de Dieu une ____ et dressa pour elle une tente.",
+      "explanation": "David prépara une place à l'arche de Dieu dans la cité de David (1 Chroniques 15.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 15,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.1",
+      "passage_hint": "Regarde le début du chapitre 15, où David se bâtit des maisons.",
+      "tags": [
+        "arche",
+        "David",
+        "préparation"
+      ],
+      "id": "1Chr-15-001",
+      "choices": [
+        "place",
+        "montagne",
+        "barque",
+        "citerne"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Selon David, qui seul doit porter l'arche de Dieu ?",
+      "explanation": "L'Éternel avait choisi les Lévites pour porter l'arche (1 Chroniques 15.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 15,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.2",
+      "passage_hint": null,
+      "tags": [
+        "arche",
+        "Lévites"
+      ],
+      "id": "1Chr-15-002",
+      "choices": [
+        "Les Lévites",
+        "Les prophètes",
+        "Les anciens d'Israël",
+        "Les rois voisins"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Dans quelle ville David assembla-t-il tout Israël pour faire monter l'arche ?",
+      "explanation": "David rassembla tout Israël à Jérusalem (1 Chroniques 15.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 15,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.3",
+      "passage_hint": null,
+      "tags": [
+        "arche",
+        "Jérusalem"
+      ],
+      "id": "1Chr-15-003",
+      "choices": [
+        "Hébron",
+        "Jérusalem",
+        "Bethléhem",
+        "Silo"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque personnage à sa fonction dans le récit du transport de l'arche.",
+      "explanation": "David appela les sacrificateurs Tsadok et Abiathar, et les Lévites Uriel, Asaja, Joël, Schemaeja, Éliel et Amminadab (1 Chroniques 15.11-12).",
+      "verse_start": 11,
+      "verse_end": 12,
+      "difficulty": 2,
+      "chapter": 15,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.11-12",
+      "passage_hint": null,
+      "tags": [
+        "Lévites",
+        "sacrificateurs"
+      ],
+      "id": "1Chr-15-004",
+      "pairs": [
+        {
+          "left": "Tsadok",
+          "right": "sacrificateur appelé par David"
+        },
+        {
+          "left": "Uriel",
+          "right": "chef des Lévites convoqués"
+        },
+        {
+          "left": "Amminadab",
+          "right": "chef des fils d'Uziel"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Vrai ou faux : David explique que l'Éternel avait frappé Israël parce que la loi n'avait pas été suivie pour l'arche lors de la première tentative.",
+      "explanation": "David dit que Dieu les avait frappés car ils ne l'avaient pas cherché selon la loi (1 Chroniques 15.13).",
+      "verse_start": 13,
+      "verse_end": 13,
+      "difficulty": 2,
+      "chapter": 15,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.13",
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "arche"
+      ],
+      "id": "1Chr-15-005",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Comment les fils des Lévites transportèrent-ils l'arche de Dieu ?",
+      "explanation": "Ils portèrent l'arche sur leurs épaules avec des barres, comme Moïse l'avait ordonné (1 Chroniques 15.15).",
+      "verse_start": 15,
+      "verse_end": 15,
+      "difficulty": 2,
+      "chapter": 15,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.15",
+      "passage_hint": null,
+      "tags": [
+        "arche",
+        "Moïse",
+        "Lévites"
+      ],
+      "id": "1Chr-15-006",
+      "choices": [
+        "Sur un char attelé",
+        "Sur leurs épaules avec des barres",
+        "Dans une barque",
+        "Traînée par des bœufs"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quels instruments David demanda-t-il aux chantres de faire retentir ?",
+      "explanation": "David demanda des luths, des harpes et des cymbales pour la réjouissance (1 Chroniques 15.16).",
+      "verse_start": 16,
+      "verse_end": 16,
+      "difficulty": 1,
+      "chapter": 15,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.16",
+      "passage_hint": null,
+      "tags": [
+        "musique",
+        "chantres"
+      ],
+      "id": "1Chr-15-007",
+      "choices": [
+        "Des tambours et des flûtes",
+        "Des luths, des harpes et des cymbales",
+        "Des trompettes d'argent uniquement",
+        "Des cornes de bélier seulement"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel Lévite était chef de la musique et la dirigeait parce qu'il était habile ?",
+      "explanation": "Kenania, chef de musique parmi les Lévites, dirigeait la musique car il était habile (1 Chroniques 15.22).",
+      "verse_start": 22,
+      "verse_end": 22,
+      "difficulty": 3,
+      "chapter": 15,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.22",
+      "passage_hint": null,
+      "tags": [
+        "musique",
+        "Lévites"
+      ],
+      "id": "1Chr-15-008",
+      "choices": [
+        "Kenania",
+        "Asaph",
+        "Héman",
+        "Obed-Édom"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "David et les anciens partent de la maison d'Obed-Édom",
+        "Les Lévites portent l'arche avec l'assistance de Dieu",
+        "On sacrifie sept taureaux et sept béliers",
+        "David dansait et sautait devant l'arche"
+      ],
+      "prompt": "Remets dans l'ordre chronologique ces étapes du transport de l'arche.",
+      "explanation": "Le départ depuis la maison d'Obed-Édom précède le portage, puis les sacrifices (1 Chroniques 15.25-26).",
+      "verse_start": 25,
+      "verse_end": 26,
+      "difficulty": 3,
+      "chapter": 15,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.25-26",
+      "passage_hint": null,
+      "tags": [
+        "arche",
+        "chronologie"
+      ],
+      "id": "1Chr-15-009",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Mical, fille de Saül, admira David lorsqu'il sautait et dansait devant l'arche.",
+      "explanation": "Mical regarda par la fenêtre et le méprisa dans son cœur (1 Chroniques 15.29).",
+      "verse_start": 29,
+      "verse_end": 29,
+      "difficulty": 2,
+      "chapter": 15,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 15.29",
+      "passage_hint": null,
+      "tags": [
+        "Mical",
+        "David"
+      ],
+      "id": "1Chr-15-010",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Où David plaça-t-il l'arche de Dieu après qu'on l'eut amenée à Jérusalem ?",
+      "explanation": "Le verset 1 précise que l'arche fut placée au milieu de la tente dressée par David. Référence : 1 Chroniques 16.1.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 16,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.1",
+      "passage_hint": null,
+      "tags": [
+        "arche",
+        "tente",
+        "David"
+      ],
+      "id": "1Chr-16-001",
+      "choices": [
+        "Dans le temple de Salomon",
+        "Au milieu de la tente que David avait dressée pour elle",
+        "Sur le mont Sinaï",
+        "Dans une grotte près de Gabaon"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Que distribua David à tout le peuple d'Israël après les sacrifices ?",
+      "explanation": "David donna à chacun un pain, une portion de viande et un gâteau de raisins. Référence : 1 Chroniques 16.3.",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 1,
+      "chapter": 16,
+      "answer": 2,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.3",
+      "passage_hint": null,
+      "tags": [
+        "distribution",
+        "peuple"
+      ],
+      "id": "1Chr-16-002",
+      "choices": [
+        "Des vêtements de lin",
+        "Des pièces d'argent",
+        "Un pain, une portion de viande et un gâteau de raisins",
+        "Des olives et de l'huile"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle tribu David chargea-t-il d'assurer le service devant l'arche de l'Éternel ?",
+      "explanation": "Des Lévites furent désignés pour le service, l'invocation et la louange devant l'arche. Référence : 1 Chroniques 16.4.",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 16,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.4",
+      "passage_hint": null,
+      "tags": [
+        "lévites",
+        "service",
+        "arche"
+      ],
+      "id": "1Chr-16-003",
+      "choices": [
+        "La tribu de Juda",
+        "La tribu de Lévi",
+        "La tribu de Benjamin",
+        "La tribu de Dan"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Qui était le chef des musiciens lévites chargés des cymbales ?",
+      "explanation": "Asaph est nommé chef et faisait retentir les cymbales. Référence : 1 Chroniques 16.5.",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 16,
+      "answer": 2,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.5",
+      "passage_hint": null,
+      "tags": [
+        "Asaph",
+        "musique",
+        "lévites"
+      ],
+      "id": "1Chr-16-004",
+      "choices": [
+        "Héman",
+        "Jeduthun",
+        "Asaph",
+        "Obed-Édom"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel instrument les sacrificateurs Benaja et Jachaziel jouaient-ils devant l'arche ?",
+      "explanation": "Benaja et Jachaziel sonnaient continuellement des trompettes devant l'arche. Référence : 1 Chroniques 16.6.",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 16,
+      "answer": 3,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.6",
+      "passage_hint": null,
+      "tags": [
+        "trompettes",
+        "sacrificateurs"
+      ],
+      "id": "1Chr-16-005",
+      "choices": [
+        "La harpe",
+        "Le luth",
+        "Les cymbales",
+        "Les trompettes"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque appel à son début de verset.",
+      "explanation": "Ces trois exhortations se suivent aux versets 8 à 10 du psaume de David. Référence : 1 Chroniques 16.8-10.",
+      "verse_start": 8,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.8-10",
+      "passage_hint": null,
+      "tags": [
+        "cantique",
+        "louange"
+      ],
+      "id": "1Chr-16-006",
+      "pairs": [
+        {
+          "left": "Louez l'Éternel",
+          "right": "invoquez son nom"
+        },
+        {
+          "left": "Chantez en son honneur",
+          "right": "parlez de ses merveilles"
+        },
+        {
+          "left": "Glorifiez-vous",
+          "right": "de son saint nom"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associez chaque patriarche à l'élément de l'alliance qui le concerne.",
+      "explanation": "Le psaume rappelle l'alliance avec Abraham, le serment à Isaac et la loi pour Jacob. Référence : 1 Chroniques 16.14-18.",
+      "verse_start": 14,
+      "verse_end": 18,
+      "difficulty": 3,
+      "chapter": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.14-18",
+      "passage_hint": null,
+      "tags": [
+        "alliance",
+        "patriarches"
+      ],
+      "id": "1Chr-16-007",
+      "pairs": [
+        {
+          "left": "Abraham",
+          "right": "l'alliance traitée avec lui"
+        },
+        {
+          "left": "Isaac",
+          "right": "le serment fait à lui"
+        },
+        {
+          "left": "Jacob",
+          "right": "la loi érigée pour lui"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Vrai ou faux : ce verset affirme que la miséricorde de l'Éternel dure à toujours.",
+      "explanation": "Le verset 34 dit : « Car sa miséricorde dure à toujours ! ». Référence : 1 Chroniques 16.34.",
+      "verse_start": 34,
+      "verse_end": 34,
+      "difficulty": 1,
+      "chapter": 16,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.34",
+      "passage_hint": null,
+      "tags": [
+        "miséricorde",
+        "louange"
+      ],
+      "id": "1Chr-16-008",
+      "type": "true_false"
+    },
+    {
+      "items": [
+        "Annoncez de jour en jour son salut",
+        "Racontez parmi les nations sa gloire",
+        "Chantez à l'Éternel, habitants de la terre",
+        "Parmi tous les peuples ses merveilles"
+      ],
+      "prompt": "Remettez ces appels du psaume dans l'ordre où ils apparaissent.",
+      "explanation": "Le verset 23 commence par « Chantez » puis « Annoncez » ; le verset 24 suit avec « Racontez » et « ses merveilles ». Référence : 1 Chroniques 16.23-24.",
+      "verse_start": 23,
+      "verse_end": 24,
+      "difficulty": 2,
+      "chapter": 16,
+      "answer": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.23-24",
+      "passage_hint": null,
+      "tags": [
+        "ordre",
+        "psaume"
+      ],
+      "id": "1Chr-16-009",
+      "type": "order_events"
+    },
+    {
+      "prompt": "David laissa devant l'arche Asaph et ses frères, et il laissa comme portiers Obed-Édom et ____ avec leurs frères.",
+      "explanation": "Hosa est nommé avec Obed-Édom comme portier au verset 38. Référence : 1 Chroniques 16.38.",
+      "verse_start": 37,
+      "verse_end": 38,
+      "difficulty": 3,
+      "chapter": 16,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 16.37-38",
+      "passage_hint": null,
+      "tags": [
+        "portiers",
+        "arche"
+      ],
+      "id": "1Chr-16-010",
+      "choices": [
+        "Hosa",
+        "Tsadok",
+        "Héman",
+        "Zacharie"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "items": [
+        "David constate qu'il habite une maison de cèdre alors que l'arche reste sous une tente",
+        "David s'installe dans sa maison après avoir été établi roi",
+        "Nathan répond à David de faire tout ce qui est dans son cœur",
+        "David parle à Nathan le prophète de son projet"
+      ],
+      "prompt": "Mets ces étapes dans l'ordre où elles se produisent au début du chapitre.",
+      "explanation": "David s'installe, puis exprime son projet à Nathan qui l'encourage (1 Chroniques 17.1-2).",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 17,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.1-2",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "temple",
+        "Nathan"
+      ],
+      "id": "1Chr-17-001",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Dieu rappelle qu'il n'a jamais demandé une maison depuis la sortie d'Égypte",
+        "La parole de Dieu est adressée à Nathan pendant la nuit",
+        "Nathan transmet à David le message de Dieu lui interdisant de bâtir la maison",
+        "Dieu évoque sa marche avec Israël sous la tente"
+      ],
+      "prompt": "Range ces événements selon l'ordre du récit de la nuit qui suit l'annonce de Nathan.",
+      "explanation": "La parole vient à Nathan la nuit, puis le message de Dieu se déploie (1 Chroniques 17.3-6).",
+      "verse_start": 3,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 17,
+      "answer": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.3-6",
+      "passage_hint": null,
+      "tags": [
+        "Nathan",
+        "tente",
+        "temple"
+      ],
+      "id": "1Chr-17-002",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Dieu rappelle à David qu'il l'a pris au pâturage pour qu'il devienne chef de son peuple.",
+      "explanation": "Dieu rappelle à David qu'il l'a pris derrière les brebis pour être chef d'Israël (1 Chroniques 17.7).",
+      "verse_start": 7,
+      "verse_end": 10,
+      "difficulty": 1,
+      "chapter": 17,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.7-10",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "berger",
+        "Israël"
+      ],
+      "id": "1Chr-17-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Selon Dieu, c'est David lui-même qui doit bâtir la maison destinée au nom de l'Éternel.",
+      "explanation": "Dieu précise que ce sera le fils de David, et non David, qui lui bâtira une maison (1 Chroniques 17.12).",
+      "verse_start": 11,
+      "verse_end": 12,
+      "difficulty": 2,
+      "chapter": 17,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.11-12",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "temple",
+        "promesse"
+      ],
+      "id": "1Chr-17-004",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Dans sa promesse à la descendance de David, quelle relation Dieu établit-il avec ce fils ?",
+      "explanation": "Dieu déclare être pour ce fils un père, et lui sera pour Dieu un fils (1 Chroniques 17.13).",
+      "verse_start": 13,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 17,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.13-14",
+      "passage_hint": null,
+      "tags": [
+        "promesse",
+        "descendance",
+        "filiation"
+      ],
+      "id": "1Chr-17-005",
+      "choices": [
+        "Un serviteur qui lui rend hommage",
+        "Un père pour lui, et lui un fils pour Dieu",
+        "Un gardien de l'arche sans lien personnel",
+        "Un intendant chargé seulement des finances"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle question David pose-t-il à Dieu en se présentant devant lui après la promesse ?",
+      "explanation": "David s'étonne de la faveur de Dieu envers lui et sa maison (1 Chroniques 17.16).",
+      "verse_start": 16,
+      "verse_end": 17,
+      "difficulty": 2,
+      "chapter": 17,
+      "answer": 2,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.16-17",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "prière",
+        "humilité"
+      ],
+      "id": "1Chr-17-006",
+      "choices": [
+        "Pourquoi as-tu rejeté Saül comme roi ?",
+        "Quel nom donneras-tu à mon fils ?",
+        "Qui suis-je, et quelle est ma maison, pour que tu m'aies fait parvenir où je suis ?",
+        "Combien de temps durera la famine sur le pays ?"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Selon la prière de David, quel est le motif principal des grandes choses que Dieu a faites pour lui ?",
+      "explanation": "David affirme que Dieu a fait ces grandes choses à cause de son serviteur et selon son cœur (1 Chroniques 17.19).",
+      "verse_start": 19,
+      "verse_end": 21,
+      "difficulty": 2,
+      "chapter": 17,
+      "answer": 3,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.19-21",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "prière",
+        "grâce"
+      ],
+      "id": "1Chr-17-007",
+      "choices": [
+        "Les richesses accumulées par ses ancêtres",
+        "La puissance militaire de son armée",
+        "L'alliance avec Hiram, roi de Tyr",
+        "C'est à cause de son serviteur et selon le cœur de Dieu"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque élément à la relation décrite dans la prière de David.",
+      "explanation": "Dieu a établi Israël comme son peuple à toujours et est devenu son Dieu (1 Chroniques 17.22).",
+      "verse_start": 22,
+      "verse_end": 22,
+      "difficulty": 2,
+      "chapter": 17,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.22",
+      "passage_hint": null,
+      "tags": [
+        "alliance",
+        "Israël",
+        "prière"
+      ],
+      "id": "1Chr-17-008",
+      "pairs": [
+        {
+          "left": "Israël",
+          "right": "le peuple que Dieu s'est établi pour toujours"
+        },
+        {
+          "left": "L'Éternel",
+          "right": "le Dieu de ce peuple"
+        },
+        {
+          "left": "L'arche",
+          "right": "le signe de la présence sous la tente"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "David demande que le nom de l'Éternel soit à jamais ____ parmi les nations.",
+      "explanation": "David prie pour que le nom de l'Éternel soit glorifié à jamais (1 Chroniques 17.24).",
+      "verse_start": 24,
+      "verse_end": 24,
+      "difficulty": 3,
+      "chapter": 17,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 17.24",
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "nom de Dieu",
+        "gloire"
+      ],
+      "id": "1Chr-17-009",
+      "choices": [
+        "glorifié",
+        "oublié",
+        "caché",
+        "dispersé"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Après sa victoire sur les Philistins, quelle ville David enleva-t-il de leur main ?",
+      "explanation": "Le verset indique que David prit Gath et les villes de son ressort (1 Chroniques 18.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 2,
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 18.1",
+      "passage_hint": "Cherchez la mention de la défaite des Philistins au début du chapitre.",
+      "tags": [
+        "David",
+        "Philistins",
+        "villes"
+      ],
+      "id": "1Chr-18-001",
+      "choices": [
+        "Gath",
+        "Hébron",
+        "Jéricho",
+        "Silo"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : après sa victoire, les Moabites furent assujettis à David et lui payèrent un tribut.",
+      "explanation": "Le texte dit que les Moabites furent assujettis à David et lui payèrent un tribut (1 Chroniques 18.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 18,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 18.2",
+      "passage_hint": null,
+      "tags": [
+        "Moab",
+        "tribut"
+      ],
+      "id": "1Chr-18-002",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Combien de chars David prit-il à Hadarézer, roi de Tsoba ?",
+      "explanation": "David prit mille chars à Hadarézer, et ne garda que cent attelages (1 Chroniques 18.4).",
+      "verse_start": 3,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 18.3-4",
+      "passage_hint": "Le détail numérique figure au verset 4.",
+      "tags": [
+        "Hadarézer",
+        "chars",
+        "nombres"
+      ],
+      "id": "1Chr-18-003",
+      "choices": [
+        "Mille",
+        "Sept cents",
+        "Vingt-deux mille",
+        "Cent"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle cité syrienne vint au secours d'Hadarézer et fut ensuite placée sous garnison par David ?",
+      "explanation": "Les Syriens de Damas secoururent Hadarézer, puis David mit des garnisons dans la Syrie de Damas (1 Chroniques 18.5-6).",
+      "verse_start": 5,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 18,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 18.5-6",
+      "passage_hint": null,
+      "tags": [
+        "Syrie",
+        "Damas"
+      ],
+      "id": "1Chr-18-004",
+      "choices": [
+        "Tyr",
+        "Damas",
+        "Ninive",
+        "Sidon"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque personnage à son rôle dans le récit de l'ambassade de Thohu.",
+      "explanation": "Thohu, roi de Hamath, envoya son fils Hadoram saluer David après la défaite d'Hadarézer (1 Chroniques 18.9-10).",
+      "verse_start": 9,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 18,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 18.9-10",
+      "passage_hint": null,
+      "tags": [
+        "Thohu",
+        "Hadoram",
+        "Hadarézer"
+      ],
+      "id": "1Chr-18-005",
+      "pairs": [
+        {
+          "left": "Thohu",
+          "right": "roi de Hamath"
+        },
+        {
+          "left": "Hadoram",
+          "right": "fils envoyé auprès de David"
+        },
+        {
+          "left": "Hadarézer",
+          "right": "roi de Tsoba vaincu"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Abischaï bat dix-huit mille Édomites dans la vallée du sel",
+        "David met des garnisons dans Édom",
+        "Tout Édom est assujetti à David",
+        "David consacre l'or et l'argent pris aux nations à l'Éternel"
+      ],
+      "prompt": "Remettez dans l'ordre chronologique les étapes de la campagne contre Édom.",
+      "explanation": "Abischaï bat les Édomites, puis des garnisons furent placées et Édom fut assujetti ; l'or consacré à l'Éternel vient après (1 Chroniques 18.11-13).",
+      "verse_start": 12,
+      "verse_end": 13,
+      "difficulty": 2,
+      "chapter": 18,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 18.12-13",
+      "passage_hint": null,
+      "tags": [
+        "Édom",
+        "Abischaï"
+      ],
+      "id": "1Chr-18-006",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Joab, fils de Tseruja, commandait ____ de David.",
+      "explanation": "Le verset 15 précise que Joab commandait l'armée, tandis que Josaphat était archiviste (1 Chroniques 18.15).",
+      "verse_start": 15,
+      "verse_end": 17,
+      "difficulty": 3,
+      "chapter": 18,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 18.15-17",
+      "passage_hint": "Regardez les charges énumérées dans les versets 15 à 17.",
+      "tags": [
+        "Joab",
+        "fonctions"
+      ],
+      "id": "1Chr-18-007",
+      "choices": [
+        "l'armée",
+        "le temple",
+        "les archives",
+        "le trésor"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associe chaque personnage à son rôle dans ce passage.",
+      "explanation": "David veut honorer la mémoire de Nachasch, qui avait été bienveillant envers lui (1 Chroniques 19.2).",
+      "verse_start": 1,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 19,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.1-2",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Ammon",
+        "consolation"
+      ],
+      "id": "1Chr-19-001",
+      "pairs": [
+        {
+          "left": "David",
+          "right": "envoie des messagers pour consoler Hanun"
+        },
+        {
+          "left": "Hanun",
+          "right": "fils de Nachasch qui reçoit la visite"
+        },
+        {
+          "left": "Nachasch",
+          "right": "roi des fils d'Ammon, décédé"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associe chaque acte d'Hanun ou de David à sa conséquence immédiate.",
+      "explanation": "L'outrage fait aux serviteurs conduit David à les protéger en leur demandant d'attendre à Jéricho (1 Chroniques 19.4-5).",
+      "verse_start": 4,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 19,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.4-5",
+      "passage_hint": null,
+      "tags": [
+        "Hanun",
+        "Jéricho",
+        "humiliation"
+      ],
+      "id": "1Chr-19-002",
+      "pairs": [
+        {
+          "left": "Hanun fait raser les serviteurs de David",
+          "right": "humiliation des envoyés"
+        },
+        {
+          "left": "David apprend l'affront",
+          "right": "envoie des hommes à leur rencontre"
+        },
+        {
+          "left": "Le roi ordonne de rester à Jéricho",
+          "right": "attendre que la barbe repousse"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Les fils d'Ammon envoient mille talents d'argent",
+        "Ils prennent à leur solde des chars et des cavaliers",
+        "Les troupes syriennes campent devant Médeba",
+        "Les fils d'Ammon se rassemblent et marchent au combat"
+      ],
+      "prompt": "Remets ces étapes de l'alliance des Ammonites dans l'ordre chronologique.",
+      "explanation": "L'argent est envoyé d'abord, puis les mercenaires sont engagés, avant le campement à Médeba et la mobilisation finale (1 Chroniques 19.6-7).",
+      "verse_start": 6,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 19,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.6-7",
+      "passage_hint": null,
+      "tags": [
+        "Ammon",
+        "Syriens",
+        "mercenaires"
+      ],
+      "id": "1Chr-19-003",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Joab voit qu'il doit combattre à la fois devant et derrière, et confie le reste du peuple à Abischaï.",
+      "explanation": "Joab fait face à l'attaque double et répartit ses forces entre lui-même et son frère Abischaï (1 Chroniques 19.10-11).",
+      "verse_start": 10,
+      "verse_end": 11,
+      "difficulty": 1,
+      "chapter": 19,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.10-11",
+      "passage_hint": null,
+      "tags": [
+        "Joab",
+        "Abischaï",
+        "bataille"
+      ],
+      "id": "1Chr-19-004",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Joab demande à son frère de ne jamais venir à son secours, même si les Syriens sont les plus forts.",
+      "explanation": "Joab promet au contraire de venir au secours d'Abischaï, et l'invite à être ferme et courageux (1 Chroniques 19.12-13).",
+      "verse_start": 12,
+      "verse_end": 13,
+      "difficulty": 1,
+      "chapter": 19,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.12-13",
+      "passage_hint": null,
+      "tags": [
+        "Joab",
+        "courage",
+        "bataille"
+      ],
+      "id": "1Chr-19-005",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Les Syriens font venir leurs alliés d'au-delà du ____, sous la conduite de Schophach.",
+      "explanation": "Les renforts syriens viennent de l'autre côté du fleuve, c'est-à-dire de l'Euphrate (1 Chroniques 19.16).",
+      "verse_start": 16,
+      "verse_end": 17,
+      "difficulty": 2,
+      "chapter": 19,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.16-17",
+      "passage_hint": null,
+      "tags": [
+        "Syriens",
+        "Schophach",
+        "géographie"
+      ],
+      "id": "1Chr-19-006",
+      "choices": [
+        "fleuve",
+        "désert",
+        "mont",
+        "lac"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Quel chef de l'armée syrienne David fait-il mourir lors de la défaite finale ?",
+      "explanation": "David fait mourir Schophach, chef de l'armée, après la victoire décisive (1 Chroniques 19.18).",
+      "verse_start": 18,
+      "verse_end": 18,
+      "difficulty": 2,
+      "chapter": 19,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.18",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Schophach",
+        "bataille"
+      ],
+      "id": "1Chr-19-007",
+      "choices": [
+        "Hadarézer",
+        "Schophach",
+        "Hanun",
+        "Abischaï"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Après leur défaite, que décident les serviteurs d'Hadarézer ?",
+      "explanation": "Les serviteurs d'Hadarézer font la paix avec David et lui deviennent assujettis (1 Chroniques 19.19).",
+      "verse_start": 19,
+      "verse_end": 19,
+      "difficulty": 2,
+      "chapter": 19,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 19.19",
+      "passage_hint": null,
+      "tags": [
+        "Hadarézer",
+        "paix",
+        "David"
+      ],
+      "id": "1Chr-19-008",
+      "choices": [
+        "Attaquer de nouveau Israël",
+        "Faire la paix avec David",
+        "Secourir les fils d'Ammon",
+        "Fuir vers la Mésopotamie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Au printemps suivant, quel chef militaire est envoyé ravager le pays des fils d'Ammon et assiéger Rabba, pendant que David reste à Jérusalem ?",
+      "explanation": "Joab, à la tête d'une forte armée, prend Rabba (1 Chroniques 20.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 20,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 20.1",
+      "passage_hint": "Regardez le verset qui parle de l'année suivante et des rois en campagne.",
+      "tags": [
+        "guerre",
+        "Ammon",
+        "Joab"
+      ],
+      "id": "1Chr-20-001",
+      "choices": [
+        "Abischaï",
+        "Joab",
+        "Benaja",
+        "Chimea"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel objet précieux David prend-il sur la tête du roi ennemi après la prise de la ville ?",
+      "explanation": "La couronne, d'un poids d'un talent d'or, est placée sur la tête de David (1 Chroniques 20.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 20,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 20.2",
+      "passage_hint": "Le verset décrit le poids de l'objet et ses ornements.",
+      "tags": [
+        "butin",
+        "couronne",
+        "David"
+      ],
+      "id": "1Chr-20-002",
+      "choices": [
+        "Un bouclier d'or",
+        "Une couronne garnie de pierres précieuses",
+        "Un sceptre d'ivoire",
+        "Un collier d'argent"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Avec quels instruments les habitants de Rabba et des villes des fils d'Ammon sont-ils mis à mort selon ce passage ?",
+      "explanation": "Le texte mentionne des scies, des herses de fer et des haches (1 Chroniques 20.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 20,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 20.3",
+      "passage_hint": "La liste d'outils se trouve dans la deuxième partie du verset.",
+      "tags": [
+        "Ammon",
+        "cruauté",
+        "instruments"
+      ],
+      "id": "1Chr-20-003",
+      "choices": [
+        "Des lances et des épées",
+        "Des scies, des herses de fer et des haches",
+        "Des pierres et des frondes",
+        "Du feu et des flèches"
+      ],
+      "type": "mcq"
+    },
+    {
+      "items": [
+        "Sibbecaï tue Sippaï à Guézer",
+        "Elchanan tue le frère de Goliath, Lachmi",
+        "Un géant à six doigts est tué à Gath par Jonathan",
+        "David et ses serviteurs font périr les enfants de Rapha à Gath"
+      ],
+      "prompt": "Remets dans l'ordre les combats contre les Philistins et les géants de Rapha tels qu'ils apparaissent dans le récit.",
+      "explanation": "Les quatre épisodes se suivent dans l'ordre des versets 4 à 8 de 1 Chroniques 20.",
+      "verse_start": 4,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 20,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 20.4-8",
+      "passage_hint": "Suivez l'ordre des batailles mentionnées dans les versets.",
+      "tags": [
+        "Philistins",
+        "Rapha",
+        "batailles"
+      ],
+      "id": "1Chr-20-004",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : le géant de Gath possédait six doigts à chaque main et à chaque pied.",
+      "explanation": "Le texte précise qu'il avait six doigts à chaque main et à chaque pied, soit vingt-quatre en tout (1 Chroniques 20.6).",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 1,
+      "chapter": 20,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 20.6",
+      "passage_hint": null,
+      "tags": [
+        "Gath",
+        "géant",
+        "détail"
+      ],
+      "id": "1Chr-20-005",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Qui excita David à faire le dénombrement d'Israël ?",
+      "explanation": "Selon 1 Chroniques 21.1, c'est Satan qui se leva contre Israël et excita David.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 2,
+      "chapter": 21,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.1",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "Satan"
+      ],
+      "id": "1Chr-21-001",
+      "choices": [
+        "Joab",
+        "Satan",
+        "Gad",
+        "Ornan"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Combien d'hommes tirant l'épée comptait-on en Juda selon le rôle remis à David ?",
+      "explanation": "1 Chroniques 21.5 indique quatre cent soixante-dix mille hommes en Juda.",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 21,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.5",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "chiffres"
+      ],
+      "id": "1Chr-21-002",
+      "choices": [
+        "1 100 000",
+        "470 000",
+        "400 000",
+        "1 170 000"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelles tribus Joab n'a-t-il pas comptées ?",
+      "explanation": "1 Chroniques 21.6 précise que Lévi et Benjamin ne furent pas dénombrés.",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 3,
+      "chapter": 21,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.6",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "tribus"
+      ],
+      "id": "1Chr-21-003",
+      "choices": [
+        "Lévi et Benjamin",
+        "Juda et Dan",
+        "Ruben et Siméon",
+        "Éphraïm et Manassé"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel prophète ou voyant transmit à David le choix des trois fléaux ?",
+      "explanation": "1 Chroniques 21.9-10 mentionne Gad, le voyant de David, qui porte le message divin.",
+      "verse_start": 9,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 21,
+      "answer": 2,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.9-10",
+      "passage_hint": null,
+      "tags": [
+        "prophète",
+        "fléaux"
+      ],
+      "id": "1Chr-21-004",
+      "choices": [
+        "Nathan",
+        "Élie",
+        "Gad",
+        "Samuel"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Après le choix de David, l'Éternel envoya la ____ en Israël, et il tomba soixante-dix mille hommes.",
+      "explanation": "1 Chroniques 21.14 décrit l'envoi de la peste en Israël avec soixante-dix mille morts.",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 21,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.14",
+      "passage_hint": null,
+      "tags": [
+        "châtiment",
+        "peste"
+      ],
+      "id": "1Chr-21-005",
+      "choices": [
+        "peste",
+        "famine",
+        "guerre",
+        "sécheresse"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "items": [
+        "L'ange se tient près de l'aire d'Ornan",
+        "Dieu envoie un ange pour détruire Jérusalem",
+        "L'Éternel dit à l'ange : Assez, retire ta main",
+        "David voit l'ange entre la terre et le ciel"
+      ],
+      "prompt": "Remets ces événements dans l'ordre chronologique.",
+      "explanation": "Selon 1 Chroniques 21.15-16, l'ange est envoyé, l'Éternel arrête la destruction, puis David voit l'ange (ordre du récit).",
+      "verse_start": 15,
+      "verse_end": 15,
+      "difficulty": 2,
+      "chapter": 21,
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.15",
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "ange"
+      ],
+      "id": "1Chr-21-006",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Quel prix David donna-t-il à Ornan pour l'emplacement de l'aire ?",
+      "explanation": "1 Chroniques 21.25 indique que David donna six cents sicles d'or pour l'emplacement.",
+      "verse_start": 25,
+      "verse_end": 25,
+      "difficulty": 2,
+      "chapter": 21,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.25",
+      "passage_hint": null,
+      "tags": [
+        "achat",
+        "Ornan"
+      ],
+      "id": "1Chr-21-007",
+      "choices": [
+        "Cinquante sicles d'argent",
+        "Six cents sicles d'or",
+        "Cent bœufs",
+        "Trois cents sicles d'argent"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : David accepta qu'Ornan lui offre gratuitement l'aire et les bœufs pour l'holocauste.",
+      "explanation": "En 1 Chroniques 21.24, David refuse le don gratuit et insiste pour l'acheter à sa valeur.",
+      "verse_start": 24,
+      "verse_end": 24,
+      "difficulty": 3,
+      "chapter": 21,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.24",
+      "passage_hint": null,
+      "tags": [
+        "Ornan",
+        "holocauste"
+      ],
+      "id": "1Chr-21-008",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque élément à sa description.",
+      "explanation": "1 Chroniques 21.21 et 21.26 décrivent ces actions respectives de David, Ornan et l'Éternel.",
+      "verse_start": 26,
+      "verse_end": 26,
+      "difficulty": 2,
+      "chapter": 21,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.26",
+      "passage_hint": null,
+      "tags": [
+        "autel",
+        "Ornan"
+      ],
+      "id": "1Chr-21-009",
+      "pairs": [
+        {
+          "left": "David",
+          "right": "bâtit un autel à l'Éternel"
+        },
+        {
+          "left": "L'Éternel",
+          "right": "répond par le feu descendu du ciel"
+        },
+        {
+          "left": "Ornan",
+          "right": "se prosterne devant David"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associe chaque lieu ou objet à ce qu'il désigne dans le récit.",
+      "explanation": "1 Chroniques 21.28-29 situent le tabernacle et l'autel à Gabaon, tandis que David offrait à l'aire d'Ornan.",
+      "verse_start": 29,
+      "verse_end": 30,
+      "difficulty": 3,
+      "chapter": 21,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 21.29-30",
+      "passage_hint": null,
+      "tags": [
+        "tabernacle",
+        "Gabaon"
+      ],
+      "id": "1Chr-21-010",
+      "pairs": [
+        {
+          "left": "Tabernacle de Moïse",
+          "right": "sur le haut lieu de Gabaon"
+        },
+        {
+          "left": "Autel des holocaustes",
+          "right": "sur le haut lieu de Gabaon"
+        },
+        {
+          "left": "Aire d'Ornan",
+          "right": "lieu où David offre des sacrifices"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Rassembler les étrangers du pays d'Israël",
+        "Charger des tailleurs de pierres de préparer des pierres de taille",
+        "Préparer des pierres pour la maison de Dieu",
+        "Bâtir la maison de Dieu"
+      ],
+      "prompt": "Remets ces préparatifs de David pour le temple dans l'ordre où ils sont mentionnés.",
+      "explanation": "David rassemble d'abord les étrangers, puis fait préparer les pierres avant la construction (1 Chroniques 22.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.2",
+      "passage_hint": "Regarde ce que David fit avec les étrangers du pays.",
+      "tags": [
+        "temple",
+        "préparatifs",
+        "David"
+      ],
+      "id": "1Chr-22-001",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Cent mille talents d'or",
+        "Un million de talents d'argent",
+        "Bois et pierres"
+      ],
+      "prompt": "Range ces ressources que David dit avoir préparées pour la maison de l'Éternel, de la plus grande masse vers la plus petite, selon le verset.",
+      "explanation": "David mentionne d'abord cent mille talents d'or, puis un million de talents d'argent, puis le bois et les pierres (1 Chroniques 22.14).",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.14",
+      "passage_hint": "David énumère d'abord l'or, puis l'argent.",
+      "tags": [
+        "temple",
+        "trésor",
+        "David"
+      ],
+      "id": "1Chr-22-002",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : Dieu permet à David de bâtir la maison de son nom parce qu'il a été un roi pacifique.",
+      "explanation": "Dieu interdit à David de bâtir la maison car il a versé beaucoup de sang lors de ses guerres (1 Chroniques 22.8).",
+      "verse_start": 8,
+      "verse_end": 8,
+      "difficulty": 1,
+      "chapter": 22,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.8",
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "David",
+        "sang"
+      ],
+      "id": "1Chr-22-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Le fils annoncé à David sera appelé Salomon, et il connaîtra le repos face à ses ennemis.",
+      "explanation": "Dieu annonce que le fils s'appellera Salomon et qu'il recevra le repos en étant délivré de ses ennemis (1 Chroniques 22.9).",
+      "verse_start": 9,
+      "verse_end": 9,
+      "difficulty": 1,
+      "chapter": 22,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.9",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "repos",
+        "promesse"
+      ],
+      "id": "1Chr-22-004",
+      "type": "true_false"
+    },
+    {
+      "prompt": "David prépara du fer en abondance pour les clous des battants des portes et pour les ____.",
+      "explanation": "Le verset parle des clous des battants et des crampons (1 Chroniques 22.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.3",
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "matériaux"
+      ],
+      "id": "1Chr-22-005",
+      "choices": [
+        "crampons",
+        "fenêtres",
+        "colonnes",
+        "lampes"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associe chaque peuple à ce qu'il apporta à David pour la construction.",
+      "explanation": "Sidoniens et Tyriens apportent des bois de cèdre à David (1 Chroniques 22.4 ; les étrangers taillent les pierres au verset 2).",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 22,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.4",
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "matériaux",
+        "peuples"
+      ],
+      "id": "1Chr-22-006",
+      "pairs": [
+        {
+          "left": "Les Sidoniens",
+          "right": "Bois de cèdre en abondance"
+        },
+        {
+          "left": "Les Tyriens",
+          "right": "Bois de cèdre en abondance"
+        },
+        {
+          "left": "Les étrangers d'Israël",
+          "right": "Pierres de taille"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Quelle prière David adresse-t-il à Salomon concernant l'Éternel ?",
+      "explanation": "David souhaite que l'Éternel soit avec Salomon afin qu'il prospère et bâtisse la maison (1 Chroniques 22.11).",
+      "verse_start": 11,
+      "verse_end": 11,
+      "difficulty": 1,
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.11",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "bénédiction"
+      ],
+      "id": "1Chr-22-007",
+      "choices": [
+        "Que l'Éternel soit avec lui et qu'il prospère",
+        "Que l'Éternel le délivre de la guerre pour toujours",
+        "Que l'Éternel lui donne la richesse de ses ennemis",
+        "Que l'Éternel le rende prophète du peuple"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Selon David, à quelle condition Salomon prospérera-t-il ?",
+      "explanation": "Le verset conditionne la prospérité à la mise en pratique des lois données à Moïse (1 Chroniques 22.13).",
+      "verse_start": 13,
+      "verse_end": 13,
+      "difficulty": 2,
+      "chapter": 22,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 22.13",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "loi",
+        "Moïse"
+      ],
+      "id": "1Chr-22-008",
+      "choices": [
+        "S'il met en pratique les lois et ordonnances que l'Éternel prescrivit à Moïse",
+        "S'il multiplie les alliances avec les peuples voisins",
+        "S'il construit davantage de forteresses que son père",
+        "S'il lève un impôt plus lourd sur tout Israël"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "David, âgé et rassasié de jours, établit ____, son fils, roi sur Israël.",
+      "explanation": "David confie la royauté à Salomon, son fils, avant sa mort (1 Chroniques 23.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 23,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.1",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Salomon",
+        "royauté"
+      ],
+      "id": "1Chr-23-001",
+      "choices": [
+        "Salomon",
+        "Absalom",
+        "Adonija",
+        "Roboam"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Combien de Lévites âgés de trente ans et plus furent dénombrés ?",
+      "explanation": "Le dénombrement des Lévites donne un total de trente-huit mille (1 Chroniques 23.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 1,
+      "chapter": 23,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.3",
+      "passage_hint": null,
+      "tags": [
+        "Lévites",
+        "dénombrement"
+      ],
+      "id": "1Chr-23-002",
+      "choices": [
+        "vingt-quatre mille",
+        "trente-huit mille",
+        "quarante mille",
+        "six mille"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Combien de Lévites étaient chargés de louer l’Éternel avec les instruments de David ?",
+      "explanation": "Quatre mille Lévites étaient chargés de louer l’Éternel avec les instruments (1 Chroniques 23.5).",
+      "verse_start": 4,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 23,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.4-5",
+      "passage_hint": "Regarde le verset qui parle des instruments de louange.",
+      "tags": [
+        "louange",
+        "Lévites",
+        "nombres"
+      ],
+      "id": "1Chr-23-003",
+      "choices": [
+        "quatre mille",
+        "six mille",
+        "vingt-quatre mille",
+        "huit mille"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quels étaient les trois fils de Lévi à partir desquels David répartit les Lévites en classes ?",
+      "explanation": "David divisa les Lévites d’après Guerschon, Kehath et Merari (1 Chroniques 23.6).",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 23,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.6",
+      "passage_hint": null,
+      "tags": [
+        "Lévi",
+        "classes",
+        "familles"
+      ],
+      "id": "1Chr-23-004",
+      "choices": [
+        "Ruben, Siméon et Juda",
+        "Guerschon, Kehath et Merari",
+        "Gad, Asser et Nephthali",
+        "Lévi, Aaron et Moïse"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Pour quel service Aaron fut-il mis à part avec ses fils à perpétuité ?",
+      "explanation": "Aaron fut mis à part pour offrir les parfums devant l’Éternel (1 Chroniques 23.13).",
+      "verse_start": 13,
+      "verse_end": 13,
+      "difficulty": 2,
+      "chapter": 23,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.13",
+      "passage_hint": null,
+      "tags": [
+        "Aaron",
+        "sacerdoce"
+      ],
+      "id": "1Chr-23-005",
+      "choices": [
+        "pour gouverner le peuple comme roi",
+        "pour offrir les parfums devant l’Éternel",
+        "pour garder les portes du temple",
+        "pour juger les querelles des tribus"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Qui furent les épouses des filles d’Éléazar, mort sans fils ?",
+      "explanation": "Les filles d’Éléazar furent prises pour femmes par les fils de Kis, leurs frères (1 Chroniques 23.22).",
+      "verse_start": 22,
+      "verse_end": 22,
+      "difficulty": 3,
+      "chapter": 23,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.22",
+      "passage_hint": null,
+      "tags": [
+        "Éléazar",
+        "Kis",
+        "généalogie"
+      ],
+      "id": "1Chr-23-006",
+      "choices": [
+        "des fils de Kis, leurs cousins",
+        "des fils de Moïse",
+        "des fils d’Aaron",
+        "des fils de Guerschon"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque fonction ou nom à sa mention dans le chapitre.",
+      "explanation": "Chaque nom est associé à la fonction indiquée dans les listes généalogiques (1 Chroniques 23.14-17).",
+      "verse_start": 1,
+      "verse_end": 27,
+      "difficulty": 3,
+      "chapter": 23,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.24-27",
+      "passage_hint": null,
+      "tags": [
+        "généalogie",
+        "Lévites"
+      ],
+      "id": "1Chr-23-007",
+      "pairs": [
+        {
+          "left": "Moïse",
+          "right": "ses fils furent comptés dans la tribu de Lévi"
+        },
+        {
+          "left": "Jachath",
+          "right": "chef de la famille de Schimeï"
+        },
+        {
+          "left": "Schebuel",
+          "right": "chef des fils de Guerschom"
+        },
+        {
+          "left": "Rechabia",
+          "right": "chef des fils d’Éliézer"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "L’Éternel donne du repos à son peuple",
+        "Les Lévites ne portent plus le tabernacle",
+        "Les Lévites se présentent chaque matin et chaque soir",
+        "Le dénombrement est fait depuis vingt ans"
+      ],
+      "prompt": "Remets dans l’ordre les étapes décrites dans ce passage.",
+      "explanation": "Le repos est accordé, puis la fin du portage, puis le dénombrement à vingt ans, puis le service quotidien (1 Chroniques 23.25-30).",
+      "verse_start": 25,
+      "verse_end": 30,
+      "difficulty": 3,
+      "chapter": 23,
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.25-30",
+      "passage_hint": null,
+      "tags": [
+        "ordre",
+        "Lévites",
+        "service"
+      ],
+      "id": "1Chr-23-008",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Vrai ou faux : David déclare que l’Éternel habitera pour toujours à Jérusalem.",
+      "explanation": "David affirme que l’Éternel habitera à jamais à Jérusalem (1 Chroniques 23.25).",
+      "verse_start": 25,
+      "verse_end": 25,
+      "difficulty": 1,
+      "chapter": 23,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 23.25",
+      "passage_hint": null,
+      "tags": [
+        "Jérusalem",
+        "David"
+      ],
+      "id": "1Chr-23-009",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Nadab, Abihu, Éléazar et Ithamar sont les quatre fils d'Aaron mentionnés dans ce passage.",
+      "explanation": "Ces quatre noms sont donnés au verset 1 comme les fils d'Aaron (1 Chroniques 24.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 24,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.1",
+      "passage_hint": null,
+      "tags": [
+        "aaron",
+        "sacerdoce"
+      ],
+      "id": "1Chr-24-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Nadab et Abihu ont laissé des fils avant de mourir, et leur lignée a continué le sacerdoce.",
+      "explanation": "Le verset 2 précise que Nadab et Abihu moururent sans avoir de fils (1 Chroniques 24.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 24,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.2",
+      "passage_hint": "Lire le verset 2 attentivement.",
+      "tags": [
+        "nadab",
+        "abihu",
+        "sacerdoce"
+      ],
+      "id": "1Chr-24-002",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque sacrificateur à la lignée dont il descend.",
+      "explanation": "Verset 3 : Tsadok vient d'Éléazar, Achimélec d'Ithamar, et David organise la division (1 Chroniques 24.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 24,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.3",
+      "passage_hint": null,
+      "tags": [
+        "tsadok",
+        "achimelec",
+        "david"
+      ],
+      "id": "1Chr-24-003",
+      "pairs": [
+        {
+          "left": "Tsadok",
+          "right": "descendants d'Éléazar"
+        },
+        {
+          "left": "Achimélec",
+          "right": "descendants d'Ithamar"
+        },
+        {
+          "left": "David",
+          "right": "celui qui divisa les fils d'Aaron en classes"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "David divise les fils d'Aaron en classes",
+        "On compte les chefs de maisons paternelles de chaque lignée",
+        "On classe les groupes par le sort",
+        "Les classes sont inscrites devant le roi et les princes"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites au début de la répartition des services sacerdotaux.",
+      "explanation": "Verset 3-4 : division par David puis comptage des chefs ; verset 5 : tirage au sort ; verset 6 : inscription (1 Chroniques 24.3-6).",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 24,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.5",
+      "passage_hint": "Les versets 3 à 6 décrivent la séquence.",
+      "tags": [
+        "organisation",
+        "sort"
+      ],
+      "id": "1Chr-24-004",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Schemaeja, le secrétaire",
+        "Le roi et les princes",
+        "Tsadok, le sacrificateur",
+        "Achimélec, fils d'Abiathar"
+      ],
+      "prompt": "Place ces personnages dans l'ordre où ils apparaissent dans le récit de l'inscription des classes.",
+      "explanation": "Verset 6 : Schemaeja inscrit les classes devant le roi et les princes, puis Tsadok et Achimélec sont nommés (1 Chroniques 24.6).",
+      "verse_start": 6,
+      "verse_end": 6,
+      "difficulty": 3,
+      "chapter": 24,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.6",
+      "passage_hint": null,
+      "tags": [
+        "schemaeja",
+        "tsadok",
+        "achimelec"
+      ],
+      "id": "1Chr-24-005",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Le premier sort échut à Jehojarib ; le second à ____.",
+      "explanation": "Verset 7 : le second sort échut à Jedaeja (1 Chroniques 24.7).",
+      "verse_start": 7,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 24,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.7",
+      "passage_hint": null,
+      "tags": [
+        "sort",
+        "jedaeja"
+      ],
+      "id": "1Chr-24-006",
+      "choices": [
+        "Jedaeja",
+        "Harim",
+        "Seorim",
+        "Malkija"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Selon quelle règle les classes sacerdotales devaient-elles entrer dans la maison de l'Éternel ?",
+      "explanation": "Verset 19 : ils entraient selon la règle établie par Aaron d'après les ordres de l'Éternel (1 Chroniques 24.19).",
+      "verse_start": 19,
+      "verse_end": 19,
+      "difficulty": 2,
+      "chapter": 24,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.19",
+      "passage_hint": null,
+      "tags": [
+        "aaron",
+        "regle"
+      ],
+      "id": "1Chr-24-007",
+      "choices": [
+        "La règle établie par Aaron, leur père, d'après les ordres de l'Éternel",
+        "La règle établie par Moïse au mont Sinaï",
+        "La règle décidée par le roi Salomon",
+        "La règle fixée par le grand prêtre Tsadok seul"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Devant qui les fils d'Aaron tirèrent-ils eux aussi au sort, selon le verset 31 ?",
+      "explanation": "Verset 31 : le tirage se fit devant David, Tsadok, Achimélec et les chefs des maisons paternelles (1 Chroniques 24.31).",
+      "verse_start": 31,
+      "verse_end": 31,
+      "difficulty": 3,
+      "chapter": 24,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.31",
+      "passage_hint": null,
+      "tags": [
+        "tirage",
+        "david"
+      ],
+      "id": "1Chr-24-008",
+      "choices": [
+        "Devant le roi David, Tsadok et Achimélec, et les chefs des maisons paternelles",
+        "Devant le grand prêtre seul, dans le sanctuaire",
+        "Devant les anciens d'Israël réunis à Hébron",
+        "Devant le prophète Nathan et les Lévites"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque personnage à la lignée sacerdotale dont il est issu.",
+      "explanation": "Tsadok appartenait aux descendants d'Éléazar et Achimélec aux descendants d'Ithamar (1 Chroniques 24.3) ; Nadab mourut sans fils (1 Chroniques 24.2).",
+      "verse_start": 3,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 24,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 24.3-4",
+      "passage_hint": "Lis les versets 2 à 4 pour repérer les lignées.",
+      "tags": [
+        "sacerdoce",
+        "lignées",
+        "Aaron"
+      ],
+      "id": "1Chr-24-009",
+      "pairs": [
+        {
+          "left": "Tsadok",
+          "right": "descendants d'Éléazar"
+        },
+        {
+          "left": "Achimélec",
+          "right": "descendants d'Ithamar"
+        },
+        {
+          "left": "Nadab",
+          "right": "mort sans fils avant son père"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "David mit à part des chantres prophétisant avec la harpe, le luth et les ____.",
+      "explanation": "Les cymbales font partie des instruments employés par les chantres lévites. 1 Chroniques 25.1.",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 25,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.1",
+      "passage_hint": "Verset 1",
+      "tags": [
+        "musique",
+        "lévites"
+      ],
+      "id": "1Chr-25-001",
+      "choices": [
+        "cymbales",
+        "trompettes",
+        "flûtes",
+        "tambourins"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Qui était le chef de la famille de chantres mentionnée en premier dans ce chapitre ?",
+      "explanation": "Asaph dirigeait les fils d'Asaph, sous les ordres du roi. 1 Chroniques 25.2.",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 1,
+      "chapter": 25,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.2",
+      "passage_hint": "Versets 1-2",
+      "tags": [
+        "personnage",
+        "chantres"
+      ],
+      "id": "1Chr-25-002",
+      "choices": [
+        "Asaph",
+        "Héman",
+        "Jeduthun",
+        "Samuel"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Combien de fils Jeduthun avait-il selon la liste des chantres ?",
+      "explanation": "Six fils de Jeduthun sont énumérés sous sa direction. 1 Chroniques 25.3.",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 25,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.3",
+      "passage_hint": "Verset 3",
+      "tags": [
+        "nombres",
+        "chantres"
+      ],
+      "id": "1Chr-25-003",
+      "choices": [
+        "Cinq",
+        "Six",
+        "Sept",
+        "Douze"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Héman avait quatorze fils et trois filles.",
+      "explanation": "Dieu avait donné à Héman quatorze fils et trois filles. 1 Chroniques 25.5.",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 25,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.5",
+      "passage_hint": "Verset 5",
+      "tags": [
+        "famille",
+        "Héman"
+      ],
+      "id": "1Chr-25-004",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quelle fonction Héman occupait-il auprès du roi ?",
+      "explanation": "Héman était voyant du roi, chargé de révéler les paroles de Dieu. 1 Chroniques 25.5.",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 25,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.5",
+      "passage_hint": "Verset 5",
+      "tags": [
+        "fonction",
+        "Héman"
+      ],
+      "id": "1Chr-25-005",
+      "choices": [
+        "Échanson",
+        "Voyant",
+        "Scribe",
+        "Gardien des portes"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel était le nombre total de chantres exercés au chant de l'Éternel ?",
+      "explanation": "Ils étaient au nombre de deux cent quatre-vingt-huit, y compris leurs frères. 1 Chroniques 25.7.",
+      "verse_start": 7,
+      "verse_end": 7,
+      "difficulty": 2,
+      "chapter": 25,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.7",
+      "passage_hint": "Verset 7",
+      "tags": [
+        "nombres",
+        "chantres"
+      ],
+      "id": "1Chr-25-006",
+      "choices": [
+        "Cent quarante-quatre",
+        "Deux cent quatre-vingt-huit",
+        "Trois cents",
+        "Quatre cents"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Les fonctions furent attribuées par un tirage au sort.",
+      "explanation": "Ils tirèrent au sort pour leurs fonctions, petits et grands. 1 Chroniques 25.8.",
+      "verse_start": 8,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 25,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.8",
+      "passage_hint": "Verset 8",
+      "tags": [
+        "sort",
+        "organisation"
+      ],
+      "id": "1Chr-25-007",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associe chaque chantre à le rang de tirage au sort qui lui est échu.",
+      "explanation": "Le premier sort échut à Joseph, le second à Guedalia, le troisième à Zaccur. 1 Chroniques 25.9-10.",
+      "verse_start": 9,
+      "verse_end": 12,
+      "difficulty": 3,
+      "chapter": 25,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.9-12",
+      "passage_hint": "Versets 9-10",
+      "tags": [
+        "sort",
+        "chantres"
+      ],
+      "id": "1Chr-25-008",
+      "pairs": [
+        {
+          "left": "Joseph",
+          "right": "premier sort"
+        },
+        {
+          "left": "Guedalia",
+          "right": "deuxième sort"
+        },
+        {
+          "left": "Zaccur",
+          "right": "troisième sort"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Joseph reçoit le premier sort",
+        "Guedalia reçoit le deuxième sort",
+        "Zaccur reçoit le troisième sort",
+        "Jitseri reçoit le quatrième sort"
+      ],
+      "prompt": "Remets dans l'ordre les tirages au sort successifs des chantres.",
+      "explanation": "Les sorts sont attribués dans l'ordre : premier à Joseph, deuxième à Guedalia, troisième à Zaccur, quatrième à Jitseri. 1 Chroniques 25.9-11.",
+      "verse_start": 9,
+      "verse_end": 31,
+      "difficulty": 3,
+      "chapter": 25,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 25.9-31",
+      "passage_hint": "Versets 9-11",
+      "tags": [
+        "sort",
+        "ordre"
+      ],
+      "id": "1Chr-25-009",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Les portiers du temple sont choisis parmi les Koréites, fils de Koré, qui appartiennent aux descendants d'____.",
+      "explanation": "Les Koréites, fils de Koré, sont d'entre les fils d'Asaph (1 Chroniques 26.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 26,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.1",
+      "passage_hint": "Le verset cite les fils d'un chantre de David.",
+      "tags": [
+        "portiers",
+        "Koréites",
+        "Asaph"
+      ],
+      "id": "1Chr-26-001",
+      "choices": [
+        "Asaph",
+        "Léwi",
+        "Juda",
+        "Kehath"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Quel est le nom du père de Schemaeja, premier-né de la famille qui reçoit la garde des portes ?",
+      "explanation": "Schemaeja est présenté comme le fils aîné d'Obed-Édom (1 Chroniques 26.4).",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 26,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.4",
+      "passage_hint": null,
+      "tags": [
+        "Obed-Édom",
+        "portiers"
+      ],
+      "id": "1Chr-26-002",
+      "choices": [
+        "Obed-Édom",
+        "Meschélémia",
+        "Hosa",
+        "Laedan"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Obed-Édom reçoit cette bénédiction parce que Dieu l'avait béni.",
+      "explanation": "Le texte précise que Dieu avait béni Obed-Édom (1 Chroniques 26.5).",
+      "verse_start": 5,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 26,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.5",
+      "passage_hint": null,
+      "tags": [
+        "bénédiction",
+        "Obed-Édom"
+      ],
+      "id": "1Chr-26-003",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Qui est désigné comme chef des Mérarites, établi par son père bien qu'il ne soit pas le premier-né ?",
+      "explanation": "Schimri est établi chef par son père Hosa, sans être le premier-né (1 Chroniques 26.10).",
+      "verse_start": 10,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 26,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.10",
+      "passage_hint": "Il s'agit d'un fils de Hosa.",
+      "tags": [
+        "Mérari",
+        "Hosa",
+        "Schimri"
+      ],
+      "id": "1Chr-26-004",
+      "choices": [
+        "Schimri",
+        "Hilkija",
+        "Thebalia",
+        "Zacharie"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel fils de Meschélémia est décrit comme un sage conseiller lors du tirage au sort ?",
+      "explanation": "Zacharie, fils de Meschélémia, est appelé sage conseiller (1 Chroniques 26.14).",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 26,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.14",
+      "passage_hint": null,
+      "tags": [
+        "Zacharie",
+        "conseiller",
+        "sort"
+      ],
+      "id": "1Chr-26-005",
+      "choices": [
+        "Zacharie",
+        "Jediaël",
+        "Élam",
+        "Jochanan"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel Lévite est chargé de l'intendance des trésors de la maison de Dieu ?",
+      "explanation": "Achija a la charge des trésors de la maison de Dieu et des choses saintes (1 Chroniques 26.20).",
+      "verse_start": 20,
+      "verse_end": 20,
+      "difficulty": 2,
+      "chapter": 26,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.20",
+      "passage_hint": null,
+      "tags": [
+        "trésors",
+        "Achija",
+        "Lévites"
+      ],
+      "id": "1Chr-26-006",
+      "choices": [
+        "Achija",
+        "Schebuel",
+        "Jehiéli",
+        "Kenania"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Schebuel, intendant des trésors, est fils de Guerschom, lui-même fils de ____.",
+      "explanation": "Schebuel est fils de Guerschom, fils de Moïse (1 Chroniques 26.24).",
+      "verse_start": 24,
+      "verse_end": 24,
+      "difficulty": 3,
+      "chapter": 26,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.24",
+      "passage_hint": "Il s'agit du libérateur d'Israël.",
+      "tags": [
+        "Schebuel",
+        "Guerschom",
+        "Moïse"
+      ],
+      "id": "1Chr-26-007",
+      "choices": [
+        "Moïse",
+        "Aaron",
+        "Léwi",
+        "Amram"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associez chaque personnage à sa fonction ou relation dans ce passage sur la garde des trésors.",
+      "explanation": "Schelomith et ses frères gardent les trésors consacrés; sa lignée remonte à Éliézer (1 Chroniques 26.25-26).",
+      "verse_start": 25,
+      "verse_end": 26,
+      "difficulty": 3,
+      "chapter": 26,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.25-26",
+      "passage_hint": null,
+      "tags": [
+        "trésors",
+        "Schelomith",
+        "généalogie"
+      ],
+      "id": "1Chr-26-008",
+      "pairs": [
+        {
+          "left": "Schelomith",
+          "right": "gardien des choses saintes consacrées"
+        },
+        {
+          "left": "Éliézer",
+          "right": "ancêtre de la lignée de Schelomith"
+        },
+        {
+          "left": "Ésaïe",
+          "right": "ancêtre de la lignée de Schelomith"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Associez chaque groupe ou personnage à son rôle dans la surveillance d'Israël et des affaires du roi.",
+      "explanation": "Haschabia surveille Israël à l'ouest du Jourdain, Jerija dirige les Hébronites recensés, Kenania juge les affaires extérieures (1 Chroniques 26.29-31).",
+      "verse_start": 30,
+      "verse_end": 31,
+      "difficulty": 3,
+      "chapter": 26,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.30-31",
+      "passage_hint": null,
+      "tags": [
+        "Hébronites",
+        "Haschabia",
+        "Kenania"
+      ],
+      "id": "1Chr-26-009",
+      "pairs": [
+        {
+          "left": "Haschabia",
+          "right": "chef des Hébronites chargé de la surveillance d'Israël"
+        },
+        {
+          "left": "Jerija",
+          "right": "chef des Hébronites recensés sous David"
+        },
+        {
+          "left": "Kenania",
+          "right": "magistrat et juge pour les affaires extérieures"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Recensement des Hébronites à Jaezer en Galaad la quarantième année",
+        "Établissement des frères de Jerija sur les Rubénites, Gadites et demi-tribu de Manassé",
+        "Remise de la garde des portes aux classes de portiers"
+      ],
+      "prompt": "Remettez dans l'ordre chronologique ces étapes de la répartition des responsabilités sous le règne de David.",
+      "explanation": "Le recensement a lieu la quarantième année, puis David établit les Rubénites, Gadites et demi-tribu de Manassé (1 Chroniques 26.31-32).",
+      "verse_start": 32,
+      "verse_end": 32,
+      "difficulty": 3,
+      "chapter": 26,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 26.32",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "recensement",
+        "chronologie"
+      ],
+      "id": "1Chr-26-010",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Chaque division compte vingt-quatre mille hommes",
+        "Les divisions sont organisées mois par mois sur toute l'année",
+        "Des chefs de milliers et de centaines sont désignés",
+        "Les officiers du roi supervisent l'arrivée et le départ des divisions"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes chronologiques de l'organisation des divisions de l'armée d'Israël selon le texte.",
+      "explanation": "Le texte décrit d'abord les chefs, puis les officiers, puis le calendrier mensuel et enfin le nombre d'hommes par division (1 Chroniques 27.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 27,
+      "answer": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.1",
+      "passage_hint": null,
+      "tags": [
+        "armée",
+        "divisions"
+      ],
+      "id": "1Chr-27-001",
+      "type": "order_events"
+    },
+    {
+      "items": [
+        "Jaschobeam, fils de Zabdiel, est à la tête de la première division",
+        "Jaschobeam est identifié comme fils de Pérets",
+        "Jaschobeam commande les chefs des troupes du premier mois",
+        "La première division compte vingt-quatre mille hommes"
+      ],
+      "prompt": "Placez ces événements concernant le premier mois dans l'ordre où ils apparaissent dans le récit.",
+      "explanation": "Le verset 2 présente le chef et sa division, puis le verset 3 précise son lignage et son commandement (1 Chroniques 27.2-3).",
+      "verse_start": 2,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 27,
+      "answer": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.2-3",
+      "passage_hint": null,
+      "tags": [
+        "armée",
+        "premier mois"
+      ],
+      "id": "1Chr-27-002",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Quel titre le texte donne-t-il à Benaja, chef de la troisième division ?",
+      "explanation": "Benaja est décrit comme un héros parmi les trente et à la tête des trente (1 Chroniques 27.6).",
+      "verse_start": 5,
+      "verse_end": 6,
+      "difficulty": 2,
+      "chapter": 27,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.5-6",
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "Benaja"
+      ],
+      "id": "1Chr-27-003",
+      "choices": [
+        "Un héros parmi les trente",
+        "Un scribe du palais",
+        "Un gardien des trésors",
+        "Un juge de la tribu de Juda"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Qui était le chef de la division du quatrième mois ?",
+      "explanation": "Le verset 7 désigne Asaël, frère de Joab, comme chef du quatrième mois (1 Chroniques 27.7).",
+      "verse_start": 7,
+      "verse_end": 7,
+      "difficulty": 1,
+      "chapter": 27,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.7",
+      "passage_hint": null,
+      "tags": [
+        "armée",
+        "Asaël"
+      ],
+      "id": "1Chr-27-004",
+      "choices": [
+        "Asaël, frère de Joab",
+        "Schamehuth le Jizrachite",
+        "Dodaï l'Achochite",
+        "Ira le Tekoïte"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "De quelle tribu était issu Hélets le Pelonite, chef du septième mois ?",
+      "explanation": "Le verset 10 précise qu'Hélets était des fils d'Éphraïm (1 Chroniques 27.10).",
+      "verse_start": 10,
+      "verse_end": 10,
+      "difficulty": 2,
+      "chapter": 27,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.10",
+      "passage_hint": null,
+      "tags": [
+        "tribus",
+        "Hélets"
+      ],
+      "id": "1Chr-27-005",
+      "choices": [
+        "Éphraïm",
+        "Benjamin",
+        "Issacar",
+        "Dan"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : David fit le dénombrement de tous les Israélites âgés de vingt ans et au-dessous.",
+      "explanation": "Le verset 23 affirme que David ne fit pas ce dénombrement, car l'Éternel avait promis de multiplier Israël (1 Chroniques 27.23).",
+      "verse_start": 23,
+      "verse_end": 23,
+      "difficulty": 2,
+      "chapter": 27,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.23",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "David"
+      ],
+      "id": "1Chr-27-006",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : Joab acheva le dénombrement qu'il avait commencé, et son résultat fut consigné dans les Chroniques du roi David.",
+      "explanation": "Le verset 24 indique que Joab ne l'acheva pas et que ce dénombrement ne fut pas porté dans les Chroniques du roi David (1 Chroniques 27.24).",
+      "verse_start": 24,
+      "verse_end": 24,
+      "difficulty": 3,
+      "chapter": 27,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.24",
+      "passage_hint": null,
+      "tags": [
+        "dénombrement",
+        "Joab"
+      ],
+      "id": "1Chr-27-007",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Associez chaque tribu à son chef tel que nommé dans le texte.",
+      "explanation": "Les versets 16 à 22 énumèrent les chefs de chaque tribu d'Israël avec leur filiation (1 Chroniques 27.16-22).",
+      "verse_start": 16,
+      "verse_end": 22,
+      "difficulty": 3,
+      "chapter": 27,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.16-22",
+      "passage_hint": null,
+      "tags": [
+        "tribus",
+        "chefs"
+      ],
+      "id": "1Chr-27-008",
+      "pairs": [
+        {
+          "left": "Rubénites",
+          "right": "Éliézer, fils de Zicri"
+        },
+        {
+          "left": "Siméonites",
+          "right": "Schephathia, fils de Maaca"
+        },
+        {
+          "left": "Juda",
+          "right": "Élihu, des frères de David"
+        },
+        {
+          "left": "Dan",
+          "right": "Azareel, fils de Jerocham"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Azmaveth, fils d'Adiel, était préposé sur les ____ du roi.",
+      "explanation": "Le verset 25 indique qu'Azmaveth était préposé sur les trésors du roi (1 Chroniques 27.25).",
+      "verse_start": 25,
+      "verse_end": 25,
+      "difficulty": 2,
+      "chapter": 27,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.25",
+      "passage_hint": null,
+      "tags": [
+        "intendance",
+        "Azmaveth"
+      ],
+      "id": "1Chr-27-009",
+      "choices": [
+        "trésors",
+        "chevaux",
+        "troupeaux",
+        "portes"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Qui était chargé des chameaux appartenant au roi David ?",
+      "explanation": "Le verset 30 désigne Obil, l'Ismaélite, comme responsable des chameaux (1 Chroniques 27.30).",
+      "verse_start": 30,
+      "verse_end": 30,
+      "difficulty": 2,
+      "chapter": 27,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 27.30",
+      "passage_hint": null,
+      "tags": [
+        "intendance",
+        "chameaux"
+      ],
+      "id": "1Chr-27-010",
+      "choices": [
+        "Obil, l'Ismaélite",
+        "Jaziz, l'Hagarénien",
+        "Schithraï de Saron",
+        "Jechdia de Méronoth"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : Dieu permet à David de bâtir la maison de son nom parce qu'il a bien servi comme homme de paix.",
+      "explanation": "Dieu refuse ce projet à David, car il est un homme de guerre qui a versé du sang (1 Chroniques 28.3).",
+      "verse_start": 3,
+      "verse_end": 3,
+      "difficulty": 2,
+      "chapter": 28,
+      "answer": false,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.3",
+      "passage_hint": "Cherche la raison donnée par Dieu à David concernant la construction du temple.",
+      "tags": [
+        "David",
+        "temple",
+        "guerre"
+      ],
+      "id": "1Chr-28-001",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Vrai ou faux : David affirme que l'Éternel a choisi Salomon parmi tous ses fils pour bâtir la maison de Dieu.",
+      "explanation": "L'Éternel choisit Salomon entre tous les fils de David pour bâtir sa maison (1 Chroniques 28.5-6).",
+      "verse_start": 5,
+      "verse_end": 6,
+      "difficulty": 1,
+      "chapter": 28,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.5-6",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "choix",
+        "temple"
+      ],
+      "id": "1Chr-28-002",
+      "type": "true_false"
+    },
+    {
+      "prompt": "Quel objet sacré David voulait-il placer dans la maison de repos qu'il projetait de bâtir ?",
+      "explanation": "David avait l'intention de bâtir une maison de repos pour l'arche de l'alliance de l'Éternel (1 Chroniques 28.2).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "difficulty": 2,
+      "chapter": 28,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.2",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "arche",
+        "temple"
+      ],
+      "id": "1Chr-28-003",
+      "choices": [
+        "La tente de la rencontre",
+        "L'arche de l'alliance",
+        "Le chandelier d'or",
+        "La table des pains"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Selon David, que sonde l'Éternel avant toute chose chez Salomon ?",
+      "explanation": "L'Éternel sonde tous les cœurs et pénètre tous les desseins et toutes les pensées (1 Chroniques 28.9).",
+      "verse_start": 9,
+      "verse_end": 9,
+      "difficulty": 2,
+      "chapter": 28,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.9",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "cœur",
+        "Dieu"
+      ],
+      "id": "1Chr-28-004",
+      "choices": [
+        "Les mains et les armes",
+        "Les cœurs et les pensées",
+        "Les troupeaux et les champs",
+        "Les noms et les généalogies"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Comment David affirme-t-il avoir reçu l'intelligence du modèle complet du temple ?",
+      "explanation": "David déclare que l'Éternel lui a donné l'intelligence de tout le modèle par un écrit de sa main (1 Chroniques 28.19).",
+      "verse_start": 19,
+      "verse_end": 19,
+      "difficulty": 3,
+      "chapter": 28,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.19",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "modèle",
+        "temple"
+      ],
+      "id": "1Chr-28-005",
+      "choices": [
+        "Par un songe nocturne",
+        "Par un écrit de la main de l'Éternel",
+        "Par le conseil des prophètes",
+        "Par une vision au pied de l'autel"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associe chaque groupe convoqué à Jérusalem à sa fonction.",
+      "explanation": "David convoque ces différents chefs et officiers, chacun ayant une responsabilité précise (1 Chroniques 28.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 2,
+      "chapter": 28,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.1",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "officiers",
+        "Jérusalem"
+      ],
+      "id": "1Chr-28-006",
+      "pairs": [
+        {
+          "left": "Chefs de milliers",
+          "right": "Commandent des unités militaires"
+        },
+        {
+          "left": "Eunuques",
+          "right": "Serviteurs de la cour royale"
+        },
+        {
+          "left": "Héros",
+          "right": "Hommes vaillants au combat"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "items": [
+        "Fortifie-toi et prends courage",
+        "Ne crains point et ne t'effraie point",
+        "L'Éternel sera avec toi",
+        "Il ne te délaissera point"
+      ],
+      "prompt": "Remets dans l'ordre les exhortations que David adresse à Salomon dans ce passage.",
+      "explanation": "David encourage d'abord Salomon à être fort, puis à ne pas craindre, avant de l'assurer de la présence de l'Éternel (1 Chroniques 28.20).",
+      "verse_start": 20,
+      "verse_end": 20,
+      "difficulty": 2,
+      "chapter": 28,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.20",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "exhortation",
+        "courage"
+      ],
+      "id": "1Chr-28-007",
+      "type": "order_events"
+    },
+    {
+      "prompt": "L'Éternel a choisi ____ pour chef, et c'est de la maison de ce peuple que David est issu comme roi.",
+      "explanation": "L'Éternel a choisi Juda pour chef, et David est choisi dans la maison de Juda (1 Chroniques 28.4).",
+      "verse_start": 4,
+      "verse_end": 4,
+      "difficulty": 2,
+      "chapter": 28,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 28.4",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Juda",
+        "tribus"
+      ],
+      "id": "1Chr-28-008",
+      "choices": [
+        "Juda",
+        "Benjamin",
+        "Éphraïm",
+        "Lévi"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "À qui David confie-t-il la construction du palais, selon 1 Chroniques 29.1 ?",
+      "explanation": "David présente Salomon comme le fils que Dieu a choisi, jeune mais chargé de l'ouvrage (1 Chroniques 29.1).",
+      "verse_start": 1,
+      "verse_end": 1,
+      "difficulty": 1,
+      "chapter": 29,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.1",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "Salomon",
+        "temple"
+      ],
+      "id": "1Chr-29-001",
+      "choices": [
+        "À Salomon, son fils choisi par Dieu",
+        "À Joab, chef de l'armée",
+        "À Nathan le prophète",
+        "À Hiram, roi de Tyr"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Qui reçoit les pierres précieuses offertes pour le trésor de la maison de l'Éternel ?",
+      "explanation": "Les pierres sont remises entre les mains de Jehiel le Guerschonite (1 Chroniques 29.8).",
+      "verse_start": 7,
+      "verse_end": 8,
+      "difficulty": 2,
+      "chapter": 29,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.7-8",
+      "passage_hint": null,
+      "tags": [
+        "offrande",
+        "trésor",
+        "Jehiel"
+      ],
+      "id": "1Chr-29-002",
+      "choices": [
+        "Tsadok le sacrificateur",
+        "Jehiel le Guerschonite",
+        "Gad le prophète",
+        "Nathan le voyant"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quelle attitude du peuple est soulignée lors des offrandes volontaires ?",
+      "explanation": "Le peuple se réjouit, car les dons sont faits avec un cœur bien disposé envers l'Éternel (1 Chroniques 29.9).",
+      "verse_start": 9,
+      "verse_end": 9,
+      "difficulty": 1,
+      "chapter": 29,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.9",
+      "passage_hint": null,
+      "tags": [
+        "offrande",
+        "joie",
+        "cœur"
+      ],
+      "id": "1Chr-29-003",
+      "choices": [
+        "La crainte des représailles",
+        "La joie d'un cœur bien disposé",
+        "L'obligation imposée par le roi",
+        "L'indifférence des chefs"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Vrai ou faux : David affirme que tout ce que le peuple offre provient de Dieu.",
+      "explanation": "David déclare : « Tout vient de toi, et nous recevons de ta main ce que nous t'offrons » (1 Chroniques 29.14).",
+      "verse_start": 14,
+      "verse_end": 14,
+      "difficulty": 2,
+      "chapter": 29,
+      "answer": true,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.14",
+      "passage_hint": null,
+      "tags": [
+        "prière",
+        "David",
+        "gratitude"
+      ],
+      "id": "1Chr-29-004",
+      "type": "true_false"
+    },
+    {
+      "items": [
+        "Salomon est proclamé roi pour la seconde fois",
+        "Tsadok est oint comme sacrificateur",
+        "Salomon s'assoit sur le trône de l'Éternel",
+        "Tout Israël lui obéit"
+      ],
+      "prompt": "Remettez ces événements dans l'ordre où ils apparaissent dans le récit.",
+      "explanation": "Le récit suit : proclamation et onction de Salomon et Tsadok (v.22), puis session sur le trône et obéissance d'Israël (v.23).",
+      "verse_start": 22,
+      "verse_end": 23,
+      "difficulty": 2,
+      "chapter": 29,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.22-23",
+      "passage_hint": null,
+      "tags": [
+        "Salomon",
+        "règne",
+        "onction"
+      ],
+      "id": "1Chr-29-005",
+      "type": "order_events"
+    },
+    {
+      "prompt": "Combien de taureaux sont offerts en holocauste le lendemain selon 1 Chroniques 29.21 ?",
+      "explanation": "Le texte mentionne mille taureaux, mille béliers et mille agneaux (1 Chroniques 29.21).",
+      "verse_start": 21,
+      "verse_end": 21,
+      "difficulty": 2,
+      "chapter": 29,
+      "answer": 1,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.21",
+      "passage_hint": null,
+      "tags": [
+        "sacrifice",
+        "holocauste",
+        "nombres"
+      ],
+      "id": "1Chr-29-006",
+      "choices": [
+        "Cent",
+        "Mille",
+        "Dix mille",
+        "Sept mille"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Quel attribut divin est associé à la main de Dieu capable d'agrandir et d'affermir toutes choses ?",
+      "explanation": "David attribue à Dieu la force, la puissance et le pouvoir d'agrandir et d'affermir toutes choses (1 Chroniques 29.12).",
+      "verse_start": 11,
+      "verse_end": 12,
+      "difficulty": 3,
+      "chapter": 29,
+      "answer": 2,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.11-12",
+      "passage_hint": null,
+      "tags": [
+        "louange",
+        "puissance",
+        "Dieu"
+      ],
+      "id": "1Chr-29-007",
+      "choices": [
+        "La sagesse et la justice",
+        "La miséricorde et la grâce",
+        "La puissance et la force",
+        "La sainteté et la pureté"
+      ],
+      "type": "mcq"
+    },
+    {
+      "prompt": "Associez chaque élément du bilan de David à sa réalité rapportée.",
+      "explanation": "David régna quarante ans au total : sept ans à Hébron et trente-trois ans à Jérusalem (1 Chroniques 29.27).",
+      "verse_start": 26,
+      "verse_end": 28,
+      "difficulty": 3,
+      "chapter": 29,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.26-28",
+      "passage_hint": null,
+      "tags": [
+        "David",
+        "règne",
+        "chronologie"
+      ],
+      "id": "1Chr-29-008",
+      "pairs": [
+        {
+          "left": "Durée du règne",
+          "right": "quarante ans"
+        },
+        {
+          "left": "Règne à Hébron",
+          "right": "sept ans"
+        },
+        {
+          "left": "Règne à Jérusalem",
+          "right": "trente-trois ans"
+        }
+      ],
+      "type": "match_pairs"
+    },
+    {
+      "prompt": "Les actions du roi David sont consignées dans le livre de Samuel le ____, dans celui de Nathan le prophète et dans celui de Gad le prophète.",
+      "explanation": "Le texte cite « le livre de Samuel le voyant » comme source écrite des actions de David (1 Chroniques 29.29).",
+      "verse_start": 29,
+      "verse_end": 30,
+      "difficulty": 3,
+      "chapter": 29,
+      "answer": 0,
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.29-30",
+      "passage_hint": null,
+      "tags": [
+        "sources",
+        "David",
+        "Samuel"
+      ],
+      "id": "1Chr-29-009",
+      "choices": [
+        "voyant",
+        "scribe",
+        "lévite",
+        "sacrificateur"
+      ],
+      "type": "fill_fact"
+    },
+    {
+      "prompt": "Associez chaque don mentionné par David à la matière ou la quantité correspondante.",
+      "explanation": "David donne de son bien propre trois mille talents d'or d'Ophir et sept mille talents d'argent épuré (1 Chroniques 29.3-4).",
+      "verse_start": 3,
+      "verse_end": 5,
+      "difficulty": 2,
+      "chapter": 29,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "book_id": "1Chr",
+      "reference": "1 Chroniques 29.3-5",
+      "passage_hint": null,
+      "tags": [
+        "offrandes",
+        "sanctuaire",
+        "David"
+      ],
+      "id": "1Chr-29-010",
+      "pairs": [
+        {
+          "left": "Or d'Ophir",
+          "right": "trois mille talents"
+        },
+        {
+          "left": "Argent épuré",
+          "right": "sept mille talents"
+        },
+        {
+          "left": "Offrande de David pour le sanctuaire",
+          "right": "ses biens propres en or et argent"
+        }
+      ],
+      "type": "match_pairs"
+    }
+  ]
+}

@@ -120,5 +120,6 @@ Future<InMemoryCorpus> _instantane(CorpusRepository c, String livre) async {
     storyEvents: await c.storyEvents(livre),
     pericopes: await c.pericopes(livre),
     properNames: await c.properNames(),
+    preparedQuestions: await c.preparedQuestions(livre),
   );
 }

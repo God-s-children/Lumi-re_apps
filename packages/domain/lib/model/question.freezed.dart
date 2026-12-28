@@ -935,6 +935,10 @@ AnswerKey _$AnswerKeyFromJson(
           return TrueFalseAnswerKey.fromJson(
             json
           );
+                case 'matching':
+          return MatchingAnswerKey.fromJson(
+            json
+          );
         
           default:
             throw CheckedFromJsonException(
@@ -993,14 +997,15 @@ extension AnswerKeyPatterns on AnswerKey {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ChoiceAnswerKey value)?  choice,TResult Function( TypingAnswerKey value)?  typing,TResult Function( OrderingAnswerKey value)?  ordering,TResult Function( TrueFalseAnswerKey value)?  trueFalse,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ChoiceAnswerKey value)?  choice,TResult Function( TypingAnswerKey value)?  typing,TResult Function( OrderingAnswerKey value)?  ordering,TResult Function( TrueFalseAnswerKey value)?  trueFalse,TResult Function( MatchingAnswerKey value)?  matching,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case ChoiceAnswerKey() when choice != null:
 return choice(_that);case TypingAnswerKey() when typing != null:
 return typing(_that);case OrderingAnswerKey() when ordering != null:
 return ordering(_that);case TrueFalseAnswerKey() when trueFalse != null:
-return trueFalse(_that);case _:
+return trueFalse(_that);case MatchingAnswerKey() when matching != null:
+return matching(_that);case _:
   return orElse();
 
 }
@@ -1018,14 +1023,15 @@ return trueFalse(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ChoiceAnswerKey value)  choice,required TResult Function( TypingAnswerKey value)  typing,required TResult Function( OrderingAnswerKey value)  ordering,required TResult Function( TrueFalseAnswerKey value)  trueFalse,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ChoiceAnswerKey value)  choice,required TResult Function( TypingAnswerKey value)  typing,required TResult Function( OrderingAnswerKey value)  ordering,required TResult Function( TrueFalseAnswerKey value)  trueFalse,required TResult Function( MatchingAnswerKey value)  matching,}){
 final _that = this;
 switch (_that) {
 case ChoiceAnswerKey():
 return choice(_that);case TypingAnswerKey():
 return typing(_that);case OrderingAnswerKey():
 return ordering(_that);case TrueFalseAnswerKey():
-return trueFalse(_that);}
+return trueFalse(_that);case MatchingAnswerKey():
+return matching(_that);}
 }
 /// A variant of `map` that fallback to returning `null`.
 ///
@@ -1039,14 +1045,15 @@ return trueFalse(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ChoiceAnswerKey value)?  choice,TResult? Function( TypingAnswerKey value)?  typing,TResult? Function( OrderingAnswerKey value)?  ordering,TResult? Function( TrueFalseAnswerKey value)?  trueFalse,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ChoiceAnswerKey value)?  choice,TResult? Function( TypingAnswerKey value)?  typing,TResult? Function( OrderingAnswerKey value)?  ordering,TResult? Function( TrueFalseAnswerKey value)?  trueFalse,TResult? Function( MatchingAnswerKey value)?  matching,}){
 final _that = this;
 switch (_that) {
 case ChoiceAnswerKey() when choice != null:
 return choice(_that);case TypingAnswerKey() when typing != null:
 return typing(_that);case OrderingAnswerKey() when ordering != null:
 return ordering(_that);case TrueFalseAnswerKey() when trueFalse != null:
-return trueFalse(_that);case _:
+return trueFalse(_that);case MatchingAnswerKey() when matching != null:
+return matching(_that);case _:
   return null;
 
 }
@@ -1063,13 +1070,14 @@ return trueFalse(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( List<Choice> choices,  int correctIndex)?  choice,TResult Function( List<Blank> blanks,  Severity severity)?  typing,TResult Function( List<String> items,  List<int> correctOrder)?  ordering,TResult Function( bool isTrue)?  trueFalse,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( List<Choice> choices,  int correctIndex)?  choice,TResult Function( List<Blank> blanks,  Severity severity)?  typing,TResult Function( List<String> items,  List<int> correctOrder)?  ordering,TResult Function( bool isTrue)?  trueFalse,TResult Function( List<String> left,  List<String> right,  List<int> correctRightIndices)?  matching,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case ChoiceAnswerKey() when choice != null:
 return choice(_that.choices,_that.correctIndex);case TypingAnswerKey() when typing != null:
 return typing(_that.blanks,_that.severity);case OrderingAnswerKey() when ordering != null:
 return ordering(_that.items,_that.correctOrder);case TrueFalseAnswerKey() when trueFalse != null:
-return trueFalse(_that.isTrue);case _:
+return trueFalse(_that.isTrue);case MatchingAnswerKey() when matching != null:
+return matching(_that.left,_that.right,_that.correctRightIndices);case _:
   return orElse();
 
 }
@@ -1087,13 +1095,14 @@ return trueFalse(_that.isTrue);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( List<Choice> choices,  int correctIndex)  choice,required TResult Function( List<Blank> blanks,  Severity severity)  typing,required TResult Function( List<String> items,  List<int> correctOrder)  ordering,required TResult Function( bool isTrue)  trueFalse,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( List<Choice> choices,  int correctIndex)  choice,required TResult Function( List<Blank> blanks,  Severity severity)  typing,required TResult Function( List<String> items,  List<int> correctOrder)  ordering,required TResult Function( bool isTrue)  trueFalse,required TResult Function( List<String> left,  List<String> right,  List<int> correctRightIndices)  matching,}) {final _that = this;
 switch (_that) {
 case ChoiceAnswerKey():
 return choice(_that.choices,_that.correctIndex);case TypingAnswerKey():
 return typing(_that.blanks,_that.severity);case OrderingAnswerKey():
 return ordering(_that.items,_that.correctOrder);case TrueFalseAnswerKey():
-return trueFalse(_that.isTrue);}
+return trueFalse(_that.isTrue);case MatchingAnswerKey():
+return matching(_that.left,_that.right,_that.correctRightIndices);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -1107,13 +1116,14 @@ return trueFalse(_that.isTrue);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( List<Choice> choices,  int correctIndex)?  choice,TResult? Function( List<Blank> blanks,  Severity severity)?  typing,TResult? Function( List<String> items,  List<int> correctOrder)?  ordering,TResult? Function( bool isTrue)?  trueFalse,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( List<Choice> choices,  int correctIndex)?  choice,TResult? Function( List<Blank> blanks,  Severity severity)?  typing,TResult? Function( List<String> items,  List<int> correctOrder)?  ordering,TResult? Function( bool isTrue)?  trueFalse,TResult? Function( List<String> left,  List<String> right,  List<int> correctRightIndices)?  matching,}) {final _that = this;
 switch (_that) {
 case ChoiceAnswerKey() when choice != null:
 return choice(_that.choices,_that.correctIndex);case TypingAnswerKey() when typing != null:
 return typing(_that.blanks,_that.severity);case OrderingAnswerKey() when ordering != null:
 return ordering(_that.items,_that.correctOrder);case TrueFalseAnswerKey() when trueFalse != null:
-return trueFalse(_that.isTrue);case _:
+return trueFalse(_that.isTrue);case MatchingAnswerKey() when matching != null:
+return matching(_that.left,_that.right,_that.correctRightIndices);case _:
   return null;
 
 }
@@ -1451,6 +1461,103 @@ as bool,
 
 }
 
+/// @nodoc
+@JsonSerializable()
+
+class MatchingAnswerKey extends AnswerKey {
+  const MatchingAnswerKey({required  List<String> left, required  List<String> right, required  List<int> correctRightIndices,  String? $type}): _left = left,_right = right,_correctRightIndices = correctRightIndices,$type = $type ?? 'matching',super._();
+  factory MatchingAnswerKey.fromJson(Map<String, dynamic> json) => _$MatchingAnswerKeyFromJson(json);
+
+ final  List<String> _left;
+ List<String> get left {
+  if (_left is EqualUnmodifiableListView) return _left;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_left);
+}
+
+ final  List<String> _right;
+ List<String> get right {
+  if (_right is EqualUnmodifiableListView) return _right;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_right);
+}
+
+ final  List<int> _correctRightIndices;
+ List<int> get correctRightIndices {
+  if (_correctRightIndices is EqualUnmodifiableListView) return _correctRightIndices;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_correctRightIndices);
+}
+
+
+@JsonKey(name: 'mode')
+final String $type;
+
+
+/// Create a copy of AnswerKey
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$MatchingAnswerKeyCopyWith<MatchingAnswerKey> get copyWith => _$MatchingAnswerKeyCopyWithImpl<MatchingAnswerKey>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$MatchingAnswerKeyToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is MatchingAnswerKey&&const DeepCollectionEquality().equals(other.left, _left)&&const DeepCollectionEquality().equals(other.right, _right)&&const DeepCollectionEquality().equals(other.correctRightIndices, _correctRightIndices));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_left),const DeepCollectionEquality().hash(_right),const DeepCollectionEquality().hash(_correctRightIndices));
+}
+
+@override
+String toString() {
+    return 'AnswerKey.matching(left: $left, right: $right, correctRightIndices: $correctRightIndices)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $MatchingAnswerKeyCopyWith<$Res> implements $AnswerKeyCopyWith<$Res> {
+  factory $MatchingAnswerKeyCopyWith(MatchingAnswerKey value, $Res Function(MatchingAnswerKey) _then) = _$MatchingAnswerKeyCopyWithImpl;
+@useResult
+$Res call({
+ List<String> left, List<String> right, List<int> correctRightIndices
+});
+
+
+
+
+}
+/// @nodoc
+class _$MatchingAnswerKeyCopyWithImpl<$Res>
+    implements $MatchingAnswerKeyCopyWith<$Res> {
+  _$MatchingAnswerKeyCopyWithImpl(this._self, this._then);
+
+  final MatchingAnswerKey _self;
+  final $Res Function(MatchingAnswerKey) _then;
+
+/// Create a copy of AnswerKey
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? left = null,Object? right = null,Object? correctRightIndices = null,}) {
+  return _then(MatchingAnswerKey(
+left: null == left ? _self._left : left // ignore: cast_nullable_to_non_nullable
+as List<String>,right: null == right ? _self._right : right // ignore: cast_nullable_to_non_nullable
+as List<String>,correctRightIndices: null == correctRightIndices ? _self._correctRightIndices : correctRightIndices // ignore: cast_nullable_to_non_nullable
+as List<int>,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$Question {
@@ -1468,7 +1575,9 @@ mixin _$Question {
 /// réponse (PROG-02), et ils sont affichés en entier, avec leur
 /// référence, après la réponse.
  List<String> get supportVerseIds; AnswerKey get answerKey;/// Graine de la question, dérivée de celle de la série (GEN-02).
- int get seed; String get generatorVersion; String get corpusVersion;
+ int get seed; String get generatorVersion; String get corpusVersion;/// Explication courte après la réponse (banque préparée) ; absente pour
+/// les patrons générés à la volée.
+ String? get explanation;
 /// Create a copy of Question
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -1482,20 +1591,20 @@ $QuestionCopyWith<Question> get copyWith => _$QuestionCopyWithImpl<Question>(thi
 @override
 bool operator ==(Object other) {
   final _this = this as Question;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Question&&(identical(other.fingerprint, _this.fingerprint) || other.fingerprint == _this.fingerprint)&&(identical(other.patternId, _this.patternId) || other.patternId == _this.patternId)&&(identical(other.gridRow, _this.gridRow) || other.gridRow == _this.gridRow)&&(identical(other.prompt, _this.prompt) || other.prompt == _this.prompt)&&const DeepCollectionEquality().equals(other.passage, _this.passage)&&(identical(other.passageVerseId, _this.passageVerseId) || other.passageVerseId == _this.passageVerseId)&&const DeepCollectionEquality().equals(other.contextVerseIds, _this.contextVerseIds)&&const DeepCollectionEquality().equals(other.supportVerseIds, _this.supportVerseIds)&&(identical(other.answerKey, _this.answerKey) || other.answerKey == _this.answerKey)&&(identical(other.seed, _this.seed) || other.seed == _this.seed)&&(identical(other.generatorVersion, _this.generatorVersion) || other.generatorVersion == _this.generatorVersion)&&(identical(other.corpusVersion, _this.corpusVersion) || other.corpusVersion == _this.corpusVersion));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Question&&(identical(other.fingerprint, _this.fingerprint) || other.fingerprint == _this.fingerprint)&&(identical(other.patternId, _this.patternId) || other.patternId == _this.patternId)&&(identical(other.gridRow, _this.gridRow) || other.gridRow == _this.gridRow)&&(identical(other.prompt, _this.prompt) || other.prompt == _this.prompt)&&const DeepCollectionEquality().equals(other.passage, _this.passage)&&(identical(other.passageVerseId, _this.passageVerseId) || other.passageVerseId == _this.passageVerseId)&&const DeepCollectionEquality().equals(other.contextVerseIds, _this.contextVerseIds)&&const DeepCollectionEquality().equals(other.supportVerseIds, _this.supportVerseIds)&&(identical(other.answerKey, _this.answerKey) || other.answerKey == _this.answerKey)&&(identical(other.seed, _this.seed) || other.seed == _this.seed)&&(identical(other.generatorVersion, _this.generatorVersion) || other.generatorVersion == _this.generatorVersion)&&(identical(other.corpusVersion, _this.corpusVersion) || other.corpusVersion == _this.corpusVersion)&&(identical(other.explanation, _this.explanation) || other.explanation == _this.explanation));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as Question;
-  return Object.hash(runtimeType,_this.fingerprint,_this.patternId,_this.gridRow,_this.prompt,const DeepCollectionEquality().hash(_this.passage),_this.passageVerseId,const DeepCollectionEquality().hash(_this.contextVerseIds),const DeepCollectionEquality().hash(_this.supportVerseIds),_this.answerKey,_this.seed,_this.generatorVersion,_this.corpusVersion);
+  return Object.hash(runtimeType,_this.fingerprint,_this.patternId,_this.gridRow,_this.prompt,const DeepCollectionEquality().hash(_this.passage),_this.passageVerseId,const DeepCollectionEquality().hash(_this.contextVerseIds),const DeepCollectionEquality().hash(_this.supportVerseIds),_this.answerKey,_this.seed,_this.generatorVersion,_this.corpusVersion,_this.explanation);
 }
 
 @override
 String toString() {
   final _this = this as Question;
-  return 'Question(fingerprint: ${_this.fingerprint}, patternId: ${_this.patternId}, gridRow: ${_this.gridRow}, prompt: ${_this.prompt}, passage: ${_this.passage}, passageVerseId: ${_this.passageVerseId}, contextVerseIds: ${_this.contextVerseIds}, supportVerseIds: ${_this.supportVerseIds}, answerKey: ${_this.answerKey}, seed: ${_this.seed}, generatorVersion: ${_this.generatorVersion}, corpusVersion: ${_this.corpusVersion})';
+  return 'Question(fingerprint: ${_this.fingerprint}, patternId: ${_this.patternId}, gridRow: ${_this.gridRow}, prompt: ${_this.prompt}, passage: ${_this.passage}, passageVerseId: ${_this.passageVerseId}, contextVerseIds: ${_this.contextVerseIds}, supportVerseIds: ${_this.supportVerseIds}, answerKey: ${_this.answerKey}, seed: ${_this.seed}, generatorVersion: ${_this.generatorVersion}, corpusVersion: ${_this.corpusVersion}, explanation: ${_this.explanation})';
 }
 
 
@@ -1506,7 +1615,7 @@ abstract mixin class $QuestionCopyWith<$Res>  {
   factory $QuestionCopyWith(Question value, $Res Function(Question) _then) = _$QuestionCopyWithImpl;
 @useResult
 $Res call({
- String fingerprint, PatternId patternId, int gridRow, String prompt, List<PassageSegment> passage, String? passageVerseId, List<String> contextVerseIds, List<String> supportVerseIds, AnswerKey answerKey, int seed, String generatorVersion, String corpusVersion
+ String fingerprint, PatternId patternId, int gridRow, String prompt, List<PassageSegment> passage, String? passageVerseId, List<String> contextVerseIds, List<String> supportVerseIds, AnswerKey answerKey, int seed, String generatorVersion, String corpusVersion, String? explanation
 });
 
 
@@ -1523,7 +1632,7 @@ class _$QuestionCopyWithImpl<$Res>
 
 /// Create a copy of Question
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? fingerprint = null,Object? patternId = null,Object? gridRow = null,Object? prompt = null,Object? passage = null,Object? passageVerseId = freezed,Object? contextVerseIds = null,Object? supportVerseIds = null,Object? answerKey = null,Object? seed = null,Object? generatorVersion = null,Object? corpusVersion = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? fingerprint = null,Object? patternId = null,Object? gridRow = null,Object? prompt = null,Object? passage = null,Object? passageVerseId = freezed,Object? contextVerseIds = null,Object? supportVerseIds = null,Object? answerKey = null,Object? seed = null,Object? generatorVersion = null,Object? corpusVersion = null,Object? explanation = freezed,}) {
   return _then(Question(
 fingerprint: null == fingerprint ? _self.fingerprint : fingerprint // ignore: cast_nullable_to_non_nullable
 as String,patternId: null == patternId ? _self.patternId : patternId // ignore: cast_nullable_to_non_nullable
@@ -1537,7 +1646,8 @@ as List<String>,answerKey: null == answerKey ? _self.answerKey : answerKey // ig
 as AnswerKey,seed: null == seed ? _self.seed : seed // ignore: cast_nullable_to_non_nullable
 as int,generatorVersion: null == generatorVersion ? _self.generatorVersion : generatorVersion // ignore: cast_nullable_to_non_nullable
 as String,corpusVersion: null == corpusVersion ? _self.corpusVersion : corpusVersion // ignore: cast_nullable_to_non_nullable
-as String,
+as String,explanation: freezed == explanation ? _self.explanation : explanation // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 /// Create a copy of Question
@@ -1631,10 +1741,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String fingerprint,  PatternId patternId,  int gridRow,  String prompt,  List<PassageSegment> passage,  String? passageVerseId,  List<String> contextVerseIds,  List<String> supportVerseIds,  AnswerKey answerKey,  int seed,  String generatorVersion,  String corpusVersion)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String fingerprint,  PatternId patternId,  int gridRow,  String prompt,  List<PassageSegment> passage,  String? passageVerseId,  List<String> contextVerseIds,  List<String> supportVerseIds,  AnswerKey answerKey,  int seed,  String generatorVersion,  String corpusVersion,  String? explanation)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Question() when $default != null:
-return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_that.passage,_that.passageVerseId,_that.contextVerseIds,_that.supportVerseIds,_that.answerKey,_that.seed,_that.generatorVersion,_that.corpusVersion);case _:
+return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_that.passage,_that.passageVerseId,_that.contextVerseIds,_that.supportVerseIds,_that.answerKey,_that.seed,_that.generatorVersion,_that.corpusVersion,_that.explanation);case _:
   return orElse();
 
 }
@@ -1652,10 +1762,10 @@ return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_th
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String fingerprint,  PatternId patternId,  int gridRow,  String prompt,  List<PassageSegment> passage,  String? passageVerseId,  List<String> contextVerseIds,  List<String> supportVerseIds,  AnswerKey answerKey,  int seed,  String generatorVersion,  String corpusVersion)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String fingerprint,  PatternId patternId,  int gridRow,  String prompt,  List<PassageSegment> passage,  String? passageVerseId,  List<String> contextVerseIds,  List<String> supportVerseIds,  AnswerKey answerKey,  int seed,  String generatorVersion,  String corpusVersion,  String? explanation)  $default,) {final _that = this;
 switch (_that) {
 case _Question():
-return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_that.passage,_that.passageVerseId,_that.contextVerseIds,_that.supportVerseIds,_that.answerKey,_that.seed,_that.generatorVersion,_that.corpusVersion);case _:
+return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_that.passage,_that.passageVerseId,_that.contextVerseIds,_that.supportVerseIds,_that.answerKey,_that.seed,_that.generatorVersion,_that.corpusVersion,_that.explanation);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -1672,10 +1782,10 @@ return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_th
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String fingerprint,  PatternId patternId,  int gridRow,  String prompt,  List<PassageSegment> passage,  String? passageVerseId,  List<String> contextVerseIds,  List<String> supportVerseIds,  AnswerKey answerKey,  int seed,  String generatorVersion,  String corpusVersion)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String fingerprint,  PatternId patternId,  int gridRow,  String prompt,  List<PassageSegment> passage,  String? passageVerseId,  List<String> contextVerseIds,  List<String> supportVerseIds,  AnswerKey answerKey,  int seed,  String generatorVersion,  String corpusVersion,  String? explanation)?  $default,) {final _that = this;
 switch (_that) {
 case _Question() when $default != null:
-return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_that.passage,_that.passageVerseId,_that.contextVerseIds,_that.supportVerseIds,_that.answerKey,_that.seed,_that.generatorVersion,_that.corpusVersion);case _:
+return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_that.passage,_that.passageVerseId,_that.contextVerseIds,_that.supportVerseIds,_that.answerKey,_that.seed,_that.generatorVersion,_that.corpusVersion,_that.explanation);case _:
   return null;
 
 }
@@ -1687,7 +1797,7 @@ return $default(_that.fingerprint,_that.patternId,_that.gridRow,_that.prompt,_th
 @JsonSerializable()
 
 class _Question extends Question {
-  const _Question({required this.fingerprint, required this.patternId, required this.gridRow, required this.prompt,  List<PassageSegment> passage = const <PassageSegment>[], this.passageVerseId,  List<String> contextVerseIds = const <String>[], required  List<String> supportVerseIds, required this.answerKey, required this.seed, required this.generatorVersion, required this.corpusVersion}): _passage = passage,_contextVerseIds = contextVerseIds,_supportVerseIds = supportVerseIds,super._();
+  const _Question({required this.fingerprint, required this.patternId, required this.gridRow, required this.prompt,  List<PassageSegment> passage = const <PassageSegment>[], this.passageVerseId,  List<String> contextVerseIds = const <String>[], required  List<String> supportVerseIds, required this.answerKey, required this.seed, required this.generatorVersion, required this.corpusVersion, this.explanation}): _passage = passage,_contextVerseIds = contextVerseIds,_supportVerseIds = supportVerseIds,super._();
   factory _Question.fromJson(Map<String, dynamic> json) => _$QuestionFromJson(json);
 
 /// Empreinte de la question (GEN-03) : voir [questionFingerprint].
@@ -1741,6 +1851,9 @@ class _Question extends Question {
 @override final  int seed;
 @override final  String generatorVersion;
 @override final  String corpusVersion;
+/// Explication courte après la réponse (banque préparée) ; absente pour
+/// les patrons générés à la volée.
+@override final  String? explanation;
 
 /// Create a copy of Question
 /// with the given fields replaced by the non-null parameter values.
@@ -1755,18 +1868,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Question&&(identical(other.fingerprint, fingerprint) || other.fingerprint == fingerprint)&&(identical(other.patternId, patternId) || other.patternId == patternId)&&(identical(other.gridRow, gridRow) || other.gridRow == gridRow)&&(identical(other.prompt, prompt) || other.prompt == prompt)&&const DeepCollectionEquality().equals(other.passage, _passage)&&(identical(other.passageVerseId, passageVerseId) || other.passageVerseId == passageVerseId)&&const DeepCollectionEquality().equals(other.contextVerseIds, _contextVerseIds)&&const DeepCollectionEquality().equals(other.supportVerseIds, _supportVerseIds)&&(identical(other.answerKey, answerKey) || other.answerKey == answerKey)&&(identical(other.seed, seed) || other.seed == seed)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Question&&(identical(other.fingerprint, fingerprint) || other.fingerprint == fingerprint)&&(identical(other.patternId, patternId) || other.patternId == patternId)&&(identical(other.gridRow, gridRow) || other.gridRow == gridRow)&&(identical(other.prompt, prompt) || other.prompt == prompt)&&const DeepCollectionEquality().equals(other.passage, _passage)&&(identical(other.passageVerseId, passageVerseId) || other.passageVerseId == passageVerseId)&&const DeepCollectionEquality().equals(other.contextVerseIds, _contextVerseIds)&&const DeepCollectionEquality().equals(other.supportVerseIds, _supportVerseIds)&&(identical(other.answerKey, answerKey) || other.answerKey == answerKey)&&(identical(other.seed, seed) || other.seed == seed)&&(identical(other.generatorVersion, generatorVersion) || other.generatorVersion == generatorVersion)&&(identical(other.corpusVersion, corpusVersion) || other.corpusVersion == corpusVersion)&&(identical(other.explanation, explanation) || other.explanation == explanation));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,fingerprint,patternId,gridRow,prompt,const DeepCollectionEquality().hash(_passage),passageVerseId,const DeepCollectionEquality().hash(_contextVerseIds),const DeepCollectionEquality().hash(_supportVerseIds),answerKey,seed,generatorVersion,corpusVersion);
+    return Object.hash(runtimeType,fingerprint,patternId,gridRow,prompt,const DeepCollectionEquality().hash(_passage),passageVerseId,const DeepCollectionEquality().hash(_contextVerseIds),const DeepCollectionEquality().hash(_supportVerseIds),answerKey,seed,generatorVersion,corpusVersion,explanation);
 }
 
 @override
 String toString() {
-    return 'Question(fingerprint: $fingerprint, patternId: $patternId, gridRow: $gridRow, prompt: $prompt, passage: $passage, passageVerseId: $passageVerseId, contextVerseIds: $contextVerseIds, supportVerseIds: $supportVerseIds, answerKey: $answerKey, seed: $seed, generatorVersion: $generatorVersion, corpusVersion: $corpusVersion)';
+    return 'Question(fingerprint: $fingerprint, patternId: $patternId, gridRow: $gridRow, prompt: $prompt, passage: $passage, passageVerseId: $passageVerseId, contextVerseIds: $contextVerseIds, supportVerseIds: $supportVerseIds, answerKey: $answerKey, seed: $seed, generatorVersion: $generatorVersion, corpusVersion: $corpusVersion, explanation: $explanation)';
 }
 
 
@@ -1777,7 +1890,7 @@ abstract mixin class _$QuestionCopyWith<$Res> implements $QuestionCopyWith<$Res>
   factory _$QuestionCopyWith(_Question value, $Res Function(_Question) _then) = __$QuestionCopyWithImpl;
 @override @useResult
 $Res call({
- String fingerprint, PatternId patternId, int gridRow, String prompt, List<PassageSegment> passage, String? passageVerseId, List<String> contextVerseIds, List<String> supportVerseIds, AnswerKey answerKey, int seed, String generatorVersion, String corpusVersion
+ String fingerprint, PatternId patternId, int gridRow, String prompt, List<PassageSegment> passage, String? passageVerseId, List<String> contextVerseIds, List<String> supportVerseIds, AnswerKey answerKey, int seed, String generatorVersion, String corpusVersion, String? explanation
 });
 
 
@@ -1794,7 +1907,7 @@ class __$QuestionCopyWithImpl<$Res>
 
 /// Create a copy of Question
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? fingerprint = null,Object? patternId = null,Object? gridRow = null,Object? prompt = null,Object? passage = null,Object? passageVerseId = freezed,Object? contextVerseIds = null,Object? supportVerseIds = null,Object? answerKey = null,Object? seed = null,Object? generatorVersion = null,Object? corpusVersion = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? fingerprint = null,Object? patternId = null,Object? gridRow = null,Object? prompt = null,Object? passage = null,Object? passageVerseId = freezed,Object? contextVerseIds = null,Object? supportVerseIds = null,Object? answerKey = null,Object? seed = null,Object? generatorVersion = null,Object? corpusVersion = null,Object? explanation = freezed,}) {
   return _then(_Question(
 fingerprint: null == fingerprint ? _self.fingerprint : fingerprint // ignore: cast_nullable_to_non_nullable
 as String,patternId: null == patternId ? _self.patternId : patternId // ignore: cast_nullable_to_non_nullable
@@ -1808,7 +1921,8 @@ as List<String>,answerKey: null == answerKey ? _self.answerKey : answerKey // ig
 as AnswerKey,seed: null == seed ? _self.seed : seed // ignore: cast_nullable_to_non_nullable
 as int,generatorVersion: null == generatorVersion ? _self.generatorVersion : generatorVersion // ignore: cast_nullable_to_non_nullable
 as String,corpusVersion: null == corpusVersion ? _self.corpusVersion : corpusVersion // ignore: cast_nullable_to_non_nullable
-as String,
+as String,explanation: freezed == explanation ? _self.explanation : explanation // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 

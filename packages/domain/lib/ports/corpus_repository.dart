@@ -1,6 +1,7 @@
 import '../encouragements/bank.dart';
 import '../model/corpus.dart';
 import '../model/tier_b.dart';
+import '../question_bank/prepared_question.dart';
 
 /// Lecture du corpus (`corpus.sqlite`, LUM-016), en lecture seule.
 ///
@@ -63,4 +64,8 @@ abstract interface class CorpusRepository {
   /// que les messages actifs, tous relus (contrôlé par `bankProblems` avant
   /// la construction). Vide tant qu'aucun message n'est relu.
   Future<List<EncouragementMessage>> encouragements();
+
+  /// Questions préparées d'un livre (`prepared_questions`). Liste vide si la
+  /// table est absente ou le livre non couvert.
+  Future<List<PreparedQuestion>> preparedQuestions(String bookId);
 }
