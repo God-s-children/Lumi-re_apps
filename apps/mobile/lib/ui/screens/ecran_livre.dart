@@ -43,18 +43,21 @@ class EcranLivre extends ConsumerWidget {
             ),
           ],
         ),
-        body: switch (etat) {
-          AsyncData(:final value) => VueLivre(
-            etat: value,
-            onSerie: (niveau) =>
-                context.go('/livre/$idLivre/niveau/$niveau/serie'),
-            onRevision: () => context.go('/livre/$idLivre/revision'),
-          ),
-          // L'erreur remonte à l'écran d'erreur global (LUM-090).
-          AsyncError(:final error, :final stackTrace) =>
-            Error.throwWithStackTrace(error, stackTrace),
-          _ => Center(child: Text(l10n.livreChargement)),
-        },
+        body: SafeArea(
+          top: false,
+          child: switch (etat) {
+            AsyncData(:final value) => VueLivre(
+              etat: value,
+              onSerie: (niveau) =>
+                  context.go('/livre/$idLivre/niveau/$niveau/serie'),
+              onRevision: () => context.go('/livre/$idLivre/revision'),
+            ),
+            // L'erreur remonte à l'écran d'erreur global (LUM-090).
+            AsyncError(:final error, :final stackTrace) =>
+              Error.throwWithStackTrace(error, stackTrace),
+            _ => Center(child: Text(l10n.livreChargement)),
+          },
+        ),
       ),
     );
   }

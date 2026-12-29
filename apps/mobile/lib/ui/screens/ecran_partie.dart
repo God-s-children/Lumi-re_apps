@@ -73,14 +73,17 @@ class EcranPartie extends StatelessWidget {
     };
     return Scaffold(
       appBar: barreTitre(context, l10n.jouerEnsemble),
-      body: avecDiscussion(switch (phase) {
-        PhasePartie.annulee => _message(context, l10n.jouerAnnulee),
-        PhasePartie.seul => _message(context, l10n.partieSeul),
-        PhasePartie.bilan => _bilan(context),
-        PhasePartie.envoyee => _avecTemps(_attente(context)),
-        PhasePartie.cloture => _cloture(context),
-        PhasePartie.question => _avecTemps(_question()),
-      }, cachee ? null : discussion),
+      body: SafeArea(
+        top: false,
+        child: avecDiscussion(switch (phase) {
+          PhasePartie.annulee => _message(context, l10n.jouerAnnulee),
+          PhasePartie.seul => _message(context, l10n.partieSeul),
+          PhasePartie.bilan => _bilan(context),
+          PhasePartie.envoyee => _avecTemps(_attente(context)),
+          PhasePartie.cloture => _cloture(context),
+          PhasePartie.question => _avecTemps(_question()),
+        }, cachee ? null : discussion),
+      ),
     );
   }
 

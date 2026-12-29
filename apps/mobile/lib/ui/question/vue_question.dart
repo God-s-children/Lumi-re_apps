@@ -290,64 +290,113 @@ class _VueQuestionState extends State<VueQuestion> {
 
     // Une colonne entière plutôt qu'une liste paresseuse : le retour existe
     // dès la réponse, même hors de l'écran, et peut y être amené.
+    // Le bouton reste hors du défilement, au-dessus de la barre système :
+    // un retour long ne le pousse plus sous la navigation Android.
+    final bouton = !_repondu && q.answerKey is! TrueFalseAnswerKey
+        ? FilledButton(
+            onPressed: _reponse == null ? null : _valider,
+            style: const ButtonStyle(
+              minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
+            ),
+            child: Text(l10n.questionValider),
+          )
+        : _repondu
+        ? FilledButton(
+            // Un bouton neuf à chaque question. Sans clé, Flutter reprend celui
+            // de « Valider », qui ne prend le focus tout seul qu'une fois : dès
+            // la deuxième question, Entrée ne continuait plus.
+            key: ValueKey('suite-${widget.question.fingerprint}'),
+            onPressed: widget.onNext,
+            autofocus: true,
+            style: const ButtonStyle(
+              minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
+            ),
+            child: Text(
+              widget.isLast ? l10n.questionVoirBilan : l10n.questionSuivante,
+            ),
+          )
+        : null;
     return RaccourcisClavier(
       onTouche: _touche,
       child: LargeurLisible(
-        builder: (context, marges) => SingleChildScrollView(
-          controller: _defilement,
-          padding: const EdgeInsets.all(16) + marges,
-          child: Column(
+        builder: (context, marges) {
+          // Bord à bord (Android 15, targetSdk 36) : la barre à 3 boutons
+          // recouvre le bas de l'écran. On la laisse libre.
+          final basSysteme = MediaQuery.paddingOf(context).bottom;
+          return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              // Lu à chaque nouvelle question : sinon, rien ne dirait au
-              // lecteur d'écran que l'écran a changé. Sur Android, le curseur
-              // y est placé (`_lireDepuis`), ce qui suffit à le faire lire ;
-              // le Web ne connaît pas cet événement, il faut l'annoncer.
-              Semantics(
-                key: _position,
-                container: true,
-                liveRegion: kIsWeb,
-                child: Text(
-                  l10n.questionProgression(widget.position, widget.total),
-                  semanticsLabel: l10n.questionProgressionLue(
-                    widget.position,
-                    widget.total,
+              Expanded(
+                child: SingleChildScrollView(
+                  controller: _defilement,
+                  padding:
+                      EdgeInsets.fromLTRB(
+                        16,
+                        16,
+                        16,
+                        bouton == null ? 16 + basSysteme : 16,
+                      ) +
+                      marges,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      // Lu à chaque nouvelle question : sinon, rien ne dirait au
+                      // lecteur d'écran que l'écran a changé. Sur Android, le curseur
+                      // y est placé (`_lireDepuis`), ce qui suffit à le faire lire ;
+                      // le Web ne connaît pas cet événement, il faut l'annoncer.
+                      Semantics(
+                        key: _position,
+                        container: true,
+                        liveRegion: kIsWeb,
+                        child: Text(
+                          l10n.questionProgression(
+                            widget.position,
+                            widget.total,
+                          ),
+                          semanticsLabel: l10n.questionProgressionLue(
+                            widget.position,
+                            widget.total,
+                          ),
+                          style: theme.textTheme.labelLarge,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      ExcludeSemantics(
+                        child: LinearProgressIndicator(
+                          value: widget.position / widget.total,
+                        ),
+                      ),
+                      const SizedBox(height: 16),
+                      Semantics(
+                        container: true,
+                        header: true,
+                        child: Text(
+                          q.prompt,
+                          style: theme.textTheme.titleMedium,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      ..._passage(),
+                      const SizedBox(height: 16),
+                      _modeDeReponse(),
+                      if (_repondu) ...[
+                        const SizedBox(height: 16),
+                        SizedBox(key: _debutRetour),
+                        ..._retour(widget.result!),
+                      ],
+                    ],
                   ),
-                  style: theme.textTheme.labelLarge,
                 ),
               ),
-              const SizedBox(height: 8),
-              ExcludeSemantics(
-                child: LinearProgressIndicator(
-                  value: widget.position / widget.total,
+              if (bouton != null)
+                Padding(
+                  padding:
+                      EdgeInsets.fromLTRB(16, 8, 16, 16 + basSysteme) + marges,
+                  child: bouton,
                 ),
-              ),
-              const SizedBox(height: 16),
-              Semantics(
-                container: true,
-                header: true,
-                child: Text(q.prompt, style: theme.textTheme.titleMedium),
-              ),
-              const SizedBox(height: 12),
-              ..._passage(),
-              const SizedBox(height: 16),
-              _modeDeReponse(),
-              const SizedBox(height: 16),
-              if (!_repondu && q.answerKey is! TrueFalseAnswerKey)
-                FilledButton(
-                  onPressed: _reponse == null ? null : _valider,
-                  style: const ButtonStyle(
-                    minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
-                  ),
-                  child: Text(l10n.questionValider),
-                ),
-              if (_repondu) ...[
-                SizedBox(key: _debutRetour),
-                ..._retour(widget.result!),
-              ],
             ],
-          ),
-        ),
+          );
+        },
       ),
     );
   }
@@ -471,35 +520,17 @@ class _VueQuestionState extends State<VueQuestion> {
     };
   }
 
-  /// Après la réponse : le retour (LUM-098), puis le bouton pour
-  /// continuer.
-  List<Widget> _retour(ValidationResult r) {
-    final l10n = AppLocalizations.of(context);
-    return [
-      CarteRetour(
-        verdictKey: _verdict,
-        result: r,
-        verses: widget.verses,
-        reference: _reference,
-        encouragement: widget.encouragement,
-        explanation: widget.question.explanation,
-        answerShown: widget.question.answerKey is! TypingAnswerKey,
-      ),
-      const SizedBox(height: 12),
-      FilledButton(
-        // Un bouton neuf à chaque question. Sans clé, Flutter reprend celui
-        // de « Valider », qui ne prend le focus tout seul qu'une fois : dès
-        // la deuxième question, Entrée ne continuait plus.
-        key: ValueKey('suite-${widget.question.fingerprint}'),
-        onPressed: widget.onNext,
-        autofocus: true,
-        style: const ButtonStyle(
-          minimumSize: WidgetStatePropertyAll(Size.fromHeight(52)),
-        ),
-        child: Text(
-          widget.isLast ? l10n.questionVoirBilan : l10n.questionSuivante,
-        ),
-      ),
-    ];
-  }
+  /// Après la réponse : le retour (LUM-098). Le bouton pour continuer
+  /// reste sous la zone qui défile.
+  List<Widget> _retour(ValidationResult r) => [
+    CarteRetour(
+      verdictKey: _verdict,
+      result: r,
+      verses: widget.verses,
+      reference: _reference,
+      encouragement: widget.encouragement,
+      explanation: widget.question.explanation,
+      answerShown: widget.question.answerKey is! TypingAnswerKey,
+    ),
+  ];
 }
