@@ -356,7 +356,14 @@ class _VueQuestionState extends State<VueQuestion> {
   List<Widget> _passage() {
     final q = widget.question;
     // Pour l'ordre, ces versets donneraient la réponse (D26).
-    if (q.patternId == PatternId.order || q.patternId == PatternId.bankOrder) {
+    // Banque de savoir : le verset n'est montré qu'au retour, s'il
+    // n'est pas déjà dans le passage (trou).
+    if (q.patternId == PatternId.order ||
+        q.patternId == PatternId.bankOrder ||
+        ((q.patternId == PatternId.bankMcq ||
+                q.patternId == PatternId.bankTrueFalse ||
+                q.patternId == PatternId.bankMatch) &&
+            q.passage.isEmpty)) {
       return const [];
     }
     final lecture = StylesLecture.of(context);

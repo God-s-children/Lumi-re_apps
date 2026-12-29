@@ -89,8 +89,30 @@ class PreparedQuestion {
 
   String get supportVerseId => '$bookId.$chapter.$verseStart';
 
-  /// Niveau de découverte 1..10 approximé depuis [difficulty] (1→1-3, 2→4-7, 3→8-10).
+  @override
+  bool operator ==(Object other) =>
+      other is PreparedQuestion &&
+      other.id == id &&
+      other.bookId == bookId &&
+      other.chapter == chapter &&
+      other.verseStart == verseStart &&
+      other.verseEnd == verseEnd &&
+      other.reference == reference &&
+      other.difficulty == difficulty &&
+      other.type == type &&
+      other.prompt == prompt &&
+      other.passageHint == passageHint &&
+      other.explanation == explanation &&
+      other.tags.join('\u0000') == tags.join('\u0000') &&
+      other.payload.toString() == payload.toString();
+
+  @override
+  int get hashCode => Object.hash(id, bookId, chapter, verseStart, verseEnd);
+
+  /// Marc (pilote) : [difficulty] = niveau du verset (1..10).
+  /// Autres livres : bandes 1→1-3, 2→4-7, 3→8-10.
   bool matchesDiscoveryLevel(int level) {
+    if (difficulty > 3) return difficulty == level;
     final band = switch (difficulty) {
       1 => (1, 4),
       2 => (4, 8),
@@ -169,22 +191,21 @@ Question? preparedToQuestion({
             const PassageSegment.blank(0),
           ];
         }
-      } else if (passageVerse != null) {
-        passage = [PassageSegment.text(passageVerse.text)];
-      } else if ((prepared.passageHint ?? '').trim().isNotEmpty) {
+      } else if ((prepared.passageHint ?? '').trim().isNotEmpty &&
+          !_hintSpoils(prepared.passageHint!, choices[correctIndex])) {
+        // Extrait seulement s'il ne donne pas la réponse.
         passage = [PassageSegment.text(prepared.passageHint!)];
       } else {
-        passage = [PassageSegment.text(prepared.reference)];
+        // QCM de savoir : le verset entier révélerait souvent la réponse.
+        passage = const [];
       }
     case 'true_false':
       answerKey = AnswerKey.trueFalse(
         isTrue: prepared.payload['answer'] as bool,
       );
-      passage = [
-        PassageSegment.text(
-          passageVerse?.text ?? prepared.passageHint ?? prepared.reference,
-        ),
-      ];
+      passage = (prepared.passageHint ?? '').trim().isNotEmpty
+          ? [PassageSegment.text(prepared.passageHint!)]
+          : const [];
     case 'order_events':
       final items = [
         for (final it in (prepared.payload['items'] as List)) it as String,
@@ -228,11 +249,9 @@ Question? preparedToQuestion({
         right: right,
         correctRightIndices: correctRightIndices,
       );
-      passage = [
-        PassageSegment.text(
-          passageVerse?.text ?? prepared.passageHint ?? prepared.reference,
-        ),
-      ];
+      passage = (prepared.passageHint ?? '').trim().isNotEmpty
+          ? [PassageSegment.text(prepared.passageHint!)]
+          : const [];
     default:
       return null;
   }
@@ -252,8 +271,12 @@ Question? preparedToQuestion({
     gridRow: gridRow,
     prompt: prepared.prompt,
     passage: passage,
-    passageVerseId: prepared.type == 'order_events'
-        ? null
+    passageVerseId:
+        prepared.type == 'order_events' ||
+            prepared.type == 'mcq' ||
+            prepared.type == 'true_false' ||
+            prepared.type == 'match_pairs'
+        ? (passage.isEmpty ? null : prepared.supportVerseId)
         : prepared.supportVerseId,
     supportVerseIds: support,
     answerKey: answerKey,
@@ -278,9 +301,7 @@ List<PreparedQuestion> pickPreparedForSeries({
   ];
   final nearby = [
     for (final q in pool)
-      if (!preferred.contains(q) &&
-          (q.difficulty - _difficultyBand(level)).abs() <= 1)
-        q,
+      if (!preferred.contains(q) && _procheNiveau(q, level)) q,
   ];
   final rest = [
     for (final q in pool)
@@ -324,4 +345,14 @@ int _difficultyBand(int level) {
   if (level <= 3) return 1;
   if (level <= 7) return 2;
   return 3;
+}
+
+bool _procheNiveau(PreparedQuestion q, int level) {
+  if (q.difficulty > 3) return (q.difficulty - level).abs() <= 1;
+  return (q.difficulty - _difficultyBand(level)).abs() <= 1;
+}
+
+bool _hintSpoils(String hint, String answer) {
+  final a = answer.trim();
+  return a.length >= 3 && hint.contains(a);
 }

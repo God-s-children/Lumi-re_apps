@@ -263,6 +263,7 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       // le fixture de test n'a pas tous les versets du livre.
       if (questionProblems(q).isNotEmpty) continue;
       questions.add(q);
+      if (questions.length < length) await pause?.call();
     }
     if (questions.length < length) return null;
     return Series(
