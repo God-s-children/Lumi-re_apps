@@ -1,1040 +1,1449 @@
 {
   "book_id": "1Pet",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "Pierre écrit à ceux qui sont étrangers et dispersés dans le Pont, la Galatie, la Cappadoce, l'Asie et la Bithynie (1 Pierre 1.1).",
-      "chapter": 1,
-      "reference": "1 Pierre 1.1",
-      "prompt": "À qui Pierre adresse-t-il sa première lettre ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regarde le début de la lettre, les destinataires.",
-      "verse_start": 1,
       "id": "1Pet-01-001",
-      "tags": [
-        "destinataires",
-        "introduction"
-      ],
       "book_id": "1Pet",
-      "choices": [
-        "Aux anciens de Jérusalem",
-        "Aux étrangers dispersés dans plusieurs provinces d'Asie Mineure",
-        "Aux disciples de Corinthe",
-        "Aux chrétiens de Rome"
-      ],
-      "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Dieu nous a régénérés selon sa grande miséricorde (1 Pierre 1.3).",
       "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
       "reference": "1 Pierre 1.3",
-      "prompt": "Selon quel attribut de Dieu sommes-nous régénérés, d'après 1 Pierre 1.3 ?",
+      "difficulty": 1,
       "type": "mcq",
-      "answer": 1,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Béni soit Dieu le Père » ?",
       "passage_hint": null,
-      "verse_start": 3,
+      "answer": 0,
+      "explanation": "1 Pierre 1.3 : Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, par la résurrection de Jésus-Christ d’entre les morts, Juste avant, le texte dit : et qui sont élus selon la prescience de Dieu le Père, par la sanctification de l’Esprit, afin qu’ils deviennent obéissants, et qu’ils par…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Par la résurrection de Jésus-Christ d’entre les morts",
+        "Pour un héritage qui ne se peut ni corrompre",
+        "Lequel vous est réservé dans les cieux",
+        "Par la puissance de Dieu"
+      ]
+    },
+    {
       "id": "1Pet-01-002",
-      "tags": [
-        "miséricorde",
-        "régénération"
-      ],
       "book_id": "1Pet",
-      "choices": [
-        "Sa justice implacable",
-        "Sa grande miséricorde",
-        "Sa colère contre le péché",
-        "Sa sagesse cachée"
-      ],
-      "verse_end": 3,
-      "difficulty": 1
-    },
-    {
-      "explanation": "L'héritage ne peut ni se corrompre, ni se souiller, ni se flétrir (1 Pierre 1.4).",
       "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
       "reference": "1 Pierre 1.4",
-      "prompt": "Comment est qualifié l'héritage réservé aux croyants dans les cieux ?",
-      "type": "mcq",
-      "answer": 1,
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « pour un héritage qui ne », Lequel vous est réservé dans les cieux ?",
       "passage_hint": null,
-      "verse_start": 4,
+      "answer": true,
+      "explanation": "1 Pierre 1.4 : pour un héritage qui ne se peut ni corrompre, ni souiller, ni flétrir, lequel vous est réservé dans les cieux, Juste avant, le texte dit : Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, p…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
       "id": "1Pet-01-003",
-      "tags": [
-        "héritage",
-        "espérance"
-      ],
       "book_id": "1Pet",
-      "choices": [
-        "Visible et périssable",
-        "Incorruptible, sans souillure et qui ne se flétrit pas",
-        "Partagé entre les douze tribus",
-        "Limité au temps de la vie terrestre"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre compare l'épreuve de la foi à l'or périssable éprouvé par le feu (1 Pierre 1.7).",
       "chapter": 1,
-      "reference": "1 Pierre 1.7",
-      "prompt": "Vrai ou faux : selon 1 Pierre 1.7, l'épreuve de la foi est comparée à l'or qui est éprouvé par le feu.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 7,
-      "id": "1Pet-01-004",
-      "tags": [
-        "épreuve",
-        "foi"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 7,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le texte affirme que ce n'est pas par de l'argent ou de l'or, mais par le sang précieux de Christ (1 Pierre 1.18-19).",
-      "chapter": 1,
-      "reference": "1 Pierre 1.19",
-      "prompt": "Vrai ou faux : d'après 1 Pierre 1.18-19, nous avons été rachetés par de l'argent ou de l'or.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 19,
-      "id": "1Pet-01-005",
-      "tags": [
-        "rachat",
-        "sang"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 19,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ces trois couples correspondent aux versets 1 Pierre 1.3-4.",
-      "chapter": 1,
-      "reference": "1 Pierre 1.3-5",
-      "prompt": "Associe chaque élément à sa description dans le passage.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Régénération",
-          "right": "selon la grande miséricorde de Dieu"
-        },
-        {
-          "left": "Espérance vivante",
-          "right": "par la résurrection de Jésus-Christ"
-        },
-        {
-          "left": "Héritage",
-          "right": "réservé dans les cieux"
-        }
-      ],
-      "verse_start": 3,
-      "id": "1Pet-01-006",
-      "tags": [
-        "espérance",
-        "héritage"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le texte mentionne la prédestination avant la fondation du monde, puis la manifestation finale ; la résurrection suit la mort et précède l'attribution de la gloire, le rachat est l'acte historique de la croix (1 Pierre 1.19-21).",
-      "chapter": 1,
-      "reference": "1 Pierre 1.18-21",
-      "items": [
-        "Prédestination de Christ avant la fondation du monde",
-        "Manifestation de Christ à la fin des temps",
-        "Résurrection de Christ et don de la gloire",
-        "Rachat par le sang précieux de Christ"
-      ],
-      "prompt": "Mets dans l'ordre les étapes évoquées dans le passage (du plus ancien au plus récent).",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 18,
-      "id": "1Pet-01-007",
-      "tags": [
-        "chronologie",
-        "christ"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 21,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Toute chair est comme l'herbe, qui sèche, tandis que la parole du Seigneur demeure (1 Pierre 1.24-25).",
-      "chapter": 1,
-      "reference": "1 Pierre 1.24-25",
-      "prompt": "Selon le texte, « toute chair est comme l'____ », mais la parole du Seigneur demeure éternellement.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 24,
-      "id": "1Pet-01-008",
-      "tags": [
-        "parole",
-        "fragilité humaine"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "herbe",
-        "pierre",
-        "eau",
-        "sable"
-      ],
-      "verse_end": 25,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Comme des enfants nouveau-nés, ils doivent désirer le lait spirituel et pur (1 Pierre 2.2).",
-      "chapter": 2,
-      "reference": "1 Pierre 2.1-3",
-      "prompt": "Pierre exhorte ses lecteurs à rejeter la malice, la ruse, l'envie et la médisance, puis à désirer quel aliment spirituel ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Verset 2",
-      "verse_start": 1,
-      "id": "1Pet-02-001",
-      "tags": [
-        "exhortation",
-        "croissance"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Le pain du ciel",
-        "Le lait spirituel et pur",
-        "Le miel des montagnes",
-        "Le vin nouveau"
-      ],
-      "verse_end": 3,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jésus est la pierre vivante, rejetée par les hommes, mais choisie et précieuse devant Dieu (1 Pierre 2.4).",
-      "chapter": 2,
-      "reference": "1 Pierre 2.4-5",
-      "prompt": "Comment Pierre désigne-t-il Jésus dans l'image de la construction spirituelle ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 4,
-      "id": "1Pet-02-002",
-      "tags": [
-        "image",
-        "Christ"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Une pierre vivante rejetée par les hommes mais précieuse devant Dieu",
-        "Une colonne d'airain posée à l'entrée du temple",
-        "Un chandelier d'or placé dans le lieu saint",
-        "Un voile déchiré du sanctuaire"
-      ],
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ces titres (1 Pierre 2.9) décrivent l'identité du peuple racheté.",
-      "chapter": 2,
-      "reference": "1 Pierre 2.9-10",
-      "prompt": "Associez chaque expression à ce qu'elle désigne pour les croyants.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Race élue",
-          "right": "Choix de Dieu"
-        },
-        {
-          "left": "Sacerdoce royal",
-          "right": "Service devant Dieu"
-        },
-        {
-          "left": "Nation sainte",
-          "right": "Mise à part"
-        },
-        {
-          "left": "Peuple acquis",
-          "right": "Appartenance à Dieu"
-        }
-      ],
-      "verse_start": 9,
-      "id": "1Pet-02-003",
-      "tags": [
-        "identité",
-        "peuple"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Il les appelle étrangers et voyageurs, exhortés à s'abstenir des convoitises charnelles (1 Pierre 2.11).",
-      "chapter": 2,
-      "reference": "1 Pierre 2.11-12",
-      "prompt": "Comment Pierre qualifie-t-il ses lecteurs dans le monde ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Verset 11",
-      "verse_start": 11,
-      "id": "1Pet-02-004",
-      "tags": [
-        "identité",
-        "exhortation"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Des rois en exil",
-        "Des étrangers et voyageurs sur la terre",
-        "Des marchands itinérants",
-        "Des soldats en campagne"
-      ],
-      "verse_end": 12,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Pierre demande la soumission à toute autorité établie, qu'il s'agisse du roi ou des gouverneurs (1 Pierre 2.13-14).",
-      "chapter": 2,
-      "reference": "1 Pierre 2.13-15",
-      "prompt": "À qui les croyants doivent-ils être soumis, selon ce passage, à cause du Seigneur ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "1Pet-02-005",
-      "tags": [
-        "soumission",
-        "autorité"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Seulement aux parents",
-        "À toute autorité établie parmi les hommes",
-        "Uniquement aux prêtres du temple",
-        "À personne, car ils sont libres"
-      ],
-      "verse_end": 15,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Lui qui, injurié, ne rendait point d'injures, s'en remettait au juste juge (1 Pierre 2.23).",
-      "chapter": 2,
-      "reference": "1 Pierre 2.21-23",
-      "prompt": "Quel exemple Christ laisse-t-il à ceux qui souffrent injustement ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Versets 21-23",
-      "verse_start": 21,
-      "id": "1Pet-02-006",
-      "tags": [
-        "exemple",
-        "souffrance"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Il répondait à chaque injure par une parole sévère",
-        "Il ne rendait point d'injures et s'en remettait à celui qui juge justement",
-        "Il fuyait toujours la persécution",
-        "Il engageait ses disciples à se défendre par les armes"
-      ],
-      "verse_end": 23,
-      "difficulty": 2
-    },
-    {
-      "explanation": "L'ordre suit 1 Pierre 2.24-25 : errance, expiation, vie nouvelle, retour au pasteur.",
-      "chapter": 2,
-      "reference": "1 Pierre 2.24-25",
-      "items": [
-        "Vous étiez comme des brebis errantes",
-        "Christ a porté nos péchés sur le bois",
-        "Morts aux péchés, nous vivons pour la justice",
-        "Vous êtes retournés vers le pasteur de vos âmes"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes décrites dans ces versets concernant le croyant.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 24,
-      "id": "1Pet-02-007",
-      "tags": [
-        "salut",
-        "chronologie"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 25,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre écrit que Christ a porté nos péchés en son corps sur le bois (1 Pierre 2.24).",
-      "chapter": 2,
-      "reference": "1 Pierre 2.24",
-      "prompt": "Christ a porté nos péchés en son corps sur le ____, afin que morts aux péchés nous vivions pour la justice.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 24,
-      "id": "1Pet-02-008",
-      "tags": [
-        "croix",
-        "expiation"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "bois",
-        "rocher",
-        "autel",
-        "désert"
-      ],
-      "verse_end": 24,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Pierre exige la soumission aussi envers les maîtres d'un caractère difficile (1 Pierre 2.18).",
-      "chapter": 2,
-      "reference": "1 Pierre 2.18-20",
-      "prompt": "Vrai ou faux : Pierre demande aux serviteurs d'obéir seulement à leurs maîtres bons et doux.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 18,
-      "id": "1Pet-02-009",
-      "tags": [
-        "serviteurs",
-        "soumission"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 20,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Pierre montre que la conduite des épouses peut gagner leur mari sans discours, comme l'indique 1 Pierre 3.1-2.",
-      "chapter": 3,
-      "reference": "1 Pierre 3.1-2",
-      "prompt": "Associe chaque élément de la conduite recommandée aux épouses à son effet attendu selon le texte.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Soumission à leurs maris",
-          "right": "Gagner sans parole ceux qui n'obéissent pas à la Parole"
-        },
-        {
-          "left": "Manière de vivre chaste et réservée",
-          "right": "Être un témoignage visible pour le mari"
-        },
-        {
-          "left": "Parure extérieure",
-          "right": "Ne doit pas être le centre de l'attention"
-        }
-      ],
-      "verse_start": 1,
-      "id": "1Pet-03-001",
-      "tags": [
-        "épouses",
-        "témoignage",
-        "conduite"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Pierre oppose la parure extérieure à la parure intérieure du cœur, qui est d'un grand prix devant Dieu (1 Pierre 3.4).",
-      "chapter": 3,
-      "reference": "1 Pierre 3.3-4",
-      "prompt": "Quelle parure Pierre présente-t-il comme ayant un grand prix devant Dieu ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "1Pet-03-002",
-      "tags": [
-        "parure",
-        "esprit doux",
-        "valeur devant Dieu"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Les cheveux tressés et les bijoux d'or",
-        "La pureté incorruptible d'un esprit doux et paisible",
-        "Les habits somptueux qu'on revêt",
-        "Une coiffure élaborée et soignée"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre cite explicitement Sara, qui obéissait à Abraham et l'appelait son seigneur (1 Pierre 3.6).",
-      "chapter": 3,
-      "reference": "1 Pierre 3.5-6",
-      "prompt": "Vrai ou faux : Pierre cite Sara comme exemple de femme qui obéissait à son mari et l'appelait son seigneur.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 5,
-      "id": "1Pet-03-003",
-      "tags": [
-        "Sara",
-        "exemple",
-        "soumission"
-      ],
-      "book_id": "1Pet",
+      "verse_start": 6,
       "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre qualifie les femmes de sexe plus faible, tout en précisant qu'elles héritent avec leurs maris de la grâce de la vie (1 Pierre 3.7).",
-      "chapter": 3,
-      "reference": "1 Pierre 3.7",
-      "prompt": "Pierre demande aux maris de montrer de la sagesse et d'honorer leurs femmes, comme avec un sexe ____, et de ne pas faire obstacle à leurs prières.",
-      "type": "fill_fact",
-      "answer": 0,
+      "reference": "1 Pierre 1.6",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
       "passage_hint": null,
-      "verse_start": 7,
-      "id": "1Pet-03-004",
-      "tags": [
-        "maris",
-        "honneur",
-        "sexe faible"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "plus faible",
-        "plus fort",
-        "plus sage",
-        "plus ancien"
-      ],
-      "verse_end": 7,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre exhorte à bénir plutôt qu'à rendre mal pour mal, afin d'hériter la bénédiction (1 Pierre 3.9).",
-      "chapter": 3,
-      "reference": "1 Pierre 3.8-9",
-      "prompt": "Quelle attitude Pierre recommande-t-il face à quelqu'un qui vous injurie ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "1Pet-03-005",
-      "tags": [
-        "bénir",
-        "injure",
-        "appel chrétien"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Lui rendre injure pour injure",
-        "Le bénir, car c'est à cela que vous avez été appelés",
-        "L'ignorer complètement sans aucune parole",
-        "Chercher à se venger discrètement"
-      ],
-      "verse_end": 9,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le passage présente d'abord la maîtrise de la langue, puis s'éloigner du mal, faire le bien et poursuivre la paix (1 Pierre 3.10-11).",
-      "chapter": 3,
-      "reference": "1 Pierre 3.11-12",
-      "items": [
-        "Se préserver du mal dans la langue",
-        "S'éloigner du mal",
-        "Faire le bien",
-        "Rechercher la paix et la poursuivre"
-      ],
-      "prompt": "Remets dans l'ordre les étapes de la conduite décrite par Pierre, citée de l'Ancien Testament.",
-      "type": "order_events",
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "passage_hint": null,
-      "verse_start": 11,
-      "id": "1Pet-03-006",
+      "explanation": "1 Pierre 1.6 : C’est là ce qui fait votre joie, quoique maintenant, puisqu’il le faut, vous soyez attristés pour un peu de temps par diverses épreuves, Juste avant, le texte dit : à vous qui, par la puissance de Dieu, êtes gardés par la foi pour le salut prêt à être révélé dans les derniers temps!",
       "tags": [
-        "psaume",
-        "langue",
-        "paix"
+        "match_pairs"
       ],
-      "book_id": "1Pet",
-      "verse_end": 12,
-      "difficulty": 3
+      "pairs": [
+        {
+          "left": "C est là ce",
+          "right": "Vous soyez attristés pour un peu de temps par diverses épreuves"
+        },
+        {
+          "left": "afin que l épreuve",
+          "right": "Lorsque Jésus-Christ apparaîtra"
+        },
+        {
+          "left": "lui que vous aimez",
+          "right": "Vous réjouissant d’une joie ineffable et glorieuse"
+        }
+      ]
     },
     {
-      "explanation": "Pierre énonce d'abord la souffrance pour les péchés, la mise à mort, la vivification par l'Esprit, puis la prédication aux esprits (1 Pierre 3.18-19).",
-      "chapter": 3,
-      "reference": "1 Pierre 3.18-19",
-      "items": [
-        "Christ souffre une fois pour les péchés",
-        "Christ est mis à mort quant à la chair",
-        "Christ est rendu vivant quant à l'Esprit",
-        "Christ va prêcher aux esprits en prison"
-      ],
-      "prompt": "Remets dans l'ordre les événements concernant Christ tels que Pierre les expose.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 18,
-      "id": "1Pet-03-007",
-      "tags": [
-        "Christ",
-        "mort",
-        "résurrection"
-      ],
+      "id": "1Pet-01-004",
       "book_id": "1Pet",
-      "verse_end": 19,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Pierre précise que l'eau était une figure du baptême, qui sauve par la résurrection de Jésus-Christ, et non une purification corporelle (1 Pierre 3.21).",
-      "chapter": 3,
-      "reference": "1 Pierre 3.20-21",
-      "prompt": "Selon Pierre, à quoi l'eau du déluge sert-elle de figure pour les croyants ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 20,
-      "id": "1Pet-03-008",
-      "tags": [
-        "baptême",
-        "déluge",
-        "résurrection"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Au nettoyage des souillures du corps",
-        "Au baptême qui sauve par la résurrection de Jésus-Christ",
-        "À la purification des habits",
-        "À la séparation des peuples"
-      ],
-      "verse_end": 21,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le verset affirme que celui qui a souffert dans la chair en a fini avec le péché (1 Pierre 4.1).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.1",
-      "prompt": "Vrai ou faux : selon 1 Pierre 4.1, celui qui a souffert dans la chair en a fini avec le péché.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": "Commence par « Ainsi donc, Christ ayant souffert dans la chair… »",
-      "verse_start": 1,
-      "id": "1Pet-04-001",
-      "tags": [
-        "souffrance",
-        "péché"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 1,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le verset énumère la dissolution, les convoitises, l'ivrognerie et les excès du manger et du boire (1 Pierre 4.3).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.3",
-      "prompt": "Quelle pratique 1 Pierre 4.3 range-t-il parmi les excès du temps passé des lecteurs ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "1Pet-04-002",
-      "tags": [
-        "vie passée",
-        "morale"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "L'ivrognerie",
-        "La prière",
-        "La sobriété",
-        "La charité"
-      ],
-      "verse_end": 3,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre affirme que la fin de toutes choses est proche (1 Pierre 4.7).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.7",
-      "prompt": "Pierre écrit : « La fin de toutes choses est ____. »",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
+      "chapter": 1,
       "verse_start": 7,
-      "id": "1Pet-04-003",
-      "tags": [
-        "eschatologie"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "proche",
-        "lointaine",
-        "oubliée",
-        "incertaine"
-      ],
       "verse_end": 7,
-      "difficulty": 1
+      "reference": "1 Pierre 1.7",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « afin que l épreuve de », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 1.7 : afin que l’épreuve de votre foi, plus précieuse que l’or périssable (qui cependant est éprouvé par le feu), ait pour résultat la louange, la gloire et l’honneur, lorsque Jésus-Christ apparaîtra, Juste avant, le texte dit : C’est là ce qui fait votre joie, quoique maintenant, puisqu’il le faut, vous soyez attristés pour un peu de temps par diverses épreuves,",
+      "tags": [
+        "true_false"
+      ]
     },
     {
-      "explanation": "Ce verset déclare que la charité couvre une multitude de péchés (1 Pierre 4.8).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.8",
-      "prompt": "Vrai ou faux : selon 1 Pierre 4.8, la charité couvre une multitude de péchés.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "1Pet-04-004",
-      "tags": [
-        "charité",
-        "pardon"
-      ],
+      "id": "1Pet-01-005",
       "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 8,
       "verse_end": 8,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Pierre compare l'épreuve à une fournaise et invite à la joie en partageant les souffrances du Christ, jusqu'à l'apparition de sa gloire (1 Pierre 4.12-13).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.12-13",
-      "prompt": "Associe chaque expression à son sens dans 1 Pierre 4.12-13.",
-      "type": "match_pairs",
+      "reference": "1 Pierre 1.8",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
         2
       ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "la fournaise",
-          "right": "l'épreuve qui éprouve les croyants"
-        },
-        {
-          "left": "les souffrances de Christ",
-          "right": "la part que les croyants partagent"
-        },
-        {
-          "left": "l'apparition de sa gloire",
-          "right": "le moment de la joie accomplie"
-        }
-      ],
-      "verse_start": 12,
-      "id": "1Pet-04-005",
+      "explanation": "1 Pierre 1.8 : lui que vous aimez sans l’avoir vu, en qui vous croyez sans le voir encore, vous réjouissant d’une joie ineffable et glorieuse, Juste avant, le texte dit : afin que l’épreuve de votre foi, plus précieuse que l’or périssable (qui cependant est éprouvé par le feu), ait pour résultat la louange,…",
       "tags": [
-        "épreuve",
-        "joie"
+        "order_events"
       ],
-      "book_id": "1Pet",
-      "verse_end": 13,
-      "difficulty": 2
+      "items": [
+        "Lui que vous aimez sans l’avoir vu",
+        "Comme des enfants obéissants",
+        "Puisque celui qui vous a appelés est saint"
+      ]
     },
     {
-      "explanation": "Le verset déclare que l'Esprit de gloire, l'Esprit de Dieu, repose sur ceux qui sont outragés pour le nom de Christ (1 Pierre 4.14).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.14",
-      "prompt": "Sur qui, selon 1 Pierre 4.14, repose l'Esprit de gloire quand les croyants sont outragés pour le nom de Christ ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
+      "id": "1Pet-01-006",
+      "book_id": "1Pet",
+      "chapter": 1,
       "verse_start": 14,
-      "id": "1Pet-04-006",
-      "tags": [
-        "Esprit",
-        "persécution"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Sur les croyants",
-        "Sur les païens",
-        "Sur les anciens",
-        "Sur les juges"
-      ],
       "verse_end": 14,
-      "difficulty": 2
+      "reference": "1 Pierre 1.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Comme des enfants obéissants ne » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 1.14 : Comme des enfants obéissants, ne vous conformez pas aux convoitises que vous aviez autrefois, quand vous étiez dans l’ignorance. Juste avant, le texte dit : C’est pourquoi, ceignez les reins de votre entendement, soyez sobres, et ayez une entière espérance dans la grâce qui vous sera apportée,…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si vous invoquez comme Père celui qui juge selon l’œuvre de chacun",
+        "Quand vous étiez dans l’ignorance",
+        "Puisque celui qui vous a appelés est saint",
+        "Vous aussi soyez saints dans toute votre conduite"
+      ]
     },
     {
-      "explanation": "Pierre oppose les souffrances méritées pour le crime à la souffrance du chrétien qui glorifie Dieu (1 Pierre 4.15-16).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.15-16",
-      "items": [
-        "Souffrir comme meurtrier",
-        "Souffrir comme voleur",
-        "Souffrir comme malfaiteur",
-        "Souffrir comme chrétien qui glorifie Dieu"
-      ],
-      "prompt": "Remets dans l'ordre les éléments de l'exhortation de 1 Pierre 4.15-16, du moins désirable au plus honorable.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
+      "id": "1Pet-01-007",
+      "book_id": "1Pet",
+      "chapter": 1,
       "verse_start": 15,
-      "id": "1Pet-04-007",
+      "verse_end": 15,
+      "reference": "1 Pierre 1.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais puisque celui qui vous » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Pierre 1.15 : Mais, puisque celui qui vous a appelés est saint, vous aussi soyez saints dans toute votre conduite, Juste avant, le texte dit : Comme des enfants obéissants, ne vous conformez pas aux convoitises que vous aviez autrefois, quand vous étiez dans l’ignorance.",
       "tags": [
-        "souffrance",
-        "témoignage"
+        "mcq"
       ],
-      "book_id": "1Pet",
-      "verse_end": 16,
-      "difficulty": 2
+      "choices": [
+        "Vous aussi soyez saints dans toute votre conduite",
+        "Si vous invoquez comme Père celui qui juge selon l’œuvre de chacun",
+        "Sans acception de personnes",
+        "Conduisez-vous avec crainte pendant le temps de votre pèlerinage"
+      ]
     },
     {
-      "explanation": "Le verset annonce que le jugement va commencer par la maison de Dieu (1 Pierre 4.17).",
-      "chapter": 4,
-      "reference": "1 Pierre 4.17-18",
-      "prompt": "Par quelle maison, selon 1 Pierre 4.17, le jugement doit-il commencer ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 17,
-      "id": "1Pet-04-008",
-      "tags": [
-        "jugement",
-        "Église"
-      ],
+      "id": "1Pet-01-008",
       "book_id": "1Pet",
-      "choices": [
-        "La maison de Dieu",
-        "La maison de Pilate",
-        "La maison d'Israël",
-        "La maison du roi"
-      ],
+      "chapter": 1,
+      "verse_start": 18,
       "verse_end": 18,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Pierre exhorte les anciens à paître volontairement le troupeau et à en être les modèles (1 Pierre 5.2-3).",
-      "chapter": 5,
-      "reference": "1 Pierre 5.1-4",
-      "prompt": "Associez chaque responsabilité à celui qui doit l'assumer selon l'exhortation de Pierre aux anciens.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": "Lisez les premiers versets du chapitre 5.",
-      "pairs": [
-        {
-          "left": "Paître le troupeau de Dieu",
-          "right": "les anciens"
-        },
-        {
-          "left": "Être modèle pour le troupeau",
-          "right": "les anciens"
-        },
-        {
-          "left": "Recevoir la couronne incorruptible",
-          "right": "les anciens fidèles"
-        }
-      ],
-      "verse_start": 1,
-      "id": "1Pet-05-001",
-      "tags": [
-        "anciens",
-        "pasteurs",
-        "exhortation"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ces trois exhortations sont suivies de leurs motifs en 1 Pierre 5.5-7.",
-      "chapter": 5,
-      "reference": "1 Pierre 5.5-7",
-      "prompt": "Associez chaque attitude demandée par Pierre à la promesse ou au motif qui l'accompagne.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Se revêtir d'humilité",
-          "right": "Dieu fait grâce aux humbles"
-        },
-        {
-          "left": "Se humilier sous la main de Dieu",
-          "right": "Dieu élève au temps convenable"
-        },
-        {
-          "left": "Déposer ses soucis sur Dieu",
-          "right": "Dieu prend soin de nous"
-        }
-      ],
-      "verse_start": 5,
-      "id": "1Pet-05-002",
-      "tags": [
-        "humilité",
-        "soucis",
-        "grâce"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 7,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre écrit que le diable rôde comme un lion rugissant, cherchant qui il dévorera (1 Pierre 5.8).",
-      "chapter": 5,
-      "reference": "1 Pierre 5.8",
-      "prompt": "Vrai ou faux : Pierre compare l'adversaire du croyant à un lion rugissant qui cherche à dévorer.",
+      "reference": "1 Pierre 1.18",
+      "difficulty": 1,
       "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « sachant que ce n est », Par de l’argent ou de l’or ?",
+      "passage_hint": null,
       "answer": true,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "1Pet-05-003",
+      "explanation": "1 Pierre 1.18 : sachant que ce n’est pas par des choses périssables, par de l’argent ou de l’or, que vous avez été rachetés de la vaine manière de vivre que vous aviez héritée de vos pères, Juste avant, le texte dit : Et si vous invoquez comme Père celui qui juge selon l’œuvre de chacun, sans acception de personnes, conduisez-vous avec crainte pendant l…",
       "tags": [
-        "diable",
-        "vigilance"
-      ],
-      "book_id": "1Pet",
-      "verse_end": 9,
-      "difficulty": 1
+        "true_false"
+      ]
     },
     {
-      "explanation": "Pierre promet que Dieu lui-même perfectionnera, affermira, fortifiera et rendra inébranlables ses élus (1 Pierre 5.10).",
-      "chapter": 5,
-      "reference": "1 Pierre 5.10",
-      "prompt": "Après une période de souffrance, quelle œuvre le Dieu de toute grâce accomplira-t-il envers les siens selon Pierre ?",
+      "id": "1Pet-01-009",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "1 Pierre 1.22",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ayant purifié vos âmes en », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 1.22 : Ayant purifié vos âmes en obéissant à la vérité pour avoir un amour fraternel sincère, aimez-vous ardemment les uns les autres, de tout votre cœur, Juste avant, le texte dit : qui par lui croyez en Dieu, lequel l’a ressuscité des morts et lui a donné la gloire, en sorte que votre foi et votre espérance reposent …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-010",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "1 Pierre 1.25",
+      "difficulty": 1,
       "type": "mcq",
-      "answer": 1,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « du Seigneur demeure éternellement Et » ?",
       "passage_hint": null,
-      "verse_start": 10,
-      "id": "1Pet-05-004",
+      "answer": 2,
+      "explanation": "1 Pierre 1.25 : mais la parole du Seigneur demeure éternellement. Et cette parole est celle qui vous a été annoncée par l’Évangile. Juste avant, le texte dit : Car Toute chair est comme l’herbe, et toute sa gloire comme la fleur de l’herbe. L’herbe sèche, et la fleur tombe;",
       "tags": [
-        "grâce",
-        "perséverance"
+        "mcq"
       ],
-      "book_id": "1Pet",
       "choices": [
-        "Il les éloignera de la terre",
-        "Il les perfectionnera, affermira, fortifiera et rendra inébranlables",
-        "Il les fera régner dès maintenant sur la cité",
-        "Il les dispensera de toute épreuve future"
-      ],
-      "verse_end": 11,
-      "difficulty": 2
+        "Comme des enfants nouveau-nés",
+        "Afin que par lui vous croissiez pour le salut",
+        "Cette parole est celle qui vous a été annoncée par l’Évangile",
+        "Rejetant donc toute malice et toute ruse"
+      ]
     },
     {
-      "explanation": "Pierre écrit « C'est par Silvain, qui est à mes yeux un frère fidèle, que je vous écris » (1 Pierre 5.12).",
-      "chapter": 5,
-      "reference": "1 Pierre 5.12",
-      "prompt": "Par quel collaborateur Pierre dit-il faire parvenir cette lettre aux destinataires ?",
+      "id": "1Pet-02-011",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "1 Pierre 2.5",
+      "difficulty": 1,
       "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Cherchez le nom du frère fidèle mentionné au verset 12.",
-      "verse_start": 12,
-      "id": "1Pet-05-005",
-      "tags": [
-        "lettre",
-        "collaborateurs"
-      ],
-      "book_id": "1Pet",
-      "choices": [
-        "Marc",
-        "Silvain",
-        "Tychique",
-        "Onésime"
-      ],
-      "verse_end": 12,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Pierre enchaîne : veiller, résister, savoir que les frères souffrent aussi, puis la promesse divine (1 Pierre 5.8-10).",
-      "chapter": 5,
-      "reference": "1 Pierre 5.8-9",
-      "items": [
-        "Être sobre et veiller",
-        "Résister au diable avec une foi ferme",
-        "Savoir que les frères subissent les mêmes souffrances",
-        "Attendre que Dieu rende inébranlable"
-      ],
-      "prompt": "Remettez dans l'ordre les exhortations de Pierre telles qu'elles apparaissent dans ce passage.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et vous mêmes comme des » ?",
       "passage_hint": null,
-      "verse_start": 8,
-      "id": "1Pet-05-006",
+      "answer": 1,
+      "explanation": "1 Pierre 2.5 : et vous-mêmes, comme des pierres vivantes, édifiez-vous pour former une maison spirituelle, un saint sacerdoce, afin d’offrir des victimes spirituelles, agréables à Dieu par Jésus-Christ. Juste avant, le texte dit : Approchez-vous de lui, pierre vivante, rejetée par les hommes, mais choisie et précieuse devant Dieu;",
       "tags": [
-        "vigilance",
-        "foi"
+        "mcq"
       ],
-      "book_id": "1Pet",
-      "verse_end": 11,
-      "difficulty": 2
+      "choices": [
+        "Celui qui croit en elle ne sera point confus",
+        "Agréables à Dieu par Jésus-Christ",
+        "Il est dit dans l’Écriture",
+        "Je mets en Sion une pierre angulaire"
+      ]
     },
     {
-      "explanation": "Pierre écrit : « L'Église des élus qui est à Babylone vous salue » (1 Pierre 5.13).",
-      "chapter": 5,
-      "reference": "1 Pierre 5.13",
-      "prompt": "Pierre transmet les salutations de l'Église qui est à ____, ainsi que celles de Marc, son fils.",
-      "type": "fill_fact",
+      "id": "1Pet-02-012",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "1 Pierre 2.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « ils s y heurtent pour », C’est à cela qu’ils sont destinés ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 2.8 : ils s’y heurtent pour n’avoir pas cru à la parole, et c’est à cela qu’ils sont destinés. Juste avant, le texte dit : L’honneur est donc pour vous, qui croyez. Mais, pour les incrédules, La pierre qu’ont rejetée ceux qui bâtissaient Est devenue la princip…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-013",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "1 Pierre 2.21",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et c est à cela », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 2.21 : Et c’est à cela que vous avez été appelés, parce que Christ aussi a souffert pour vous, vous laissant un exemple, afin que vous suiviez ses traces, Juste avant, le texte dit : En effet, quelle gloire y a-t-il à supporter de mauvais traitements pour avoir commis des fautes? Mais si vous supportez la souffrance lo…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-014",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "1 Pierre 2.23",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « lui qui injurié ne rendait » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Pierre 2.23 : lui qui, injurié, ne rendait point d’injures, maltraité, ne faisait point de menaces, mais s’en remettait à celui qui juge justement; Juste avant, le texte dit : Lui qui n’a point commis de péché, et dans la bouche duquel il ne s’est point trouvé de fraude;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Lui qui a porté lui-même nos péchés en son corps sur le bois",
+        "Afin que morts aux péchés nous vivions pour la justice",
+        "Lui par les meurtrissures duquel vous avez été guéris",
+        "S’en remettait à celui qui juge justement"
+      ]
+    },
+    {
+      "id": "1Pet-02-015",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "1 Pierre 2.24",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « lui qui a porté lui » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Pierre 2.24 : lui qui a porté lui-même nos péchés en son corps sur le bois, afin que morts aux péchés nous vivions pour la justice; lui par les meurtrissures duquel vous avez été guéris. Juste avant, le texte dit : lui qui, injurié, ne rendait point d’injures, maltraité, ne faisait point de menaces, mais s’en remettait à celui qui juge justement;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Soyez de même soumises à vos maris",
+        "Si quelques-uns n’obéissent point à la parole",
+        "Lui par les meurtrissures duquel vous avez été guéris",
+        "Vous étiez comme des brebis errantes"
+      ]
+    },
+    {
+      "id": "1Pet-02-016",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "1 Pierre 2.25",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais maintenant vous êtes retournés », Vous étiez comme des brebis errantes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 2.25 : Car vous étiez comme des brebis errantes. Mais maintenant vous êtes retournés vers le pasteur et le gardien de vos âmes. Juste avant, le texte dit : lui qui a porté lui-même nos péchés en son corps sur le bois, afin que morts aux péchés nous vivions pour la justice; lui par les meurtri…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-017",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "1 Pierre 3.22",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « qui est à la droite », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 3.22 : qui est à la droite de Dieu, depuis qu’il est allé au ciel, et que les anges, les autorités et les puissances, lui ont été soumis. Juste avant, le texte dit : Cette eau était une figure du baptême, qui n’est pas la purification des souillures du corps, mais l’engagement d’une bonne conscience en…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-04-018",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "1 Pierre 4.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La fin de toutes choses » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 4.7 : La fin de toutes choses est proche. Soyez donc sages et sobres, pour vaquer à la prière. Juste avant, le texte dit : Car l’Évangile a été aussi annoncé aux morts, afin que, après avoir été jugés comme les hommes quant à la chair, ils vivent selon Dieu qu…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Exercez l’hospitalité les uns envers les autres",
+        "Pour vaquer à la prière",
+        "Ayez les uns pour les autres une ardente charité",
+        "La charité couvre une multitude de péchés"
+      ]
+    },
+    {
+      "id": "1Pet-04-019",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "1 Pierre 4.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Avant tout ayez les uns » ?",
+      "passage_hint": null,
       "answer": 0,
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "1Pet-05-007",
+      "explanation": "1 Pierre 4.8 : Avant tout, ayez les uns pour les autres une ardente charité, car La charité couvre une multitude de péchés. Juste avant, le texte dit : La fin de toutes choses est proche. Soyez donc sages et sobres, pour vaquer à la prière.",
       "tags": [
-        "salutations",
-        "lieux"
+        "mcq"
       ],
-      "book_id": "1Pet",
       "choices": [
-        "Babylone",
-        "Antioche",
-        "Jérusalem",
-        "Corinthe"
-      ],
+        "La charité couvre une multitude de péchés",
+        "Exercez l’hospitalité les uns envers les autres",
+        "Comme de bons dispensateurs des diverses grâces de Dieu",
+        "Que chacun de vous mette au service des autres le don qu’il a reçu"
+      ]
+    },
+    {
+      "id": "1Pet-04-020",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 13,
       "verse_end": 13,
-      "difficulty": 2
+      "reference": "1 Pierre 4.13",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Réjouissez vous au contraire de », De la part que vous avez aux souffrances de Christ ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 4.13 : Réjouissez-vous, au contraire, de la part que vous avez aux souffrances de Christ, afin que vous soyez aussi dans la joie et dans l’allégresse lorsque sa gloire apparaîtra. Juste avant, le texte dit : Bien-aimés, ne soyez pas surpris, comme d’une chose étrange qui vous arrive, de la fournaise qui est au milieu de vous pour vous éprouver.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-05-021",
+      "book_id": "1Pet",
+      "chapter": 5,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "1 Pierre 5.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Soyez sobres veillez Votre adversaire », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 5.8 : Soyez sobres, veillez. Votre adversaire, le diable, rôde comme un lion rugissant, cherchant qui il dévorera. Juste avant, le texte dit : et déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-022",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "1 Pierre 1.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « pour un héritage qui ne » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Pierre 1.4 : pour un héritage qui ne se peut ni corrompre, ni souiller, ni flétrir, lequel vous est réservé dans les cieux, Juste avant, le texte dit : Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, p…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Par la puissance de Dieu",
+        "C’est là ce qui fait votre joie",
+        "Vous soyez attristés pour un peu de temps par diverses épreuves",
+        "Lequel vous est réservé dans les cieux"
+      ]
+    },
+    {
+      "id": "1Pet-01-023",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "1 Pierre 1.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « à vous qui par la », Par la puissance de Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 1.5 : à vous qui, par la puissance de Dieu, êtes gardés par la foi pour le salut prêt à être révélé dans les derniers temps! Juste avant, le texte dit : pour un héritage qui ne se peut ni corrompre, ni souiller, ni flétrir, lequel vous est réservé dans les cieux,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-024",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "1 Pierre 1.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « lui que vous aimez sans », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 1.8 : lui que vous aimez sans l’avoir vu, en qui vous croyez sans le voir encore, vous réjouissant d’une joie ineffable et glorieuse, Juste avant, le texte dit : afin que l’épreuve de votre foi, plus précieuse que l’or périssable (qui cependant est éprouvé par le feu), ait pour résultat la louange,…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-025",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Pierre 1.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et qui sont élus selon » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 1.2 : et qui sont élus selon la prescience de Dieu le Père, par la sanctification de l’Esprit, afin qu’ils deviennent obéissants, et qu’ils participent à l’aspersion du sang de Jésus-Christ: que la grâce et la paix vous soient multipliées! Juste avant, le texte dit : Pierre, apôtre de Jésus-Christ, à ceux qui sont étrangers et dispersés dans le Pont, la Galatie, la Cappadoce, l’Asie et la Bithynie,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour une espérance vivante",
+        "Que la grâce et la paix vous soient multipliées",
+        "Le Père de notre Seigneur Jésus-Christ",
+        "Selon sa grande miséricorde"
+      ]
+    },
+    {
+      "id": "1Pet-01-026",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Pierre 1.13",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi ceignez les », Lorsque Jésus-Christ apparaîtra ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 1.13 : C’est pourquoi, ceignez les reins de votre entendement, soyez sobres, et ayez une entière espérance dans la grâce qui vous sera apportée, lorsque Jésus-Christ apparaîtra. Juste avant, le texte dit : Il leur fut révélé que ce n’était pas pour eux-mêmes, mais pour vous, qu’ils étaient les dispensateurs de ces choses, que vous ont annonc…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-027",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Pierre 2.1",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Rejetant donc toute malice et », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 2.1 : Rejetant donc toute malice et toute ruse, la dissimulation, l’envie, et toute médisance, Juste avant, le texte dit : mais la parole du Seigneur demeure éternellement. Et cette parole est celle qui vous a été annoncée par l’Évangile.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-028",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "1 Pierre 2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Approchez vous de lui pierre » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Pierre 2.4 : Approchez-vous de lui, pierre vivante, rejetée par les hommes, mais choisie et précieuse devant Dieu; Juste avant, le texte dit : si vous avez goûté que le Seigneur est bon.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Édifiez-vous pour former une maison spirituelle",
+        "Afin d’offrir des victimes spirituelles",
+        "Choisie et précieuse devant Dieu",
+        "Comme des pierres vivantes"
+      ]
+    },
+    {
+      "id": "1Pet-02-029",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "1 Pierre 2.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Car il est dit dans » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Pierre 2.6 : Car il est dit dans l’Écriture: Voici, je mets en Sion une pierre angulaire, choisie, précieuse; et celui qui croit en elle ne sera point confus. Juste avant, le texte dit : et vous-mêmes, comme des pierres vivantes, édifiez-vous pour former une maison spirituelle, un saint sacerdoce, afin d’offrir des victime…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sion",
+        "Sara",
+        "Abraham",
+        "Noé"
+      ]
+    },
+    {
+      "id": "1Pet-02-030",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Pierre 2.10",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « vous qui autrefois n étiez », Qui maintenant avez obtenu miséricorde ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 2.10 : vous qui autrefois n’étiez pas un peuple, et qui maintenant êtes le peuple de Dieu, vous qui n’aviez pas obtenu miséricorde, et qui maintenant avez obtenu miséricorde. Juste avant, le texte dit : Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-031",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "1 Pierre 2.16",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « étant libres sans faire de », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 2.16 : étant libres, sans faire de la liberté un voile qui couvre la méchanceté, mais agissant comme des serviteurs de Dieu. Juste avant, le texte dit : Car c’est la volonté de Dieu qu’en pratiquant le bien vous réduisiez au silence les hommes ignorants et insensés,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-032",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "1 Pierre 3.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « mais la parure intérieure et » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 3.4 : mais la parure intérieure et cachée dans le cœur, la pureté incorruptible d’un esprit doux et paisible, qui est d’un grand prix devant Dieu. Juste avant, le texte dit : Ayez, non cette parure extérieure qui consiste dans les cheveux tressés, les ornements d’or, ou les habits qu’on revêt,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui obéissait à Abraham et l’appelait son seigneur",
+        "Qui est d’un grand prix devant Dieu",
+        "Ainsi se paraient autrefois les saintes femmes qui espéraient en Dieu",
+        "Soumises à leurs maris"
+      ]
+    },
+    {
+      "id": "1Pet-03-033",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "1 Pierre 3.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ainsi se paraient autrefois les », Soumises à leurs maris ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 3.5 : Ainsi se paraient autrefois les saintes femmes qui espéraient en Dieu, soumises à leurs maris, Juste avant, le texte dit : mais la parure intérieure et cachée dans le cœur, la pureté incorruptible d’un esprit doux et paisible, qui est d’un grand prix devant Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-034",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Pierre 3.12",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « sont sur les justes Et », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 3.12 : Car les yeux du Seigneur sont sur les justes Et ses oreilles sont attentives à leur prière, Mais la face du Seigneur est contre ceux qui font le mal. Juste avant, le texte dit : Qu’il s’éloigne du mal et fasse le bien, Qu’il recherche la paix et la poursuive;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-04-035",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Pierre 4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « vous aussi armez vous de » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Pierre 4.1 : Ainsi donc, Christ ayant souffert dans la chair, vous aussi armez-vous de la même pensée. Car celui qui a souffert dans la chair en a fini avec le péché, Juste avant, le texte dit : qui est à la droite de Dieu, depuis qu’il est allé au ciel, et que les anges, les autorités et les puissances, lui ont été soumis.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Non plus selon les convoitises des hommes",
+        "Selon la volonté de Dieu",
+        "Pendant le temps qui lui reste à vivre dans la chair",
+        "Celui qui a souffert dans la chair en a fini avec le péché"
+      ]
+    },
+    {
+      "id": "1Pet-04-036",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "1 Pierre 4.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est assez en effet » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 4.3 : C’est assez, en effet, d’avoir dans le temps passé accompli la volonté des païens, en marchant dans la dissolution, les convoitises, l’ivrognerie, les excès du manger et du boire, et les idolâtries criminelles. Juste avant, le texte dit : afin de vivre, non plus selon les convoitises des hommes, mais selon la volonté de Dieu, pendant le temps qui lui reste à vivre dans la c…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui sont élus selon la prescience de Dieu le",
+        "Les idolâtries criminelles",
+        "Si quelqu’un parle",
+        "Approchez-vous de lui"
+      ]
+    },
+    {
+      "id": "1Pet-04-037",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "1 Pierre 4.4",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Aussi trouvent ils étrange que », Ils vous calomnient ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 4.4 : Aussi trouvent-ils étrange que vous ne vous précipitiez pas avec eux dans le même débordement de débauche, et ils vous calomnient. Juste avant, le texte dit : C’est assez, en effet, d’avoir dans le temps passé accompli la volonté des païens, en marchant dans la dissolution, les convoitises, l’iv…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-04-038",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Pierre 4.12",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Bien aimés ne soyez pas », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 4.12 : Bien-aimés, ne soyez pas surpris, comme d’une chose étrange qui vous arrive, de la fournaise qui est au milieu de vous pour vous éprouver. Juste avant, le texte dit : Si quelqu’un parle, que ce soit comme annonçant les oracles de Dieu; si quelqu’un remplit un ministère, qu’il le remplisse selon la force…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-04-039",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "1 Pierre 4.16",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais si quelqu un souffre » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Pierre 4.16 : Mais si quelqu’un souffre comme chrétien, qu’il n’en ait point honte, et que plutôt il glorifie Dieu à cause de ce nom. Juste avant, le texte dit : Que nul de vous, en effet, ne souffre comme meurtrier, ou voleur, ou malfaiteur, ou comme s’ingérant dans les affaires d’autrui.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Que plutôt il glorifie Dieu à cause de ce nom",
+        "C’est le moment où le jugement va commencer par la maison de Dieu",
+        "Si c’est par nous qu’il commence",
+        "Quelle sera la fin de ceux qui n’obéissent pas à l’Évangile de Dieu"
+      ]
+    },
+    {
+      "id": "1Pet-04-040",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "1 Pierre 4.19",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi que ceux qui souffrent » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 4.19 : Ainsi, que ceux qui souffrent selon la volonté de Dieu remettent leurs âmes au fidèle Créateur, en faisant ce qui est bien. Juste avant, le texte dit : Et si le juste se sauve avec peine, que deviendront l’impie et le pécheur?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Participant de la gloire qui doit être manifestée",
+        "En faisant ce qui est bien",
+        "Moi ancien comme eux",
+        "Témoin des souffrances de Christ"
+      ]
+    },
+    {
+      "id": "1Pet-05-041",
+      "book_id": "1Pet",
+      "chapter": 5,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "1 Pierre 5.3",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « non comme dominant sur ceux », En étant les modèles du troupeau ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 5.3 : non comme dominant sur ceux qui vous sont échus en partage, mais en étant les modèles du troupeau. Juste avant, le texte dit : Paissez le troupeau de Dieu qui est sous votre garde, non par contrainte, mais volontairement, selon Dieu; non pour un gain sordide, mais…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-05-042",
+      "book_id": "1Pet",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "1 Pierre 5.6",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Humiliez vous donc sous la », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 5.6 : Humiliez-vous donc sous la puissante main de Dieu, afin qu’il vous élève au temps convenable; Juste avant, le texte dit : De même, vous qui êtes jeunes, soyez soumis aux anciens. Et tous, dans vos rapports mutuels, revêtez-vous d’humilité; car Dieu résiste au…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-043",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Pierre 1.13",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est pourquoi ceignez les » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Pierre 1.13 : C’est pourquoi, ceignez les reins de votre entendement, soyez sobres, et ayez une entière espérance dans la grâce qui vous sera apportée, lorsque Jésus-Christ apparaîtra. Juste avant, le texte dit : Il leur fut révélé que ce n’était pas pour eux-mêmes, mais pour vous, qu’ils étaient les dispensateurs de ces choses, que vous ont annonc…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si quelqu’un parle",
+        "Qui sont élus selon la prescience de Dieu le",
+        "Lorsque Jésus-Christ apparaîtra",
+        "Approchez-vous de lui"
+      ]
+    },
+    {
+      "id": "1Pet-01-044",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "1 Pierre 1.21",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « qui par lui croyez en », En sorte que votre foi et votre espérance reposent sur Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 1.21 : qui par lui croyez en Dieu, lequel l’a ressuscité des morts et lui a donné la gloire, en sorte que votre foi et votre espérance reposent sur Dieu. Juste avant, le texte dit : prédestiné avant la fondation du monde, et manifesté à la fin des temps, à cause de vous,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-045",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Pierre 2.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « désirez comme des enfants nouveau », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 2.2 : désirez, comme des enfants nouveau-nés, le lait spirituel et pur, afin que par lui vous croissiez pour le salut, Juste avant, le texte dit : Rejetant donc toute malice et toute ruse, la dissimulation, l’envie, et toute médisance,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-046",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Pierre 2.10",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « vous qui autrefois n étiez » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Pierre 2.10 : vous qui autrefois n’étiez pas un peuple, et qui maintenant êtes le peuple de Dieu, vous qui n’aviez pas obtenu miséricorde, et qui maintenant avez obtenu miséricorde. Juste avant, le texte dit : Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui maintenant avez obtenu miséricorde",
+        "Comme étrangers et voyageurs sur la terre",
+        "À vous abstenir des convoitises charnelles qui font la guerre à l’âme",
+        "Ayez au milieu des païens une bonne conduite"
+      ]
+    },
+    {
+      "id": "1Pet-02-047",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Pierre 2.12",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ayez au milieu des païens », Au jour où il les visitera ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 2.12 : Ayez au milieu des païens une bonne conduite, afin que, là même où ils vous calomnient comme si vous étiez des malfaiteurs, ils remarquent vos bonnes œuvres, et glorifient Dieu, au jour où il les visitera. Juste avant, le texte dit : Bien-aimés, je vous exhorte, comme étrangers et voyageurs sur la terre, à vous abstenir des convoitises charnelles qui font la guerre à l…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-048",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "1 Pierre 2.17",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « aimez les frères craignez Dieu », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 2.17 : Honorez tout le monde; aimez les frères; craignez Dieu; honorez le roi. Juste avant, le texte dit : étant libres, sans faire de la liberté un voile qui couvre la méchanceté, mais agissant comme des serviteurs de Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-049",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "1 Pierre 1.9",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « parce que vous » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Pierre 1.9 : parce que vous obtiendrez le salut de vos âmes pour prix de votre foi. Juste avant, le texte dit : lui que vous aimez sans l’avoir vu, en qui vous croyez sans le voir encore, vous réjouissant d’une joie ineffable et glorieuse,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il leur fut révélé que ce n’était pas pour eux-mêmes",
+        "Qu’ils étaient les dispensateurs de ces choses",
+        "Parce que vous obtiendrez le salut de vos âmes pour prix de votre foi",
+        "Qui ont prophétisé touchant la grâce qui vous était réservée"
+      ]
+    },
+    {
+      "id": "1Pet-01-050",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Pierre 1.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « ont fait de ce salut », Qui ont prophétisé touchant la grâce qui vous était réservée ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 1.10 : Les prophètes, qui ont prophétisé touchant la grâce qui vous était réservée, ont fait de ce salut l’objet de leurs recherches et de leurs investigations, Juste avant, le texte dit : parce que vous obtiendrez le salut de vos âmes pour prix de votre foi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-051",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "1 Pierre 1.17",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et si vous invoquez comme », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 1.17 : Et si vous invoquez comme Père celui qui juge selon l’œuvre de chacun, sans acception de personnes, conduisez-vous avec crainte pendant le temps de votre pèlerinage, Juste avant, le texte dit : selon qu’il est écrit: Vous serez saints, car je suis saint.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-052",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Pierre 2.13",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Soyez soumis à cause du » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 2.13 : Soyez soumis, à cause du Seigneur, à toute autorité établie parmi les hommes, soit au roi comme souverain, Juste avant, le texte dit : Ayez au milieu des païens une bonne conduite, afin que, là même où ils vous calomnient comme si vous étiez des malfaiteurs, ils remarquen…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Honorez tout le monde",
+        "Soit au roi comme souverain",
+        "Sans faire de la liberté un voile qui couvre la méchanceté",
+        "Agissant comme des serviteurs de Dieu"
+      ]
+    },
+    {
+      "id": "1Pet-02-053",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "1 Pierre 2.18",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Serviteurs soyez soumis en toute », Aussi à ceux qui sont d’un caractère difficile ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 2.18 : Serviteurs, soyez soumis en toute crainte à vos maîtres, non seulement à ceux qui sont bons et doux, mais aussi à ceux qui sont d’un caractère difficile. Juste avant, le texte dit : Honorez tout le monde; aimez les frères; craignez Dieu; honorez le roi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-054",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Pierre 3.1",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « soyez de même soumises à », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 3.1 : Femmes, soyez de même soumises à vos maris, afin que, si quelques-uns n’obéissent point à la parole, ils soient gagnés sans parole par la conduite de leurs femmes, Juste avant, le texte dit : Car vous étiez comme des brebis errantes. Mais maintenant vous êtes retournés vers le pasteur et le gardien de vos âmes.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-055",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "1 Pierre 3.6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « qui obéissait à Abraham et » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Pierre 3.6 : comme Sara, qui obéissait à Abraham et l’appelait son seigneur. C’est d’elle que vous êtes devenues les filles, en faisant ce qui est bien, sans vous laisser troubler par aucune crainte. Juste avant, le texte dit : Ainsi se paraient autrefois les saintes femmes qui espéraient en Dieu, soumises à leurs maris,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sion",
+        "Abraham",
+        "Noé",
+        "Sara"
+      ]
+    },
+    {
+      "id": "1Pet-03-056",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "1 Pierre 3.7",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Maris montrez à votre tour » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Pierre 3.7 : Maris, montrez à votre tour de la sagesse dans vos rapports avec vos femmes, comme avec un sexe plus faible; honorez-les, comme devant aussi hériter avec vous de la grâce de la vie. Qu’il en soit ainsi, afin que rien ne vienne faire obstacle à vos prières. Juste avant, le texte dit : comme Sara, qui obéissait à Abraham et l’appelait son seigneur. C’est d’elle que vous êtes devenues les filles, en faisant ce qui est bie…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ne rendez point mal pour mal",
+        "Ou injure pour injure",
+        "Afin que rien ne vienne faire obstacle à vos prières",
+        "Soyez tous animés des mêmes pensées et des mêmes sentiments"
+      ]
+    },
+    {
+      "id": "1Pet-03-057",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Pierre 3.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Si quelqu un en effet », Qu’il préserve sa langue du mal Et ses lèvres des paroles trompeuses ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 3.10 : Si quelqu’un, en effet, veut aimer la vie Et voir des jours heureux, Qu’il préserve sa langue du mal Et ses lèvres des paroles trompeuses, Juste avant, le texte dit : Ne rendez point mal pour mal, ou injure pour injure; bénissez, au contraire, car c’est à cela que vous avez été appelés, afin d’hériter l…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-058",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "1 Pierre 3.17",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car il vaut mieux souffrir », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 3.17 : Car il vaut mieux souffrir, si telle est la volonté de Dieu, en faisant le bien qu’en faisant le mal. Juste avant, le texte dit : et ayant une bonne conscience, afin que, là même où ils vous calomnient comme si vous étiez des malfaiteurs, ceux qui décrient votre bonn…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-059",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "1 Pierre 3.20",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « qui autrefois avaient été incrédules » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 3.20 : qui autrefois avaient été incrédules, lorsque la patience de Dieu se prolongeait, aux jours de Noé, pendant la construction de l’arche, dans laquelle un petit nombre de personnes, c’est-à-dire, huit, furent sauvées à travers l’eau. Juste avant, le texte dit : dans lequel aussi il est allé prêcher aux esprits en prison,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Galatie",
+        "Noé",
+        "Pierre",
+        "Pont"
+      ]
+    },
+    {
+      "id": "1Pet-03-060",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "1 Pierre 3.21",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Cette eau était une figure » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Pierre 3.21 : Cette eau était une figure du baptême, qui n’est pas la purification des souillures du corps, mais l’engagement d’une bonne conscience envers Dieu, et qui maintenant vous sauve, vous aussi, par la résurrection de Jésus-Christ, Juste avant, le texte dit : qui autrefois avaient été incrédules, lorsque la patience de Dieu se prolongeait, aux jours de Noé, pendant la construction de l’arche, d…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Par la résurrection de Jésus-Christ",
+        "Qui est à la droite de Dieu",
+        "Depuis qu’il est allé au ciel",
+        "Les autorités et les puissances"
+      ]
+    },
+    {
+      "id": "1Pet-04-061",
+      "book_id": "1Pet",
+      "chapter": 4,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "1 Pierre 4.17",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car c est le moment », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 4.17 : Car c’est le moment où le jugement va commencer par la maison de Dieu. Or, si c’est par nous qu’il commence, quelle sera la fin de ceux qui n’obéissent pas à l’Évangile de Dieu? Juste avant, le texte dit : Mais si quelqu’un souffre comme chrétien, qu’il n’en ait point honte, et que plutôt il glorifie Dieu à cause de ce nom.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-05-062",
+      "book_id": "1Pet",
+      "chapter": 5,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Pierre 5.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Voici les exhortations que j » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Pierre 5.1 : Voici les exhortations que j’adresse aux anciens qui sont parmi vous, moi ancien comme eux, témoin des souffrances de Christ, et participant de la gloire qui doit être manifestée: Juste avant, le texte dit : Ainsi, que ceux qui souffrent selon la volonté de Dieu remettent leurs âmes au fidèle Créateur, en faisant ce qui est bien.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Non pour un gain sordide",
+        "Non comme dominant sur ceux qui vous sont échus en partage",
+        "Participant de la gloire qui doit être manifestée",
+        "Paissez le troupeau de Dieu qui est sous votre garde"
+      ]
+    },
+    {
+      "id": "1Pet-05-063",
+      "book_id": "1Pet",
+      "chapter": 5,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Pierre 5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Paissez le troupeau de Dieu » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 5.2 : Paissez le troupeau de Dieu qui est sous votre garde, non par contrainte, mais volontairement, selon Dieu; non pour un gain sordide, mais avec dévouement; Juste avant, le texte dit : Voici les exhortations que j’adresse aux anciens qui sont parmi vous, moi ancien comme eux, témoin des souffrances de Christ, et particip…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Lorsque le souverain pasteur paraîtra",
+        "Non pour un gain sordide",
+        "Non comme dominant sur ceux qui vous sont échus en partage",
+        "En étant les modèles du troupeau"
+      ]
+    },
+    {
+      "id": "1Pet-05-064",
+      "book_id": "1Pet",
+      "chapter": 5,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Pierre 5.12",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "C’est par ____, qui est à mes yeux un frère fidèle, que je vous écris ce peu de mots, pour vous exhorter et pour vous attester que la grâce de Dieu à laquelle vous êtes attachés est la véritable.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Pierre 5.12 : C’est par Silvain, qui est à mes yeux un frère fidèle, que je vous écris ce peu de mots, pour vous exhorter et pour vous attester que la grâce de Dieu à laquelle vous êtes attachés est la véritable. Juste avant, le texte dit : A lui soit la puissance aux siècles des siècles! Amen!",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Galatie",
+        "Cappadoce",
+        "Asie",
+        "Silvain"
+      ]
+    },
+    {
+      "id": "1Pet-05-065",
+      "book_id": "1Pet",
+      "chapter": 5,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Pierre 5.14",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Saluez vous les uns les », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 5.14 : Saluez-vous les uns les autres par un baiser d’affection. Que la paix soit avec vous tous qui êtes en Christ! Juste avant, le texte dit : L’Église des élus qui est à Babylone vous salue, ainsi que Marc, mon fils.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-01-066",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Pierre 1.10",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « ont fait de ce salut » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Pierre 1.10 : Les prophètes, qui ont prophétisé touchant la grâce qui vous était réservée, ont fait de ce salut l’objet de leurs recherches et de leurs investigations, Juste avant, le texte dit : parce que vous obtiendrez le salut de vos âmes pour prix de votre foi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Dans lesquelles les anges désirent plonger leurs regards",
+        "Qui ont prophétisé touchant la grâce qui vous était réservée",
+        "Il leur fut révélé que ce n’était pas pour eux-mêmes",
+        "Qu’ils étaient les dispensateurs de ces choses"
+      ]
+    },
+    {
+      "id": "1Pet-01-067",
+      "book_id": "1Pet",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Pierre 1.12",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il leur fut révélé que », Dans lesquelles les anges désirent plonger leurs regards ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 1.12 : Il leur fut révélé que ce n’était pas pour eux-mêmes, mais pour vous, qu’ils étaient les dispensateurs de ces choses, que vous ont annoncées maintenant ceux qui vous ont prêché l’Évangile par le Saint-Esprit envoyé du ciel, et dans lesquelles les anges désirent plonger leurs regards. Juste avant, le texte dit : voulant sonder l’époque et les circonstances marquées par l’Esprit de Christ qui était en eux, et qui attestait d’avance les souffrances …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-068",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Pierre 2.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Soyez soumis à cause du », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 2.13 : Soyez soumis, à cause du Seigneur, à toute autorité établie parmi les hommes, soit au roi comme souverain, Juste avant, le texte dit : Ayez au milieu des païens une bonne conduite, afin que, là même où ils vous calomnient comme si vous étiez des malfaiteurs, ils remarquen…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-02-069",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "1 Pierre 2.18",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Serviteurs soyez soumis en toute » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Pierre 2.18 : Serviteurs, soyez soumis en toute crainte à vos maîtres, non seulement à ceux qui sont bons et doux, mais aussi à ceux qui sont d’un caractère difficile. Juste avant, le texte dit : Honorez tout le monde; aimez les frères; craignez Dieu; honorez le roi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Aussi à ceux qui sont d’un caractère difficile",
+        "Quand on souffre injustement",
+        "Si vous supportez la souffrance lorsque vous faites ce qui est bien",
+        "C’est une grâce devant Dieu"
+      ]
+    },
+    {
+      "id": "1Pet-02-070",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "1 Pierre 2.19",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car c est une grâce » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Pierre 2.19 : Car c’est une grâce que de supporter des afflictions par motif de conscience envers Dieu, quand on souffre injustement. Juste avant, le texte dit : Serviteurs, soyez soumis en toute crainte à vos maîtres, non seulement à ceux qui sont bons et doux, mais aussi à ceux qui sont d’un cara…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est une grâce devant Dieu",
+        "C’est à cela que vous avez été appelés",
+        "Parce que Christ aussi a souffert pour vous",
+        "Quand on souffre injustement"
+      ]
+    },
+    {
+      "id": "1Pet-02-071",
+      "book_id": "1Pet",
+      "chapter": 2,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "1 Pierre 2.20",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « En effet quelle gloire y », C’est une grâce devant Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Pierre 2.20 : En effet, quelle gloire y a-t-il à supporter de mauvais traitements pour avoir commis des fautes? Mais si vous supportez la souffrance lorsque vous faites ce qui est bien, c’est une grâce devant Dieu. Juste avant, le texte dit : Car c’est une grâce que de supporter des afflictions par motif de conscience envers Dieu, quand on souffre injustement.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Pet-03-072",
+      "book_id": "1Pet",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "1 Pierre 3.6",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « comme Sara qui obéissait à », Que la grâce et la paix vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Pierre 3.6 : comme Sara, qui obéissait à Abraham et l’appelait son seigneur. C’est d’elle que vous êtes devenues les filles, en faisant ce qui est bien, sans vous laisser troubler par aucune crainte. Juste avant, le texte dit : Ainsi se paraient autrefois les saintes femmes qui espéraient en Dieu, soumises à leurs maris,",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

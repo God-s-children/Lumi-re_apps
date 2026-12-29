@@ -1,513 +1,1491 @@
 {
   "book_id": "Col",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 2,
-      "answer": 2,
       "id": "Col-01-001",
-      "prompt": "Qui se présente comme l'auteur de la lettre aux Colossiens, en qualité d'apôtre de Jésus-Christ ?",
-      "reference": "Colossiens 1.1-2",
-      "verse_start": 1,
-      "choices": [
-        "Pierre",
-        "Jean",
-        "Paul",
-        "Barnabas"
-      ],
-      "type": "mcq",
       "book_id": "Col",
-      "explanation": "Paul se présente comme apôtre de Jésus-Christ par la volonté de Dieu, avec le frère Timothée (Colossiens 1.1).",
-      "difficulty": 1,
-      "passage_hint": "Lis les premiers mots de la lettre.",
-      "tags": [
-        "auteur",
-        "introduction"
-      ]
-    },
-    {
       "chapter": 1,
-      "verse_end": 16,
-      "answer": 0,
-      "id": "Col-01-002",
-      "prompt": "Selon le passage, qui est « le premier-né de toute la création » ?",
-      "reference": "Colossiens 1.15-16",
-      "verse_start": 15,
-      "choices": [
-        "Le Fils, image du Dieu invisible",
-        "Le premier homme créé",
-        "L'archange Michel",
-        "L'Esprit de sainteté"
-      ],
-      "type": "mcq",
-      "book_id": "Col",
-      "explanation": "Christ est présenté comme l'image du Dieu invisible et le premier-né de toute la création (Colossiens 1.15).",
-      "difficulty": 2,
-      "passage_hint": "Regarde le sujet du verset qui parle de l'image du Dieu invisible.",
-      "tags": [
-        "christologie",
-        "création"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 14,
-      "answer": true,
-      "id": "Col-01-003",
-      "prompt": "Vrai ou faux : selon Colossiens 1.13-14, les croyants ont la rédemption et la rémission des péchés en Christ.",
-      "reference": "Colossiens 1.13-14",
-      "verse_start": 13,
-      "type": "true_false",
-      "book_id": "Col",
-      "explanation": "Il est dit qu'en Christ nous avons la rédemption, la rémission des péchés (Colossiens 1.14).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "salut",
-        "rédemption"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Col-01-004",
-      "pairs": [
-        {
-          "left": "Épaphras",
-          "right": "fidèle ministre de Christ à Colosses"
-        },
-        {
-          "left": "Timothée",
-          "right": "frère qui écrit avec Paul"
-        },
-        {
-          "left": "Paul",
-          "right": "apôtre de Jésus-Christ"
-        }
-      ],
-      "prompt": "Associe chaque personne à son rôle dans la communauté de Colosses.",
-      "reference": "Colossiens 1.7-8",
-      "verse_start": 7,
-      "type": "match_pairs",
-      "book_id": "Col",
-      "explanation": "Épaphras est décrit comme fidèle ministre (Colossiens 1.7), Timothée comme frère (1.1) et Paul comme apôtre (1.1).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "personnages"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 14,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Col-01-005",
-      "items": [
-        "Dieu nous rend capables d'avoir part à l'héritage des saints",
-        "Dieu nous délivre de la puissance des ténèbres",
-        "Dieu nous transporte dans le royaume du Fils de son amour",
-        "Nous obtenons la rédemption et la rémission des péchés"
-      ],
-      "prompt": "Remets dans l'ordre logique l'action de Dieu envers les croyants décrite dans ce passage.",
-      "reference": "Colossiens 1.12-14",
-      "verse_start": 12,
-      "type": "order_events",
-      "book_id": "Col",
-      "explanation": "Le texte suit l'ordre : rendus capables (1.12), délivrés (1.13), transportés (1.13), rédemption (1.14).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "salut",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 9,
-      "answer": 1,
-      "id": "Col-02-001",
-      "prompt": "Selon Colossiens 2.9, en qui habite corporellement toute la plénitude de la divinité ?",
-      "reference": "Colossiens 2.9",
-      "verse_start": 9,
-      "choices": [
-        "Dans le temple de Jérusalem",
-        "En Christ",
-        "Dans la loi de Moïse",
-        "Dans les anges"
-      ],
-      "type": "mcq",
-      "book_id": "Col",
-      "explanation": "Paul affirme qu'en Christ habite corporellement toute la plénitude de la divinité (Colossiens 2.9).",
-      "difficulty": 2,
-      "passage_hint": "Chercher la mention de la plénitude de la divinité dans le verset 9.",
-      "tags": [
-        "christologie",
-        "divinité"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 12,
-      "answer": 1,
-      "id": "Col-02-002",
-      "prompt": "Par quel moyen les croyants ont-ils été ensevelis avec Christ, selon Colossiens 2.12 ?",
-      "reference": "Colossiens 2.12",
-      "verse_start": 12,
-      "choices": [
-        "Par la circoncision",
-        "Par le baptême",
-        "Par l'imposition des mains",
-        "Par le jeûne"
-      ],
-      "type": "mcq",
-      "book_id": "Col",
-      "explanation": "Colossiens 2.12 relie l'ensevelissement avec Christ au baptême, image de la mort et de la résurrection avec lui.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "baptême",
-        "résurrection"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 17,
-      "answer": 0,
-      "id": "Col-02-003",
-      "prompt": "Paul dit que les fêtes, nouvelles lunes et sabbats étaient l'____ des choses à venir.",
-      "reference": "Colossiens 2.16-17",
-      "verse_start": 16,
-      "choices": [
-        "ombre",
-        "lumière",
-        "promesse",
-        "figure gravée"
-      ],
-      "type": "fill_fact",
-      "book_id": "Col",
-      "explanation": "Colossiens 2.17 présente ces prescriptions comme l'ombre des choses à venir, le corps étant en Christ.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "ordonnances",
-        "typologie"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 14,
-      "answer": true,
-      "id": "Col-02-004",
-      "prompt": "Vrai ou faux : selon Colossiens 2.14, Christ a effacé l'acte qui nous condamnait en le clouant à la croix.",
-      "reference": "Colossiens 2.14",
-      "verse_start": 14,
-      "type": "true_false",
-      "book_id": "Col",
-      "explanation": "Colossiens 2.14 dit que Christ a effacé l'acte des ordonnances contraires à nous et l'a détruit en le clouant à la croix.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "croix",
-        "rédemption"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 19,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Col-02-005",
-      "pairs": [
-        {
-          "left": "Le chef",
-          "right": "Christ"
-        },
-        {
-          "left": "Les jointures et liens",
-          "right": "L'assemblage et la cohésion du corps"
-        },
-        {
-          "left": "L'accroissement",
-          "right": "Ce que Dieu donne"
-        }
-      ],
-      "prompt": "Associez chaque élément de l'image du corps (Colossiens 2.19) à son sens.",
-      "reference": "Colossiens 2.19",
-      "verse_start": 19,
-      "type": "match_pairs",
-      "book_id": "Col",
-      "explanation": "Colossiens 2.19 décrit le corps tenant au chef, Christ, et recevant de lui l'accroissement que Dieu donne.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "église",
-        "image du corps"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Col-03-001",
-      "prompt": "Selon Colossiens 3.1, où Christ est-il assis ?",
-      "reference": "Colossiens 3.1",
-      "verse_start": 1,
-      "choices": [
-        "À la droite de Dieu",
-        "Sur le trône de David",
-        "Au milieu des anges",
-        "Dans le temple de Jérusalem"
-      ],
-      "type": "mcq",
-      "book_id": "Col",
-      "explanation": "Paul invite les croyants ressuscités avec Christ à chercher les choses d'en haut, là où Christ est assis à la droite de Dieu (Colossiens 3.1).",
-      "difficulty": 1,
-      "passage_hint": "Le verset commence par « Si donc vous êtes ressuscités avec Christ ».",
-      "tags": [
-        "christologie",
-        "ascension"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 4,
-      "answer": [
-        1,
-        0,
-        2,
-        3
-      ],
-      "id": "Col-03-002",
-      "items": [
-        "Votre vie est cachée avec Christ en Dieu",
-        "Vous êtes morts",
-        "Christ, votre vie, paraîtra",
-        "Vous paraîtrez avec lui dans la gloire"
-      ],
-      "prompt": "Remets dans l'ordre les étapes décrites en Colossiens 3.3-4 pour la vie du croyant.",
-      "reference": "Colossiens 3.3-4",
-      "verse_start": 3,
-      "type": "order_events",
-      "book_id": "Col",
-      "explanation": "Le croyant est d'abord mort (3.3), sa vie est cachée en Dieu avec Christ, puis Christ paraîtra et le croyant paraîtra avec lui dans la gloire (3.4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "eschatologie",
-        "union avec Christ"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Col-03-003",
-      "prompt": "En Colossiens 3.5, Paul appelle la cupidité une forme de quoi ?",
-      "reference": "Colossiens 3.5",
-      "verse_start": 5,
-      "choices": [
-        "Idolâtrie",
-        "Hypocrisie",
-        "Orgueil spirituel",
-        "Paresse"
-      ],
-      "type": "mcq",
-      "book_id": "Col",
-      "explanation": "Paul qualifie la cupidité d'idolâtrie, la plaçant parmi les membres terrestres à faire mourir (Colossiens 3.5).",
-      "difficulty": 2,
-      "passage_hint": "Le verset énumère plusieurs vices, dont la cupidité.",
-      "tags": [
-        "morale",
-        "idolâtrie"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 13,
-      "answer": 0,
-      "id": "Col-03-004",
-      "prompt": "De même que Christ vous a pardonné, ____ aussi.",
-      "reference": "Colossiens 3.13",
-      "verse_start": 13,
-      "choices": [
-        "pardonnez-vous",
-        "jugez-vous",
-        "séparez-vous",
-        "fuyez-vous"
-      ],
-      "type": "fill_fact",
-      "book_id": "Col",
-      "explanation": "Le modèle du pardon est le pardon reçu du Christ, qui doit être imité entre croyants (Colossiens 3.13).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "pardon",
-        "éthique"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 11,
-      "answer": true,
-      "id": "Col-03-005",
-      "prompt": "Vrai ou faux : selon Colossiens 3.11, Christ est tout et en tous.",
-      "reference": "Colossiens 3.11",
       "verse_start": 11,
-      "type": "true_false",
-      "book_id": "Col",
-      "explanation": "Paul affirme qu'il n'y a plus de distinction de groupes, car Christ est tout et en tous (Colossiens 3.11).",
+      "verse_end": 11,
+      "reference": "Colossiens 1.11",
       "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « fortifiés à tous égards par », En sorte que vous soyez toujours et avec joie persévérants et patients ?",
       "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 1.11 : fortifiés à tous égards par sa puissance glorieuse, en sorte que vous soyez toujours et avec joie persévérants et patients. Juste avant, le texte dit : pour marcher d’une manière digne du Seigneur et lui être entièrement agréables, portant des fruits en toutes sortes de bonnes œuvres et c…",
       "tags": [
-        "unité",
-        "christologie"
+        "true_false"
       ]
     },
     {
-      "explanation": "Paul exhorte à persévérer dans la prière, en veillant avec actions de grâces (Colossiens 4.2).",
-      "chapter": 4,
-      "reference": "Colossiens 4.2",
-      "prompt": "Quelle attitude Paul recommande-t-il à propos de la prière ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "Col-04-001",
-      "tags": [
-        "prière",
-        "exhortation"
-      ],
+      "id": "Col-01-002",
       "book_id": "Col",
-      "choices": [
-        "Persévérer dans la prière avec actions de grâces",
-        "Prier seulement lors des fêtes",
-        "Prier en silence sans jamais la formuler",
-        "Confier la prière uniquement aux anciens"
-      ],
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul demande des prières afin que Dieu ouvre une porte à la parole et qu'il puisse faire connaître le mystère de Christ (Colossiens 4.3-4).",
-      "chapter": 4,
-      "reference": "Colossiens 4.3-4",
-      "prompt": "Pour quel objectif Paul demande-t-il à être soutenu par la prière de l'Église ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "Col-04-002",
-      "tags": [
-        "prière",
-        "mission",
-        "mystère"
-      ],
-      "book_id": "Col",
-      "choices": [
-        "Être libéré de sa captivité sans condition",
-        "Que Dieu ouvre une porte pour la parole et qu'il puisse annoncer le mystère de Christ",
-        "Obtenir l'argent nécessaire à son voyage",
-        "Recevoir des visiteurs plus nombreux à Rome"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Tychique est appelé bien-aimé frère et fidèle ministre, Onésime fidèle et bien-aimé frère, Épaphras serviteur de Jésus-Christ (Colossiens 4.7-9, 12).",
-      "chapter": 4,
-      "reference": "Colossiens 4.7-9",
-      "prompt": "Associez chaque personnage à la fonction ou au qualificatif que Paul lui donne dans ce passage.",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Colossiens 1.15",
+      "difficulty": 1,
       "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
         2
       ],
-      "passage_hint": null,
+      "explanation": "Colossiens 1.15 : Il est l’image du Dieu invisible, le premier-né de toute la création. Juste avant, le texte dit : en qui nous avons la rédemption, la rémission des péchés.",
+      "tags": [
+        "match_pairs"
+      ],
       "pairs": [
         {
-          "left": "Tychique",
-          "right": "bien-aimé frère et fidèle ministre"
+          "left": "Il est l image",
+          "right": "Le premier-né de toute la création"
         },
         {
-          "left": "Onésime",
-          "right": "fidèle et bien-aimé frère, qui est des vôtres"
+          "left": "Car en lui ont",
+          "right": "Tout a été créé par lui et pour lui"
         },
         {
-          "left": "Épaphras",
-          "right": "serviteur de Jésus-Christ qui combat dans la prière"
+          "left": "Il est la tête",
+          "right": "Afin d’être en tout le premier"
         }
-      ],
-      "verse_start": 7,
-      "id": "Col-04-003",
-      "tags": [
-        "personnages",
-        "ministère"
-      ],
-      "book_id": "Col",
-      "verse_end": 9,
-      "difficulty": 2
+      ]
     },
     {
-      "explanation": "Le passage suit cet ordre : salutations de Luc et Démas, saluts aux frères de Laodicée, lecture croisée des lettres, puis salut autographe de Paul (Colossiens 4.14-18).",
-      "chapter": 4,
-      "reference": "Colossiens 4.14-18",
-      "items": [
-        "Salutations de Luc, le médecin bien-aimé, et de Démas",
-        "Demande de saluer les frères de Laodicée et Nymphas",
-        "Recommandation de lire la lettre aussi à Laodicée",
-        "Salutation finale de la main de Paul et prière de grâce"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes de la fin de la lettre aux Colossiens telles qu'elles apparaissent dans le texte.",
+      "id": "Col-01-003",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Colossiens 1.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car en lui ont été », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 1.16 : Car en lui ont été créées toutes les choses qui sont dans les cieux et sur la terre, les visibles et les invisibles, trônes, dignités, dominations, autorités. Tout a été créé par lui et pour lui. Juste avant, le texte dit : Il est l’image du Dieu invisible, le premier-né de toute la création.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-004",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Colossiens 1.18",
+      "difficulty": 1,
       "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "passage_hint": null,
-      "verse_start": 14,
-      "id": "Col-04-004",
+      "explanation": "Colossiens 1.18 : Il est la tête du corps de l’Église; il est le commencement, le premier-né d’entre les morts, afin d’être en tout le premier. Juste avant, le texte dit : Il est avant toutes choses, et toutes choses subsistent en lui.",
       "tags": [
-        "structure",
-        "fin de lettre"
+        "order_events"
       ],
-      "book_id": "Col",
-      "verse_end": 18,
-      "difficulty": 2
+      "items": [
+        "Il est la tête du corps de l’Église",
+        "Dieu a voulu que toute plénitude habitât en lui",
+        "Pour vous faire paraître devant lui saints"
+      ]
     },
     {
-      "explanation": "C'est Aristarque, et non Marc, que Paul désigne comme son compagnon de captivité (Colossiens 4.10).",
-      "chapter": 4,
-      "reference": "Colossiens 4.10-11",
-      "prompt": "Vrai ou faux : Paul désigne Marc, cousin de Barnabas, comme un compagnon de captivité qui vous salue.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 10,
-      "id": "Col-04-005",
-      "tags": [
-        "personnages",
-        "salutations"
-      ],
+      "id": "Col-01-005",
       "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Colossiens 1.22",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « pour vous faire paraître devant » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 1.22 : pour vous faire paraître devant lui saints, irrépréhensibles et sans reproche, Juste avant, le texte dit : Et vous, qui étiez autrefois étrangers et ennemis par vos pensées et par vos mauvaises œuvres, il vous a maintenant réconciliés par sa mo…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "J’ai été fait ministre",
+        "Irrépréhensibles et sans reproche",
+        "Si du moins vous demeurez fondés et inébranlables dans la foi",
+        "Qui a été prêché à toute créature sous le ciel"
+      ]
+    },
+    {
+      "id": "Col-03-006",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Colossiens 3.1",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Si donc vous êtes ressuscités », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 3.1 : Si donc vous êtes ressuscités avec Christ, cherchez les choses d’en haut, où Christ est assis à la droite de Dieu. Juste avant, le texte dit : Ils ont, à la vérité, une apparence de sagesse, en ce qu’ils indiquent un culte volontaire, de l’humilité, et le mépris du corps, mais il…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-03-007",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Colossiens 3.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car vous êtes morts et » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 3.3 : Car vous êtes morts, et votre vie est cachée avec Christ en Dieu. Juste avant, le texte dit : Affectionnez-vous aux choses d’en haut, et non à celles qui sont sur la terre.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Faites donc mourir les membres qui sont sur la terre",
+        "Qui est une idolâtrie",
+        "Votre vie est cachée avec Christ en Dieu",
+        "Vous paraîtrez aussi avec lui dans la gloire"
+      ]
+    },
+    {
+      "id": "Col-03-008",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Colossiens 3.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Quand Christ votre vie paraîtra » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 3.4 : Quand Christ, votre vie, paraîtra, alors vous paraîtrez aussi avec lui dans la gloire. Juste avant, le texte dit : Car vous êtes morts, et votre vie est cachée avec Christ en Dieu.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Parmi lesquels vous marchiez autrefois",
+        "Vous paraîtrez aussi avec lui dans la gloire",
+        "Faites donc mourir les membres qui sont sur la terre",
+        "Qui est une idolâtrie"
+      ]
+    },
+    {
+      "id": "Col-03-009",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Colossiens 3.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Faites donc mourir les membres », Qui est une idolâtrie ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 3.5 : Faites donc mourir les membres qui sont sur la terre, l’impudicité, l’impureté, les passions, les mauvais désirs, et la cupidité, qui est une idolâtrie. Juste avant, le texte dit : Quand Christ, votre vie, paraîtra, alors vous paraîtrez aussi avec lui dans la gloire.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-03-010",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Colossiens 3.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais maintenant renoncez à toutes », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 3.8 : Mais maintenant, renoncez à toutes ces choses, à la colère, à l’animosité, à la méchanceté, à la calomnie, aux paroles déshonnêtes qui pourraient sortir de votre bouche. Juste avant, le texte dit : parmi lesquels vous marchiez autrefois, lorsque vous viviez dans ces péchés.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-03-011",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Colossiens 3.10",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et ayant revêtu l homme » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 3.10 : et ayant revêtu l’homme nouveau, qui se renouvelle, dans la connaissance, selon l’image de celui qui l’a créé. Juste avant, le texte dit : Ne mentez pas les uns aux autres, vous étant dépouillés du vieil homme et de ses œuvres,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il n’y a ici ni Grec ni Juif",
+        "Ni circoncis ni incirconcis",
+        "Ni barbare ni Scythe",
+        "Selon l’image de celui qui l’a créé"
+      ]
+    },
+    {
+      "id": "Col-03-012",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Colossiens 3.12",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi donc comme des élus » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 3.12 : Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d’entrailles de miséricorde, de bonté, d’humilité, de douceur, de patience. Juste avant, le texte dit : Il n’y a ici ni Grec ni Juif, ni circoncis ni incirconcis, ni barbare ni Scythe, ni esclave ni libre; mais Christ est tout et en tous.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "De même que Christ vous a pardonné",
+        "Revêtez-vous d’entrailles de miséricorde",
+        "Supportez-vous les uns les autres",
+        "Si l’un a sujet de se plaindre de l’autre"
+      ]
+    },
+    {
+      "id": "Col-03-013",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Colossiens 3.13",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Supportez vous les uns les », Pardonnez-vous aussi ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 3.13 : Supportez-vous les uns les autres, et, si l’un a sujet de se plaindre de l’autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Juste avant, le texte dit : Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d’entrailles de miséricorde, de bonté, d’humilité, de douceur, de …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-03-014",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Colossiens 3.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Que la parole de Christ », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 3.16 : Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l’inspiration de la grâce. Juste avant, le texte dit : Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-03-015",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Colossiens 3.23",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Tout ce que vous faites » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 3.23 : Tout ce que vous faites, faites-le de bon cœur, comme pour le Seigneur et non pour des hommes, Juste avant, le texte dit : Serviteurs, obéissez en toutes choses à vos maîtres selon la chair, non pas seulement sous leurs yeux, comme pour plaire aux hommes, mais…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Celui qui agit injustement recevra selon son injustice",
+        "Il n’y a point d’acception de personnes",
+        "Comme pour le Seigneur et non pour des hommes",
+        "Sachant que vous recevrez du Seigneur l’héritage pour récompense"
+      ]
+    },
+    {
+      "id": "Col-04-016",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Colossiens 4.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Persévérez dans la prière » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 4.2 : Persévérez dans la prière, veillez-y avec actions de grâces. Juste avant, le texte dit : Maîtres, accordez à vos serviteurs ce qui est juste et équitable, sachant que vous aussi vous avez un maître dans le ciel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Afin que Dieu nous ouvre une porte pour la parole",
+        "En sorte que je puisse annoncer le mystère de Christ",
+        "Veillez-y avec actions de grâces",
+        "Priez en même temps pour nous"
+      ]
+    },
+    {
+      "id": "Col-04-017",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Colossiens 4.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Conduisez vous avec sagesse envers », Rachetez le temps ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 4.5 : Conduisez-vous avec sagesse envers ceux du dehors, et rachetez le temps. Juste avant, le texte dit : et le faire connaître comme je dois en parler.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-018",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 11,
       "verse_end": 11,
-      "difficulty": 3
+      "reference": "Colossiens 1.11",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « fortifiés à tous égards par », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 1.11 : fortifiés à tous égards par sa puissance glorieuse, en sorte que vous soyez toujours et avec joie persévérants et patients. Juste avant, le texte dit : pour marcher d’une manière digne du Seigneur et lui être entièrement agréables, portant des fruits en toutes sortes de bonnes œuvres et c…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-019",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Colossiens 1.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il est l image du » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 1.15 : Il est l’image du Dieu invisible, le premier-né de toute la création. Juste avant, le texte dit : en qui nous avons la rédemption, la rémission des péchés.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Le premier-né de toute la création",
+        "Les visibles et les invisibles",
+        "Tout a été créé par lui et pour lui",
+        "Il est la tête du corps de l’Église"
+      ]
+    },
+    {
+      "id": "Col-01-020",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Colossiens 1.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car en lui ont été » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 1.16 : Car en lui ont été créées toutes les choses qui sont dans les cieux et sur la terre, les visibles et les invisibles, trônes, dignités, dominations, autorités. Tout a été créé par lui et pour lui. Juste avant, le texte dit : Il est l’image du Dieu invisible, le premier-né de toute la création.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il est la tête du corps de l’Église",
+        "Il est le commencement",
+        "Le premier-né d’entre les morts",
+        "Tout a été créé par lui et pour lui"
+      ]
+    },
+    {
+      "id": "Col-01-021",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Colossiens 1.18",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il est la tête du », Afin d’être en tout le premier ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 1.18 : Il est la tête du corps de l’Église; il est le commencement, le premier-né d’entre les morts, afin d’être en tout le premier. Juste avant, le texte dit : Il est avant toutes choses, et toutes choses subsistent en lui.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-02-022",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Colossiens 2.12",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « ayant été ensevelis avec lui » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 2.12 : ayant été ensevelis avec lui par le baptême, vous êtes aussi ressuscités en lui et avec lui, par la foi en la puissance de Dieu, qui l’a ressuscité des morts. Juste avant, le texte dit : Et c’est en lui que vous avez été circoncis d’une circoncision que la main n’a pas faite, mais de la circoncision de Christ, qui consiste…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "En nous faisant grâce pour toutes nos offenses",
+        "Il l’a détruit en le clouant à la croix",
+        "Qui l’a ressuscité des morts",
+        "Il vous a rendus à la vie avec lui"
+      ]
+    },
+    {
+      "id": "Col-03-023",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Colossiens 3.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si donc vous êtes ressuscités » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 3.1 : Si donc vous êtes ressuscités avec Christ, cherchez les choses d’en haut, où Christ est assis à la droite de Dieu. Juste avant, le texte dit : Ils ont, à la vérité, une apparence de sagesse, en ce qu’ils indiquent un culte volontaire, de l’humilité, et le mépris du corps, mais il…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Où Christ est assis à la droite de Dieu",
+        "Affectionnez-vous aux choses d’en haut",
+        "Non à celles qui sont sur la terre",
+        "Vous êtes morts"
+      ]
+    },
+    {
+      "id": "Col-03-024",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Colossiens 3.2",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Affectionnez vous aux choses d », Non à celles qui sont sur la terre ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 3.2 : Affectionnez-vous aux choses d’en haut, et non à celles qui sont sur la terre. Juste avant, le texte dit : Si donc vous êtes ressuscités avec Christ, cherchez les choses d’en haut, où Christ est assis à la droite de Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-025",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Colossiens 1.8",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et qui nous a », Qui nous a appris de quelle charité l’Esprit vous anime ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 1.8 : et qui nous a appris de quelle charité l’Esprit vous anime. Juste avant, le texte dit : d’après les instructions que vous avez reçues d’Épaphras, notre bien-aimé compagnon de service, qui est pour vous un fidèle ministre de C…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-026",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Colossiens 1.23",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « si du moins vous demeurez » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 1.23 : si du moins vous demeurez fondés et inébranlables dans la foi, sans vous détourner de l’espérance de l’Évangile que vous avez entendu, qui a été prêché à toute créature sous le ciel, et dont moi Paul, j’ai été fait ministre. Juste avant, le texte dit : pour vous faire paraître devant lui saints, irrépréhensibles et sans reproche,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Paul",
+        "Scythe",
+        "Tychique",
+        "Onésime"
+      ]
+    },
+    {
+      "id": "Col-01-027",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "Colossiens 1.24",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je me réjouis maintenant dans » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 1.24 : Je me réjouis maintenant dans mes souffrances pour vous; et ce qui manque aux souffrances de Christ, je l’achève en ma chair, pour son corps, qui est l’Église. Juste avant, le texte dit : si du moins vous demeurez fondés et inébranlables dans la foi, sans vous détourner de l’espérance de l’Évangile que vous avez entendu, qu…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est d’elle que j’ai été fait ministre",
+        "Selon la charge que Dieu m’a donnée auprès de vous",
+        "Afin que j’annonçasse pleinement la parole de Dieu",
+        "Je l’achève en ma chair"
+      ]
+    },
+    {
+      "id": "Col-01-028",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 26,
+      "verse_end": 26,
+      "reference": "Colossiens 1.26",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « le mystère caché de tout », Révélé maintenant à ses saints ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 1.26 : le mystère caché de tout temps et dans tous les âges, mais révélé maintenant à ses saints, Juste avant, le texte dit : C’est d’elle que j’ai été fait ministre, selon la charge que Dieu m’a donnée auprès de vous, afin que j’annonçasse pleinement la parole d…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-02-029",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Colossiens 2.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi donc comme vous » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 2.6 : Ainsi donc, comme vous avez reçu le Seigneur Jésus-Christ, marchez en lui, Juste avant, le texte dit : Car, si je suis absent de corps, je suis avec vous en esprit, voyant avec joie le bon ordre qui règne parmi vous, et la fermeté de votre …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Comme vous avez reçu le Seigneur Jésus-Christ",
+        "Étant enracinés et fondés en lui",
+        "Affermis par la foi",
+        "D’après les instructions qui vous ont été données"
+      ]
+    },
+    {
+      "id": "Col-02-030",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Colossiens 2.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « étant enracinés et fondés en », Abondez en actions de grâces ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 2.7 : étant enracinés et fondés en lui, et affermis par la foi, d’après les instructions qui vous ont été données, et abondez en actions de grâces. Juste avant, le texte dit : Ainsi donc, comme vous avez reçu le Seigneur Jésus-Christ, marchez en lui,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-02-031",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Colossiens 2.14",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « il a effacé l acte » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 2.14 : il a effacé l’acte dont les ordonnances nous condamnaient et qui subsistait contre nous, et il l’a détruit en le clouant à la croix; Juste avant, le texte dit : Vous qui étiez morts par vos offenses et par l’incirconcision de votre chair, il vous a rendus à la vie avec lui, en nous faisant grâce p…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il l’a détruit en le clouant à la croix",
+        "Il a dépouillé les dominations et les autorités",
+        "Les a livrées publiquement en spectacle",
+        "En triomphant d’elles par la croix"
+      ]
+    },
+    {
+      "id": "Col-02-032",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Colossiens 2.15",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « il a dépouillé les dominations » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 2.15 : il a dépouillé les dominations et les autorités, et les a livrées publiquement en spectacle, en triomphant d’elles par la croix. Juste avant, le texte dit : il a effacé l’acte dont les ordonnances nous condamnaient et qui subsistait contre nous, et il l’a détruit en le clouant à la croix;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Que personne donc ne vous juge au sujet du manger ou du boire",
+        "Ou au sujet d’une fête",
+        "C’était l’ombre des choses à venir",
+        "En triomphant d’elles par la croix"
+      ]
+    },
+    {
+      "id": "Col-02-033",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Colossiens 2.17",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « c était l ombre des », Le corps est en Christ ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 2.17 : c’était l’ombre des choses à venir, mais le corps est en Christ. Juste avant, le texte dit : Que personne donc ne vous juge au sujet du manger ou du boire, ou au sujet d’une fête, d’une nouvelle lune, ou des sabbats:",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-03-034",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Colossiens 3.11",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Il n’y a ici ni ____ ni Juif, ni circoncis ni incirconcis, ni barbare ni Scythe, ni esclave ni libre; mais Christ est tout et en tous.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 3.11 : Il n’y a ici ni Grec ni Juif, ni circoncis ni incirconcis, ni barbare ni Scythe, ni esclave ni libre; mais Christ est tout et en tous. Juste avant, le texte dit : et ayant revêtu l’homme nouveau, qui se renouvelle, dans la connaissance, selon l’image de celui qui l’a créé.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Justus",
+        "Hiérapolis",
+        "Grec",
+        "Barnabas"
+      ]
+    },
+    {
+      "id": "Col-03-035",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Colossiens 3.19",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Maris aimez vos femmes et », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 3.19 : Maris, aimez vos femmes, et ne vous aigrissez pas contre elles. Juste avant, le texte dit : Femmes, soyez soumises à vos maris, comme il convient dans le Seigneur.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-03-036",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Colossiens 3.21",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Pères n irritez pas vos » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 3.21 : Pères, n’irritez pas vos enfants, de peur qu’ils ne se découragent. Juste avant, le texte dit : Enfants, obéissez en toutes choses à vos parents, car cela est agréable dans le Seigneur.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "De peur qu’ils ne se découragent",
+        "Obéissez en toutes choses à vos maîtres selon la chair",
+        "Non pas seulement sous leurs yeux",
+        "Comme pour plaire aux hommes"
+      ]
+    },
+    {
+      "id": "Col-03-037",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "Colossiens 3.24",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Servez Christ le » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 3.24 : sachant que vous recevrez du Seigneur l’héritage pour récompense. Servez Christ, le Seigneur. Juste avant, le texte dit : Tout ce que vous faites, faites-le de bon cœur, comme pour le Seigneur et non pour des hommes,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Accordez à vos serviteurs ce qui est juste et équitable",
+        "Sachant que vous recevrez du Seigneur l’héritage pour récompense",
+        "Celui qui agit injustement recevra selon son injustice",
+        "Il n’y a point d’acception de personnes"
+      ]
+    },
+    {
+      "id": "Col-03-038",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Colossiens 3.25",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car celui qui agit injustement », Il n’y a point d’acception de personnes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 3.25 : Car celui qui agit injustement recevra selon son injustice, et il n’y a point d’acception de personnes. Juste avant, le texte dit : sachant que vous recevrez du Seigneur l’héritage pour récompense. Servez Christ, le Seigneur.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-04-039",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Colossiens 4.12",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "____, qui est des vôtres, vous salue: serviteur de Jésus-Christ, il ne cesse de combattre pour vous dans ses prières, afin que, parfaits et pleinement persuadés, vous persistiez dans une entière soumission à la volonté de Dieu.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 4.12 : Épaphras, qui est des vôtres, vous salue: serviteur de Jésus-Christ, il ne cesse de combattre pour vous dans ses prières, afin que, parfaits et pleinement persuadés, vous persistiez dans une entière soumission à la volonté de Dieu. Juste avant, le texte dit : Jésus, appelé Justus, vous salue aussi. Ils sont du nombre des circoncis, et les seuls qui aient travaillé avec moi pour le royaume de Di…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Épaphras",
+        "Justus",
+        "Hiérapolis",
+        "Luc"
+      ]
+    },
+    {
+      "id": "Col-01-040",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Colossiens 1.12",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « qui vous a rendus capables » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 1.12 : Rendez grâces au Père, qui vous a rendus capables d’avoir part à l’héritage des saints dans la lumière, Juste avant, le texte dit : fortifiés à tous égards par sa puissance glorieuse, en sorte que vous soyez toujours et avec joie persévérants et patients.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il est l’image du Dieu invisible",
+        "Le premier-né de toute la création",
+        "Les visibles et les invisibles",
+        "Rendez grâces au Père"
+      ]
+    },
+    {
+      "id": "Col-01-041",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Colossiens 1.20",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « il a voulu par lui » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 1.20 : il a voulu par lui réconcilier tout avec lui-même, tant ce qui est sur la terre que ce qui est dans les cieux, en faisant la paix par lui, par le sang de sa croix. Juste avant, le texte dit : Car Dieu a voulu que toute plénitude habitât en lui;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour vous faire paraître devant lui saints",
+        "Irrépréhensibles et sans reproche",
+        "Qui a été prêché à toute créature sous le ciel",
+        "Par le sang de sa croix"
+      ]
+    },
+    {
+      "id": "Col-01-042",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Colossiens 1.21",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et vous qui étiez autrefois », Il vous a maintenant réconciliés par sa mort dans le corps de sa chair ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 1.21 : Et vous, qui étiez autrefois étrangers et ennemis par vos pensées et par vos mauvaises œuvres, il vous a maintenant réconciliés par sa mort dans le corps de sa chair, Juste avant, le texte dit : il a voulu par lui réconcilier tout avec lui-même, tant ce qui est sur la terre que ce qui est dans les cieux, en faisant la paix par lui…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-043",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Colossiens 1.23",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "si du moins vous demeurez fondés et inébranlables dans la foi, sans vous détourner de l’espérance de l’Évangile que vous avez entendu, qui a été prêché à toute créature sous le ciel, et dont moi ____, j’ai été fait ministre.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 1.23 : si du moins vous demeurez fondés et inébranlables dans la foi, sans vous détourner de l’espérance de l’Évangile que vous avez entendu, qui a été prêché à toute créature sous le ciel, et dont moi Paul, j’ai été fait ministre. Juste avant, le texte dit : pour vous faire paraître devant lui saints, irrépréhensibles et sans reproche,",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Paul",
+        "Scythe",
+        "Tychique",
+        "Onésime"
+      ]
+    },
+    {
+      "id": "Col-01-044",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 26,
+      "verse_end": 26,
+      "reference": "Colossiens 1.26",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « le mystère caché de tout », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 1.26 : le mystère caché de tout temps et dans tous les âges, mais révélé maintenant à ses saints, Juste avant, le texte dit : C’est d’elle que j’ai été fait ministre, selon la charge que Dieu m’a donnée auprès de vous, afin que j’annonçasse pleinement la parole d…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-045",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 28,
+      "verse_end": 28,
+      "reference": "Colossiens 1.28",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est lui que nous » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 1.28 : C’est lui que nous annonçons, exhortant tout homme, et instruisant tout homme en toute sagesse, afin de présenter à Dieu tout homme, devenu parfait en Christ. Juste avant, le texte dit : à qui Dieu a voulu faire connaître quelle est la glorieuse richesse de ce mystère parmi les païens, savoir: Christ en vous, l’espérance d…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est à quoi je travaille",
+        "En combattant avec sa force",
+        "Qui agit puissamment en moi",
+        "Devenu parfait en Christ"
+      ]
+    },
+    {
+      "id": "Col-01-046",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 29,
+      "verse_end": 29,
+      "reference": "Colossiens 1.29",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est à quoi je » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 1.29 : C’est à quoi je travaille, en combattant avec sa force, qui agit puissamment en moi. Juste avant, le texte dit : C’est lui que nous annonçons, exhortant tout homme, et instruisant tout homme en toute sagesse, afin de présenter à Dieu tout homme, deve…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour tous ceux qui n’ont pas vu mon visage en la chair",
+        "Afin qu’ils aient le cœur rempli de consolation",
+        "Qui agit puissamment en moi",
+        "Pour ceux qui sont à Laodicée"
+      ]
+    },
+    {
+      "id": "Col-02-047",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Colossiens 2.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « afin qu ils aient le », Enrichis d’une pleine intelligence pour connaître le mystère de Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 2.2 : afin qu’ils aient le cœur rempli de consolation, qu’ils soient unis dans la charité, et enrichis d’une pleine intelligence pour connaître le mystère de Dieu, savoir Christ, Juste avant, le texte dit : Je veux, en effet, que vous sachiez combien est grand le combat que je soutiens pour vous, et pour ceux qui sont à Laodicée, et pour tous…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-02-048",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Colossiens 2.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « étant enracinés et fondés en », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 2.7 : étant enracinés et fondés en lui, et affermis par la foi, d’après les instructions qui vous ont été données, et abondez en actions de grâces. Juste avant, le texte dit : Ainsi donc, comme vous avez reçu le Seigneur Jésus-Christ, marchez en lui,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-049",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Colossiens 1.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « apôtre de Jésus Christ par » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 1.1 : Paul, apôtre de Jésus-Christ par la volonté de Dieu, et le frère Timothée,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Épaphras",
+        "Laodicée",
+        "Paul",
+        "Colosses"
+      ]
+    },
+    {
+      "id": "Col-01-050",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Colossiens 1.2",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « que la grâce et la », Aux saints et fidèles frères en Christ qui sont à Colosses ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 1.2 : aux saints et fidèles frères en Christ qui sont à Colosses; que la grâce et la paix vous soient données de la part de Dieu notre Père! Juste avant, le texte dit : Paul, apôtre de Jésus-Christ par la volonté de Dieu, et le frère Timothée,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-051",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Colossiens 1.25",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est d elle que » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 1.25 : C’est d’elle que j’ai été fait ministre, selon la charge que Dieu m’a donnée auprès de vous, afin que j’annonçasse pleinement la parole de Dieu, Juste avant, le texte dit : Je me réjouis maintenant dans mes souffrances pour vous; et ce qui manque aux souffrances de Christ, je l’achève en ma chair, pour son co…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Révélé maintenant à ses saints",
+        "L’espérance de la gloire",
+        "Afin que j’annonçasse pleinement la parole de Dieu",
+        "Le mystère caché de tout temps et dans tous les âges"
+      ]
+    },
+    {
+      "id": "Col-02-052",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Colossiens 2.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je veux en effet que » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 2.1 : Je veux, en effet, que vous sachiez combien est grand le combat que je soutiens pour vous, et pour ceux qui sont à Laodicée, et pour tous ceux qui n’ont pas vu mon visage en la chair, Juste avant, le texte dit : C’est à quoi je travaille, en combattant avec sa force, qui agit puissamment en moi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Épaphras",
+        "Laodicée",
+        "Timothée",
+        "Colosses"
+      ]
+    },
+    {
+      "id": "Col-02-053",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Colossiens 2.5",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car si je suis absent », La fermeté de votre foi en Christ ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 2.5 : Car, si je suis absent de corps, je suis avec vous en esprit, voyant avec joie le bon ordre qui règne parmi vous, et la fermeté de votre foi en Christ. Juste avant, le texte dit : Je dis cela afin que personne ne vous trompe par des discours séduisants.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-02-054",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Colossiens 2.19",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « sans s attacher au chef », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 2.19 : sans s’attacher au chef, dont tout le corps, assisté et solidement assemblé par des jointures et des liens, tire l’accroissement que Dieu donne. Juste avant, le texte dit : Qu’aucun homme, sous une apparence d’humilité et par un culte des anges, ne vous ravisse à son gré le prix de la course, tandis qu’il s’a…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-02-055",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Colossiens 2.22",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et qui ne sont fondés » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 2.22 : préceptes qui tous deviennent pernicieux par l’abus, et qui ne sont fondés que sur les ordonnances et les doctrines des hommes? Juste avant, le texte dit : Ne prends pas! Ne goûte pas! Ne touche pas!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Préceptes qui tous deviennent pernicieux par l’abus",
+        "Une apparence de sagesse",
+        "En ce qu’ils indiquent un culte volontaire",
+        "Le mépris du corps"
+      ]
+    },
+    {
+      "id": "Col-02-056",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Colossiens 2.23",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils ont à la vérité » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 2.23 : Ils ont, à la vérité, une apparence de sagesse, en ce qu’ils indiquent un culte volontaire, de l’humilité, et le mépris du corps, mais ils sont sans aucun mérite et contribuent à la satisfaction de la chair. Juste avant, le texte dit : préceptes qui tous deviennent pernicieux par l’abus, et qui ne sont fondés que sur les ordonnances et les doctrines des hommes?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si donc vous êtes ressuscités avec Christ",
+        "Cherchez les choses d’en haut",
+        "Où Christ est assis à la droite de Dieu",
+        "Le mépris du corps"
+      ]
+    },
+    {
+      "id": "Col-03-057",
+      "book_id": "Col",
+      "chapter": 3,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Colossiens 3.22",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Serviteurs obéissez en toutes choses », Dans la crainte du Seigneur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 3.22 : Serviteurs, obéissez en toutes choses à vos maîtres selon la chair, non pas seulement sous leurs yeux, comme pour plaire aux hommes, mais avec simplicité de cœur, dans la crainte du Seigneur. Juste avant, le texte dit : Pères, n’irritez pas vos enfants, de peur qu’ils ne se découragent.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-04-058",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Colossiens 4.8",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je l envoie exprès vers » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 4.8 : Je l’envoie exprès vers vous, pour que vous connaissiez notre situation, et pour qu’il console vos cœurs. Juste avant, le texte dit : Tychique, le bien-aimé frère et le fidèle ministre, mon compagnon de service dans le Seigneur, vous communiquera tout ce qui me concerne.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour qu’il console vos cœurs",
+        "Je l’envoie avec Onésime",
+        "Le fidèle et bien-aimé frère",
+        "Qui est des vôtres"
+      ]
+    },
+    {
+      "id": "Col-04-059",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Colossiens 4.9",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « le fidèle et bien aimé » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 4.9 : Je l’envoie avec Onésime, le fidèle et bien-aimé frère, qui est des vôtres. Ils vous informeront de tout ce qui se passe ici. Juste avant, le texte dit : Je l’envoie exprès vers vous, pour que vous connaissiez notre situation, et pour qu’il console vos cœurs.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Aristarque",
+        "Marc",
+        "Barnabas",
+        "Onésime"
+      ]
+    },
+    {
+      "id": "Col-04-060",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Colossiens 4.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Aristarque mon compagnon de captivité », Au sujet duquel vous avez reçu des ordres (s’il va chez vous ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 4.10 : Aristarque, mon compagnon de captivité, vous salue, ainsi que Marc, le cousin de Barnabas, au sujet duquel vous avez reçu des ordres (s’il va chez vous, accueillez-le); Juste avant, le texte dit : Je l’envoie avec Onésime, le fidèle et bien-aimé frère, qui est des vôtres. Ils vous informeront de tout ce qui se passe ici.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-04-061",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Colossiens 4.11",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Jésus, appelé ____, vous salue aussi. Ils sont du nombre des circoncis, et les seuls qui aient travaillé avec moi pour le royaume de Dieu, et qui aient été pour moi une consolation.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 4.11 : Jésus, appelé Justus, vous salue aussi. Ils sont du nombre des circoncis, et les seuls qui aient travaillé avec moi pour le royaume de Dieu, et qui aient été pour moi une consolation. Juste avant, le texte dit : Aristarque, mon compagnon de captivité, vous salue, ainsi que Marc, le cousin de Barnabas, au sujet duquel vous avez reçu des ordres (s’i…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Hiérapolis",
+        "Justus",
+        "Marc",
+        "Barnabas"
+      ]
+    },
+    {
+      "id": "Col-04-062",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Colossiens 4.14",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « vous salue ainsi que Démas », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 4.14 : Luc, le médecin bien-aimé, vous salue, ainsi que Démas. Juste avant, le texte dit : Car je lui rends le témoignage qu’il a une grande sollicitude pour vous, pour ceux de Laodicée, et pour ceux d’Hiérapolis.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-04-063",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Colossiens 4.16",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Lorsque cette lettre aura été » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 4.16 : Lorsque cette lettre aura été lue chez vous, faites en sorte qu’elle soit aussi lue dans l’Église des Laodicéens, et que vous lisiez à votre tour celle qui vous arrivera de Laodicée. Juste avant, le texte dit : Saluez les frères qui sont à Laodicée, et Nymphas, et l’Église qui est dans sa maison.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Laodicéens",
+        "Démas",
+        "Nymphas",
+        "Archippe"
+      ]
+    },
+    {
+      "id": "Col-04-064",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Colossiens 4.17",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Prends garde au ministère que » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Colossiens 4.17 : Et dites à Archippe: Prends garde au ministère que tu as reçu dans le Seigneur, afin de le bien remplir. Juste avant, le texte dit : Lorsque cette lettre aura été lue chez vous, faites en sorte qu’elle soit aussi lue dans l’Église des Laodicéens, et que vous lisiez à vo…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Paul",
+        "Timothée",
+        "Colosses",
+        "Archippe"
+      ]
+    },
+    {
+      "id": "Col-04-065",
+      "book_id": "Col",
+      "chapter": 4,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Colossiens 4.18",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je vous salue moi Paul », Que la grâce soit avec vous ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 4.18 : Je vous salue, moi Paul, de ma propre main. Souvenez-vous de mes liens. Que la grâce soit avec vous! Juste avant, le texte dit : Et dites à Archippe: Prends garde au ministère que tu as reçu dans le Seigneur, afin de le bien remplir.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-066",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Colossiens 1.1",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "____, apôtre de Jésus-Christ par la volonté de Dieu, et le frère Timothée,",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Colossiens 1.1 : Paul, apôtre de Jésus-Christ par la volonté de Dieu, et le frère Timothée,",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Épaphras",
+        "Laodicée",
+        "Paul",
+        "Colosses"
+      ]
+    },
+    {
+      "id": "Col-01-067",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Colossiens 1.3",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous rendons grâces à Dieu », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 1.3 : Nous rendons grâces à Dieu, le Père de notre Seigneur Jésus-Christ, et nous ne cessons de prier pour vous, Juste avant, le texte dit : aux saints et fidèles frères en Christ qui sont à Colosses; que la grâce et la paix vous soient données de la part de Dieu notre Père!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-01-068",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Colossiens 1.6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il est au milieu de » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 1.6 : Il est au milieu de vous, et dans le monde entier; il porte des fruits, et il va grandissant, comme c’est aussi le cas parmi vous, depuis le jour où vous avez entendu et connu la grâce de Dieu conformément à la vérité, Juste avant, le texte dit : à cause de l’espérance qui vous est réservée dans les cieux, et que la parole de la vérité, la parole de l’Évangile vous a précédemment f…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui est pour vous un fidèle ministre de Christ",
+        "Comme c’est aussi le cas parmi vous",
+        "D’après les instructions que vous avez reçues d’Épaphras",
+        "Notre bien-aimé compagnon de service"
+      ]
+    },
+    {
+      "id": "Col-01-069",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Colossiens 1.7",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « d après les instructions que » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Colossiens 1.7 : d’après les instructions que vous avez reçues d’Épaphras, notre bien-aimé compagnon de service, qui est pour vous un fidèle ministre de Christ, Juste avant, le texte dit : Il est au milieu de vous, et dans le monde entier; il porte des fruits, et il va grandissant, comme c’est aussi le cas parmi vous, depuis…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Épaphras",
+        "Tychique",
+        "Onésime",
+        "Aristarque"
+      ]
+    },
+    {
+      "id": "Col-01-070",
+      "book_id": "Col",
+      "chapter": 1,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Colossiens 1.25",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est d elle que », Afin que j’annonçasse pleinement la parole de Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Colossiens 1.25 : C’est d’elle que j’ai été fait ministre, selon la charge que Dieu m’a donnée auprès de vous, afin que j’annonçasse pleinement la parole de Dieu, Juste avant, le texte dit : Je me réjouis maintenant dans mes souffrances pour vous; et ce qui manque aux souffrances de Christ, je l’achève en ma chair, pour son co…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Col-02-071",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Colossiens 2.1",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Je veux, en effet, que vous sachiez combien est grand le combat que je soutiens pour vous, et pour ceux qui sont à ____, et pour tous ceux qui n’ont pas vu mon visage en la chair,",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Colossiens 2.1 : Je veux, en effet, que vous sachiez combien est grand le combat que je soutiens pour vous, et pour ceux qui sont à Laodicée, et pour tous ceux qui n’ont pas vu mon visage en la chair, Juste avant, le texte dit : C’est à quoi je travaille, en combattant avec sa force, qui agit puissamment en moi.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Épaphras",
+        "Laodicée",
+        "Timothée",
+        "Colosses"
+      ]
+    },
+    {
+      "id": "Col-02-072",
+      "book_id": "Col",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Colossiens 2.16",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Que personne donc ne vous », Le frère Timothée ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Colossiens 2.16 : Que personne donc ne vous juge au sujet du manger ou du boire, ou au sujet d’une fête, d’une nouvelle lune, ou des sabbats: Juste avant, le texte dit : il a dépouillé les dominations et les autorités, et les a livrées publiquement en spectacle, en triomphant d’elles par la croix.",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

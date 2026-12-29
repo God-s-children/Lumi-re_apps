@@ -1,522 +1,531 @@
 {
   "book_id": "Phlm",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "Paul se désigne ainsi en Philémon 1.1 avant de nommer ses destinataires.",
-      "chapter": 1,
-      "reference": "Philémon 1.1",
-      "prompt": "Qui se présente comme « prisonnier de Jésus-Christ » en ouvrant cette lettre ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 1,
       "id": "Phlm-01-001",
-      "tags": [
-        "auteur",
-        "introduction"
-      ],
       "book_id": "Phlm",
-      "choices": [
-        "Timothée",
-        "Paul",
-        "Onésime",
-        "Épaphras"
-      ],
+      "chapter": 1,
+      "verse_start": 1,
       "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Philémon 1.2 mentionne la sœur Apphia parmi les destinataires.",
-      "chapter": 1,
-      "reference": "Philémon 1.2",
-      "prompt": "Quelle femme est nommée, avec Philémon, comme destinataire de la lettre ?",
+      "reference": "Philémon 1.1",
+      "difficulty": 1,
       "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regarde les noms cités juste après Philémon.",
-      "verse_start": 2,
-      "id": "Phlm-01-002",
+      "prompt": "Qui intervient dans le passage où il est question de « prisonnier de Jésus Christ et » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Philémon 1.1 : Paul, prisonnier de Jésus-Christ, et le frère Timothée, à Philémon, notre bien-aimé et notre compagnon d’œuvre,",
       "tags": [
-        "personnages",
-        "destinataires"
+        "mcq"
       ],
-      "book_id": "Phlm",
       "choices": [
-        "Lydie",
         "Apphia",
-        "Priscille",
-        "Damaris"
-      ],
-      "verse_end": 2,
-      "difficulty": 2
+        "Archippe",
+        "Paul",
+        "Philémon"
+      ]
     },
     {
-      "explanation": "Philémon 1.4-5 exprime cette reconnaissance pour la foi et la charité de Philémon.",
+      "id": "Phlm-01-002",
+      "book_id": "Phlm",
       "chapter": 1,
-      "reference": "Philémon 1.4-5",
-      "prompt": "Vrai ou faux : Paul dit rendre grâces à Dieu pour Philémon, à cause de sa foi au Seigneur Jésus et de sa charité envers les saints.",
-      "type": "true_false",
-      "answer": true,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Philémon 1.6",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
       "passage_hint": null,
-      "verse_start": 4,
-      "id": "Phlm-01-003",
-      "tags": [
-        "gratitude",
-        "foi"
-      ],
-      "book_id": "Phlm",
-      "verse_end": 5,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Philémon 1.10 identifie Onésime comme l'objet de la requête de Paul.",
-      "chapter": 1,
-      "reference": "Philémon 1.10-11",
-      "prompt": "Quel esclave Paul intercède-t-il pour auprès de Philémon, qu'il appelle son « enfant » né dans les chaînes ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Le nom est au cœur du verset 10.",
-      "verse_start": 10,
-      "id": "Phlm-01-004",
-      "tags": [
-        "personnages",
-        "onésime"
-      ],
-      "book_id": "Phlm",
-      "choices": [
-        "Tychique",
-        "Onésime",
-        "Épaphras",
-        "Démas"
-      ],
-      "verse_end": 11,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Philémon 1.14 montre que Paul n'a rien voulu faire sans l'avis de Philémon.",
-      "chapter": 1,
-      "reference": "Philémon 1.13-14",
-      "prompt": "Vrai ou faux : Paul garde Onésime auprès de lui sans rien demander à Philémon, car il n'a pas besoin de son accord.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "Phlm-01-005",
-      "tags": [
-        "consentement",
-        "relation"
-      ],
-      "book_id": "Phlm",
-      "verse_end": 14,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Philémon 1.23-24 désigne Épaphras comme compagnon de captivité et les autres comme compagnons d'œuvre.",
-      "chapter": 1,
-      "reference": "Philémon 1.23-24",
-      "prompt": "Associe chaque compagnon de Paul à la manière dont il est présenté dans la lettre.",
-      "type": "match_pairs",
       "answer": [
         0,
         1,
         2
       ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Épaphras",
-          "right": "compagnon de captivité en Jésus-Christ"
-        },
-        {
-          "left": "Marc",
-          "right": "compagnon d'œuvre"
-        },
-        {
-          "left": "Luc",
-          "right": "compagnon d'œuvre"
-        }
-      ],
-      "verse_start": 23,
-      "id": "Phlm-01-006",
+      "explanation": "Philémon 1.6 : Je lui demande que ta participation à la foi soit efficace pour la cause de Christ, en faisant reconnaître en nous toute espèce de bien. Juste avant, le texte dit : parce que je suis informé de la foi que tu as au Seigneur Jésus et de ta charité pour tous les saints.",
       "tags": [
-        "compagnons",
-        "salutations"
+        "order_events"
       ],
-      "book_id": "Phlm",
-      "verse_end": 24,
-      "difficulty": 2
+      "items": [
+        "En faisant reconnaître en nous toute espèce de bien",
+        "Éprouvé beaucoup de joie et de consolation au sujet de ta charité",
+        "C est pourquoi bien que j aie en"
+      ]
     },
     {
-      "explanation": "Philémon 1.19 précise que Paul écrit cet engagement de sa propre main.",
+      "id": "Phlm-01-003",
+      "book_id": "Phlm",
       "chapter": 1,
-      "reference": "Philémon 1.19",
-      "prompt": "Par quel moyen Paul affirme-t-il qu'il garantit personnellement la dette d'Onésime envers Philémon ?",
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Philémon 1.7",
+      "difficulty": 1,
       "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J ai en effet éprouvé » ?",
+      "passage_hint": null,
       "answer": 0,
-      "passage_hint": "Cherche la formule de signature au verset 19.",
-      "verse_start": 19,
-      "id": "Phlm-01-007",
+      "explanation": "Philémon 1.7 : J’ai, en effet, éprouvé beaucoup de joie et de consolation au sujet de ta charité; car par toi, frère, le cœur des saints a été tranquillisé. Juste avant, le texte dit : Je lui demande que ta participation à la foi soit efficace pour la cause de Christ, en faisant reconnaître en nous toute espèce de bien.",
       "tags": [
-        "garantie",
-        "dette"
+        "mcq"
       ],
-      "book_id": "Phlm",
       "choices": [
-        "Il l'écrit de sa propre main",
-        "Il envoie Timothée payer",
-        "Il fait une promesse orale devant l'Église",
-        "Il demande à Archippe de témoigner"
-      ],
-      "verse_end": 19,
-      "difficulty": 2
+        "Le cœur des saints a été tranquillisé",
+        "C’est de préférence au nom de la charité que je t’adresse une prière",
+        "Étant ce que je suis",
+        "De plus maintenant prisonnier de Jésus-Christ"
+      ]
     },
     {
-      "explanation": "Le texte présente d'abord l'utilité passée, puis le renvoi, le désir de Paul, et enfin l'appel à le recevoir comme frère.",
-      "chapter": 1,
-      "reference": "Philémon 1.16",
-      "items": [
-        "Paul reconnaît l'avoir eu comme serviteur utile",
-        "Paul renvoie Onésime à Philémon",
-        "Paul souhaite garder Onésime auprès de lui",
-        "Paul demande que Philémon le reçoive comme un frère"
-      ],
-      "prompt": "Remets dans l'ordre les étapes de la demande de Paul telles qu'elles apparaissent dans le chapitre.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 16,
-      "id": "Phlm-01-008",
-      "tags": [
-        "chronologie",
-        "argumentation"
-      ],
+      "id": "Phlm-01-004",
       "book_id": "Phlm",
-      "verse_end": 16,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Philémon 1.22 demande à Philémon de préparer un logement pour Paul.",
       "chapter": 1,
-      "reference": "Philémon 1.22",
-      "prompt": "Quelle demande pratique Paul adresse-t-il à Philémon à la fin de sa lettre ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 22,
-      "id": "Phlm-01-009",
-      "tags": [
-        "demande",
-        "fin"
-      ],
-      "book_id": "Phlm",
-      "choices": [
-        "Lui envoyer de l'argent",
-        "Lui préparer un logement",
-        "Rassembler l'Église à Colosses",
-        "Écrire aux Romains"
-      ],
-      "verse_end": 22,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Philémon 1.3 souhaite la grâce et la paix, formule d'ouverture habituelle de Paul.",
-      "chapter": 1,
-      "reference": "Philémon 1.3",
-      "prompt": "Paul souhaite aux destinataires la grâce et la ____ de la part de Dieu notre Père.",
-      "type": "fill_fact",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "Phlm-01-010",
-      "tags": [
-        "salutation"
-      ],
-      "book_id": "Phlm",
-      "choices": [
-        "joie",
-        "paix",
-        "sagesse",
-        "force"
-      ],
-      "verse_end": 3,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul justifie d'abord sa requête au nom de la charité, en rappelant ensuite son âge et sa captivité.",
-      "chapter": 1,
-      "reference": "Philémon 1.9",
-      "items": [
-        "Paul présente son âge",
-        "Paul rappelle sa condition de prisonnier",
-        "Paul invoque la charité plutôt que l'autorité",
-        "Paul formule sa prière"
-      ],
-      "prompt": "Remets dans l'ordre les éléments par lesquels Paul justifie sa prière à Philémon.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
       "verse_start": 9,
-      "id": "Phlm-01-011",
-      "tags": [
-        "argumentation",
-        "ordre"
-      ],
-      "book_id": "Phlm",
       "verse_end": 9,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Philémon 1.25 conclut par ce souhait de la grâce du Seigneur Jésus-Christ.",
-      "chapter": 1,
-      "reference": "Philémon 1.25",
-      "prompt": "Quel souhait final Paul adresse-t-il pour conclure la lettre ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 25,
-      "id": "Phlm-01-012",
-      "tags": [
-        "conclusion"
-      ],
-      "book_id": "Phlm",
-      "choices": [
-        "Que la paix du Père soit avec eux",
-        "Que la grâce de notre Seigneur Jésus-Christ soit avec leur esprit",
-        "Que l'Esprit les guide vers Rome",
-        "Que Dieu bénisse Colosses"
-      ],
-      "verse_end": 25,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul exprime sa gratitude dans sa prière et évoque la foi et la charité de Philémon (Philémon 1.4-5).",
-      "chapter": 1,
-      "reference": "Philémon 1.4-5",
-      "prompt": "Associe chaque élément de remerciement à ce qui le motive dans la lettre.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Lis les versets où Paul parle de ses prières et de la nouvelle qu'il a reçue.",
-      "pairs": [
-        {
-          "left": "Paul rend grâces à Dieu",
-          "right": "il le fait continuellement"
-        },
-        {
-          "left": "Paul mentionne Philémon",
-          "right": "dans ses prières"
-        },
-        {
-          "left": "Paul a appris la foi de Philémon",
-          "right": "en apprenant la nouvelle par d'autres"
-        },
-        {
-          "left": "La charité de Philémon",
-          "right": "s'exerce envers tous les saints"
-        }
-      ],
-      "verse_start": 4,
-      "id": "Phlm-01-013",
-      "tags": [
-        "gratitude",
-        "foi",
-        "charité"
-      ],
-      "book_id": "Phlm",
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul joue sur le sens du nom Onésime, « utile », pour décrire sa transformation (Philémon 1.10-12).",
-      "chapter": 1,
-      "reference": "Philémon 1.10-11",
-      "prompt": "Associe chaque expression au sens qu'elle prend pour Onésime dans la lettre.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Repère les versets où Paul oppose deux états d'Onésime.",
-      "pairs": [
-        {
-          "left": "autrefois inutile",
-          "right": "passé de l'esclave, sans valeur pour son maître"
-        },
-        {
-          "left": "maintenant utile",
-          "right": "nouvelle valeur qu'il a acquise"
-        },
-        {
-          "left": "mon enfant",
-          "right": "lien spirituel né pendant la captivité de Paul"
-        },
-        {
-          "left": "mes propres entrailles",
-          "right": "l'affection profonde que Paul lui porte"
-        }
-      ],
-      "verse_start": 10,
-      "id": "Phlm-01-014",
-      "tags": [
-        "Onésime",
-        "transformation",
-        "affection"
-      ],
-      "book_id": "Phlm",
-      "verse_end": 11,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le souhait final porte sur l'esprit des destinataires (Philémon 1.25).",
-      "chapter": 1,
-      "reference": "Philémon 1.25",
-      "prompt": "Paul termine sa lettre en souhaitant que la grâce de notre Seigneur Jésus-Christ soit avec votre ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 25,
-      "id": "Phlm-01-015",
-      "tags": [
-        "conclusion",
-        "bénédiction"
-      ],
-      "book_id": "Phlm",
-      "choices": [
-        "esprit",
-        "maison",
-        "cœur",
-        "chemin"
-      ],
-      "verse_end": 25,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Les destinataires sont trois personnes et une assemblée domestique (Philémon 1.1-2).",
-      "chapter": 1,
-      "reference": "Philémon 1.1-2",
-      "prompt": "Vrai ou faux : la lettre est adressée à Philémon, à Apphia et à Archippe, ainsi qu'à l'Église qui se réunit dans la maison de Philémon.",
+      "reference": "Philémon 1.9",
+      "difficulty": 1,
       "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « c est de préférence au », De plus maintenant prisonnier de Jésus-Christ ?",
+      "passage_hint": null,
       "answer": true,
-      "passage_hint": null,
-      "verse_start": 1,
-      "id": "Phlm-01-016",
+      "explanation": "Philémon 1.9 : c’est de préférence au nom de la charité que je t’adresse une prière, étant ce que je suis, Paul, vieillard, et de plus maintenant prisonnier de Jésus-Christ. Juste avant, le texte dit : C’est pourquoi, bien que j’aie en Christ toute liberté de te prescrire ce qui est convenable,",
       "tags": [
-        "destinataires"
-      ],
-      "book_id": "Phlm",
-      "verse_end": 2,
-      "difficulty": 1
+        "true_false"
+      ]
     },
     {
-      "explanation": "Paul dit n'avoir rien voulu faire sans l'avis de Philémon, afin que son bienfait soit volontaire (Philémon 1.14).",
-      "chapter": 1,
-      "reference": "Philémon 1.13-14",
-      "prompt": "Vrai ou faux : Paul affirme avoir renvoyé Onésime à Philémon sans aucune réserve et sans se soucier de son accord.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "Phlm-01-017",
-      "tags": [
-        "volontariat",
-        "Onésime"
-      ],
+      "id": "Phlm-01-005",
       "book_id": "Phlm",
-      "verse_end": 14,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul dit « je te prie pour mon enfant, Onésime » (Philémon 1.10).",
       "chapter": 1,
-      "reference": "Philémon 1.9-10",
-      "prompt": "Quelle expression Paul emploie-t-il pour désigner Onésime en intercédant pour lui ?",
-      "type": "mcq",
-      "answer": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Philémon 1.11",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
       "passage_hint": null,
-      "verse_start": 9,
-      "id": "Phlm-01-018",
-      "tags": [
-        "Onésime",
-        "intercession"
-      ],
-      "book_id": "Phlm",
-      "choices": [
-        "mon frère bien-aimé",
-        "mon enfant",
-        "mon compagnon de combat",
-        "mon serviteur fidèle"
-      ],
-      "verse_end": 10,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul dit : « mets-le sur mon compte » et écrit de sa propre main qu'il paiera (Philémon 1.18-19).",
-      "chapter": 1,
-      "reference": "Philémon 1.17-19",
-      "prompt": "Quelle garantie Paul offre-t-il à Philémon concernant une éventuelle dette d'Onésime ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 17,
-      "id": "Phlm-01-019",
-      "tags": [
-        "dette",
-        "garantie"
-      ],
-      "book_id": "Phlm",
-      "choices": [
-        "Il la remboursera lui-même de sa main",
-        "Il la prendra sur son propre compte",
-        "Il demandera à l'Église de la payer",
-        "Il la fera oublier sans rien rembourser"
-      ],
-      "verse_end": 19,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul demande un logement, exprime son espoir, transmet les salutations puis conclut par un souhait de grâce (Philémon 1.22-25).",
-      "chapter": 1,
-      "reference": "Philémon 1.22-24",
-      "items": [
-        "Paul demande de préparer un logement",
-        "Paul espère être rendu aux destinataires grâce à leurs prières",
-        "Épaphras, Marc, Aristarque, Démas et Luc saluent",
-        "Paul souhaite la grâce du Seigneur Jésus-Christ"
-      ],
-      "prompt": "Remets dans l'ordre les étapes que Paul annonce ou décrit à la fin de sa lettre.",
-      "type": "order_events",
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "passage_hint": null,
-      "verse_start": 22,
-      "id": "Phlm-01-020",
+      "explanation": "Philémon 1.11 : qui autrefois t’a été inutile, mais qui maintenant est utile, et à toi et à moi. Juste avant, le texte dit : Je te prie pour mon enfant, que j’ai engendré étant dans les chaînes, Onésime,",
       "tags": [
-        "conclusion",
-        "ordre"
+        "match_pairs"
       ],
+      "pairs": [
+        {
+          "left": "qui autrefois t a",
+          "right": "Qui maintenant est utile"
+        },
+        {
+          "left": "J aurais désiré le",
+          "right": "Pendant que je suis dans les chaînes pour l’Évangile"
+        },
+        {
+          "left": "Toutefois je n ai",
+          "right": "Qu’il soit volontaire"
+        }
+      ]
+    },
+    {
+      "id": "Phlm-01-006",
       "book_id": "Phlm",
-      "verse_end": 24,
-      "difficulty": 2
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Philémon 1.13",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J aurais désiré le retenir », Notre bien-aimé et notre compagnon d’œuvre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Philémon 1.13 : J’aurais désiré le retenir auprès de moi, pour qu’il me servît à ta place, pendant que je suis dans les chaînes pour l’Évangile. Juste avant, le texte dit : Je te le renvoie lui, mes propres entrailles.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Phlm-01-007",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Philémon 1.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Peut être a t il » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Philémon 1.15 : Peut-être a-t-il été séparé de toi pour un temps, afin que tu le recouvres pour l’éternité, Juste avant, le texte dit : Toutefois, je n’ai rien voulu faire sans ton avis, afin que ton bienfait ne soit pas comme forcé, mais qu’il soit volontaire.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Afin que tu le recouvres pour l’éternité",
+        "Non plus comme un esclave",
+        "Comme supérieur à un esclave",
+        "Comme un frère bien-aimé"
+      ]
+    },
+    {
+      "id": "Phlm-01-008",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Philémon 1.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « non plus comme un esclave » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Philémon 1.16 : non plus comme un esclave, mais comme supérieur à un esclave, comme un frère bien-aimé, de moi particulièrement, et de toi à plus forte raison, soit dans la chair, soit dans le Seigneur. Juste avant, le texte dit : Peut-être a-t-il été séparé de toi pour un temps, afin que tu le recouvres pour l’éternité,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si donc tu me tiens pour ton ami",
+        "S’il t’a fait quelque tort",
+        "Ou s’il te doit quelque chose",
+        "Soit dans le Seigneur"
+      ]
+    },
+    {
+      "id": "Phlm-01-009",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Philémon 1.20",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Oui frère que j obtienne », Notre bien-aimé et notre compagnon d’œuvre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Philémon 1.20 : Oui, frère, que j’obtienne de toi cet avantage, dans le Seigneur; tranquillise mon cœur en Christ. Juste avant, le texte dit : Moi Paul, je l’écris de ma propre main, je paierai, pour ne pas te dire que tu te dois toi-même à moi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Phlm-01-010",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Philémon 1.22",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « En même temps prépare moi » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Philémon 1.22 : En même temps, prépare-moi un logement, car j’espère vous être rendu, grâce à vos prières. Juste avant, le texte dit : C’est en comptant sur ton obéissance que je t’écris, sachant que tu feras même au-delà de ce que je dis.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Notre bien-aimé et notre compagnon d’œuvre",
+        "Grâce à vos prières",
+        "Mon compagnon de captivité en Jésus-Christ",
+        "Le frère Timothée"
+      ]
+    },
+    {
+      "id": "Phlm-01-011",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Philémon 1.23",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « mon compagnon de captivité en » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Philémon 1.23 : Épaphras, mon compagnon de captivité en Jésus-Christ, Juste avant, le texte dit : En même temps, prépare-moi un logement, car j’espère vous être rendu, grâce à vos prières.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Épaphras",
+        "Aristarque",
+        "Démas",
+        "Luc"
+      ]
+    },
+    {
+      "id": "Phlm-01-012",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Philémon 1.1",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "____, prisonnier de Jésus-Christ, et le frère Timothée, à Philémon, notre bien-aimé et notre compagnon d’œuvre,",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Philémon 1.1 : Paul, prisonnier de Jésus-Christ, et le frère Timothée, à Philémon, notre bien-aimé et notre compagnon d’œuvre,",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Apphia",
+        "Archippe",
+        "Paul",
+        "Philémon"
+      ]
+    },
+    {
+      "id": "Phlm-01-013",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Philémon 1.7",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai en effet éprouvé », Le cœur des saints a été tranquillisé ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Philémon 1.7 : J’ai, en effet, éprouvé beaucoup de joie et de consolation au sujet de ta charité; car par toi, frère, le cœur des saints a été tranquillisé. Juste avant, le texte dit : Je lui demande que ta participation à la foi soit efficace pour la cause de Christ, en faisant reconnaître en nous toute espèce de bien.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Phlm-01-014",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Philémon 1.13",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J aurais désiré le retenir » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Philémon 1.13 : J’aurais désiré le retenir auprès de moi, pour qu’il me servît à ta place, pendant que je suis dans les chaînes pour l’Évangile. Juste avant, le texte dit : Je te le renvoie lui, mes propres entrailles.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Afin que ton bienfait ne soit pas comme forcé",
+        "Qu’il soit volontaire",
+        "Pendant que je suis dans les chaînes pour l’Évangile",
+        "Je n’ai rien voulu faire sans ton avis"
+      ]
+    },
+    {
+      "id": "Phlm-01-015",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Philémon 1.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Toutefois je n ai rien » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Philémon 1.14 : Toutefois, je n’ai rien voulu faire sans ton avis, afin que ton bienfait ne soit pas comme forcé, mais qu’il soit volontaire. Juste avant, le texte dit : J’aurais désiré le retenir auprès de moi, pour qu’il me servît à ta place, pendant que je suis dans les chaînes pour l’Évangile.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Que la grâce et la paix vous soient données de",
+        "Qu’il soit volontaire",
+        "Paul prisonnier de Jésus Christ et le frère Timothée à",
+        "À la s ur Apphia à Archippe notre compagnon de"
+      ]
+    },
+    {
+      "id": "Phlm-01-016",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Philémon 1.18",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « s il t a fait », Notre bien-aimé et notre compagnon d’œuvre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Philémon 1.18 : Et s’il t’a fait quelque tort, ou s’il te doit quelque chose, mets-le sur mon compte. Juste avant, le texte dit : Si donc tu me tiens pour ton ami, reçois-le comme moi-même.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Phlm-01-017",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Philémon 1.20",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Oui frère que j obtienne » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Philémon 1.20 : Oui, frère, que j’obtienne de toi cet avantage, dans le Seigneur; tranquillise mon cœur en Christ. Juste avant, le texte dit : Moi Paul, je l’écris de ma propre main, je paierai, pour ne pas te dire que tu te dois toi-même à moi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est en comptant sur ton obéissance que je t’écris",
+        "Sachant que tu feras même au-delà de ce que je dis",
+        "J’espère vous être rendu",
+        "Tranquillise mon cœur en Christ"
+      ]
+    },
+    {
+      "id": "Phlm-01-018",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Philémon 1.21",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est en comptant sur » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Philémon 1.21 : C’est en comptant sur ton obéissance que je t’écris, sachant que tu feras même au-delà de ce que je dis. Juste avant, le texte dit : Oui, frère, que j’obtienne de toi cet avantage, dans le Seigneur; tranquillise mon cœur en Christ.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Grâce à vos prières",
+        "Mon compagnon de captivité en Jésus-Christ",
+        "Sachant que tu feras même au-delà de ce que je dis",
+        "J’espère vous être rendu"
+      ]
+    },
+    {
+      "id": "Phlm-01-019",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Philémon 1.22",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « En même temps prépare moi », Grâce à vos prières ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Philémon 1.22 : En même temps, prépare-moi un logement, car j’espère vous être rendu, grâce à vos prières. Juste avant, le texte dit : C’est en comptant sur ton obéissance que je t’écris, sachant que tu feras même au-delà de ce que je dis.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Phlm-01-020",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Philémon 1.23",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "____, mon compagnon de captivité en Jésus-Christ,",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Philémon 1.23 : Épaphras, mon compagnon de captivité en Jésus-Christ, Juste avant, le texte dit : En même temps, prépare-moi un logement, car j’espère vous être rendu, grâce à vos prières.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Épaphras",
+        "Aristarque",
+        "Démas",
+        "Luc"
+      ]
+    },
+    {
+      "id": "Phlm-01-021",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Philémon 1.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je rends continuellement grâces à » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Philémon 1.4 : Je rends continuellement grâces à mon Dieu, faisant mention de toi dans mes prières, Juste avant, le texte dit : que la grâce et la paix vous soient données de la part de Dieu notre Père et du Seigneur Jésus-Christ!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "En faisant reconnaître en nous toute espèce de bien",
+        "Éprouvé beaucoup de joie et de consolation au sujet de ta charité",
+        "Le cœur des saints a été tranquillisé",
+        "Faisant mention de toi dans mes prières"
+      ]
+    },
+    {
+      "id": "Phlm-01-022",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Philémon 1.10",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je te prie pour mon » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Philémon 1.10 : Je te prie pour mon enfant, que j’ai engendré étant dans les chaînes, Onésime, Juste avant, le texte dit : c’est de préférence au nom de la charité que je t’adresse une prière, étant ce que je suis, Paul, vieillard, et de plus maintenant prison…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Archippe",
+        "Onésime",
+        "Philémon",
+        "Apphia"
+      ]
+    },
+    {
+      "id": "Phlm-01-023",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Philémon 1.11",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « qui autrefois t a été » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Philémon 1.11 : qui autrefois t’a été inutile, mais qui maintenant est utile, et à toi et à moi. Juste avant, le texte dit : Je te prie pour mon enfant, que j’ai engendré étant dans les chaînes, Onésime,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui maintenant est utile",
+        "J’aurais désiré le retenir auprès de moi",
+        "Pour qu’il me servît à ta place",
+        "Pendant que je suis dans les chaînes pour l’Évangile"
+      ]
+    },
+    {
+      "id": "Phlm-01-024",
+      "book_id": "Phlm",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Philémon 1.13",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J aurais désiré le retenir », Pendant que je suis dans les chaînes pour l’Évangile ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Philémon 1.13 : J’aurais désiré le retenir auprès de moi, pour qu’il me servît à ta place, pendant que je suis dans les chaînes pour l’Évangile. Juste avant, le texte dit : Je te le renvoie lui, mes propres entrailles.",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

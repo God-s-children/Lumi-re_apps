@@ -1,509 +1,495 @@
 {
   "book_id": "3John",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "L'auteur s'adresse à Gaïus, qu'il aime dans la vérité (3 Jean 1.1).",
-      "chapter": 1,
-      "reference": "3 Jean 1.1",
-      "prompt": "À qui la troisième lettre de Jean est-elle adressée ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Le destinataire est nommé dès le premier verset.",
-      "verse_start": 1,
       "id": "3John-01-001",
-      "tags": [
-        "personnage",
-        "introduction"
-      ],
       "book_id": "3John",
-      "choices": [
-        "À Gaïus",
-        "À Diotrèphe",
-        "À Démétrius",
-        "À Timothée"
-      ],
-      "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Le verset 2 exprime le souhait de prospérité et de bonne santé, comme l'état de son âme (3 Jean 1.2).",
       "chapter": 1,
-      "reference": "3 Jean 1.2",
-      "prompt": "Vrai ou faux : l'auteur souhaite à Gaïus de prospérer à tous égards, y compris dans sa santé.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "3John-01-002",
-      "tags": [
-        "prière",
-        "santé"
-      ],
-      "book_id": "3John",
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "« Je n'ai pas de plus grande joie que d'apprendre que mes enfants marchent dans la vérité » (3 Jean 1.4).",
-      "chapter": 1,
-      "reference": "3 Jean 1.3-4",
-      "prompt": "Qu'est-ce qui procure à l'auteur sa plus grande joie selon ces versets ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "La joie est exprimée au verset 4.",
-      "verse_start": 3,
-      "id": "3John-01-003",
-      "tags": [
-        "thème",
-        "joie"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "Recevoir des offrandes pour l'Église",
-        "Apprendre que ses enfants marchent dans la vérité",
-        "Voir Diotrèphe se repentir",
-        "Recevoir une lettre de Démétrius"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Gaïus doit pourvoir à leur voyage d'une manière digne de Dieu (3 Jean 1.6).",
-      "chapter": 1,
-      "reference": "3 Jean 1.5-6",
-      "prompt": "Que demande l'auteur à Gaïus concernant les frères itinérants ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regarde l'injonction finale du verset 6.",
-      "verse_start": 5,
-      "id": "3John-01-004",
-      "tags": [
-        "exhortation",
-        "hospitalité"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "De les héberger chez lui sans frais",
-        "De pourvoir à leur voyage d'une manière digne de Dieu",
-        "De les envoyer à Diotrèphe",
-        "De leur confier l'enseignement de l'Église"
-      ],
-      "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ils sont partis pour le nom de Jésus-Christ et n'ont rien accepté des païens (3 Jean 1.7).",
-      "chapter": 1,
-      "reference": "3 Jean 1.7",
-      "prompt": "Vrai ou faux : ces frères sont partis pour le nom de Jésus-Christ sans rien recevoir des païens.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 7,
-      "id": "3John-01-005",
-      "tags": [
-        "mission",
-        "principe"
-      ],
-      "book_id": "3John",
-      "verse_end": 7,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Diotrèphe, qui aime être le premier, ne reçoit pas l'auteur ni les frères (3 Jean 1.9-10).",
-      "chapter": 1,
-      "reference": "3 Jean 1.9-10",
-      "prompt": "Quel homme aime être le premier dans l'Église et refuse de recevoir les frères ?",
-      "type": "mcq",
-      "answer": 2,
-      "passage_hint": "Ce personnage est décrit au verset 9.",
-      "verse_start": 9,
-      "id": "3John-01-006",
-      "tags": [
-        "personnage",
-        "conflit"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "Démétrius",
-        "Gaïus",
-        "Diotrèphe",
-        "Jean l'ancien"
-      ],
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "« Celui qui fait le bien est de Dieu; celui qui fait le mal n'a point vu Dieu » (3 Jean 1.11).",
-      "chapter": 1,
-      "reference": "3 Jean 1.11",
-      "prompt": "Selon le verset 11, qui a vu Dieu ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 11,
-      "id": "3John-01-007",
-      "tags": [
-        "doctrine",
-        "éthique"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "Celui qui fait le bien",
-        "Celui qui fait le mal",
-        "Celui qui prie sans cesse",
-        "Celui qui témoigne publiquement"
-      ],
-      "verse_end": 11,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Démétrius reçoit le bon témoignage de tous, la vérité témoigne, et l'auteur confirme que son témoignage est vrai (3 Jean 1.12).",
-      "chapter": 1,
-      "reference": "3 Jean 1.12",
-      "prompt": "Associe chaque personne ou réalité à son rôle dans le témoignage du verset 12.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Démétrius",
-          "right": "celui qui reçoit un bon témoignage"
-        },
-        {
-          "left": "La vérité elle-même",
-          "right": "témoin qui rend témoignage"
-        },
-        {
-          "left": "L'auteur",
-          "right": "témoin dont le témoignage est vrai"
-        }
-      ],
-      "verse_start": 12,
-      "id": "3John-01-008",
-      "tags": [
-        "personnage",
-        "témoignage"
-      ],
-      "book_id": "3John",
-      "verse_end": 12,
-      "difficulty": 2
-    },
-    {
-      "explanation": "L'auteur évoque d'abord ses nombreux sujets, refuse de les écrire, espère une visite et annonce un entretien en face à face (3 Jean 1.13-14).",
-      "chapter": 1,
-      "reference": "3 Jean 1.13-14",
-      "items": [
-        "Dire qu'il aurait beaucoup à écrire",
-        "Refuser d'écrire avec encre et plume",
-        "Espérer voir Gaïus bientôt",
-        "Parler de bouche à bouche"
-      ],
-      "prompt": "Remets dans l'ordre les intentions exprimées par l'auteur à la fin de la lettre.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "3John-01-009",
-      "tags": [
-        "conclusion",
-        "chronologie"
-      ],
-      "book_id": "3John",
-      "verse_end": 14,
-      "difficulty": 2
-    },
-    {
-      "explanation": "La lettre commence par la paix, puis les amis saluent, et l'auteur demande de saluer chacun en particulier (3 Jean 1.15).",
-      "chapter": 1,
-      "reference": "3 Jean 1.15",
-      "items": [
-        "Souhaiter la paix à Gaïus",
-        "Transmettre les salutations des amis",
-        "Saluer chacun des amis en particulier"
-      ],
-      "prompt": "Remets dans l'ordre les éléments de la salutation finale.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "verse_start": 15,
-      "id": "3John-01-010",
-      "tags": [
-        "conclusion",
-        "salutation"
-      ],
-      "book_id": "3John",
-      "verse_end": 15,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Le verset 8 dit « afin d'être ouvriers avec eux pour la vérité » (3 Jean 1.8).",
-      "chapter": 1,
-      "reference": "3 Jean 1.8",
-      "prompt": "Nous devons accueillir ces hommes afin d'être ____ avec eux pour la vérité.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "3John-01-011",
-      "tags": [
-        "exhortation",
-        "service"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "ouvriers",
-        "témoins",
-        "gardiens",
-        "messagers"
-      ],
-      "verse_end": 8,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Il rappellera les actes que Diotrèphe commet, notamment ses propos malveillants (3 Jean 1.10).",
-      "chapter": 1,
-      "reference": "3 Jean 1.10",
-      "prompt": "Que déclare l'auteur qu'il rappellera si Dieu lui permet de venir voir l'Église ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Le verset 10 commence par « C'est pourquoi ».",
-      "verse_start": 10,
-      "id": "3John-01-012",
-      "tags": [
-        "conflit",
-        "autorité"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "Les actes de Diotrèphe",
-        "Les dons de Démétrius",
-        "Les persécutions subies",
-        "Les lettres reçues de Gaïus"
-      ],
-      "verse_end": 10,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Diotrèphe refuse de recevoir les frères (v. 9-10), tandis que Gaïus est loué pour son hospitalité et Démétrius pour son témoignage (v. 5-6, 12).",
-      "chapter": 1,
-      "reference": "3 Jean 1.9-10",
-      "prompt": "Associe chaque personnage ou acteur à l'attitude décrite par l'auteur dans la lettre.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": "Pense à l'hospitalité envers les frères itinérants.",
-      "pairs": [
-        {
-          "left": "Gaïus",
-          "right": "accueille les frères"
-        },
-        {
-          "left": "Diotrèphe",
-          "right": "refuse de recevoir les frères"
-        },
-        {
-          "left": "Démétrius",
-          "right": "reçoit un bon témoignage"
-        }
-      ],
-      "verse_start": 9,
-      "id": "3John-01-013",
-      "tags": [
-        "personnages",
-        "hospitalité"
-      ],
-      "book_id": "3John",
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Les frères ont rendu témoignage de la charité de Gaïus devant l'Église (v. 6), partis pour le nom de Jésus-Christ sans rien recevoir des païens (v. 7).",
-      "chapter": 1,
-      "reference": "3 Jean 1.5-8",
-      "prompt": "Associe chaque notion de la lettre à la description qui lui correspond.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "la charité",
-          "right": "témoignée devant l'Église"
-        },
-        {
-          "left": "le nom de Jésus-Christ",
-          "right": "motif du départ des missionnaires"
-        },
-        {
-          "left": "les païens",
-          "right": "n'ont rien donné aux envoyés"
-        }
-      ],
-      "verse_start": 5,
-      "id": "3John-01-014",
-      "tags": [
-        "vocabulaire",
-        "missions"
-      ],
-      "book_id": "3John",
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "L'auteur écrit qu'il n'a pas de plus grande joie que d'apprendre que ses enfants marchent dans la vérité (v. 4).",
-      "chapter": 1,
-      "reference": "3 Jean 1.3-4",
-      "prompt": "L'auteur se réjouit lorsque ses enfants marchent dans la ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "3John-01-015",
-      "tags": [
-        "vocabulaire",
-        "joie"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "vérité",
-        "lumière",
-        "paix",
-        "justice"
-      ],
-      "verse_end": 4,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Le verset 2 précise que la prospérité souhaitée doit être à tous égards, comme celle de l'état de son âme.",
-      "chapter": 1,
-      "reference": "3 Jean 1.2",
-      "prompt": "Vrai ou faux : l'auteur souhaite à Gaïus une prospérité qui concerne aussi l'état de son âme.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "3John-01-016",
-      "tags": [
-        "salutation"
-      ],
-      "book_id": "3John",
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Diotrèphe ne reçoit pas l'auteur ni les frères et empêche même ceux qui voudraient les accueillir (v. 9-10).",
-      "chapter": 1,
-      "reference": "3 Jean 1.9-10",
-      "prompt": "Vrai ou faux : Diotrèphe accueille volontiers les frères envoyés par l'auteur.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 9,
-      "id": "3John-01-017",
-      "tags": [
-        "personnages"
-      ],
-      "book_id": "3John",
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le verset 1 commence par « L'ancien », titre que l'auteur utilise pour se présenter.",
-      "chapter": 1,
-      "reference": "3 Jean 1.1",
-      "prompt": "Comment l'auteur se désigne-t-il au début de la lettre ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
       "verse_start": 1,
-      "id": "3John-01-018",
-      "tags": [
-        "auteur",
-        "introduction"
-      ],
-      "book_id": "3John",
-      "choices": [
-        "L'ancien",
-        "L'apôtre Paul",
-        "Le berger",
-        "Le diacre"
-      ],
       "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Le verset 11 affirme que celui qui fait le mal n'a point vu Dieu, tandis que celui qui fait le bien est de Dieu.",
-      "chapter": 1,
-      "reference": "3 Jean 1.11",
-      "prompt": "Selon le verset 11, qui n'a pas vu Dieu ?",
+      "reference": "3 Jean 1.1",
+      "difficulty": 1,
       "type": "mcq",
-      "answer": 0,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L ancien à Gaïus le » ?",
       "passage_hint": null,
-      "verse_start": 11,
-      "id": "3John-01-019",
+      "answer": 2,
+      "explanation": "3 Jean 1.1 : L’ancien, à Gaïus, le bien-aimé, que j’aime dans la vérité.",
       "tags": [
-        "doctrine",
-        "éthique"
+        "mcq"
       ],
-      "book_id": "3John",
       "choices": [
-        "Celui qui fait le mal",
-        "Celui qui fait le bien",
-        "Celui qui prie",
-        "Celui qui jeûne"
-      ],
-      "verse_end": 11,
-      "difficulty": 2
+        "J’ai été fort réjoui",
+        "De la manière dont tu marches dans la vérité",
+        "Que j’aime dans la vérité",
+        "Comme prospère l’état de ton âme"
+      ]
     },
     {
-      "explanation": "Le passage suit l'ordre : beaucoup à dire (v. 13a), refus de l'encre (v. 13b), espoir de voir (v. 14a), parler de bouche à bouche (v. 14b).",
+      "id": "3John-01-002",
+      "book_id": "3John",
       "chapter": 1,
-      "reference": "3 Jean 1.13-14",
-      "items": [
-        "Il dit avoir beaucoup à écrire",
-        "Il choisit de ne pas écrire avec l'encre et la plume",
-        "Il espère voir bientôt ses destinataires",
-        "Il annonce qu'ils parleront de bouche à bouche"
-      ],
-      "prompt": "Remets dans l'ordre les étapes de la fin de la lettre, du point de vue de l'auteur.",
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "3 Jean 1.6",
+      "difficulty": 1,
       "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "3John-01-020",
+      "explanation": "3 Jean 1.6 : lesquels ont rendu témoignage de ta charité, en présence de l’Église. Tu feras bien de pourvoir à leur voyage d’une manière digne de Dieu. Juste avant, le texte dit : Bien-aimé, tu agis fidèlement dans ce que tu fais pour les frères, et même pour des frères étrangers,",
       "tags": [
-        "structure",
-        "conclusion"
+        "order_events"
       ],
+      "items": [
+        "Lesquels ont rendu témoignage de ta charité",
+        "C’est pour le nom de Jésus-Christ qu’ils sont partis",
+        "Nous devons donc accueillir de tels hommes"
+      ]
+    },
+    {
+      "id": "3John-01-003",
       "book_id": "3John",
-      "verse_end": 14,
-      "difficulty": 2
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "3 Jean 1.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car c est pour le » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "3 Jean 1.7 : Car c’est pour le nom de Jésus-Christ qu’ils sont partis, sans rien recevoir des païens. Juste avant, le texte dit : lesquels ont rendu témoignage de ta charité, en présence de l’Église. Tu feras bien de pourvoir à leur voyage d’une manière digne de Dieu.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sans rien recevoir des païens",
+        "Nous devons donc accueillir de tels hommes",
+        "Afin d’être ouvriers avec eux pour la vérité",
+        "J’ai écrit quelques mots à l’Église"
+      ]
+    },
+    {
+      "id": "3John-01-004",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "3 Jean 1.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous devons donc accueillir de » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "3 Jean 1.8 : Nous devons donc accueillir de tels hommes, afin d’être ouvriers avec eux pour la vérité. Juste avant, le texte dit : Car c’est pour le nom de Jésus-Christ qu’ils sont partis, sans rien recevoir des païens.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "J’ai écrit quelques mots à l’Église",
+        "Qui aime à être le premier parmi eux",
+        "Ne nous reçoit point",
+        "Afin d’être ouvriers avec eux pour la vérité"
+      ]
+    },
+    {
+      "id": "3John-01-005",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "3 Jean 1.9",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai écrit quelques mots », Ne nous reçoit point ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "3 Jean 1.9 : J’ai écrit quelques mots à l’Église; mais Diotrèphe, qui aime à être le premier parmi eux, ne nous reçoit point. Juste avant, le texte dit : Nous devons donc accueillir de tels hommes, afin d’être ouvriers avec eux pour la vérité.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-006",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "3 Jean 1.11",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3 Jean 1.11 : Bien-aimé, n’imite pas le mal, mais le bien. Celui qui fait le bien est de Dieu; celui qui fait le mal n’a point vu Dieu. Juste avant, le texte dit : C’est pourquoi, si je vais vous voir, je rappellerai les actes qu’il commet, en tenant contre nous de méchants propos; non content de cel…",
+      "tags": [
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "Bien aimé n imite",
+          "right": "Celui qui fait le mal n’a point vu Dieu"
+        },
+        {
+          "left": "Tous et la vérité",
+          "right": "Tu sais que notre témoignage est vrai"
+        },
+        {
+          "left": "J aurais beaucoup de",
+          "right": "Je ne veux pas le faire avec l’encre et la plume"
+        }
+      ]
+    },
+    {
+      "id": "3John-01-007",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "3 Jean 1.12",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Tous et la vérité elle », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "3 Jean 1.12 : Tous, et la vérité elle-même, rendent un bon témoignage à Démétrius; nous aussi, nous lui rendons témoignage, et tu sais que notre témoignage est vrai. Juste avant, le texte dit : Bien-aimé, n’imite pas le mal, mais le bien. Celui qui fait le bien est de Dieu; celui qui fait le mal n’a point vu Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-008",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "3 Jean 1.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Que la paix soit avec » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "3 Jean 1.15 : Que la paix soit avec toi! Les amis te saluent. Salue les amis, chacun en particulier. Juste avant, le texte dit : J’espère te voir bientôt, et nous parlerons de bouche à bouche.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Chacun en particulier",
+        "L’ancien, à Gaïus, le bien-aimé, que j’aime dans la vérité.",
+        "Bien aimé je souhaite que tu prospères à tous égards",
+        "J ai été fort réjoui lorsque des frères sont arrivés"
+      ]
+    },
+    {
+      "id": "3John-01-009",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "3 Jean 1.1",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « L ancien à Gaïus le », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "3 Jean 1.1 : L’ancien, à Gaïus, le bien-aimé, que j’aime dans la vérité.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-010",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "3 Jean 1.6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « lesquels ont rendu témoignage de » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "3 Jean 1.6 : lesquels ont rendu témoignage de ta charité, en présence de l’Église. Tu feras bien de pourvoir à leur voyage d’une manière digne de Dieu. Juste avant, le texte dit : Bien-aimé, tu agis fidèlement dans ce que tu fais pour les frères, et même pour des frères étrangers,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Afin d’être ouvriers avec eux pour la vérité",
+        "Tu feras bien de pourvoir à leur voyage d’une manière digne de Dieu",
+        "C’est pour le nom de Jésus-Christ qu’ils sont partis",
+        "Nous devons donc accueillir de tels hommes"
+      ]
+    },
+    {
+      "id": "3John-01-011",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "3 Jean 1.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous devons donc accueillir de », Afin d’être ouvriers avec eux pour la vérité ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "3 Jean 1.8 : Nous devons donc accueillir de tels hommes, afin d’être ouvriers avec eux pour la vérité. Juste avant, le texte dit : Car c’est pour le nom de Jésus-Christ qu’ils sont partis, sans rien recevoir des païens.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-012",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "3 Jean 1.11",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Bien aimé n imite pas », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "3 Jean 1.11 : Bien-aimé, n’imite pas le mal, mais le bien. Celui qui fait le bien est de Dieu; celui qui fait le mal n’a point vu Dieu. Juste avant, le texte dit : C’est pourquoi, si je vais vous voir, je rappellerai les actes qu’il commet, en tenant contre nous de méchants propos; non content de cel…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-013",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "3 Jean 1.13",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J aurais beaucoup de choses » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "3 Jean 1.13 : J’aurais beaucoup de choses à t’écrire, mais je ne veux pas le faire avec l’encre et la plume. Juste avant, le texte dit : Tous, et la vérité elle-même, rendent un bon témoignage à Démétrius; nous aussi, nous lui rendons témoignage, et tu sais que notre témoig…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Nous parlerons de bouche à bouche",
+        "Que la paix soit avec toi",
+        "Je ne veux pas le faire avec l’encre et la plume",
+        "J’espère te voir bientôt"
+      ]
+    },
+    {
+      "id": "3John-01-014",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "3 Jean 1.15",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Que la paix soit avec », Chacun en particulier ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "3 Jean 1.15 : Que la paix soit avec toi! Les amis te saluent. Salue les amis, chacun en particulier. Juste avant, le texte dit : J’espère te voir bientôt, et nous parlerons de bouche à bouche.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-015",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "3 Jean 1.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai été fort réjoui », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "3 Jean 1.3 : J’ai été fort réjoui, lorsque des frères sont arrivés et ont rendu témoignage de la vérité qui est en toi, de la manière dont tu marches dans la vérité. Juste avant, le texte dit : Bien-aimé, je souhaite que tu prospères à tous égards et sois en bonne santé, comme prospère l’état de ton âme.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-016",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "3 Jean 1.7",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car c est pour le », Sans rien recevoir des païens ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "3 Jean 1.7 : Car c’est pour le nom de Jésus-Christ qu’ils sont partis, sans rien recevoir des païens. Juste avant, le texte dit : lesquels ont rendu témoignage de ta charité, en présence de l’Église. Tu feras bien de pourvoir à leur voyage d’une manière digne de Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-017",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "3 Jean 1.10",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi si je », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "3 Jean 1.10 : C’est pourquoi, si je vais vous voir, je rappellerai les actes qu’il commet, en tenant contre nous de méchants propos; non content de cela, il ne reçoit pas les frères, et ceux qui voudraient le faire, il les en empêche et les chasse de l’Église. Juste avant, le texte dit : J’ai écrit quelques mots à l’Église; mais Diotrèphe, qui aime à être le premier parmi eux, ne nous reçoit point.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-018",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "3 Jean 1.12",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Tous et la vérité elle » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "3 Jean 1.12 : Tous, et la vérité elle-même, rendent un bon témoignage à Démétrius; nous aussi, nous lui rendons témoignage, et tu sais que notre témoignage est vrai. Juste avant, le texte dit : Bien-aimé, n’imite pas le mal, mais le bien. Celui qui fait le bien est de Dieu; celui qui fait le mal n’a point vu Dieu.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "J’aurais beaucoup de choses à t’écrire",
+        "Je ne veux pas le faire avec l’encre et la plume",
+        "J’espère te voir bientôt",
+        "Tu sais que notre témoignage est vrai"
+      ]
+    },
+    {
+      "id": "3John-01-019",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "3 Jean 1.2",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Bien aimé je souhaite que », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "3 Jean 1.2 : Bien-aimé, je souhaite que tu prospères à tous égards et sois en bonne santé, comme prospère l’état de ton âme. Juste avant, le texte dit : L’ancien, à Gaïus, le bien-aimé, que j’aime dans la vérité.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-020",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "3 Jean 1.9",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai écrit quelques mots », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "3 Jean 1.9 : J’ai écrit quelques mots à l’Église; mais Diotrèphe, qui aime à être le premier parmi eux, ne nous reçoit point. Juste avant, le texte dit : Nous devons donc accueillir de tels hommes, afin d’être ouvriers avec eux pour la vérité.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-021",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "3 Jean 1.11",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Bien aimé n imite pas » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "3 Jean 1.11 : Bien-aimé, n’imite pas le mal, mais le bien. Celui qui fait le bien est de Dieu; celui qui fait le mal n’a point vu Dieu. Juste avant, le texte dit : C’est pourquoi, si je vais vous voir, je rappellerai les actes qu’il commet, en tenant contre nous de méchants propos; non content de cel…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Celui qui fait le mal n’a point vu Dieu",
+        "La vérité elle-même",
+        "Rendent un bon témoignage à Démétrius",
+        "Nous lui rendons témoignage"
+      ]
+    },
+    {
+      "id": "3John-01-022",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "3 Jean 1.13",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J aurais beaucoup de choses », Je ne veux pas le faire avec l’encre et la plume ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "3 Jean 1.13 : J’aurais beaucoup de choses à t’écrire, mais je ne veux pas le faire avec l’encre et la plume. Juste avant, le texte dit : Tous, et la vérité elle-même, rendent un bon témoignage à Démétrius; nous aussi, nous lui rendons témoignage, et tu sais que notre témoig…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "3John-01-023",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "3 Jean 1.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J ai été fort réjoui » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "3 Jean 1.3 : J’ai été fort réjoui, lorsque des frères sont arrivés et ont rendu témoignage de la vérité qui est en toi, de la manière dont tu marches dans la vérité. Juste avant, le texte dit : Bien-aimé, je souhaite que tu prospères à tous égards et sois en bonne santé, comme prospère l’état de ton âme.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "De la manière dont tu marches dans la vérité",
+        "Tu agis fidèlement dans ce que tu fais pour les frères",
+        "Même pour des frères étrangers",
+        "Lesquels ont rendu témoignage de ta charité"
+      ]
+    },
+    {
+      "id": "3John-01-024",
+      "book_id": "3John",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "3 Jean 1.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous devons donc accueillir de », Que j’aime dans la vérité ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "3 Jean 1.8 : Nous devons donc accueillir de tels hommes, afin d’être ouvriers avec eux pour la vérité. Juste avant, le texte dit : Car c’est pour le nom de Jésus-Christ qu’ils sont partis, sans rien recevoir des païens.",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

@@ -1,504 +1,512 @@
 {
   "book_id": "Hag",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 1,
-      "answer": 0,
       "id": "Hag-01-001",
-      "prompt": "À quel gouverneur de Juda la parole de l'Éternel fut-elle adressée par Aggée la deuxième année de Darius ?",
-      "reference": "Aggée 1.1",
-      "verse_start": 1,
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Aggée 1.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « des armées Ce peuple dit » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Aggée 1.2 : Ainsi parle l’Éternel des armées: Ce peuple dit: Le temps n’est pas venu, le temps de rebâtir la maison de l’Éternel. Juste avant, le texte dit : La seconde année du roi Darius, le premier jour du sixième mois, la parole de l’Éternel fut adressée par Aggée, le prophète, à Zorobabel,…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Quand cette maison est détruite",
+        "Le temps de rebâtir la maison de l’Éternel",
+        "C’est pourquoi la parole de l’Éternel leur fut adressée par Aggée",
+        "Est-ce le temps pour vous d’habiter vos demeures lambrissées"
+      ]
+    },
+    {
+      "id": "Hag-01-002",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Aggée 1.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « le prophète en ces mots », C’est pourquoi la parole de l’Éternel leur fut adressée par Aggée ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Aggée 1.3 : C’est pourquoi la parole de l’Éternel leur fut adressée par Aggée, le prophète, en ces mots: Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Ce peuple dit: Le temps n’est pas venu, le temps de rebâtir la maison de l’Éternel.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-01-003",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Aggée 1.6",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Vous semez beaucoup et vous », Le temps de rebâtir la maison de l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Aggée 1.6 : Vous semez beaucoup, et vous recueillez peu, Vous mangez, et vous n’êtes pas rassasiés, Vous buvez, et vous n’êtes pas désaltérés, Vous êtes vêtus, et vous n’avez pas chaud; Le salaire de celui qui est à gages tombe dans un sac percé. Juste avant, le texte dit : Ainsi parle maintenant l’Éternel des armées: Considérez attentivement vos voies!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-01-004",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Aggée 1.7",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Aggée 1.7 : Ainsi parle l’Éternel des armées: Considérez attentivement vos voies! Juste avant, le texte dit : Vous semez beaucoup, et vous recueillez peu, Vous mangez, et vous n’êtes pas rassasiés, Vous buvez, et vous n’êtes pas désaltérés, Vous ê…",
+      "tags": [
+        "order_events"
+      ],
+      "items": [
+        "Ainsi parle l’Éternel des armées",
+        "Montez sur la montagne",
+        "Vous comptiez sur beaucoup"
+      ]
+    },
+    {
+      "id": "Hag-01-005",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Aggée 1.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Montez sur la montagne apportez » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Aggée 1.8 : Montez sur la montagne, apportez du bois, Et bâtissez la maison: J’en aurai de la joie, et je serai glorifié, Dit l’Éternel. Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Considérez attentivement vos voies!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Maintenant fortifie-toi",
+        "Les sacrificateurs répondirent",
+        "Elles seront souillées",
+        "Je serai glorifié"
+      ]
+    },
+    {
+      "id": "Hag-01-006",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Aggée 1.9",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous comptiez sur beaucoup et » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Aggée 1.9 : Vous comptiez sur beaucoup, et voici, vous avez eu peu; Vous l’avez rentré chez vous, mais j’ai soufflé dessus. Pourquoi? Dit l’Éternel des armées. A cause de ma maison, qui est détruite, Tandis que vous vous empressez chacun pour sa maison. Juste avant, le texte dit : Montez sur la montagne, apportez du bois, Et bâtissez la maison: J’en aurai de la joie, et je serai glorifié, Dit l’Éternel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "La terre a refusé ses produits",
+        "J’ai appelé la sécheresse sur le pays",
+        "Tandis que vous vous empressez chacun pour sa maison",
+        "C’est pourquoi les cieux vous ont refusé la rosée"
+      ]
+    },
+    {
+      "id": "Hag-01-007",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Aggée 1.10",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi les cieux », La terre a refusé ses produits ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Aggée 1.10 : C’est pourquoi les cieux vous ont refusé la rosée, Et la terre a refusé ses produits. Juste avant, le texte dit : Vous comptiez sur beaucoup, et voici, vous avez eu peu; Vous l’avez rentré chez vous, mais j’ai soufflé dessus. Pourquoi? Dit l’Éternel d…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-01-008",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Aggée 1.13",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Aggée 1.13 : Aggée, envoyé de l’Éternel, dit au peuple, d’après l’ordre de l’Éternel: Je suis avec vous, dit l’Éternel. Juste avant, le texte dit : Zorobabel, fils de Schealthiel, Josué, fils de Jotsadak, le souverain sacrificateur, et tout le reste du peuple, entendirent la voix de l…",
+      "tags": [
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "Aggée envoyé de l",
+          "right": "D’après l’ordre de l’Éternel"
+        },
+        {
+          "left": "le vingt quatrième jour",
+          "right": "La seconde année du roi Darius"
+        },
+        {
+          "left": "Le vingt et unième",
+          "right": "La parole de l’Éternel se révéla par Aggée"
+        }
+      ]
+    },
+    {
+      "id": "Hag-01-009",
+      "book_id": "Hag",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Aggée 1.15",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « le vingt quatrième jour du », La seconde année du roi Zorobabel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Aggée 1.15 : le vingt-quatrième jour du sixième mois, la seconde année du roi Darius. Juste avant, le texte dit : L’Éternel réveilla l’esprit de Zorobabel, fils de Schealthiel, gouverneur de Juda, et l’esprit de Josué, fils de Jotsadak, le souverain s…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-02-010",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Aggée 2.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Quel est parmi vous le » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Aggée 2.3 : Quel est parmi vous le survivant Qui ait vu cette maison dans sa gloire première? Et comment la voyez-vous maintenant? Telle qu’elle est, ne paraît-elle pas comme rien à vos yeux? Juste avant, le texte dit : Parle à Zorobabel, fils de Schealthiel, gouverneur de Juda, à Josué, fils de Jotsadak, le souverain sacrificateur, et au reste du peuple,…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Peuple entier du pays",
+        "Je suis avec vous",
+        "Dit l’Éternel des armées",
+        "Ne paraît-elle pas comme rien à vos yeux"
+      ]
+    },
+    {
+      "id": "Hag-02-011",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Aggée 2.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Dit l Éternel Fortifie toi » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Aggée 2.4 : Maintenant fortifie-toi, Zorobabel! Dit l’Éternel. Fortifie-toi, Josué, fils de Jotsadak, souverain sacrificateur! Fortifie-toi, peuple entier du pays! Dit l’Éternel. Et travaillez! Car je suis avec vous, Dit l’Éternel des armées. Juste avant, le texte dit : Quel est parmi vous le survivant Qui ait vu cette maison dans sa gloire première? Et comment la voyez-vous maintenant? Telle qu’elle est,…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jotsadak",
+        "Égypte",
+        "Zorobabel",
+        "Josué"
+      ]
+    },
+    {
+      "id": "Hag-02-012",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Aggée 2.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je reste fidèle à l », Mon esprit est au milieu de vous ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Aggée 2.5 : Je reste fidèle à l’alliance que j’ai faite avec vous Quand vous sortîtes de l’Égypte, Et mon esprit est au milieu de vous; Ne craignez pas! Juste avant, le texte dit : Maintenant fortifie-toi, Zorobabel! Dit l’Éternel. Fortifie-toi, Josué, fils de Jotsadak, souverain sacrificateur! Fortifie-toi, peuple e…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-02-013",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Aggée 2.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « L argent est à moi », Le temps de rebâtir la maison de l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Aggée 2.8 : L’argent est à moi, et l’or est à moi, Dit l’Éternel des armées. Juste avant, le texte dit : J’ébranlerai toutes les nations; Les trésors de toutes les nations viendront, Et je remplirai de gloire cette maison, Dit l’Éternel des a…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-02-014",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Aggée 2.10",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Le vingt quatrième jour du » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Aggée 2.10 : Le vingt-quatrième jour du neuvième mois, la seconde année de Darius, la parole de l’Éternel se révéla par Aggée, le prophète, en ces mots: Juste avant, le texte dit : La gloire de cette dernière maison sera plus grande Que celle de la première, Dit l’Éternel des armées; Et c’est dans ce lieu que je donn…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Darius",
+        "Aggée",
+        "Zorobabel",
+        "Schealthiel"
+      ]
+    },
+    {
+      "id": "Hag-02-015",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Aggée 2.11",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi parle l Éternel des » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Aggée 2.11 : Ainsi parle l’Éternel des armées: Propose aux sacrificateurs cette question sur la loi: Juste avant, le texte dit : Le vingt-quatrième jour du neuvième mois, la seconde année de Darius, la parole de l’Éternel se révéla par Aggée, le prophète, en ces mots:",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si quelqu’un porte dans le pan de son vêtement de la chair consacrée",
+        "Qu’il touche avec son vêtement du pain",
+        "Ou un aliment quelconque",
+        "Propose aux sacrificateurs cette question sur la loi"
+      ]
+    },
+    {
+      "id": "Hag-02-016",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Aggée 2.12",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Si quelqu un porte dans », Les sacrificateurs répondirent ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Aggée 2.12 : Si quelqu’un porte dans le pan de son vêtement de la chair consacrée, et qu’il touche avec son vêtement du pain, des mets, du vin, de l’huile, ou un aliment quelconque, ces choses seront-elles sanctifiées? Les sacrificateurs répondirent: Non! Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Propose aux sacrificateurs cette question sur la loi:",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-02-017",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Aggée 2.13",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "Et ____ dit: Si quelqu’un souillé par le contact d’un cadavre touche toutes ces choses, seront-elles souillées? Les sacrificateurs répondirent: Elles seront souillées.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Aggée 2.13 : Et Aggée dit: Si quelqu’un souillé par le contact d’un cadavre touche toutes ces choses, seront-elles souillées? Les sacrificateurs répondirent: Elles seront souillées. Juste avant, le texte dit : Si quelqu’un porte dans le pan de son vêtement de la chair consacrée, et qu’il touche avec son vêtement du pain, des mets, du vin, de l’h…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jotsadak",
+        "Aggée",
+        "Juda",
+        "Josué"
+      ]
+    },
+    {
+      "id": "Hag-02-018",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Aggée 2.15",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Considérez donc attentivement Ce qui », Le temps de rebâtir la maison de l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Aggée 2.15 : Considérez donc attentivement Ce qui s’est passé jusqu’à ce jour, Avant qu’on eût mis pierre sur pierre au temple de l’Éternel! Juste avant, le texte dit : Alors Aggée, reprenant la parole, dit: Tel est ce peuple, telle est cette nation devant moi, dit l’Éternel, Telles sont toutes les œuvres…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-02-019",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Aggée 2.17",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je vous ai frappés par » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Aggée 2.17 : Je vous ai frappés par la rouille et par la nielle, et par la grêle; J’ai frappé tout le travail de vos mains. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel. Juste avant, le texte dit : Alors, quand on venait à un tas de vingt mesures, Il n’y en avait que dix; Quand on venait à la cuve pour puiser cinquante mesures, Il n’…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Y avait-il encore de la semence dans les greniers",
+        "Vous n’êtes pas revenus à moi",
+        "Considérez attentivement Ce qui s’est passé jusqu’à ce jour",
+        "Depuis le jour où le temple de l’Éternel a été fondé"
+      ]
+    },
+    {
+      "id": "Hag-02-020",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Aggée 2.18",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Quel nombre le texte donne-t-il à propos de « Considérez attentivement Ce qui s » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Aggée 2.18 : Considérez attentivement Ce qui s’est passé jusqu’à ce jour, Jusqu’au vingt-quatrième jour du neuvième mois, Depuis le jour où le temple de l’Éternel a été fondé, Considérez-le attentivement! Juste avant, le texte dit : Je vous ai frappés par la rouille et par la nielle, et par la grêle; J’ai frappé tout le travail de vos mains. Malgré cela, vous n’êtes p…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "vingt",
+        "sixième",
+        "quatrième",
+        "septième"
+      ]
+    },
+    {
+      "id": "Hag-02-021",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Aggée 2.19",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Y avait il encore de », Dès ce jour je répandrai ma bénédiction ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Aggée 2.19 : Y avait-il encore de la semence dans les greniers? Même la vigne, le figuier, le grenadier et l’olivier, N’ont rien rapporté. Mais dès ce jour je répandrai ma bénédiction. Juste avant, le texte dit : Considérez attentivement Ce qui s’est passé jusqu’à ce jour, Jusqu’au vingt-quatrième jour du neuvième mois, Depuis le jour où le temple …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-02-022",
+      "book_id": "Hag",
+      "chapter": 2,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Aggée 2.20",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "La parole de l’Éternel fut adressée pour la seconde fois à ____, le vingt-quatrième jour du mois, en ces mots:",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Aggée 2.20 : La parole de l’Éternel fut adressée pour la seconde fois à Aggée, le vingt-quatrième jour du mois, en ces mots: Juste avant, le texte dit : Y avait-il encore de la semence dans les greniers? Même la vigne, le figuier, le grenadier et l’olivier, N’ont rien rapporté. Mais dès ce…",
+      "tags": [
+        "fill_fact"
+      ],
       "choices": [
         "Zorobabel",
-        "Néhémie",
-        "Esdras",
-        "Josué"
-      ],
-      "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Aggée transmet la parole de l'Éternel à Zorobabel, gouverneur de Juda (Aggée 1.1).",
-      "difficulty": 1,
-      "passage_hint": "Lire le premier verset du livre.",
-      "tags": [
-        "personnage",
-        "retour-exil"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Hag-01-002",
-      "prompt": "Quelle excuse le peuple donne-t-il pour ne pas reconstruire la maison de l'Éternel ?",
-      "reference": "Aggée 1.2",
-      "verse_start": 2,
-      "choices": [
-        "Le temps n'est pas venu de la rebâtir",
-        "Les ennemis ont interdit le chantier",
-        "Le bois manque dans toute la région",
-        "Le roi a retiré les fonds nécessaires"
-      ],
-      "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Le peuple affirme que le temps n'est pas venu de rebâtir la maison de l'Éternel (Aggée 1.2).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "peuple",
-        "excuse"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 4,
-      "answer": true,
-      "id": "Hag-01-003",
-      "prompt": "Vrai ou faux : l'Éternel reproche au peuple d'habiter des maisons lambrissées pendant que la maison de Dieu est en ruine.",
-      "reference": "Aggée 1.4",
-      "verse_start": 4,
-      "type": "true_false",
-      "book_id": "Hag",
-      "explanation": "Le reproche est formulé directement en Aggée 1.4 : habiter des demeures lambrissées alors que la maison est détruite.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "reproche",
-        "maison-de-Dieu"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 7,
-      "answer": 0,
-      "id": "Hag-01-004",
-      "prompt": "Que demande l'Éternel au peuple à deux reprises dans ce passage ?",
-      "reference": "Aggée 1.5-7",
-      "verse_start": 5,
-      "choices": [
-        "Considérer attentivement leurs voies",
-        "Offrir un sacrifice exceptionnel",
-        "Quitter la ville de Jérusalem",
-        "Envoyer une ambassade au roi"
-      ],
-      "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Par deux fois, l'Éternel invite le peuple à considérer attentivement ses voies (Aggée 1.5 et 1.7).",
-      "difficulty": 2,
-      "passage_hint": "Repérer la formule répétée.",
-      "tags": [
-        "exhortation"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 6,
-      "answer": true,
-      "id": "Hag-01-005",
-      "prompt": "Vrai ou faux : selon Aggée, le peuple sème beaucoup et récolte pourtant peu.",
-      "reference": "Aggée 1.6",
-      "verse_start": 6,
-      "type": "true_false",
-      "book_id": "Hag",
-      "explanation": "Aggée 1.6 décrit cette situation : beaucoup semé, peu recueilli, des salaires qui tombent dans un sac percé.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "conséquences",
-        "agriculture"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 8,
-      "answer": 0,
-      "id": "Hag-01-006",
-      "prompt": "Quelle action concrète l'Éternel ordonne-t-il au peuple en Aggée 1.8 ?",
-      "reference": "Aggée 1.8",
-      "verse_start": 8,
-      "choices": [
-        "Monter sur la montagne, apporter du bois et bâtir la maison",
-        "Lever une armée contre les voisins",
-        "Rassembler l'or pour acheter un roi",
-        "Consulter les devins de Babylone"
-      ],
-      "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Le verset ordonne de monter sur la montagne, d'apporter du bois et de bâtir la maison (Aggée 1.8).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "ordre",
-        "construction"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hag-01-007",
-      "pairs": [
-        {
-          "left": "Les cieux",
-          "right": "refusent la rosée"
-        },
-        {
-          "left": "La terre",
-          "right": "refuse ses produits"
-        },
-        {
-          "left": "Le blé et le moût",
-          "right": "sont frappés par la sécheresse"
-        }
-      ],
-      "prompt": "Associez chaque élément de la sécheresse décrite à ce qu'il touche.",
-      "reference": "Aggée 1.9-11",
-      "verse_start": 9,
-      "type": "match_pairs",
-      "book_id": "Hag",
-      "explanation": "Aggée 1.10-11 associe la rosée refusée par les cieux, les produits refusés par la terre et la sécheresse sur le blé et le moût.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "nature"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 14,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hag-01-008",
-      "items": [
-        "Le peuple écoute la voix de l'Éternel et craint devant lui",
-        "Aggée transmet le message de l'Éternel au peuple",
-        "L'Éternel réveille l'esprit de Zorobabel et de Josué",
-        "Le peuple se met à l'œuvre dans la maison de l'Éternel"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes de la réaction du peuple après l'appel d'Aggée.",
-      "reference": "Aggée 1.12-14",
-      "verse_start": 12,
-      "type": "order_events",
-      "book_id": "Hag",
-      "explanation": "Aggée 1.12-14 présente successivement l'écoute et la crainte, la parole d'Aggée, le réveil des esprits, puis le début du travail.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "chronologie",
-        "réveil"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 13,
-      "answer": 0,
-      "id": "Hag-01-009",
-      "prompt": "Aggée, envoyé de l'Éternel, dit au peuple : Je suis avec ____, dit l'Éternel.",
-      "reference": "Aggée 1.13",
-      "verse_start": 13,
-      "choices": [
-        "vous",
-        "eux",
-        "Israël",
-        "Juda"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hag",
-      "explanation": "La promesse d'Aggée 1.13 est adressée directement au peuple : je suis avec vous.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "promesse",
-        "présence"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Hag-02-001",
-      "prompt": "Qui reçut la parole de l'Éternel le vingt et unième jour du septième mois ?",
-      "reference": "Aggée 2.1",
-      "verse_start": 1,
-      "choices": [
-        "Zacharie",
+        "Schealthiel",
         "Aggée",
-        "Malachie",
-        "Esdras"
-      ],
-      "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.1 : la parole de l'Éternel se révèle par Aggée, le prophète.",
-      "difficulty": 1,
-      "passage_hint": "Le prophète du retour de l'exil.",
-      "tags": [
-        "prophète",
-        "date"
+        "Darius"
       ]
     },
     {
-      "chapter": 2,
-      "verse_end": 2,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hag-02-002",
-      "pairs": [
-        {
-          "left": "Zorobabel",
-          "right": "gouverneur de Juda"
-        },
-        {
-          "left": "Josué",
-          "right": "souverain sacrificateur"
-        },
-        {
-          "left": "Schealthiel",
-          "right": "père de Zorobabel"
-        }
-      ],
-      "prompt": "Associez chaque personne à sa fonction mentionnée en Aggée 2.2.",
-      "reference": "Aggée 2.2",
-      "verse_start": 2,
-      "type": "match_pairs",
+      "id": "Hag-02-023",
       "book_id": "Hag",
-      "explanation": "Aggée 2.2 nomme Zorobabel gouverneur de Juda et Josué souverain sacrificateur ; Schealthiel est le père de Zorobabel.",
+      "chapter": 2,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Aggée 2.22",
       "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je renverserai le trône des », Le temps de rebâtir la maison de l’Éternel ?",
       "passage_hint": null,
-      "tags": [
-        "personnages",
-        "retour"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 3,
       "answer": false,
-      "id": "Hag-02-003",
-      "prompt": "Vrai ou faux : Le peuple trouve que la maison reconstruite a la même gloire que l'ancienne, selon Aggée 2.3.",
-      "reference": "Aggée 2.3",
+      "explanation": "Aggée 2.22 : Je renverserai le trône des royaumes, Je détruirai la force des royaumes des nations, Je renverserai les chars et ceux qui les montent; Les chevaux et leurs cavaliers seront abattus, L’un par l’épée de l’autre. Juste avant, le texte dit : Parle à Zorobabel, gouverneur de Juda, et dis: J’ébranlerai les cieux et la terre;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hag-01-024",
+      "book_id": "Hag",
+      "chapter": 1,
       "verse_start": 3,
-      "type": "true_false",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.3 interroge le peuple : la maison paraît comme rien à leurs yeux, en comparaison de sa gloire première.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "temple",
-        "comparaison"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Hag-02-004",
-      "prompt": "L'Éternel dit : Fortifie-toi, Zorobabel ! Car je suis avec ____ , dit l'Éternel des armées.",
-      "reference": "Aggée 2.4",
-      "verse_start": 4,
-      "choices": [
-        "vous",
-        "eux",
-        "les rois",
-        "les prêtres"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.4 : Et travaillez ! Car je suis avec vous, dit l'Éternel des armées.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "encouragement",
-        "promesse"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 5,
-      "answer": 1,
-      "id": "Hag-02-005",
-      "prompt": "Quelle alliance l'Éternel rappelle-t-il au peuple en Aggée 2.5 ?",
-      "reference": "Aggée 2.5",
-      "verse_start": 5,
-      "choices": [
-        "L'alliance faite avec Abraham à Ur",
-        "L'alliance faite lors de la sortie d'Égypte",
-        "L'alliance avec David à Jérusalem",
-        "L'alliance de la nouvelle circoncision"
-      ],
-      "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.5 : Je reste fidèle à l'alliance que j'ai faite avec vous quand vous sortîtes de l'Égypte.",
-      "difficulty": 2,
-      "passage_hint": "Pensez à l'exode.",
-      "tags": [
-        "alliance",
-        "exode"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 7,
-      "answer": 1,
-      "id": "Hag-02-006",
-      "prompt": "Que dit l'Éternel qu'il fera au sujet des nations en Aggée 2.6-7 ?",
-      "reference": "Aggée 2.6-7",
-      "verse_start": 6,
-      "choices": [
-        "Il les détruira toutes par le feu",
-        "Il ébranlera les nations et leurs trésors viendront",
-        "Il les conduira en captivité à Babylone",
-        "Il les soumettra à un roi d'Égypte"
-      ],
-      "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.7 : J'ébranlerai toutes les nations ; les trésors de toutes les nations viendront, et je remplirai de gloire cette maison.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "nations",
-        "gloire"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 8,
-      "answer": true,
-      "id": "Hag-02-007",
-      "prompt": "Vrai ou faux : Selon Aggée 2.8, l'argent et l'or appartiennent à l'Éternel.",
-      "reference": "Aggée 2.8",
-      "verse_start": 8,
-      "type": "true_false",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.8 déclare : L'argent est à moi, et l'or est à moi, dit l'Éternel des armées.",
+      "verse_end": 3,
+      "reference": "Aggée 1.3",
       "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "richesse",
-        "souveraineté"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 9,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hag-02-008",
-      "items": [
-        "La gloire de la dernière maison dépasse celle de la première",
-        "Un lieu où l'Éternel donnera la paix",
-        "Le peuple se souvient de la première maison"
-      ],
-      "prompt": "Remettez dans l'ordre les éléments de la promesse d'Aggée 2.9 : la paix, la gloire de la dernière maison, la comparaison avec la première maison.",
-      "reference": "Aggée 2.9",
-      "verse_start": 9,
-      "type": "order_events",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.9 : la gloire de cette dernière maison sera plus grande que celle de la première, et c'est là que je donnerai la paix.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "temple",
-        "promesse"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 13,
-      "answer": 1,
-      "id": "Hag-02-009",
-      "prompt": "Qu'enseigne l'Éternel par la question posée aux sacrificateurs au sujet de la chair consacrée (Aggée 2.11-13) ?",
-      "reference": "Aggée 2.11-13",
-      "verse_start": 11,
-      "choices": [
-        "La sainteté se transmet facilement par contact",
-        "La sainteté ne se communique pas par contact, mais l'impureté oui",
-        "Les vêtements ne peuvent jamais être souillés",
-        "Seuls les lévites peuvent toucher la chair"
-      ],
       "type": "mcq",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.12-13 : la sainteté ne se transmet pas par contact, alors que l'impureté d'un cadavre se transmet.",
-      "difficulty": 3,
-      "passage_hint": "Le contact avec la chair sainte est comparé à celui avec le cadavre.",
-      "tags": [
-        "loi",
-        "sacrificateurs"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 17,
+      "prompt": "Qui intervient dans le passage où il est question de « C est pourquoi la parole » ?",
+      "passage_hint": null,
       "answer": 0,
-      "id": "Hag-02-010",
-      "prompt": "Vous avez été frappés par la rouille, la nielle et la ____ , mais vous n'êtes pas revenus à moi.",
-      "reference": "Aggée 2.16-17",
-      "verse_start": 16,
+      "explanation": "Aggée 1.3 : C’est pourquoi la parole de l’Éternel leur fut adressée par Aggée, le prophète, en ces mots: Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Ce peuple dit: Le temps n’est pas venu, le temps de rebâtir la maison de l’Éternel.",
+      "tags": [
+        "mcq"
+      ],
       "choices": [
-        "grêle",
-        "pluie",
-        "sécheresse",
-        "sauterelle"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.17 : Je vous ai frappés par la rouille et par la nielle, et par la grêle.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "agriculture"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 23,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hag-02-011",
-      "pairs": [
-        {
-          "left": "Mon serviteur",
-          "right": "Zorobabel"
-        },
-        {
-          "left": "Un sceau",
-          "right": "Signe de l'élection et de la protection"
-        },
-        {
-          "left": "Je t'ai choisi",
-          "right": "Élection par l'Éternel des armées"
-        }
-      ],
-      "prompt": "Associez chaque image ou titre à ce que l'Éternel en dit en Aggée 2.23.",
-      "reference": "Aggée 2.23",
-      "verse_start": 23,
-      "type": "match_pairs",
-      "book_id": "Hag",
-      "explanation": "Aggée 2.23 : Je te prendrai, Zorobabel, mon serviteur ; je te garderai comme un sceau, car je t'ai choisi.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "messianique",
-        "élection"
+        "Aggée",
+        "Juda",
+        "Josué",
+        "Jotsadak"
       ]
     }
   ]

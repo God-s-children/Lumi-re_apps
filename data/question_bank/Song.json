@@ -1,1312 +1,1538 @@
 {
   "book_id": "Song",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 1,
-      "answer": 1,
       "id": "Song-01-001",
-      "prompt": "À qui le Cantique des cantiques est-il attribué dans son titre ?",
-      "reference": "Cantique 1.1",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Cantique 1.5",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "Je suis noire, mais je suis belle, filles de ____, Comme les tentes de Kédar, comme les pavillons de Salomon.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 1.5 : Je suis noire, mais je suis belle, filles de Jérusalem, Comme les tentes de Kédar, comme les pavillons de Salomon. Juste avant, le texte dit : Entraîne-moi après toi! Nous courrons! Le roi m’introduit dans ses appartements… Nous nous égaierons, nous nous réjouirons à cause de toi…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Sion",
+        "Galaad",
+        "Jérusalem",
+        "Liban"
+      ]
+    },
+    {
+      "id": "Song-01-002",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Cantique 1.7",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cantique 1.7 : Dis-moi, ô toi que mon cœur aime, Où tu fais paître tes brebis, Où tu les fais reposer à midi; Car pourquoi serais-je comme une égarée Près des troupeaux de tes compagnons? Juste avant, le texte dit : Ne prenez pas garde à mon teint noir: C’est le soleil qui m’a brûlée. Les fils de ma mère se sont irrités contre moi, Ils m’ont faite gar…",
+      "tags": [
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "Dis moi ô toi",
+          "right": "Où tu les fais reposer à midi"
+        },
+        {
+          "left": "Si tu ne le",
+          "right": "Fais paître tes chevreaux Près des demeures des bergers"
+        },
+        {
+          "left": "Que tu es belle",
+          "right": "Tes yeux sont des colombes"
+        }
+      ]
+    },
+    {
+      "id": "Song-01-003",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Cantique 1.15",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cantique 1.15 : Que tu es belle, mon amie, que tu es belle! Tes yeux sont des colombes. Juste avant, le texte dit : Mon bien-aimé est pour moi une grappe de troëne Des vignes d’En-Guédi.",
+      "tags": [
+        "order_events"
+      ],
+      "items": [
+        "Tes yeux sont des colombes",
+        "Comme un pommier au milieu des arbres de la forêt",
+        "Mon bien-aimé parle et me dit"
+      ]
+    },
+    {
+      "id": "Song-02-004",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Cantique 2.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Comme un pommier au milieu » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 2.3 : Comme un pommier au milieu des arbres de la forêt, Tel est mon bien-aimé parmi les jeunes hommes. J’ai désiré m’asseoir à son ombre, Et son fruit est doux à mon palais. Juste avant, le texte dit : Comme un lis au milieu des épines, Telle est mon amie parmi les jeunes filles.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il m’a fait entrer dans la maison du vin",
+        "La bannière qu’il déploie sur moi",
+        "Soutenez-moi avec des gâteaux de raisins",
+        "Son fruit est doux à mon palais"
+      ]
+    },
+    {
+      "id": "Song-02-005",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Cantique 2.11",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car voici l hiver est », Elle s’en est allée ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 2.11 : Car voici, l’hiver est passé; La pluie a cessé, elle s’en est allée. Juste avant, le texte dit : Mon bien-aimé parle et me dit: Lève-toi, mon amie, ma belle, et viens!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-03-006",
+      "book_id": "Song",
+      "chapter": 3,
       "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Cantique 3.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Sur ma couche pendant les » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 3.1 : Sur ma couche, pendant les nuits, J’ai cherché celui que mon cœur aime; Je l’ai cherché, et je ne l’ai point trouvé… Juste avant, le texte dit : Avant que le jour se rafraîchisse, Et que les ombres fuient, Reviens!… sois semblable, mon bien-aimé, A la gazelle ou au faon des biches,…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je ne l’ai point trouvé…",
+        "Je ferai le tour de la ville",
+        "Dans les rues et sur les places",
+        "Je chercherai celui que mon cœur aime… Je l’ai cherché"
+      ]
+    },
+    {
+      "id": "Song-03-007",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Cantique 3.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je me lèverai et je » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 3.2 : Je me lèverai, et je ferai le tour de la ville, Dans les rues et sur les places; Je chercherai celui que mon cœur aime… Je l’ai cherché, et je ne l’ai point trouvé. Juste avant, le texte dit : Sur ma couche, pendant les nuits, J’ai cherché celui que mon cœur aime; Je l’ai cherché, et je ne l’ai point trouvé…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les gardes qui font la ronde dans la ville m’ont rencontrée",
+        "Avez-vous vu celui que mon cœur aime",
+        "A peine les avais-je passés",
+        "Je ne l’ai point trouvé"
+      ]
+    },
+    {
+      "id": "Song-03-008",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Cantique 3.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Les gardes qui font la », Avez-vous vu celui que mon cœur aime ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 3.3 : Les gardes qui font la ronde dans la ville m’ont rencontrée: Avez-vous vu celui que mon cœur aime? Juste avant, le texte dit : Je me lèverai, et je ferai le tour de la ville, Dans les rues et sur les places; Je chercherai celui que mon cœur aime… Je l’ai cherché, …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-04-009",
+      "book_id": "Song",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Cantique 4.14",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Le nard et le safran », Avec tous les principaux aromates ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 4.14 : Le nard et le safran, le roseau aromatique et le cinnamome, Avec tous les arbres qui donnent l’encens; La myrrhe et l’aloès, Avec tous les principaux aromates; Juste avant, le texte dit : Tes jets forment un jardin, où sont des grenadiers, Avec les fruits les plus excellents, Les troënes avec le nard;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-05-010",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Cantique 5.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mon bien aimé a passé » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 5.4 : Mon bien-aimé a passé la main par la fenêtre, Et mes entrailles se sont émues pour lui. Juste avant, le texte dit : J’ai ôté ma tunique; comment la remettrais-je? J’ai lavé mes pieds; comment les salirais-je?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je me suis levée pour ouvrir à mon bien-aimé",
+        "De mes mains a dégoutté la myrrhe",
+        "La myrrhe répandue Sur la poignée du verrou",
+        "Mes entrailles se sont émues pour lui"
+      ]
+    },
+    {
+      "id": "Song-05-011",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Cantique 5.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je vous en conjure filles » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 5.8 : Je vous en conjure, filles de Jérusalem, Si vous trouvez mon bien-aimé, Que lui direz-vous?… Que je suis malade d’amour. Juste avant, le texte dit : Les gardes qui font la ronde dans la ville m’ont rencontrée; Ils m’ont frappée, ils m’ont blessée; Ils m’ont enlevé mon voile, les gardes…",
+      "tags": [
+        "mcq"
+      ],
       "choices": [
         "David",
-        "Salomon",
-        "Moïse",
-        "Isaïe"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le titre indique « Cantique des cantiques, de Salomon » (Cantique 1.1).",
-      "difficulty": 1,
-      "passage_hint": "Lire le premier verset du livre.",
-      "tags": [
-        "auteur",
-        "titre"
+        "Amana",
+        "Senir",
+        "Jérusalem"
       ]
     },
     {
-      "chapter": 1,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Song-01-002",
-      "prompt": "Selon la bien-aimée, qu'est-ce qui vaut mieux que le vin ?",
-      "reference": "Cantique 1.2",
-      "verse_start": 2,
-      "choices": [
-        "La sagesse",
-        "L'amour",
-        "L'argent",
-        "La justice"
-      ],
-      "type": "mcq",
+      "id": "Song-05-012",
       "book_id": "Song",
-      "explanation": "Elle déclare que « ton amour vaut mieux que le vin » (Cantique 1.2).",
-      "difficulty": 1,
-      "passage_hint": "Chercher la comparaison avec le vin au verset 2.",
-      "tags": [
-        "amour",
-        "vin"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 3,
-      "answer": 1,
-      "id": "Song-01-003",
-      "prompt": "Quelle image sert à décrire le nom de l'bien-aimé au verset 3 ?",
-      "reference": "Cantique 1.3",
-      "verse_start": 3,
-      "choices": [
-        "Une source d'eau vive",
-        "Un parfum qui se répand",
-        "Une couronne d'or",
-        "Un vêtement de lin"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "« Ton nom est un parfum qui se répand » (Cantique 1.3).",
-      "difficulty": 2,
-      "passage_hint": "Le verset 3 évoque des parfums et une odeur suave.",
-      "tags": [
-        "image",
-        "parfum"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 5,
-      "answer": true,
-      "id": "Song-01-004",
-      "prompt": "Vrai ou faux : la bien-aimée se déclare noire mais belle, et elle compare ses tentes à celles de Kédar et aux pavillons de Salomon.",
-      "reference": "Cantique 1.5",
-      "verse_start": 5,
-      "type": "true_false",
-      "book_id": "Song",
-      "explanation": "Cantique 1.5 : « Je suis noire, mais je suis belle » ; elle compare les tentes à celles de Kédar et aux pavillons de Salomon.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "beauté",
-        "comparaison"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 6,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-01-005",
-      "pairs": [
-        {
-          "left": "La bien-aimée",
-          "right": "Gardienne des vignes"
-        },
-        {
-          "left": "Les fils de sa mère",
-          "right": "Irrités contre elle"
-        },
-        {
-          "left": "Le soleil",
-          "right": "A brûlé son teint"
-        }
-      ],
-      "prompt": "Associer chaque personnage ou élément à son rôle dans le passage du verset 6.",
-      "reference": "Cantique 1.6",
-      "verse_start": 6,
-      "type": "match_pairs",
-      "book_id": "Song",
-      "explanation": "Cantique 1.6 : elle est devenue gardienne des vignes, ses frères se sont irrités contre elle, et le soleil a brûlé son teint.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "personnages",
-        "vignes"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Song-01-006",
-      "items": [
-        "Elle demande où il fait paître ses brebis",
-        "Elle demande où il les fait reposer à midi",
-        "Elle se dit comme une égarée près des troupeaux",
-        "On lui conseille de suivre les traces des brebis"
-      ],
-      "prompt": "Remettre dans l'ordre les étapes de la demande de la bien-aimée au verset 7-8.",
-      "reference": "Cantique 1.7-8",
-      "verse_start": 7,
-      "type": "order_events",
-      "book_id": "Song",
-      "explanation": "Cantique 1.7-8 : la question sur le pâturage et le repos précède le constat d'être comme une égarée, puis le conseil de suivre les traces.",
-      "difficulty": 3,
-      "passage_hint": "Lire les versets 7 et 8 dans l'ordre.",
-      "tags": [
-        "ordre",
-        "berger"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Song-02-001",
-      "prompt": "L'épouse se décrit comme un narcisse de ____ et un lis des vallées.",
-      "reference": "Cantique 2.1",
-      "verse_start": 1,
-      "choices": [
-        "Saron",
-        "Jéricho",
-        "Galilée",
-        "Hébron"
-      ],
-      "type": "fill_fact",
-      "book_id": "Song",
-      "explanation": "Le narcisse de Saron désigne une plaine fertile de la côte méditerranéenne (Cantique 2.1).",
-      "difficulty": 1,
-      "passage_hint": "Cherche l'image florale de l'épouse au premier verset du chapitre.",
-      "tags": [
-        "Cantique",
-        "image",
-        "lieu"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 3,
-      "answer": true,
-      "id": "Song-02-002",
-      "prompt": "Vrai ou faux : l'épouse compare son bien-aimé à un pommier parmi les arbres de la forêt.",
-      "reference": "Cantique 2.3",
-      "verse_start": 3,
-      "type": "true_false",
-      "book_id": "Song",
-      "explanation": "Au verset 3, l'épouse dit que son bien-aimé est comme un pommier parmi les arbres de la forêt (Cantique 2.3).",
-      "difficulty": 2,
-      "passage_hint": "Le verset 3 utilise une comparaison végétale pour décrire le bien-aimé.",
-      "tags": [
-        "Cantique",
-        "comparaison",
-        "bien-aimé"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Song-02-003",
-      "prompt": "Dans quelle maison le bien-aimé fait-il entrer l'épouse ?",
-      "reference": "Cantique 2.4",
-      "verse_start": 4,
-      "choices": [
-        "La maison du vin",
-        "La maison du roi",
-        "La maison de la mère",
-        "La maison du puits"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le verset 4 dit qu'il l'a fait entrer dans la maison du vin (Cantique 2.4).",
-      "difficulty": 2,
-      "passage_hint": "La scène se situe dans un lieu de banquet et de festin évoqué au verset 4.",
-      "tags": [
-        "Cantique",
-        "lieu",
-        "banquet"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Song-02-004",
-      "prompt": "Quel remède l'épouse demande-t-elle, car elle est malade d'amour ?",
-      "reference": "Cantique 2.5",
-      "verse_start": 5,
-      "choices": [
-        "Des gâteaux de raisins et des pommes",
-        "Des figues sèches et du miel",
-        "De l'huile de myrrhe",
-        "Du vin nouveau et du pain"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Au verset 5, elle demande à être soutenue par des gâteaux de raisins et fortifiée par des pommes (Cantique 2.5).",
-      "difficulty": 2,
-      "passage_hint": "Le verset 5 mentionne des aliments qui devraient la soutenir.",
-      "tags": [
-        "Cantique",
-        "amour",
-        "nourriture"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-02-005",
-      "pairs": [
-        {
-          "left": "Les filles",
-          "right": "Jérusalem"
-        },
-        {
-          "left": "Les animaux conjurés",
-          "right": "Gazelles et biches des champs"
-        },
-        {
-          "left": "L'amour à ne pas réveiller",
-          "right": "Avant qu'elle le veuille"
-        }
-      ],
-      "prompt": "Associe chaque élément à sa place dans le verset 7 et son contexte.",
-      "reference": "Cantique 2.7",
-      "verse_start": 7,
-      "type": "match_pairs",
-      "book_id": "Song",
-      "explanation": "Au verset 7, l'épouse adjure les filles de Jérusalem par les gazelles et les biches des champs de ne pas réveiller l'amour (Cantique 2.7).",
-      "difficulty": 3,
-      "passage_hint": "Les liens concernent le lieu, les animaux évoqués et l'objet de l'adjuration.",
-      "tags": [
-        "Cantique",
-        "adjuration",
-        "amour"
-      ]
-    },
-    {
-      "chapter": 2,
+      "chapter": 5,
+      "verse_start": 10,
       "verse_end": 10,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Song-02-006",
-      "items": [
-        "On entend sa voix",
-        "Il bondit sur les montagnes",
-        "Il regarde par le treillis",
-        "Il parle et dit : lève-toi, viens"
-      ],
-      "prompt": "Mets dans l'ordre les actions du bien-aimé dans le passage des versets 8 à 10.",
-      "reference": "Cantique 2.8-10",
-      "verse_start": 8,
-      "type": "order_events",
-      "book_id": "Song",
-      "explanation": "La voix retentit d'abord (v. 8), puis il bondit sur les montagnes (v. 8), regarde par le treillis (v. 9) et enfin parle (v. 10) (Cantique 2.8-10).",
-      "difficulty": 3,
-      "passage_hint": "Suis la progression des actions du bien-aimé du verset 8 au verset 10.",
-      "tags": [
-        "Cantique",
-        "chronologie",
-        "bien-aimé"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Song-03-001",
-      "prompt": "Pendant les nuits, sur sa couche, que cherche la bien-aimée ?",
-      "reference": "Cantique 3.1",
-      "verse_start": 1,
-      "choices": [
-        "Celui que son cœur aime",
-        "Une source d'eau vive",
-        "Le chemin vers le temple",
-        "Une lampe pour la route"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Elle cherche celui que son cœur aime, sans le trouver (Cantique 3.1).",
+      "reference": "Cantique 5.10",
       "difficulty": 1,
-      "passage_hint": "Lis le premier verset du chapitre.",
-      "tags": [
-        "amour",
-        "recherche",
-        "nuit"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Song-03-002",
-      "prompt": "Où la bien-aimée décide-t-elle d'aller chercher celui qu'elle aime ?",
-      "reference": "Cantique 3.2",
-      "verse_start": 2,
-      "choices": [
-        "Dans les rues et sur les places de la ville",
-        "Au bord du fleuve Jourdain",
-        "Dans les jardins royaux de Hébron",
-        "Sur les hauteurs du mont Carmel"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Elle fait le tour de la ville, dans les rues et sur les places (Cantique 3.2).",
-      "difficulty": 2,
-      "passage_hint": "Regarde les lieux que mentionne le verset 2.",
-      "tags": [
-        "amour",
-        "recherche",
-        "ville"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Song-03-003",
-      "prompt": "Les ____ qui font la ronde dans la ville rencontrent la bien-aimée et lui demandent si elle a vu celui qu'elle aime.",
-      "reference": "Cantique 3.3",
-      "verse_start": 3,
-      "choices": [
-        "gardes",
-        "prophètes",
-        "marchands",
-        "musiciens"
-      ],
-      "type": "fill_fact",
-      "book_id": "Song",
-      "explanation": "Ce sont les gardes de la ville qui la rencontrent (Cantique 3.3).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "ville",
-        "gardes",
-        "rencontre"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 4,
-      "answer": false,
-      "id": "Song-03-004",
-      "prompt": "Vrai ou faux : après avoir trouvé celui qu'elle aime, la bien-aimée le laisse aussitôt partir.",
-      "reference": "Cantique 3.4",
-      "verse_start": 4,
       "type": "true_false",
-      "book_id": "Song",
-      "explanation": "Elle le saisit et ne le lâche pas jusqu'à l'amener dans la maison de sa mère (Cantique 3.4).",
-      "difficulty": 3,
-      "passage_hint": "Lis la fin du verset 4.",
-      "tags": [
-        "amour",
-        "maison",
-        "retrouvailles"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 5,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-03-005",
-      "pairs": [
-        {
-          "left": "Les gazelles et les biches des champs",
-          "right": "Témoins pris à serment par la bien-aimée"
-        },
-        {
-          "left": "La maison de sa mère",
-          "right": "Lieu où elle conduit celui qu'elle aime"
-        },
-        {
-          "left": "Les filles de Jérusalem",
-          "right": "Destinataires de l'appel à ne pas réveiller l'amour"
-        }
-      ],
-      "prompt": "Associe chaque élément du texte à ce qu'il désigne.",
-      "reference": "Cantique 3.4-5",
-      "verse_start": 4,
-      "type": "match_pairs",
-      "book_id": "Song",
-      "explanation": "Ces correspondances se lisent aux versets 4 et 5 du chapitre 3 du Cantique.",
-      "difficulty": 2,
+      "prompt": "Vrai ou faux : lorsque « Mon bien aimé est blanc », Il se distingue entre dix mille ?",
       "passage_hint": null,
-      "tags": [
-        "amour",
-        "serment",
-        "maison"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Song-03-006",
-      "items": [
-        "On voit monter du désert une figure entourée de fumée et d'aromates",
-        "On aperçoit la litière de Salomon entourée de soixante vaillants hommes",
-        "Salomon se fait une litière de bois du Liban aux colonnes d'argent",
-        "Les filles de Sion sont invitées à regarder le roi couronné"
-      ],
-      "prompt": "Mets dans l'ordre les étapes de l'arrivée de la litière de Salomon.",
-      "reference": "Cantique 3.6-11",
-      "verse_start": 6,
-      "type": "order_events",
-      "book_id": "Song",
-      "explanation": "Le passage décrit successivement la montée, la litière gardée, sa fabrication puis l'appel à regarder le roi (Cantique 3.6-11).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "salomon",
-        "litière",
-        "procession"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Song-04-001",
-      "prompt": "Au début du chapitre 4, à quoi l'époux compare-t-il les yeux de son amie ?",
-      "reference": "Cantique 4.1",
-      "verse_start": 1,
-      "choices": [
-        "À des colombes",
-        "À des étoiles",
-        "À des agneaux",
-        "À des lys"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "« Tes yeux sont des colombes, derrière ton voile » (Cantique 4.1).",
-      "difficulty": 1,
-      "passage_hint": "Regarde le premier verset du chapitre.",
-      "tags": [
-        "Cantique",
-        "description",
-        "yeux"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Song-04-002",
-      "prompt": "À quoi sont comparées les dents de la bien-aimée, qui remontent de l'abreuvoir ?",
-      "reference": "Cantique 4.2",
-      "verse_start": 2,
-      "choices": [
-        "À un troupeau de brebis tondues",
-        "À des perles de la mer",
-        "À des pierres précieuses taillées",
-        "À des grains de blé moissonnés"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "« Tes dents sont comme un troupeau de brebis tondues, qui remontent de l'abreuvoir » (Cantique 4.2).",
-      "difficulty": 2,
-      "passage_hint": "Le verset parle d'un troupeau revenant de l'eau.",
-      "tags": [
-        "Cantique",
-        "comparaison",
-        "dents"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Song-04-003",
-      "prompt": "Quel édifice du roi David sert de comparaison au cou de la bien-aimée ?",
-      "reference": "Cantique 4.4",
-      "verse_start": 4,
-      "choices": [
-        "La tour de David",
-        "Le temple de Salomon",
-        "La porte de la ville",
-        "Le palais de l'Ophir"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "« Ton cou est comme la tour de David, bâtie pour être un arsenal » (Cantique 4.4).",
-      "difficulty": 2,
-      "passage_hint": "Une tour fortifiée, ornée de boucliers.",
-      "tags": [
-        "Cantique",
-        "comparaison",
-        "architecture"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 7,
-      "answer": false,
-      "id": "Song-04-004",
-      "prompt": "Vrai ou faux : l'époux affirme que son amie a un défaut en elle.",
-      "reference": "Cantique 4.7",
-      "verse_start": 7,
-      "type": "true_false",
-      "book_id": "Song",
-      "explanation": "« Tu es toute belle, mon amie, et il n'y a point en toi de défaut » (Cantique 4.7).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Cantique",
-        "affirmation",
-        "beauté"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 12,
-      "answer": 0,
-      "id": "Song-04-005",
-      "prompt": "L'époux dit à son amie : tu es un jardin ____, ma sœur, ma fiancée.",
-      "reference": "Cantique 4.12",
-      "verse_start": 12,
-      "choices": [
-        "fermé",
-        "ouvert",
-        "sauvage",
-        "inondé"
-      ],
-      "type": "fill_fact",
-      "book_id": "Song",
-      "explanation": "« Tu es un jardin fermé, ma sœur, ma fiancée » (Cantique 4.12).",
-      "difficulty": 2,
-      "passage_hint": "Pense à la métaphore du jardin protégé.",
-      "tags": [
-        "Cantique",
-        "métaphore",
-        "jardin"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-04-006",
-      "pairs": [
-        {
-          "left": "Amana",
-          "right": "sommet d'où regarder"
-        },
-        {
-          "left": "Senir",
-          "right": "sommet cité avec l'Hermon"
-        },
-        {
-          "left": "Hermon",
-          "right": "sommet cité en dernier"
-        }
-      ],
-      "prompt": "Associe chaque montagne ou lieu cité en 4.8 à sa place dans le verset.",
-      "reference": "Cantique 4.8",
-      "verse_start": 8,
-      "type": "match_pairs",
-      "book_id": "Song",
-      "explanation": "Le verset énumère les sommets Amana, Senir et Hermon depuis lesquels l'époux invite à regarder (Cantique 4.8).",
-      "difficulty": 2,
-      "passage_hint": "Lis la liste des sommets dans l'ordre du verset.",
-      "tags": [
-        "Cantique",
-        "géographie",
-        "sommets"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 16,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-04-007",
-      "items": [
-        "Lève-toi, aquilon! Viens, autan!",
-        "Soufflez sur mon jardin, et que les parfums s'en exhalent!",
-        "Que mon bien-aimé entre dans son jardin"
-      ],
-      "prompt": "Remets dans l'ordre les actions évoquées au verset 16 : l'appel au vent, le souffle sur le jardin, l'entrée du bien-aimé dans son jardin.",
-      "reference": "Cantique 4.16",
-      "verse_start": 16,
-      "type": "order_events",
-      "book_id": "Song",
-      "explanation": "Le verset suit cet ordre : appel au vent, souffle sur le jardin, puis entrée du bien-aimé (Cantique 4.16).",
-      "difficulty": 3,
-      "passage_hint": "Suis la progression du verset de haut en bas.",
-      "tags": [
-        "Cantique",
-        "ordre",
-        "jardin"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 3,
-      "answer": false,
-      "id": "Song-05-001",
-      "prompt": "Vrai ou faux : l'épouse dit avoir déjà remis sa tunique et lavé ses pieds avant de répondre à l'appel de son bien-aimé.",
-      "reference": "Cantique 5.3",
-      "verse_start": 3,
-      "type": "true_false",
-      "book_id": "Song",
-      "explanation": "Elle affirme au contraire avoir ôté sa tunique et lavé ses pieds, donc refuser de se relever. Cantique 5.3.",
-      "difficulty": 1,
-      "passage_hint": "Elle explique pourquoi elle hésite à se lever.",
-      "tags": [
-        "épouse",
-        "dialogue"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Song-05-002",
-      "prompt": "Qui frappe à la porte pendant que l'épouse dort, dans le Cantique 5.2 ?",
-      "reference": "Cantique 5.2",
-      "verse_start": 2,
-      "choices": [
-        "Le berger",
-        "La voix du bien-aimé",
-        "Une servante",
-        "Les gardes de la ville"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "« C'est la voix de mon bien-aimé, qui frappe » : l'épouse entend son amant demander à entrer. Cantique 5.2.",
-      "difficulty": 1,
-      "passage_hint": "Son cœur veillait, mais elle sommeillait.",
-      "tags": [
-        "bien-aimé",
-        "porte"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 6,
-      "answer": 2,
-      "id": "Song-05-003",
-      "prompt": "Lorsque l'épouse ouvre enfin la porte, que découvre-t-elle ?",
-      "reference": "Cantique 5.6",
-      "verse_start": 6,
-      "choices": [
-        "Son bien-aimé qui l'attend au seuil",
-        "Un groupe de musiciens",
-        "Son bien-aimé déjà parti",
-        "Un message écrit sur le verrou"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le bien-aimé s'était éloigné : elle le cherche sans le retrouver et il ne répond plus. Cantique 5.6.",
-      "difficulty": 2,
-      "passage_hint": "Elle le cherche dans la ville.",
-      "tags": [
-        "recherche",
-        "absence"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 7,
-      "answer": 1,
-      "id": "Song-05-004",
-      "prompt": "Qui rencontre l'épouse pendant sa recherche, la frappant et lui ôtant son voile ?",
-      "reference": "Cantique 5.7",
-      "verse_start": 7,
-      "choices": [
-        "Les bergers du troupeau",
-        "Les gardes qui font la ronde dans la ville",
-        "Les filles de Jérusalem",
-        "Des voyageurs venus de Sion"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Les gardes de la ville la frappent, la blessent et lui enlèvent son voile. Cantique 5.7.",
-      "difficulty": 2,
-      "passage_hint": "Ce sont les gardiens des murs.",
-      "tags": [
-        "gardes",
-        "ville"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 16,
-      "answer": 2,
-      "id": "Song-05-005",
-      "prompt": "Comment l'épouse termine-t-elle sa description de son bien-aimé ?",
-      "reference": "Cantique 5.16",
-      "verse_start": 16,
-      "choices": [
-        "Il est pour elle comme un roi couronné",
-        "Il est un ami et le plus beau des hommes de la ville",
-        "Tel est mon bien-aimé, tel est mon ami, filles de Jérusalem",
-        "Il est semblable à un berger fidèle"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Elle conclut par « Tel est mon bien-aimé, tel est mon ami, filles de Jérusalem! ». Cantique 5.16.",
-      "difficulty": 3,
-      "passage_hint": "Sa conclusion s'adresse aux jeunes femmes.",
-      "tags": [
-        "description",
-        "conclusion"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 11,
-      "answer": 0,
-      "id": "Song-05-006",
-      "prompt": "Elle dit de son bien-aimé : sa tête est de l'or pur, ses boucles sont noires comme le ____.",
-      "reference": "Cantique 5.10-11",
-      "verse_start": 10,
-      "choices": [
-        "corbeau",
-        "cèdre",
-        "lis",
-        "saphir"
-      ],
-      "type": "fill_fact",
-      "book_id": "Song",
-      "explanation": "Ses boucles sont « noires comme le corbeau ». Cantique 5.11.",
-      "difficulty": 2,
-      "passage_hint": "Oiseau noir.",
-      "tags": [
-        "description",
-        "physique"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 16,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-05-007",
-      "pairs": [
-        {
-          "left": "Ses yeux",
-          "right": "colombes au bord des ruisseaux"
-        },
-        {
-          "left": "Ses lèvres",
-          "right": "des lis d'où découle la myrrhe"
-        },
-        {
-          "left": "Ses jambes",
-          "right": "des colonnes de marbre blanc"
-        }
-      ],
-      "prompt": "Associe chaque image du bien-aimé à la partie du corps ou de l'aspect évoqué.",
-      "reference": "Cantique 5.10-16",
-      "verse_start": 10,
-      "type": "match_pairs",
-      "book_id": "Song",
-      "explanation": "Chaque image est tirée du poème des versets 10 à 16 (ex. Cantique 5.12, 5.13, 5.15).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "images",
-        "description"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 2,
       "answer": true,
-      "id": "Song-06-001",
-      "prompt": "Vrai ou faux : le bien-aimé est descendu à son jardin pour cueillir des lis.",
-      "reference": "Cantique 6.2",
-      "verse_start": 2,
-      "type": "true_false",
-      "book_id": "Song",
-      "explanation": "Le bien-aimé descend à son jardin d'aromates pour faire paître son troupeau et cueillir des lis (Cantique 6.2).",
-      "difficulty": 1,
-      "passage_hint": null,
+      "explanation": "Cantique 5.10 : Mon bien-aimé est blanc et vermeil; Il se distingue entre dix mille. Juste avant, le texte dit : Qu’a ton bien-aimé de plus qu’un autre, O la plus belle des femmes? Qu’a ton bien-aimé de plus qu’un autre, Pour que tu nous conjures ainsi?",
       "tags": [
-        "bien-aimé",
-        "jardin"
+        "true_false"
       ]
     },
     {
-      "chapter": 6,
-      "verse_end": 5,
-      "answer": false,
-      "id": "Song-06-002",
-      "prompt": "Vrai ou faux : la bien-aimée demande à son amant de détourner de sa présence ses yeux, car ces yeux la troublent.",
-      "reference": "Cantique 6.5",
-      "verse_start": 5,
-      "type": "true_false",
+      "id": "Song-06-013",
       "book_id": "Song",
-      "explanation": "Ce n'est pas l'amant qui doit détourner ses yeux de la bien-aimée ; c'est elle qui lui demande de détourner de moi tes yeux, car ils me troublent (Cantique 6.5).",
-      "difficulty": 2,
-      "passage_hint": "Regarde qui parle et à qui s'adresse la demande.",
-      "tags": [
-        "regard",
-        "troublé"
-      ]
-    },
-    {
       "chapter": 6,
-      "verse_end": 9,
-      "answer": 0,
-      "id": "Song-06-003",
-      "prompt": "Qui est décrite comme l'unique de sa mère, la préférée de celle qui lui donna le jour, au verset 9 ?",
-      "reference": "Cantique 6.9",
       "verse_start": 9,
-      "choices": [
-        "La colombe, ma parfaite",
-        "La reine des jardins",
-        "La concubine de Galaad",
-        "La sœur de Thirtsa"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le verset 9 désigne celle qui est ma colombe, ma parfaite, unique de sa mère (Cantique 6.9).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "colombe",
-        "verset 9"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 3,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-06-004",
-      "pairs": [
-        {
-          "left": "Le jardin d'aromates",
-          "right": "Lieu où le bien-aimé descend"
-        },
-        {
-          "left": "Les lis",
-          "right": "Fleurs que le bien-aimé cueille"
-        },
-        {
-          "left": "Le troupeau",
-          "right": "Animaux que le bien-aimé fait paître"
-        }
-      ],
-      "prompt": "Associe chaque expression à ce qu'elle désigne dans les versets 2 et 3.",
-      "reference": "Cantique 6.2-3",
-      "verse_start": 2,
-      "type": "match_pairs",
-      "book_id": "Song",
-      "explanation": "Le bien-aimé descend à son jardin d'aromates, y cueille des lis et y fait paître son troupeau (Cantique 6.2-3).",
+      "verse_end": 9,
+      "reference": "Cantique 6.9",
       "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Une seule est ma colombe » ?",
       "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 6.9 : Une seule est ma colombe, ma parfaite; Elle est l’unique de sa mère, La préférée de celle qui lui donna le jour. Les jeunes filles la voient, et la disent heureuse; Les reines et les concubines aussi, et elles la louent. Juste avant, le texte dit : Il y a soixante reines, quatre-vingts concubines, Et des jeunes filles sans nombre.",
       "tags": [
-        "jardin",
-        "lis",
-        "troupeau"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 10,
-      "answer": [
-        0,
-        1,
-        2,
-        3
+        "mcq"
       ],
-      "id": "Song-06-005",
-      "items": [
-        "Elle apparaît comme l'aurore",
-        "Elle est belle comme la lune",
-        "Elle est pure comme le soleil",
-        "Elle est terrible comme des troupes sous leurs bannières"
-      ],
-      "prompt": "Remets dans l'ordre les images utilisées au verset 10 pour décrire celle qui apparaît :",
-      "reference": "Cantique 6.10",
-      "verse_start": 10,
-      "type": "order_events",
-      "book_id": "Song",
-      "explanation": "Le verset 10 décrit successivement l'aurore, la lune, le soleil puis des troupes sous leurs bannières (Cantique 6.10).",
-      "difficulty": 2,
-      "passage_hint": "Cherche la question posée à propos de celle qui apparaît au verset 10.",
-      "tags": [
-        "cantiques",
-        "images",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 12,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Song-06-006",
-      "items": [
-        "Elle descend au jardin des noyers",
-        "Elle observe la verdure de la vallée",
-        "Elle regarde si la vigne pousse et si les grenadiers fleurissent",
-        "Elle reconnaît que son désir la rend semblable aux chars de son noble peuple"
-      ],
-      "prompt": "Remets dans l'ordre les gestes de la bien-aimée racontés aux versets 11 et 12 :",
-      "reference": "Cantique 6.11-12",
-      "verse_start": 11,
-      "type": "order_events",
-      "book_id": "Song",
-      "explanation": "Le verset 11 raconte la descente au jardin, puis l'observation de la végétation ; le verset 12 exprime le désir qui la rend semblable aux chars (Cantique 6.11-12).",
-      "difficulty": 2,
-      "passage_hint": "Lis les actions de la bien-aimée une à une, en suivant le fil du récit.",
-      "tags": [
-        "cantiques",
-        "récit",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Song-07-001",
-      "prompt": "Qui est appelée « Sulamithe » dans l'appel « Reviens, reviens, Sulamithe ! » ?",
-      "reference": "Cantique 7.1",
-      "verse_start": 1,
       "choices": [
-        "La bien-aimée du poème",
-        "La reine de Saba",
-        "Une servante du temple",
-        "La mère du roi"
-      ],
-      "type": "mcq",
+        "Pure comme le soleil",
+        "Les reines et les concubines aussi",
+        "Qui est celle qui apparaît comme l’aurore",
+        "Belle comme la lune"
+      ]
+    },
+    {
+      "id": "Song-07-014",
       "book_id": "Song",
-      "explanation": "La Sulamithe désigne la bien-aimée qu'on invite à revenir pour être contemplée (Cantique 7.1).",
+      "chapter": 7,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Cantique 7.13",
       "difficulty": 1,
-      "passage_hint": "Premier verset du chapitre 7.",
-      "tags": [
-        "personnage",
-        "cantique"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Song-07-002",
-      "prompt": "Les contours de la hanche de la bien-aimée sont comparés à des ____ , œuvre d'un artiste.",
-      "reference": "Cantique 7.2",
-      "verse_start": 2,
-      "choices": [
-        "colliers",
-        "anneaux de bronze",
-        "tours de pierre",
-        "couronnes d'or"
-      ],
-      "type": "fill_fact",
-      "book_id": "Song",
-      "explanation": "L'image compare les contours de la hanche à des colliers, œuvre d'un artiste (Cantique 7.2).",
-      "difficulty": 2,
-      "passage_hint": "Louange des formes de la bien-aimée.",
-      "tags": [
-        "image",
-        "cantique"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Song-07-003",
-      "prompt": "Quelle image sert à décrire le corps de la bien-aimée comme un tas de froment entouré de lis ?",
-      "reference": "Cantique 7.3",
-      "verse_start": 3,
-      "choices": [
-        "Le corps est un tas de froment entouré de lis",
-        "Le corps est une vigne en fleurs",
-        "Le corps est un champ de sel",
-        "Le corps est une citerne vide"
-      ],
       "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le texte compare le corps à un tas de froment entouré de lis (Cantique 7.3).",
-      "difficulty": 2,
-      "passage_hint": "Métaphores agricoles du verset 3.",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Dès le matin nous irons » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 7.13 : Dès le matin nous irons aux vignes, Nous verrons si la vigne pousse, si la fleur s’ouvre, Si les grenadiers fleurissent. Là je te donnerai mon amour. Juste avant, le texte dit : Viens, mon bien-aimé, sortons dans les champs, Demeurons dans les villages!",
       "tags": [
-        "image",
-        "cantique"
+        "mcq"
+      ],
+      "choices": [
+        "Là je te donnerai mon amour",
+        "Les mandragores répandent leur parfum",
+        "Nous avons à nos portes tous les meilleurs fruits",
+        "Je les ai gardés pour toi"
       ]
     },
     {
-      "chapter": 7,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Song-07-004",
-      "prompt": "À quelle tour le nez de la bien-aimée est-il comparé au verset 5 ?",
-      "reference": "Cantique 7.5",
+      "id": "Song-08-015",
+      "book_id": "Song",
+      "chapter": 8,
       "verse_start": 5,
-      "choices": [
-        "La tour du Liban regardant vers Damas",
-        "La tour de Babel",
-        "La tour de David",
-        "La tour de Garde de Gath"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le nez est comparé à la tour du Liban, qui regarde du côté de Damas (Cantique 7.5).",
-      "difficulty": 2,
-      "passage_hint": "Description du visage au verset 5.",
-      "tags": [
-        "géographie",
-        "cantique"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 2,
-      "answer": true,
-      "id": "Song-07-005",
-      "prompt": "Vrai ou faux : la bien-aimée est appelée « fille de prince » au verset 2.",
-      "reference": "Cantique 7.1-2",
-      "verse_start": 1,
+      "verse_end": 5,
+      "reference": "Cantique 8.5",
+      "difficulty": 1,
       "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Qui est celle qui monte », Qu’elle t’a donné le jour ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 8.5 : Qui est celle qui monte du désert, Appuyée sur son bien-aimé? Je t’ai réveillée sous le pommier; Là ta mère t’a enfantée, C’est là qu’elle t’a enfantée, qu’elle t’a donné le jour. Juste avant, le texte dit : Je vous en conjure, filles de Jérusalem, Ne réveillez pas, ne réveillez pas l’amour, Avant qu’elle le veuille.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-02-016",
       "book_id": "Song",
-      "explanation": "Le verset 2 l'appelle « fille de prince » en parlant de ses pieds dans sa chaussure (Cantique 7.2).",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Cantique 2.13",
       "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Le figuier embaume ses fruits » ?",
       "passage_hint": null,
-      "tags": [
-        "personnage",
-        "cantique"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-07-006",
-      "pairs": [
-        {
-          "left": "Je suis à mon bien-aimé",
-          "right": "appartenance mutuelle"
-        },
-        {
-          "left": "Ses désirs se portent vers moi",
-          "right": "attirance réciproque"
-        },
-        {
-          "left": "Viens, sortons dans les champs",
-          "right": "invitation à la campagne"
-        }
-      ],
-      "prompt": "Associe chaque expression à son sens dans le cantique.",
-      "reference": "Cantique 7.11",
-      "verse_start": 11,
-      "type": "match_pairs",
-      "book_id": "Song",
-      "explanation": "Ces trois expressions du chapitre 7 traduisent appartenance, désir et invitation (Cantique 7.11-12).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "thème",
-        "cantique"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 2,
       "answer": 1,
-      "id": "Song-08-001",
-      "prompt": "Dans quelle maison la bien-aimée souhaite-t-elle conduire son bien-aimé ?",
-      "reference": "Cantique 8.1-2",
+      "explanation": "Cantique 2.13 : Le figuier embaume ses fruits, Et les vignes en fleur exhalent leur parfum. Lève-toi, mon amie, ma belle, et viens! Juste avant, le texte dit : Les fleurs paraissent sur la terre, Le temps de chanter est arrivé, Et la voix de la tourterelle se fait entendre dans nos campagnes.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Fais-moi voir ta figure",
+        "Les vignes en fleur exhalent leur parfum",
+        "Qui te tiens dans les fentes du rocher",
+        "Qui te caches dans les parois escarpées"
+      ]
+    },
+    {
+      "id": "Song-02-017",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Cantique 2.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mon bien aimé est à », Il fait paître son troupeau parmi les lis ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 2.16 : Mon bien-aimé est à moi, et je suis à lui; Il fait paître son troupeau parmi les lis. Juste avant, le texte dit : Prenez-nous les renards, Les petits renards qui ravagent les vignes; Car nos vignes sont en fleur.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-05-018",
+      "book_id": "Song",
+      "chapter": 5,
       "verse_start": 1,
-      "choices": [
-        "La maison de son père",
-        "La maison de sa mère",
-        "La maison du roi à Jérusalem",
-        "La maison d'un berger au désert"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Elle dit vouloir le conduire à la maison de sa mère (Cantique 8.2).",
+      "verse_end": 1,
+      "reference": "Cantique 5.1",
       "difficulty": 1,
-      "passage_hint": "Regarde ce que la bien-aimée désire faire au verset 2.",
-      "tags": [
-        "maison",
-        "mère"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 6,
-      "answer": 1,
-      "id": "Song-08-002",
-      "prompt": "À quoi l'amour est-il comparé, selon le verset qui parle de sa force ?",
-      "reference": "Cantique 8.6",
-      "verse_start": 6,
-      "choices": [
-        "Au vent du nord",
-        "À la mort",
-        "Au parfum du nard",
-        "Au miel de la ruche"
-      ],
       "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le verset affirme que l'amour est fort comme la mort (Cantique 8.6).",
-      "difficulty": 2,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J entre dans mon jardin » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 5.1 : J’entre dans mon jardin, ma sœur, ma fiancée; Je cueille ma myrrhe avec mes aromates, Je mange mon rayon de miel avec mon miel, Je bois mon vin avec mon lait… Mangez, amis, buvez, enivrez-vous d’amour! Juste avant, le texte dit : Lève-toi, aquilon! Viens, autan! Soufflez sur mon jardin, et que les parfums s’en exhalent! Que mon bien-aimé entre dans son jardin, Et q…",
       "tags": [
-        "amour",
-        "comparaison"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 7,
-      "answer": 1,
-      "id": "Song-08-003",
-      "prompt": "Que ne peuvent pas faire les grandes eaux à l'égard de l'amour ?",
-      "reference": "Cantique 8.7",
-      "verse_start": 7,
-      "choices": [
-        "Le refroidir",
-        "L'éteindre",
-        "Le transporter",
-        "Le guider"
+        "mcq"
       ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Les grandes eaux ne peuvent éteindre l'amour (Cantique 8.7).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "amour",
-        "eaux"
+      "choices": [
+        "Garnis de chrysolithes",
+        "Couvert de saphirs",
+        "Enivrez-vous d’amour",
+        "Que lui direz-vous"
       ]
     },
     {
-      "chapter": 8,
-      "verse_end": 8,
+      "id": "Song-05-019",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Cantique 5.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J étais endormie mais mon » ?",
+      "passage_hint": null,
       "answer": 1,
-      "id": "Song-08-004",
-      "prompt": "Comment le texte décrit-il la petite sœur évoquée au verset 8 ?",
-      "reference": "Cantique 8.8",
+      "explanation": "Cantique 5.2 : J’étais endormie, mais mon cœur veillait… C’est la voix de mon bien-aimé, qui frappe: Ouvre-moi, ma sœur, mon amie, Ma colombe, ma parfaite! Car ma tête est couverte de rosée, Mes boucles sont pleines des gouttes de la nuit. Juste avant, le texte dit : J’entre dans mon jardin, ma sœur, ma fiancée; Je cueille ma myrrhe avec mes aromates, Je mange mon rayon de miel avec mon miel, Je bois m…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Mon bien-aimé a passé la main par la fenêtre",
+        "Mes boucles sont pleines des gouttes de la nuit",
+        "J’ai ôté ma tunique",
+        "J’ai lavé mes pieds"
+      ]
+    },
+    {
+      "id": "Song-05-020",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Cantique 5.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai ôté ma tunique », Comment les salirais-je ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 5.3 : J’ai ôté ma tunique; comment la remettrais-je? J’ai lavé mes pieds; comment les salirais-je? Juste avant, le texte dit : J’étais endormie, mais mon cœur veillait… C’est la voix de mon bien-aimé, qui frappe: Ouvre-moi, ma sœur, mon amie, Ma colombe, ma parfai…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-05-021",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Cantique 5.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Son palais n est que » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 5.16 : Son palais n’est que douceur, Et toute sa personne est pleine de charme. Tel est mon bien-aimé, tel est mon ami, Filles de Jérusalem! Juste avant, le texte dit : Ses jambes sont des colonnes de marbre blanc, Posées sur des bases d’or pur. Son aspect est comme le Liban, Distingué comme les cèdres.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Salomon",
+        "Kédar",
+        "Pharaon",
+        "Jérusalem"
+      ]
+    },
+    {
+      "id": "Song-06-022",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Cantique 6.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je suis à mon bien » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 6.3 : Je suis à mon bien-aimé, et mon bien-aimé est à moi; Il fait paître son troupeau parmi les lis. Juste avant, le texte dit : Mon bien-aimé est descendu à son jardin, Au parterre d’aromates, Pour faire paître son troupeau dans les jardins, Et pour cueillir des lis.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Terrible comme des troupes sous leurs bannières",
+        "Détourne de moi tes yeux",
+        "Ils me troublent",
+        "Il fait paître son troupeau parmi les lis"
+      ]
+    },
+    {
+      "id": "Song-06-023",
+      "book_id": "Song",
+      "chapter": 6,
       "verse_start": 8,
-      "choices": [
-        "Elle est déjà mariée",
-        "Elle n'a point encore de mamelles",
-        "Elle est reine d'un grand royaume",
-        "Elle garde une vigne"
-      ],
-      "type": "mcq",
-      "book_id": "Song",
-      "explanation": "Le verset dit qu'elle n'a point encore de mamelles (Cantique 8.8).",
+      "verse_end": 8,
+      "reference": "Cantique 6.8",
       "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "petite sœur"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Song-08-005",
-      "prompt": "Ne réveillez pas l'amour, dit l'épouse aux ____ de Jérusalem.",
-      "reference": "Cantique 8.4",
-      "verse_start": 4,
-      "choices": [
-        "filles",
-        "fils",
-        "prêtres",
-        "bergers"
-      ],
-      "type": "fill_fact",
-      "book_id": "Song",
-      "explanation": "Elle s'adresse aux filles de Jérusalem (Cantique 8.4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "jérusalem",
-        "adjuration"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 12,
-      "answer": true,
-      "id": "Song-08-006",
-      "prompt": "Vrai ou faux : Salomon avait une vigne à Baal-Hamon et la confia à des gardiens.",
-      "reference": "Cantique 8.11-12",
-      "verse_start": 11,
       "type": "true_false",
-      "book_id": "Song",
-      "explanation": "Le texte dit que Salomon avait une vigne à Baal-Hamon et la remit à des gardiens (Cantique 8.11).",
-      "difficulty": 3,
+      "prompt": "Vrai ou faux : lorsque « Il y a soixante reines », Des jeunes filles sans nombre ?",
       "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 6.8 : Il y a soixante reines, quatre-vingts concubines, Et des jeunes filles sans nombre. Juste avant, le texte dit : Ta joue est comme une moitié de grenade, Derrière ton voile…",
       "tags": [
-        "salomon",
-        "vigne"
+        "true_false"
       ]
     },
     {
-      "chapter": 8,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Song-08-007",
-      "items": [
-        "Il offre tous les biens de sa maison",
-        "Il est couvert de mépris",
-        "Il espère encore pouvoir acheter l'amour"
-      ],
-      "prompt": "Remets dans l'ordre les réactions décrites au verset 7 : que fait un homme qui veut acquérir l'amour, et que lui arrive-t-il ensuite ?",
-      "reference": "Cantique 8.7",
-      "verse_start": 7,
-      "type": "order_events",
+      "id": "Song-01-024",
       "book_id": "Song",
-      "explanation": "Le texte dit que même l'offre de tous les biens de sa maison ne fait récolter que le mépris (Cantique 8.7).",
-      "difficulty": 2,
-      "passage_hint": "Lis la fin du verset 7 : l'offre est faite en premier, le mépris vient ensuite.",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Cantique 1.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je suis noire mais je », Comme les pavillons de Salomon ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 1.5 : Je suis noire, mais je suis belle, filles de Jérusalem, Comme les tentes de Kédar, comme les pavillons de Salomon. Juste avant, le texte dit : Entraîne-moi après toi! Nous courrons! Le roi m’introduit dans ses appartements… Nous nous égaierons, nous nous réjouirons à cause de toi…",
       "tags": [
-        "amour",
-        "verset 7",
-        "ordre des événements"
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-01-025",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Cantique 1.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Qu il me baise des » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 1.2 : Qu’il me baise des baisers de sa bouche! Car ton amour vaut mieux que le vin, Juste avant, le texte dit : Cantique des cantiques, de Salomon.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est pourquoi les jeunes filles t’aiment",
+        "Ton amour vaut mieux que le vin",
+        "Tes parfums ont une odeur suave",
+        "Ton nom est un parfum qui se répand"
+      ]
+    },
+    {
+      "id": "Song-01-026",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Cantique 1.6",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ne prenez pas garde à », Je ne l’ai pas gardée ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 1.6 : Ne prenez pas garde à mon teint noir: C’est le soleil qui m’a brûlée. Les fils de ma mère se sont irrités contre moi, Ils m’ont faite gardienne des vignes. Ma vigne, à moi, je ne l’ai pas gardée. Juste avant, le texte dit : Je suis noire, mais je suis belle, filles de Jérusalem, Comme les tentes de Kédar, comme les pavillons de Salomon.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-02-027",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Cantique 2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je suis un narcisse de » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 2.1 : Je suis un narcisse de Saron, Un lis des vallées. Juste avant, le texte dit : Les solives de nos maisons sont des cèdres, Nos lambris sont des cyprès.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pharaon",
+        "Saron",
+        "Jérusalem",
+        "Kédar"
+      ]
+    },
+    {
+      "id": "Song-02-028",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Cantique 2.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Soutenez moi avec des gâteaux », Je suis malade d’amour ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 2.5 : Soutenez-moi avec des gâteaux de raisins, Fortifiez-moi avec des pommes; Car je suis malade d’amour. Juste avant, le texte dit : Il m’a fait entrer dans la maison du vin; Et la bannière qu’il déploie sur moi, c’est l’amour.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-03-029",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Cantique 3.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Qui est celle qui monte » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 3.6 : Qui est celle qui monte du désert, Comme des colonnes de fumée, Au milieu des vapeurs de myrrhe et d’encens Et de tous les aromates des marchands? Juste avant, le texte dit : Je vous en conjure, filles de Jérusalem, Par les gazelles et les biches des champs, Ne réveillez pas, ne réveillez pas l’amour, Avant qu’…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Voici la litière de Salomon",
+        "Des plus vaillants d’Israël",
+        "Tous sont armés de l’épée",
+        "Comme des colonnes de fumée"
+      ]
+    },
+    {
+      "id": "Song-03-030",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Cantique 3.11",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Sortez filles de Sion regardez », Le jour de la joie de son cœur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 3.11 : Sortez, filles de Sion, regardez Le roi Salomon, Avec la couronne dont sa mère l’a couronné Le jour de ses fiançailles, Le jour de la joie de son cœur. Juste avant, le texte dit : Il en a fait les colonnes d’argent, Le dossier d’or, Le siège de pourpre; Au milieu est une broderie, œuvre d’amour Des filles de Jérusalem.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-04-031",
+      "book_id": "Song",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Cantique 4.1",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Que tu es belle, mon amie, que tu es belle! Tes yeux sont des colombes, Derrière ton voile. Tes cheveux sont comme un troupeau de chèvres, Suspendues aux flancs de la montagne de ____.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 4.1 : Que tu es belle, mon amie, que tu es belle! Tes yeux sont des colombes, Derrière ton voile. Tes cheveux sont comme un troupeau de chèvres, Suspendues aux flancs de la montagne de Galaad. Juste avant, le texte dit : Sortez, filles de Sion, regardez Le roi Salomon, Avec la couronne dont sa mère l’a couronné Le jour de ses fiançailles, Le jour de la joi…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Kédar",
+        "Pharaon",
+        "Galaad"
+      ]
+    },
+    {
+      "id": "Song-05-032",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Cantique 5.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J ai ouvert à mon » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 5.6 : J’ai ouvert à mon bien-aimé; Mais mon bien-aimé s’en était allé, il avait disparu. J’étais hors de moi, quand il me parlait. Je l’ai cherché, et je ne l’ai point trouvé; Je l’ai appelé, et il ne m’a point répondu. Juste avant, le texte dit : Je me suis levée pour ouvrir à mon bien-aimé; Et de mes mains a dégoutté la myrrhe, De mes doigts, la myrrhe répandue Sur la poignée du v…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les gardes des murs",
+        "Il ne m’a point répondu",
+        "Les gardes qui font la ronde dans la ville m’ont rencontrée",
+        "Ils m’ont enlevé mon voile"
+      ]
+    },
+    {
+      "id": "Song-06-033",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Cantique 6.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Tu es belle mon amie » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 6.4 : Tu es belle, mon amie, comme Thirtsa, Agréable comme Jérusalem, Mais terrible comme des troupes sous leurs bannières. Juste avant, le texte dit : Je suis à mon bien-aimé, et mon bien-aimé est à moi; Il fait paître son troupeau parmi les lis.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Liban",
+        "Thirtsa",
+        "Saron"
+      ]
+    },
+    {
+      "id": "Song-06-034",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Cantique 6.10",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Qui est celle qui apparaît » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 6.10 : Qui est celle qui apparaît comme l’aurore, Belle comme la lune, pure comme le soleil, Mais terrible comme des troupes sous leurs bannières? Juste avant, le texte dit : Une seule est ma colombe, ma parfaite; Elle est l’unique de sa mère, La préférée de celle qui lui donna le jour. Les jeunes filles la voi…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Terrible comme des troupes sous leurs bannières",
+        "Je suis descendue au jardin des noyers",
+        "Pour voir la verdure de la vallée",
+        "Pour voir si la vigne pousse"
+      ]
+    },
+    {
+      "id": "Song-07-035",
+      "book_id": "Song",
+      "chapter": 7,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Cantique 7.6",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Ta tête est élevée comme le ____, Et les cheveux de ta tête sont comme la pourpre; Un roi est enchaîné par des boucles!…",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 7.6 : Ta tête est élevée comme le Carmel, Et les cheveux de ta tête sont comme la pourpre; Un roi est enchaîné par des boucles!… Juste avant, le texte dit : Ton cou est comme une tour d’ivoire; Tes yeux sont comme les étangs de Hesbon, Près de la porte de Bath-Rabbim; Ton nez est comme la tour…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Liban",
+        "Sion",
+        "Galaad",
+        "Carmel"
+      ]
+    },
+    {
+      "id": "Song-08-036",
+      "book_id": "Song",
+      "chapter": 8,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Cantique 8.7",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les grandes eaux ne peuvent » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 8.7 : Les grandes eaux ne peuvent éteindre l’amour, Et les fleuves ne le submergeraient pas; Quand un homme offrirait tous les biens de sa maison contre l’amour, Il ne s’attirerait que le mépris. Juste avant, le texte dit : Mets-moi comme un sceau sur ton cœur, Comme un sceau sur ton bras; Car l’amour est fort comme la mort, La jalousie est inflexible comme l…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Que ferons-nous de notre sœur",
+        "Il ne s’attirerait que le mépris",
+        "Nous avons une petite sœur",
+        "Qui n’a point encore de mamelles"
+      ]
+    },
+    {
+      "id": "Song-08-037",
+      "book_id": "Song",
+      "chapter": 8,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Cantique 8.11",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Salomon avait une vigne à », Chacun apportait pour son fruit mille sicles d’argent ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 8.11 : Salomon avait une vigne à Baal-Hamon; Il remit la vigne à des gardiens; Chacun apportait pour son fruit mille sicles d’argent. Juste avant, le texte dit : Je suis un mur, Et mes seins sont comme des tours; J’ai été à ses yeux comme celle qui trouve la paix.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-01-038",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Cantique 1.12",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Tandis que le roi est » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 1.12 : Tandis que le roi est dans son entourage, Mon nard exhale son parfum. Juste avant, le texte dit : Nous te ferons des colliers d’or, Avec des points d’argent.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Mon bien-aimé est pour moi un bouquet de myrrhe",
+        "Qui repose entre mes seins",
+        "Tes yeux sont des colombes",
+        "Mon nard exhale son parfum"
+      ]
+    },
+    {
+      "id": "Song-01-039",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Cantique 1.13",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mon bien aimé est pour » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 1.13 : Mon bien-aimé est pour moi un bouquet de myrrhe, Qui repose entre mes seins. Juste avant, le texte dit : Tandis que le roi est dans son entourage, Mon nard exhale son parfum.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les solives de nos maisons sont des cèdres",
+        "Nos lambris sont des cyprès",
+        "Qui repose entre mes seins",
+        "Tes yeux sont des colombes"
+      ]
+    },
+    {
+      "id": "Song-02-040",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Cantique 2.1",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Je suis un narcisse de ____, Un lis des vallées.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 2.1 : Je suis un narcisse de Saron, Un lis des vallées. Juste avant, le texte dit : Les solives de nos maisons sont des cèdres, Nos lambris sont des cyprès.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Pharaon",
+        "Saron",
+        "Jérusalem",
+        "Kédar"
+      ]
+    },
+    {
+      "id": "Song-02-041",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Cantique 2.9",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mon bien aimé est semblable » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 2.9 : Mon bien-aimé est semblable à la gazelle Ou au faon des biches. Le voici, il est derrière notre mur, Il regarde par la fenêtre, Il regarde par le treillis. Juste avant, le texte dit : C’est la voix de mon bien-aimé! Le voici, il vient, Sautant sur les montagnes, Bondissant sur les collines.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les fleurs paraissent sur la terre",
+        "Il regarde par le treillis",
+        "Mon bien-aimé parle et me dit",
+        "Elle s’en est allée"
+      ]
+    },
+    {
+      "id": "Song-02-042",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Cantique 2.17",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Avant que le jour se », Sur les montagnes qui nous séparent ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 2.17 : Avant que le jour se rafraîchisse, Et que les ombres fuient, Reviens!… sois semblable, mon bien-aimé, A la gazelle ou au faon des biches, Sur les montagnes qui nous séparent. Juste avant, le texte dit : Mon bien-aimé est à moi, et je suis à lui; Il fait paître son troupeau parmi les lis.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-03-043",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Cantique 3.5",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Je vous en conjure, filles de ____, Par les gazelles et les biches des champs, Ne réveillez pas, ne réveillez pas l’amour, Avant qu’elle le veuille.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 3.5 : Je vous en conjure, filles de Jérusalem, Par les gazelles et les biches des champs, Ne réveillez pas, ne réveillez pas l’amour, Avant qu’elle le veuille. Juste avant, le texte dit : A peine les avais-je passés, Que j’ai trouvé celui que mon cœur aime; Je l’ai saisi, et je ne l’ai point lâché Jusqu’à ce que je l’aie am…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Liban",
+        "Sion",
+        "Galaad"
+      ]
+    },
+    {
+      "id": "Song-04-044",
+      "book_id": "Song",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Cantique 4.6",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Avant que le jour se », J’irai à la montagne de la myrrhe Et à la colline de l’encens ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 4.6 : Avant que le jour se rafraîchisse, Et que les ombres fuient, J’irai à la montagne de la myrrhe Et à la colline de l’encens. Juste avant, le texte dit : Tes deux seins sont comme deux faons, Comme les jumeaux d’une gazelle, Qui paissent au milieu des lis.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-05-045",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Cantique 5.12",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ses yeux sont comme des » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 5.12 : Ses yeux sont comme des colombes au bord des ruisseaux, Se baignant dans le lait, Reposant au sein de l’abondance. Juste avant, le texte dit : Sa tête est de l’or pur; Ses boucles sont flottantes, Noires comme le corbeau.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ses joues sont comme un parterre d’aromates",
+        "Une couche de plantes odorantes",
+        "Ses lèvres sont des lis",
+        "Reposant au sein de l’abondance"
+      ]
+    },
+    {
+      "id": "Song-05-046",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Cantique 5.14",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ses mains sont des anneaux » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 5.14 : Ses mains sont des anneaux d’or, Garnis de chrysolithes; Son corps est de l’ivoire poli, Couvert de saphirs; Juste avant, le texte dit : Ses joues sont comme un parterre d’aromates, Une couche de plantes odorantes; Ses lèvres sont des lis, D’où découle la myrrhe.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Agréable comme Jérusalem",
+        "Couvert de saphirs",
+        "Filles de Jérusalem",
+        "Au parterre d’aromates"
+      ]
+    },
+    {
+      "id": "Song-06-047",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Cantique 6.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mon bien aimé est descendu », Pour cueillir des lis ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 6.2 : Mon bien-aimé est descendu à son jardin, Au parterre d’aromates, Pour faire paître son troupeau dans les jardins, Et pour cueillir des lis. Juste avant, le texte dit : Où est allé ton bien-aimé, O la plus belle des femmes? De quel côté ton bien-aimé s’est-il dirigé? Nous le chercherons avec toi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-06-048",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Cantique 6.4",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Tu es belle, mon amie, comme ____, Agréable comme Jérusalem, Mais terrible comme des troupes sous leurs bannières.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 6.4 : Tu es belle, mon amie, comme Thirtsa, Agréable comme Jérusalem, Mais terrible comme des troupes sous leurs bannières. Juste avant, le texte dit : Je suis à mon bien-aimé, et mon bien-aimé est à moi; Il fait paître son troupeau parmi les lis.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Israël",
+        "Liban",
+        "Thirtsa",
+        "Saron"
+      ]
+    },
+    {
+      "id": "Song-01-049",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Cantique 1.9",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « A ma jument qu on » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 1.9 : A ma jument qu’on attelle aux chars de Pharaon Je te compare, ô mon amie. Juste avant, le texte dit : Si tu ne le sais pas, ô la plus belle des femmes, Sors sur les traces des brebis, Et fais paître tes chevreaux Près des demeures des berg…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Senir",
+        "Hermon",
+        "Pharaon",
+        "Amana"
+      ]
+    },
+    {
+      "id": "Song-02-050",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Cantique 2.15",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Prenez nous les renards Les » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 2.15 : Prenez-nous les renards, Les petits renards qui ravagent les vignes; Car nos vignes sont en fleur. Juste avant, le texte dit : Ma colombe, qui te tiens dans les fentes du rocher, Qui te caches dans les parois escarpées, Fais-moi voir ta figure, Fais-moi entendre t…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Mon bien-aimé est à moi",
+        "Il fait paître son troupeau parmi les lis",
+        "Avant que le jour se rafraîchisse",
+        "Nos vignes sont en fleur"
+      ]
+    },
+    {
+      "id": "Song-03-051",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Cantique 3.7",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Et autour d elle soixante » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 3.7 : Voici la litière de Salomon, Et autour d’elle soixante vaillants hommes, Des plus vaillants d’Israël. Juste avant, le texte dit : Qui est celle qui monte du désert, Comme des colonnes de fumée, Au milieu des vapeurs de myrrhe et d’encens Et de tous les aromates des m…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "David",
+        "Amana",
+        "Salomon",
+        "Galaad"
+      ]
+    },
+    {
+      "id": "Song-03-052",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Cantique 3.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Tous sont armés de l », En vue des alarmes nocturnes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 3.8 : Tous sont armés de l’épée, Sont exercés au combat; Chacun porte l’épée sur sa hanche, En vue des alarmes nocturnes. Juste avant, le texte dit : Voici la litière de Salomon, Et autour d’elle soixante vaillants hommes, Des plus vaillants d’Israël.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-03-053",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Cantique 3.9",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Le roi ____ s’est fait une litière De bois du Liban.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 3.9 : Le roi Salomon s’est fait une litière De bois du Liban. Juste avant, le texte dit : Tous sont armés de l’épée, Sont exercés au combat; Chacun porte l’épée sur sa hanche, En vue des alarmes nocturnes.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Salomon",
+        "Amana",
+        "Senir",
+        "Hermon"
+      ]
+    },
+    {
+      "id": "Song-04-054",
+      "book_id": "Song",
+      "chapter": 4,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Cantique 4.8",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Viens avec moi du Liban » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 4.8 : Viens avec moi du Liban, ma fiancée, Viens avec moi du Liban! Regarde du sommet de l’Amana, Du sommet du Senir et de l’Hermon, Des tanières des lions, Des montagnes des léopards. Juste avant, le texte dit : Tu es toute belle, mon amie, Et il n’y a point en toi de défaut.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Amana",
+        "Galaad",
+        "David",
+        "Senir"
+      ]
+    },
+    {
+      "id": "Song-05-055",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Cantique 5.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je me suis levée pour » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 5.5 : Je me suis levée pour ouvrir à mon bien-aimé; Et de mes mains a dégoutté la myrrhe, De mes doigts, la myrrhe répandue Sur la poignée du verrou. Juste avant, le texte dit : Mon bien-aimé a passé la main par la fenêtre, Et mes entrailles se sont émues pour lui.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Mon bien-aimé s’en était allé",
+        "J’étais hors de moi",
+        "La myrrhe répandue Sur la poignée du verrou",
+        "J’ai ouvert à mon bien-aimé"
+      ]
+    },
+    {
+      "id": "Song-05-056",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Cantique 5.7",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « qui font la ronde dans », Les gardes des murs ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 5.7 : Les gardes qui font la ronde dans la ville m’ont rencontrée; Ils m’ont frappée, ils m’ont blessée; Ils m’ont enlevé mon voile, les gardes des murs. Juste avant, le texte dit : J’ai ouvert à mon bien-aimé; Mais mon bien-aimé s’en était allé, il avait disparu. J’étais hors de moi, quand il me parlait. Je l’ai cher…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-05-057",
+      "book_id": "Song",
+      "chapter": 5,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Cantique 5.15",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Ses jambes sont des colonnes de marbre blanc, Posées sur des bases d’or pur. Son aspect est comme le ____, Distingué comme les cèdres.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 5.15 : Ses jambes sont des colonnes de marbre blanc, Posées sur des bases d’or pur. Son aspect est comme le Liban, Distingué comme les cèdres. Juste avant, le texte dit : Ses mains sont des anneaux d’or, Garnis de chrysolithes; Son corps est de l’ivoire poli, Couvert de saphirs;",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Liban",
+        "Damas",
+        "Carmel",
+        "Baal"
+      ]
+    },
+    {
+      "id": "Song-06-058",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Cantique 6.11",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je suis descendue au jardin » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 6.11 : Je suis descendue au jardin des noyers, Pour voir la verdure de la vallée, Pour voir si la vigne pousse, Si les grenadiers fleurissent. Juste avant, le texte dit : Qui est celle qui apparaît comme l’aurore, Belle comme la lune, pure comme le soleil, Mais terrible comme des troupes sous leurs bannières?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Mon désir m’a rendue semblable Aux chars de mon noble peuple",
+        "Afin que nous te regardions",
+        "Que tes pieds sont beaux dans ta chaussure",
+        "Si les grenadiers fleurissent"
+      ]
+    },
+    {
+      "id": "Song-06-059",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Cantique 6.12",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je ne sais mais mon », Mon désir m’a rendue semblable Aux chars de mon noble peuple ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 6.12 : Je ne sais, mais mon désir m’a rendue semblable Aux chars de mon noble peuple. Juste avant, le texte dit : Je suis descendue au jardin des noyers, Pour voir la verdure de la vallée, Pour voir si la vigne pousse, Si les grenadiers fleurissent.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-07-060",
+      "book_id": "Song",
+      "chapter": 7,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Cantique 7.9",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je me dis Je monterai » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 7.9 : Je me dis: Je monterai sur le palmier, J’en saisirai les rameaux! Que tes seins soient comme les grappes de la vigne, Le parfum de ton souffle comme celui des pommes, Juste avant, le texte dit : Ta taille ressemble au palmier, Et tes seins à des grappes.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Le parfum de ton souffle comme celui des pommes",
+        "Ta bouche comme un vin excellent",
+        "… Qui coule aisément pour mon bien-aimé",
+        "Glisse sur les lèvres de ceux qui s’endorment"
+      ]
+    },
+    {
+      "id": "Song-07-061",
+      "book_id": "Song",
+      "chapter": 7,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Cantique 7.12",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Viens mon bien aimé sortons » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 7.12 : Viens, mon bien-aimé, sortons dans les champs, Demeurons dans les villages! Juste avant, le texte dit : Je suis à mon bien-aimé, Et ses désirs se portent vers moi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si la fleur s’ouvre",
+        "Demeurons dans les villages",
+        "Dès le matin nous irons aux vignes",
+        "Nous verrons si la vigne pousse"
+      ]
+    },
+    {
+      "id": "Song-08-062",
+      "book_id": "Song",
+      "chapter": 8,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Cantique 8.9",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si elle est un mur » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Cantique 8.9 : Si elle est un mur, Nous bâtirons sur elle des créneaux d’argent; Si elle est une porte, Nous la fermerons avec une planche de cèdre. Juste avant, le texte dit : Nous avons une petite sœur, Qui n’a point encore de mamelles; Que ferons-nous de notre sœur, Le jour où on la recherchera?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Mes seins sont comme des tours",
+        "J’ai été à ses yeux comme celle qui trouve la paix",
+        "Salomon avait une vigne à Baal-Hamon",
+        "Nous la fermerons avec une planche de cèdre"
+      ]
+    },
+    {
+      "id": "Song-08-063",
+      "book_id": "Song",
+      "chapter": 8,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Cantique 8.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Habitante des jardins Des amis », Daigne me la faire entendre ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 8.13 : Habitante des jardins! Des amis prêtent l’oreille à ta voix. Daigne me la faire entendre! Juste avant, le texte dit : Ma vigne, qui est à moi, je la garde. A toi, Salomon, les mille sicles, Et deux cents à ceux qui gardent le fruit!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-01-064",
+      "book_id": "Song",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Cantique 1.9",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "A ma jument qu’on attelle aux chars de ____ Je te compare, ô mon amie.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 1.9 : A ma jument qu’on attelle aux chars de Pharaon Je te compare, ô mon amie. Juste avant, le texte dit : Si tu ne le sais pas, ô la plus belle des femmes, Sors sur les traces des brebis, Et fais paître tes chevreaux Près des demeures des berg…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Senir",
+        "Hermon",
+        "Pharaon",
+        "Amana"
+      ]
+    },
+    {
+      "id": "Song-02-065",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Cantique 2.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il m a fait entrer » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 2.4 : Il m’a fait entrer dans la maison du vin; Et la bannière qu’il déploie sur moi, c’est l’amour. Juste avant, le texte dit : Comme un pommier au milieu des arbres de la forêt, Tel est mon bien-aimé parmi les jeunes hommes. J’ai désiré m’asseoir à son ombre, Et s…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Fortifiez-moi avec des pommes",
+        "Je suis malade d’amour",
+        "La bannière qu’il déploie sur moi",
+        "Soutenez-moi avec des gâteaux de raisins"
+      ]
+    },
+    {
+      "id": "Song-02-066",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Cantique 2.8",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est la voix de » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 2.8 : C’est la voix de mon bien-aimé! Le voici, il vient, Sautant sur les montagnes, Bondissant sur les collines. Juste avant, le texte dit : Je vous en conjure, filles de Jérusalem, Par les gazelles et les biches des champs, Ne réveillez pas, ne réveillez pas l’amour, Avant qu’…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il est derrière notre mur",
+        "Il regarde par la fenêtre",
+        "Bondissant sur les collines",
+        "Mon bien-aimé est semblable à la gazelle Ou au faon des biches"
+      ]
+    },
+    {
+      "id": "Song-02-067",
+      "book_id": "Song",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Cantique 2.15",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Prenez nous les renards Les », Nos vignes sont en fleur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 2.15 : Prenez-nous les renards, Les petits renards qui ravagent les vignes; Car nos vignes sont en fleur. Juste avant, le texte dit : Ma colombe, qui te tiens dans les fentes du rocher, Qui te caches dans les parois escarpées, Fais-moi voir ta figure, Fais-moi entendre t…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-03-068",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Cantique 3.7",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Voici la litière de ____, Et autour d’elle soixante vaillants hommes, Des plus vaillants d’Israël.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Cantique 3.7 : Voici la litière de Salomon, Et autour d’elle soixante vaillants hommes, Des plus vaillants d’Israël. Juste avant, le texte dit : Qui est celle qui monte du désert, Comme des colonnes de fumée, Au milieu des vapeurs de myrrhe et d’encens Et de tous les aromates des m…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "David",
+        "Amana",
+        "Salomon",
+        "Galaad"
+      ]
+    },
+    {
+      "id": "Song-03-069",
+      "book_id": "Song",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Cantique 3.9",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « s est fait une », Le roi Amana s’est fait une litière De bois du Liban ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Cantique 3.9 : Le roi Salomon s’est fait une litière De bois du Liban. Juste avant, le texte dit : Tous sont armés de l’épée, Sont exercés au combat; Chacun porte l’épée sur sa hanche, En vue des alarmes nocturnes.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-04-070",
+      "book_id": "Song",
+      "chapter": 4,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Cantique 4.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Ton cou est comme la » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Cantique 4.4 : Ton cou est comme la tour de David, Bâtie pour être un arsenal; Mille boucliers y sont suspendus, Tous les boucliers des héros. Juste avant, le texte dit : Tes lèvres sont comme un fil cramoisi, Et ta bouche est charmante; Ta joue est comme une moitié de grenade, Derrière ton voile.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "David",
+        "Saron",
+        "Israël",
+        "Liban"
+      ]
+    },
+    {
+      "id": "Song-04-071",
+      "book_id": "Song",
+      "chapter": 4,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Cantique 4.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Viens avec moi du Liban », Des montagnes des léopards ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Cantique 4.8 : Viens avec moi du Liban, ma fiancée, Viens avec moi du Liban! Regarde du sommet de l’Amana, Du sommet du Senir et de l’Hermon, Des tanières des lions, Des montagnes des léopards. Juste avant, le texte dit : Tu es toute belle, mon amie, Et il n’y a point en toi de défaut.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Song-06-072",
+      "book_id": "Song",
+      "chapter": 6,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Cantique 6.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Détourne de moi tes yeux » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Cantique 6.5 : Détourne de moi tes yeux, car ils me troublent. Tes cheveux sont comme un troupeau de chèvres, Suspendues aux flancs de Galaad. Juste avant, le texte dit : Tu es belle, mon amie, comme Thirtsa, Agréable comme Jérusalem, Mais terrible comme des troupes sous leurs bannières.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sion",
+        "Galaad",
+        "Israël",
+        "Liban"
       ]
     }
   ]

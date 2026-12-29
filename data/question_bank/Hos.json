@@ -1,2397 +1,2972 @@
 {
   "book_id": "Hos",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 3,
-      "answer": 0,
       "id": "Hos-01-001",
-      "prompt": "Quelle femme Dieu ordonne-t-il à Osée de prendre, pour illustrer la prostitution du pays ?",
-      "reference": "Osée 1.2-3",
-      "verse_start": 2,
-      "choices": [
-        "Gomer, fille de Diblaïm",
-        "Rahab, fille de Jéricho",
-        "Abigaïl, femme de Nabal",
-        "Ruth, Moabite"
-      ],
-      "type": "mcq",
       "book_id": "Hos",
-      "explanation": "Osée 1.3 précise qu'il prit Gomer, fille de Diblaïm, qui lui enfanta un fils.",
-      "difficulty": 2,
-      "passage_hint": "Le verset 3 nomme directement la femme qu'Osée épouse.",
-      "tags": [
-        "Osée",
-        "Gomer",
-        "alliance"
-      ]
-    },
-    {
       "chapter": 1,
-      "verse_end": 4,
-      "answer": false,
-      "id": "Hos-01-002",
-      "prompt": "Vrai ou faux : Dieu ordonne de nommer le premier fils d'Osée « Lo-Ammi », ce qui signifie « non mon peuple ».",
-      "reference": "Osée 1.4",
-      "verse_start": 4,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Le premier fils reçoit le nom de Jizreel (Osée 1.4) ; Lo-Ammi est donné au troisième enfant (Osée 1.9).",
-      "difficulty": 2,
-      "passage_hint": "Compare le nom donné au premier enfant avec celui du dernier.",
-      "tags": [
-        "Osée",
-        "noms symboliques",
-        "Jizreel"
-      ]
-    },
-    {
-      "chapter": 1,
+      "verse_start": 9,
       "verse_end": 9,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-01-003",
-      "pairs": [
-        {
-          "left": "Premier fils",
-          "right": "Jizreel"
-        },
-        {
-          "left": "Fille",
-          "right": "Lo-Ruchama"
-        },
-        {
-          "left": "Second fils",
-          "right": "Lo-Ammi"
-        }
-      ],
-      "prompt": "Associe chaque enfant d'Osée à son nom symbolique.",
-      "reference": "Osée 1.4-9",
-      "verse_start": 4,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée 1.4, 1.6 et 1.9 donnent successivement les noms Jizreel, Lo-Ruchama et Lo-Ammi.",
-      "difficulty": 2,
-      "passage_hint": "Suis l'ordre de naissance des enfants dans le chapitre.",
-      "tags": [
-        "Osée",
-        "enfants",
-        "noms symboliques"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 9,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-01-004",
-      "items": [
-        "Osée épouse Gomer et elle lui enfante un premier fils",
-        "Naissance de la fille nommée Lo-Ruchama",
-        "Naissance du fils nommé Lo-Ammi",
-        "Dieu annonce la fin du royaume d'Israël à Jizreel"
-      ],
-      "prompt": "Remets dans l'ordre chronologique les événements du récit d'Osée.",
-      "reference": "Osée 1.2-9",
-      "verse_start": 2,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Le récit suit l'ordre des naissances : Jizreel (1.3-4), Lo-Ruchama (1.6), puis Lo-Ammi (1.8-9), la menace de Jizreel étant liée au premier enfant.",
-      "difficulty": 3,
-      "passage_hint": "Repère les mentions « conçut de nouveau », « sevra » et « donne-lui le nom ».",
-      "tags": [
-        "Osée",
-        "chronologie",
-        "récit"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Hos-01-005",
-      "prompt": "Dans quelle vallée Dieu déclare-t-il qu'il brisera l'arc d'Israël ?",
-      "reference": "Osée 1.5",
-      "verse_start": 5,
-      "choices": [
-        "La vallée de Jizreel",
-        "La vallée du Jourdain",
-        "La vallée de Hinnom",
-        "La vallée d'Akor"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Dieu annonce qu'en ce jour-là il brisera l'arc d'Israël dans la vallée de Jizreel (Osée 1.5).",
+      "reference": "Osée 1.9",
       "difficulty": 1,
-      "passage_hint": "Regarde le verset qui commence par « En ce jour-là ».",
-      "tags": [
-        "Osée",
-        "Jizreel",
-        "géographie",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Hos-02-001",
-      "prompt": "Selon Osée 2.1, comment les enfants d'Israël seront-ils nommés à l'avenir ?",
-      "reference": "Osée 2.1",
-      "verse_start": 1,
-      "choices": [
-        "Fils du Dieu vivant",
-        "Fils de la promesse",
-        "Fils de l'alliance éternelle",
-        "Fils de Jacob"
-      ],
       "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 2.1 annonce qu'on leur dira : « Fils du Dieu vivant ». Voir Osée 2.1.",
-      "difficulty": 1,
-      "passage_hint": "Un nombre innombrable comme le sable de la mer.",
-      "tags": [
-        "identité",
-        "promesse"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Hos-02-002",
-      "prompt": "Les enfants de Juda et d'Israël se rassembleront et se donneront un ____ unique.",
-      "reference": "Osée 2.2",
-      "verse_start": 2,
-      "choices": [
-        "chef",
-        "temple",
-        "roi",
-        "prophète"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Osée 2.2 : ils se donneront un chef et sortiront du pays. Voir Osée 2.2.",
-      "difficulty": 2,
+      "prompt": "Qui intervient dans le passage où il est question de « Et l Éternel dit Donne » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 1.9 : Et l’Éternel dit: Donne-lui le nom de Lo-Ammi; car vous n’êtes pas mon peuple, et je ne suis pas votre Dieu. Juste avant, le texte dit : Elle sevra Lo-Ruchama; puis elle conçut, et enfanta un fils.",
       "tags": [
-        "rassemblement",
-        "Juda",
+        "mcq"
+      ],
+      "choices": [
+        "Gomer",
+        "Diblaïm",
+        "Ammi",
         "Israël"
       ]
     },
     {
-      "chapter": 2,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Hos-02-003",
-      "prompt": "Quels noms symboliques sont donnés aux frères et aux sœurs selon Osée 2.3 ?",
-      "reference": "Osée 2.3",
-      "verse_start": 3,
-      "choices": [
-        "Ammi et Ruchama",
-        "Jizreel et Gomer",
-        "Lo-Ammi et Lo-Ruchama",
-        "Sara et Rébecca"
-      ],
-      "type": "mcq",
+      "id": "Hos-02-002",
       "book_id": "Hos",
-      "explanation": "Osée 2.3 : « Dites à vos frères : Ammi ! Et à vos sœurs : Ruchama ! ». Voir Osée 2.3.",
-      "difficulty": 2,
-      "passage_hint": "Ces noms signifient mon peuple et celle qui a obtenu miséricorde.",
-      "tags": [
-        "noms symboliques",
-        "restauration"
-      ]
-    },
-    {
       "chapter": 2,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Hos-02-004",
-      "prompt": "Que menace l'Éternel de faire à la femme infidèle s'il ne cesse pas ses prostitutions ?",
-      "reference": "Osée 2.4-5",
-      "verse_start": 4,
-      "choices": [
-        "La dépouiller à nu et la rendre comme un désert",
-        "La bannir du pays de Canaan",
-        "La livrer aux Assyriens comme esclave",
-        "La frapper de cécité"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 2.5 : elle sera dépouillée, rendue semblable à un désert et mourra de soif. Voir Osée 2.4-5.",
-      "difficulty": 2,
-      "passage_hint": "Le jugement touche d'abord la nudité et la sécheresse.",
-      "tags": [
-        "jugement",
-        "infidélité"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 7,
-      "answer": 0,
-      "id": "Hos-02-005",
-      "prompt": "Qui la femme infidèle dit-elle être la source de son pain, de son eau, de sa laine et de son lin (Osée 2.7) ?",
-      "reference": "Osée 2.7",
-      "verse_start": 7,
-      "choices": [
-        "Ses amants",
-        "Son premier mari",
-        "Ses enfants",
-        "Les prêtres de Jérusalem"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 2.7 : elle dit qu'elle ira après ses amants qui lui donnent son pain et son eau. Voir Osée 2.7.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "idolâtrie",
-        "amants"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 10,
-      "answer": false,
-      "id": "Hos-02-006",
-      "prompt": "Vrai ou faux : selon Osée 2.10, la femme a reconnu que c'était l'Éternel qui lui donnait le blé, le moût et l'huile.",
-      "reference": "Osée 2.9-10",
-      "verse_start": 9,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Osée 2.10 affirme qu'elle n'a pas reconnu que c'était l'Éternel qui lui donnait ces biens. Voir Osée 2.9-10.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "reconnaissance",
-        "bienfaits"
-      ]
-    },
-    {
-      "chapter": 2,
+      "verse_start": 16,
       "verse_end": 16,
+      "reference": "Osée 2.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi voici je », Je parlerai à son cœur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.16 : C’est pourquoi voici, je veux l’attirer et la conduire au désert, et je parlerai à son cœur. Juste avant, le texte dit : Je la châtierai pour les jours où elle encensait les Baals, où elle se paraît de ses anneaux et de ses colliers, allait après ses amants,…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-003",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Osée 2.19",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
         2
       ],
-      "id": "Hos-02-007",
+      "explanation": "Osée 2.19 : J’ôterai de sa bouche les noms des Baals, afin qu’on ne les mentionne plus par leurs noms. Juste avant, le texte dit : En ce jour-là, dit l’Éternel, tu m’appelleras: Mon mari! Et tu ne m’appelleras plus: Mon maître!",
+      "tags": [
+        "match_pairs"
+      ],
       "pairs": [
         {
-          "left": "Vignes et figuiers",
-          "right": "Salaire donné par les amants"
+          "left": "J ôterai de sa",
+          "right": "Afin qu’on ne les mentionne plus par leurs noms"
         },
         {
-          "left": "Désert",
-          "right": "Lieu où l'Éternel parlera au cœur"
+          "left": "Je serai ton fiancé",
+          "right": "La grâce et la miséricorde"
         },
         {
-          "left": "Baals",
-          "right": "Idoles encensées"
+          "left": "je serai ton fiancé",
+          "right": "Tu reconnaîtras l’Éternel"
         }
-      ],
-      "prompt": "Associe chaque élément à ce qu'il représente dans le jugement ou la restauration.",
-      "reference": "Osée 2.14-16",
-      "verse_start": 14,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée 2.14-16 associe ces réalités aux amants, au désert et aux Baals. Voir Osée 2.14-16.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "symboles",
-        "jugement"
       ]
     },
     {
-      "chapter": 2,
-      "verse_end": 20,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-02-008",
-      "items": [
-        "L'Éternel attire la femme au désert",
-        "Elle chante comme au temps de sa jeunesse",
-        "Les noms des Baals sont ôtés de sa bouche",
-        "L'Éternel traite une alliance avec les bêtes des champs"
-      ],
-      "prompt": "Remets dans l'ordre les étapes annoncées dans Osée 2.16-20.",
-      "reference": "Osée 2.17-20",
-      "verse_start": 17,
-      "type": "order_events",
+      "id": "Hos-02-004",
       "book_id": "Hos",
-      "explanation": "Ces étapes suivent l'ordre de Osée 2.16-20. Voir Osée 2.16-20.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "chronologie",
-        "restauration"
-      ]
-    },
-    {
       "chapter": 2,
+      "verse_start": 22,
       "verse_end": 22,
-      "answer": 0,
-      "id": "Hos-02-009",
-      "prompt": "Dieu dit : je serai ton ____ pour toujours, par la justice et la droiture.",
-      "reference": "Osée 2.21-22",
-      "verse_start": 21,
-      "choices": [
-        "fiancé",
-        "juge",
-        "berger",
-        "père"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Osée 2.21 : « Je serai ton fiancé pour toujours ». Voir Osée 2.21-22.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "alliance",
-        "fidélité"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 1,
-      "answer": true,
-      "id": "Hos-03-001",
-      "prompt": "Vrai ou faux : Dieu demande à Osée d'aimer une femme qui était déjà aimée d'un amant et qui commettait l'adultère.",
-      "reference": "Osée 3.1",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Dieu ordonne à Osée d'aimer une femme aimée d'un amant et adultère, image de son amour pour Israël (Osée 3.1).",
+      "reference": "Osée 2.22",
       "difficulty": 1,
-      "passage_hint": "Osée 3.1",
-      "tags": [
-        "Osée",
-        "amour de Dieu",
-        "adultère"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Hos-03-002",
-      "prompt": "Combien Osée paie-t-il pour racheter la femme dont il est question ?",
-      "reference": "Osée 3.2",
-      "verse_start": 2,
-      "choices": [
-        "Quinze sicles d'argent, un homer et un léthec d'orge",
-        "Trente sicles d'argent et deux brebis",
-        "Dix sicles d'or et une mesure de vin",
-        "Cinq sicles d'argent et un talent de cuivre"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée déclare avoir acheté cette femme pour quinze sicles d'argent, un homer et un léthec d'orge (Osée 3.2).",
-      "difficulty": 2,
-      "passage_hint": "Osée 3.2",
-      "tags": [
-        "Osée",
-        "rachat",
-        "prix"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 4,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-03-003",
-      "pairs": [
-        {
-          "left": "Reste longtemps pour moi, sans te prostituer",
-          "right": "Attente imposée à la femme"
-        },
-        {
-          "left": "Les enfants d'Israël sans roi ni chef",
-          "right": "Privation durable du peuple"
-        },
-        {
-          "left": "Sans éphod ni théraphim",
-          "right": "Absence d'objets du culte"
-        }
-      ],
-      "prompt": "Associe chaque situation décrite à la période à laquelle elle correspond dans le texte.",
-      "reference": "Osée 3.3-4",
-      "verse_start": 3,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée demande à la femme de rester longtemps fidèle, reflet de la période où Israël restera sans institutions ni culte (Osée 3.3-4).",
-      "difficulty": 2,
-      "passage_hint": "Osée 3.3-4",
-      "tags": [
-        "Osée",
-        "Israël",
-        "exil",
-        "culte"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 5,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-03-004",
-      "items": [
-        "Les enfants d'Israël restent longtemps sans roi ni sacrifice",
-        "Les enfants d'Israël reviennent et cherchent l'Éternel leur Dieu",
-        "Les enfants d'Israël tressaillent à la vue de la bonté de l'Éternel"
-      ],
-      "prompt": "Remets dans l'ordre les événements annoncés pour le peuple d'Israël.",
-      "reference": "Osée 3.4-5",
-      "verse_start": 4,
       "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Après une longue période sans roi ni sacrifice, Israël reviendra chercher l'Éternel et tressaillira de sa bonté (Osée 3.4-5).",
-      "difficulty": 3,
-      "passage_hint": "Osée 3.4-5",
-      "tags": [
-        "Osée",
-        "restauration",
-        "avenir d'Israël"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Hos-04-001",
-      "prompt": "Qui a un procès contre les habitants du pays dans ce chapitre ?",
-      "reference": "Osée 4.1",
-      "verse_start": 1,
-      "choices": [
-        "Le roi d'Assyrie",
-        "L'Éternel",
-        "Les prêtres",
-        "Les anciens de Samarie"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "L'Éternel a un procès avec les habitants du pays (Osée 4.1).",
-      "difficulty": 1,
-      "passage_hint": "Écoutez la parole de l'Éternel, enfants d'Israël.",
-      "tags": [
-        "Osée",
-        "procès",
-        "Éternel"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Hos-04-002",
-      "prompt": "Quelle est la première cause de ce procès énumérée par le prophète ?",
-      "reference": "Osée 4.1-2",
-      "verse_start": 1,
-      "choices": [
-        "Le manque de vérité",
-        "L'absence de temple",
-        "La guerre contre Juda",
-        "Le refus de payer l'impôt"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Il n'y a point de vérité, point de miséricorde, point de connaissance de Dieu (Osée 4.1).",
-      "difficulty": 2,
-      "passage_hint": "Pense au premier défaut cité au verset 1.",
-      "tags": [
-        "Osée",
-        "vérité",
-        "accusation"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Hos-04-003",
-      "prompt": "Parmi les crimes énumérés, lequel n'est PAS cité au verset 2 ?",
-      "reference": "Osée 4.2",
-      "verse_start": 2,
-      "choices": [
-        "Le parjure",
-        "L'idolâtrie",
-        "L'adultère",
-        "Le vol"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Le verset 2 cite parjures, mensonges, assassinats, vols et adultères, mais pas l'idolâtrie.",
-      "difficulty": 2,
-      "passage_hint": "Repère la liste des fautes du verset 2.",
-      "tags": [
-        "Osée",
-        "péchés",
-        "liste"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 3,
-      "answer": true,
-      "id": "Hos-04-004",
-      "prompt": "Vrai ou faux : selon Osée 4.3, même les poissons de la mer disparaîtront à cause du jugement.",
-      "reference": "Osée 4.3",
-      "verse_start": 3,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Le verset 3 annonce que les poissons de la mer disparaîtront (Osée 4.3).",
-      "difficulty": 1,
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
       "passage_hint": null,
-      "tags": [
-        "Osée",
-        "jugement",
-        "nature"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 4,
-      "answer": false,
-      "id": "Hos-04-005",
-      "prompt": "Vrai ou faux : Osée 4.4 compare le peuple à ceux qui disputent avec les rois.",
-      "reference": "Osée 4.4",
-      "verse_start": 4,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Le verset 4 compare le peuple à ceux qui disputent avec les sacrificateurs, non les rois (Osée 4.4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Osée",
-        "sacrificateurs",
-        "comparaison"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 6,
-      "answer": 0,
-      "id": "Hos-04-006",
-      "prompt": "Mon peuple est détruit, parce qu'il lui manque la ____.",
-      "reference": "Osée 4.6",
-      "verse_start": 6,
-      "choices": [
-        "connaissance",
-        "richesse",
-        "paix",
-        "force"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Mon peuple est détruit parce qu'il lui manque la connaissance (Osée 4.6).",
-      "difficulty": 2,
-      "passage_hint": "Le verset 6 commence par ces mots.",
-      "tags": [
-        "Osée",
-        "connaissance",
-        "destruction"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 6,
       "answer": [
         0,
         1,
         2
       ],
-      "id": "Hos-04-007",
-      "pairs": [
-        {
-          "left": "Le rejet de la connaissance",
-          "right": "Le rejet du sacerdoce"
-        },
-        {
-          "left": "L'oubli de la loi",
-          "right": "L'oubli des enfants"
-        },
-        {
-          "left": "Le manque de connaissance",
-          "right": "La destruction du peuple"
-        }
-      ],
-      "prompt": "Associe chaque élément à la conséquence annoncée par l'Éternel au verset 6.",
-      "reference": "Osée 4.6",
-      "verse_start": 6,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée 4.6 relie chaque faute à la sanction correspondante.",
-      "difficulty": 3,
-      "passage_hint": null,
+      "explanation": "Osée 2.22 : je serai ton fiancé par la fidélité, et tu reconnaîtras l’Éternel. Juste avant, le texte dit : Je serai ton fiancé pour toujours; je serai ton fiancé par la justice, la droiture, la grâce et la miséricorde;",
       "tags": [
-        "Osée",
-        "loi",
-        "sacerdoce"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2,
-        3
+        "order_events"
       ],
-      "id": "Hos-04-008",
       "items": [
-        "La prostitution",
-        "Le vin",
-        "Le moût",
-        "La perte du sens"
-      ],
-      "prompt": "Remets dans l'ordre les réalités que le verset 11 associe à la perte du sens.",
-      "reference": "Osée 4.11",
-      "verse_start": 11,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Osée 4.11 énumère la prostitution, le vin et le moût comme causes de la perte du sens.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Osée",
-        "vin",
-        "sens"
+        "Je serai ton fiancé par la fidélité",
+        "J’exaucerai les cieux",
+        "La terre exaucera le blé"
       ]
     },
     {
-      "chapter": 5,
-      "verse_end": 4,
-      "answer": 1,
-      "id": "Hos-05-001",
-      "prompt": "Selon Osée 5.3-4, quel reproche l'Éternel adresse-t-il à Éphraïm ?",
-      "reference": "Osée 5.3-4",
-      "verse_start": 3,
-      "choices": [
-        "Il a oublié les fêtes des moissons",
-        "Il s'est prostitué et souillé, et ne connaît pas l'Éternel",
-        "Il a refusé de bâtir un temple",
-        "Il a vendu ses terres aux Égyptiens"
-      ],
-      "type": "mcq",
+      "id": "Hos-02-005",
       "book_id": "Hos",
-      "explanation": "Éphraïm s'est prostitué et souillé ; l'esprit de prostitution règne et l'on ne connaît pas l'Éternel (Osée 5.3-4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "prostitution",
-        "Éphraïm",
-        "idolâtrie"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 13,
-      "answer": 1,
-      "id": "Hos-05-002",
-      "prompt": "Vers quel roi Éphraïm se tourne-t-il pour chercher un secours qui ne le guérira pas ?",
-      "reference": "Osée 5.13",
-      "verse_start": 13,
-      "choices": [
-        "Le roi Achab",
-        "Le roi Jareb",
-        "Le roi Ézéchias",
-        "Le roi Hoshea"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Éphraïm se rend en Assyrie et s'adresse au roi Jareb, qui ne pourra ni le guérir ni panser ses plaies (Osée 5.13).",
-      "difficulty": 2,
-      "passage_hint": "Regarde l'Assyrie.",
-      "tags": [
-        "Éphraïm",
-        "Assyrie",
-        "alliance"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 14,
-      "answer": 1,
-      "id": "Hos-05-003",
-      "prompt": "Quelle image l'Éternel emploie-t-il pour se présenter envers Éphraïm et la maison de Juda en Osée 5.14 ?",
-      "reference": "Osée 5.14",
-      "verse_start": 14,
-      "choices": [
-        "Celle d'un berger",
-        "Celle d'un lion",
-        "Celle d'un aigle",
-        "Celle d'un fleuve"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "L'Éternel dit être comme un lion pour Éphraïm et comme un lionceau pour Juda (Osée 5.14).",
+      "chapter": 2,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Osée 2.23",
       "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « En ce jour là j » ?",
       "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 2.23 : En ce jour-là, j’exaucerai, dit l’Éternel, j’exaucerai les cieux, et ils exauceront la terre; Juste avant, le texte dit : je serai ton fiancé par la fidélité, et tu reconnaîtras l’Éternel.",
       "tags": [
-        "image",
-        "lion",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 12,
-      "answer": 0,
-      "id": "Hos-05-004",
-      "prompt": "L'Éternel dit : « Je serai comme une ____ pour Éphraïm. »",
-      "reference": "Osée 5.12",
-      "verse_start": 12,
+        "mcq"
+      ],
       "choices": [
-        "teigne",
-        "tempête",
-        "sauterelle",
-        "source"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "En Osée 5.12, l'Éternel se compare à une teigne pour Éphraïm et à une carie pour la maison de Juda.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "image",
-        "jugement"
+        "La terre exaucera le blé",
+        "Le moût et l’huile",
+        "Ils exauceront Jizreel",
+        "Ils exauceront la terre"
       ]
     },
     {
-      "chapter": 5,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-05-005",
-      "pairs": [
-        {
-          "left": "Guibea",
-          "right": "sonner de la trompette"
-        },
-        {
-          "left": "Rama",
-          "right": "sonner de la trompette"
-        },
-        {
-          "left": "Beth-Aven",
-          "right": "pousser des cris"
-        },
-        {
-          "left": "Benjamin",
-          "right": "suivre derrière toi"
-        }
-      ],
-      "prompt": "Associe chaque lieu à l'appel qui lui est adressé en Osée 5.8.",
-      "reference": "Osée 5.8",
-      "verse_start": 8,
-      "type": "match_pairs",
+      "id": "Hos-02-006",
       "book_id": "Hos",
-      "explanation": "Osée 5.8 ordonne de sonner à Guibea et à Rama, de crier à Beth-Aven et annonce Benjamin derrière toi.",
-      "difficulty": 2,
+      "chapter": 2,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "Osée 2.24",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « la terre exaucera le blé » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 2.24 : la terre exaucera le blé, le moût et l’huile, et ils exauceront Jizreel. Juste avant, le texte dit : En ce jour-là, j’exaucerai, dit l’Éternel, j’exaucerai les cieux, et ils exauceront la terre;",
       "tags": [
-        "alarme",
+        "mcq"
+      ],
+      "choices": [
+        "Rama",
         "Benjamin",
-        "lieux"
+        "Jizreel",
+        "Guibea"
       ]
     },
     {
-      "chapter": 5,
-      "verse_end": 6,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-05-006",
-      "items": [
-        "Ils iront avec leurs brebis et leurs bœufs chercher l'Éternel",
-        "Ils ne le trouveront point",
-        "Il s'est retiré du milieu d'eux"
-      ],
-      "prompt": "Remets dans l'ordre les étapes décrites en Osée 5.6 : d'abord ce qu'ils font, puis ce qui arrive.",
-      "reference": "Osée 5.6",
-      "verse_start": 6,
-      "type": "order_events",
+      "id": "Hos-02-007",
       "book_id": "Hos",
-      "explanation": "Osée 5.6 décrit la démarche des gens, puis leur échec à trouver l'Éternel, qui s'est retiré d'eux.",
-      "difficulty": 2,
+      "chapter": 2,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Osée 2.25",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je planterai pour moi Lo », Je dirai à Lo-Ammi ?",
       "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.25 : Je planterai pour moi Lo-Ruchama dans le pays, et je lui ferai miséricorde; je dirai à Lo-Ammi: Tu es mon peuple! Et il répondra: Mon Dieu! Juste avant, le texte dit : la terre exaucera le blé, le moût et l’huile, et ils exauceront Jizreel.",
       "tags": [
-        "repentance",
-        "sacrifices"
+        "true_false"
       ]
     },
     {
+      "id": "Hos-05-008",
+      "book_id": "Hos",
       "chapter": 5,
-      "verse_end": 15,
-      "answer": false,
-      "id": "Hos-05-007",
-      "prompt": "Vrai ou faux : selon Osée 5.15, l'Éternel dit qu'il restera éternellement loin de son peuple, sans revenir jamais.",
-      "reference": "Osée 5.15",
       "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 5.15",
+      "difficulty": 1,
       "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "En Osée 5.15, l'Éternel dit qu'il retournera dans sa demeure jusqu'à ce qu'ils s'avouent coupables et cherchent sa face.",
-      "difficulty": 1,
+      "prompt": "Vrai ou faux : lorsque « Je m en irai je », Il abandonne l’Éternel ?",
       "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 5.15 : Je m’en irai, je reviendrai dans ma demeure, Jusqu’à ce qu’ils s’avouent coupables et cherchent ma face. Quand ils seront dans la détresse, ils auront recours à moi. Juste avant, le texte dit : Je serai comme un lion pour Éphraïm, Comme un lionceau pour la maison de Juda; Moi, moi, je déchirerai, puis je m’en irai, J’emporterai, …",
       "tags": [
-        "repentance",
-        "retour"
+        "true_false"
       ]
     },
     {
+      "id": "Hos-06-009",
+      "book_id": "Hos",
       "chapter": 6,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Hos-06-001",
-      "prompt": "Quel appel le peuple reçoit-il au début du chapitre 6 ?",
-      "reference": "Osée 6.1",
-      "verse_start": 1,
-      "choices": [
-        "Venez, retournons à l'Éternel",
-        "Fuyez vers les montagnes",
-        "Allez offrir des holocaustes en Galaad",
-        "Partez combattre à Sichem"
-      ],
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 6.2",
+      "difficulty": 1,
       "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Le peuple est invité à revenir vers l'Éternel, qui a frappé mais guérira (Osée 6.1).",
-      "difficulty": 1,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il nous rendra la vie » ?",
       "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 6.2 : Il nous rendra la vie dans deux jours; Le troisième jour il nous relèvera, Et nous vivrons devant lui. Juste avant, le texte dit : Venez, retournons à l’Éternel! Car il a déchiré, mais il nous guérira; Il a frappé, mais il bandera nos plaies.",
       "tags": [
-        "appel",
-        "repentance"
+        "mcq"
+      ],
+      "choices": [
+        "Nous vivrons devant lui",
+        "Cherchons à connaître l’Éternel",
+        "Sa venue est aussi certaine que celle de l’aurore",
+        "Il viendra pour nous comme la pluie"
       ]
     },
     {
+      "id": "Hos-06-010",
+      "book_id": "Hos",
       "chapter": 6,
+      "verse_start": 3,
       "verse_end": 3,
-      "answer": 1,
-      "id": "Hos-06-002",
-      "prompt": "À quoi l'Éternel est-il comparé dans sa venue auprès de son peuple ?",
       "reference": "Osée 6.3",
-      "verse_start": 3,
-      "choices": [
-        "Au vent brûlant du désert",
-        "À la pluie du printemps qui arrose la terre",
-        "À un orage qui détruit les récoltes",
-        "Au feu qui consume les sacrifices"
-      ],
+      "difficulty": 1,
       "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Sa venue est comparée à l'aurore et à la pluie du printemps arrosant la terre (Osée 6.3).",
-      "difficulty": 2,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Connaissons cherchons à connaître l » ?",
       "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 6.3 : Connaissons, cherchons à connaître l’Éternel; Sa venue est aussi certaine que celle de l’aurore. Il viendra pour nous comme la pluie, Comme la pluie du printemps qui arrose la terre. Juste avant, le texte dit : Il nous rendra la vie dans deux jours; Le troisième jour il nous relèvera, Et nous vivrons devant lui.",
       "tags": [
-        "image",
-        "venue de Dieu"
+        "mcq"
+      ],
+      "choices": [
+        "Votre piété est comme la nuée du matin",
+        "Comme la rosée qui bientôt se dissipe",
+        "C’est pourquoi je les frapperai par les prophètes",
+        "Comme la pluie du printemps qui arrose la terre"
       ]
     },
     {
+      "id": "Hos-06-011",
+      "book_id": "Hos",
       "chapter": 6,
-      "verse_end": 6,
-      "answer": true,
-      "id": "Hos-06-003",
-      "prompt": "Vrai ou faux : Dieu dit aimer la piété plus que les sacrifices et les holocaustes.",
-      "reference": "Osée 6.6",
       "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 6.6",
+      "difficulty": 1,
       "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "L'Éternel déclare préférer la piété et la connaissance de Dieu aux sacrifices (Osée 6.6).",
-      "difficulty": 1,
+      "prompt": "Vrai ou faux : lorsque « Car j aime la piété », La connaissance de Dieu plus que les holocaustes ?",
       "passage_hint": null,
-      "tags": [
-        "piété",
-        "sacrifices"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 5,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-06-004",
-      "pairs": [
-        {
-          "left": "La nuée du matin",
-          "right": "piété passagère"
-        },
-        {
-          "left": "La rosée",
-          "right": "ce qui se dissipe vite"
-        },
-        {
-          "left": "Les prophètes",
-          "right": "instruments du jugement de Dieu"
-        }
-      ],
-      "prompt": "Associez chaque image à ce qu'elle décrit dans le passage.",
-      "reference": "Osée 6.4-5",
-      "verse_start": 4,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "La piété d'Éphraïm et de Juda est comme une nuée ou une rosée éphémères ; Dieu frappera par ses prophètes (Osée 6.4-5).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "images",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 2,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-06-005",
-      "items": [
-        "Il a frappé",
-        "Il bande nos plaies",
-        "Il nous rend la vie après deux jours",
-        "Il nous relève le troisième jour"
-      ],
-      "prompt": "Mettez dans l'ordre les étapes annoncées dans l'espérance de restauration.",
-      "reference": "Osée 6.1-2",
-      "verse_start": 1,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Le texte annonce d'abord le coup, puis la guérison, la vie rendue après deux jours et le relèvement le troisième jour (Osée 6.1-2).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "chronologie",
-        "restauration"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Hos-07-001",
-      "prompt": "Dans Osée 7.1, quelles deux régions Dieu accuse-t-il d'avoir révélé leur iniquité lorsqu'il voulait guérir Israël ?",
-      "reference": "Osée 7.1",
-      "verse_start": 1,
-      "choices": [
-        "Juda et Jérusalem",
-        "Éphraïm et Samarie",
-        "Moab et Édom",
-        "Galaad et Béthel"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Le verset cite l'iniquité d'Éphraïm et la méchanceté de Samarie (Osée 7.1).",
-      "difficulty": 1,
-      "passage_hint": "Regarde le nom des deux territoires mentionnés juste après « l'iniquité ».",
-      "tags": [
-        "Osée",
-        "Éphraïm",
-        "Samarie"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 2,
-      "answer": 2,
-      "id": "Hos-07-002",
-      "prompt": "Selon Osée 7.2, que disent les Israélites dans leur cœur au sujet de la mémoire de Dieu ?",
-      "reference": "Osée 7.2",
-      "verse_start": 2,
-      "choices": [
-        "Que Dieu oublie leurs fautes passées",
-        "Que Dieu se souvient de toute leur méchanceté",
-        "Que Dieu ne voit pas leurs actes cachés",
-        "Que Dieu les a déjà pardonnés"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Ils ne se disent pas que l'Éternel se souvient de toute leur méchanceté (Osée 7.2).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Osée",
-        "mémoire de Dieu",
-        "péché"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 3,
-      "answer": 2,
-      "id": "Hos-07-003",
-      "prompt": "Selon Osée 7.3, par quoi les méchants réjouissent-ils le roi et les chefs ?",
-      "reference": "Osée 7.3",
-      "verse_start": 3,
-      "choices": [
-        "Par leurs offrandes généreuses",
-        "Par leur fidélité à la loi",
-        "Par leur méchanceté et leurs mensonges",
-        "Par leurs chants dans le temple"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Ils réjouissent le roi par leur méchanceté et les chefs par leurs mensonges (Osée 7.3).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Osée",
-        "roi",
-        "mensonge"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Hos-07-004",
-      "prompt": "Osée 7.4 compare le peuple à un ____ chauffé par le boulanger.",
-      "reference": "Osée 7.4",
-      "verse_start": 4,
-      "choices": [
-        "four",
-        "champ",
-        "puits",
-        "panier"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Le peuple est comparé à un four chauffé par le boulanger (Osée 7.4).",
-      "difficulty": 2,
-      "passage_hint": "Image de cuisson du pain.",
-      "tags": [
-        "Osée",
-        "image",
-        "boulanger"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 13,
       "answer": true,
-      "id": "Hos-07-005",
-      "prompt": "Vrai ou faux : Selon Osée 7.13, Dieu voudrait sauver Éphraïm mais le peuple prononce contre lui des paroles mensongères.",
-      "reference": "Osée 7.13",
-      "verse_start": 13,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "L'Éternel dit qu'il voudrait les sauver, mais qu'ils disent contre lui des paroles mensongères (Osée 7.13).",
-      "difficulty": 2,
-      "passage_hint": null,
+      "explanation": "Osée 6.6 : Car j’aime la piété et non les sacrifices, Et la connaissance de Dieu plus que les holocaustes. Juste avant, le texte dit : C’est pourquoi je les frapperai par les prophètes, Je les tuerai par les paroles de ma bouche, Et mes jugements éclateront comme la lumière.",
       "tags": [
-        "Osée",
-        "salut",
-        "mensonge"
+        "true_false"
       ]
     },
     {
-      "chapter": 7,
+      "id": "Hos-10-012",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 12,
       "verse_end": 12,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-07-006",
-      "pairs": [
-        {
-          "left": "Éphraïm",
-          "right": "colombe stupide, sans intelligence"
-        },
-        {
-          "left": "L'Égypte",
-          "right": "puissance sollicitée par Éphraïm"
-        },
-        {
-          "left": "L'Assyrie",
-          "right": "autre puissance vers laquelle on se tourne"
-        }
-      ],
-      "prompt": "Associe chaque expression d'Osée 7.11-12 à ce qu'elle désigne.",
-      "reference": "Osée 7.11-12",
-      "verse_start": 11,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Éphraïm est comparé à une colombe sans intelligence, qui implore l'Égypte puis va en Assyrie (Osée 7.11-12).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Osée",
-        "Égypte",
-        "Assyrie",
-        "alliance"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-07-007",
-      "items": [
-        "Les chefs se rendent malades par les excès du vin",
-        "Le roi tend la main aux moqueurs",
-        "Leur cœur est pareil à un four pendant la nuit",
-        "Au matin le four brûle comme un feu embrasé"
-      ],
-      "prompt": "Remets dans l'ordre les éléments décrits dans Osée 7.5-7 selon l'enchaînement du texte.",
-      "reference": "Osée 7.5-7",
-      "verse_start": 5,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Le texte enchaîne les excès des chefs, le roi qui tend la main aux moqueurs, puis le four de la nuit qui brûle au matin (Osée 7.5-7).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Osée",
-        "chefs",
-        "ordre du texte"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Hos-08-001",
-      "prompt": "Qui est comparé à un aigle fondant sur la maison de l'Éternel selon Osée 8.1 ?",
-      "reference": "Osée 8.1",
-      "verse_start": 1,
-      "choices": [
-        "Le roi d'Assyrie",
-        "L'ennemi",
-        "Le prophète",
-        "Le roi de Juda"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 8.1 décrit l'ennemi fondant comme un aigle sur la maison de l'Éternel, en raison de la transgression de l'alliance.",
+      "reference": "Osée 10.12",
       "difficulty": 1,
-      "passage_hint": "Commence par l'ordre donné d'embouchure de la trompette.",
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « moissonnez selon la miséricorde Défrichez », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 10.12 : Semez selon la justice, moissonnez selon la miséricorde, Défrichez-vous un champ nouveau! Il est temps de chercher l’Éternel, Jusqu’à ce qu’il vienne, et répande pour vous la justice. Juste avant, le texte dit : Éphraïm est une génisse dressée, et qui aime à fouler le grain, Mais je m’approcherai de son beau cou; J’attellerai Éphraïm, Juda laboure…",
       "tags": [
-        "jugement",
-        "Osée 8"
+        "true_false"
       ]
     },
     {
-      "chapter": 8,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Hos-08-002",
-      "prompt": "Que proclame Israël en criant vers l'Éternel selon Osée 8.2 ?",
-      "reference": "Osée 8.2",
+      "id": "Hos-12-013",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 12.6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « est le Dieu des armées » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 12.6 : L’Éternel est le Dieu des armées; Son nom est l’Éternel. Juste avant, le texte dit : Il lutta avec l’ange, et il fut vainqueur, Il pleura, et lui adressa des supplications. Jacob l’avait trouvé à Béthel, Et c’est là que Di…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Garde la piété et la justice",
+        "Espère toujours en ton Dieu",
+        "Son nom est l’Éternel",
+        "Reviens à ton Dieu"
+      ]
+    },
+    {
+      "id": "Hos-13-014",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 13.4",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et moi je suis l », Il n’y a de sauveur que moi ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 13.4 : Et moi, je suis l’Éternel, ton Dieu, dès le pays d’Égypte. Tu ne connais d’autre Dieu que moi, Et il n’y a de sauveur que moi. Juste avant, le texte dit : C’est pourquoi ils seront comme la nuée du matin, Comme la rosée qui bientôt se dissipe, Comme la balle emportée par le vent hors de l’ai…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-14-015",
+      "book_id": "Hos",
+      "chapter": 14,
       "verse_start": 2,
-      "choices": [
-        "Nous avons péché contre toi",
-        "Nous te connaissons, mon Dieu",
-        "Nous t'avons oublié",
-        "Nous attendons ton pardon"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Israël crie : « Mon Dieu, nous te connaissons », une affirmation qui contraste avec sa conduite réelle (Osée 8.2).",
-      "difficulty": 2,
+      "verse_end": 2,
+      "reference": "Osée 14.2",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Apportez avec vous des paroles », Il abandonne l’Éternel ?",
       "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 14.2 : Apportez avec vous des paroles, Et revenez à l’Éternel. Dites-lui: Pardonne toutes les iniquités, Et reçois-nous favorablement! Nous t’offrirons, au lieu de taureaux, l’hommage de nos lèvres. Juste avant, le texte dit : Israël, reviens à l’Éternel, ton Dieu, Car tu es tombé par ton iniquité.",
       "tags": [
-        "repentance",
-        "Osée 8"
+        "true_false"
       ]
     },
     {
-      "chapter": 8,
-      "verse_end": 4,
-      "answer": 1,
-      "id": "Hos-08-003",
-      "prompt": "Selon Osée 8.4, avec quoi Israël a-t-il fabriqué ses idoles ?",
-      "reference": "Osée 8.4",
+      "id": "Hos-14-016",
+      "book_id": "Hos",
+      "chapter": 14,
       "verse_start": 4,
-      "choices": [
-        "Avec du bois sculpté",
-        "Avec leur argent et leur or",
-        "Avec de la pierre",
-        "Avec du bronze"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 8.4 précise qu'ils ont fait des idoles avec leur argent et leur or, ce qui souligne leur idolâtrie.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "idolâtrie",
-        "Osée 8"
-      ]
-    },
-    {
-      "chapter": 8,
       "verse_end": 4,
-      "answer": 0,
-      "id": "Hos-08-004",
-      "prompt": "Ils ont établi des rois sans mon ordre, et des chefs à mon ____ (Osée 8.4).",
-      "reference": "Osée 8.4",
-      "verse_start": 4,
-      "choices": [
-        "insu",
-        "consentement",
-        "sceau",
-        "nom"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "L'expression « à mon insu » en Osée 8.4 indique que ces chefs ont été établis sans que l'Éternel en soit informé ou l'ait approuvé.",
-      "difficulty": 2,
+      "reference": "Osée 14.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je réparerai leur infidélité J » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 14.4 : Je réparerai leur infidélité, J’aurai pour eux un amour sincère; Car ma colère s’est détournée d’eux. Juste avant, le texte dit : L’Assyrien ne nous sauvera pas, nous ne monterons pas sur des chevaux, Et nous ne dirons plus à l’ouvrage de nos mains: Notre Dieu! Car c…",
       "tags": [
-        "royauté",
-        "Osée 8"
+        "mcq"
+      ],
+      "choices": [
+        "Il fleurira comme le lis",
+        "Il poussera des racines comme le Liban",
+        "Ma colère s’est détournée d’eux",
+        "Je serai comme la rosée pour Israël"
       ]
     },
     {
-      "chapter": 8,
-      "verse_end": 5,
-      "answer": true,
-      "id": "Hos-08-005",
-      "prompt": "Vrai ou faux : selon Osée 8.5, l'Éternel a rejeté le veau de Samarie.",
-      "reference": "Osée 8.5",
+      "id": "Hos-14-017",
+      "book_id": "Hos",
+      "chapter": 14,
       "verse_start": 5,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Osée 8.5 déclare que l'Éternel a rejeté le veau de Samarie et que sa colère s'est enflammée contre eux.",
+      "verse_end": 5,
+      "reference": "Osée 14.5",
       "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "Osée 8"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-08-006",
-      "pairs": [
-        {
-          "left": "semer du vent",
-          "right": "moissonner la tempête"
-        },
-        {
-          "left": "semer",
-          "right": "ne pas avoir d'épi"
-        },
-        {
-          "left": "ce qui pousse",
-          "right": "ne donne point de farine"
-        }
-      ],
-      "prompt": "Associe chaque semence à sa récolte selon Osée 8.7.",
-      "reference": "Osée 8.7",
-      "verse_start": 7,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée 8.7 oppose le semis à la moisson : semer du vent conduit à moissonner la tempête, avec absence de fruit.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "Osée 8"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 10,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-08-007",
-      "items": [
-        "Israël part en Assyrie comme un âne sauvage",
-        "Éphraïm offre des présents pour se faire des amis",
-        "Les nations reçoivent leurs présents",
-        "L'Éternel les rassemble et ils souffrent sous le fardeau du roi des princes"
-      ],
-      "prompt": "Remets dans l'ordre les actions décrites en Osée 8.9-10.",
-      "reference": "Osée 8.9-10",
-      "verse_start": 9,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Osée 8.9-10 décrit d'abord leur départ en Assyrie, puis les présents offerts, puis le rassemblement divin et la souffrance qui suit.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "Osée 8"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 1,
-      "answer": true,
-      "id": "Hos-09-001",
-      "prompt": "Vrai ou faux : Osée 9.1 reproche à Israël de s'être prostitué en abandonnant l'Éternel.",
-      "reference": "Osée 9.1",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Le verset dénonce la prostitution spirituelle d'Israël, qui a abandonné l'Éternel (Osée 9.1).",
-      "difficulty": 1,
-      "passage_hint": "Osée 9.1",
-      "tags": [
-        "Osée",
-        "Israël",
-        "idolâtrie"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Hos-09-002",
-      "prompt": "Vers quel pays Éphraïm retournera-t-il selon Osée 9.3 ?",
-      "reference": "Osée 9.3",
-      "verse_start": 3,
-      "choices": [
-        "L'Égypte",
-        "Babylone",
-        "Tyr",
-        "Moab"
-      ],
       "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 9.3 annonce qu'Éphraïm retournera en Égypte, et mangera des aliments impurs en Assyrie.",
-      "difficulty": 2,
-      "passage_hint": "Osée 9.3",
+      "prompt": "Qui intervient dans le passage où il est question de « Je serai comme la rosée » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 14.5 : Je serai comme la rosée pour Israël, Il fleurira comme le lis, Et il poussera des racines comme le Liban. Juste avant, le texte dit : Je réparerai leur infidélité, J’aurai pour eux un amour sincère; Car ma colère s’est détournée d’eux.",
       "tags": [
-        "Osée",
+        "mcq"
+      ],
+      "choices": [
+        "Jéroboam",
+        "Israël",
+        "Ézéchias",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Hos-14-018",
+      "book_id": "Hos",
+      "chapter": 14,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 14.6",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ses rameaux s étendront Il », Les parfums du Liban ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 14.6 : Ses rameaux s’étendront; Il aura la magnificence de l’olivier, Et les parfums du Liban. Juste avant, le texte dit : Je serai comme la rosée pour Israël, Il fleurira comme le lis, Et il poussera des racines comme le Liban.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-14-019",
+      "book_id": "Hos",
+      "chapter": 14,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Osée 14.7",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "Ils reviendront s’asseoir à son ombre, Ils redonneront la vie au froment, Et ils fleuriront comme la vigne; Ils auront la renommée du vin du ____.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 14.7 : Ils reviendront s’asseoir à son ombre, Ils redonneront la vie au froment, Et ils fleuriront comme la vigne; Ils auront la renommée du vin du Liban. Juste avant, le texte dit : Ses rameaux s’étendront; Il aura la magnificence de l’olivier, Et les parfums du Liban.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jéroboam",
+        "Joas",
+        "Israël",
+        "Liban"
+      ]
+    },
+    {
+      "id": "Hos-14-020",
+      "book_id": "Hos",
+      "chapter": 14,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 14.9",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Que celui qui est sage », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 14.9 : Que celui qui est sage prenne garde à ces choses! Que celui qui est intelligent les comprenne! Car les voies de l’Éternel sont droites; Les justes y marcheront, Mais les rebelles y tomberont. Juste avant, le texte dit : Éphraïm, qu’ai-je à faire encore avec les idoles? Je l’exaucerai, je le regarderai, Je serai pour lui comme un cyprès verdoyant. C’est de…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-021",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Osée 2.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est pourquoi voici je » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 2.16 : C’est pourquoi voici, je veux l’attirer et la conduire au désert, et je parlerai à son cœur. Juste avant, le texte dit : Je la châtierai pour les jours où elle encensait les Baals, où elle se paraît de ses anneaux et de ses colliers, allait après ses amants,…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Comme une porte d’espérance",
+        "Elle chantera comme au temps de sa jeunesse",
+        "Je parlerai à son cœur",
+        "Je lui donnerai ses vignes et la vallée d’Acor"
+      ]
+    },
+    {
+      "id": "Hos-02-022",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Osée 2.19",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ôterai de sa bouche », Afin qu’on ne les mentionne plus par leurs noms ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.19 : J’ôterai de sa bouche les noms des Baals, afin qu’on ne les mentionne plus par leurs noms. Juste avant, le texte dit : En ce jour-là, dit l’Éternel, tu m’appelleras: Mon mari! Et tu ne m’appelleras plus: Mon maître!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-023",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Osée 2.23",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « En ce jour là j », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 2.23 : En ce jour-là, j’exaucerai, dit l’Éternel, j’exaucerai les cieux, et ils exauceront la terre; Juste avant, le texte dit : je serai ton fiancé par la fidélité, et tu reconnaîtras l’Éternel.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-024",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Osée 2.25",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je planterai pour moi Lo » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 2.25 : Je planterai pour moi Lo-Ruchama dans le pays, et je lui ferai miséricorde; je dirai à Lo-Ammi: Tu es mon peuple! Et il répondra: Mon Dieu! Juste avant, le texte dit : la terre exaucera le blé, le moût et l’huile, et ils exauceront Jizreel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Assyrie",
+        "Ruchama",
+        "Rama",
+        "Benjamin"
+      ]
+    },
+    {
+      "id": "Hos-01-025",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Osée 1.7",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Mais j aurai pitié de » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 1.7 : Mais j’aurai pitié de la maison de Juda; je les sauverai par l’Éternel, leur Dieu, et je ne les sauverai ni par l’arc, ni par l’épée, ni par les combats, ni par les chevaux, ni par les cavaliers. Juste avant, le texte dit : Elle conçut de nouveau, et enfanta une fille. Et l’Éternel dit à Osée: Donne-lui le nom de Lo-Ruchama; car je n’aurai plus pitié de la ma…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Joas",
+        "Israël",
+        "Gomer"
+      ]
+    },
+    {
+      "id": "Hos-02-026",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 2.1",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Cependant le nombre des enfants », Fils du Dieu vivant ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.1 : Cependant le nombre des enfants d’Israël sera comme le sable de la mer, qui ne peut ni se mesurer ni se compter; et au lieu qu’on leur disait: Vous n’êtes pas mon peuple! On leur dira: Fils du Dieu vivant! Juste avant, le texte dit : Et l’Éternel dit: Donne-lui le nom de Lo-Ammi; car vous n’êtes pas mon peuple, et je ne suis pas votre Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-027",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 2.2",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Les enfants de ____ et les enfants d’Israël se rassembleront, se donneront un chef, et sortiront du pays; car grande sera la journée de Jizreel.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 2.2 : Les enfants de Juda et les enfants d’Israël se rassembleront, se donneront un chef, et sortiront du pays; car grande sera la journée de Jizreel. Juste avant, le texte dit : Cependant le nombre des enfants d’Israël sera comme le sable de la mer, qui ne peut ni se mesurer ni se compter; et au lieu qu’on leur di…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Juda",
+        "Ozias",
+        "Jotham",
+        "Achaz"
+      ]
+    },
+    {
+      "id": "Hos-02-028",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Osée 2.12",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et maintenant je découvrirai sa », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 2.12 : Et maintenant je découvrirai sa honte aux yeux de ses amants, et nul ne la délivrera de ma main. Juste avant, le texte dit : C’est pourquoi je reprendrai mon blé en son temps et mon moût dans sa saison, et j’enlèverai ma laine et mon lin qui devaient couvrir sa …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-03-029",
+      "book_id": "Hos",
+      "chapter": 3,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 3.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « resteront longtemps sans roi sans » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 3.4 : Car les enfants d’Israël resteront longtemps sans roi, sans chef, sans sacrifice, sans statue, sans éphod, et sans théraphim. Juste avant, le texte dit : Et je lui dis: Reste longtemps pour moi, ne te livre pas à la prostitution, ne sois à aucun homme, et je serai de même envers toi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Israël",
+        "Achaz",
+        "Ézéchias"
+      ]
+    },
+    {
+      "id": "Hos-03-030",
+      "book_id": "Hos",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 3.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Après cela les enfants d », Dans la suite des temps ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 3.5 : Après cela, les enfants d’Israël reviendront; ils chercheront l’Éternel, leur Dieu, et David, leur roi; et ils tressailliront à la vue de l’Éternel et de sa bonté, dans la suite des temps. Juste avant, le texte dit : Car les enfants d’Israël resteront longtemps sans roi, sans chef, sans sacrifice, sans statue, sans éphod, et sans théraphim.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-04-031",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 4.1",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Écoutez la parole de l’Éternel, enfants d’____! Car l’Éternel a un procès avec les habitants du pays, Parce qu’il n’y a point de vérité, point de miséricorde, Point de connaissance de Dieu dans le pays.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 4.1 : Écoutez la parole de l’Éternel, enfants d’Israël! Car l’Éternel a un procès avec les habitants du pays, Parce qu’il n’y a point de vérité, point de miséricorde, Point de connaissance de Dieu dans le pays. Juste avant, le texte dit : Après cela, les enfants d’Israël reviendront; ils chercheront l’Éternel, leur Dieu, et David, leur roi; et ils tressailliront à la vue de…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Beéri",
+        "Ozias",
+        "Jotham",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Hos-04-032",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 4.6",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mon peuple est détruit parce », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 4.6 : Mon peuple est détruit, parce qu’il lui manque la connaissance. Puisque tu as rejeté la connaissance, Je te rejetterai, et tu seras dépouillé de mon sacerdoce; Puisque tu as oublié la loi de ton Dieu, J’oublierai aussi tes enfants. Juste avant, le texte dit : Tu tomberas de jour, Le prophète avec toi tombera de nuit, Et je détruirai ta mère.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-04-033",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Osée 4.12",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mon peuple consulte son bois » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 4.12 : Mon peuple consulte son bois, Et c’est son bâton qui lui parle; Car l’esprit de prostitution égare, Et ils se prostituent loin de leur Dieu. Juste avant, le texte dit : La prostitution, le vin et le moût, font perdre le sens.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils se prostituent loin de leur Dieu",
+        "Ils sacrifient sur le sommet des montagnes",
+        "Ils brûlent de l’encens sur les collines",
+        "Dont l’ombrage est agréable"
+      ]
+    },
+    {
+      "id": "Hos-06-034",
+      "book_id": "Hos",
+      "chapter": 6,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 6.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Que te ferai je Juda » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 6.4 : Que te ferai-je, Éphraïm? Que te ferai-je, Juda? Votre piété est comme la nuée du matin, Comme la rosée qui bientôt se dissipe. Juste avant, le texte dit : Connaissons, cherchons à connaître l’Éternel; Sa venue est aussi certaine que celle de l’aurore. Il viendra pour nous comme la pluie, Com…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ézéchias",
+        "Juda",
         "Éphraïm",
+        "Achaz"
+      ]
+    },
+    {
+      "id": "Hos-06-035",
+      "book_id": "Hos",
+      "chapter": 6,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 6.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi je les », Mes jugements éclateront comme la lumière ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 6.5 : C’est pourquoi je les frapperai par les prophètes, Je les tuerai par les paroles de ma bouche, Et mes jugements éclateront comme la lumière. Juste avant, le texte dit : Que te ferai-je, Éphraïm? Que te ferai-je, Juda? Votre piété est comme la nuée du matin, Comme la rosée qui bientôt se dissipe.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-08-036",
+      "book_id": "Hos",
+      "chapter": 8,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 8.1",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Embouche la trompette L ennemi », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 8.1 : Embouche la trompette! L’ennemi fond comme un aigle sur la maison de l’Éternel, Parce qu’ils ont violé mon alliance, Et transgressé ma loi. Juste avant, le texte dit : Ce n’est pas au Très-Haut qu’ils retournent; Ils sont comme un arc trompeur. Leurs chefs tomberont par l’épée, A cause de l’insolence de …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-08-037",
+      "book_id": "Hos",
+      "chapter": 8,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Osée 8.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « a rejeté le bien L » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 8.3 : Israël a rejeté le bien; L’ennemi le poursuivra. Juste avant, le texte dit : Ils crieront vers moi: Mon Dieu, nous te connaissons, nous Israël!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ézéchias",
+        "Israël",
+        "Jotham",
+        "Achaz"
+      ]
+    },
+    {
+      "id": "Hos-08-038",
+      "book_id": "Hos",
+      "chapter": 8,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Osée 8.7",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Puisqu ils ont semé du » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 8.7 : Puisqu’ils ont semé du vent, ils moissonneront la tempête; Ils n’auront pas un épi de blé; Ce qui poussera ne donnera point de farine, Et s’il y en avait, des étrangers la dévoreraient. Juste avant, le texte dit : Il vient d’Israël, un ouvrier l’a fabriqué, Et ce n’est pas un Dieu; C’est pourquoi le veau de Samarie sera mis en pièces.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Éphraïm a fait des présents pour avoir des amis",
+        "Des étrangers la dévoreraient",
+        "Ils sont allés en Assyrie",
+        "Comme un âne sauvage qui se tient à l’écart"
+      ]
+    },
+    {
+      "id": "Hos-09-039",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Osée 9.3",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ils ne resteront pas dans », Ils mangeront en Assyrie des aliments impurs ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 9.3 : Ils ne resteront pas dans le pays de l’Éternel; Éphraïm retournera en Égypte, Et ils mangeront en Assyrie des aliments impurs. Juste avant, le texte dit : L’aire et le pressoir ne les nourriront pas, Et le moût leur fera défaut.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-09-040",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 9.9",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Ils sont plongés dans la corruption, comme aux jours de ____; L’Éternel se souviendra de leur iniquité, Il punira leurs péchés.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 9.9 : Ils sont plongés dans la corruption, comme aux jours de Guibea; L’Éternel se souviendra de leur iniquité, Il punira leurs péchés. Juste avant, le texte dit : Éphraïm est une sentinelle contre mon Dieu; Le prophète… un filet d’oiseleur est sur toutes ses voies, Un ennemi dans la maison de son Dieu.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Gomer",
+        "Diblaïm",
+        "Guibea",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Hos-11-041",
+      "book_id": "Hos",
+      "chapter": 11,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Osée 11.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mon peuple est enclin à », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 11.7 : Mon peuple est enclin à s’éloigner de moi; On les rappelle vers le Très-Haut, Mais aucun d’eux ne l’exalte. Juste avant, le texte dit : L’épée fondra sur leurs villes, Anéantira, dévorera leurs soutiens, A cause des desseins qu’ils ont eus.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-11-042",
+      "book_id": "Hos",
+      "chapter": 11,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 11.9",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je n agirai pas selon » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 11.9 : Je n’agirai pas selon mon ardente colère, Je renonce à détruire Éphraïm; Car je suis Dieu, et non pas un homme, Je suis le Saint au milieu de toi; Je ne viendrai pas avec colère. Juste avant, le texte dit : Que ferai-je de toi, Éphraïm? Dois-je te livrer, Israël? Te traiterai-je comme Adma? Te rendrai-je semblable à Tseboïm? Mon cœur s’agite …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Éphraïm",
+        "Israël",
+        "Gomer",
+        "Diblaïm"
+      ]
+    },
+    {
+      "id": "Hos-11-043",
+      "book_id": "Hos",
+      "chapter": 11,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 11.10",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils suivront l Éternel qui » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 11.10 : Ils suivront l’Éternel, qui rugira comme un lion, Car il rugira, et les enfants accourront de la mer. Juste avant, le texte dit : Je n’agirai pas selon mon ardente colère, Je renonce à détruire Éphraïm; Car je suis Dieu, et non pas un homme, Je suis le Saint au milie…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils accourront de l’Égypte",
+        "Du pays d’Assyrie",
+        "Je les ferai habiter dans leurs maisons",
+        "Les enfants accourront de la mer"
+      ]
+    },
+    {
+      "id": "Hos-12-044",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 12.4",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Dans le sein maternel Jacob », Il lutta avec Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 12.4 : Dans le sein maternel Jacob saisit son frère par le talon, Et dans sa vigueur, il lutta avec Dieu. Juste avant, le texte dit : L’Éternel est aussi en contestation avec Juda, Et il punira Jacob pour sa conduite, Il lui rendra selon ses œuvres.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-12-045",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 12.5",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Il lutta avec l’ange, et il fut vainqueur, Il pleura, et lui adressa des supplications. ____ l’avait trouvé à Béthel, Et c’est là que Dieu nous a parlé.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 12.5 : Il lutta avec l’ange, et il fut vainqueur, Il pleura, et lui adressa des supplications. Jacob l’avait trouvé à Béthel, Et c’est là que Dieu nous a parlé. Juste avant, le texte dit : Dans le sein maternel Jacob saisit son frère par le talon, Et dans sa vigueur, il lutta avec Dieu.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Ézéchias",
+        "Juda",
+        "Jéroboam",
+        "Jacob"
+      ]
+    },
+    {
+      "id": "Hos-13-046",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Osée 13.14",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je les rachèterai de la », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 13.14 : Je les rachèterai de la puissance du séjour des morts, Je les délivrerai de la mort. O mort, où est ta peste? Séjour des morts, où est ta destruction? Mais le repentir se dérobe à mes regards! Juste avant, le texte dit : Les douleurs de celle qui enfante viendront pour lui; C’est un enfant peu sage, Qui, au terme voulu, ne sort pas du sein maternel.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-047",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Cependant le nombre des enfants » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 2.1 : Cependant le nombre des enfants d’Israël sera comme le sable de la mer, qui ne peut ni se mesurer ni se compter; et au lieu qu’on leur disait: Vous n’êtes pas mon peuple! On leur dira: Fils du Dieu vivant! Juste avant, le texte dit : Et l’Éternel dit: Donne-lui le nom de Lo-Ammi; car vous n’êtes pas mon peuple, et je ne suis pas votre Dieu.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jotham",
+        "Israël",
+        "Beéri",
+        "Ozias"
+      ]
+    },
+    {
+      "id": "Hos-02-048",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « et les enfants d Israël » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 2.2 : Les enfants de Juda et les enfants d’Israël se rassembleront, se donneront un chef, et sortiront du pays; car grande sera la journée de Jizreel. Juste avant, le texte dit : Cependant le nombre des enfants d’Israël sera comme le sable de la mer, qui ne peut ni se mesurer ni se compter; et au lieu qu’on leur di…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Ozias",
+        "Jotham",
+        "Achaz"
+      ]
+    },
+    {
+      "id": "Hos-02-049",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 2.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Plaidez plaidez contre votre mère » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 2.4 : Plaidez, plaidez contre votre mère, car elle n’est point ma femme, et je ne suis point son mari! Qu’elle ôte de sa face ses prostitutions, et de son sein ses adultères! Juste avant, le texte dit : Dites à vos frères: Ammi! Et à vos sœurs: Ruchama!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je la mets comme au jour de sa naissance",
+        "Je la rends semblable à un désert",
+        "De son sein ses adultères",
+        "Je la dépouille à nu"
+      ]
+    },
+    {
+      "id": "Hos-02-050",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Osée 2.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je ferai cesser toute sa », Ses sabbats et toutes ses solennités ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.13 : Je ferai cesser toute sa joie, ses fêtes, ses nouvelles lunes, ses sabbats et toutes ses solennités. Juste avant, le texte dit : Et maintenant je découvrirai sa honte aux yeux de ses amants, et nul ne la délivrera de ma main.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-051",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 2.15",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Je la châtierai pour les jours où elle encensait les ____, où elle se paraît de ses anneaux et de ses colliers, allait après ses amants, et m’oubliait, dit l’Éternel.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 2.15 : Je la châtierai pour les jours où elle encensait les Baals, où elle se paraît de ses anneaux et de ses colliers, allait après ses amants, et m’oubliait, dit l’Éternel. Juste avant, le texte dit : Je ravagerai ses vignes et ses figuiers, dont elle disait: C’est le salaire que m’ont donné mes amants! Je les réduirai en une forêt, et …",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Ammi",
+        "Baal",
+        "Acor",
+        "Baals"
+      ]
+    },
+    {
+      "id": "Hos-05-052",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Osée 5.11",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « est opprimé brisé par le » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 5.11 : Éphraïm est opprimé, brisé par le jugement, Car il a suivi les préceptes qui lui plaisaient. Juste avant, le texte dit : Les chefs de Juda sont comme ceux qui déplacent les bornes; Je répandrai sur eux ma colère comme un torrent.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Éphraïm",
+        "Diblaïm",
+        "Jizreel",
+        "Jéhu"
+      ]
+    },
+    {
+      "id": "Hos-05-053",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Osée 5.13",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Éphraïm voit son mal et » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 5.13 : Éphraïm voit son mal, et Juda ses plaies; Éphraïm se rend en Assyrie, et s’adresse au roi Jareb; Mais ce roi ne pourra ni vous guérir, Ni porter remède à vos plaies. Juste avant, le texte dit : Je serai comme une teigne pour Éphraïm, Comme une carie pour la maison de Juda.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ammi",
+        "Baal",
+        "Juda",
+        "Ruchama"
+      ]
+    },
+    {
+      "id": "Hos-05-054",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Osée 5.14",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je serai comme un lion », Nul n’enlèvera ma proie ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 5.14 : Je serai comme un lion pour Éphraïm, Comme un lionceau pour la maison de Juda; Moi, moi, je déchirerai, puis je m’en irai, J’emporterai, et nul n’enlèvera ma proie. Juste avant, le texte dit : Éphraïm voit son mal, et Juda ses plaies; Éphraïm se rend en Assyrie, et s’adresse au roi Jareb; Mais ce roi ne pourra ni vous guérir, Ni…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-07-055",
+      "book_id": "Hos",
+      "chapter": 7,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 7.1",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Lorsque je voulais guérir ____, L’iniquité d’Éphraïm et la méchanceté de Samarie se sont révélées, Car ils ont agi frauduleusement; Le voleur est arrivé, la bande s’est répandue au dehors.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 7.1 : Lorsque je voulais guérir Israël, L’iniquité d’Éphraïm et la méchanceté de Samarie se sont révélées, Car ils ont agi frauduleusement; Le voleur est arrivé, la bande s’est répandue au dehors. Juste avant, le texte dit : A toi aussi, Juda, une moisson est préparée, Quand je ramènerai les captifs de mon peuple.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Israël",
+        "Beéri",
+        "Ozias",
+        "Jotham"
+      ]
+    },
+    {
+      "id": "Hos-07-056",
+      "book_id": "Hos",
+      "chapter": 7,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 7.10",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « témoigne contre lui Ils ne » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 7.10 : L’orgueil d’Israël témoigne contre lui; Ils ne reviennent pas à l’Éternel, leur Dieu, Et ils ne le cherchent pas, malgré tout cela. Juste avant, le texte dit : Des étrangers consument sa force, Et il ne s’en doute pas; La vieillesse s’empare de lui, Et il ne s’en doute pas.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Diblaïm",
+        "Jizreel",
+        "Jéhu",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Hos-08-057",
+      "book_id": "Hos",
+      "chapter": 8,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 8.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils ont établi des rois » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 8.4 : Ils ont établi des rois sans mon ordre, Et des chefs à mon insu; Ils ont fait des idoles avec leur argent et leur or; C’est pourquoi ils seront anéantis. Juste avant, le texte dit : Israël a rejeté le bien; L’ennemi le poursuivra.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est pourquoi ils seront anéantis",
+        "L’Éternel a rejeté ton veau",
+        "Ma colère s’est enflammée contre eux",
+        "Jusques à quand refuseront-ils de se purifier"
+      ]
+    },
+    {
+      "id": "Hos-08-058",
+      "book_id": "Hos",
+      "chapter": 8,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 8.6",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Il vient d’____, un ouvrier l’a fabriqué, Et ce n’est pas un Dieu; C’est pourquoi le veau de Samarie sera mis en pièces.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 8.6 : Il vient d’Israël, un ouvrier l’a fabriqué, Et ce n’est pas un Dieu; C’est pourquoi le veau de Samarie sera mis en pièces. Juste avant, le texte dit : L’Éternel a rejeté ton veau, Samarie! Ma colère s’est enflammée contre eux. Jusques à quand refuseront-ils de se purifier?",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jéroboam",
+        "Joas",
+        "Israël",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Hos-08-059",
+      "book_id": "Hos",
+      "chapter": 8,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Osée 8.14",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Israël a oublié celui qui », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 8.14 : Israël a oublié celui qui l’a fait, Et a bâti des palais, Et Juda a multiplié les villes fortes; Mais j’enverrai le feu dans leurs villes, Et il en dévorera les palais. Juste avant, le texte dit : Ils immolent des victimes qu’ils m’offrent, Et ils en mangent la chair: L’Éternel n’y prend point de plaisir. Maintenant l’Éternel se sou…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-09-060",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 9.15",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Toute leur méchanceté se montre » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 9.15 : Toute leur méchanceté se montre à Guilgal; C’est là que je les ai pris en aversion. A cause de la malice de leurs œuvres, Je les chasserai de ma maison. Je ne les aimerai plus; Tous leurs chefs sont des rebelles. Juste avant, le texte dit : Donne-leur, ô Éternel!… Que leur donneras-tu?… Donne-leur un sein qui avorte et des mamelles desséchées!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Guilgal",
+        "Ammi",
+        "Baal",
+        "Baals"
+      ]
+    },
+    {
+      "id": "Hos-09-061",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Osée 9.17",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mon Dieu les rejettera parce » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 9.17 : Mon Dieu les rejettera, parce qu’ils ne l’ont pas écouté, Et ils seront errants parmi les nations. Juste avant, le texte dit : Éphraïm est frappé, sa racine est devenue sèche; Ils ne porteront plus de fruit; Et s’ils ont des enfants, Je ferai périr les objets de l…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui rendait beaucoup de fruits",
+        "Plus ses fruits étaient abondants",
+        "Ils seront errants parmi les nations",
+        "Israël était une vigne féconde"
+      ]
+    },
+    {
+      "id": "Hos-10-062",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Osée 10.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Les hauts lieux de Beth », Ils diront aux montagnes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 10.8 : Les hauts lieux de Beth-Aven, où Israël a péché, seront détruits; L’épine et la ronce croîtront sur leurs autels. Ils diront aux montagnes: Couvrez-nous! Et aux collines: Tombez sur nous! Juste avant, le texte dit : C’en est fait de Samarie, de son roi, Comme de l’écume à la surface des eaux.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-12-063",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 12.9",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et Éphraïm dit A la », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 12.9 : Et Éphraïm dit: A la vérité, je me suis enrichi, J’ai acquis de la fortune; Mais c’est entièrement le produit de mon travail; On ne trouvera chez moi aucune iniquité, rien qui soit un crime. Juste avant, le texte dit : Éphraïm est un marchand qui a dans sa main des balances fausses, Il aime à tromper.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-13-064",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 13.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je t ai connu dans » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 13.5 : Je t’ai connu dans le désert, Dans une terre aride. Juste avant, le texte dit : Et moi, je suis l’Éternel, ton Dieu, dès le pays d’Égypte. Tu ne connais d’autre Dieu que moi, Et il n’y a de sauveur que moi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils se sont rassasiés",
+        "Leur cœur s’est enflé",
+        "Dans une terre aride",
+        "Ils se sont rassasiés dans leurs pâturages"
+      ]
+    },
+    {
+      "id": "Hos-13-065",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Osée 13.7",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je serai pour eux comme » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 13.7 : Je serai pour eux comme un lion; Comme une panthère, je les épierai sur la route. Juste avant, le texte dit : Ils se sont rassasiés dans leurs pâturages; Ils se sont rassasiés, et leur cœur s’est enflé; C’est pourquoi ils m’ont oublié.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je les épierai sur la route",
+        "Comme une ourse à qui l’on a enlevé ses petits",
+        "Je déchirerai l’enveloppe de leur cœur",
+        "Les bêtes des champs les mettront en pièces"
+      ]
+    },
+    {
+      "id": "Hos-13-066",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Osée 13.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je les attaquerai comme une », Les bêtes des champs les mettront en pièces ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 13.8 : Je les attaquerai, comme une ourse à qui l’on a enlevé ses petits, Et je déchirerai l’enveloppe de leur cœur; Je les dévorerai, comme une lionne; Les bêtes des champs les mettront en pièces. Juste avant, le texte dit : Je serai pour eux comme un lion; Comme une panthère, je les épierai sur la route.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-13-067",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 13.9",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Ce qui cause ta ruine, ____, C’est que tu as été contre moi, contre celui qui pouvait te secourir.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 13.9 : Ce qui cause ta ruine, Israël, C’est que tu as été contre moi, contre celui qui pouvait te secourir. Juste avant, le texte dit : Je les attaquerai, comme une ourse à qui l’on a enlevé ses petits, Et je déchirerai l’enveloppe de leur cœur; Je les dévorerai, comme une…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Diblaïm",
+        "Jizreel",
+        "Israël",
+        "Gomer"
+      ]
+    },
+    {
+      "id": "Hos-13-068",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Osée 13.16",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Samarie sera punie parce qu », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 13.16 : Samarie sera punie, parce qu’elle s’est révoltée contre son Dieu. Ils tomberont par l’épée; Leurs petits enfants seront écrasés, Et l’on fendra le ventre de leurs femmes enceintes. Juste avant, le texte dit : Éphraïm a beau être fertile au milieu de ses frères, Le vent d’orient viendra, le vent de l’Éternel s’élèvera du désert, Desséchera ses s…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-069",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Osée 2.13",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je ferai cesser toute sa » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 2.13 : Je ferai cesser toute sa joie, ses fêtes, ses nouvelles lunes, ses sabbats et toutes ses solennités. Juste avant, le texte dit : Et maintenant je découvrirai sa honte aux yeux de ses amants, et nul ne la délivrera de ma main.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je les réduirai en une forêt",
+        "Ses sabbats et toutes ses solennités",
+        "Je ravagerai ses vignes et ses figuiers",
+        "C’est le salaire que m’ont donné mes amants"
+      ]
+    },
+    {
+      "id": "Hos-02-070",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 2.15",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je la châtierai pour les » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 2.15 : Je la châtierai pour les jours où elle encensait les Baals, où elle se paraît de ses anneaux et de ses colliers, allait après ses amants, et m’oubliait, dit l’Éternel. Juste avant, le texte dit : Je ravagerai ses vignes et ses figuiers, dont elle disait: C’est le salaire que m’ont donné mes amants! Je les réduirai en une forêt, et …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ammi",
+        "Baal",
+        "Acor",
+        "Baals"
+      ]
+    },
+    {
+      "id": "Hos-04-071",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 4.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ils mangeront sans se rassasier », Parce qu’ils ont abandonné l’Éternel et ses commandements ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 4.10 : Ils mangeront sans se rassasier, Ils se prostitueront sans multiplier, Parce qu’ils ont abandonné l’Éternel et ses commandements. Juste avant, le texte dit : Il en sera du sacrificateur comme du peuple; Je le châtierai selon ses voies, Je lui rendrai selon ses œuvres.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-04-072",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 4.15",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Si tu te livres à la prostitution, ô ____, Que Juda ne se rende pas coupable; N’allez pas à Guilgal, ne montez pas à Beth-Aven, Et ne jurez pas: L’Éternel est vivant!",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 4.15 : Si tu te livres à la prostitution, ô Israël, Que Juda ne se rende pas coupable; N’allez pas à Guilgal, ne montez pas à Beth-Aven, Et ne jurez pas: L’Éternel est vivant! Juste avant, le texte dit : Je ne punirai pas vos filles parce qu’elles se prostituent, Ni vos belles-filles parce qu’elles sont adultères, Car eux-mêmes vont à l’éc…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Acor",
+        "Israël",
+        "Baal",
+        "Baals"
+      ]
+    },
+    {
+      "id": "Hos-01-073",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 1.2",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La première fois que l » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 1.2 : La première fois que l’Éternel adressa la parole à Osée, l’Éternel dit à Osée: Va, prends une femme prostituée et des enfants de prostitution; car le pays se prostitue, il abandonne l’Éternel! Juste avant, le texte dit : La parole de l’Éternel qui fut adressée à Osée, fils de Beéri, au temps d’Ozias, de Jotham, d’Achaz, d’Ézéchias, rois de Juda, et au temp…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "L’Éternel est vivant",
+        "Il abandonne l’Éternel",
+        "Elle sevra Lo-Ruchama",
+        "C’est pourquoi voici"
+      ]
+    },
+    {
+      "id": "Hos-01-074",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 1.5",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « En ce jour là je », Je briserai l’arc d’Israël dans la vallée de Jizreel ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 1.5 : En ce jour-là, je briserai l’arc d’Israël dans la vallée de Jizreel. Juste avant, le texte dit : Et l’Éternel lui dit: Appelle-le du nom de Jizreel; car encore un peu de temps, et je châtierai la maison de Jéhu pour le sang versé à Ji…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-01-075",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 1.6",
+      "difficulty": 4,
+      "type": "fill_fact",
+      "prompt": "Elle conçut de nouveau, et enfanta une fille. Et l’Éternel dit à ____: Donne-lui le nom de Lo-Ruchama; car je n’aurai plus pitié de la maison d’Israël, je ne lui pardonnerai plus.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 1.6 : Elle conçut de nouveau, et enfanta une fille. Et l’Éternel dit à Osée: Donne-lui le nom de Lo-Ruchama; car je n’aurai plus pitié de la maison d’Israël, je ne lui pardonnerai plus. Juste avant, le texte dit : En ce jour-là, je briserai l’arc d’Israël dans la vallée de Jizreel.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Israël",
+        "Osée",
+        "Jéroboam",
+        "Joas"
+      ]
+    },
+    {
+      "id": "Hos-02-076",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 2.5",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Sinon je la dépouille à », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 2.5 : Sinon, je la dépouille à nu, je la mets comme au jour de sa naissance, je la rends semblable à un désert, à une terre aride, et je la fais mourir de soif; Juste avant, le texte dit : Plaidez, plaidez contre votre mère, car elle n’est point ma femme, et je ne suis point son mari! Qu’elle ôte de sa face ses prostitutions…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-077",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Osée 2.7",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Leur mère s est prostituée » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 2.7 : Leur mère s’est prostituée, celle qui les a conçus s’est déshonorée, car elle a dit: J’irai après mes amants, qui me donnent mon pain et mon eau, ma laine et mon lin, mon huile et ma boisson. Juste avant, le texte dit : et je n’aurai pas pitié de ses enfants, car ce sont des enfants de prostitution.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Afin qu’elle ne trouve plus ses sentiers",
+        "Elle poursuivra ses amants",
+        "Ne les atteindra pas",
+        "Mon huile et ma boisson"
+      ]
+    },
+    {
+      "id": "Hos-02-078",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Osée 2.11",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi je reprendrai », J’enlèverai ma laine et mon lin qui devaient couvrir sa nudité ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.11 : C’est pourquoi je reprendrai mon blé en son temps et mon moût dans sa saison, et j’enlèverai ma laine et mon lin qui devaient couvrir sa nudité. Juste avant, le texte dit : Elle n’a pas reconnu que c’était moi qui lui donnais le blé, le moût et l’huile; et l’on a consacré au service de Baal l’argent et l’or q…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-04-079",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 4.9",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il en sera du sacrificateur », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 4.9 : Il en sera du sacrificateur comme du peuple; Je le châtierai selon ses voies, Je lui rendrai selon ses œuvres. Juste avant, le texte dit : Ils se repaissent des péchés de mon peuple, Ils sont avides de ses iniquités.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-06-080",
+      "book_id": "Hos",
+      "chapter": 6,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Osée 6.11",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « une moisson est préparée Quand » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 6.11 : A toi aussi, Juda, une moisson est préparée, Quand je ramènerai les captifs de mon peuple. Juste avant, le texte dit : Dans la maison d’Israël j’ai vu des choses horribles: Là Éphraïm se prostitue, Israël se souille.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jizreel",
+        "Jéhu",
+        "Ruchama",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Hos-07-081",
+      "book_id": "Hos",
+      "chapter": 7,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 7.6",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils appliquent aux embûches leur » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 7.6 : Ils appliquent aux embûches leur cœur pareil à un four; Toute la nuit dort leur boulanger, Et au matin le four brûle comme un feu embrasé. Juste avant, le texte dit : Au jour de notre roi, Les chefs se rendent malades par les excès du vin; Le roi tend la main aux moqueurs.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils sont tous ardents comme un four",
+        "Ils dévorent leurs juges",
+        "Tous leurs rois tombent",
+        "Au matin le four brûle comme un feu embrasé"
+      ]
+    },
+    {
+      "id": "Hos-07-082",
+      "book_id": "Hos",
+      "chapter": 7,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 7.9",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Des étrangers consument sa force », Il ne s’en doute pas ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 7.9 : Des étrangers consument sa force, Et il ne s’en doute pas; La vieillesse s’empare de lui, Et il ne s’en doute pas. Juste avant, le texte dit : Éphraïm se mêle avec les peuples, Éphraïm est un gâteau qui n’a pas été retourné.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-07-083",
+      "book_id": "Hos",
+      "chapter": 7,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Osée 7.11",
+      "difficulty": 4,
+      "type": "fill_fact",
+      "prompt": "____ est comme une colombe stupide, sans intelligence; Ils implorent l’Égypte, ils vont en Assyrie.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 7.11 : Éphraïm est comme une colombe stupide, sans intelligence; Ils implorent l’Égypte, ils vont en Assyrie. Juste avant, le texte dit : L’orgueil d’Israël témoigne contre lui; Ils ne reviennent pas à l’Éternel, leur Dieu, Et ils ne le cherchent pas, malgré tout cela.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jizreel",
+        "Jéhu",
+        "Éphraïm",
+        "Diblaïm"
+      ]
+    },
+    {
+      "id": "Hos-08-084",
+      "book_id": "Hos",
+      "chapter": 8,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Osée 8.8",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Israël est anéanti Ils sont », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 8.8 : Israël est anéanti! Ils sont maintenant parmi les nations Comme un vase qui n’a pas de prix. Juste avant, le texte dit : Puisqu’ils ont semé du vent, ils moissonneront la tempête; Ils n’auront pas un épi de blé; Ce qui poussera ne donnera point de farine, Et…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-09-085",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 9.4",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils ne feront pas à » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 9.4 : Ils ne feront pas à l’Éternel des libations de vin: Elles ne lui seraient point agréables. Leurs sacrifices seront pour eux comme un pain de deuil; Tous ceux qui en mangeront se rendront impurs; Car leur pain ne sera que pour eux, Il n’entrera point dans la maison de l’Éternel. Juste avant, le texte dit : Ils ne resteront pas dans le pays de l’Éternel; Éphraïm retournera en Égypte, Et ils mangeront en Assyrie des aliments impurs.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Que ferez-vous aux jours solennels",
+        "Aux jours des fêtes de l’Éternel",
+        "Ils partent à cause de la dévastation",
+        "Il n’entrera point dans la maison de l’Éternel"
+      ]
+    },
+    {
+      "id": "Hos-09-086",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Osée 9.8",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « est une sentinelle contre mon » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 9.8 : Éphraïm est une sentinelle contre mon Dieu; Le prophète… un filet d’oiseleur est sur toutes ses voies, Un ennemi dans la maison de son Dieu. Juste avant, le texte dit : Ils arrivent, les jours du châtiment, Ils arrivent, les jours de la rétribution: Israël va l’éprouver! Le prophète est fou, l’homme inspi…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Joas",
+        "Israël",
+        "Gomer",
+        "Éphraïm"
+      ]
+    },
+    {
+      "id": "Hos-09-087",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 9.10",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai trouvé Israël comme », Ils sont devenus abominables comme l’objet de leur amour ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 9.10 : J’ai trouvé Israël comme des raisins dans le désert, J’ai vu vos pères comme les premiers fruits d’un figuier; Mais ils sont allés vers Baal-Peor, Ils se sont consacrés à l’infâme idole, Et ils sont devenus abominables comme l’objet de leur amour. Juste avant, le texte dit : Ils sont plongés dans la corruption, comme aux jours de Guibea; L’Éternel se souviendra de leur iniquité, Il punira leurs péchés.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-09-088",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Osée 9.11",
+      "difficulty": 4,
+      "type": "fill_fact",
+      "prompt": "La gloire d’____ s’envolera comme un oiseau: Plus de naissance, plus de grossesse, plus de conception.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 9.11 : La gloire d’Éphraïm s’envolera comme un oiseau: Plus de naissance, plus de grossesse, plus de conception. Juste avant, le texte dit : J’ai trouvé Israël comme des raisins dans le désert, J’ai vu vos pères comme les premiers fruits d’un figuier; Mais ils sont allés vers B…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Éphraïm",
+        "Diblaïm",
+        "Jizreel",
+        "Jéhu"
+      ]
+    },
+    {
+      "id": "Hos-09-089",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Osée 9.16",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Éphraïm est frappé sa racine », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 9.16 : Éphraïm est frappé, sa racine est devenue sèche; Ils ne porteront plus de fruit; Et s’ils ont des enfants, Je ferai périr les objets de leur tendresse. Juste avant, le texte dit : Toute leur méchanceté se montre à Guilgal; C’est là que je les ai pris en aversion. A cause de la malice de leurs œuvres, Je les chassera…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-10-090",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 10.5",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « seront consternés au sujet des » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 10.5 : Les habitants de Samarie seront consternés au sujet des veaux de Beth-Aven; Le peuple mènera deuil sur l’idole, Et ses prêtres trembleront pour elle, Pour sa gloire, qui va disparaître du milieu d’eux. Juste avant, le texte dit : Ils prononcent des paroles vaines, des serments faux, Lorsqu’ils concluent une alliance: Aussi le châtiment germera, comme une plante vén…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jéroboam",
+        "Samarie",
+        "Ézéchias",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Hos-10-091",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Osée 10.14",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Il s élèvera un tumulte » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 10.14 : Il s’élèvera un tumulte parmi ton peuple, Et toutes tes forteresses seront détruites, Comme fut détruite Schalman Beth-Arbel, Au jour de la guerre, Où la mère fut écrasée avec les enfants. Juste avant, le texte dit : Vous avez cultivé le mal, moissonné l’iniquité, Mangé le fruit du mensonge; Car tu as eu confiance dans ta voie, Dans le nombre de tes va…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Schalman",
+        "Ruchama",
+        "Ammi",
+        "Baal"
+      ]
+    },
+    {
+      "id": "Hos-12-092",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 12.2",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Éphraïm se repaît de vent », On porte de l’huile en Égypte ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 12.2 : Éphraïm se repaît de vent, et poursuit le vent d’orient; Chaque jour il multiplie le mensonge et la violence; Il fait alliance avec l’Assyrie, Et on porte de l’huile en Égypte. Juste avant, le texte dit : Éphraïm m’entoure de mensonge, Et la maison d’Israël de tromperie; Juda est encore sans frein vis-à-vis de Dieu, Vis-à-vis du Saint fidèle.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-13-093",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 13.15",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Éphraïm a beau être fertile », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 13.15 : Éphraïm a beau être fertile au milieu de ses frères, Le vent d’orient viendra, le vent de l’Éternel s’élèvera du désert, Desséchera ses sources, tarira ses fontaines. On pillera le trésor de tous les objets précieux. Juste avant, le texte dit : Je les rachèterai de la puissance du séjour des morts, Je les délivrerai de la mort. O mort, où est ta peste? Séjour des morts, où est ta…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-01-094",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 1.5",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « En ce jour là je » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 1.5 : En ce jour-là, je briserai l’arc d’Israël dans la vallée de Jizreel. Juste avant, le texte dit : Et l’Éternel lui dit: Appelle-le du nom de Jizreel; car encore un peu de temps, et je châtierai la maison de Jéhu pour le sang versé à Ji…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Jéroboam",
+        "Israël",
+        "Ézéchias"
+      ]
+    },
+    {
+      "id": "Hos-01-095",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 1.6",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Elle conçut de nouveau et » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 1.6 : Elle conçut de nouveau, et enfanta une fille. Et l’Éternel dit à Osée: Donne-lui le nom de Lo-Ruchama; car je n’aurai plus pitié de la maison d’Israël, je ne lui pardonnerai plus. Juste avant, le texte dit : En ce jour-là, je briserai l’arc d’Israël dans la vallée de Jizreel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Osée",
+        "Jéroboam",
+        "Joas"
+      ]
+    },
+    {
+      "id": "Hos-01-096",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Osée 1.8",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Elle sevra Lo Ruchama puis », Enfanta un fils ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 1.8 : Elle sevra Lo-Ruchama; puis elle conçut, et enfanta un fils. Juste avant, le texte dit : Mais j’aurai pitié de la maison de Juda; je les sauverai par l’Éternel, leur Dieu, et je ne les sauverai ni par l’arc, ni par l’épée, ni …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-097",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 2.9",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Elle poursuivra ses amants et », Alors j’étais plus heureuse que maintenant ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.9 : Elle poursuivra ses amants, et ne les atteindra pas; elle les cherchera, et ne les trouvera pas. Puis elle dira: J’irai, et je retournerai vers mon premier mari, car alors j’étais plus heureuse que maintenant. Juste avant, le texte dit : C’est pourquoi voici, je vais fermer son chemin avec des épines et y élever un mur, afin qu’elle ne trouve plus ses sentiers.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-03-098",
+      "book_id": "Hos",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 3.1",
+      "difficulty": 5,
+      "type": "fill_fact",
+      "prompt": "L’Éternel me dit: Va encore, et aime une femme aimée d’un amant, et adultère; aime-la comme l’Éternel aime les enfants d’____, qui se tournent vers d’autres dieux et qui aiment les gâteaux de raisins.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 3.1 : L’Éternel me dit: Va encore, et aime une femme aimée d’un amant, et adultère; aime-la comme l’Éternel aime les enfants d’Israël, qui se tournent vers d’autres dieux et qui aiment les gâteaux de raisins. Juste avant, le texte dit : Je planterai pour moi Lo-Ruchama dans le pays, et je lui ferai miséricorde; je dirai à Lo-Ammi: Tu es mon peuple! Et il répondra: Mon Dieu!",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Israël",
+        "Beéri",
+        "Ozias",
+        "Jotham"
+      ]
+    },
+    {
+      "id": "Hos-04-099",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 4.4",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais que nul ne conteste », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 4.4 : Mais que nul ne conteste, que nul ne se livre aux reproches; Car ton peuple est comme ceux qui disputent avec les sacrificateurs. Juste avant, le texte dit : C’est pourquoi le pays sera dans le deuil, Tous ceux qui l’habitent seront languissants, Et avec eux les bêtes des champs et les oiseaux …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-04-100",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Osée 4.16",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « se révolte comme une génisse » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 4.16 : Parce qu’Israël se révolte comme une génisse indomptable, Maintenant l’Éternel le fera paître Comme un agneau dans de vastes plaines. Juste avant, le texte dit : Si tu te livres à la prostitution, ô Israël, Que Juda ne se rende pas coupable; N’allez pas à Guilgal, ne montez pas à Beth-Aven, Et ne j…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Baals",
+        "Acor",
         "Égypte"
       ]
     },
     {
-      "chapter": 9,
-      "verse_end": 10,
-      "answer": 1,
-      "id": "Hos-09-003",
-      "prompt": "Vers quel lieu Israël est-il allé se consacrer à une idole infâme, selon Osée 9.10 ?",
-      "reference": "Osée 9.10",
-      "verse_start": 10,
-      "choices": [
-        "Béthel",
-        "Baal-Peor",
-        "Guilgal",
-        "Guibea"
-      ],
+      "id": "Hos-04-101",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Osée 4.18",
+      "difficulty": 5,
       "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 9.10 rappelle qu'Israël s'est consacré à l'idole infâme à Baal-Peor.",
-      "difficulty": 2,
-      "passage_hint": "Osée 9.10",
-      "tags": [
-        "Osée",
-        "Baal-Peor",
-        "idolâtrie"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 9,
-      "answer": 0,
-      "id": "Hos-09-004",
-      "prompt": "Ils sont plongés dans la corruption, comme aux jours de ____ ; l'Éternel se souviendra de leur iniquité.",
-      "reference": "Osée 9.9",
-      "verse_start": 9,
-      "choices": [
-        "Guibea",
-        "Silo",
-        "Jéricho",
-        "Hébron"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Osée 9.9 compare la corruption d'Israël à celle des jours de Guibea.",
-      "difficulty": 2,
-      "passage_hint": "Osée 9.9",
-      "tags": [
-        "Osée",
-        "Guibea",
-        "iniquité"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 15,
-      "answer": 0,
-      "id": "Hos-09-005",
-      "prompt": "À quel endroit Dieu dit-il avoir pris en aversion la méchanceté d'Israël, selon Osée 9.15 ?",
-      "reference": "Osée 9.15",
-      "verse_start": 15,
-      "choices": [
-        "Guilgal",
-        "Samarie",
-        "Silo",
-        "Bethel"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 9.15 situe le lieu de l'aversion divine à Guilgal, où la malice d'Israël s'est manifestée.",
-      "difficulty": 3,
-      "passage_hint": "Osée 9.15",
-      "tags": [
-        "Osée",
-        "Guilgal",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 17,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-09-006",
-      "pairs": [
-        {
-          "left": "Éphraïm",
-          "right": "planté dans un lieu agréable, mais condamné à mener ses enfants au meurtrier"
-        },
-        {
-          "left": "Baal-Peor",
-          "right": "lieu d'idolâtrie où Israël s'est consacré à l'infâme idole"
-        },
-        {
-          "left": "Guilgal",
-          "right": "lieu où Dieu a pris Israël en aversion à cause de sa malice"
-        }
-      ],
-      "prompt": "Associez chaque élément à sa description dans le chapitre 9 d'Osée.",
-      "reference": "Osée 9.1-17",
-      "verse_start": 1,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Chaque lieu ou peuple est associé au jugement ou à la faute décrite dans Osée 9.",
-      "difficulty": 2,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « A peine ont ils cessé » ?",
       "passage_hint": null,
-      "tags": [
-        "Osée",
-        "personnages",
-        "lieux"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 17,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-09-007",
-      "items": [
-        "Sa gloire s'envole comme un oiseau",
-        "Ses enfants sont privés avant d'être des hommes",
-        "Sa racine devient sèche et ne porte plus de fruit",
-        "Dieu le rejette et il devient errant parmi les nations"
-      ],
-      "prompt": "Remettez dans l'ordre les annonces de jugement prononcées contre Éphraïm.",
-      "reference": "Osée 9.11-17",
-      "verse_start": 11,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Osée 9.11-17 décrit successivement la perte de gloire, la privation d'enfants, le dessèchement et enfin l'errance parmi les nations.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Osée",
-        "Éphraïm",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 10,
-      "verse_end": 1,
-      "answer": true,
-      "id": "Hos-10-001",
-      "prompt": "Vrai ou faux : Israël est comparé à une vigne féconde dont les fruits se multiplient.",
-      "reference": "Osée 10.1",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Israël est décrit comme une vigne féconde qui rendait beaucoup de fruits (Osée 10.1).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "image",
-        "vigne"
-      ]
-    },
-    {
-      "chapter": 10,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Hos-10-002",
-      "prompt": "Plus la prospérité d'Israël augmente, que multiplie-t-il selon Osée 10.1 ?",
-      "reference": "Osée 10.1",
-      "verse_start": 1,
-      "choices": [
-        "Les sacrifices au temple de Jérusalem",
-        "Les autels",
-        "Les lois écrites",
-        "Les musiciens"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Plus ses fruits étaient abondants, Israël multipliait les autels (Osée 10.1).",
-      "difficulty": 2,
-      "passage_hint": "Regarde le lien entre fruits abondants et lieux de culte.",
-      "tags": [
-        "idolâtrie",
-        "prospérité"
-      ]
-    },
-    {
-      "chapter": 10,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Hos-10-003",
-      "prompt": "Leur cœur est ____ : ils vont en porter la peine.",
-      "reference": "Osée 10.2",
-      "verse_start": 2,
-      "choices": [
-        "partagé",
-        "endurci",
-        "joyeux",
-        "fermé"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Le texte dit que leur cœur est partagé, donc divisé entre Dieu et les idoles (Osée 10.2).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "cœur",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 10,
-      "verse_end": 3,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-10-004",
-      "pairs": [
-        {
-          "left": "Ils diront : nous n'avons point de roi",
-          "right": "parce qu'ils n'ont pas craint l'Éternel"
-        },
-        {
-          "left": "Le roi pourrait-il faire quelque chose ?",
-          "right": "la question sur l'utilité du pouvoir humain"
-        },
-        {
-          "left": "Le peuple affirme ne pas avoir de roi",
-          "right": "constat amer de leur situation"
-        }
-      ],
-      "prompt": "Associe chaque affirmation au motif donné dans le verset.",
-      "reference": "Osée 10.3",
-      "verse_start": 3,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée 10.3 relie l'absence de roi à leur manque de crainte de l'Éternel et à l'inutilité du roi.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "roi",
-        "crainte"
-      ]
-    },
-    {
-      "chapter": 10,
-      "verse_end": 4,
-      "answer": true,
-      "id": "Hos-10-005",
-      "prompt": "Vrai ou faux : le châtiment est comparé à une plante vénéneuse qui germe dans les sillons des champs.",
-      "reference": "Osée 10.4",
-      "verse_start": 4,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Osée 10.4 compare le châtiment à une plante vénéneuse germant dans les sillons.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "image",
-        "châtiment"
-      ]
-    },
-    {
-      "chapter": 10,
-      "verse_end": 6,
       "answer": 2,
-      "id": "Hos-10-006",
-      "prompt": "Vers quel pays la statue de Samarie sera-t-elle transportée ?",
-      "reference": "Osée 10.5-6",
-      "verse_start": 5,
+      "explanation": "Osée 4.18 : A peine ont-ils cessé de boire Qu’ils se livrent à la prostitution; Leurs chefs sont avides d’ignominie. Juste avant, le texte dit : Éphraïm est attaché aux idoles: laisse-le!",
+      "tags": [
+        "mcq"
+      ],
       "choices": [
-        "Égypte",
-        "Babylone",
-        "Assyrie",
-        "Moab"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 10.6 annonce que la statue sera emportée en Assyrie comme présent au roi Jareb.",
-      "difficulty": 2,
-      "passage_hint": "Pense à la puissance qui dominera le royaume du nord.",
-      "tags": [
-        "exil",
-        "Assyrie"
+        "Ils auront honte de leurs sacrifices",
+        "C’est à vous que le jugement s’adresse",
+        "Leurs chefs sont avides d’ignominie",
+        "Le vent les enveloppera de ses ailes"
       ]
     },
     {
-      "chapter": 10,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-10-007",
-      "items": [
-        "Le roi de Samarie disparaît comme l'écume sur l'eau",
-        "Les hauts lieux de Beth-Aven sont détruits",
-        "Les habitants demandent aux montagnes de les couvrir"
-      ],
-      "prompt": "Remets dans l'ordre les événements annoncés par le texte.",
-      "reference": "Osée 10.7-8",
-      "verse_start": 7,
-      "type": "order_events",
+      "id": "Hos-04-102",
       "book_id": "Hos",
-      "explanation": "Osée 10.7-8 présente d'abord la fin de Samarie et de son roi, puis la destruction des hauts lieux et le désespoir du peuple.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "chronologie"
-      ]
-    },
-    {
-      "chapter": 11,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Hos-11-001",
-      "prompt": "Dieu dit : « Quand Israël était jeune, je l'aimais, et j'appelai mon fils hors d'____. »",
-      "reference": "Osée 11.1",
-      "verse_start": 1,
-      "choices": [
-        "Égypte",
-        "Babylone",
-        "Ninive",
-        "Samarie"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Le pays d'où Dieu fit sortir Israël est l'Égypte (Osée 11.1).",
-      "difficulty": 1,
-      "passage_hint": "Regarde le premier verset du chapitre.",
-      "tags": [
-        "exode",
-        "filiation",
-        "Osée"
-      ]
-    },
-    {
-      "chapter": 11,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Hos-11-002",
-      "prompt": "Quelle pratique idolâtre Israël adopta-t-il, selon Osée 11.2, en s'éloignant de l'Éternel ?",
-      "reference": "Osée 11.2",
-      "verse_start": 2,
-      "choices": [
-        "Offrir des sacrifices aux Baals et de l'encens aux idoles",
-        "Construire un temple à Jérusalem sans prêtres",
-        "Chanter des psaumes au bord de la mer",
-        "Bâtir des autels à l'Éternel dans chaque ville"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Le verset décrit les sacrifices aux Baals et l'encens offert aux idoles (Osée 11.2).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "idolâtrie",
-        "Baals",
-        "Osée"
-      ]
-    },
-    {
-      "chapter": 11,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Hos-11-003",
-      "prompt": "Comment Dieu décrit-il la manière dont il a conduit Éphraïm, selon Osée 11.3-4 ?",
-      "reference": "Osée 11.3-4",
-      "verse_start": 3,
-      "choices": [
-        "En le tirant avec des liens d'humanité et des cordages d'amour",
-        "En le poussant avec un bâton de fer sur le chemin du désert",
-        "En l'enfermant dans des murailles pour le protéger des ennemis",
-        "En lui envoyant des messagers chargés de lettres royales"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Dieu dit qu'il les tira avec des liens d'humanité et des cordages d'amour (Osée 11.4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "amour de Dieu",
-        "Éphraïm",
-        "Osée"
-      ]
-    },
-    {
-      "chapter": 11,
-      "verse_end": 9,
-      "answer": false,
-      "id": "Hos-11-004",
-      "prompt": "Vrai ou faux : selon Osée 11.8-9, Dieu décide d'anéantir Éphraïm sans aucune hésitation de sa part.",
-      "reference": "Osée 11.8-9",
-      "verse_start": 8,
+      "chapter": 4,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Osée 4.19",
+      "difficulty": 5,
       "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Dieu déclare que son cœur s'agite et que ses compassions sont émues, et il renonce à détruire Éphraïm (Osée 11.8-9).",
-      "difficulty": 2,
-      "passage_hint": "Lis ce que dit Dieu sur son propre cœur.",
-      "tags": [
-        "compassion",
-        "jugement",
-        "Osée"
-      ]
-    },
-    {
-      "chapter": 11,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-11-005",
-      "pairs": [
-        {
-          "left": "L'Éternel qui rugit",
-          "right": "Le Dieu qui rassemble son peuple"
-        },
-        {
-          "left": "Les enfants accourant de la mer",
-          "right": "Le peuple revenant de l'exil"
-        },
-        {
-          "left": "Un oiseau venant d'Égypte",
-          "right": "Le retour rapide depuis l'Égypte"
-        },
-        {
-          "left": "Une colombe venant d'Assyrie",
-          "right": "Le retour depuis le pays d'Assyrie"
-        }
-      ],
-      "prompt": "Associe chaque image à ce qu'elle désigne dans le passage d'Osée 11.10-11.",
-      "reference": "Osée 11.10-11",
-      "verse_start": 10,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Les images du lion, des enfants, de l'oiseau et de la colombe décrivent le rassemblement du peuple (Osée 11.10-11).",
-      "difficulty": 2,
+      "prompt": "Vrai ou faux : lorsque « Le vent les enveloppera de », Ils auront honte de leurs sacrifices ?",
       "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 4.19 : Le vent les enveloppera de ses ailes, Et ils auront honte de leurs sacrifices. Juste avant, le texte dit : A peine ont-ils cessé de boire Qu’ils se livrent à la prostitution; Leurs chefs sont avides d’ignominie.",
       "tags": [
-        "retour",
-        "images",
-        "Osée"
+        "true_false"
       ]
     },
     {
-      "chapter": 11,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-11-006",
-      "items": [
-        "Le peuple refuse de revenir vers l'Éternel",
-        "L'Assyrien devient leur roi",
-        "L'épée fond sur leurs villes",
-        "Le peuple est appelé vers le Très-Haut mais ne l'exalte pas"
-      ],
-      "prompt": "Remets dans l'ordre les étapes annoncées dans Osée 11.5-7 : ce qui arrive au peuple selon le texte.",
-      "reference": "Osée 11.5-7",
-      "verse_start": 5,
-      "type": "order_events",
+      "id": "Hos-05-103",
       "book_id": "Hos",
-      "explanation": "Le texte annonce d'abord leur refus (v.5), puis la domination assyrienne (v.5), la destruction par l'épée (v.6), et le constat de leur indifférence (v.7).",
-      "difficulty": 3,
-      "passage_hint": "Suis l'ordre des versets 5 à 7.",
-      "tags": [
-        "jugement",
-        "Assyrie",
-        "Osée"
-      ]
-    },
-    {
-      "chapter": 12,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Hos-12-001",
-      "prompt": "Dans le sein maternel, Jacob saisit son frère par le ____.",
-      "reference": "Osée 12.4",
-      "verse_start": 4,
-      "choices": [
-        "talon",
-        "bras",
-        "cou",
-        "pied"
-      ],
+      "chapter": 5,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 5.1",
+      "difficulty": 5,
       "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "Osée 12.4 rappelle que Jacob saisit le talon de son frère Ésaü à la naissance.",
-      "difficulty": 1,
-      "passage_hint": "Pensez à la naissance des jumeaux.",
-      "tags": [
-        "Jacob",
-        "Ésaü",
-        "naissance"
-      ]
-    },
-    {
-      "chapter": 12,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Hos-12-002",
-      "prompt": "Avec qui Jacob lutta-t-il jusqu'au matin selon Osée 12.5 ?",
-      "reference": "Osée 12.4-5",
-      "verse_start": 4,
-      "choices": [
-        "Un ange",
-        "Son frère Ésaü",
-        "Laban",
-        "Un roi d'Égypte"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 12.5 parle de la lutte de Jacob avec l'ange, qu'il emporta.",
-      "difficulty": 2,
+      "prompt": "Écoutez ceci, sacrificateurs! Sois attentive, maison d’____! Prête l’oreille, maison du roi! Car c’est à vous que le jugement s’adresse, Parce que vous avez été un piège à Mitspa, Et un filet tendu sur le Thabor.",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 5.1 : Écoutez ceci, sacrificateurs! Sois attentive, maison d’Israël! Prête l’oreille, maison du roi! Car c’est à vous que le jugement s’adresse, Parce que vous avez été un piège à Mitspa, Et un filet tendu sur le Thabor. Juste avant, le texte dit : Le vent les enveloppera de ses ailes, Et ils auront honte de leurs sacrifices.",
       "tags": [
-        "Jacob",
-        "ange",
-        "lutte"
-      ]
-    },
-    {
-      "chapter": 12,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Hos-12-003",
-      "prompt": "En quel lieu Jacob trouva-t-il Dieu, selon Osée 12.5 ?",
-      "reference": "Osée 12.5",
-      "verse_start": 5,
-      "choices": [
-        "Béthel",
-        "Guilgal",
-        "Galaad",
-        "Sichem"
+        "fill_fact"
       ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 12.5 indique que Jacob trouva Dieu à Béthel, où Dieu lui parla.",
-      "difficulty": 2,
-      "passage_hint": "Le nom du lieu signifie « maison de Dieu ».",
-      "tags": [
-        "Jacob",
-        "Béthel",
-        "lieu"
+      "choices": [
+        "Ozias",
+        "Jotham",
+        "Israël",
+        "Beéri"
       ]
     },
     {
-      "chapter": 12,
-      "verse_end": 13,
-      "answer": 0,
-      "id": "Hos-12-004",
-      "prompt": "Pour quel motif Jacob garda-t-il des troupeaux au pays d'Aram, selon Osée 12.13 ?",
-      "reference": "Osée 12.13",
+      "id": "Hos-05-104",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 5.6",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ils iront avec leurs brebis », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 5.6 : Ils iront avec leurs brebis et leurs bœufs chercher l’Éternel, Mais ils ne le trouveront point: Il s’est retiré du milieu d’eux. Juste avant, le texte dit : L’orgueil d’Israël témoigne contre lui; Israël et Éphraïm tomberont par leur iniquité; Avec eux aussi tombera Juda.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-05-105",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 5.10",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « sont comme ceux qui déplacent » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 5.10 : Les chefs de Juda sont comme ceux qui déplacent les bornes; Je répandrai sur eux ma colère comme un torrent. Juste avant, le texte dit : Éphraïm sera dévasté au jour du châtiment; J’annonce aux tribus d’Israël une chose certaine.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jéhu",
+        "Juda",
+        "Diblaïm",
+        "Jizreel"
+      ]
+    },
+    {
+      "id": "Hos-06-106",
+      "book_id": "Hos",
+      "chapter": 6,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 6.9",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « La troupe des sacrificateurs est » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 6.9 : La troupe des sacrificateurs est comme une bande en embuscade, Commettant des assassinats sur le chemin de Sichem; Car ils se livrent au crime. Juste avant, le texte dit : Galaad est une ville de malfaiteurs, Elle porte des traces de sang.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Diblaïm",
+        "Sichem",
+        "Israël",
+        "Gomer"
+      ]
+    },
+    {
+      "id": "Hos-07-107",
+      "book_id": "Hos",
+      "chapter": 7,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 7.15",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je les ai châtiés j », Ils méditent le mal contre moi ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 7.15 : Je les ai châtiés, j’ai fortifié leurs bras; Et ils méditent le mal contre moi. Juste avant, le texte dit : Ils ne crient pas vers moi dans leur cœur, Mais ils se lamentent sur leur couche; Ils se rassemblent pour avoir du blé et du moût, Et ils…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-07-108",
+      "book_id": "Hos",
+      "chapter": 7,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Osée 7.16",
+      "difficulty": 5,
+      "type": "fill_fact",
+      "prompt": "Ce n’est pas au Très-Haut qu’ils retournent; Ils sont comme un arc trompeur. Leurs chefs tomberont par l’épée, A cause de l’insolence de leur langue. C’est ce qui les rendra un objet de risée dans le pays d’____.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 7.16 : Ce n’est pas au Très-Haut qu’ils retournent; Ils sont comme un arc trompeur. Leurs chefs tomberont par l’épée, A cause de l’insolence de leur langue. C’est ce qui les rendra un objet de risée dans le pays d’Égypte. Juste avant, le texte dit : Je les ai châtiés, j’ai fortifié leurs bras; Et ils méditent le mal contre moi.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Acor",
+        "Égypte",
+        "Baal",
+        "Baals"
+      ]
+    },
+    {
+      "id": "Hos-09-109",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 9.2",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « L aire et le pressoir », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 9.2 : L’aire et le pressoir ne les nourriront pas, Et le moût leur fera défaut. Juste avant, le texte dit : Israël, ne te livre pas à la joie, à l’allégresse, comme les peuples, De ce que tu t’es prostitué en abandonnant l’Éternel, De ce que tu …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-09-110",
+      "book_id": "Hos",
+      "chapter": 9,
       "verse_start": 13,
-      "choices": [
-        "Pour une femme",
-        "Pour payer une dette",
-        "Pour fuir la famine",
-        "Pour obéir à un roi"
-      ],
+      "verse_end": 13,
+      "reference": "Osée 9.13",
+      "difficulty": 5,
       "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 12.13 dit qu'Israël servit pour une femme et garda les troupeaux pour elle.",
-      "difficulty": 2,
+      "prompt": "Qui intervient dans le passage où il est question de « Éphraïm aussi loin que portent » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 9.13 : Éphraïm, aussi loin que portent mes regards du côté de Tyr, Est planté dans un lieu agréable; Mais Éphraïm mènera ses enfants vers celui qui les tuera. Juste avant, le texte dit : S’ils élèvent leurs enfants, Je les en priverai avant qu’ils soient des hommes; Et malheur à eux, quand je les abandonnerai!",
       "tags": [
-        "Jacob",
-        "Laban",
-        "service"
+        "mcq"
+      ],
+      "choices": [
+        "Ruchama",
+        "Ammi",
+        "Tyr",
+        "Jéhu"
       ]
     },
     {
-      "chapter": 12,
-      "verse_end": 14,
-      "answer": 0,
-      "id": "Hos-12-005",
-      "prompt": "Par quel intermédiaire l'Éternel fit-il sortir Israël d'Égypte, selon Osée 12.14 ?",
-      "reference": "Osée 12.14",
-      "verse_start": 14,
-      "choices": [
-        "Par un prophète",
-        "Par Moïse seul",
-        "Par un roi",
-        "Par une colonne de feu seule"
-      ],
-      "type": "mcq",
+      "id": "Hos-10-111",
       "book_id": "Hos",
-      "explanation": "Osée 12.14 affirme que l'Éternel fit monter Israël d'Égypte par un prophète.",
-      "difficulty": 3,
+      "chapter": 10,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 10.1",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « était une vigne féconde Qui » ?",
       "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 10.1 : Israël était une vigne féconde, Qui rendait beaucoup de fruits. Plus ses fruits étaient abondants, Plus il a multiplié les autels; Plus son pays était prospère, Plus il a embelli les statues. Juste avant, le texte dit : Mon Dieu les rejettera, parce qu’ils ne l’ont pas écouté, Et ils seront errants parmi les nations.",
       "tags": [
-        "Exode",
-        "prophète",
+        "mcq"
+      ],
+      "choices": [
+        "Jotham",
+        "Israël",
+        "Beéri",
+        "Ozias"
+      ]
+    },
+    {
+      "id": "Hos-10-112",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Osée 10.3",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et bientôt ils diront Nous », Que pourrait-il faire pour nous ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 10.3 : Et bientôt ils diront: Nous n’avons point de roi, Car nous n’avons pas craint l’Éternel; Et le roi, que pourrait-il faire pour nous? Juste avant, le texte dit : Leur cœur est partagé: ils vont en porter la peine. L’Éternel renversera leurs autels, détruira leurs statues.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-12-113",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Osée 12.11",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J ai multiplié les visions » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 12.11 : J’ai parlé aux prophètes, J’ai multiplié les visions, Et par les prophètes j’ai proposé des paraboles. Juste avant, le texte dit : Et moi, je suis l’Éternel, ton Dieu, dès le pays d’Égypte; Je te ferai encore habiter sous des tentes, comme aux jours de fêtes.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils sacrifient des bœufs dans Guilgal",
+        "Par les prophètes j’ai proposé des paraboles",
+        "Si Galaad n’est que néant",
+        "Ils seront certainement anéantis"
+      ]
+    },
+    {
+      "id": "Hos-12-114",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Osée 12.12",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « n est que néant ils » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 12.12 : Si Galaad n’est que néant, ils seront certainement anéantis. Ils sacrifient des bœufs dans Guilgal: Aussi leurs autels seront comme des monceaux de pierres Sur les sillons des champs. Juste avant, le texte dit : J’ai parlé aux prophètes, J’ai multiplié les visions, Et par les prophètes j’ai proposé des paraboles.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Galaad",
+        "Jizreel",
+        "Jéhu",
+        "Ruchama"
+      ]
+    },
+    {
+      "id": "Hos-13-115",
+      "book_id": "Hos",
+      "chapter": 13,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 13.1",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Lorsqu Éphraïm parlait c était », Il s’est rendu coupable par Baal ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 13.1 : Lorsqu’Éphraïm parlait, c’était une terreur: Il s’élevait en Israël. Mais il s’est rendu coupable par Baal, et il est mort. Juste avant, le texte dit : Éphraïm a irrité l’Éternel amèrement: Son Seigneur rejettera sur lui le sang qu’il a répandu, Il fera retomber sur lui la honte qui lui a…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-01-116",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 1.4",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et l Éternel lui dit », Je mettrai fin au royaume de la maison d’Achaz ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 1.4 : Et l’Éternel lui dit: Appelle-le du nom de Jizreel; car encore un peu de temps, et je châtierai la maison de Jéhu pour le sang versé à Jizreel, je mettrai fin au royaume de la maison d’Israël. Juste avant, le texte dit : Il alla, et il prit Gomer, fille de Diblaïm. Elle conçut, et lui enfanta un fils.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-03-117",
+      "book_id": "Hos",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 3.2",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je l achetai pour quinze » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 3.2 : Je l’achetai pour quinze sicles d’argent, un homer d’orge et un léthec d’orge. Juste avant, le texte dit : L’Éternel me dit: Va encore, et aime une femme aimée d’un amant, et adultère; aime-la comme l’Éternel aime les enfants d’Israël, qui se t…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Reste longtemps pour moi",
+        "Ne te livre pas à la prostitution",
+        "Ne sois à aucun homme",
+        "Un homer d’orge et un léthec d’orge"
+      ]
+    },
+    {
+      "id": "Hos-04-118",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Osée 4.18",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « A peine ont ils cessé », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 4.18 : A peine ont-ils cessé de boire Qu’ils se livrent à la prostitution; Leurs chefs sont avides d’ignominie. Juste avant, le texte dit : Éphraïm est attaché aux idoles: laisse-le!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-05-119",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 5.1",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Écoutez ceci sacrificateurs Sois attentive » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 5.1 : Écoutez ceci, sacrificateurs! Sois attentive, maison d’Israël! Prête l’oreille, maison du roi! Car c’est à vous que le jugement s’adresse, Parce que vous avez été un piège à Mitspa, Et un filet tendu sur le Thabor. Juste avant, le texte dit : Le vent les enveloppera de ses ailes, Et ils auront honte de leurs sacrifices.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ozias",
+        "Jotham",
+        "Israël",
+        "Beéri"
+      ]
+    },
+    {
+      "id": "Hos-05-120",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Osée 5.2",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Par leurs sacrifices les infidèles » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 5.2 : Par leurs sacrifices, les infidèles s’enfoncent dans le crime, Mais j’aurai des châtiments pour eux tous. Juste avant, le texte dit : Écoutez ceci, sacrificateurs! Sois attentive, maison d’Israël! Prête l’oreille, maison du roi! Car c’est à vous que le jugement s’adresse…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Leurs œuvres ne leur permettent pas de revenir à leur Dieu",
+        "J’aurai des châtiments pour eux tous",
+        "Israël ne m’est point caché",
+        "Israël s’est souillé"
+      ]
+    },
+    {
+      "id": "Hos-01-121",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Osée 1.3",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Il alla et il prit » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 1.3 : Il alla, et il prit Gomer, fille de Diblaïm. Elle conçut, et lui enfanta un fils. Juste avant, le texte dit : La première fois que l’Éternel adressa la parole à Osée, l’Éternel dit à Osée: Va, prends une femme prostituée et des enfants de prostitu…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Gomer",
+        "Jotham",
+        "Achaz",
+        "Ézéchias"
+      ]
+    },
+    {
+      "id": "Hos-02-122",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Osée 2.3",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ammi Et à vos s », Dites à vos frères ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 2.3 : Dites à vos frères: Ammi! Et à vos sœurs: Ruchama! Juste avant, le texte dit : Les enfants de Juda et les enfants d’Israël se rassembleront, se donneront un chef, et sortiront du pays; car grande sera la journée de J…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-04-123",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Osée 4.14",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je ne punirai pas vos », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 4.14 : Je ne punirai pas vos filles parce qu’elles se prostituent, Ni vos belles-filles parce qu’elles sont adultères, Car eux-mêmes vont à l’écart avec des prostituées, Et sacrifient avec des femmes débauchées. Le peuple insensé court à sa perte. Juste avant, le texte dit : Ils sacrifient sur le sommet des montagnes, Ils brûlent de l’encens sur les collines, Sous les chênes, les peupliers, les térébinthes, Do…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-05-124",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Osée 5.4",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Leurs uvres ne leur permettent » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 5.4 : Leurs œuvres ne leur permettent pas de revenir à leur Dieu, Parce que l’esprit de prostitution est au milieu d’eux, Et parce qu’ils ne connaissent pas l’Éternel. Juste avant, le texte dit : Je connais Éphraïm, Et Israël ne m’est point caché; Car maintenant, Éphraïm, tu t’es prostitué, Et Israël s’est souillé.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "L’orgueil d’Israël témoigne contre lui",
+        "Israël et Éphraïm tomberont par leur iniquité",
+        "Avec eux aussi tombera Juda",
+        "Parce qu’ils ne connaissent pas l’Éternel"
+      ]
+    },
+    {
+      "id": "Hos-05-125",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Osée 5.5",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « L orgueil d Israël témoigne » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 5.5 : L’orgueil d’Israël témoigne contre lui; Israël et Éphraïm tomberont par leur iniquité; Avec eux aussi tombera Juda. Juste avant, le texte dit : Leurs œuvres ne leur permettent pas de revenir à leur Dieu, Parce que l’esprit de prostitution est au milieu d’eux, Et parce qu’ils ne co…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Jéroboam",
+        "Éphraïm",
+        "Ézéchias"
+      ]
+    },
+    {
+      "id": "Hos-05-126",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Osée 5.8",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Sonnez de la trompette à », Poussez des cris à Beth-Aven ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 5.8 : Sonnez de la trompette à Guibea, Sonnez de la trompette à Rama! Poussez des cris à Beth-Aven! Derrière toi, Benjamin! Juste avant, le texte dit : Ils ont été infidèles à l’Éternel, Car ils ont engendré des enfants illégitimes; Maintenant un mois suffira pour les dévorer avec leurs b…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-05-127",
+      "book_id": "Hos",
+      "chapter": 5,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Osée 5.9",
+      "difficulty": 6,
+      "type": "fill_fact",
+      "prompt": "____ sera dévasté au jour du châtiment; J’annonce aux tribus d’Israël une chose certaine.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 5.9 : Éphraïm sera dévasté au jour du châtiment; J’annonce aux tribus d’Israël une chose certaine. Juste avant, le texte dit : Sonnez de la trompette à Guibea, Sonnez de la trompette à Rama! Poussez des cris à Beth-Aven! Derrière toi, Benjamin!",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Gomer",
+        "Diblaïm",
+        "Éphraïm",
         "Israël"
       ]
     },
     {
-      "chapter": 12,
-      "verse_end": 10,
-      "answer": true,
-      "id": "Hos-12-006",
-      "prompt": "Vrai ou faux : selon Osée 12.10, l'Éternel dit qu'il fera encore habiter Israël sous des tentes, comme aux jours de fêtes.",
-      "reference": "Osée 12.10",
+      "id": "Hos-06-128",
+      "book_id": "Hos",
+      "chapter": 6,
       "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 6.10",
+      "difficulty": 6,
       "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Osée 12.10 annonce ce retour sous les tentes, comme aux jours de fêtes.",
-      "difficulty": 1,
+      "prompt": "Vrai ou faux : lorsque « Dans la maison d Israël », Là Gomer se prostitue ?",
       "passage_hint": null,
-      "tags": [
-        "tentes",
-        "fêtes",
-        "promesse"
-      ]
-    },
-    {
-      "chapter": 12,
-      "verse_end": 4,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-12-007",
-      "items": [
-        "Jacob saisit le talon de son frère à la naissance",
-        "Jacob lutte avec l'ange et l'emporte",
-        "Jacob s'enfuit au pays d'Aram",
-        "Israël est fait sortir d'Égypte par un prophète"
-      ],
-      "prompt": "Remettez dans l'ordre chronologique les événements évoqués par Osée 12.",
-      "reference": "Osée 12.2-4",
-      "verse_start": 2,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "L'ordre suit le récit de la naissance de Jacob, de sa fuite en Aram, puis de la sortie d'Égypte.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "chronologie",
-        "Jacob",
-        "Exode"
-      ]
-    },
-    {
-      "chapter": 13,
-      "verse_end": 2,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Hos-13-001",
-      "pairs": [
-        {
-          "left": "Images en fonte",
-          "right": "Fabriquées avec de l'argent"
-        },
-        {
-          "left": "Idoles",
-          "right": "Œuvre des artisans"
-        },
-        {
-          "left": "Ceux qui sacrifient",
-          "right": "Sont invités à embrasser des veaux"
-        }
-      ],
-      "prompt": "Associez chaque élément de la liste de gauche à sa description dans Osée 13.2.",
-      "reference": "Osée 13.2",
-      "verse_start": 2,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée 13.2 décrit les idoles faites d'argent, œuvre d'artisans, et l'invitation adressée à ceux qui sacrifient.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "idolâtrie",
-        "Osée 13"
-      ]
-    },
-    {
-      "chapter": 13,
-      "verse_end": 3,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-13-002",
-      "pairs": [
-        {
-          "left": "Nuée du matin",
-          "right": "Disparition rapide"
-        },
-        {
-          "left": "Rosée",
-          "right": "Dissipation au soleil"
-        },
-        {
-          "left": "Balle emportée par le vent",
-          "right": "Dispersion hors de l'aire"
-        },
-        {
-          "left": "Fumée d'une fenêtre",
-          "right": "Évanouissement dans l'air"
-        }
-      ],
-      "prompt": "Associez chaque image de la liste de gauche à ce qu'elle représente dans Osée 13.3 pour le sort d'Israël.",
-      "reference": "Osée 13.3",
-      "verse_start": 3,
-      "type": "match_pairs",
-      "book_id": "Hos",
-      "explanation": "Osée 13.3 compare le sort du peuple à quatre images de choses éphémères qui s'évanouissent.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "images",
-        "Osée 13"
-      ]
-    },
-    {
-      "chapter": 13,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Hos-13-003",
-      "prompt": "Le Seigneur déclare : « Tu ne connais d'autre Dieu que moi, et il n'y a de ____ que moi. »",
-      "reference": "Osée 13.4",
-      "verse_start": 4,
-      "choices": [
-        "sauveur",
-        "juge",
-        "roi",
-        "prophète"
-      ],
-      "type": "fill_fact",
-      "book_id": "Hos",
-      "explanation": "En Osée 13.4, l'Éternel affirme qu'il n'y a de sauveur que lui.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Dieu unique",
-        "Osée 13"
-      ]
-    },
-    {
-      "chapter": 13,
-      "verse_end": 9,
-      "answer": true,
-      "id": "Hos-13-004",
-      "prompt": "Vrai ou faux : selon Osée 13.9, la ruine d'Israël vient du fait qu'il s'est opposé à celui qui pouvait le secourir.",
-      "reference": "Osée 13.9",
-      "verse_start": 9,
-      "type": "true_false",
-      "book_id": "Hos",
-      "explanation": "Osée 13.9 attribue la ruine d'Israël à son opposition contre l'Éternel, son seul secours.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "Osée 13"
-      ]
-    },
-    {
-      "chapter": 13,
-      "verse_end": 11,
-      "answer": 0,
-      "id": "Hos-13-005",
-      "prompt": "Dans quel état d'esprit l'Éternel dit-il avoir donné un roi à Israël, selon Osée 13.11 ?",
-      "reference": "Osée 13.11",
-      "verse_start": 11,
-      "choices": [
-        "Dans sa colère",
-        "Dans sa grâce",
-        "Dans son repentir",
-        "Dans sa joie"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 13.11 dit : « Je t'ai donné un roi dans ma colère ».",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "royauté",
-        "Osée 13"
-      ]
-    },
-    {
-      "chapter": 13,
-      "verse_end": 8,
-      "answer": 0,
-      "id": "Hos-13-006",
-      "prompt": "À quel animal l'Éternel se compare-t-il, privé de ses petits, en Osée 13.8 ?",
-      "reference": "Osée 13.8",
-      "verse_start": 8,
-      "choices": [
-        "Une ourse",
-        "Un aigle",
-        "Un chameau",
-        "Un chien"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 13.8 compare l'Éternel à une ourse à qui l'on a enlevé ses petits.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "images",
-        "Osée 13"
-      ]
-    },
-    {
-      "chapter": 13,
-      "verse_end": 6,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-13-007",
-      "items": [
-        "Je t'ai connu dans le désert",
-        "Ils se sont rassasiés dans leurs pâturages",
-        "Leur cœur s'est enflé",
-        "Ils m'ont oublié"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes décrites en Osée 13.5-6.",
-      "reference": "Osée 13.5-6",
-      "verse_start": 5,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Osée 13.5-6 décrit d'abord la connaissance dans le désert, puis la prospérité qui mène à l'oubli de Dieu.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "chronologie",
-        "Osée 13"
-      ]
-    },
-    {
-      "chapter": 14,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Hos-14-001",
-      "prompt": "À qui le prophète Osée appelle-t-il Israël à revenir au début du chapitre 14 ?",
-      "reference": "Osée 14.1",
-      "verse_start": 1,
-      "choices": [
-        "À l'Éternel, son Dieu",
-        "À Baal, le dieu de la fertilité",
-        "Au roi d'Assyrie",
-        "Aux prêtres de Béthel"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 14.1 : « Israël, reviens à l'Éternel, ton Dieu », car le peuple est tombé par son iniquité.",
-      "difficulty": 1,
-      "passage_hint": "Osée 14.1",
-      "tags": [
-        "appel",
-        "repentance"
-      ]
-    },
-    {
-      "chapter": 14,
-      "verse_end": 3,
-      "answer": 1,
-      "id": "Hos-14-002",
-      "prompt": "Sur quoi Israël déclare-t-il qu'il ne se confiera plus, selon Osée 14.3 ?",
-      "reference": "Osée 14.3",
-      "verse_start": 3,
-      "choices": [
-        "Sur les alliances avec les nations et les armées",
-        "Sur les chevaux et les chars de guerre, et sur l'Assyrien",
-        "Sur les richesses accumulées dans le pays",
-        "Sur les sacrifices offerts dans les hauts lieux"
-      ],
-      "type": "mcq",
-      "book_id": "Hos",
-      "explanation": "Osée 14.3 : « L'Assyrien ne nous sauvera pas, nous ne monterons pas sur des chevaux », reconnaissance que le salut ne vient pas de la force humaine.",
-      "difficulty": 2,
-      "passage_hint": "Osée 14.3",
-      "tags": [
-        "confiance",
-        "assyrie"
-      ]
-    },
-    {
-      "chapter": 14,
-      "verse_end": 4,
       "answer": false,
-      "id": "Hos-14-003",
-      "prompt": "Vrai ou faux : selon Osée 14.4, la colère de Dieu envers Israël ne s'est jamais détournée de lui.",
-      "reference": "Osée 14.4",
-      "verse_start": 4,
-      "type": "true_false",
+      "explanation": "Osée 6.10 : Dans la maison d’Israël j’ai vu des choses horribles: Là Éphraïm se prostitue, Israël se souille. Juste avant, le texte dit : La troupe des sacrificateurs est comme une bande en embuscade, Commettant des assassinats sur le chemin de Sichem; Car ils se livrent au …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-07-129",
       "book_id": "Hos",
-      "explanation": "Osée 14.4 affirme au contraire : « car ma colère s'est détournée d'eux », annonçant le pardon et le rétablissement.",
-      "difficulty": 1,
+      "chapter": 7,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Osée 7.8",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « se mêle avec les peuples » ?",
       "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 7.8 : Éphraïm se mêle avec les peuples, Éphraïm est un gâteau qui n’a pas été retourné. Juste avant, le texte dit : Ils sont tous ardents comme un four, Et ils dévorent leurs juges; Tous leurs rois tombent: Aucun d’eux ne m’invoque.",
       "tags": [
-        "colère",
-        "pardon"
+        "mcq"
+      ],
+      "choices": [
+        "La vieillesse s’empare de lui",
+        "Éphraïm est un gâteau qui n’a pas été retourné",
+        "Des étrangers consument sa force",
+        "Il ne s’en doute pas"
       ]
     },
     {
-      "chapter": 14,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-14-004",
-      "pairs": [
-        {
-          "left": "La rosée",
-          "right": "Une bénédiction rafraîchissante venant de Dieu"
-        },
-        {
-          "left": "Le lis",
-          "right": "La floraison et la beauté du peuple restauré"
-        },
-        {
-          "left": "L'olivier",
-          "right": "La magnificence et la fécondité"
-        },
-        {
-          "left": "Le vin du Liban",
-          "right": "La renommée du peuple rétabli"
-        }
-      ],
-      "prompt": "Associe chaque image de la restauration d'Israël à ce qu'elle évoque dans le texte.",
-      "reference": "Osée 14.5-7",
-      "verse_start": 5,
-      "type": "match_pairs",
+      "id": "Hos-07-130",
       "book_id": "Hos",
-      "explanation": "Osée 14.5-7 décrit Israël restauré par des images de rosée, de lis, d'olivier et de vin du Liban.",
-      "difficulty": 2,
-      "passage_hint": "Osée 14.5-7",
+      "chapter": 7,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Osée 7.12",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « S ils partent j étendrai » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 7.12 : S’ils partent, j’étendrai sur eux mon filet, Je les précipiterai comme les oiseaux du ciel; Je les châtierai, comme ils en ont été avertis dans leur assemblée. Juste avant, le texte dit : Éphraïm est comme une colombe stupide, sans intelligence; Ils implorent l’Égypte, ils vont en Assyrie.",
       "tags": [
-        "images",
-        "restauration"
+        "mcq"
+      ],
+      "choices": [
+        "Je voudrais les sauver",
+        "Comme ils en ont été avertis dans leur assemblée",
+        "Parce qu’ils me fuient",
+        "Parce qu’ils me sont infidèles"
       ]
     },
     {
-      "chapter": 14,
-      "verse_end": 9,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Hos-14-005",
-      "items": [
-        "Que celui qui est sage prenne garde à ces choses",
-        "Car les voies de l'Éternel sont droites",
-        "Les justes y marcheront",
-        "Mais les rebelles y tomberont"
-      ],
-      "prompt": "Remets dans l'ordre les éléments de la conclusion du chapitre selon Osée 14.9 : d'abord la sagesse exhortée, puis la vérité sur la voie de Dieu, puis le sort des justes, puis celui des rebelles.",
-      "reference": "Osée 14.9",
+      "id": "Hos-08-131",
+      "book_id": "Hos",
+      "chapter": 8,
       "verse_start": 9,
-      "type": "order_events",
-      "book_id": "Hos",
-      "explanation": "Osée 14.9 enchaîne l'exhortation à la sagesse, la droiture des voies de l'Éternel, puis le contraste entre justes et rebelles.",
-      "difficulty": 2,
-      "passage_hint": "Osée 14.9",
+      "verse_end": 9,
+      "reference": "Osée 8.9",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car ils sont allés en », Éphraïm a fait des présents pour avoir des amis ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 8.9 : Car ils sont allés en Assyrie, Comme un âne sauvage qui se tient à l’écart; Éphraïm a fait des présents pour avoir des amis. Juste avant, le texte dit : Israël est anéanti! Ils sont maintenant parmi les nations Comme un vase qui n’a pas de prix.",
       "tags": [
-        "sagesse",
-        "jugement"
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-09-132",
+      "book_id": "Hos",
+      "chapter": 9,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 9.6",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car voici ils partent à », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 9.6 : Car voici, ils partent à cause de la dévastation; L’Égypte les recueillera, Moph leur donnera des sépulcres; Ce qu’ils ont de précieux, leur argent, sera la proie des ronces, Et les épines croîtront dans leurs tentes. Juste avant, le texte dit : Que ferez-vous aux jours solennels, Aux jours des fêtes de l’Éternel?",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-10-133",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 10.10",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je les châtierai à mon » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 10.10 : Je les châtierai à mon gré, Et des peuples s’assembleront contre eux, Quand on les enchaînera pour leur double iniquité. Juste avant, le texte dit : Depuis les jours de Guibea tu as péché, Israël! Là ils restèrent debout, La guerre contre les méchants ne les atteignit pas à Guibea.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Quand on les enchaînera pour leur double iniquité",
+        "Éphraïm est une génisse dressée",
+        "Qui aime à fouler le grain",
+        "Je m’approcherai de son beau cou"
+      ]
+    },
+    {
+      "id": "Hos-10-134",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Osée 10.11",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Éphraïm est une génisse dressée » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 10.11 : Éphraïm est une génisse dressée, et qui aime à fouler le grain, Mais je m’approcherai de son beau cou; J’attellerai Éphraïm, Juda labourera, Jacob hersera. Juste avant, le texte dit : Je les châtierai à mon gré, Et des peuples s’assembleront contre eux, Quand on les enchaînera pour leur double iniquité.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jizreel",
+        "Jéhu",
+        "Ruchama",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Hos-10-135",
+      "book_id": "Hos",
+      "chapter": 10,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 10.15",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Voilà ce que vous attirera », C’en est fait du roi d’Israël ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 10.15 : Voilà ce que vous attirera Béthel, A cause de votre extrême méchanceté, Vienne l’aurore, et c’en est fait du roi d’Israël. Juste avant, le texte dit : Il s’élèvera un tumulte parmi ton peuple, Et toutes tes forteresses seront détruites, Comme fut détruite Schalman Beth-Arbel, Au jour de …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-11-136",
+      "book_id": "Hos",
+      "chapter": 11,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Osée 11.3",
+      "difficulty": 6,
+      "type": "fill_fact",
+      "prompt": "C’est moi qui guidai les pas d’____, Le soutenant par ses bras; Et ils n’ont pas vu que je les guérissais.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 11.3 : C’est moi qui guidai les pas d’Éphraïm, Le soutenant par ses bras; Et ils n’ont pas vu que je les guérissais. Juste avant, le texte dit : Mais ils se sont éloignés de ceux qui les appelaient; Ils ont sacrifié aux Baals, Et offert de l’encens aux idoles.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Achaz",
+        "Ézéchias",
+        "Éphraïm",
+        "Jotham"
+      ]
+    },
+    {
+      "id": "Hos-11-137",
+      "book_id": "Hos",
+      "chapter": 11,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Osée 11.6",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « L épée fondra sur leurs », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 11.6 : L’épée fondra sur leurs villes, Anéantira, dévorera leurs soutiens, A cause des desseins qu’ils ont eus. Juste avant, le texte dit : Ils ne retourneront pas au pays d’Égypte; Mais l’Assyrien sera leur roi, Parce qu’ils ont refusé de revenir à moi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-12-138",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Osée 12.1",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « m entoure de mensonge Et » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 12.1 : Éphraïm m’entoure de mensonge, Et la maison d’Israël de tromperie; Juda est encore sans frein vis-à-vis de Dieu, Vis-à-vis du Saint fidèle. Juste avant, le texte dit : Ils accourront de l’Égypte, comme un oiseau, Et du pays d’Assyrie, comme une colombe. Et je les ferai habiter dans leurs maisons, dit l’É…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Beéri",
+        "Ozias",
+        "Jotham",
+        "Éphraïm"
+      ]
+    },
+    {
+      "id": "Hos-12-139",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Osée 12.10",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Et moi je suis l » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Osée 12.10 : Et moi, je suis l’Éternel, ton Dieu, dès le pays d’Égypte; Je te ferai encore habiter sous des tentes, comme aux jours de fêtes. Juste avant, le texte dit : Et Éphraïm dit: A la vérité, je me suis enrichi, J’ai acquis de la fortune; Mais c’est entièrement le produit de mon travail; On ne trouv…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Diblaïm",
+        "Jizreel",
+        "Égypte",
+        "Gomer"
+      ]
+    },
+    {
+      "id": "Hos-12-140",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Osée 12.14",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « hors d Égypte Et par », Par un prophète Israël fut gardé ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Osée 12.14 : Par un prophète l’Éternel fit monter Israël hors d’Égypte, Et par un prophète Israël fut gardé. Juste avant, le texte dit : Jacob s’enfuit au pays d’Aram, Israël servit pour une femme, Et pour une femme il garda les troupeaux.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-12-141",
+      "book_id": "Hos",
+      "chapter": 12,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Osée 12.15",
+      "difficulty": 6,
+      "type": "fill_fact",
+      "prompt": "____ a irrité l’Éternel amèrement: Son Seigneur rejettera sur lui le sang qu’il a répandu, Il fera retomber sur lui la honte qui lui appartient.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Osée 12.15 : Éphraïm a irrité l’Éternel amèrement: Son Seigneur rejettera sur lui le sang qu’il a répandu, Il fera retomber sur lui la honte qui lui appartient. Juste avant, le texte dit : Par un prophète l’Éternel fit monter Israël hors d’Égypte, Et par un prophète Israël fut gardé.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Baals",
+        "Éphraïm",
+        "Ammi",
+        "Baal"
+      ]
+    },
+    {
+      "id": "Hos-01-142",
+      "book_id": "Hos",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Osée 1.3",
+      "difficulty": 6,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il alla et il prit », Il abandonne l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Osée 1.3 : Il alla, et il prit Gomer, fille de Diblaïm. Elle conçut, et lui enfanta un fils. Juste avant, le texte dit : La première fois que l’Éternel adressa la parole à Osée, l’Éternel dit à Osée: Va, prends une femme prostituée et des enfants de prostitu…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Hos-02-143",
+      "book_id": "Hos",
+      "chapter": 2,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Osée 2.14",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je ravagerai ses vignes et » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Osée 2.14 : Je ravagerai ses vignes et ses figuiers, dont elle disait: C’est le salaire que m’ont donné mes amants! Je les réduirai en une forêt, et les bêtes des champs les dévoreront. Juste avant, le texte dit : Je ferai cesser toute sa joie, ses fêtes, ses nouvelles lunes, ses sabbats et toutes ses solennités.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les bêtes des champs les dévoreront",
+        "Je la châtierai pour les jours où elle encensait les Baals",
+        "Où elle se paraît de ses anneaux et de ses colliers",
+        "Allait après ses amants"
+      ]
+    },
+    {
+      "id": "Hos-04-144",
+      "book_id": "Hos",
+      "chapter": 4,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Osée 4.13",
+      "difficulty": 6,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils sacrifient sur le sommet » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Osée 4.13 : Ils sacrifient sur le sommet des montagnes, Ils brûlent de l’encens sur les collines, Sous les chênes, les peupliers, les térébinthes, Dont l’ombrage est agréable. C’est pourquoi vos filles se prostituent, Et vos belles-filles sont adultères. Juste avant, le texte dit : Mon peuple consulte son bois, Et c’est son bâton qui lui parle; Car l’esprit de prostitution égare, Et ils se prostituent loin de leur Dieu.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je ne punirai pas vos filles parce qu’elles se prostituent",
+        "Ni vos belles-filles parce qu’elles sont adultères",
+        "Eux-mêmes vont à l’écart avec des prostituées",
+        "Vos belles-filles sont adultères"
       ]
     }
   ]

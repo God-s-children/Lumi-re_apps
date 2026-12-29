@@ -1,525 +1,232 @@
 {
   "book_id": "Obad",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 1,
-      "answer": 1,
       "id": "Obad-01-001",
-      "prompt": "À quelle nation la prophétie d'Abdias est-elle adressée ?",
-      "reference": "Abdias 1.1",
+      "book_id": "Obad",
+      "chapter": 1,
       "verse_start": 1,
-      "choices": [
-        "Moab",
-        "Édom",
-        "Ammon",
-        "Philistie"
-      ],
-      "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "Abdias annonce le jugement de l'Éternel sur Édom (Abdias 1.1).",
+      "verse_end": 1,
+      "reference": "Abdias 1.1",
       "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "nations",
-        "contexte"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Obad-01-002",
-      "prompt": "Que va devenir la nation visée, selon l'Éternel ?",
-      "reference": "Abdias 1.2",
-      "verse_start": 2,
-      "choices": [
-        "Elle deviendra plus puissante que jamais",
-        "Elle sera rendue petite et méprisée",
-        "Elle sera épargnée par les nations",
-        "Elle conquerra Jérusalem"
-      ],
       "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "L'Éternel dit qu'il rendra Édom petit parmi les nations (Abdias 1.2).",
-      "difficulty": 1,
+      "prompt": "Qui intervient dans le passage où il est question de « Ainsi parle le Seigneur l » ?",
       "passage_hint": null,
-      "tags": [
-        "jugement",
-        "Édom"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 3,
-      "answer": 1,
-      "id": "Obad-01-003",
-      "prompt": "Quel est le péché principal reproché à ceux qui habitent les rochers ?",
-      "reference": "Abdias 1.3",
-      "verse_start": 3,
-      "choices": [
-        "La paresse",
-        "L'orgueil de leur cœur",
-        "L'idolâtrie du veau d'or",
-        "La cupidité des marchands"
-      ],
-      "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "Abdias dénonce l'orgueil qui a égaré le cœur de ce peuple (Abdias 1.3).",
-      "difficulty": 2,
-      "passage_hint": "Pense à leur demeure dans le creux des rochers.",
-      "tags": [
-        "orgueil",
-        "caractère"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 4,
       "answer": 2,
-      "id": "Obad-01-004",
-      "prompt": "À quel oiseau l'Éternel compare-t-il la hauteur du nid que ferait ce peuple ?",
-      "reference": "Abdias 1.4",
-      "verse_start": 4,
-      "choices": [
-        "Le corbeau",
-        "La colombe",
-        "L'aigle",
-        "La cigogne"
-      ],
-      "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "Même placé aussi haut que le nid de l'aigle, l'Éternel fera descendre ce peuple (Abdias 1.4).",
-      "difficulty": 2,
-      "passage_hint": null,
+      "explanation": "Abdias 1.1 : Prophétie d’Abdias. Ainsi parle le Seigneur, l’Éternel, sur Édom: Nous avons appris une nouvelle de la part de l’Éternel, Et un messager a été envoyé parmi les nations: Levez-vous, marchons contre Édom pour lui faire la guerre!",
       "tags": [
-        "images",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 6,
-      "answer": 0,
-      "id": "Obad-01-005",
-      "prompt": "Quelle image Abdias utilise-t-il pour décrire la dévastation totale d'Ésaü ?",
-      "reference": "Abdias 1.5-6",
-      "verse_start": 5,
-      "choices": [
-        "Des voleurs de nuit qui ne laissent rien",
-        "Une inondation qui emporte les maisons",
-        "Un incendie qui consume les forêts",
-        "Une sécheresse qui tarit les puits"
+        "mcq"
       ],
-      "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "Des voleurs ou vendangeurs qui fouillent et ne laissent rien évoquent une ruine complète (Abdias 1.5-6).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "images",
+      "choices": [
+        "Théman",
+        "Jacob",
+        "Abdias",
         "Ésaü"
       ]
     },
     {
-      "chapter": 1,
-      "verse_end": 7,
-      "answer": false,
-      "id": "Obad-01-006",
-      "prompt": "Vrai ou faux : selon Abdias, les alliés d'Édom le soutiendront jusqu'au bout.",
-      "reference": "Abdias 1.7",
-      "verse_start": 7,
-      "type": "true_false",
+      "id": "Obad-01-002",
       "book_id": "Obad",
-      "explanation": "Les alliés et amis d'Édom le chassent et le trahissent (Abdias 1.7).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "trahison",
-        "alliés"
-      ]
-    },
-    {
       "chapter": 1,
-      "verse_end": 9,
-      "answer": true,
-      "id": "Obad-01-007",
-      "prompt": "Vrai ou faux : l'Éternel annonce qu'il fera disparaître les sages d'Édom.",
-      "reference": "Abdias 1.8-9",
-      "verse_start": 8,
-      "type": "true_false",
-      "book_id": "Obad",
-      "explanation": "L'Éternel dit qu'il fera disparaître les sages d'Édom et l'intelligence de la montagne d'Ésaü (Abdias 1.8).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "sagesse",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 10,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Obad-01-008",
-      "pairs": [
-        {
-          "left": "Ésaü",
-          "right": "Frère de Jacob, ancêtre d'Édom"
-        },
-        {
-          "left": "Théman",
-          "right": "Ville d'Édom dont les guerriers seront effrayés"
-        },
-        {
-          "left": "Jacob",
-          "right": "Frère d'Ésaü, nommé comme peuple d'Israël"
-        }
-      ],
-      "prompt": "Associe chaque peuple ou lieu à sa juste description.",
-      "reference": "Abdias 1.10",
-      "verse_start": 10,
-      "type": "match_pairs",
-      "book_id": "Obad",
-      "explanation": "Ésaü est le frère de Jacob ; Théman est une cité d'Édom (Abdias 1.8-10).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "personnages",
-        "lieux"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Obad-01-009",
-      "pairs": [
-        {
-          "left": "Des étrangers entraient dans ses portes",
-          "right": "Invasion de Jérusalem"
-        },
-        {
-          "left": "Ils jetaient le sort sur Jérusalem",
-          "right": "Partage du butin par tirage"
-        },
-        {
-          "left": "Armée emmenée captive",
-          "right": "Déportation de l'armée de Juda"
-        }
-      ],
-      "prompt": "Associe chaque acte à la situation décrite dans ce passage.",
-      "reference": "Abdias 1.11",
-      "verse_start": 11,
-      "type": "match_pairs",
-      "book_id": "Obad",
-      "explanation": "Abdias décrit la chute de Jérusalem et la captivité de son armée (Abdias 1.11).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "histoire",
-        "Jérusalem"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 14,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Obad-01-010",
-      "items": [
-        "Se réjouir du malheur de Juda",
-        "Repaître sa vue du jour de la détresse",
-        "Entrer dans les portes de Jérusalem",
-        "Exterminer les fuyards au carrefour"
-      ],
-      "prompt": "Remets dans l'ordre les attitudes qu'Abdias interdit à Édom le jour de la ruine de Juda.",
-      "reference": "Abdias 1.12-14",
-      "verse_start": 12,
-      "type": "order_events",
-      "book_id": "Obad",
-      "explanation": "Abdias énumère ces interdits dans l'ordre des versets 12 à 14.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "ordre",
-        "interdits"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 17,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Obad-01-011",
-      "items": [
-        "Le jour de l'Éternel approche pour toutes les nations",
-        "Les nations boiront la coupe de la colère",
-        "Le salut s'établit sur la montagne de Sion",
-        "La maison de Jacob reprend ses possessions"
-      ],
-      "prompt": "Remets dans l'ordre les étapes annoncées par Abdias pour le jour de l'Éternel.",
-      "reference": "Abdias 1.15-17",
-      "verse_start": 15,
-      "type": "order_events",
-      "book_id": "Obad",
-      "explanation": "Ces étapes suivent l'ordre des versets 15 à 17.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "eschatologie",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 18,
-      "answer": 0,
-      "id": "Obad-01-012",
-      "prompt": "Abdias annonce que la maison de Jacob sera un feu, et la maison d'Ésaü du ____ qui sera consumé.",
-      "reference": "Abdias 1.18",
-      "verse_start": 18,
-      "choices": [
-        "chaume",
-        "bronze",
-        "sable",
-        "marbre"
-      ],
-      "type": "fill_fact",
-      "book_id": "Obad",
-      "explanation": "La maison d'Ésaü sera comme du chaume que les flammes consument (Abdias 1.18).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "images",
-        "feu"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 12,
-      "answer": 0,
-      "id": "Obad-01-013",
-      "prompt": "Quel geste Abdias interdit-il à Édom au jour du malheur de son frère ?",
-      "reference": "Abdias 1.12",
-      "verse_start": 12,
-      "choices": [
-        "Se réjouir du malheur de Juda",
-        "Offrir de l'aide aux réfugiés",
-        "Prier pour la restauration de Jérusalem",
-        "Envoyer des messagers de paix"
-      ],
-      "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "Abdias 1.12 : Édom ne doit pas se réjouir de la ruine des enfants de Juda.",
-      "difficulty": 2,
-      "passage_hint": "Regarde l'interdit adressé à Édom face à la ruine de son frère.",
-      "tags": [
-        "Abdias",
-        "Édom",
-        "Juda"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 14,
-      "answer": 0,
-      "id": "Obad-01-014",
-      "prompt": "Quel lieu Édom ne doit-il pas occuper pour anéantir les fuyards de Juda ?",
-      "reference": "Abdias 1.14",
-      "verse_start": 14,
-      "choices": [
-        "Le carrefour",
-        "Le désert de Tekoa",
-        "La vallée du sel",
-        "La source d'En-Guédi"
-      ],
-      "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "Abdias 1.14 : Édom ne doit pas se tenir au carrefour pour exterminer les fuyards.",
-      "difficulty": 2,
-      "passage_hint": "Cherche le lieu de passage où l'on guette les fuyards.",
-      "tags": [
-        "Abdias",
-        "carrefour",
-        "fuyards"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 15,
-      "answer": 0,
-      "id": "Obad-01-015",
-      "prompt": "Selon Abdias, que signifie « le jour de l'Éternel est proche » pour toutes les nations ?",
-      "reference": "Abdias 1.15",
-      "verse_start": 15,
-      "choices": [
-        "Un temps de jugement où chacun reçoit selon ses actes",
-        "Une fête annuelle de purification",
-        "Le retour immédiat des exilés",
-        "La fin de la royauté en Israël"
-      ],
-      "type": "mcq",
-      "book_id": "Obad",
-      "explanation": "Abdias 1.15 : le jour de l'Éternel est proche et les œuvres retomberont sur la tête de chacun.",
-      "difficulty": 2,
-      "passage_hint": "Lis la conséquence annoncée : « Il te sera fait comme tu as fait ».",
-      "tags": [
-        "Abdias",
-        "jour de l'Éternel",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 17,
-      "answer": true,
-      "id": "Obad-01-016",
-      "prompt": "Vrai ou faux : selon Abdias 1.17, le salut se trouvera sur le mont Sion.",
-      "reference": "Abdias 1.17",
-      "verse_start": 17,
-      "type": "true_false",
-      "book_id": "Obad",
-      "explanation": "Abdias 1.17 : le salut sera sur la montagne de Sion, qui sera sainte.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Abdias",
-        "Sion",
-        "salut"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 19,
-      "answer": false,
-      "id": "Obad-01-017",
-      "prompt": "Vrai ou faux : Abdias 1.19 annonce que Benjamin possédera la montagne d'Ésaü.",
-      "reference": "Abdias 1.19",
-      "verse_start": 19,
-      "type": "true_false",
-      "book_id": "Obad",
-      "explanation": "Abdias 1.19 : Benjamin possédera Galaad ; ceux du midi possèdent la montagne d'Ésaü.",
-      "difficulty": 2,
-      "passage_hint": "Compare le territoire attribué à Benjamin avec celui de la montagne d'Ésaü.",
-      "tags": [
-        "Abdias",
-        "Benjamin",
-        "possessions"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 18,
-      "answer": 0,
-      "id": "Obad-01-018",
-      "prompt": "Abdias annonce : la maison de Jacob sera un feu, et la maison de Joseph une ____.",
-      "reference": "Abdias 1.18",
-      "verse_start": 18,
-      "choices": [
-        "flamme",
-        "pierre",
-        "source",
-        "colombe"
-      ],
-      "type": "fill_fact",
-      "book_id": "Obad",
-      "explanation": "Abdias 1.18 : la maison de Joseph sera une flamme, image de la puissance de Jacob.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Abdias",
-        "Jacob",
-        "Joseph"
-      ]
-    },
-    {
-      "chapter": 1,
+      "verse_start": 4,
       "verse_end": 4,
+      "reference": "Abdias 1.4",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "id": "Obad-01-019",
+      "explanation": "Abdias 1.4 : Quand tu placerais ton nid aussi haut que celui de l’aigle, Quand tu le placerais parmi les étoiles, Je t’en précipiterai, dit l’Éternel. Juste avant, le texte dit : L’orgueil de ton cœur t’a égaré, Toi qui habites le creux des rochers, Qui t’assieds sur les hauteurs, Et qui dis en toi-même: Qui me pré…",
+      "tags": [
+        "match_pairs"
+      ],
       "pairs": [
         {
-          "left": "Le nid parmi les étoiles",
-          "right": "L'orgueil d'Édom placé trop haut"
+          "left": "Quand tu placerais ton",
+          "right": "Je t’en précipiterai"
         },
         {
-          "left": "Le chaume",
-          "right": "La maison d'Ésaü vouée à la destruction"
+          "left": "Si des voleurs des",
+          "right": "Ne laissent-ils rien à grappiller"
         },
         {
-          "left": "Le feu",
-          "right": "La maison de Jacob"
-        },
-        {
-          "left": "L'aigle",
-          "right": "La hauteur que se croit Édom"
+          "left": "Ah Comme Ésaü est",
+          "right": "Comme ses trésors sont découverts"
         }
-      ],
-      "prompt": "Associe chaque image à ce qu'elle désigne dans la prophétie d'Abdias.",
-      "reference": "Abdias 1.1-4",
-      "verse_start": 1,
-      "type": "match_pairs",
+      ]
+    },
+    {
+      "id": "Obad-01-003",
       "book_id": "Obad",
-      "explanation": "Abdias 1.1-4 et 1.18 : chaque image désigne Édom, Jacob ou l'orgueil d'Édom.",
-      "difficulty": 2,
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Abdias 1.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Si des voleurs des pillards », Marchons contre Édom pour lui faire la guerre ?",
       "passage_hint": null,
+      "answer": false,
+      "explanation": "Abdias 1.5 : Si des voleurs, des pillards, viennent de nuit chez toi, Comme te voilà dévasté! Mais enlèvent-ils plus qu’ils ne peuvent? Si des vendangeurs viennent chez toi, Ne laissent-ils rien à grappiller?… Juste avant, le texte dit : Quand tu placerais ton nid aussi haut que celui de l’aigle, Quand tu le placerais parmi les étoiles, Je t’en précipiterai, dit l’Éternel.",
       "tags": [
-        "Abdias",
-        "images",
+        "true_false"
+      ]
+    },
+    {
+      "id": "Obad-01-004",
+      "book_id": "Obad",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Abdias 1.6",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Abdias 1.6 : Ah! Comme Ésaü est fouillé! Comme ses trésors sont découverts! Juste avant, le texte dit : Si des voleurs, des pillards, viennent de nuit chez toi, Comme te voilà dévasté! Mais enlèvent-ils plus qu’ils ne peuvent? Si des vendang…",
+      "tags": [
+        "order_events"
+      ],
+      "items": [
+        "Comme Ésaü est fouillé",
+        "Tous tes alliés t’ont chassé jusqu’à la frontière",
+        "N’est-ce pas en ce jour"
+      ]
+    },
+    {
+      "id": "Obad-01-005",
+      "book_id": "Obad",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Abdias 1.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « N est ce pas en » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Abdias 1.8 : N’est-ce pas en ce jour, dit l’Éternel, Que je ferai disparaître d’Édom les sages, Et de la montagne d’Ésaü l’intelligence? Juste avant, le texte dit : Tous tes alliés t’ont chassé jusqu’à la frontière, Tes amis t’ont joué, t’ont dominé, Ceux qui mangeaient ton pain t’ont dressé des piège…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Philistins",
+        "Éphraïm",
+        "Samarie",
         "Édom"
       ]
     },
     {
-      "chapter": 1,
-      "verse_end": 10,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Obad-01-020",
-      "items": [
-        "L'Éternel fait disparaître les sages d'Édom",
-        "Les guerriers de Théman sont dans l'épouvante",
-        "Édom est couvert de honte pour sa violence envers Jacob",
-        "Édom est exterminé pour toujours"
-      ],
-      "prompt": "Remets dans l'ordre les étapes annoncées par Abdias dans cette prophétie contre Édom.",
-      "reference": "Abdias 1.8-10",
-      "verse_start": 8,
-      "type": "order_events",
+      "id": "Obad-01-006",
       "book_id": "Obad",
-      "explanation": "Abdias 1.8-10 : la chute progressive d'Édom suit cet ordre dans le texte.",
-      "difficulty": 2,
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Abdias 1.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car le jour de l » ?",
       "passage_hint": null,
+      "answer": 0,
+      "explanation": "Abdias 1.15 : Car le jour de l’Éternel est proche, pour toutes les nations; Il te sera fait comme tu as fait, Tes œuvres retomberont sur ta tête. Juste avant, le texte dit : Ne te tiens pas au carrefour pour exterminer ses fuyards, Et ne livre pas ses réchappés au jour de la détresse!",
       "tags": [
-        "Abdias",
-        "Édom",
-        "ordre"
+        "mcq"
+      ],
+      "choices": [
+        "Tes œuvres retomberont sur ta tête",
+        "Comme vous avez bu sur ma montagne sainte",
+        "Ainsi toutes les nations boiront sans cesse",
+        "Elles seront comme si elles n’avaient jamais été"
+      ]
+    },
+    {
+      "id": "Obad-01-007",
+      "book_id": "Obad",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Abdias 1.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car comme vous avez bu », Elles seront comme si elles n’avaient jamais été ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Abdias 1.16 : Car, comme vous avez bu sur ma montagne sainte, Ainsi toutes les nations boiront sans cesse; Elles boiront, elles avaleront, Et elles seront comme si elles n’avaient jamais été. Juste avant, le texte dit : Car le jour de l’Éternel est proche, pour toutes les nations; Il te sera fait comme tu as fait, Tes œuvres retomberont sur ta tête.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Obad-01-008",
+      "book_id": "Obad",
+      "chapter": 1,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Abdias 1.19",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ceux du midi posséderont la », Ésaü possédera Galaad ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Abdias 1.19 : Ceux du midi posséderont la montagne d’Ésaü, Et ceux de la plaine le pays des Philistins; Ils posséderont le territoire d’Éphraïm et celui de Samarie; Et Benjamin possédera Galaad. Juste avant, le texte dit : La maison de Jacob sera un feu, et la maison de Joseph une flamme; Mais la maison d’Ésaü sera du chaume, Qu’elles allumeront et consumero…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Obad-01-009",
+      "book_id": "Obad",
+      "chapter": 1,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Abdias 1.21",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Des libérateurs monteront sur la » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Abdias 1.21 : Des libérateurs monteront sur la montagne de Sion, Pour juger la montagne d’Ésaü; Et à l’Éternel appartiendra le règne. Juste avant, le texte dit : Les captifs de cette armée des enfants d’Israël Posséderont le pays occupé par les Cananéens jusqu’à Sarepta, Et les captifs de Jérusalem…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Joseph",
+        "Philistins",
+        "Sion",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Obad-01-010",
+      "book_id": "Obad",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Abdias 1.10",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "A cause de ta violence contre ton frère ____, Tu seras couvert de honte, Et tu seras exterminé pour toujours.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Abdias 1.10 : A cause de ta violence contre ton frère Jacob, Tu seras couvert de honte, Et tu seras exterminé pour toujours. Juste avant, le texte dit : Tes guerriers, ô Théman, seront dans l’épouvante, Car tous ceux de la montagne d’Ésaü périront dans le carnage.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Galaad",
+        "Jacob",
+        "Samarie",
+        "Benjamin"
       ]
     }
   ]

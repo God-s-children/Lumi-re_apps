@@ -1,1015 +1,1112 @@
 {
   "book_id": "Jas",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "Jacques écrit « aux douze tribus qui sont dans la dispersion » (Jacques 1.1).",
-      "chapter": 1,
-      "reference": "Jacques 1.1",
-      "prompt": "À qui Jacques adresse-t-il sa lettre dans son salut initial ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 1,
       "id": "Jas-01-001",
-      "tags": [
-        "destinataires",
-        "introduction"
-      ],
       "book_id": "Jas",
-      "choices": [
-        "Aux douze tribus dispersées",
-        "Aux anciens de l'Église d'Éphèse",
-        "Aux habitants de Jérusalem",
-        "Aux disciples réunis à Antioche"
-      ],
-      "verse_end": 1,
-      "difficulty": 1
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Jacques 1.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « de votre foi », Sachant que l’épreuve de votre foi produit la patience ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 1.3 : sachant que l’épreuve de votre foi produit la patience. Juste avant, le texte dit : Mes frères, regardez comme un sujet de joie complète les diverses épreuves auxquelles vous pouvez être exposés,",
+      "tags": [
+        "true_false"
+      ]
     },
     {
-      "explanation": "« L'épreuve de votre foi produit la patience » (Jacques 1.3).",
-      "chapter": 1,
-      "reference": "Jacques 1.2-4",
-      "prompt": "Selon Jacques, que doit produire l'épreuve de la foi ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regardez la suite du verset 3.",
-      "verse_start": 2,
       "id": "Jas-01-002",
-      "tags": [
-        "épreuves",
-        "patience"
-      ],
       "book_id": "Jas",
-      "choices": [
-        "La richesse matérielle",
-        "La patience",
-        "La crainte du jugement",
-        "L'indépendance envers Dieu"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques exhorte à demander la sagesse à Dieu, qui donne sans reproche (Jacques 1.5).",
       "chapter": 1,
-      "reference": "Jacques 1.5",
-      "prompt": "Auprès de qui celui qui manque de sagesse doit-il la demander ?",
-      "type": "mcq",
-      "answer": 2,
-      "passage_hint": null,
-      "verse_start": 5,
-      "id": "Jas-01-003",
-      "tags": [
-        "sagesse",
-        "prière"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Auprès des sages du monde",
-        "Auprès de ses proches",
-        "Auprès de Dieu",
-        "Auprès des anciens de la communauté"
-      ],
-      "verse_end": 5,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jacques affirme que Dieu ne peut être tenté par le mal et ne tente personne (Jacques 1.13).",
-      "chapter": 1,
-      "reference": "Jacques 1.13",
-      "prompt": "Vrai ou faux : Dieu tente lui-même les hommes au mal.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "Jas-01-004",
-      "tags": [
-        "tentation",
-        "nature de Dieu"
-      ],
-      "book_id": "Jas",
-      "verse_end": 13,
-      "difficulty": 2
-    },
-    {
-      "explanation": "« Toute grâce excellente et tout don parfait descendent d'en haut » (Jacques 1.17).",
-      "chapter": 1,
-      "reference": "Jacques 1.17",
-      "prompt": "Vrai ou faux : Selon Jacques, les bons dons descendent d'en haut du Père des lumières.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 17,
-      "id": "Jas-01-005",
-      "tags": [
-        "dons",
-        "Dieu"
-      ],
-      "book_id": "Jas",
-      "verse_end": 17,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 1.14-15 décrit la progression de la convoitise vers le péché puis la mort.",
-      "chapter": 1,
-      "reference": "Jacques 1.14-15",
-      "prompt": "Associez chaque étape de la tentation à sa conséquence selon Jacques.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "La convoitise conçue",
-          "right": "Enfante le péché"
-        },
-        {
-          "left": "Le péché consommé",
-          "right": "Produit la mort"
-        },
-        {
-          "left": "L'homme attiré par sa propre convoitise",
-          "right": "Est tenté"
-        }
-      ],
-      "verse_start": 14,
-      "id": "Jas-01-006",
-      "tags": [
-        "tentation",
-        "péché"
-      ],
-      "book_id": "Jas",
-      "verse_end": 15,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Jacques 1.19 énumère : prompt à écouter, lent à parler, lent à se mettre en colère.",
-      "chapter": 1,
-      "reference": "Jacques 1.19-20",
-      "items": [
-        "Être prompt à écouter",
-        "Être lent à parler",
-        "Être lent à se mettre en colère"
-      ],
-      "prompt": "Mettez dans l'ordre les recommandations de Jacques (1.19) aux frères.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "verse_start": 19,
-      "id": "Jas-01-007",
-      "tags": [
-        "paroles",
-        "colère"
-      ],
-      "book_id": "Jas",
-      "verse_end": 20,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Jacques 1.27 : visiter les orphelins et les veuves dans leurs afflictions.",
-      "chapter": 1,
-      "reference": "Jacques 1.27",
-      "prompt": "La religion pure consiste à visiter les orphelins et les ____ dans leurs afflictions.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 27,
-      "id": "Jas-01-008",
-      "tags": [
-        "religion pure",
-        "charité"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "veuves",
-        "étrangers",
-        "prophètes",
-        "lévites"
-      ],
-      "verse_end": 27,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques exhorte à une foi exempte de toute acception de personnes (Jacques 2.1).",
-      "chapter": 2,
-      "reference": "Jacques 2.1",
-      "prompt": "Selon Jacques 2.1, à quoi la foi des croyants ne doit-elle pas être mêlée ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Commencez par relire le premier verset du chapitre.",
-      "verse_start": 1,
-      "id": "Jas-02-001",
-      "tags": [
-        "foi",
-        "acception de personnes"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "À la crainte des hommes",
-        "À l'acception de personnes",
-        "Aux richesses terrestres",
-        "Aux traditions des anciens"
-      ],
-      "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "L'homme à l'anneau d'or et à l'habit magnifique est invité à la place d'honneur (Jacques 2.2-3).",
-      "chapter": 2,
-      "reference": "Jacques 2.2-4",
-      "prompt": "Dans l'exemple de l'assemblée, quel type de personne reçoit la place d'honneur ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "Jas-02-002",
-      "tags": [
-        "assemblée",
-        "richesse",
-        "honneur"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Le pauvre misérablement vêtu",
-        "Celui qui porte un anneau d'or et un habit magnifique",
-        "Un étranger venu de loin",
-        "Un enfant de la famille"
-      ],
-      "verse_end": 4,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Dieu a choisi les pauvres aux yeux du monde pour qu'ils soient riches en la foi (Jacques 2.5).",
-      "chapter": 2,
-      "reference": "Jacques 2.5",
-      "prompt": "Selon Jacques 2.5, qui Dieu a-t-il choisi pour être riches en la foi ?",
-      "type": "mcq",
-      "answer": 2,
-      "passage_hint": null,
-      "verse_start": 5,
-      "id": "Jas-02-003",
-      "tags": [
-        "pauvres",
-        "foi",
-        "royaume"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Les puissants du monde",
-        "Les sages selon la chair",
-        "Les pauvres aux yeux du monde",
-        "Les prêtres du temple"
-      ],
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Il parle de la loi royale, selon l'Écriture : tu aimeras ton prochain comme toi-même (Jacques 2.8).",
-      "chapter": 2,
-      "reference": "Jacques 2.8",
-      "prompt": "Quelle appellation Jacques 2.8 donne-t-il à la loi du commandement d'aimer son prochain ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "Jas-02-004",
-      "tags": [
-        "loi royale",
-        "amour du prochain"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "La loi de Moïse",
-        "La loi royale",
-        "La loi du sabbat",
-        "La loi de liberté"
-      ],
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 2.19 affirme que les démons le croient aussi et qu'ils tremblent.",
-      "chapter": 2,
-      "reference": "Jacques 2.19",
-      "prompt": "Vrai ou faux : selon Jacques 2.19, les démons croient qu'il y a un seul Dieu et tremblent.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 19,
-      "id": "Jas-02-005",
-      "tags": [
-        "démons",
-        "croyance"
-      ],
-      "book_id": "Jas",
-      "verse_end": 19,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Abraham offre Isaac (Jacques 2.21), Rahab reçoit les messagers (Jacques 2.25) ; Isaac est celui qui est offert.",
-      "chapter": 2,
-      "reference": "Jacques 2.21-23",
-      "prompt": "Associez chaque personnage à l'épisode biblique cité par Jacques.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Abraham",
-          "right": "offrit son fils Isaac sur l'autel"
-        },
-        {
-          "left": "Rahab",
-          "right": "reçut les messagers et les fit partir par un autre chemin"
-        },
-        {
-          "left": "Isaac",
-          "right": "fut offert par son père sur l'autel"
-        }
-      ],
-      "verse_start": 21,
-      "id": "Jas-02-006",
-      "tags": [
-        "Abraham",
-        "Rahab",
-        "foi et œuvres"
-      ],
-      "book_id": "Jas",
-      "verse_end": 23,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 2.15-17 présente cette séquence : le besoin, la parole vide, l'absence d'aide, puis la conclusion sur la foi morte.",
-      "chapter": 2,
-      "reference": "Jacques 2.15-17",
-      "items": [
-        "Un frère ou une sœur sont nus et manquent de nourriture",
-        "Quelqu'un leur dit : allez en paix, chauffez-vous et rassasiez-vous",
-        "On ne leur donne pas ce qui est nécessaire au corps",
-        "La foi sans les œuvres est morte en elle-même"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes de l'exemple du frère ou de la sœur dans le besoin (Jacques 2.15-17).",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 15,
-      "id": "Jas-02-007",
-      "tags": [
-        "œuvres",
-        "charité"
-      ],
-      "book_id": "Jas",
-      "verse_end": 17,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Jacques 2.26 compare la foi sans les œuvres à un corps sans âme.",
-      "chapter": 2,
-      "reference": "Jacques 2.26",
-      "prompt": "Comme le corps sans âme est mort, de même la foi sans les ____ est morte.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 26,
-      "id": "Jas-02-008",
-      "tags": [
-        "foi",
-        "œuvres",
-        "conclusion"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "œuvres",
-        "paroles",
-        "prières",
-        "richesses"
-      ],
-      "verse_end": 26,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Jacques 3.1 : ceux qui enseignent seront jugés plus sévèrement.",
-      "chapter": 3,
-      "reference": "Jacques 3.1",
-      "prompt": "Pourquoi Jacques met-il en garde contre un trop grand nombre de maîtres parmi les frères ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 1,
-      "id": "Jas-03-001",
-      "tags": [
-        "enseignement",
-        "jugement"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Parce que les enseignants seront jugés plus sévèrement",
-        "Parce que l'enseignement rapporte peu d'argent",
-        "Parce que seuls les anciens peuvent enseigner",
-        "Parce que la lecture de la Loi est interdite"
-      ],
-      "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jacques 3.2 : celui qui ne bronche point en paroles est un homme parfait, capable de tenir tout son corps en bride.",
-      "chapter": 3,
-      "reference": "Jacques 3.2",
-      "prompt": "Vrai ou faux : selon Jacques 3.2, celui qui ne bronche jamais en paroles est capable de maîtriser tout son corps.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "Jas-03-002",
-      "tags": [
-        "langue",
-        "maîtrise"
-      ],
-      "book_id": "Jas",
-      "verse_end": 2,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 3.3-5 : le mors dirige le cheval, puis le gouvernail le navire, puis le feu qui embrase une forêt.",
-      "chapter": 3,
-      "reference": "Jacques 3.3-4",
-      "items": [
-        "Le mors placé dans la bouche d'un cheval",
-        "Le petit gouvernail qui dirige un grand navire",
-        "Une petite étincelle qui embrase une forêt",
-        "Le corps entier du cheval qui obéit"
-      ],
-      "prompt": "Remettez dans l'ordre les images utilisées par Jacques pour illustrer le pouvoir de la langue.",
-      "type": "order_events",
-      "answer": [
-        0,
-        3,
-        1,
-        2
-      ],
-      "passage_hint": "Trois comparaisons successives sont développées dans ce passage.",
-      "verse_start": 3,
-      "id": "Jas-03-003",
-      "tags": [
-        "images",
-        "langue"
-      ],
-      "book_id": "Jas",
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 3.8 : la langue, aucun homme ne peut la dompter ; elle est pleine d'un venin mortel.",
-      "chapter": 3,
-      "reference": "Jacques 3.7-8",
-      "prompt": "Selon Jacques, toutes sortes de bêtes ont été domptées, mais la langue, aucun homme ne peut la ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 7,
-      "id": "Jas-03-004",
-      "tags": [
-        "langue",
-        "domptage"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "dompter",
-        "nourrir",
-        "louer",
-        "enseigner"
-      ],
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 3.9-10 : de la même bouche sortent bénédiction et malédiction.",
-      "chapter": 3,
-      "reference": "Jacques 3.9-10",
-      "prompt": "Quelle contradiction Jacques dénonce-t-il dans l'usage de la langue ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 9,
-      "id": "Jas-03-005",
-      "tags": [
-        "langue",
-        "contradiction"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Bénir Dieu et maudire les hommes faits à son image",
-        "Chanter des psaumes et se taire pendant la prière",
-        "Jeûner le matin et manger le soir sans prière",
-        "Lire la Loi et refuser de la commenter"
-      ],
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 3.11-12 : ces images montrent qu'une même source ne donne pas deux sortes d'eau ni un arbre deux sortes de fruits.",
-      "chapter": 3,
-      "reference": "Jacques 3.11-12",
-      "prompt": "Associez chaque élément naturel à la comparaison de Jacques.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "La source",
-          "right": "ne fait pas jaillir l'eau douce et amère ensemble"
-        },
-        {
-          "left": "Le figuier",
-          "right": "ne produit pas d'olives"
-        },
-        {
-          "left": "La vigne",
-          "right": "ne produit pas de figues"
-        },
-        {
-          "left": "L'eau salée",
-          "right": "ne produit pas d'eau douce"
-        }
-      ],
-      "verse_start": 11,
-      "id": "Jas-03-006",
-      "tags": [
-        "images",
-        "cohérence"
-      ],
-      "book_id": "Jas",
-      "verse_end": 12,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 3.13 : qu'il montre ses œuvres par une bonne conduite avec la douceur de la sagesse.",
-      "chapter": 3,
-      "reference": "Jacques 3.13",
-      "prompt": "Comment, selon Jacques, le sage montre-t-il sa sagesse ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "Jas-03-007",
-      "tags": [
-        "sagesse",
-        "conduite"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Par une bonne conduite accompagnée de douceur",
-        "Par le nombre de livres qu'il possède",
-        "Par la richesse qu'il accumule",
-        "Par la sévérité de ses jugements publics"
-      ],
-      "verse_end": 13,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jacques 3.17 énumère ces qualités ; le fruit de la justice est semé dans la paix (3.18).",
-      "chapter": 3,
-      "reference": "Jacques 3.17-18",
-      "prompt": "Associez chaque qualité de la sagesse d'en haut à sa description dans le texte.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Pure",
-          "right": "première qualité de la sagesse d'en haut"
-        },
-        {
-          "left": "Pacifique",
-          "right": "qualité qui favorise la paix"
-        },
-        {
-          "left": "Conciliante",
-          "right": "disposée à céder pour l'entente"
-        },
-        {
-          "left": "Exempte d'hypocrisie",
-          "right": "sans duplicité"
-        }
-      ],
-      "verse_start": 17,
-      "id": "Jas-03-008",
-      "tags": [
-        "sagesse",
-        "vertus"
-      ],
-      "book_id": "Jas",
-      "verse_end": 18,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Jacques décrit d'abord le projet (4.13), puis rappelle l'incertitude de la vie (4.14) avant la réponse attendue (4.15).",
-      "chapter": 4,
-      "reference": "Jacques 4.13-15",
-      "items": [
-        "Dire « Si Dieu le veut, nous vivrons »",
-        "Projeter de trafiquer et de gagner dans une ville",
-        "Reconnaître que la vie est une vapeur passagère",
-        "Ignorer ce que sera le lendemain"
-      ],
-      "prompt": "Remettez dans l'ordre les éléments de la mise en garde de Jacques contre la présomption des projets humains.",
-      "type": "order_events",
-      "answer": [
-        1,
-        3,
-        2,
-        0
-      ],
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "Jas-04-001",
-      "tags": [
-        "épître de Jacques",
-        "présomption",
-        "providence"
-      ],
-      "book_id": "Jas",
-      "verse_end": 15,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le verset cite l'Écriture : Dieu résiste aux orgueilleux, mais il fait grâce aux humbles (Jacques 4.6).",
-      "chapter": 4,
-      "reference": "Jacques 4.6",
-      "prompt": "Vrai ou faux : selon Jacques 4.6, Dieu résiste aux orgueilleux et fait grâce aux humbles.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 6,
-      "id": "Jas-04-002",
-      "tags": [
-        "humilité",
-        "grâce"
-      ],
-      "book_id": "Jas",
-      "verse_end": 6,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jacques affirme que l'on ne reçoit pas parce qu'on demande mal, dans le but de satisfaire ses passions (4.3).",
-      "chapter": 4,
-      "reference": "Jacques 4.3",
-      "prompt": "Pourquoi certaines demandes restent-elles sans réponse selon Jacques 4.3 ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "Jas-04-003",
-      "tags": [
-        "prière",
-        "passions"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Parce qu'on demande mal, pour satisfaire ses passions",
-        "Parce que Dieu ne répond jamais aux prières",
-        "Parce qu'il faut jeûner pendant trois jours",
-        "Parce que la demande est faite en public"
-      ],
-      "verse_end": 3,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Après la soumission à Dieu, Jacques enjoint de résister au diable, qui s'enfuira (Jacques 4.7).",
-      "chapter": 4,
-      "reference": "Jacques 4.7",
-      "prompt": "Que doit-on faire envers le diable selon Jacques 4.7 ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 7,
-      "id": "Jas-04-004",
-      "tags": [
-        "combat spirituel",
-        "soumission"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Lui obéir pour éviter ses attaques",
-        "Lui résister, et il fuira",
-        "Le fuir en courant hors de la ville",
-        "Le contourner en priant en silence"
-      ],
-      "verse_end": 7,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le verset 4.8 dit : approchez-vous de Dieu, et il s'approchera de vous.",
-      "chapter": 4,
-      "reference": "Jacques 4.8",
-      "prompt": "Que promet Jacques à celui qui s'approche de Dieu ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "Jas-04-005",
-      "tags": [
-        "proximité de Dieu",
-        "promesse"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Qu'il sera exempté de toute épreuve",
-        "Que Dieu s'approchera de lui",
-        "Qu'il recevra un trône sur la terre",
-        "Qu'il verra le monde disparaître"
-      ],
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques interdit de parler mal d'un frère ou de le juger (Jacques 4.11).",
-      "chapter": 4,
-      "reference": "Jacques 4.11",
-      "prompt": "Quelle mise en garde Jacques adresse-t-il aux frères en 4.11 ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 11,
-      "id": "Jas-04-006",
-      "tags": [
-        "médisance",
-        "jugement"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "Ne pas parler mal les uns des autres",
-        "Ne jamais quitter la synagogue",
-        "Donner la dîme de tous ses biens",
-        "Éviter tout contact avec les païens"
-      ],
-      "verse_end": 11,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Le verset promet : humiliez-vous devant le Seigneur, et il vous élèvera (Jacques 4.10).",
-      "chapter": 4,
-      "reference": "Jacques 4.10",
-      "prompt": "Humiliez-vous devant le Seigneur, et il vous ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 10,
-      "id": "Jas-04-007",
-      "tags": [
-        "humilité",
-        "promesse"
-      ],
-      "book_id": "Jas",
-      "choices": [
-        "élèvera",
-        "condamnera",
-        "oubliera",
-        "éprouvera"
-      ],
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 5.2-3 : les biens des riches se gâtent et leur rouille accusera leurs possesseurs.",
-      "chapter": 5,
-      "reference": "Jacques 5.1-3",
-      "prompt": "Associe chaque avertissement aux richesses ou objets visés par Jacques.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": "Les riches sont appelés à pleurer à cause des malheurs qui viendront.",
-      "pairs": [
-        {
-          "left": "Richesses pourries",
-          "right": "Vêtements rongés par les teignes"
-        },
-        {
-          "left": "Or et argent rouillés",
-          "right": "Rouille qui témoigne contre les riches"
-        },
-        {
-          "left": "Trésors amassés",
-          "right": "Dans les derniers jours"
-        }
-      ],
-      "verse_start": 1,
-      "id": "Jas-05-001",
-      "tags": [
-        "richesse",
-        "avertissement"
-      ],
-      "book_id": "Jas",
-      "verse_end": 3,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 5.4,6 : le salaire retenu crie et le juste est mis à mort sans résister.",
-      "chapter": 5,
-      "reference": "Jacques 5.4-6",
-      "prompt": "Associe chaque acteur à ce qu'il crie ou subit selon ce passage.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Salaire des ouvriers frustrés",
-          "right": "Crie vers le Seigneur des armées"
-        },
-        {
-          "left": "Cris des moissonneurs",
-          "right": "Parviennent aux oreilles du Seigneur"
-        },
-        {
-          "left": "Le juste",
-          "right": "Condamné et tué sans résistance"
-        }
-      ],
-      "verse_start": 4,
-      "id": "Jas-05-002",
-      "tags": [
-        "injustice",
-        "salaire"
-      ],
-      "book_id": "Jas",
-      "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 5.7 : « Soyez donc patients, frères jusqu'à l'avènement du Seigneur. »",
-      "chapter": 5,
-      "reference": "Jacques 5.7",
-      "prompt": "Vrai ou faux : Jacques demande aux frères d'être patients jusqu'à l'avènement du Seigneur, en prenant exemple sur le laboureur.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 7,
-      "id": "Jas-05-003",
-      "tags": [
-        "patience",
-        "avènement"
-      ],
-      "book_id": "Jas",
-      "verse_end": 7,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jacques 5.12 : il interdit de jurer par le ciel, la terre ou tout autre serment.",
-      "chapter": 5,
-      "reference": "Jacques 5.12",
-      "prompt": "Vrai ou faux : Jacques autorise à jurer par le ciel ou par la terre pour affirmer sa parole.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
       "verse_start": 12,
-      "id": "Jas-05-004",
-      "tags": [
-        "serment",
-        "parole"
-      ],
-      "book_id": "Jas",
       "verse_end": 12,
-      "difficulty": 1
+      "reference": "Jacques 1.12",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Heureux l homme qui supporte », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 1.12 : Heureux l’homme qui supporte patiemment la tentation; car, après avoir été éprouvé, il recevra la couronne de vie, que le Seigneur a promise à ceux qui l’aiment. Juste avant, le texte dit : Le soleil s’est levé avec sa chaleur ardente, il a desséché l’herbe, sa fleur est tombée, et la beauté de son aspect a disparu: ainsi le …",
+      "tags": [
+        "true_false"
+      ]
     },
     {
-      "explanation": "Jacques 5.17-18 : la sécheresse précède la seconde prière qui fait revenir la pluie.",
-      "chapter": 5,
-      "reference": "Jacques 5.17-18",
-      "items": [
-        "Élie prie pour qu'il ne pleuve pas",
-        "Il ne tombe pas de pluie pendant trois ans et six mois",
-        "Élie prie de nouveau",
-        "Le ciel donne de la pluie et la terre produit son fruit"
-      ],
-      "prompt": "Remets dans l'ordre les événements de la prière d'Élie.",
+      "id": "Jas-01-003",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Jacques 1.14",
+      "difficulty": 1,
       "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "passage_hint": null,
-      "verse_start": 17,
-      "id": "Jas-05-005",
+      "explanation": "Jacques 1.14 : Mais chacun est tenté quand il est attiré et amorcé par sa propre convoitise. Juste avant, le texte dit : Que personne, lorsqu’il est tenté, ne dise: C’est Dieu qui me tente. Car Dieu ne peut être tenté par le mal, et il ne tente lui-même pers…",
       "tags": [
-        "Élie",
-        "prière"
+        "order_events"
       ],
-      "book_id": "Jas",
-      "verse_end": 18,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 5.14-15 : appel des anciens, prière et onction, puis salut et relèvement.",
-      "chapter": 5,
-      "reference": "Jacques 5.13-16",
       "items": [
-        "Le malade appelle les anciens de l'Église",
-        "Les anciens prient et l'oignent d'huile au nom du Seigneur",
-        "La prière de la foi sauve le malade",
-        "Le Seigneur le relève et ses péchés lui sont pardonnés"
-      ],
-      "prompt": "Remets dans l'ordre les étapes décrites pour le malade de l'Église.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "Jas-05-006",
-      "tags": [
-        "malade",
-        "anciens"
-      ],
-      "book_id": "Jas",
-      "verse_end": 16,
-      "difficulty": 2
+        "Mais chacun est tenté quand il est attiré",
+        "La convoitise",
+        "Toute grâce excellente et tout don parfait descendent d’en haut"
+      ]
     },
     {
-      "explanation": "Jacques 5.11 évoque la patience de Job et la fin accordée par le Seigneur.",
-      "chapter": 5,
-      "reference": "Jacques 5.11",
-      "prompt": "Vous avez entendu parler de la patience de ____, et vous avez vu la fin que le Seigneur lui accorda.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 11,
-      "id": "Jas-05-007",
-      "tags": [
-        "Job",
-        "patience"
-      ],
+      "id": "Jas-01-004",
       "book_id": "Jas",
-      "choices": [
-        "Job",
-        "Moïse",
-        "Abraham",
-        "Élie"
-      ],
-      "verse_end": 11,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jacques 5.20 : il sauve une âme de la mort et couvre une multitude de péchés.",
-      "chapter": 5,
-      "reference": "Jacques 5.19-20",
-      "prompt": "Que sauve celui qui ramène un pécheur de la voie où il s'était égaré ?",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Jacques 1.15",
+      "difficulty": 1,
       "type": "mcq",
-      "answer": 0,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « enfante le péché et le » ?",
       "passage_hint": null,
-      "verse_start": 19,
-      "id": "Jas-05-008",
+      "answer": 0,
+      "explanation": "Jacques 1.15 : Puis la convoitise, lorsqu’elle a conçu, enfante le péché; et le péché, étant consommé, produit la mort. Juste avant, le texte dit : Mais chacun est tenté quand il est attiré et amorcé par sa propre convoitise.",
       "tags": [
-        "conversion",
-        "pécheur"
+        "mcq"
       ],
-      "book_id": "Jas",
       "choices": [
-        "Une âme de la mort et une multitude de péchés",
-        "Un champ de la sécheresse",
-        "Un ouvrier du salaire retenu",
-        "Un malade de l'huile"
+        "Lorsqu’elle a conçu",
+        "Quelqu’un dira",
+        "Approchez-vous de Dieu",
+        "Nettoyez vos mains"
+      ]
+    },
+    {
+      "id": "Jas-01-005",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Jacques 1.17",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « toute grâce excellente et tout » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Jacques 1.17 : toute grâce excellente et tout don parfait descendent d’en haut, du Père des lumières, chez lequel il n’y a ni changement ni ombre de variation. Juste avant, le texte dit : Ne vous y trompez pas, mes frères bien-aimés:",
+      "tags": [
+        "mcq"
       ],
-      "verse_end": 20,
-      "difficulty": 1
+      "choices": [
+        "Par la parole de vérité",
+        "Afin que nous soyons en quelque sorte les prémices de ses créatures",
+        "Chez lequel il n’y a ni changement ni ombre de variation",
+        "Il nous a engendrés selon sa volonté"
+      ]
+    },
+    {
+      "id": "Jas-01-006",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Jacques 1.18",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il nous a engendrés selon », Afin que nous soyons en quelque sorte les prémices de ses créatures ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 1.18 : Il nous a engendrés selon sa volonté, par la parole de vérité, afin que nous soyons en quelque sorte les prémices de ses créatures. Juste avant, le texte dit : toute grâce excellente et tout don parfait descendent d’en haut, du Père des lumières, chez lequel il n’y a ni changement ni ombre de var…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-01-007",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "Jacques 1.24",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Jacques 1.24 : et qui, après s’être regardé, s’en va, et oublie aussitôt quel il était. Juste avant, le texte dit : Car, si quelqu’un écoute la parole et ne la met pas en pratique, il est semblable à un homme qui regarde dans un miroir son visage naturel,",
+      "tags": [
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "et qui après s",
+          "right": "Oublie aussitôt quel il était"
+        },
+        {
+          "left": "Mais celui qui aura",
+          "right": "Celui-là sera heureux dans son activité"
+        },
+        {
+          "left": "Écoutez mes frères bien",
+          "right": "Héritiers du royaume qu’il a promis à ceux qui l’aiment"
+        }
+      ]
+    },
+    {
+      "id": "Jas-01-008",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Jacques 1.25",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais celui qui aura plongé », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 1.25 : Mais celui qui aura plongé les regards dans la loi parfaite, la loi de la liberté, et qui aura persévéré, n’étant pas un auditeur oublieux, mais se mettant à l’œuvre, celui-là sera heureux dans son activité. Juste avant, le texte dit : et qui, après s’être regardé, s’en va, et oublie aussitôt quel il était.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-02-009",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Jacques 2.13",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « pour qui n a pas » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 2.13 : car le jugement est sans miséricorde pour qui n’a pas fait miséricorde. La miséricorde triomphe du jugement. Juste avant, le texte dit : Parlez et agissez comme devant être jugés par une loi de liberté,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "La foi peut-elle le sauver",
+        "La miséricorde triomphe du jugement",
+        "Que sert-il à quelqu’un de dire qu’il a la foi",
+        "S’il n’a pas les œuvres"
+      ]
+    },
+    {
+      "id": "Jas-02-010",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Jacques 2.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et que l un d », À quoi cela sert-il ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 2.16 : et que l’un d’entre vous leur dise: Allez en paix, chauffez-vous et vous rassasiez! Et que vous ne leur donniez pas ce qui est nécessaire au corps, à quoi cela sert-il? Juste avant, le texte dit : Si un frère ou une sœur sont nus et manquent de la nourriture de chaque jour,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-03-011",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Jacques 3.14",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais si vous avez dans », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 3.14 : Mais si vous avez dans votre cœur un zèle amer et un esprit de dispute, ne vous glorifiez pas et ne mentez pas contre la vérité. Juste avant, le texte dit : Lequel d’entre vous est sage et intelligent? Qu’il montre ses œuvres par une bonne conduite avec la douceur de la sagesse.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-03-012",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Jacques 3.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car là où il y » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 3.16 : Car là où il y a un zèle amer et un esprit de dispute, il y a du désordre et toutes sortes de mauvaises actions. Juste avant, le texte dit : Cette sagesse n’est point celle qui vient d’en haut; mais elle est terrestre, charnelle, diabolique.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "D’où viennent les luttes",
+        "Il y a du désordre et toutes sortes de mauvaises actions",
+        "La sagesse d’en haut est premièrement pure",
+        "Pleine de miséricorde et de bons fruits"
+      ]
+    },
+    {
+      "id": "Jas-03-013",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Jacques 3.17",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La sagesse d en haut » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jacques 3.17 : La sagesse d’en haut est premièrement pure, ensuite pacifique, modérée, conciliante, pleine de miséricorde et de bons fruits, exempte de duplicité, d’hypocrisie. Juste avant, le texte dit : Car là où il y a un zèle amer et un esprit de dispute, il y a du désordre et toutes sortes de mauvaises actions.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Exempte de duplicité",
+        "Approchez-vous de Dieu",
+        "Nettoyez vos mains",
+        "Sentez votre misère"
+      ]
+    },
+    {
+      "id": "Jas-04-014",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Jacques 4.6",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il accorde au contraire une », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 4.6 : Il accorde, au contraire, une grâce plus excellente; c’est pourquoi l’Écriture dit: Dieu résiste aux orgueilleux, Mais il fait grâce aux humbles. Juste avant, le texte dit : Croyez-vous que l’Écriture parle en vain? C’est avec jalousie que Dieu chérit l’esprit qu’il a fait habiter en nous.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-04-015",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Jacques 4.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Approchez vous de Dieu et » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jacques 4.8 : Approchez-vous de Dieu, et il s’approchera de vous. Nettoyez vos mains, pécheurs; purifiez vos cœurs, hommes irrésolus. Juste avant, le texte dit : Soumettez-vous donc à Dieu; résistez au diable, et il fuira loin de vous.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Purifiez vos cœurs",
+        "Sentez votre misère",
+        "Pleurez et gémissez",
+        "Vous avez condamné"
+      ]
+    },
+    {
+      "id": "Jas-04-016",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Jacques 4.9",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Sentez votre misère soyez dans » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Jacques 4.9 : Sentez votre misère; soyez dans le deuil et dans les larmes; que votre rire se change en deuil, et votre joie en tristesse. Juste avant, le texte dit : Approchez-vous de Dieu, et il s’approchera de vous. Nettoyez vos mains, pécheurs; purifiez vos cœurs, hommes irrésolus.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ne parlez point mal les uns des autres",
+        "Celui qui parle mal d’un frère",
+        "Ou qui juge son frère",
+        "Votre joie en tristesse"
+      ]
+    },
+    {
+      "id": "Jas-05-017",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Jacques 5.7",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Soyez donc patients frères jusqu », Prenant patience à son égard ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 5.7 : Soyez donc patients, frères jusqu’à l’avènement du Seigneur. Voici, le laboureur attend le précieux fruit de la terre, prenant patience à son égard, jusqu’à ce qu’il ait reçu les pluies de la première et de l’arrière-saison. Juste avant, le texte dit : Vous avez condamné, vous avez tué le juste, qui ne vous a pas résisté.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-05-018",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Jacques 5.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « la prière de la foi » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jacques 5.15 : la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s’il a commis des péchés, il lui sera pardonné. Juste avant, le texte dit : Quelqu’un parmi vous est-il malade? Qu’il appelle les anciens de l’Église, et que les anciens prient pour lui, en l’oignant d’huile au no…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il lui sera pardonné",
+        "Confessez donc vos péchés les uns aux autres",
+        "Priez les uns pour les autres",
+        "Afin que vous soyez guéris"
+      ]
+    },
+    {
+      "id": "Jas-05-019",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Jacques 5.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Confessez donc vos péchés les » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Jacques 5.16 : Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace. Juste avant, le texte dit : la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s’il a commis des péchés, il lui sera pardonné.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Élie était un homme de la même nature que nous",
+        "Il pria avec instance pour qu’il ne plût point",
+        "Il pria de nouveau",
+        "La prière fervente du juste a une grande efficace"
+      ]
+    },
+    {
+      "id": "Jas-01-020",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Jacques 1.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Si quelqu un d entre », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 1.5 : Si quelqu’un d’entre vous manque de sagesse, qu’il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée. Juste avant, le texte dit : Mais il faut que la patience accomplisse parfaitement son œuvre, afin que vous soyez parfaits et accomplis, sans faillir en rien.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-01-021",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Jacques 1.17",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « toute grâce excellente et tout », Chez lequel il n’y a ni changement ni ombre de variation ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 1.17 : toute grâce excellente et tout don parfait descendent d’en haut, du Père des lumières, chez lequel il n’y a ni changement ni ombre de variation. Juste avant, le texte dit : Ne vous y trompez pas, mes frères bien-aimés:",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-01-022",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "Jacques 1.24",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et qui après s être », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 1.24 : et qui, après s’être regardé, s’en va, et oublie aussitôt quel il était. Juste avant, le texte dit : Car, si quelqu’un écoute la parole et ne la met pas en pratique, il est semblable à un homme qui regarde dans un miroir son visage naturel,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-02-023",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Jacques 2.5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Écoutez mes frères bien aimés » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 2.5 : Écoutez, mes frères bien-aimés: Dieu n’a-t-il pas choisi les pauvres aux yeux du monde, pour qu’ils soient riches en la foi, et héritiers du royaume qu’il a promis à ceux qui l’aiment? Juste avant, le texte dit : ne faites-vous pas en vous-mêmes une distinction, et ne jugez-vous pas sous l’inspiration de pensées mauvaises?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui vous traînent devant les tribunaux",
+        "Héritiers du royaume qu’il a promis à ceux qui l’aiment",
+        "Vous avilissez le pauvre",
+        "Ne sont-ce pas les riches qui vous oppriment"
+      ]
+    },
+    {
+      "id": "Jas-03-024",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Jacques 3.13",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Qu il montre ses uvres », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 3.13 : Lequel d’entre vous est sage et intelligent? Qu’il montre ses œuvres par une bonne conduite avec la douceur de la sagesse. Juste avant, le texte dit : Un figuier, mes frères, peut-il produire des olives, ou une vigne des figues? De l’eau salée ne peut pas non plus produire de l’eau douce.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-01-025",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Jacques 1.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais qu il la demande » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 1.6 : Mais qu’il la demande avec foi, sans douter; car celui qui doute est semblable au flot de la mer, agité par le vent et poussé de côté et d’autre. Juste avant, le texte dit : Si quelqu’un d’entre vous manque de sagesse, qu’il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Inconstant dans toutes ses voies",
+        "Agité par le vent et poussé de côté et d’autre",
+        "Qu’un tel homme ne s’imagine pas qu’il recevra quelque chose du Seigneur",
+        "C’est un homme irrésolu"
+      ]
+    },
+    {
+      "id": "Jas-01-026",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Jacques 1.8",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « c est un homme irrésolu », Inconstant dans toutes ses voies ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 1.8 : c’est un homme irrésolu, inconstant dans toutes ses voies. Juste avant, le texte dit : Qu’un tel homme ne s’imagine pas qu’il recevra quelque chose du Seigneur:",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-01-027",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 26,
+      "verse_end": 26,
+      "reference": "Jacques 1.26",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si quelqu un croit être » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 1.26 : Si quelqu’un croit être religieux, sans tenir sa langue en bride, mais en trompant son cœur, la religion de cet homme est vaine. Juste avant, le texte dit : Mais celui qui aura plongé les regards dans la loi parfaite, la loi de la liberté, et qui aura persévéré, n’étant pas un auditeur oublieu…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Consiste à visiter les orphelins et les veuves dans leurs afflictions",
+        "La religion de cet homme est vaine",
+        "La religion pure et sans tache",
+        "Devant Dieu notre Père"
+      ]
+    },
+    {
+      "id": "Jas-02-028",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Jacques 2.6",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et vous vous avilissez le », Qui vous traînent devant les tribunaux ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 2.6 : Et vous, vous avilissez le pauvre! Ne sont-ce pas les riches qui vous oppriment, et qui vous traînent devant les tribunaux? Juste avant, le texte dit : Écoutez, mes frères bien-aimés: Dieu n’a-t-il pas choisi les pauvres aux yeux du monde, pour qu’ils soient riches en la foi, et héritiers…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-02-029",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Jacques 2.14",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mes frères que sert il », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 2.14 : Mes frères, que sert-il à quelqu’un de dire qu’il a la foi, s’il n’a pas les œuvres? La foi peut-elle le sauver? Juste avant, le texte dit : car le jugement est sans miséricorde pour qui n’a pas fait miséricorde. La miséricorde triomphe du jugement.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-02-030",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Jacques 2.21",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Abraham notre père ne fut », Lorsqu’il offrit son fils Isaac sur l’autel ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 2.21 : Abraham, notre père, ne fut-il pas justifié par les œuvres, lorsqu’il offrit son fils Isaac sur l’autel? Juste avant, le texte dit : Veux-tu savoir, ô homme vain, que la foi sans les œuvres est inutile?",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-02-031",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "Jacques 2.24",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Vous voyez que l homme », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 2.24 : Vous voyez que l’homme est justifié par les œuvres, et non par la foi seulement. Juste avant, le texte dit : Ainsi s’accomplit ce que dit l’Écriture: Abraham crut à Dieu, et cela lui fut imputé à justice; et il fut appelé ami de Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-03-032",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Jacques 3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous bronchons tous de plusieurs » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Jacques 3.2 : Nous bronchons tous de plusieurs manières. Si quelqu’un ne bronche point en paroles, c’est un homme parfait, capable de tenir tout son corps en bride. Juste avant, le texte dit : Mes frères, qu’il n’y ait pas parmi vous un grand nombre de personnes qui se mettent à enseigner, car vous savez que nous serons jugés pl…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Nous dirigeons aussi leur corps tout entier",
+        "Qui sont si grands et que poussent des vents impétueux",
+        "Sont dirigés par un très petit gouvernail",
+        "Capable de tenir tout son corps en bride"
+      ]
+    },
+    {
+      "id": "Jas-03-033",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Jacques 3.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « De même la langue est » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jacques 3.5 : De même, la langue est un petit membre, et elle se vante de grandes choses. Voici, comme un petit feu peut embraser une grande forêt! Juste avant, le texte dit : Voici, même les navires, qui sont si grands et que poussent des vents impétueux, sont dirigés par un très petit gouvernail, au gré du pil…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Comme un petit feu peut embraser une grande forêt",
+        "La langue aussi est un feu",
+        "C’est le monde de l’iniquité",
+        "La langue est placée parmi nos membres"
+      ]
+    },
+    {
+      "id": "Jas-03-034",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Jacques 3.6",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « La langue aussi est un », Étant elle-même enflammée par la géhenne ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 3.6 : La langue aussi est un feu; c’est le monde de l’iniquité. La langue est placée parmi nos membres, souillant tout le corps, et enflammant le cours de la vie, étant elle-même enflammée par la géhenne. Juste avant, le texte dit : De même, la langue est un petit membre, et elle se vante de grandes choses. Voici, comme un petit feu peut embraser une grande forêt!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-03-035",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Jacques 3.9",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Par elle nous bénissons le », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 3.9 : Par elle nous bénissons le Seigneur notre Père, et par elle nous maudissons les hommes faits à l’image de Dieu. Juste avant, le texte dit : mais la langue, aucun homme ne peut la dompter; c’est un mal qu’on ne peut réprimer; elle est pleine d’un venin mortel.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-04-036",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Jacques 4.14",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous qui ne savez pas » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Jacques 4.14 : Vous qui ne savez pas ce qui arrivera demain! car, qu’est-ce que votre vie? Vous êtes une vapeur qui paraît pour un peu de temps, et qui ensuite disparaît. Juste avant, le texte dit : A vous maintenant, qui dites: Aujourd’hui ou demain nous irons dans telle ville, nous y passerons une année, nous trafiquerons, et nous g…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Vous avez condamné",
+        "Soyez donc patients",
+        "Qui ensuite disparaît",
+        "Pleurez et gémissez"
+      ]
+    },
+    {
+      "id": "Jas-04-037",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Jacques 4.15",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous devriez dire au contraire » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 4.15 : Vous devriez dire, au contraire: Si Dieu le veut, nous vivrons, et nous ferons ceci ou cela. Juste avant, le texte dit : Vous qui ne savez pas ce qui arrivera demain! car, qu’est-ce que votre vie? Vous êtes une vapeur qui paraît pour un peu de temps, et qui …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui ne le fait pas",
+        "Nous ferons ceci ou cela",
+        "C’est chose mauvaise que de se glorifier de la sorte",
+        "Celui donc qui sait faire ce qui est bien"
+      ]
+    },
+    {
+      "id": "Jas-04-038",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Jacques 4.17",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Celui donc qui sait faire », Qui ne le fait pas ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 4.17 : Celui donc qui sait faire ce qui est bien, et qui ne le fait pas, commet un péché. Juste avant, le texte dit : Mais maintenant vous vous glorifiez dans vos pensées orgueilleuses. C’est chose mauvaise que de se glorifier de la sorte.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-05-039",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Jacques 5.4",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Voici le salaire des ouvriers », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 5.4 : Voici, le salaire des ouvriers qui ont moissonné vos champs, et dont vous les avez frustrés, crie, et les cris des moissonneurs sont parvenus jusqu’aux oreilles du Seigneur des armées. Juste avant, le texte dit : Votre or et votre argent sont rouillés; et leur rouille s’élèvera en témoignage contre vous, et dévorera vos chairs comme un feu. Vous av…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-01-040",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Jacques 1.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « serviteur de Dieu et du » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Jacques 1.1 : Jacques, serviteur de Dieu et du Seigneur Jésus-Christ, aux douze tribus qui sont dans la dispersion, salut!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Rahab",
+        "Job",
+        "Jacques",
+        "Isaac"
+      ]
+    },
+    {
+      "id": "Jas-01-041",
+      "book_id": "Jas",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Jacques 1.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « ne dise C est Dieu », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 1.13 : Que personne, lorsqu’il est tenté, ne dise: C’est Dieu qui me tente. Car Dieu ne peut être tenté par le mal, et il ne tente lui-même personne. Juste avant, le texte dit : Heureux l’homme qui supporte patiemment la tentation; car, après avoir été éprouvé, il recevra la couronne de vie, que le Seigneur a prom…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-02-042",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Jacques 2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Supposez en effet qu il » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jacques 2.2 : Supposez, en effet, qu’il entre dans votre assemblée un homme avec un anneau d’or et un habit magnifique, et qu’il y entre aussi un pauvre misérablement vêtu; Juste avant, le texte dit : Mes frères, que votre foi en notre glorieux Seigneur Jésus-Christ soit exempte de toute acception de personnes.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qu’il y entre aussi un pauvre misérablement vêtu",
+        "Tournant vos regards vers celui qui porte l’habit magnifique",
+        "Assieds-toi ici à cette place d’honneur",
+        "Si vous dites au pauvre"
+      ]
+    },
+    {
+      "id": "Jas-02-043",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Jacques 2.9",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais si vous faites acception », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 2.9 : Mais si vous faites acception de personnes, vous commettez un péché, vous êtes condamnés par la loi comme des transgresseurs. Juste avant, le texte dit : Si vous accomplissez la loi royale, selon l’Écriture: Tu aimeras ton prochain comme toi-même, vous faites bien.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-02-044",
+      "book_id": "Jas",
+      "chapter": 2,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Jacques 2.25",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « la prostituée ne fut elle » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 2.25 : Rahab la prostituée ne fut-elle pas également justifiée par les œuvres, lorsqu’elle reçut les messagers et qu’elle les fit partir par un autre chemin? Juste avant, le texte dit : Vous voyez que l’homme est justifié par les œuvres, et non par la foi seulement.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Job",
+        "Rahab",
+        "Abraham",
+        "Isaac"
+      ]
+    },
+    {
+      "id": "Jas-03-045",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Jacques 3.1",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mes frères qu il n », Vous savez que nous serons jugés plus sévèrement ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 3.1 : Mes frères, qu’il n’y ait pas parmi vous un grand nombre de personnes qui se mettent à enseigner, car vous savez que nous serons jugés plus sévèrement. Juste avant, le texte dit : Comme le corps sans âme est mort, de même la foi sans les œuvres est morte.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-03-046",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Jacques 3.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « De la même bouche sortent », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 3.10 : De la même bouche sortent la bénédiction et la malédiction. Il ne faut pas, mes frères, qu’il en soit ainsi. Juste avant, le texte dit : Par elle nous bénissons le Seigneur notre Père, et par elle nous maudissons les hommes faits à l’image de Dieu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-03-047",
+      "book_id": "Jas",
+      "chapter": 3,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Jacques 3.12",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « des olives ou une vigne » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 3.12 : Un figuier, mes frères, peut-il produire des olives, ou une vigne des figues? De l’eau salée ne peut pas non plus produire de l’eau douce. Juste avant, le texte dit : La source fait-elle jaillir par la même ouverture l’eau douce et l’eau amère?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ne vous glorifiez pas et ne mentez pas contre la vérité",
+        "De l’eau salée ne peut pas non plus produire de l’eau douce",
+        "Lequel d’entre vous est sage et intelligent",
+        "Si vous avez dans votre cœur un zèle amer et un esprit de dispute"
+      ]
+    },
+    {
+      "id": "Jas-04-048",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Jacques 4.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous convoitez et vous ne » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Jacques 4.2 : Vous convoitez, et vous ne possédez pas; vous êtes meurtriers et envieux, et vous ne pouvez pas obtenir; vous avez des querelles et des luttes, et vous ne possédez pas, parce que vous ne demandez pas. Juste avant, le texte dit : D’où viennent les luttes, et d’où viennent les querelles parmi vous? N’est-ce pas de vos passions qui combattent dans vos membres?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Parce que vous demandez mal",
+        "Dans le but de satisfaire vos passions",
+        "Parce que vous ne demandez pas",
+        "Vous ne recevez pas"
+      ]
+    },
+    {
+      "id": "Jas-04-049",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Jacques 4.5",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est avec jalousie que », Croyez-vous que l’Écriture parle en vain ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 4.5 : Croyez-vous que l’Écriture parle en vain? C’est avec jalousie que Dieu chérit l’esprit qu’il a fait habiter en nous. Juste avant, le texte dit : Adultères que vous êtes! Ne savez-vous pas que l’amour du monde est inimitié contre Dieu? Celui donc qui veut être ami du monde se rend e…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-04-050",
+      "book_id": "Jas",
+      "chapter": 4,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Jacques 4.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « A vous maintenant qui dites », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 4.13 : A vous maintenant, qui dites: Aujourd’hui ou demain nous irons dans telle ville, nous y passerons une année, nous trafiquerons, et nous gagnerons! Juste avant, le texte dit : Un seul est législateur et juge, c’est celui qui peut sauver et perdre; mais toi, qui es-tu, qui juges le prochain?",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-05-051",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Jacques 5.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Votre or et votre argent » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jacques 5.3 : Votre or et votre argent sont rouillés; et leur rouille s’élèvera en témoignage contre vous, et dévorera vos chairs comme un feu. Vous avez amassé des trésors dans les derniers jours! Juste avant, le texte dit : Vos richesses sont pourries, et vos vêtements sont rongés par les teignes.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Vous avez amassé des trésors dans les derniers jours",
+        "Le salaire des ouvriers qui ont moissonné vos champs",
+        "Dont vous les avez frustrés",
+        "Vous avez vécu sur la terre dans les voluptés et dans les délices"
+      ]
+    },
+    {
+      "id": "Jas-05-052",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Jacques 5.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « vécu sur la terre dans » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Jacques 5.5 : Vous avez vécu sur la terre dans les voluptés et dans les délices, vous avez rassasié vos cœurs au jour du carnage. Juste avant, le texte dit : Voici, le salaire des ouvriers qui ont moissonné vos champs, et dont vous les avez frustrés, crie, et les cris des moissonneurs sont parv…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui ne vous a pas résisté",
+        "Frères jusqu’à l’avènement du Seigneur",
+        "Vous avez rassasié vos cœurs au jour du carnage",
+        "Vous avez tué le juste"
+      ]
+    },
+    {
+      "id": "Jas-05-053",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Jacques 5.6",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Vous avez condamné vous avez », Qui ne vous a pas résisté ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jacques 5.6 : Vous avez condamné, vous avez tué le juste, qui ne vous a pas résisté. Juste avant, le texte dit : Vous avez vécu sur la terre dans les voluptés et dans les délices, vous avez rassasié vos cœurs au jour du carnage.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-05-054",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Jacques 5.14",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Quelqu un parmi vous est », Aux douze tribus qui sont dans la dispersion ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jacques 5.14 : Quelqu’un parmi vous est-il malade? Qu’il appelle les anciens de l’Église, et que les anciens prient pour lui, en l’oignant d’huile au nom du Seigneur; Juste avant, le texte dit : Quelqu’un parmi vous est-il dans la souffrance? Qu’il prie. Quelqu’un est-il dans la joie? Qu’il chante des cantiques.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jas-05-055",
+      "book_id": "Jas",
+      "chapter": 5,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Jacques 5.18",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Puis il pria de nouveau » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jacques 5.18 : Puis il pria de nouveau, et le ciel donna de la pluie, et la terre produisit son fruit. Juste avant, le texte dit : Élie était un homme de la même nature que nous: il pria avec instance pour qu’il ne plût point, et il ne tomba point de pluie sur la terr…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Serviteur de Dieu et du Seigneur Jésus-Christ",
+        "La terre produisit son fruit",
+        "Si quelqu’un parmi vous s’est égaré loin de la vérité",
+        "Qu’un autre l’y ramène"
+      ]
     }
   ]
 }

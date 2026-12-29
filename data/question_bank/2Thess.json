@@ -1,531 +1,507 @@
 {
   "book_id": "2Thess",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "La lettre est adressée à l'Église des Thessaloniciens, qui est en Dieu notre Père et en Jésus-Christ (2 Thessaloniciens 1.1).",
-      "chapter": 1,
-      "reference": "2 Thessaloniciens 1.1",
-      "prompt": "À quelle Église Paul, Silvain et Timothée adressent-ils cette lettre ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 1,
       "id": "2Thess-01-001",
-      "tags": [
-        "lettres",
-        "Thessalonique"
-      ],
       "book_id": "2Thess",
-      "choices": [
-        "À l'Église de Corinthe",
-        "À l'Église des Thessaloniciens",
-        "À l'Église d'Éphèse",
-        "À l'Église de Philippes"
-      ],
+      "chapter": 1,
+      "verse_start": 1,
       "verse_end": 1,
-      "difficulty": 1
+      "reference": "2 Thessaloniciens 1.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « et Silvain et Timothée à » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Thessaloniciens 1.1 : Paul, et Silvain, et Timothée, à l’Église des Thessaloniciens, qui est en Dieu notre Père et en Jésus-Christ le Seigneur:",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Thessaloniciens",
+        "Satan",
+        "Paul",
+        "Timothée"
+      ]
     },
     {
-      "explanation": "Paul remercie Dieu parce que leur foi progresse et que l'amour mutuel grandit (2 Thessaloniciens 1.3).",
-      "chapter": 1,
-      "reference": "2 Thessaloniciens 1.3",
-      "prompt": "Pour quelle raison Paul dit-il devoir rendre continuellement grâces à Dieu au sujet des croyants de Thessalonique ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 3,
       "id": "2Thess-01-002",
-      "tags": [
-        "remerciement",
-        "foi",
-        "charité"
-      ],
       "book_id": "2Thess",
-      "choices": [
-        "Parce que leur foi fait de grands progrès et que leur charité augmente",
-        "Parce qu'ils ont construit un temple magnifique",
-        "Parce qu'ils ont reçu une grande richesse",
-        "Parce qu'ils ont envoyé Paul en mission lointaine"
-      ],
-      "verse_end": 3,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul se glorifie d'eux à cause de leur persévérance au milieu des persécutions et tribulations (2 Thessaloniciens 1.4).",
       "chapter": 1,
-      "reference": "2 Thessaloniciens 1.4",
-      "prompt": "Au milieu de quelles épreuves les Thessaloniciens font-ils preuve de persévérance et de foi, selon Paul ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regarde le verset qui évoque la persévérance et les épreuves.",
-      "verse_start": 4,
-      "id": "2Thess-01-003",
-      "tags": [
-        "persécution",
-        "persévérance"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "Des famines répétées",
-        "Des persécutions et des tribulations",
-        "Des tempêtes en mer",
-        "Des procès devant les rois"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le Seigneur Jésus apparaît du ciel avec les anges de sa puissance, au milieu d'une flamme de feu (2 Thessaloniciens 1.7-8).",
-      "chapter": 1,
-      "reference": "2 Thessaloniciens 1.7-8",
-      "prompt": "Vrai ou faux : Selon ce passage, le Seigneur Jésus apparaîtra du ciel avec les anges de sa puissance, au milieu d'une flamme de feu.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 7,
-      "id": "2Thess-01-004",
-      "tags": [
-        "retour du Christ",
-        "jugement"
-      ],
-      "book_id": "2Thess",
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ces correspondances résument la justice de Dieu à l'égard des persécuteurs et des persécutés (2 Thessaloniciens 1.5-10).",
-      "chapter": 1,
-      "reference": "2 Thessaloniciens 1.5-10",
-      "prompt": "Associe chaque expression à son sens dans le passage.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Affliction",
-          "right": "Ce que reçoivent ceux qui affligent les croyants"
-        },
-        {
-          "left": "Repos",
-          "right": "Ce que reçoivent les croyants affligés"
-        },
-        {
-          "left": "Ruine éternelle",
-          "right": "Châtiment des incrédules"
-        },
-        {
-          "left": "Glorifié dans ses saints",
-          "right": "Ce que le Seigneur recevra en ce jour-là"
-        }
-      ],
       "verse_start": 5,
-      "id": "2Thess-01-005",
-      "tags": [
-        "jugement",
-        "justice de Dieu"
-      ],
-      "book_id": "2Thess",
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul prie d'abord pour la vocation, puis pour l'accomplissement de la bonté divine, la glorification du nom de Jésus et enfin la glorification des croyants (2 Thessaloniciens 1.11-12).",
-      "chapter": 1,
-      "reference": "2 Thessaloniciens 1.11-12",
-      "items": [
-        "Juger dignes de la vocation",
-        "Accomplir par sa puissance les desseins de sa bonté",
-        "Glorifier le nom de Jésus en eux",
-        "Être glorifiés en lui selon la grâce"
-      ],
-      "prompt": "Remets dans l'ordre les éléments de la prière de Paul pour les Thessaloniciens.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 11,
-      "id": "2Thess-01-006",
-      "tags": [
-        "prière",
-        "vocation"
-      ],
-      "book_id": "2Thess",
-      "verse_end": 12,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Paul annonce qu'il faut d'abord l'apostasie, puis l'apparition de l'homme du péché (2 Thessaloniciens 2.3).",
-      "chapter": 2,
-      "reference": "2 Thessaloniciens 2.3",
-      "prompt": "Paul avertit que l'apostasie doit arriver avant la venue de l'homme du ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "2Thess-02-001",
-      "tags": [
-        "eschatologie",
-        "apostasie"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "péché",
-        "royaume",
-        "jugement",
-        "sanctuaire"
-      ],
-      "verse_end": 3,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul les met en garde contre une lettre ou une parole faussement attribuée à lui, affirmant que le jour du Seigneur était déjà là (2 Thessaloniciens 2.2).",
-      "chapter": 2,
-      "reference": "2 Thessaloniciens 2.1-2",
-      "prompt": "Vrai ou faux : Paul exhorte les Thessaloniciens à ne pas se laisser troubler par une fausse affirmation selon laquelle le jour du Seigneur serait déjà arrivé.",
+      "verse_end": 5,
+      "reference": "2 Thessaloniciens 1.5",
+      "difficulty": 1,
       "type": "true_false",
-      "answer": true,
+      "prompt": "Vrai ou faux : lorsque « C est une preuve du », Qui est en Dieu notre Père et en Jésus-Christ le Seigneur ?",
       "passage_hint": null,
-      "verse_start": 1,
-      "id": "2Thess-02-002",
-      "tags": [
-        "eschatologie",
-        "discernement"
-      ],
-      "book_id": "2Thess",
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul décrit l'adversaire s'asseyant dans le temple de Dieu en se proclamant lui-même Dieu (2 Thessaloniciens 2.4).",
-      "chapter": 2,
-      "reference": "2 Thessaloniciens 2.4",
-      "prompt": "Où l'adversaire décrit par Paul va-t-il s'asseoir en se proclamant Dieu ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 4,
-      "id": "2Thess-02-003",
-      "tags": [
-        "eschatologie",
-        "adversaire"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "Dans le temple de Dieu",
-        "Sur le mont des Oliviers",
-        "Dans le palais de Rome",
-        "Sur la montagne de Sion"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul affirme que ce qui retient agit jusqu'au moment où celui qui le retient doit disparaître (2 Thessaloniciens 2.6-7).",
-      "chapter": 2,
-      "reference": "2 Thessaloniciens 2.6-7",
-      "prompt": "Que dit Paul au sujet de ce qui retient la manifestation de l'iniquité ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 6,
-      "id": "2Thess-02-004",
-      "tags": [
-        "eschatologie",
-        "mystere"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "Il le retient jusqu'à son temps, puis il doit disparaître",
-        "Il ne sera jamais levé",
-        "Il sera détruit par les anges",
-        "Il se convertira à la foi"
-      ],
-      "verse_end": 7,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul précise que l'apparition de l'impie se fera par la puissance de Satan, avec des miracles mensongers (2 Thessaloniciens 2.9).",
-      "chapter": 2,
-      "reference": "2 Thessaloniciens 2.9-10",
-      "prompt": "Par quelle puissance l'impie fera-t-il ses prodiges trompeurs selon Paul ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 9,
-      "id": "2Thess-02-005",
-      "tags": [
-        "eschatologie",
-        "adversaire"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "La puissance de Satan",
-        "La puissance des prophètes",
-        "La puissance de l'empereur",
-        "La puissance des étoiles"
-      ],
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul rappelle que Dieu choisit pour le salut par la sanctification de l'Esprit et la foi, et que l'Évangile appelle à la gloire (2 Thessaloniciens 2.13-14).",
-      "chapter": 2,
-      "reference": "2 Thessaloniciens 2.13-15",
-      "prompt": "Associe chaque élément de la lettre à son rôle dans l'appel des croyants.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Dieu",
-          "right": "choisit pour le salut"
-        },
-        {
-          "left": "l'Esprit",
-          "right": "sanctifie"
-        },
-        {
-          "left": "la foi",
-          "right": "s'attache à la vérité"
-        },
-        {
-          "left": "l'Évangile",
-          "right": "appelle à la gloire"
-        }
-      ],
-      "verse_start": 13,
-      "id": "2Thess-02-006",
-      "tags": [
-        "election",
-        "salut"
-      ],
-      "book_id": "2Thess",
-      "verse_end": 15,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul décrit d'abord l'apostasie, puis l'apparition de l'homme du péché, la disparition de ce qui retient, et enfin la destruction de l'impie par le Seigneur (2 Thessaloniciens 2.3-8).",
-      "chapter": 2,
-      "reference": "2 Thessaloniciens 2.3-8",
-      "items": [
-        "L'apostasie arrive",
-        "L'homme du péché paraît",
-        "Celui qui retient disparaît",
-        "Le Seigneur Jésus détruit l'impie"
-      ],
-      "prompt": "Remets dans l'ordre les étapes annoncées par Paul avant la manifestation finale de l'impie.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "2Thess-02-007",
-      "tags": [
-        "eschatologie",
-        "chronologie"
-      ],
-      "book_id": "2Thess",
-      "verse_end": 8,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Paul souhaite que la parole du Seigneur soit glorifiée, comme elle l'est déjà à Thessalonique (2 Thessaloniciens 3.1).",
-      "chapter": 3,
-      "reference": "2 Thessaloniciens 3.1",
-      "prompt": "Paul demande aux Thessaloniciens de prier pour lui, afin que la parole du Seigneur se répande et soit ____ comme elle l'est chez eux.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": "Demande de prière de l'apôtre pour la diffusion de la Parole.",
-      "verse_start": 1,
-      "id": "2Thess-03-001",
-      "tags": [
-        "prière",
-        "parole",
-        "2Thess"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "glorifiée",
-        "annoncée",
-        "écrite",
-        "cachée"
-      ],
-      "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul précise que tous n'ont pas la foi, et il demande d'être délivré des hommes méchants et pervers (2 Thessaloniciens 3.2).",
-      "chapter": 3,
-      "reference": "2 Thessaloniciens 3.2",
-      "prompt": "Vrai ou faux : Paul affirme que tous les hommes ont la foi.",
-      "type": "true_false",
       "answer": false,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "2Thess-03-002",
+      "explanation": "2 Thessaloniciens 1.5 : C’est une preuve du juste jugement de Dieu, pour que vous soyez jugés dignes du royaume de Dieu, pour lequel vous souffrez. Juste avant, le texte dit : Aussi nous glorifions-nous de vous dans les Églises de Dieu, à cause de votre persévérance et de votre foi au milieu de toutes vos perséc…",
       "tags": [
-        "foi",
-        "hommes méchants",
-        "2Thess"
-      ],
-      "book_id": "2Thess",
-      "verse_end": 2,
-      "difficulty": 1
+        "true_false"
+      ]
     },
     {
-      "explanation": "Le Seigneur est fidèle, il affermit et préserve du malin (2 Thessaloniciens 3.3).",
-      "chapter": 3,
-      "reference": "2 Thessaloniciens 3.3",
-      "prompt": "Vrai ou faux : Dans ce verset, le Seigneur est présenté comme celui qui préserve les croyants du malin.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "2Thess-03-003",
-      "tags": [
-        "fidélité",
-        "protection",
-        "2Thess"
-      ],
+      "id": "2Thess-01-003",
       "book_id": "2Thess",
-      "verse_end": 3,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul exhorte au nom de notre Seigneur Jésus-Christ à s'éloigner du frère qui vit dans le désordre (2 Thessaloniciens 3.6).",
-      "chapter": 3,
-      "reference": "2 Thessaloniciens 3.6",
-      "prompt": "Au nom de qui Paul recommande-t-il aux frères de s'éloigner de ceux qui vivent dans le désordre ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Recommandation adressée aux frères au sujet de la discipline.",
+      "chapter": 1,
       "verse_start": 6,
-      "id": "2Thess-03-004",
-      "tags": [
-        "discipline",
-        "désordre",
-        "2Thess"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "Au nom de notre Seigneur Jésus-Christ",
-        "Au nom de l'empereur romain",
-        "Au nom de la communauté de Corinthe",
-        "Au nom de Pierre"
-      ],
       "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul rappelle qu'il n'a pas mangé gratuitement le pain de quiconque, mais qu'il a travaillé nuit et jour pour ne pas être à charge (2 Thessaloniciens 3.8).",
-      "chapter": 3,
-      "reference": "2 Thessaloniciens 3.8",
-      "prompt": "Comment Paul décrit-il la manière dont il a gagné son pain au milieu des Thessaloniciens ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Exemple de travail personnel de l'apôtre.",
-      "verse_start": 8,
-      "id": "2Thess-03-005",
-      "tags": [
-        "travail",
-        "exemple",
-        "2Thess"
-      ],
-      "book_id": "2Thess",
-      "choices": [
-        "Il a reçu des dons de l'Église de Philippes",
-        "Il a travaillé dans la peine, nuit et jour",
-        "Il a été nourri par les autorités de la ville",
-        "Il a vécu de la vente de ses lettres"
-      ],
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ces trois expressions reprennent l'enseignement de Paul sur le travail paisible et la responsabilité personnelle (2 Thessaloniciens 3.6-12).",
-      "chapter": 3,
-      "reference": "2 Thessaloniciens 3.6-12",
-      "prompt": "Associez chaque expression à sa signification dans le passage sur le travail et le désordre.",
-      "type": "match_pairs",
+      "reference": "2 Thessaloniciens 1.6",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
         2
       ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "vivre dans le désordre",
-          "right": "refuser de travailler et s'occuper de futilités"
-        },
-        {
-          "left": "manger son propre pain",
-          "right": "subvenir à ses besoins par son travail"
-        },
-        {
-          "left": "ne pas être à charge",
-          "right": "ne pas dépendre financièrement des autres"
-        }
-      ],
-      "verse_start": 6,
-      "id": "2Thess-03-006",
+      "explanation": "2 Thessaloniciens 1.6 : Car il est de la justice de Dieu de rendre l’affliction à ceux qui vous affligent, Juste avant, le texte dit : C’est une preuve du juste jugement de Dieu, pour que vous soyez jugés dignes du royaume de Dieu, pour lequel vous souffrez.",
       "tags": [
-        "travail",
-        "vie chrétienne",
-        "2Thess"
+        "order_events"
       ],
-      "book_id": "2Thess",
-      "verse_end": 12,
-      "difficulty": 3
+      "items": [
+        "Car il est de la justice de Dieu",
+        "À vous qui êtes affligés",
+        "Au milieu d’une flamme de feu"
+      ]
     },
     {
-      "explanation": "Paul rappelle d'abord son enseignement sur place, puis apprend le désordre et exhorte ensuite à travailler paisiblement (2 Thessaloniciens 3.10-12).",
-      "chapter": 3,
-      "reference": "2 Thessaloniciens 3.10",
-      "items": [
-        "Paul est à Thessalonique et enseigne",
-        "Paul rappelle la règle : qui ne travaille pas ne mange pas",
-        "Paul apprend le désordre de certains membres",
-        "Paul exhorte ces gens à travailler paisiblement"
+      "id": "2Thess-01-004",
+      "book_id": "2Thess",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "2 Thessaloniciens 1.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et de vous donner à » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "2 Thessaloniciens 1.7 : et de vous donner, à vous qui êtes affligés, du repos avec nous, lorsque le Seigneur Jésus apparaîtra du ciel avec les anges de sa puissance, Juste avant, le texte dit : Car il est de la justice de Dieu de rendre l’affliction à ceux qui vous affligent,",
+      "tags": [
+        "mcq"
       ],
-      "prompt": "Remettez dans l'ordre les étapes de l'enseignement donné par Paul lorsqu'il était à Thessalonique.",
-      "type": "order_events",
+      "choices": [
+        "Du repos avec nous",
+        "Au milieu d’une flamme de feu",
+        "Ils auront pour châtiment une ruine éternelle",
+        "Lorsqu’il viendra pour être"
+      ]
+    },
+    {
+      "id": "2Thess-01-005",
+      "book_id": "2Thess",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "2 Thessaloniciens 1.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « de feu pour punir ceux » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Thessaloniciens 1.8 : au milieu d’une flamme de feu, pour punir ceux qui ne connaissent pas Dieu et ceux qui n’obéissent pas à l’Évangile de notre Seigneur Jésus. Juste avant, le texte dit : et de vous donner, à vous qui êtes affligés, du repos avec nous, lorsque le Seigneur Jésus apparaîtra du ciel avec les anges de sa puissa…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils auront pour châtiment une ruine éternelle",
+        "Loin de la face du Seigneur et de la gloire de sa force",
+        "Lorsqu’il viendra pour être",
+        "Au milieu d’une flamme de feu"
+      ]
+    },
+    {
+      "id": "2Thess-01-006",
+      "book_id": "2Thess",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "2 Thessaloniciens 1.9",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ils auront pour châtiment une », Loin de la face du Seigneur et de la gloire de sa force ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Thessaloniciens 1.9 : Ils auront pour châtiment une ruine éternelle, loin de la face du Seigneur et de la gloire de sa force, Juste avant, le texte dit : au milieu d’une flamme de feu, pour punir ceux qui ne connaissent pas Dieu et ceux qui n’obéissent pas à l’Évangile de notre Seigneur Jésus.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-01-007",
+      "book_id": "2Thess",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "2 Thessaloniciens 1.12",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « pour que le nom de », Qui est en Dieu notre Père et en Jésus-Christ le Seigneur ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Thessaloniciens 1.12 : pour que le nom de notre Seigneur Jésus soit glorifié en vous, et que vous soyez glorifiés en lui, selon la grâce de notre Dieu et du Seigneur Jésus-Christ. Juste avant, le texte dit : C’est pourquoi aussi nous prions continuellement pour vous, afin que notre Dieu vous juge dignes de la vocation, et qu’il accomplisse par…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-02-008",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "2 Thessaloniciens 2.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « de ne pas vous laisser » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "2 Thessaloniciens 2.2 : de ne pas vous laisser facilement ébranler dans votre bon sens, et de ne pas vous laisser troubler, soit par quelque inspiration, soit par quelque parole, ou par quelque lettre qu’on dirait venir de nous, comme si le jour du Seigneur était déjà là. Juste avant, le texte dit : Pour ce qui concerne l’avènement de notre Seigneur Jésus-Christ et notre réunion avec lui, nous vous prions, frères,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Comme si le jour du Seigneur était déjà là",
+        "Que personne ne vous séduise d’aucune manière",
+        "Il faut que l’apostasie soit arrivée auparavant",
+        "Qu’on ait vu paraître l’homme du péché"
+      ]
+    },
+    {
+      "id": "2Thess-02-009",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "2 Thessaloniciens 2.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Que personne ne vous séduise » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Thessaloniciens 2.3 : Que personne ne vous séduise d’aucune manière; car il faut que l’apostasie soit arrivée auparavant, et qu’on ait vu paraître l’homme du péché, le fils de la perdition, Juste avant, le texte dit : de ne pas vous laisser facilement ébranler dans votre bon sens, et de ne pas vous laisser troubler, soit par quelque inspiration, soit pa…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jusqu’à s’asseoir dans le temple de Dieu",
+        "Se proclamant lui-même Dieu",
+        "Maintenant vous savez ce qui le retient",
+        "Le fils de la perdition"
+      ]
+    },
+    {
+      "id": "2Thess-02-010",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "2 Thessaloniciens 2.4",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « l adversaire qui s élève », Se proclamant lui-même Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Thessaloniciens 2.4 : l’adversaire qui s’élève au-dessus de tout ce qu’on appelle Dieu ou de ce qu’on adore, jusqu’à s’asseoir dans le temple de Dieu, se proclamant lui-même Dieu. Juste avant, le texte dit : Que personne ne vous séduise d’aucune manière; car il faut que l’apostasie soit arrivée auparavant, et qu’on ait vu paraître l’homme du p…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-02-011",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "2 Thessaloniciens 2.7",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "passage_hint": null,
-      "verse_start": 10,
-      "id": "2Thess-03-007",
+      "explanation": "2 Thessaloniciens 2.7 : Car le mystère de l’iniquité agit déjà; il faut seulement que celui qui le retient encore ait disparu. Juste avant, le texte dit : Et maintenant vous savez ce qui le retient, afin qu’il ne paraisse qu’en son temps.",
       "tags": [
-        "chronologie",
-        "enseignement",
-        "2Thess"
+        "match_pairs"
       ],
+      "pairs": [
+        {
+          "left": "Car le mystère de",
+          "right": "Il faut seulement que celui qui le retient encore ait disparu"
+        },
+        {
+          "left": "Et alors paraîtra l",
+          "right": "Qu’il anéantira par l’éclat de son avènement"
+        },
+        {
+          "left": "L apparition de cet",
+          "right": "De signes et de prodiges mensongers"
+        }
+      ]
+    },
+    {
+      "id": "2Thess-02-012",
       "book_id": "2Thess",
-      "verse_end": 10,
-      "difficulty": 2
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "2 Thessaloniciens 2.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et alors paraîtra l impie », Qui est en Dieu notre Père et en Jésus-Christ le Seigneur ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Thessaloniciens 2.8 : Et alors paraîtra l’impie, que le Seigneur Jésus détruira par le souffle de sa bouche, et qu’il anéantira par l’éclat de son avènement. Juste avant, le texte dit : Car le mystère de l’iniquité agit déjà; il faut seulement que celui qui le retient encore ait disparu.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-02-013",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "2 Thessaloniciens 2.11",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Aussi Dieu leur envoie une » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Thessaloniciens 2.11 : Aussi Dieu leur envoie une puissance d’égarement, pour qu’ils croient au mensonge, Juste avant, le texte dit : et avec toutes les séductions de l’iniquité pour ceux qui périssent parce qu’ils n’ont pas reçu l’amour de la vérité pour être sauvés.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Afin que tous ceux qui n’ont pas cru à la vérité",
+        "Qui ont pris plaisir à l’injustice",
+        "Frères bien-aimés du Seigneur",
+        "Pour qu’ils croient au mensonge"
+      ]
+    },
+    {
+      "id": "2Thess-02-014",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "2 Thessaloniciens 2.12",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « afin que tous ceux qui », Qui ont pris plaisir à l’injustice ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Thessaloniciens 2.12 : afin que tous ceux qui n’ont pas cru à la vérité, mais qui ont pris plaisir à l’injustice, soient condamnés. Juste avant, le texte dit : Aussi Dieu leur envoie une puissance d’égarement, pour qu’ils croient au mensonge,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-02-015",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "2 Thessaloniciens 2.15",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ainsi donc frères demeurez fermes », Qui est en Dieu notre Père et en Jésus-Christ le Seigneur ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Thessaloniciens 2.15 : Ainsi donc, frères, demeurez fermes, et retenez les instructions que vous avez reçues, soit par notre parole, soit par notre lettre. Juste avant, le texte dit : C’est à quoi il vous a appelés par notre Évangile, pour que vous possédiez la gloire de notre Seigneur Jésus-Christ.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-02-016",
+      "book_id": "2Thess",
+      "chapter": 2,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "2 Thessaloniciens 2.17",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « consolent vos c urs et » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "2 Thessaloniciens 2.17 : consolent vos cœurs, et vous affermissent en toute bonne œuvre et en toute bonne parole! Juste avant, le texte dit : Que notre Seigneur Jésus-Christ lui-même, et Dieu notre Père, qui nous a aimés, et qui nous a donné par sa grâce une consolation éternell…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Au nom de notre Seigneur Jésus-Christ",
+        "Vous affermissent en toute bonne œuvre et en toute bonne parole",
+        "Afin que nous soyons délivrés des hommes méchants et pervers",
+        "Il vous affermira et vous préservera du malin"
+      ]
+    },
+    {
+      "id": "2Thess-03-017",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "2 Thessaloniciens 3.2",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et afin que nous soyons », Tous n’ont pas la foi ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Thessaloniciens 3.2 : et afin que nous soyons délivrés des hommes méchants et pervers; car tous n’ont pas la foi. Juste avant, le texte dit : Au reste, frères, priez pour nous, afin que la parole du Seigneur se répande et soit glorifiée comme elle l’est chez-vous,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-03-018",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "2 Thessaloniciens 3.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous savez vous mêmes comment » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Thessaloniciens 3.7 : Vous savez vous-mêmes comment il faut nous imiter, car nous n’avons pas vécu parmi vous dans le désordre. Juste avant, le texte dit : nous vous recommandons, frères, au nom de notre Seigneur Jésus-Christ, de vous éloigner de tout frère qui vit dans le désordre, et non se…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Dans le travail et dans la peine",
+        "Nous avons été nuit et jour à l’œuvre",
+        "Nous n’avons pas vécu parmi vous dans le désordre",
+        "Nous n’avons mangé gratuitement le pain de personne"
+      ]
+    },
+    {
+      "id": "2Thess-03-019",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "2 Thessaloniciens 3.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous n avons mangé gratuitement » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "2 Thessaloniciens 3.8 : Nous n’avons mangé gratuitement le pain de personne; mais, dans le travail et dans la peine, nous avons été nuit et jour à l’œuvre, pour n’être à charge à aucun de vous. Juste avant, le texte dit : Vous savez vous-mêmes comment il faut nous imiter, car nous n’avons pas vécu parmi vous dans le désordre.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Lorsque nous étions chez vous",
+        "Pour n’être à charge à aucun de vous",
+        "Ce n’est pas que nous n’en eussions le droit",
+        "Nous avons voulu vous donner en nous-mêmes un modèle à imiter"
+      ]
+    },
+    {
+      "id": "2Thess-03-020",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "2 Thessaloniciens 3.9",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ce n est pas que », Nous avons voulu vous donner en nous-mêmes un modèle à imiter ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Thessaloniciens 3.9 : Ce n’est pas que nous n’en eussions le droit, mais nous avons voulu vous donner en nous-mêmes un modèle à imiter. Juste avant, le texte dit : Nous n’avons mangé gratuitement le pain de personne; mais, dans le travail et dans la peine, nous avons été nuit et jour à l’œuvre, pour …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-03-021",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "2 Thessaloniciens 3.12",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous invitons ces gens là », Qui est en Dieu notre Père et en Jésus-Christ le Seigneur ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Thessaloniciens 3.12 : Nous invitons ces gens-là, et nous les exhortons par le Seigneur Jésus-Christ, à manger leur propre pain, en travaillant paisiblement. Juste avant, le texte dit : Nous apprenons, cependant, qu’il y en a parmi vous quelques-uns qui vivent dans le désordre, qui ne travaillent pas, mais qui s’occupent …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Thess-03-022",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "2 Thessaloniciens 3.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et si quelqu un n » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Thessaloniciens 3.14 : Et si quelqu’un n’obéit pas à ce que nous disons par cette lettre, notez-le, et n’ayez point de communication avec lui, afin qu’il éprouve de la honte. Juste avant, le texte dit : Pour vous, frères, ne vous lassez pas de faire le bien.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ne le regardez pas comme un ennemi",
+        "Avertissez-le comme un frère",
+        "Que le Seigneur soit avec vous tous",
+        "Afin qu’il éprouve de la honte"
+      ]
+    },
+    {
+      "id": "2Thess-03-023",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "2 Thessaloniciens 3.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ne le regardez pas comme » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Thessaloniciens 3.15 : Ne le regardez pas comme un ennemi, mais avertissez-le comme un frère. Juste avant, le texte dit : Et si quelqu’un n’obéit pas à ce que nous disons par cette lettre, notez-le, et n’ayez point de communication avec lui, afin qu’il éprouv…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est là ma signature dans toutes mes lettres",
+        "C’est ainsi que j’écris",
+        "Avertissez-le comme un frère",
+        "Que le Seigneur soit avec vous tous"
+      ]
+    },
+    {
+      "id": "2Thess-03-024",
+      "book_id": "2Thess",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "2 Thessaloniciens 3.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « de la paix vous donne », Que le Seigneur soit avec vous tous ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Thessaloniciens 3.16 : Que le Seigneur de la paix vous donne lui-même la paix en tout temps, de toute manière! Que le Seigneur soit avec vous tous! Juste avant, le texte dit : Ne le regardez pas comme un ennemi, mais avertissez-le comme un frère.",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

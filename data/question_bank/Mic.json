@@ -1,1252 +1,1292 @@
 {
   "book_id": "Mic",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 1,
-      "answer": 1,
       "id": "Mic-01-001",
-      "prompt": "À quels rois de Juda la parole de l'Éternel fut-elle adressée à Michée, selon le premier verset ?",
-      "reference": "Michée 1.1",
-      "verse_start": 1,
-      "choices": [
-        "Saül, David et Salomon",
-        "Jotham, Achaz et Ézéchias",
-        "Josias, Joakim et Sédécias",
-        "Roboam, Abija et Asa"
-      ],
-      "type": "mcq",
       "book_id": "Mic",
-      "explanation": "Michée 1.1 mentionne le temps de Jotham, d'Achaz et d'Ézéchias, rois de Juda.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "rois",
-        "contexte"
-      ]
-    },
-    {
       "chapter": 1,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Mic-01-002",
-      "prompt": "Quelle est la ville d'origine du prophète Michée, d'après le premier verset du livre ?",
-      "reference": "Michée 1.1",
-      "verse_start": 1,
-      "choices": [
-        "Béthléem",
-        "Moréscheth",
-        "Anathoth",
-        "Tekoa"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 1.1 précise que le prophète est de Moréscheth.",
-      "difficulty": 2,
-      "passage_hint": "Regarde le début du verset qui identifie l'auteur.",
-      "tags": [
-        "Michée",
-        "prophète",
-        "géographie"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 4,
-      "answer": 1,
-      "id": "Mic-01-003",
-      "prompt": "Que fait l'Éternel selon Michée 1.3-4 pour venir juger la terre ?",
-      "reference": "Michée 1.3-4",
-      "verse_start": 3,
-      "choices": [
-        "Il envoie un ange avec une épée de feu",
-        "Il sort de sa demeure et descend, les montagnes se fondent devant lui",
-        "Il ouvre les cieux et fait tomber une pluie de soufre",
-        "Il rassemble les nations dans la vallée de Josaphat"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 1.3-4 décrit l'Éternel qui sort de sa demeure et descend, les montagnes fondant sous lui.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "théophanie",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 16,
-      "answer": true,
-      "id": "Mic-01-004",
-      "prompt": "Vrai ou faux : Michée 1.5 désigne Samarie comme le crime de Jacob et Jérusalem comme les hauts lieux de Juda.",
-      "reference": "Michée 1.5",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Michée 1.5 pose ces deux questions rhétoriques : le crime de Jacob est Samarie, les hauts lieux de Juda sont Jérusalem.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "Samarie",
-        "Jérusalem"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-01-005",
-      "pairs": [
-        {
-          "left": "Chacal",
-          "right": "cris"
-        },
-        {
-          "left": "Autruche",
-          "right": "gémissements"
-        },
-        {
-          "left": "Aigle",
-          "right": "tête rasée"
-        }
-      ],
-      "prompt": "Associe chaque animal à la manifestation de deuil qui lui est comparée en Michée 1.8.",
-      "reference": "Michée 1.8",
-      "verse_start": 8,
-      "type": "match_pairs",
-      "book_id": "Mic",
-      "explanation": "Michée 1.8 compare le cri au chacal et les gémissements à l'autruche ; 1.16 évoque l'aigle chauve.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "deuil",
-        "comparaisons"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-01-006",
-      "items": [
-        "Samarie devient un monceau de pierres dans les champs",
-        "Les images taillées de Samarie sont brisées",
-        "Le prophète pleure, se lamente et marche déchaussé et nu"
-      ],
-      "prompt": "Remets dans l'ordre les actions annoncées ou décrites en Michée 1.6-8.",
-      "reference": "Michée 1.6-8",
-      "verse_start": 6,
-      "type": "order_events",
-      "book_id": "Mic",
-      "explanation": "Selon Michée 1.6-8, la ruine de Samarie et le bris des idoles précèdent le deuil du prophète.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "ordre",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 1,
+      "verse_start": 2,
       "verse_end": 2,
-      "answer": 0,
-      "id": "Mic-01-007",
-      "prompt": "Michée 1.2 : Écoutez, vous tous, ____ ! Sois attentive, terre, et ce qui est en toi !",
       "reference": "Michée 1.2",
-      "verse_start": 2,
-      "choices": [
-        "peuples",
-        "anges",
-        "rois",
-        "prophètes"
-      ],
-      "type": "fill_fact",
-      "book_id": "Mic",
-      "explanation": "Michée 1.2 interpelle les peuples, la terre et ce qui est en elle comme témoins.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "appel",
-        "témoins"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 1,
-      "answer": true,
-      "id": "Mic-02-001",
-      "prompt": "Vrai ou faux : Michée 2.1 dit que ceux qui méditent l'iniquité accomplissent le mal au point du jour, dès qu'ils ont le pouvoir en main.",
-      "reference": "Michée 2.1",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Le texte décrit des hommes qui préparent le mal durant la nuit et l'exécutent dès le matin, quand ils détiennent le pouvoir. Référence : Michée 2.1.",
       "difficulty": 1,
-      "passage_hint": "Commence par « Malheur à ceux qui méditent l'iniquité ».",
-      "tags": [
-        "Michée",
-        "injustice",
-        "pouvoir"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Mic-02-002",
-      "prompt": "Quels biens les oppresseurs convoitent-ils selon Michée 2.2 ?",
-      "reference": "Michée 2.2",
-      "verse_start": 2,
-      "choices": [
-        "Des troupeaux et des chevaux",
-        "Des champs et des maisons",
-        "De l'or et de l'argent monnayé",
-        "Des vêtements et des armes"
-      ],
       "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Ils convoitent les champs et les maisons, qu'ils s'emparent par la violence. Référence : Michée 2.2.",
-      "difficulty": 1,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Écoutez vous tous peuples Sois » ?",
       "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 1.2 : Écoutez, vous tous, peuples! Sois attentive, terre, et ce qui est en toi! Que le Seigneur, l’Éternel, soit témoin contre vous, Le Seigneur qui est dans le palais de sa sainteté! Juste avant, le texte dit : La parole de l’Éternel fut adressée à Michée, de Moréscheth, au temps de Jotham, d’Achaz, d’Ézéchias, rois de Juda, prophétie sur Samarie…",
       "tags": [
-        "Michée",
-        "convoitise",
-        "propriété"
+        "mcq"
+      ],
+      "choices": [
+        "Sous lui les montagnes se fondent",
+        "Le Seigneur qui est dans le palais de sa sainteté",
+        "L’Éternel sort de sa demeure",
+        "Il marche sur les hauteurs de la terre"
       ]
     },
     {
-      "chapter": 2,
+      "id": "Mic-01-002",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 3,
       "verse_end": 3,
-      "answer": 1,
+      "reference": "Michée 1.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car voici l Éternel sort », Il marche sur les hauteurs de la terre ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 1.3 : Car voici, l’Éternel sort de sa demeure, Il descend, il marche sur les hauteurs de la terre. Juste avant, le texte dit : Écoutez, vous tous, peuples! Sois attentive, terre, et ce qui est en toi! Que le Seigneur, l’Éternel, soit témoin contre vous, Le Seigneu…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
       "id": "Mic-02-003",
-      "prompt": "Que déclare l'Éternel en Michée 2.3 au sujet de la race qu'il menace ?",
-      "reference": "Michée 2.3",
-      "verse_start": 3,
-      "choices": [
-        "Il lui accordera la paix éternelle",
-        "Il médite contre elle un malheur",
-        "Il la bénira par une abondante récolte",
-        "Il la dispersera sans jamais la punir"
-      ],
-      "type": "mcq",
       "book_id": "Mic",
-      "explanation": "L'Éternel affirme méditer un malheur contre cette race, qui ne pourra s'en préserver. Référence : Michée 2.3.",
-      "difficulty": 2,
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Michée 2.1",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
       "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Michée 2.1 : Malheur à ceux qui méditent l’iniquité et qui forgent le mal Sur leur couche! Au point du jour ils l’exécutent, Quand ils ont le pouvoir en main. Juste avant, le texte dit : Rase-toi, coupe ta chevelure, A cause de tes enfants chéris! Rends-toi chauve comme l’aigle, Car ils s’en vont en captivité loin de toi!",
       "tags": [
-        "Michée",
-        "jugement",
-        "Éternel"
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "Malheur à ceux qui",
+          "right": "Quand ils ont le pouvoir en main"
+        },
+        {
+          "left": "Ils convoitent des champs",
+          "right": "Sur l’homme et sur son héritage"
+        },
+        {
+          "left": "Vous haïssez le bien",
+          "right": "Vous leur arrachez la peau et la chair de dessus les os"
+        }
       ]
     },
     {
-      "chapter": 2,
-      "verse_end": 4,
-      "answer": 2,
       "id": "Mic-02-004",
-      "prompt": "Qui, selon Michée 2.4, recevra les champs du peuple après le malheur annoncé ?",
-      "reference": "Michée 2.4",
-      "verse_start": 4,
-      "choices": [
-        "Le roi de Juda",
-        "Les prêtres du temple",
-        "Les nations ennemies",
-        "Les anciens de la ville"
-      ],
-      "type": "mcq",
       "book_id": "Mic",
-      "explanation": "Le texte dit que l'ennemi reçoit la part du peuple et distribue ses champs. Référence : Michée 2.4.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "dévastation",
-        "ennemi"
-      ]
-    },
-    {
       "chapter": 2,
-      "verse_end": 5,
-      "answer": 1,
-      "id": "Mic-02-005",
-      "prompt": "Que signifie l'absence de « celui qui étend le cordeau » dans l'assemblée de l'Éternel en Michée 2.5 ?",
-      "reference": "Michée 2.5",
-      "verse_start": 5,
-      "choices": [
-        "Le peuple ne pourra plus cultiver ses terres",
-        "Il n'y aura plus personne pour répartir un héritage",
-        "Les lois de mesure seront abolies",
-        "Le temple ne sera plus construit"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Étendre le cordeau désigne l'attribution d'un lot ; personne ne le fera plus dans l'assemblée. Référence : Michée 2.5.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "héritage",
-        "assemblée"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-02-006",
-      "pairs": [
-        {
-          "left": "Ceux qui parlent ainsi",
-          "right": "Défendent qu'on prophétise"
-        },
-        {
-          "left": "Le prophète",
-          "right": "Questionne la maison de Jacob"
-        },
-        {
-          "left": "L'Éternel",
-          "right": "Ses paroles sont favorables au juste"
-        }
-      ],
-      "prompt": "Associe chaque interlocuteur à la parole qu'il adresse au prophète en Michée 2.6-7.",
-      "reference": "Michée 2.6-7",
-      "verse_start": 6,
-      "type": "match_pairs",
-      "book_id": "Mic",
-      "explanation": "Les opposants interdisent la prophétie, tandis que Michée rappelle que les paroles de l'Éternel favorisent celui qui marche droitement (Michée 2.6-7).",
-      "difficulty": 2,
-      "passage_hint": "Lis le dialogue entre ceux qui s'opposent à la prédication et le message de l'Éternel.",
-      "tags": [
-        "prophétie",
-        "dialogue",
-        "Michée 2"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Mic-03-001",
-      "prompt": "Michée compare le peuple opprimé à de la viande que l'on met dans une ____ pour la cuire.",
-      "reference": "Michée 3.3",
-      "verse_start": 3,
-      "choices": [
-        "chaudière",
-        "charrue",
-        "corbeille",
-        "citerne"
-      ],
-      "type": "fill_fact",
-      "book_id": "Mic",
-      "explanation": "Le verset parle de viande dans une chaudière, image de la violence exercée contre le peuple (Michée 3.3).",
-      "difficulty": 2,
-      "passage_hint": "Fin du verset 3 : image culinaire.",
-      "tags": [
-        "Michée",
-        "images",
-        "oppression"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 5,
-      "answer": false,
-      "id": "Mic-03-002",
-      "prompt": "Vrai ou faux : selon Michée 3.5, les faux prophètes annoncent la paix même quand personne ne leur donne de quoi manger.",
-      "reference": "Michée 3.5",
-      "verse_start": 5,
-      "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Michée 3.5 dit qu'ils annoncent la paix si leurs dents ont quelque chose à mordre, donc en fonction de leur rémunération.",
-      "difficulty": 2,
-      "passage_hint": "Verset 5 : la paix est liée à ce qu'on leur donne.",
-      "tags": [
-        "Michée",
-        "faux prophètes"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-03-003",
-      "pairs": [
-        {
-          "left": "Ses chefs",
-          "right": "jugent pour des présents"
-        },
-        {
-          "left": "Ses sacrificateurs",
-          "right": "enseignent pour un salaire"
-        },
-        {
-          "left": "Ses prophètes",
-          "right": "prédisent pour de l'argent"
-        }
-      ],
-      "prompt": "Associe chaque catégorie de dirigeants à ce qu'elle fait selon Michée 3.11.",
-      "reference": "Michée 3.11",
-      "verse_start": 11,
-      "type": "match_pairs",
-      "book_id": "Mic",
-      "explanation": "Michée 3.11 décrit la corruption de chaque catégorie de responsables religieux et civils.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "corruption",
-        "dirigeants"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 8,
-      "answer": 0,
-      "id": "Mic-03-004",
-      "prompt": "Qu'est-ce qui remplit Michée pour annoncer le jugement, selon Michée 3.8 ?",
-      "reference": "Michée 3.8",
-      "verse_start": 8,
-      "choices": [
-        "la force, l'esprit de l'Éternel, la justice et la vigueur",
-        "la richesse, la sagesse royale et la faveur des chefs",
-        "la crainte des armées étrangères et la peur du peuple",
-        "la connaissance des songes et la pratique de la divination"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée affirme être rempli de force, de l'esprit de l'Éternel, de justice et de vigueur (Michée 3.8).",
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Michée 2.2",
       "difficulty": 1,
-      "passage_hint": "Verset 8 : Michée parle de sa propre source d'autorité.",
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ils convoitent des champs et », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 2.2 : Ils convoitent des champs, et ils s’en emparent, Des maisons, et ils les enlèvent; Ils portent leur violence sur l’homme et sur sa maison, Sur l’homme et sur son héritage. Juste avant, le texte dit : Malheur à ceux qui méditent l’iniquité et qui forgent le mal Sur leur couche! Au point du jour ils l’exécutent, Quand ils ont le pouvoir …",
       "tags": [
-        "Michée",
-        "esprit de l'Éternel",
-        "prophète"
+        "true_false"
       ]
     },
     {
-      "chapter": 3,
-      "verse_end": 12,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
       "id": "Mic-03-005",
-      "items": [
-        "Les dirigeants pervertissent ce qui est droit et bâtissent Sion avec le sang",
-        "Ils jugent pour des présents et s'appuient sur l'Éternel en disant qu'aucun malheur ne les atteindra",
-        "À cause d'eux, Sion sera labourée comme un champ",
-        "Jérusalem devient un monceau de pierres et la montagne du temple une sommité couverte de bois"
-      ],
-      "prompt": "Remets dans l'ordre les étapes du jugement annoncé par Michée contre les dirigeants de Jacob et de Jérusalem.",
-      "reference": "Michée 3.9-12",
-      "verse_start": 9,
-      "type": "order_events",
       "book_id": "Mic",
-      "explanation": "Michée dénonce d'abord les injustices des chefs (3.9-11), puis annonce la ruine complète de Sion et de Jérusalem (3.12).",
-      "difficulty": 2,
-      "passage_hint": "Lis la suite de l'accusation avant de répondre.",
-      "tags": [
-        "jugement",
-        "dirigeants",
-        "Sion"
-      ]
-    },
-    {
       "chapter": 3,
-      "verse_end": 7,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Michée 3.2",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "id": "Mic-03-006",
+      "explanation": "Michée 3.2 : Vous haïssez le bien et vous aimez le mal; Vous leur arrachez la peau et la chair de dessus les os. Juste avant, le texte dit : Je dis: Écoutez, chefs de Jacob, Et princes de la maison d’Israël! N’est-ce pas à vous à connaître la justice?",
+      "tags": [
+        "order_events"
+      ],
       "items": [
-        "Le peuple crie vers l'Éternel, mais il ne répond pas",
-        "Les prophètes qui égarent le peuple voient leurs visions prendre fin",
-        "Le soleil se couche sur ces prophètes et le jour s'obscurcit sur eux",
-        "Les voyants sont confus, les devins rougissent et tous se couvrent la barbe"
-      ],
-      "prompt": "Remets dans l'ordre ce que Michée décrit concernant le sort des faux prophètes et le silence de Dieu.",
-      "reference": "Michée 3.4-7",
+        "Vous haïssez le bien et vous aimez le mal",
+        "Ils crieront vers l’Éternel",
+        "Je suis rempli de force"
+      ]
+    },
+    {
+      "id": "Mic-03-006",
+      "book_id": "Mic",
+      "chapter": 3,
       "verse_start": 4,
-      "type": "order_events",
-      "book_id": "Mic",
-      "explanation": "Michée décrit le silence de Dieu envers son peuple (3.4), puis la fin des visions des faux prophètes et leur confusion (3.6-7).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "prophètes",
-        "silence de Dieu",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 2,
-      "answer": true,
-      "id": "Mic-04-001",
-      "prompt": "Vrai ou faux : selon Michée 4.1-2, les peuples afflueront vers la montagne de la maison de l'Éternel.",
-      "reference": "Michée 4.1-2",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Michée 4.1 annonce que les peuples y afflueront, la montagne de la maison de l'Éternel étant élevée au-dessus des collines.",
-      "difficulty": 1,
-      "passage_hint": "Regarde l'image de la montagne élevée au-dessus des collines.",
-      "tags": [
-        "prophétie",
-        "restauration"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Mic-04-002",
-      "prompt": "Dans Michée 4.3, de quoi les peuples forgeront-ils leurs glaives pour en faire des instruments agricoles ?",
-      "reference": "Michée 4.3",
-      "verse_start": 3,
-      "choices": [
-        "Des hoyaux",
-        "Des pierres",
-        "Des boucliers",
-        "Des flèches"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 4.3 dit qu'ils forgeront leurs glaives en hoyaux, outils agricoles, et leurs lances en serpes.",
-      "difficulty": 2,
-      "passage_hint": "Pense au passage de la guerre vers la paix dans l'agriculture.",
-      "tags": [
-        "paix",
-        "prophétie"
-      ]
-    },
-    {
-      "chapter": 4,
       "verse_end": 4,
-      "answer": 0,
-      "id": "Mic-04-003",
-      "prompt": "Chacun habitera sous sa vigne et sous son ____, et personne ne les troublera.",
-      "reference": "Michée 4.4",
-      "verse_start": 4,
-      "choices": [
-        "figuier",
-        "chêne",
-        "olivier",
-        "palmier"
-      ],
-      "type": "fill_fact",
-      "book_id": "Mic",
-      "explanation": "Michée 4.4 décrit la paix avec chacun sous sa vigne et sous son figuier.",
+      "reference": "Michée 3.4",
       "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Alors ils crieront vers l » ?",
       "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 3.4 : Alors ils crieront vers l’Éternel, Mais il ne leur répondra pas; Il leur cachera sa face en ce temps-là, Parce qu’ils ont fait de mauvaises actions. Juste avant, le texte dit : Ils dévorent la chair de mon peuple, Lui arrachent la peau, Et lui brisent les os; Ils le mettent en pièces comme ce qu’on cuit dans un p…",
       "tags": [
-        "paix",
-        "image"
+        "mcq"
+      ],
+      "choices": [
+        "Qui publient la guerre si on ne leur met rien dans la bouche",
+        "Parce qu’ils ont fait de mauvaises actions",
+        "Ainsi parle l’Éternel sur les prophètes qui égarent mon peuple",
+        "Qui annoncent la paix si leurs dents ont quelque chose à mordre"
       ]
     },
     {
-      "chapter": 4,
-      "verse_end": 2,
-      "answer": 2,
-      "id": "Mic-04-004",
-      "prompt": "Selon Michée 4.2, de quelle ville sortira la loi ?",
-      "reference": "Michée 4.2",
-      "verse_start": 2,
-      "choices": [
-        "De Samarie",
-        "De Bethléem",
-        "De Sion",
-        "De Hébron"
-      ],
-      "type": "mcq",
+      "id": "Mic-03-007",
       "book_id": "Mic",
-      "explanation": "Michée 4.2 affirme que de Sion sortira la loi, et de Jérusalem la parole de l'Éternel.",
-      "difficulty": 2,
-      "passage_hint": "Regarde la mention de la montagne de Sion.",
+      "chapter": 3,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Michée 3.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Mais moi je suis rempli » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 3.8 : Mais moi, je suis rempli de force, de l’esprit de l’Éternel, Je suis rempli de justice et de vigueur, Pour faire connaître à Jacob son crime, Et à Israël son péché. Juste avant, le texte dit : Les voyants seront confus, les devins rougiront, Tous se couvriront la barbe; Car Dieu ne répondra pas.",
       "tags": [
-        "loi",
+        "mcq"
+      ],
+      "choices": [
+        "Acco",
+        "Jacob",
+        "Israël",
+        "Gath"
+      ]
+    },
+    {
+      "id": "Mic-03-008",
+      "book_id": "Mic",
+      "chapter": 3,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Michée 3.10",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Vous qui bâtissez Sion avec », Jérusalem avec l’iniquité ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 3.10 : Vous qui bâtissez Sion avec le sang, Et Jérusalem avec l’iniquité! Juste avant, le texte dit : Écoutez donc ceci, chefs de la maison de Jacob, Et princes de la maison d’Israël, Vous qui avez en horreur la justice, Et qui pervertisse…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-04-009",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Michée 4.2",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Des nations s y rendront », De Jotham la parole de l’Éternel ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 4.2 : Des nations s’y rendront en foule, et diront: Venez, et montons à la montagne de l’Éternel, A la maison du Dieu de Jacob, Afin qu’il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l’Éternel. Juste avant, le texte dit : Il arrivera, dans la suite des temps, Que la montagne de la maison de l’Éternel Sera fondée sur le sommet des montagnes, Qu’elle s’élèver…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-04-010",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Michée 4.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Des boiteux je ferai un » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 4.7 : Des boiteux je ferai un reste, De ceux qui étaient chassés une nation puissante; Et l’Éternel régnera sur eux, à la montagne de Sion, Dès lors et pour toujours. Juste avant, le texte dit : En ce jour-là, dit l’Éternel, je recueillerai les boiteux, Je rassemblerai ceux qui étaient chassés, Ceux que j’avais maltraités.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Sion",
+        "Jérusalem",
+        "Jacob"
+      ]
+    },
+    {
+      "id": "Mic-04-011",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Michée 4.12",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais elles ne connaissent pas » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Michée 4.12 : Mais elles ne connaissent pas les pensées de l’Éternel, Elles ne comprennent pas ses desseins, Elles ignorent qu’il les a rassemblées comme des gerbes dans l’aire. Juste avant, le texte dit : Maintenant plusieurs nations se sont rassemblées contre toi: Qu’elle soit profanée, disent-elles, Et que nos yeux se rassasient dans Sion!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Elles ignorent qu’il les a rassemblées comme des gerbes dans l’aire",
+        "Je te ferai une corne de fer et des ongles d’airain",
+        "Tu broieras des peuples nombreux",
+        "Tu consacreras leurs biens à l’Éternel"
+      ]
+    },
+    {
+      "id": "Mic-05-012",
+      "book_id": "Mic",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Michée 5.6",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Le reste de Jacob sera », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 5.6 : Le reste de Jacob sera au milieu des peuples nombreux Comme une rosée qui vient de l’Éternel, Comme des gouttes d’eau sur l’herbe: Elles ne comptent pas sur l’homme, Elles ne dépendent pas des enfants des hommes. Juste avant, le texte dit : Ils feront avec l’épée leur pâture du pays d’Assyrie Et du pays de Nimrod au-dedans de ses portes. Il nous délivrera ainsi de l’Assyrien,…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-06-013",
+      "book_id": "Mic",
+      "chapter": 6,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Michée 6.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel agréera t il » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 6.7 : L’Éternel agréera-t-il des milliers de béliers, Des myriades de torrents d’huile? Donnerai-je pour mes transgressions mon premier-né, Pour le péché de mon âme le fruit de mes entrailles? Juste avant, le texte dit : Avec quoi me présenterai-je devant l’Éternel, Pour m’humilier devant le Dieu Très-Haut? Me présenterai-je avec des holocaustes, Avec des …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "On t’a fait connaître",
+        "Ce que l’Éternel demande de toi",
+        "C’est que tu pratiques la justice",
+        "Pour le péché de mon âme le fruit de mes entrailles"
+      ]
+    },
+    {
+      "id": "Mic-06-014",
+      "book_id": "Mic",
+      "chapter": 6,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Michée 6.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « On t a fait connaître » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 6.8 : On t’a fait connaître, ô homme, ce qui est bien; Et ce que l’Éternel demande de toi, C’est que tu pratiques la justice, Que tu aimes la miséricorde, Et que tu marches humblement avec ton Dieu. Juste avant, le texte dit : L’Éternel agréera-t-il des milliers de béliers, Des myriades de torrents d’huile? Donnerai-je pour mes transgressions mon premier-né, Pou…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Celui qui est sage craindra ton nom",
+        "Entendez la verge et celui qui l’envoie",
+        "Que tu marches humblement avec ton Dieu",
+        "La voix de l’Éternel crie à la ville"
+      ]
+    },
+    {
+      "id": "Mic-07-015",
+      "book_id": "Mic",
+      "chapter": 7,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Michée 7.10",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mon ennemie le verra et » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 7.10 : Mon ennemie le verra et sera couverte de honte, Elle qui me disait: Où est l’Éternel, ton Dieu? Mes yeux se réjouiront à sa vue; Alors elle sera foulée aux pieds comme la boue des rues. Juste avant, le texte dit : Je supporterai la colère de l’Éternel, Puisque j’ai péché contre lui, Jusqu’à ce qu’il défende ma cause et me fasse droit; Il me conduira…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Le jour où l’on rebâtira tes murs",
+        "Ce jour-là tes limites seront reculées",
+        "On viendra vers toi De l’Assyrie et des villes d’Égypte",
+        "Elle sera foulée aux pieds comme la boue des rues"
+      ]
+    },
+    {
+      "id": "Mic-07-016",
+      "book_id": "Mic",
+      "chapter": 7,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Michée 7.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Pais ton peuple avec ta » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 7.14 : Pais ton peuple avec ta houlette, le troupeau de ton héritage, Qui habite solitaire dans la forêt au milieu du Carmel! Qu’ils paissent sur le Basan et en Galaad, Comme au jour d’autrefois. Juste avant, le texte dit : Le pays sera dévasté à cause de ses habitants, A cause du fruit de leurs œuvres.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Maroth",
+        "Lakisch",
+        "Sion",
+        "Carmel"
+      ]
+    },
+    {
+      "id": "Mic-07-017",
+      "book_id": "Mic",
+      "chapter": 7,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Michée 7.18",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Quel Dieu est semblable à », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 7.18 : Quel Dieu est semblable à toi, Qui pardonnes l’iniquité, qui oublies les péchés Du reste de ton héritage? Il ne garde pas sa colère à toujours, Car il prend plaisir à la miséricorde. Juste avant, le texte dit : Elles lécheront la poussière, comme le serpent, Comme les reptiles de la terre; Elles seront saisies de frayeur hors de leurs forteresses…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-07-018",
+      "book_id": "Mic",
+      "chapter": 7,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Michée 7.20",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Tu témoigneras de la fidélité » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 7.20 : Tu témoigneras de la fidélité à Jacob, De la bonté à Abraham, Comme tu l’as juré à nos pères aux jours d’autrefois. Juste avant, le texte dit : Il aura encore compassion de nous, Il mettra sous ses pieds nos iniquités; Tu jetteras au fond de la mer tous leurs péchés.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Assyrien",
+        "Jacob",
+        "Bethléhem",
+        "Éphrata"
+      ]
+    },
+    {
+      "id": "Mic-01-019",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Michée 1.8",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est pourquoi je pleurerai » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 1.8 : C’est pourquoi je pleurerai, je me lamenterai, Je marcherai déchaussé et nu, Je pousserai des cris comme le chacal, Et des gémissements comme l’autruche. Juste avant, le texte dit : Toutes ses images taillées seront brisées, Tous ses salaires impurs seront brûlés au feu, Et je ravagerai toutes ses idoles: Recueillies …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sa plaie est douloureuse",
+        "Elle s’étend jusqu’à Juda",
+        "Elle pénètre jusqu’à la porte de mon peuple",
+        "Des gémissements comme l’autruche"
+      ]
+    },
+    {
+      "id": "Mic-02-020",
+      "book_id": "Mic",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Michée 2.3",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi ainsi parle », Ces temps seront mauvais ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 2.3 : C’est pourquoi ainsi parle l’Éternel: Voici, je médite contre cette race un malheur; Vous n’en préserverez pas vos cous, Et vous ne marcherez pas la tête levée, Car ces temps seront mauvais. Juste avant, le texte dit : Ils convoitent des champs, et ils s’en emparent, Des maisons, et ils les enlèvent; Ils portent leur violence sur l’homme et sur sa maison…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-03-021",
+      "book_id": "Mic",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Michée 3.1",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je dis Écoutez chefs de », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 3.1 : Je dis: Écoutez, chefs de Jacob, Et princes de la maison d’Israël! N’est-ce pas à vous à connaître la justice? Juste avant, le texte dit : Celui qui fera la brèche montera devant eux; Ils feront la brèche, franchiront la porte et en sortiront; Leur roi marchera devant eux, Et…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-03-022",
+      "book_id": "Mic",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Michée 3.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi parle l Éternel sur » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Michée 3.5 : Ainsi parle l’Éternel sur les prophètes qui égarent mon peuple, Qui annoncent la paix si leurs dents ont quelque chose à mordre, Et qui publient la guerre si on ne leur met rien dans la bouche: Juste avant, le texte dit : Alors ils crieront vers l’Éternel, Mais il ne leur répondra pas; Il leur cachera sa face en ce temps-là, Parce qu’ils ont fait de mauvais…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui publient la guerre si on ne leur met rien dans la bouche",
+        "Vous aurez les ténèbres…",
+        "Le soleil se couchera sur ces prophètes",
+        "Le jour s’obscurcira sur eux"
+      ]
+    },
+    {
+      "id": "Mic-03-023",
+      "book_id": "Mic",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Michée 3.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « A cause de cela vous » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 3.6 : A cause de cela, vous aurez la nuit…, et plus de visions! Vous aurez les ténèbres…, et plus d’oracles! Le soleil se couchera sur ces prophètes, Le jour s’obscurcira sur eux. Juste avant, le texte dit : Ainsi parle l’Éternel sur les prophètes qui égarent mon peuple, Qui annoncent la paix si leurs dents ont quelque chose à mordre, Et qui p…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les voyants seront confus",
+        "Tous se couvriront la barbe",
+        "Dieu ne répondra pas",
+        "Le jour s’obscurcira sur eux"
+      ]
+    },
+    {
+      "id": "Mic-03-024",
+      "book_id": "Mic",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Michée 3.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Les voyants seront confus les », Dieu ne répondra pas ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 3.7 : Les voyants seront confus, les devins rougiront, Tous se couvriront la barbe; Car Dieu ne répondra pas. Juste avant, le texte dit : A cause de cela, vous aurez la nuit…, et plus de visions! Vous aurez les ténèbres…, et plus d’oracles! Le soleil se couchera sur ces prop…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-03-025",
+      "book_id": "Mic",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Michée 3.9",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Écoutez donc ceci, chefs de la maison de ____, Et princes de la maison d’Israël, Vous qui avez en horreur la justice, Et qui pervertissez tout ce qui est droit,",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Michée 3.9 : Écoutez donc ceci, chefs de la maison de Jacob, Et princes de la maison d’Israël, Vous qui avez en horreur la justice, Et qui pervertissez tout ce qui est droit, Juste avant, le texte dit : Mais moi, je suis rempli de force, de l’esprit de l’Éternel, Je suis rempli de justice et de vigueur, Pour faire connaître à Jacob son cr…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jacob",
+        "Gath",
+        "Acco",
+        "Schaphir"
+      ]
+    },
+    {
+      "id": "Mic-04-026",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Michée 4.3",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il sera le juge d », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 4.3 : Il sera le juge d’un grand nombre de peuples, L’arbitre de nations puissantes, lointaines. De leurs glaives ils forgeront des hoyaux, Et de leurs lances des serpes; Une nation ne tirera plus l’épée contre une autre, Et l’on n’apprendra plus la guerre. Juste avant, le texte dit : Des nations s’y rendront en foule, et diront: Venez, et montons à la montagne de l’Éternel, A la maison du Dieu de Jacob, Afin qu’il nous…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-04-027",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Michée 4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Tandis que tous les peuples » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 4.5 : Tandis que tous les peuples marchent, chacun au nom de son dieu, Nous marcherons, nous, au nom de l’Éternel, notre Dieu, A toujours et à perpétuité. Juste avant, le texte dit : Ils habiteront chacun sous sa vigne et sous son figuier, Et il n’y aura personne pour les troubler; Car la bouche de l’Éternel des armées…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je recueillerai les boiteux",
+        "Je rassemblerai ceux qui étaient chassés",
+        "Ceux que j’avais maltraités",
+        "A toujours et à perpétuité"
+      ]
+    },
+    {
+      "id": "Mic-04-028",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Michée 4.11",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Maintenant plusieurs nations se sont » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 4.11 : Maintenant plusieurs nations se sont rassemblées contre toi: Qu’elle soit profanée, disent-elles, Et que nos yeux se rassasient dans Sion! Juste avant, le texte dit : Fille de Sion, souffre et gémis comme une femme qui accouche! Car maintenant tu sortiras de la ville et tu habiteras dans les champs, Et …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Tsaanan",
+        "Sion",
+        "Acco",
+        "Schaphir"
+      ]
+    },
+    {
+      "id": "Mic-05-029",
+      "book_id": "Mic",
+      "chapter": 5,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Michée 5.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pourquoi il les », Le reste de ses frères Reviendra auprès des enfants d’Israël ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 5.2 : C’est pourquoi il les livrera Jusqu’au temps où enfantera celle qui doit enfanter, Et le reste de ses frères Reviendra auprès des enfants d’Israël. Juste avant, le texte dit : Et toi, Bethléhem Éphrata, Petite entre les milliers de Juda, De toi sortira pour moi Celui qui dominera sur Israël, Et dont l’origine re…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-05-030",
+      "book_id": "Mic",
+      "chapter": 5,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Michée 5.5",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Ils feront avec l’épée leur pâture du pays d’Assyrie Et du pays de ____ au-dedans de ses portes. Il nous délivrera ainsi de l’Assyrien, Lorsqu’il viendra dans notre pays, Et qu’il pénétrera sur notre territoire.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 5.5 : Ils feront avec l’épée leur pâture du pays d’Assyrie Et du pays de Nimrod au-dedans de ses portes. Il nous délivrera ainsi de l’Assyrien, Lorsqu’il viendra dans notre pays, Et qu’il pénétrera sur notre territoire. Juste avant, le texte dit : C’est lui qui ramènera la paix. Lorsque l’Assyrien viendra dans notre pays, Et qu’il pénétrera dans nos palais, Nous ferons lever contre …",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Samarie",
+        "Jérusalem",
+        "Nimrod",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Mic-05-031",
+      "book_id": "Mic",
+      "chapter": 5,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Michée 5.10",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J exterminerai les villes de » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 5.10 : J’exterminerai les villes de ton pays, Et je renverserai toutes tes forteresses; Juste avant, le texte dit : En ce jour-là, dit l’Éternel, J’exterminerai du milieu de toi tes chevaux, Et je détruirai tes chars;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "J’exterminerai du milieu de toi tes idoles et tes statues",
+        "Je renverserai toutes tes forteresses",
+        "J’exterminerai de ta main les enchantements",
+        "Tu n’auras plus de magiciens"
+      ]
+    },
+    {
+      "id": "Mic-05-032",
+      "book_id": "Mic",
+      "chapter": 5,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Michée 5.12",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J exterminerai du milieu de » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 5.12 : J’exterminerai du milieu de toi tes idoles et tes statues, Et tu ne te prosterneras plus devant l’ouvrage de tes mains; Juste avant, le texte dit : J’exterminerai de ta main les enchantements, Et tu n’auras plus de magiciens;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "J’exterminerai du milieu de toi tes idoles d’Astarté",
+        "Je détruirai tes villes",
+        "J’exercerai ma vengeance avec colère",
+        "Tu ne te prosterneras plus devant l’ouvrage de tes mains"
+      ]
+    },
+    {
+      "id": "Mic-06-033",
+      "book_id": "Mic",
+      "chapter": 6,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Michée 6.2",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Écoutez, montagnes, le procès de l’Éternel, Et vous, solides fondements de la terre! Car l’Éternel a un procès avec son peuple, Il veut plaider avec ____.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Michée 6.2 : Écoutez, montagnes, le procès de l’Éternel, Et vous, solides fondements de la terre! Car l’Éternel a un procès avec son peuple, Il veut plaider avec Israël. Juste avant, le texte dit : Écoutez donc ce que dit l’Éternel: Lève-toi, plaide devant les montagnes, Et que les collines entendent ta voix!…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Israël",
+        "Jotham",
+        "Achaz",
+        "Ézéchias"
+      ]
+    },
+    {
+      "id": "Mic-06-034",
+      "book_id": "Mic",
+      "chapter": 6,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Michée 6.11",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Est on pur avec des » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 6.11 : Est-on pur avec des balances fausses, Et avec de faux poids dans le sac? Juste avant, le texte dit : Y a-t-il encore dans la maison du méchant Des trésors iniques, Et un épha trop petit, objet de malédiction?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ses riches sont pleins de violence",
+        "Ses habitants profèrent le mensonge",
+        "Leur langue n’est que tromperie dans leur bouche",
+        "Avec de faux poids dans le sac"
+      ]
+    },
+    {
+      "id": "Mic-06-035",
+      "book_id": "Mic",
+      "chapter": 6,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Michée 6.12",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ses riches sont pleins de » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 6.12 : Ses riches sont pleins de violence, Ses habitants profèrent le mensonge, Et leur langue n’est que tromperie dans leur bouche. Juste avant, le texte dit : Est-on pur avec des balances fausses, Et avec de faux poids dans le sac?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je te ravagerai à cause de tes péchés",
+        "Tu mangeras sans te rassasier",
+        "Leur langue n’est que tromperie dans leur bouche",
+        "C’est pourquoi je te frapperai par la souffrance"
+      ]
+    },
+    {
+      "id": "Mic-07-036",
+      "book_id": "Mic",
+      "chapter": 7,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Michée 7.3",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Leurs mains sont habiles à », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 7.3 : Leurs mains sont habiles à faire le mal: Le prince a des exigences, Le juge réclame un salaire, Le grand manifeste son avidité, Et ils font ainsi cause commune. Juste avant, le texte dit : L’homme de bien a disparu du pays, Et il n’y a plus de juste parmi les hommes; Ils sont tous en embuscade pour verser le sang, Chacun ten…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-07-037",
+      "book_id": "Mic",
+      "chapter": 7,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Michée 7.13",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Le pays sera dévasté à » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Michée 7.13 : Le pays sera dévasté à cause de ses habitants, A cause du fruit de leurs œuvres. Juste avant, le texte dit : En ce jour, on viendra vers toi De l’Assyrie et des villes d’Égypte, De l’Égypte jusqu’au fleuve, D’une mer à l’autre, et d’une montagne …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "A cause du fruit de leurs œuvres",
+        "Pais ton peuple avec ta houlette",
+        "Le troupeau de ton héritage",
+        "Qui habite solitaire dans la forêt au milieu du Carmel"
+      ]
+    },
+    {
+      "id": "Mic-01-038",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Michée 1.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Et tout cela à cause » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 1.5 : Et tout cela à cause du crime de Jacob, A cause des péchés de la maison d’Israël! Quel est le crime de Jacob? N’est-ce pas Samarie? Quels sont les hauts lieux de Juda? N’est-ce pas Jérusalem?… Juste avant, le texte dit : Sous lui les montagnes se fondent, Les vallées s’entr’ouvrent, Comme la cire devant le feu, Comme l’eau qui coule sur une pente.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Samarie",
+        "Jérusalem",
+        "Israël",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Mic-01-039",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Michée 1.6",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je ferai de Samarie un », Je mettrai à nu ses fondements ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 1.6 : Je ferai de Samarie un monceau de pierres dans les champs, Un lieu pour planter de la vigne; Je précipiterai ses pierres dans la vallée, Je mettrai à nu ses fondements. Juste avant, le texte dit : Et tout cela à cause du crime de Jacob, A cause des péchés de la maison d’Israël! Quel est le crime de Jacob? N’est-ce pas Samarie? Quels…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-01-040",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Michée 1.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ne l annoncez point dans », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 1.10 : Ne l’annoncez point dans Gath, Ne pleurez point dans Acco! Je me roule dans la poussière à Beth-Leaphra. Juste avant, le texte dit : Car sa plaie est douloureuse; Elle s’étend jusqu’à Juda, Elle pénètre jusqu’à la porte de mon peuple, Jusqu’à Jérusalem.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-01-041",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Michée 1.12",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « tremble pour son salut Car » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 1.12 : L’habitante de Maroth tremble pour son salut, Car le malheur est descendu de la part de l’Éternel Jusqu’à la porte de Jérusalem. Juste avant, le texte dit : Passe, habitante de Schaphir, dans la nudité et la honte! L’habitante de Tsaanan n’ose sortir, Le deuil de Beth-Haëtsel vous prive de son…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Schaphir",
+        "Tsaanan",
+        "Lakisch",
+        "Maroth"
+      ]
+    },
+    {
+      "id": "Mic-01-042",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Michée 1.13",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Attelle les coursiers à ton » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 1.13 : Attelle les coursiers à ton char, Habitante de Lakisch! Tu as été pour la fille de Sion une première cause de péché, Car en toi se sont trouvés les crimes d’Israël. Juste avant, le texte dit : L’habitante de Maroth tremble pour son salut, Car le malheur est descendu de la part de l’Éternel Jusqu’à la porte de Jérusalem.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Maroth",
+        "Sion",
+        "Lakisch",
+        "Tsaanan"
+      ]
+    },
+    {
+      "id": "Mic-01-043",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Michée 1.15",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Je t’amènerai un nouveau maître, habitante de ____; La gloire d’Israël s’en ira jusqu’à Adullam.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Michée 1.15 : Je t’amènerai un nouveau maître, habitante de Maréscha; La gloire d’Israël s’en ira jusqu’à Adullam. Juste avant, le texte dit : C’est pourquoi tu renonceras à Moréschet-Gath; Les maisons d’Aczib seront une source trompeuse Pour les rois d’Israël.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Maréscha",
+        "Lakisch",
+        "Sion",
+        "Aczib"
+      ]
+    },
+    {
+      "id": "Mic-02-044",
+      "book_id": "Mic",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Michée 2.4",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « En ce jour là on », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 2.4 : En ce jour-là, on fera de vous un sujet de sarcasme, On poussera des cris lamentables, On dira: Nous sommes entièrement dévastés! Il donne à d’autres la part de mon peuple! Eh quoi! Il me l’enlève! Il distribue nos champs à l’ennemi!… Juste avant, le texte dit : C’est pourquoi ainsi parle l’Éternel: Voici, je médite contre cette race un malheur; Vous n’en préserverez pas vos cous, Et vous ne march…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-02-045",
+      "book_id": "Mic",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Michée 2.7",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Oses tu parler ainsi maison » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Michée 2.7 : Oses-tu parler ainsi, maison de Jacob? L’Éternel est-il prompt à s’irriter? Est-ce là sa manière d’agir? Mes paroles ne sont-elles pas favorables A celui qui marche avec droiture? Juste avant, le texte dit : Ne prophétisez pas! disent-ils. Qu’on ne prophétise pas de telles choses! Les invectives n’ont point de fin!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Israël",
+        "Gath",
+        "Jacob"
+      ]
+    },
+    {
+      "id": "Mic-02-046",
+      "book_id": "Mic",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Michée 2.8",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous enlevez le manteau de » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 2.8 : Depuis longtemps on traite mon peuple en ennemi; Vous enlevez le manteau de dessus les vêtements De ceux qui passent avec sécurité En revenant de la guerre. Juste avant, le texte dit : Oses-tu parler ainsi, maison de Jacob? L’Éternel est-il prompt à s’irriter? Est-ce là sa manière d’agir? Mes paroles ne sont-elles pas fa…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Vous ôtez pour toujours ma parure à leurs enfants",
+        "Ce n’est point ici un lieu de repos",
+        "Depuis longtemps on traite mon peuple en ennemi",
+        "Vous chassez de leurs maisons chéries les femmes de mon peuple"
+      ]
+    },
+    {
+      "id": "Mic-02-047",
+      "book_id": "Mic",
+      "chapter": 2,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Michée 2.9",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Vous chassez de leurs maisons », Vous ôtez pour toujours ma parure à leurs enfants ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 2.9 : Vous chassez de leurs maisons chéries les femmes de mon peuple, Vous ôtez pour toujours ma parure à leurs enfants. Juste avant, le texte dit : Depuis longtemps on traite mon peuple en ennemi; Vous enlevez le manteau de dessus les vêtements De ceux qui passent avec sécurité En rev…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-02-048",
+      "book_id": "Mic",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Michée 2.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Celui qui fera la brèche », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 2.13 : Celui qui fera la brèche montera devant eux; Ils feront la brèche, franchiront la porte et en sortiront; Leur roi marchera devant eux, Et l’Éternel sera à leur tête. Juste avant, le texte dit : Je te rassemblerai tout entier, ô Jacob! Je rassemblerai les restes d’Israël, Je les réunirai comme les brebis d’une bergerie, Comme le t…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-04-049",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Michée 4.10",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « souffre et gémis comme une » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 4.10 : Fille de Sion, souffre et gémis comme une femme qui accouche! Car maintenant tu sortiras de la ville et tu habiteras dans les champs, Et tu iras jusqu’à Babylone; Là tu seras délivrée, C’est là que l’Éternel te rachètera de la main de tes ennemis. Juste avant, le texte dit : Pourquoi maintenant pousses-tu des cris? N’as-tu point de roi, plus de conseiller, Pour que la douleur te saisisse comme une femme qui ac…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Acco",
+        "Schaphir",
+        "Sion",
+        "Gath"
+      ]
+    },
+    {
+      "id": "Mic-04-050",
+      "book_id": "Mic",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Michée 4.14",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Maintenant, fille de troupes, rassemble tes troupes! On nous assiège; Avec la verge on frappe sur la joue le juge d’____.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 4.14 : Maintenant, fille de troupes, rassemble tes troupes! On nous assiège; Avec la verge on frappe sur la joue le juge d’Israël. Juste avant, le texte dit : Fille de Sion, lève-toi et foule! Je te ferai une corne de fer et des ongles d’airain, Et tu broieras des peuples nombreux; Tu consacrera…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Sion",
+        "Aczib",
+        "Israël",
+        "Lakisch"
+      ]
+    },
+    {
+      "id": "Mic-05-051",
+      "book_id": "Mic",
+      "chapter": 5,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Michée 5.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J exterminerai du milieu de », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 5.13 : J’exterminerai du milieu de toi tes idoles d’Astarté, Et je détruirai tes villes. Juste avant, le texte dit : J’exterminerai du milieu de toi tes idoles et tes statues, Et tu ne te prosterneras plus devant l’ouvrage de tes mains;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-06-052",
+      "book_id": "Mic",
+      "chapter": 6,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Michée 6.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Mon peuple rappelle toi ce » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 6.5 : Mon peuple, rappelle-toi ce que projetait Balak, roi de Moab, Et ce que lui répondit Balaam, fils de Beor, De Sittim à Guilgal, Afin que tu reconnaisses les bienfaits de l’Éternel. Juste avant, le texte dit : Car je t’ai fait monter du pays d’Égypte, Je t’ai délivré de la maison de servitude, Et j’ai envoyé devant toi Moïse, Aaron et Marie.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Balak",
+        "Juda",
+        "Samarie"
+      ]
+    },
+    {
+      "id": "Mic-06-053",
+      "book_id": "Mic",
+      "chapter": 6,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Michée 6.9",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La voix de l Éternel » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 6.9 : La voix de l’Éternel crie à la ville, Et celui qui est sage craindra ton nom. Entendez la verge et celui qui l’envoie! Juste avant, le texte dit : On t’a fait connaître, ô homme, ce qui est bien; Et ce que l’Éternel demande de toi, C’est que tu pratiques la justice, Que tu aimes la m…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Est-on pur avec des balances fausses",
+        "Entendez la verge et celui qui l’envoie",
+        "Y a-t-il encore dans la maison du méchant Des trésors iniques",
+        "Un épha trop petit"
+      ]
+    },
+    {
+      "id": "Mic-01-054",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Michée 1.6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « un monceau de pierres dans » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 1.6 : Je ferai de Samarie un monceau de pierres dans les champs, Un lieu pour planter de la vigne; Je précipiterai ses pierres dans la vallée, Je mettrai à nu ses fondements. Juste avant, le texte dit : Et tout cela à cause du crime de Jacob, A cause des péchés de la maison d’Israël! Quel est le crime de Jacob? N’est-ce pas Samarie? Quels…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Samarie",
+        "Jérusalem",
+        "Jacob"
+      ]
+    },
+    {
+      "id": "Mic-01-055",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Michée 1.7",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Toutes ses images taillées seront », Elles deviendront un salaire de prostitution… ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 1.7 : Toutes ses images taillées seront brisées, Tous ses salaires impurs seront brûlés au feu, Et je ravagerai toutes ses idoles: Recueillies avec le salaire de la prostitution, Elles deviendront un salaire de prostitution… Juste avant, le texte dit : Je ferai de Samarie un monceau de pierres dans les champs, Un lieu pour planter de la vigne; Je précipiterai ses pierres dans la vallée, …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-01-056",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Michée 1.9",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Car sa plaie est douloureuse; Elle s’étend jusqu’à ____, Elle pénètre jusqu’à la porte de mon peuple, Jusqu’à Jérusalem.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Michée 1.9 : Car sa plaie est douloureuse; Elle s’étend jusqu’à Juda, Elle pénètre jusqu’à la porte de mon peuple, Jusqu’à Jérusalem. Juste avant, le texte dit : C’est pourquoi je pleurerai, je me lamenterai, Je marcherai déchaussé et nu, Je pousserai des cris comme le chacal, Et des gémissements c…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Acco",
+        "Schaphir",
+        "Juda",
+        "Gath"
+      ]
+    },
+    {
+      "id": "Mic-01-057",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Michée 1.11",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Passe habitante de Schaphir dans », Le Seigneur qui est dans le palais de sa sainteté ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Michée 1.11 : Passe, habitante de Schaphir, dans la nudité et la honte! L’habitante de Tsaanan n’ose sortir, Le deuil de Beth-Haëtsel vous prive de son abri. Juste avant, le texte dit : Ne l’annoncez point dans Gath, Ne pleurez point dans Acco! Je me roule dans la poussière à Beth-Leaphra.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Mic-01-058",
+      "book_id": "Mic",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Michée 1.14",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « C est pourquoi tu renonceras » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Michée 1.14 : C’est pourquoi tu renonceras à Moréschet-Gath; Les maisons d’Aczib seront une source trompeuse Pour les rois d’Israël. Juste avant, le texte dit : Attelle les coursiers à ton char, Habitante de Lakisch! Tu as été pour la fille de Sion une première cause de péché, Car en toi se sont t…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Aczib",
+        "Gath",
+        "Lakisch",
         "Sion"
       ]
     },
     {
-      "chapter": 4,
-      "verse_end": 4,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-04-005",
-      "pairs": [
-        {
-          "left": "Glaives",
-          "right": "transformés en hoyaux"
-        },
-        {
-          "left": "Lances",
-          "right": "transformées en serpes"
-        },
-        {
-          "left": "Montagne de l'Éternel",
-          "right": "élevée au-dessus des collines"
-        }
-      ],
-      "prompt": "Associe chaque élément de Michée 4 à sa description.",
-      "reference": "Michée 4.1-4",
-      "verse_start": 1,
-      "type": "match_pairs",
+      "id": "Mic-01-059",
       "book_id": "Mic",
-      "explanation": "Michée 4.1-3 associe ces trois images à la paix messianique.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "paix",
-        "images"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 10,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Mic-04-006",
-      "items": [
-        "La douleur la saisit comme une femme qui accouche",
-        "Elle sort de la ville et habite dans les champs",
-        "Elle va jusqu'à Babylone",
-        "Elle est délivrée et rachetée de la main de ses ennemis"
-      ],
-      "prompt": "Remets dans l'ordre les étapes annoncées à la fille de Sion selon Michée 4.9-10.",
-      "reference": "Michée 4.9-10",
-      "verse_start": 9,
-      "type": "order_events",
-      "book_id": "Mic",
-      "explanation": "Michée 4.9-10 décrit cette suite : douleur, sortie de la ville, exil à Babylone, puis délivrance.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "exil",
-        "délivrance"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 7,
-      "answer": true,
-      "id": "Mic-04-007",
-      "prompt": "Vrai ou faux : selon Michée 4.6-7, l'Éternel rassemblera les boiteux et fera d'eux un reste.",
-      "reference": "Michée 4.6-7",
-      "verse_start": 6,
-      "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Michée 4.6-7 annonce que l'Éternel recueillera les boiteux et fera d'eux un reste, une nation puissante.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "reste",
-        "restauration"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Mic-05-001",
-      "prompt": "Dans Michée 5.2, de quelle localité est-il annoncé que doit sortir le dominateur d'Israël ?",
-      "reference": "Michée 5.2",
-      "verse_start": 2,
-      "choices": [
-        "Jérusalem",
-        "Bethléhem Éphrata",
-        "Samarie",
-        "Hébron"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 5.1 désigne Bethléhem Éphrata, petite entre les milliers de Juda, comme lieu d'origine de celui qui dominera sur Israël.",
-      "difficulty": 2,
-      "passage_hint": "Regarde le verset d'ouverture du chapitre 5.",
-      "tags": [
-        "prophétie",
-        "messie"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 4,
-      "answer": 2,
-      "id": "Mic-05-002",
-      "prompt": "Selon Michée 5.4, quel est le nombre de pasteurs et de princes que le peuple fera lever contre l'Assyrien ?",
-      "reference": "Michée 5.4",
-      "verse_start": 4,
-      "choices": [
-        "Trois pasteurs et trois princes",
-        "Cinq pasteurs et cinq princes",
-        "Sept pasteurs et huit princes",
-        "Douze pasteurs et douze princes"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 5.4 parle de sept pasteurs et huit princes du peuple levés contre l'Assyrien.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "nombres",
-        "assyrie"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 7,
-      "answer": 1,
-      "id": "Mic-05-003",
-      "prompt": "À quel animal le reste de Jacob est-il comparé au milieu des nations en Michée 5.7 ?",
-      "reference": "Michée 5.7",
-      "verse_start": 7,
-      "choices": [
-        "Un aigle parmi les oiseaux",
-        "Un lion parmi les bêtes de la forêt",
-        "Un cerf parmi les troupeaux",
-        "Un serpent parmi les pierres"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 5.7 compare le reste de Jacob à un lion parmi les bêtes de la forêt et à un lionceau parmi les brebis.",
-      "difficulty": 2,
-      "passage_hint": "Cherche l'image animale du verset 7.",
-      "tags": [
-        "images",
-        "reste"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 13,
-      "answer": 0,
-      "id": "Mic-05-004",
-      "prompt": "L'Éternel dit qu'il exterminera les idoles d'____ du milieu de toi.",
-      "reference": "Michée 5.13",
-      "verse_start": 13,
-      "choices": [
-        "Astarté",
-        "Baal",
-        "Moloch",
-        "Dagon"
-      ],
-      "type": "fill_fact",
-      "book_id": "Mic",
-      "explanation": "Michée 5.13 mentionne explicitement les idoles d'Astarté, qui sont détruites.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "idolâtrie"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 4,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-05-005",
-      "pairs": [
-        {
-          "left": "Celui qui doit enfanter",
-          "right": "donne naissance au dominateur"
-        },
-        {
-          "left": "Le reste des frères",
-          "right": "revient vers les enfants d'Israël"
-        },
-        {
-          "left": "Le dominateur",
-          "right": "gouverne avec la force de l'Éternel"
-        }
-      ],
-      "prompt": "Associe chaque élément de Michée 5.2-4 à sa fonction dans le texte.",
-      "reference": "Michée 5.2-4",
-      "verse_start": 2,
-      "type": "match_pairs",
-      "book_id": "Mic",
-      "explanation": "Michée 5.2-3 décrit l'enfantement, le retour du reste et le gouvernement du dominateur avec la force de l'Éternel.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "prophétie"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 8,
-      "answer": false,
-      "id": "Mic-05-006",
-      "prompt": "Vrai ou faux : en Michée 5.8, il est écrit que la main de l'adversaire doit être levée contre les ennemis du peuple.",
-      "reference": "Michée 5.8",
-      "verse_start": 8,
-      "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Michée 5.8 dit : « Que ta main se lève sur tes adversaires », c'est-à-dire la main du peuple, non celle de l'adversaire.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "lecture"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 14,
-      "answer": 0,
-      "id": "Mic-06-001",
-      "prompt": "Dieu dit : « Tu mangeras sans te rassasier, et la ____ sera au-dedans de toi. »",
-      "reference": "Michée 6.13-14",
-      "verse_start": 13,
-      "choices": [
-        "faim",
-        "soif",
-        "crainte",
-        "colère"
-      ],
-      "type": "fill_fact",
-      "book_id": "Mic",
-      "explanation": "Michée 6.14 annonce que la faim sera au-dedans du peuple coupable, conséquence du jugement divin.",
-      "difficulty": 2,
-      "passage_hint": "Lis Michée 6.14.",
-      "tags": [
-        "jugement",
-        "conséquence",
-        "Mic6"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 15,
-      "answer": false,
-      "id": "Mic-06-002",
-      "prompt": "Vrai ou faux : selon Michée 6.15, celui qui presse le moût pourra boire le vin qu'il en tire.",
-      "reference": "Michée 6.15",
+      "chapter": 1,
       "verse_start": 15,
-      "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Michée 6.15 annonce qu'on pressera le moût sans boire de vin : la malédiction empêche de jouir du fruit du travail.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "vigne",
-        "Mic6"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 4,
-      "answer": 2,
-      "id": "Mic-06-003",
-      "prompt": "Quel guide n'est pas mentionné parmi ceux envoyés devant le peuple en Michée 6.4 ?",
-      "reference": "Michée 6.4",
-      "verse_start": 4,
-      "choices": [
-        "Moïse",
-        "Aaron",
-        "Josué",
-        "Marie"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 6.4 nomme Moïse, Aaron et Marie ; Josué n'apparaît pas dans ce verset.",
-      "difficulty": 2,
-      "passage_hint": "Lis Michée 6.4.",
-      "tags": [
-        "exode",
-        "personnages",
-        "Mic6"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Mic-06-004",
-      "prompt": "Quel roi projetait de maudire Israël d'après Michée 6.5 ?",
-      "reference": "Michée 6.5",
-      "verse_start": 5,
-      "choices": [
-        "Balak, roi de Moab",
-        "Omri, roi d'Israël",
-        "Achab, roi de Samarie",
-        "Hérode, roi de Judée"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 6.5 cite Balak, roi de Moab, qui projetait ce que Balaam, fils de Beor, devait répondre.",
-      "difficulty": 2,
-      "passage_hint": "Lis Michée 6.5.",
-      "tags": [
-        "Balak",
-        "personnages",
-        "Mic6"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-06-005",
-      "pairs": [
-        {
-          "left": "Pratiquer la justice",
-          "right": "Agir avec équité envers autrui"
-        },
-        {
-          "left": "Aimer la miséricorde",
-          "right": "Prendre plaisir à la bonté"
-        },
-        {
-          "left": "Marcher humblement avec son Dieu",
-          "right": "Vivre dans la dépendance de Dieu"
-        }
-      ],
-      "prompt": "Associe chaque exigence de Dieu à ce qu'elle demande concrètement au croyant.",
-      "reference": "Michée 6.8",
-      "verse_start": 8,
-      "type": "match_pairs",
-      "book_id": "Mic",
-      "explanation": "Michée 6.8 résume ce que l'Éternel demande : justice, amour de la miséricorde et marche humble avec Dieu.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "éthique",
-        "Mic6"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 8,
-      "answer": 1,
-      "id": "Mic-06-006",
-      "prompt": "Selon Michée 6.8, quelle est la trilogie de ce que l'Éternel demande au croyant ?",
-      "reference": "Michée 6.8",
-      "verse_start": 8,
-      "choices": [
-        "Offrir des holocaustes, se purifier et prier sans cesse",
-        "Pratiquer la justice, aimer la miséricorde et marcher humblement avec son Dieu",
-        "Construire un temple, jeûner et consacrer ses premiers-nés",
-        "Craindre le nom de l'Éternel, dire la vérité et payer la dîme"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée 6.8 résume l'exigence divine en trois attitudes : justice, miséricorde et humilité devant Dieu.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Michée",
-        "Michée 6",
-        "exigence de Dieu",
-        "justice"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Mic-07-001",
-      "prompt": "Le meilleur d'entre eux est comme une ____, le plus droit pire qu'un buisson d'épines.",
-      "reference": "Michée 7.4",
-      "verse_start": 4,
-      "choices": [
-        "ronce",
-        "source",
-        "vigne",
-        "olivier"
-      ],
-      "type": "fill_fact",
-      "book_id": "Mic",
-      "explanation": "Michée compare le meilleur des hommes à une ronce, image de nuisance et de piqûre (Michée 7.4).",
+      "verse_end": 15,
+      "reference": "Michée 1.15",
       "difficulty": 3,
-      "passage_hint": "Une plante épineuse de la campagne.",
-      "tags": [
-        "Michée",
-        "image",
-        "végétation"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 5,
-      "answer": false,
-      "id": "Mic-07-002",
-      "prompt": "Vrai ou faux : au verset 5, le prophète conseille de placer toute sa confiance dans un ami proche.",
-      "reference": "Michée 7.5",
-      "verse_start": 5,
       "type": "true_false",
-      "book_id": "Mic",
-      "explanation": "Le verset enseigne au contraire de ne pas se fier à un ami ni à un intime (Michée 7.5).",
-      "difficulty": 1,
-      "passage_hint": "Comparez l'affirmation avec la mise en garde du verset.",
+      "prompt": "Vrai ou faux : lorsque « Je t amènerai un nouveau », La gloire d’Israël s’en ira jusqu’à Adullam ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 1.15 : Je t’amènerai un nouveau maître, habitante de Maréscha; La gloire d’Israël s’en ira jusqu’à Adullam. Juste avant, le texte dit : C’est pourquoi tu renonceras à Moréschet-Gath; Les maisons d’Aczib seront une source trompeuse Pour les rois d’Israël.",
       "tags": [
-        "Michée",
-        "confiance",
-        "sagesse"
+        "true_false"
       ]
     },
     {
-      "chapter": 7,
-      "verse_end": 6,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Mic-07-003",
-      "pairs": [
-        {
-          "left": "le fils",
-          "right": "outrage le père"
-        },
-        {
-          "left": "la fille",
-          "right": "se soulève contre la mère"
-        },
-        {
-          "left": "la belle-fille",
-          "right": "se dresse contre la belle-mère"
-        }
-      ],
-      "prompt": "Associez chaque relation familiale du verset 6 à l'opposition décrite.",
-      "reference": "Michée 7.6",
-      "verse_start": 6,
-      "type": "match_pairs",
+      "id": "Mic-02-060",
       "book_id": "Mic",
-      "explanation": "Le verset décrit la rupture au sein même de la famille, chacun s'opposant à ceux de sa maison (Michée 7.6).",
-      "difficulty": 2,
-      "passage_hint": "Trois liens familiaux sont cités dans ce verset.",
-      "tags": [
-        "Michée",
-        "famille",
-        "rupture"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 7,
-      "answer": 0,
-      "id": "Mic-07-004",
-      "prompt": "Au verset 7, vers qui le prophète dit-il qu'il regardera pour trouver son espérance ?",
-      "reference": "Michée 7.7",
-      "verse_start": 7,
-      "choices": [
-        "Vers l'Éternel",
-        "Vers les anciens de la ville",
-        "Vers le roi de Juda",
-        "Vers les nations voisines"
-      ],
+      "chapter": 2,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Michée 2.9",
+      "difficulty": 3,
       "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "Michée déclare regarder vers l'Éternel et mettre son espérance dans le Dieu de son salut (Michée 7.7).",
-      "difficulty": 1,
-      "passage_hint": "Le prophète tourne son regard vers Dieu, non vers les hommes.",
-      "tags": [
-        "Michée",
-        "espérance",
-        "foi"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 8,
-      "answer": 0,
-      "id": "Mic-07-005",
-      "prompt": "Au verset 8, qui déclare que l'Éternel sera sa lumière lorsqu'elle sera dans les ténèbres ?",
-      "reference": "Michée 7.8",
-      "verse_start": 8,
-      "choices": [
-        "Le peuple d'Israël personnifié",
-        "Le prophète Michée",
-        "Le roi Ézéchias",
-        "Un prêtre de Silo"
-      ],
-      "type": "mcq",
-      "book_id": "Mic",
-      "explanation": "La locutrice, figure du peuple, affirme que l'Éternel sera sa lumière même dans les ténèbres (Michée 7.8).",
-      "difficulty": 2,
-      "passage_hint": "La parole est adressée à une ennemie et concerne une communauté.",
-      "tags": [
-        "Michée",
-        "peuple",
-        "lumière"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 2,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Mic-07-006",
-      "items": [
-        "Le prophète se compare à quelqu'un qui cherche des fruits après la récolte",
-        "Il ne trouve ni grappe ni primeur à manger",
-        "L'homme de bien a disparu du pays",
-        "Chacun tend un piège à son frère"
-      ],
-      "prompt": "Mettez dans l'ordre les images ou constats du prophète tels qu'ils apparaissent dans ce passage (versets 1 et 2).",
-      "reference": "Michée 7.1-2",
-      "verse_start": 1,
-      "type": "order_events",
-      "book_id": "Mic",
-      "explanation": "Le prophète commence par son propre désarroi (Michée 7.1), puis décrit la disparition des justes et les pièges tendus entre frères (Michée 7.2).",
-      "difficulty": 2,
-      "passage_hint": "Commencez par la comparaison agricole du verset 1.",
-      "tags": [
-        "ordre",
-        "Michée 7",
-        "contexte"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 4,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Mic-07-007",
-      "items": [
-        "Leurs mains sont habiles à faire le mal",
-        "Le prince a des exigences et le juge réclame un salaire",
-        "Le meilleur d'entre eux est comme une ronce",
-        "Le jour annoncé par tes prophètes, ton châtiment approche"
-      ],
-      "prompt": "Mettez dans l'ordre les acteurs ou situations décrits par le prophète dans ces versets (3 et 4).",
-      "reference": "Michée 7.3-4",
-      "verse_start": 3,
-      "type": "order_events",
-      "book_id": "Mic",
-      "explanation": "Le verset 3 décrit la corruption des dirigeants et juges, le verset 4 la comparaison avec une ronce puis l'annonce du châtiment divin.",
-      "difficulty": 2,
-      "passage_hint": "Les dirigeants sont évoqués avant la comparaison avec la ronce.",
-      "tags": [
-        "ordre",
-        "Michée 7",
-        "corruption"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Mic-07-008",
-      "items": [
-        "Le prophète décide de regarder vers l'Éternel",
-        "Il met son espérance dans le Dieu de son salut",
-        "Il affirme qu'il se relèvera s'il tombe",
-        "Il déclare que l'Éternel sera sa lumière dans les ténèbres"
-      ],
-      "prompt": "Mettez dans l'ordre les démarches de confiance exprimées par le prophète dans ces versets (7 et 8).",
-      "reference": "Michée 7.7-8",
-      "verse_start": 7,
-      "type": "order_events",
-      "book_id": "Mic",
-      "explanation": "Après sa décision de regarder vers Dieu (Michée 7.7), le prophète exprime sa confiance dans la relève et la lumière divine (Michée 7.8).",
-      "difficulty": 2,
-      "passage_hint": "Le verset 7 ouvre la séquence de confiance.",
-      "tags": [
-        "ordre",
-        "Michée 7",
-        "espérance"
-      ]
-    },
-    {
-      "explanation": "Michée 5.1 annonce que de Bethléhem Éphrata, la plus petite entre les milliers de Juda, sortira celui dont l'origine remonte à l'éternité.",
-      "chapter": 5,
-      "reference": "Michée 5.1-2",
-      "prompt": "Quelle petite localité de Juda est désignée comme lieu d'où sortira celui qui dominera sur Israël, dont l'origine remonte aux temps anciens ?",
-      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous chassez de leurs maisons » ?",
+      "passage_hint": null,
       "answer": 1,
-      "passage_hint": "Regarde le premier verset du chapitre 5, qui s'adresse directement à une ville.",
-      "verse_start": 1,
-      "id": "Mic-05-007",
+      "explanation": "Michée 2.9 : Vous chassez de leurs maisons chéries les femmes de mon peuple, Vous ôtez pour toujours ma parure à leurs enfants. Juste avant, le texte dit : Depuis longtemps on traite mon peuple en ennemi; Vous enlevez le manteau de dessus les vêtements De ceux qui passent avec sécurité En rev…",
       "tags": [
-        "messianique",
-        "prophétie",
-        "Bethléhem"
+        "mcq"
       ],
-      "book_id": "Mic",
       "choices": [
-        "Jérusalem",
-        "Bethléhem Éphrata",
-        "Hébron",
-        "Béthel"
-      ],
-      "verse_end": 2,
-      "difficulty": 2
+        "Il y aura des douleurs",
+        "Vous ôtez pour toujours ma parure à leurs enfants",
+        "Ce n’est point ici un lieu de repos",
+        "A cause de la souillure"
+      ]
     },
     {
-      "explanation": "Michée 6.14 annonce au contraire une faim persistante et des réserves non sauvées, qui seront livrées à l'épée.",
-      "chapter": 6,
-      "reference": "Michée 6.14",
-      "prompt": "Vrai ou faux : selon Michée 6.14, le peuple mangera à sa faim et sa réserve sera pleinement sauvée.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": "Chercher la menace de disette et de perte liée aux réserves.",
-      "verse_start": 14,
-      "id": "Mic-06-007",
-      "tags": [
-        "jugement",
-        "Michée 6",
-        "prophétie"
-      ],
+      "id": "Mic-02-061",
       "book_id": "Mic",
-      "verse_end": 14,
-      "difficulty": 1
+      "chapter": 2,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Michée 2.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Levez vous marchez Car ce », Des douleurs violentes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Michée 2.10 : Levez-vous, marchez! Car ce n’est point ici un lieu de repos; A cause de la souillure, il y aura des douleurs, des douleurs violentes. Juste avant, le texte dit : Vous chassez de leurs maisons chéries les femmes de mon peuple, Vous ôtez pour toujours ma parure à leurs enfants.",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

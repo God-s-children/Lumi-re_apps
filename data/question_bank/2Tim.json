@@ -1,528 +1,1005 @@
 {
   "book_id": "2Tim",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "Paul rappelle que la foi sincère habitait d'abord dans l'aïeule Loïs et dans la mère Eunice, avant d'habiter Timothée (2 Timothée 1.5).",
-      "chapter": 1,
-      "reference": "2 Timothée 1.5",
-      "prompt": "Quelles femmes de la famille de Timothée sont citées pour leur foi sincère transmise de génération en génération ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Pense à la lignée maternelle de Timothée.",
-      "verse_start": 5,
       "id": "2Tim-01-001",
-      "tags": [
-        "famille",
-        "foi",
-        "Timothée"
-      ],
       "book_id": "2Tim",
-      "choices": [
-        "Loïs et Eunice",
-        "Marie et Élisabeth",
-        "Priscille et Lydie",
-        "Dorcas et Tabitha"
-      ],
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul écrit : « Ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse » (2 Timothée 1.7).",
       "chapter": 1,
-      "reference": "2 Timothée 1.7",
-      "prompt": "Selon Paul, quel est le contraire de l'esprit que Dieu a donné aux croyants ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
       "verse_start": 7,
-      "id": "2Tim-01-002",
-      "tags": [
-        "Esprit",
-        "timidité",
-        "témoignage"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "L'esprit de timidité",
-        "L'esprit de prière",
-        "L'esprit de service",
-        "L'esprit de jugement"
-      ],
       "verse_end": 7,
-      "difficulty": 2
+      "reference": "2 Timothée 1.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car ce n est pas » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "2 Timothée 1.7 : Car ce n’est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d’amour et de sagesse. Juste avant, le texte dit : C’est pourquoi je t’exhorte à ranimer le don de Dieu que tu as reçu par l’imposition de mes mains.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "D’amour et de sagesse",
+        "Ni de moi son prisonnier",
+        "Souffre avec moi pour l’Évangile",
+        "Par la puissance de Dieu"
+      ]
     },
     {
-      "explanation": "Paul affirme : « nuit et jour je me souviens continuellement de toi dans mes prières » (2 Timothée 1.3).",
+      "id": "2Tim-01-002",
+      "book_id": "2Tim",
       "chapter": 1,
-      "reference": "2 Timothée 1.3",
-      "prompt": "Vrai ou faux : Paul dit se souvenir de Timothée nuit et jour dans ses prières.",
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "2 Timothée 1.8",
+      "difficulty": 1,
       "type": "true_false",
-      "answer": true,
+      "prompt": "Vrai ou faux : lorsque « N aie donc point honte », Par la puissance de Dieu ?",
       "passage_hint": null,
-      "verse_start": 3,
+      "answer": true,
+      "explanation": "2 Timothée 1.8 : N’aie donc point honte du témoignage à rendre à notre Seigneur, ni de moi son prisonnier. Mais souffre avec moi pour l’Évangile, par la puissance de Dieu Juste avant, le texte dit : Car ce n’est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d’amour et de sagesse.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
       "id": "2Tim-01-003",
-      "tags": [
-        "prière",
-        "Timothée"
-      ],
       "book_id": "2Tim",
-      "verse_end": 3,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul se dit établi prédicateur et apôtre pour l'Évangile, demande à Timothée de retenir le modèle des saines paroles et de garder le bon dépôt (2 Timothée 1.11-14).",
       "chapter": 1,
-      "reference": "2 Timothée 1.11-13",
-      "prompt": "Associe chaque mot ou expression à ce qu'il désigne dans ce passage.",
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "2 Timothée 1.12",
+      "difficulty": 1,
       "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
         2
       ],
-      "passage_hint": null,
+      "explanation": "2 Timothée 1.12 : Et c’est à cause de cela que je souffre ces choses; mais j’en ai point honte, car je sais en qui j’ai cru, et je suis persuadé qu’il a la puissance de garder mon dépôt jusqu’à ce jour-là. Juste avant, le texte dit : C’est pour cet Évangile que j’ai été établi prédicateur et apôtre, chargé d’instruire les païens.",
+      "tags": [
+        "match_pairs"
+      ],
       "pairs": [
         {
-          "left": "Prédicateur et apôtre",
-          "right": "Titre de Paul pour l'Évangile"
+          "left": "Et c est à",
+          "right": "Je sais en qui j’ai cru"
         },
         {
-          "left": "Modèle des saines paroles",
-          "right": "Ce que Timothée doit retenir"
+          "left": "Garde le bon dépôt",
+          "right": "Par le Saint-Esprit qui habite en nous"
         },
         {
-          "left": "Dépôt",
-          "right": "Ce que Timothée doit garder"
+          "left": "Toi donc mon enfant",
+          "right": "Fortifie-toi dans la grâce qui est en Jésus-Christ"
         }
-      ],
-      "verse_start": 11,
+      ]
+    },
+    {
       "id": "2Tim-01-004",
-      "tags": [
-        "vocabulaire",
-        "Évangile"
-      ],
       "book_id": "2Tim",
-      "verse_end": 13,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul présente d'abord la souffrance du soldat (2.3), puis son détachement des affaires civiles pour plaire à son chef (2.4).",
-      "chapter": 2,
-      "reference": "2 Timothée 2.3-4",
-      "items": [
-        "Être enrôlé par son chef",
-        "Souffrir comme un bon soldat",
-        "Ne pas s'embarrasser des affaires de la vie",
-        "Plaire à celui qui l'a enrôlé"
-      ],
-      "prompt": "Remets dans l'ordre les éléments de l'image militaire filée par Paul (2.3-4) :",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "2Tim-02-001",
-      "tags": [
-        "image",
-        "soldat",
-        "2Tim2"
-      ],
-      "book_id": "2Tim",
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul compare la vie chrétienne à un athlète qui doit combattre suivant les règles pour être couronné (2 Timothée 2.5).",
-      "chapter": 2,
-      "reference": "2 Timothée 2.5",
-      "prompt": "Dans quelle compétition l'athlète n'est-il couronné que s'il a combattu selon les règles ?",
-      "type": "mcq",
-      "answer": 2,
-      "passage_hint": "Image sportive du verset 5.",
-      "verse_start": 5,
-      "id": "2Tim-02-002",
-      "tags": [
-        "image",
-        "athlète",
-        "2Tim2"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "La course à pied",
-        "Le pugilat",
-        "Les jeux sportifs",
-        "Le concours de lutte"
-      ],
-      "verse_end": 5,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul rappelle à Timothée que Jésus est issu de la postérité de David, selon 2 Timothée 2.8.",
-      "chapter": 2,
-      "reference": "2 Timothée 2.8",
-      "prompt": "Souviens-toi de Jésus-Christ, issu de la postérité de ____.",
-      "type": "fill_fact",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "2Tim-02-003",
-      "tags": [
-        "christologie",
-        "David",
-        "2Tim2"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "Abraham",
-        "David",
-        "Salomon",
-        "Moïse"
-      ],
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Hyménée et Philète se sont détournés de la vérité en affirmant que la résurrection était déjà arrivée (2 Timothée 2.18).",
-      "chapter": 2,
-      "reference": "2 Timothée 2.17-18",
-      "prompt": "Quel enseignement erroné Hyménée et Philète répandaient-ils ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regarde les versets 17 et 18.",
-      "verse_start": 17,
-      "id": "2Tim-02-004",
-      "tags": [
-        "fausses doctrines",
-        "résurrection",
-        "2Tim2"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "Le salut par les œuvres seules",
-        "La résurrection est déjà arrivée",
-        "Le rejet de la loi de Moïse",
-        "La présence réelle dans l'Eucharistie"
-      ],
-      "verse_end": 18,
-      "difficulty": 2
-    },
-    {
-      "explanation": "En 2 Timothée 2.22, Paul exhorte à fuir les passions de la jeunesse et à rechercher la justice, la foi, la charité et la paix.",
-      "chapter": 2,
-      "reference": "2 Timothée 2.22",
-      "prompt": "Vrai ou faux : Paul conseille à Timothée de fuir les passions de la jeunesse et de rechercher la justice, la foi et la charité.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 22,
-      "id": "2Tim-02-005",
-      "tags": [
-        "exhortation",
-        "jeunesse",
-        "2Tim2"
-      ],
-      "book_id": "2Tim",
-      "verse_end": 22,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul énumère ces travers comme signes des temps difficiles (2 Timothée 3.2-4).",
-      "chapter": 3,
-      "reference": "2 Timothée 3.1-5",
-      "prompt": "Associe chaque trait de comportement décrit par Paul à la catégorie d'hommes qu'il caractérise dans les derniers jours.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": "Lis les versets 2 à 4 : la liste des défauts des hommes des derniers jours.",
-      "pairs": [
-        {
-          "left": "Aimer l'argent",
-          "right": "Avarice et convoitise"
-        },
-        {
-          "left": "Être rebelle à ses parents",
-          "right": "Manque de respect filial"
-        },
-        {
-          "left": "Aimer le plaisir plus que Dieu",
-          "right": "Idolâtrie du plaisir"
-        }
-      ],
-      "verse_start": 1,
-      "id": "2Tim-03-001",
-      "tags": [
-        "derniers jours",
-        "caractère",
-        "liste"
-      ],
-      "book_id": "2Tim",
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul compare les faux docteurs à Jannès et Jambrès, qui s'opposèrent à Moïse (2 Timothée 3.8).",
-      "chapter": 3,
-      "reference": "2 Timothée 3.8-9",
-      "prompt": "Quels deux hommes sont cités comme ayant résisté à Moïse, et dont la folie fut manifeste pour tous ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regarde les versets 8 et 9 où Paul compare ces hommes à des adversaires de Moïse.",
-      "verse_start": 8,
-      "id": "2Tim-03-002",
-      "tags": [
-        "Moïse",
-        "faux docteurs",
-        "nom propre"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "Caleb et Josué",
-        "Jannès et Jambrès",
-        "Hur et Aaron",
-        "Coré et Abiram"
-      ],
-      "verse_end": 9,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul cite Antioche, Icone et Lystre comme lieux de ses souffrances (2 Timothée 3.11).",
-      "chapter": 3,
-      "reference": "2 Timothée 3.11",
-      "prompt": "Dans quelles villes Paul rappelle-t-il avoir subi des souffrances et des persécutions, avant d'être délivré par le Seigneur ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Le verset 11 énumère les villes où Paul a souffert.",
-      "verse_start": 11,
-      "id": "2Tim-03-003",
-      "tags": [
-        "Paul",
-        "persécutions",
-        "géographie"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "Athènes, Corinthe et Éphèse",
-        "Antioche, Icone et Lystre",
-        "Philippes, Thessalonique et Béroée",
-        "Jérusalem, Césarée et Rome"
-      ],
-      "verse_end": 11,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul enchaîne : demeurer dans l'enseignement, connaître les Écritures, être sauvé par la foi, puis être accompli pour les bonnes œuvres (2 Timothée 3.14-17).",
-      "chapter": 3,
-      "reference": "2 Timothée 3.14-17",
-      "items": [
-        "Demeurer dans ce que tu as appris",
-        "Connaître les saintes lettres dès l'enfance",
-        "Être rendu sage à salut par la foi en Jésus-Christ",
-        "Être accompli et propre à toute bonne œuvre"
-      ],
-      "prompt": "Remets dans l'ordre les étapes de la pensée de Paul à Timothée, telles qu'il les exprime dans ce passage.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Suis l'enchaînement logique des versets 14 à 17.",
-      "verse_start": 14,
-      "id": "2Tim-03-004",
-      "tags": [
-        "Écriture",
-        "formation",
-        "progression"
-      ],
-      "book_id": "2Tim",
-      "verse_end": 17,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul met en garde contre les faux docteurs et les fables (2 Timothée 4.3-4).",
-      "chapter": 4,
-      "reference": "2 Timothée 4.3-4",
-      "prompt": "Vrai ou faux : Paul annonce qu'un temps viendra où certains détourneront l'oreille de la vérité pour se tourner vers les fables.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "2Tim-04-001",
-      "tags": [
-        "doctrine",
-        "avertissement"
-      ],
-      "book_id": "2Tim",
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul demande de prendre Marc, jugé utile pour le ministère (2 Timothée 4.11).",
-      "chapter": 4,
-      "reference": "2 Timothée 4.11",
-      "prompt": "Quel compagnon Paul demande-t-il à Timothée d'amener avec lui, car il lui est utile pour le ministère ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Verset 11, un compagnon nommé dans les salutations finales.",
-      "verse_start": 11,
-      "id": "2Tim-04-002",
-      "tags": [
-        "personnages",
-        "ministère"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "Marc",
-        "Tite",
-        "Démas",
-        "Tychique"
-      ],
-      "verse_end": 11,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul affirme avoir été délivré de la gueule du lion, par l'aide du Seigneur (2 Timothée 4.17).",
-      "chapter": 4,
-      "reference": "2 Timothée 4.17",
-      "prompt": "De quel danger Paul dit-il avoir été délivré, lors de sa défense ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Verset 17, image d'une attaque sauvage.",
-      "verse_start": 17,
-      "id": "2Tim-04-003",
-      "tags": [
-        "paul",
-        "délivrance"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "De la gueule du lion",
-        "De la tempête en mer",
-        "De la prison de Philippes",
-        "Du feu de la fournaise"
-      ],
-      "verse_end": 17,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ces images expriment la fin de la vie de Paul et sa récompense future (2 Timothée 4.6-8).",
-      "chapter": 4,
-      "reference": "2 Timothée 4.6-8",
-      "prompt": "Associe chaque expression de Paul à son sens.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Je sers déjà de libation",
-          "right": "Ma mort est proche"
-        },
-        {
-          "left": "Le bon combat",
-          "right": "La lutte fidèle"
-        },
-        {
-          "left": "La couronne de justice",
-          "right": "La récompense réservée"
-        }
-      ],
-      "verse_start": 6,
-      "id": "2Tim-04-004",
-      "tags": [
-        "image",
-        "fin de vie"
-      ],
-      "book_id": "2Tim",
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Les derniers versets listent ces faits dans l'ordre où ils apparaissent dans le texte (2 Timothée 4.10-13).",
-      "chapter": 4,
-      "reference": "2 Timothée 4.9-13",
-      "items": [
-        "Démas quitte Paul pour Thessalonique",
-        "Tychique est envoyé à Éphèse",
-        "Paul demande de prendre Marc",
-        "Paul laisse un manteau à Troas chez Carpus"
-      ],
-      "prompt": "Remets dans l'ordre les demandes ou événements évoqués par Paul dans ses dernières recommandations.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Versets 10 à 13, dans l'ordre du récit.",
-      "verse_start": 9,
-      "id": "2Tim-04-005",
-      "tags": [
-        "chronologie",
-        "lettre finale"
-      ],
-      "book_id": "2Tim",
-      "verse_end": 13,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Paul compare sa mort imminente à une libation versée sur un sacrifice (2 Timothée 4.6).",
-      "chapter": 4,
-      "reference": "2 Timothée 4.6",
-      "prompt": "Paul écrit qu'il sert déjà de ____, et que le moment de son départ approche.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": "Paul parle de sa fin prochaine avec une image de sacrifice.",
-      "verse_start": 6,
-      "id": "2Tim-04-006",
-      "tags": [
-        "2Timothée",
-        "chapitre 4",
-        "Paul",
-        "image",
-        "mort"
-      ],
-      "book_id": "2Tim",
-      "choices": [
-        "libation",
-        "témoin",
-        "berger",
-        "prisonnier"
-      ],
-      "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "answer": false,
       "chapter": 1,
-      "difficulty": 2,
-      "verse_start": 5,
-      "passage_hint": "Regarde qui, selon Paul, a porté cette foi en premier dans la famille.",
-      "verse_end": 5,
-      "book_id": "2Tim",
-      "id": "2Tim-01-005",
-      "prompt": "Vrai ou faux : Paul affirme que la foi sincère de Timothée a d'abord habité son père avant de passer à sa mère.",
-      "tags": [
-        "famille",
-        "foi",
-        "transmission"
-      ],
-      "explanation": "Paul précise que cette foi a d'abord habité Loïs, l'aïeule, puis Eunice, la mère de Timothée (2 Timothée 1.5).",
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "2 Timothée 1.14",
+      "difficulty": 1,
       "type": "true_false",
-      "reference": "2 Timothée 1.5"
+      "prompt": "Vrai ou faux : lorsque « Garde le bon dépôt par », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 1.14 : Garde le bon dépôt, par le Saint-Esprit qui habite en nous. Juste avant, le texte dit : Retiens dans la foi et dans la charité qui est en Jésus-Christ le modèle des saines paroles que tu as reçues de moi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-02-005",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "2 Timothée 2.1",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "2 Timothée 2.1 : Toi donc, mon enfant, fortifie-toi dans la grâce qui est en Jésus-Christ. Juste avant, le texte dit : Que le Seigneur lui donne d’obtenir miséricorde auprès du Seigneur en ce jour-là. Tu sais mieux que personne combien de services il m’a r…",
+      "tags": [
+        "order_events"
+      ],
+      "items": [
+        "Fortifie-toi dans la grâce qui est en Jésus-Christ",
+        "Comme un bon soldat de Jésus-Christ",
+        "Il n’est pas de soldat qui s’embarrasse des affaires de la vie"
+      ]
+    },
+    {
+      "id": "2Tim-02-006",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "2 Timothée 2.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Souffre avec moi comme un » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 2.3 : Souffre avec moi, comme un bon soldat de Jésus-Christ. Juste avant, le texte dit : Et ce que tu as entendu de moi en présence de beaucoup de témoins, confie-le à des hommes fidèles, qui soient capables de l’enseigner aus…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il n’est pas de soldat qui s’embarrasse des affaires de la vie",
+        "S’il veut plaire à celui qui l’a enrôlé",
+        "L’athlète n’est pas couronné",
+        "Comme un bon soldat de Jésus-Christ"
+      ]
+    },
+    {
+      "id": "2Tim-02-007",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "2 Timothée 2.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et l athlète n est », S’il n’a combattu suivant les règles ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 2.5 : et l’athlète n’est pas couronné, s’il n’a combattu suivant les règles. Juste avant, le texte dit : Il n’est pas de soldat qui s’embarrasse des affaires de la vie, s’il veut plaire à celui qui l’a enrôlé;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-02-008",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "2 Timothée 2.11",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Cette parole est certaine Si », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 2.11 : Cette parole est certaine: Si nous sommes morts avec lui, nous vivrons aussi avec lui; Juste avant, le texte dit : C’est pourquoi je supporte tout à cause des élus, afin qu’eux aussi obtiennent le salut qui est en Jésus-Christ, avec la gloire éternelle.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-02-009",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "2 Timothée 2.13",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « si nous sommes infidèles il » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "2 Timothée 2.13 : si nous sommes infidèles, il demeure fidèle, car il ne peut se renier lui-même. Juste avant, le texte dit : si nous persévérons, nous régnerons aussi avec lui; si nous le renions, lui aussi nous reniera;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Efforce-toi de te présenter devant Dieu comme un homme éprouvé",
+        "Il ne peut se renier lui-même",
+        "En conjurant devant Dieu qu’on évite les disputes de mots",
+        "Qui ne servent qu’à la ruine de ceux qui écoutent"
+      ]
+    },
+    {
+      "id": "2Tim-02-010",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "2 Timothée 2.19",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Néanmoins le solide fondement de » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 2.19 : Néanmoins, le solide fondement de Dieu reste debout, avec ces paroles qui lui servent de sceau: Le Seigneur connaît ceux qui lui appartiennent; et: Quiconque prononce le nom du Seigneur, qu’il s’éloigne de l’iniquité. Juste avant, le texte dit : qui se sont détournés de la vérité, disant que la résurrection est déjà arrivée, et qui renversent la foi de quelques uns.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Dans une grande maison",
+        "Il n’y a pas seulement des vases d’or et d’argent",
+        "Il y en a aussi de bois et de terre",
+        "Qu’il s’éloigne de l’iniquité"
+      ]
+    },
+    {
+      "id": "2Tim-02-011",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "2 Timothée 2.22",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Fuis les passions de la », Avec ceux qui invoquent le Seigneur d’un cœur pur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 2.22 : Fuis les passions de la jeunesse, et recherche la justice, la foi, la charité, la paix, avec ceux qui invoquent le Seigneur d’un cœur pur. Juste avant, le texte dit : Si donc quelqu’un se conserve pur, en s’abstenant de ces choses, il sera un vase d’honneur, sanctifié, utile à son maître, propre à toute…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-02-012",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 26,
+      "verse_end": 26,
+      "reference": "2 Timothée 2.26",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et que revenus à leur », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 2.26 : et que, revenus à leur bon sens, ils se dégageront des pièges du diable, qui s’est emparé d’eux pour les soumettre à sa volonté. Juste avant, le texte dit : il doit redresser avec douceur les adversaires, dans l’espérance que Dieu leur donnera la repentance pour arriver à la connaissance de la…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-03-013",
+      "book_id": "2Tim",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "2 Timothée 3.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car les hommes seront égoïstes » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 3.2 : Car les hommes seront égoïstes, amis de l’argent, fanfarons, hautains, blasphémateurs, rebelles à leurs parents, ingrats, irréligieux, Juste avant, le texte dit : Sache que, dans les derniers jours, il y aura des temps difficiles.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ennemis des gens de bien",
+        "Aimant le plaisir plus que Dieu",
+        "Ayant l’apparence de la piété",
+        "Rebelles à leurs parents"
+      ]
+    },
+    {
+      "id": "2Tim-03-014",
+      "book_id": "2Tim",
+      "chapter": 3,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "2 Timothée 3.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « insensibles déloyaux calomniateurs intempérants cruels » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 3.3 : insensibles, déloyaux, calomniateurs, intempérants, cruels, ennemis des gens de bien, Juste avant, le texte dit : Car les hommes seront égoïstes, amis de l’argent, fanfarons, hautains, blasphémateurs, rebelles à leurs parents, ingrats, irréligieux,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ayant l’apparence de la piété",
+        "Reniant ce qui en fait la force",
+        "Ennemis des gens de bien",
+        "Aimant le plaisir plus que Dieu"
+      ]
+    },
+    {
+      "id": "2Tim-03-015",
+      "book_id": "2Tim",
+      "chapter": 3,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "2 Timothée 3.4",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « traîtres emportés enflés d orgueil », Aimant le plaisir plus que Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 3.4 : traîtres, emportés, enflés d’orgueil, aimant le plaisir plus que Dieu, Juste avant, le texte dit : insensibles, déloyaux, calomniateurs, intempérants, cruels, ennemis des gens de bien,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-04-016",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "2 Timothée 4.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « prêche la parole insiste en » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 4.2 : prêche la parole, insiste en toute occasion, favorable ou non, reprends, censure, exhorte, avec toute douceur et en instruisant. Juste avant, le texte dit : Je t’en conjure devant Dieu et devant Jésus-Christ, qui doit juger les vivants et les morts, et au nom de son apparition et de son royaume,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils se donneront une foule de docteurs selon leurs propres désirs",
+        "Détourneront l’oreille de la vérité",
+        "Avec toute douceur et en instruisant",
+        "Ayant la démangeaison d’entendre des choses agréables"
+      ]
+    },
+    {
+      "id": "2Tim-04-017",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "2 Timothée 4.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car il viendra un temps », Ils se donneront une foule de docteurs selon leurs propres désirs ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 4.3 : Car il viendra un temps où les hommes ne supporteront pas la saine doctrine; mais, ayant la démangeaison d’entendre des choses agréables, ils se donneront une foule de docteurs selon leurs propres désirs, Juste avant, le texte dit : prêche la parole, insiste en toute occasion, favorable ou non, reprends, censure, exhorte, avec toute douceur et en instruisant.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-04-018",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "2 Timothée 4.6",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car pour moi je sers », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 4.6 : Car pour moi, je sers déjà de libation, et le moment de mon départ approche. Juste avant, le texte dit : Mais toi, sois sobre en toutes choses, supporte les souffrances, fais l’œuvre d’un évangéliste, remplis bien ton ministère.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-04-019",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "2 Timothée 4.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Désormais la couronne de justice » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "2 Timothée 4.8 : Désormais la couronne de justice m’est réservée; le Seigneur, le juste juge, me la donnera dans ce jour-là, et non seulement à moi, mais encore à tous ceux qui auront aimé son avènement. Juste avant, le texte dit : J’ai combattu le bon combat, j’ai achevé la course, j’ai gardé la foi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Encore à tous ceux qui auront aimé son avènement",
+        "Démas m’a abandonné",
+        "Par amour pour le siècle présent",
+        "Il est parti pour Thessalonique"
+      ]
+    },
+    {
+      "id": "2Tim-04-020",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "2 Timothée 4.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Dans ma première défense personne » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "2 Timothée 4.16 : Dans ma première défense, personne ne m’a assisté, mais tous m’ont abandonné. Que cela ne leur soit point imputé! Juste avant, le texte dit : Garde-toi aussi de lui, car il s’est fortement opposé à nos paroles.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Que cela ne leur soit point imputé",
+        "C’est le Seigneur qui m’a assisté et qui m’a fortifié",
+        "J’ai été délivré de la gueule du lion",
+        "Le Seigneur me délivrera de toute œuvre mauvaise"
+      ]
+    },
+    {
+      "id": "2Tim-04-021",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "2 Timothée 4.17",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est le Seigneur qui », J’ai été délivré de la gueule du lion ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 4.17 : C’est le Seigneur qui m’a assisté et qui m’a fortifié, afin que la prédication fût accomplie par moi et que tous les païens l’entendissent. Et j’ai été délivré de la gueule du lion. Juste avant, le texte dit : Dans ma première défense, personne ne m’a assisté, mais tous m’ont abandonné. Que cela ne leur soit point imputé!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-01-022",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "2 Timothée 1.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « N aie donc point honte », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 1.8 : N’aie donc point honte du témoignage à rendre à notre Seigneur, ni de moi son prisonnier. Mais souffre avec moi pour l’Évangile, par la puissance de Dieu Juste avant, le texte dit : Car ce n’est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d’amour et de sagesse.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-01-023",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "2 Timothée 1.12",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et c est à cause » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 1.12 : Et c’est à cause de cela que je souffre ces choses; mais j’en ai point honte, car je sais en qui j’ai cru, et je suis persuadé qu’il a la puissance de garder mon dépôt jusqu’à ce jour-là. Juste avant, le texte dit : C’est pour cet Évangile que j’ai été établi prédicateur et apôtre, chargé d’instruire les païens.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Garde le bon dépôt",
+        "Par le Saint-Esprit qui habite en nous",
+        "Il m’a souvent consolé",
+        "Je sais en qui j’ai cru"
+      ]
+    },
+    {
+      "id": "2Tim-01-024",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "2 Timothée 1.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Garde le bon dépôt par » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "2 Timothée 1.14 : Garde le bon dépôt, par le Saint-Esprit qui habite en nous. Juste avant, le texte dit : Retiens dans la foi et dans la charité qui est en Jésus-Christ le modèle des saines paroles que tu as reçues de moi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il n’a pas eu honte de mes chaînes",
+        "Par le Saint-Esprit qui habite en nous",
+        "Que le Seigneur répande sa miséricorde sur la maison d’Onésiphore",
+        "Il m’a souvent consolé"
+      ]
+    },
+    {
+      "id": "2Tim-01-025",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "2 Timothée 1.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « apôtre de Jésus Christ par » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 1.1 : Paul, apôtre de Jésus-Christ, par la volonté de Dieu, pour annoncer la promesse de la vie qui est en Jésus-Christ,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Eunice",
+        "Asie",
+        "Paul",
+        "Loïs"
+      ]
+    },
+    {
+      "id": "2Tim-01-026",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "2 Timothée 1.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « que la grâce la miséricorde », Mon enfant bien-aimé ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 1.2 : à Timothée, mon enfant bien-aimé: que la grâce, la miséricorde et la paix te soient données de la part de Dieu le Père et de Jésus-Christ notre Seigneur! Juste avant, le texte dit : Paul, apôtre de Jésus-Christ, par la volonté de Dieu, pour annoncer la promesse de la vie qui est en Jésus-Christ,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-01-027",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "2 Timothée 1.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « gardant le souvenir de la », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 1.5 : gardant le souvenir de la foi sincère qui est en toi, qui habita d’abord dans ton aïeule Loïs et dans ta mère Eunice, et qui, j’en suis persuadé, habite aussi en toi. Juste avant, le texte dit : me rappelant tes larmes, et désirant te voir afin d’être rempli de joie,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-01-028",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "2 Timothée 1.11",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est pour cet Évangile » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "2 Timothée 1.11 : C’est pour cet Évangile que j’ai été établi prédicateur et apôtre, chargé d’instruire les païens. Juste avant, le texte dit : et qui a été manifestée maintenant par l’apparition de notre Sauveur Jésus-Christ, qui a détruit la mort et a mis en évidence la vie et l…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Chargé d’instruire les païens",
+        "C’est à cause de cela que je souffre ces choses",
+        "J’en ai point honte",
+        "Je sais en qui j’ai cru"
+      ]
+    },
+    {
+      "id": "2Tim-01-029",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "2 Timothée 1.16",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Que le Seigneur répande sa miséricorde sur la maison d’____, car il m’a souvent consolé, et il n’a pas eu honte de mes chaînes;",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 1.16 : Que le Seigneur répande sa miséricorde sur la maison d’Onésiphore, car il m’a souvent consolé, et il n’a pas eu honte de mes chaînes; Juste avant, le texte dit : Tu sais que tous ceux qui sont en Asie m’ont abandonné, entre autres Phygelle et Hermogène.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Icone",
+        "Lystre",
+        "Démas",
+        "Onésiphore"
+      ]
+    },
+    {
+      "id": "2Tim-02-030",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "2 Timothée 2.7",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Comprends ce que je dis » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 2.7 : Comprends ce que je dis, car le Seigneur te donnera de l’intelligence en toutes choses. Juste avant, le texte dit : Il faut que le laboureur travaille avant de recueillir les fruits.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Issu de la postérité de David",
+        "Pour lequel je souffre jusqu’à être lié comme un malfaiteur",
+        "La parole de Dieu n’est pas liée",
+        "Le Seigneur te donnera de l’intelligence en toutes choses"
+      ]
+    },
+    {
+      "id": "2Tim-02-031",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "2 Timothée 2.16",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Évite les discours vains et », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 2.16 : Évite les discours vains et profanes; car ceux qui les tiennent avanceront toujours plus dans l’impiété, et leur parole rongera comme la gangrène. Juste avant, le texte dit : Efforce-toi de te présenter devant Dieu comme un homme éprouvé, un ouvrier qui n’a point à rougir, qui dispense droitement la parole de l…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-02-032",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "2 Timothée 2.20",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Dans une grande maison il » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 2.20 : Dans une grande maison, il n’y a pas seulement des vases d’or et d’argent, mais il y en a aussi de bois et de terre; les uns sont des vases d’honneur, et les autres sont d’un usage vil. Juste avant, le texte dit : Néanmoins, le solide fondement de Dieu reste debout, avec ces paroles qui lui servent de sceau: Le Seigneur connaît ceux qui lui appartie…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "En s’abstenant de ces choses",
+        "Il sera un vase d’honneur",
+        "Les autres sont d’un usage vil",
+        "Si donc quelqu’un se conserve pur"
+      ]
+    },
+    {
+      "id": "2Tim-02-033",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "2 Timothée 2.21",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si donc quelqu un se » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "2 Timothée 2.21 : Si donc quelqu’un se conserve pur, en s’abstenant de ces choses, il sera un vase d’honneur, sanctifié, utile à son maître, propre à toute bonne œuvre. Juste avant, le texte dit : Dans une grande maison, il n’y a pas seulement des vases d’or et d’argent, mais il y en a aussi de bois et de terre; les uns sont des vas…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Avec ceux qui invoquent le Seigneur d’un cœur pur",
+        "Propre à toute bonne œuvre",
+        "Fuis les passions de la jeunesse",
+        "Recherche la justice"
+      ]
+    },
+    {
+      "id": "2Tim-02-034",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "2 Timothée 2.23",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Repousse les discussions folles et », Sachant qu’elles font naître des querelles ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 2.23 : Repousse les discussions folles et inutiles, sachant qu’elles font naître des querelles. Juste avant, le texte dit : Fuis les passions de la jeunesse, et recherche la justice, la foi, la charité, la paix, avec ceux qui invoquent le Seigneur d’un cœur pur.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-03-035",
+      "book_id": "2Tim",
+      "chapter": 3,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "2 Timothée 3.8",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « De même que Jannès et », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 3.8 : De même que Jannès et Jambrès s’opposèrent à Moïse, de même ces hommes s’opposent à la vérité, étant corrompus d’entendement, réprouvés en ce qui concerne la foi. Juste avant, le texte dit : apprenant toujours et ne pouvant jamais arriver à la connaissance de la vérité.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-03-036",
+      "book_id": "2Tim",
+      "chapter": 3,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "2 Timothée 3.10",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « ma conduite mes résolutions ma » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 3.10 : Pour toi, tu as suivi de près mon enseignement, ma conduite, mes résolutions, ma foi, ma douceur, ma charité, ma constance, Juste avant, le texte dit : Mais ils ne feront pas de plus grands progrès; car leur folie sera manifeste pour tous, comme le fut celle de ces deux hommes.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "A quelles souffrances n’ai-je pas été exposé à Antioche",
+        "Quelles persécutions n’ai-je pas supportées",
+        "Le Seigneur m’a délivré de toutes",
+        "Tu as suivi de près mon enseignement"
+      ]
+    },
+    {
+      "id": "2Tim-03-037",
+      "book_id": "2Tim",
+      "chapter": 3,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "2 Timothée 3.11",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « mes persécutions mes souffrances A » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 3.11 : mes persécutions, mes souffrances. A quelles souffrances n’ai-je pas été exposé à Antioche, à Icone, à Lystre? Quelles persécutions n’ai-je pas supportées? Et le Seigneur m’a délivré de toutes. Juste avant, le texte dit : Pour toi, tu as suivi de près mon enseignement, ma conduite, mes résolutions, ma foi, ma douceur, ma charité, ma constance,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Philète",
+        "Jannès",
+        "Antioche",
+        "Hyménée"
+      ]
+    },
+    {
+      "id": "2Tim-03-038",
+      "book_id": "2Tim",
+      "chapter": 3,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "2 Timothée 3.13",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais les hommes méchants et », Égarant les autres et égarés eux-mêmes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 3.13 : Mais les hommes méchants et imposteurs avanceront toujours plus dans le mal, égarant les autres et égarés eux-mêmes. Juste avant, le texte dit : Or, tous ceux qui veulent vivre pieusement en Jésus-Christ seront persécutés.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-04-039",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "2 Timothée 4.10",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « car Démas m a abandonné », David est allé en Galatie ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 4.10 : car Démas m’a abandonné, par amour pour le siècle présent, et il est parti pour Thessalonique; Crescens est allé en Galatie, Tite en Dalmatie. Juste avant, le texte dit : Viens au plus tôt vers moi;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-04-040",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "2 Timothée 4.13",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Quand tu viendras apporte le » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 4.13 : Quand tu viendras, apporte le manteau que j’ai laissé à Troas chez Carpus, et les livres, surtout les parchemins. Juste avant, le texte dit : J’ai envoyé Tychique à Éphèse.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jannès",
+        "Jambrès",
+        "Moïse",
+        "Troas"
+      ]
+    },
+    {
+      "id": "2Tim-04-041",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "2 Timothée 4.14",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « le forgeron m a fait » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 4.14 : Alexandre, le forgeron, m’a fait beaucoup de mal. Le Seigneur lui rendra selon ses œuvres. Juste avant, le texte dit : Quand tu viendras, apporte le manteau que j’ai laissé à Troas chez Carpus, et les livres, surtout les parchemins.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Moïse",
+        "Antioche",
+        "Alexandre",
+        "Jambrès"
+      ]
+    },
+    {
+      "id": "2Tim-04-042",
+      "book_id": "2Tim",
+      "chapter": 4,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "2 Timothée 4.21",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Tâche de venir avant l’hiver. ____, Pudens, Linus, Claudia, et tous les frères te saluent.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "2 Timothée 4.21 : Tâche de venir avant l’hiver. Eubulus, Pudens, Linus, Claudia, et tous les frères te saluent. Juste avant, le texte dit : Éraste est resté à Corinthe, et j’ai laissé Trophime malade à Milet.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Crescens",
+        "Galatie",
+        "Tite",
+        "Eubulus"
+      ]
+    },
+    {
+      "id": "2Tim-01-043",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "2 Timothée 1.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « que la grâce la miséricorde », Pour annoncer la promesse de la vie qui est en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "2 Timothée 1.2 : à Timothée, mon enfant bien-aimé: que la grâce, la miséricorde et la paix te soient données de la part de Dieu le Père et de Jésus-Christ notre Seigneur! Juste avant, le texte dit : Paul, apôtre de Jésus-Christ, par la volonté de Dieu, pour annoncer la promesse de la vie qui est en Jésus-Christ,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "2Tim-01-044",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "2 Timothée 1.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « gardant le souvenir de la » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 1.5 : gardant le souvenir de la foi sincère qui est en toi, qui habita d’abord dans ton aïeule Loïs et dans ta mère Eunice, et qui, j’en suis persuadé, habite aussi en toi. Juste avant, le texte dit : me rappelant tes larmes, et désirant te voir afin d’être rempli de joie,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Onésiphore",
+        "Rome",
+        "Loïs",
+        "Hermogène"
+      ]
+    },
+    {
+      "id": "2Tim-01-045",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "2 Timothée 1.17",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « au contraire lorsqu il est » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 1.17 : au contraire, lorsqu’il est venu à Rome, il m’a cherché avec beaucoup d’empressement, et il m’a trouvé. Juste avant, le texte dit : Que le Seigneur répande sa miséricorde sur la maison d’Onésiphore, car il m’a souvent consolé, et il n’a pas eu honte de mes chaînes;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Démas",
+        "Thessalonique",
+        "Rome",
+        "Lystre"
+      ]
+    },
+    {
+      "id": "2Tim-01-046",
+      "book_id": "2Tim",
+      "chapter": 1,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "2 Timothée 1.18",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Que le Seigneur lui donne » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "2 Timothée 1.18 : Que le Seigneur lui donne d’obtenir miséricorde auprès du Seigneur en ce jour-là. Tu sais mieux que personne combien de services il m’a rendus à Éphèse. Juste avant, le texte dit : au contraire, lorsqu’il est venu à Rome, il m’a cherché avec beaucoup d’empressement, et il m’a trouvé.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Crescens",
+        "Éphèse",
+        "Démas",
+        "Thessalonique"
+      ]
+    },
+    {
+      "id": "2Tim-02-047",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "2 Timothée 2.16",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Évite les discours vains et » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "2 Timothée 2.16 : Évite les discours vains et profanes; car ceux qui les tiennent avanceront toujours plus dans l’impiété, et leur parole rongera comme la gangrène. Juste avant, le texte dit : Efforce-toi de te présenter devant Dieu comme un homme éprouvé, un ouvrier qui n’a point à rougir, qui dispense droitement la parole de l…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Disant que la résurrection est déjà arrivée",
+        "Qui renversent la foi de quelques uns",
+        "Leur parole rongera comme la gangrène",
+        "Qui se sont détournés de la vérité"
+      ]
+    },
+    {
+      "id": "2Tim-02-048",
+      "book_id": "2Tim",
+      "chapter": 2,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "2 Timothée 2.18",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « qui se sont détournés de », Qui renversent la foi de quelques uns ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "2 Timothée 2.18 : qui se sont détournés de la vérité, disant que la résurrection est déjà arrivée, et qui renversent la foi de quelques uns. Juste avant, le texte dit : De ce nombre sont Hyménée et Philète,",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

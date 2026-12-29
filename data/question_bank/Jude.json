@@ -1,512 +1,519 @@
 {
   "book_id": "Jude",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "Jude se présente ainsi au verset d'ouverture (Jude 1.1).",
-      "chapter": 1,
-      "reference": "Jude 1.1",
-      "prompt": "Qui se présente comme « serviteur de Jésus-Christ » et « frère de Jacques » au début de cette lettre ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 1,
       "id": "Jude-01-001",
-      "tags": [
-        "auteur",
-        "introduction"
-      ],
       "book_id": "Jude",
-      "choices": [
-        "Pierre",
-        "Jude",
-        "Jean",
-        "Barnabas"
-      ],
+      "chapter": 1,
+      "verse_start": 1,
       "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Expression exacte du verset 3 : une fois pour toutes (Jude 1.3).",
-      "chapter": 1,
-      "reference": "Jude 1.3",
-      "prompt": "Jude exhorte à combattre pour la foi transmise aux saints « une fois pour ____ ».",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "Jude-01-002",
-      "tags": [
-        "foi",
-        "exhortation"
-      ],
-      "book_id": "Jude",
-      "choices": [
-        "toutes",
-        "chaque",
-        "jamais",
-        "hier"
-      ],
-      "verse_end": 3,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jude rappelle cet épisode au verset 5 (Jude 1.5).",
-      "chapter": 1,
-      "reference": "Jude 1.5",
-      "prompt": "Vrai ou faux : selon Jude, le Seigneur fit périr les incrédules après avoir tiré le peuple du pays d'Égypte.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 5,
-      "id": "Jude-01-003",
-      "tags": [
-        "exode",
-        "jugement"
-      ],
-      "book_id": "Jude",
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Verset 6 : les anges n'ayant pas gardé leur dignité (Jude 1.6).",
-      "chapter": 1,
-      "reference": "Jude 1.6",
-      "prompt": "Quels êtres sont décrits comme enchaînés éternellement par les ténèbres pour le jugement du grand jour ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 6,
-      "id": "Jude-01-004",
-      "tags": [
-        "anges",
-        "jugement"
-      ],
-      "book_id": "Jude",
-      "choices": [
-        "Des démons possédant des hommes",
-        "Des anges ayant quitté leur demeure",
-        "Des prophètes infidèles",
-        "Des rois idolâtres"
-      ],
-      "verse_end": 6,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Verset 7 cite Sodome, Gomorrhe et les villes voisines (Jude 1.7).",
-      "chapter": 1,
-      "reference": "Jude 1.7",
-      "prompt": "Quelles villes sont données en exemple, subissant la peine d'un feu éternel ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 7,
-      "id": "Jude-01-005",
-      "tags": [
-        "jugement",
-        "exemple"
-      ],
-      "book_id": "Jude",
-      "choices": [
-        "Jéricho et Aï",
-        "Sodome et Gomorrhe",
-        "Ninive et Babylone",
-        "Tyr et Sidon"
-      ],
-      "verse_end": 7,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jude rapporte ce fait au verset 9 (Jude 1.9).",
-      "chapter": 1,
-      "reference": "Jude 1.9",
-      "prompt": "Lors de la dispute pour le corps de Moïse, quel archange n'osa pas porter de jugement injurieux contre le diable ?",
-      "type": "mcq",
-      "answer": 2,
-      "passage_hint": null,
-      "verse_start": 9,
-      "id": "Jude-01-006",
-      "tags": [
-        "anges",
-        "Moïse"
-      ],
-      "book_id": "Jude",
-      "choices": [
-        "Gabriel",
-        "Raphaël",
-        "Michel",
-        "Uriel"
-      ],
-      "verse_end": 9,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Verset 11 : Caïn, Balaam et Coré sont mentionnés (Jude 1.11).",
-      "chapter": 1,
-      "reference": "Jude 1.11",
-      "prompt": "Associe chaque personnage à la voie ou à la faute évoquée au verset 11.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Caïn",
-          "right": "la voie de Caïn"
-        },
-        {
-          "left": "Balaam",
-          "right": "l'égarement pour un salaire"
-        },
-        {
-          "left": "Coré",
-          "right": "la révolte"
-        }
-      ],
-      "verse_start": 11,
-      "id": "Jude-01-007",
-      "tags": [
-        "personnages",
-        "avertissement"
-      ],
-      "book_id": "Jude",
-      "verse_end": 11,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jude cite la prophétie d'Énoch (Jude 1.14).",
-      "chapter": 1,
-      "reference": "Jude 1.14",
-      "prompt": "Quel prophète, septième depuis Adam, Jude cite-t-il au verset 14 ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 14,
-      "id": "Jude-01-008",
-      "tags": [
-        "prophétie",
-        "citation"
-      ],
-      "book_id": "Jude",
-      "choices": [
-        "Noé",
-        "Énoch",
-        "Abraham",
-        "Élie"
-      ],
-      "verse_end": 14,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ordre du passage : versets 17-19 puis 20-21 (Jude 1.17-21).",
-      "chapter": 1,
-      "reference": "Jude 1.17-19",
-      "items": [
-        "Se souvenir des paroles annoncées par les apôtres",
-        "Discerner les moqueurs qui provoquent des divisions",
-        "S'édifier sur la très sainte foi et prier par le Saint-Esprit",
-        "Se maintenir dans l'amour de Dieu"
-      ],
-      "prompt": "Remets dans l'ordre les éléments de l'exhortation de Jude aux croyants, tels qu'ils apparaissent dans le texte.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 17,
-      "id": "Jude-01-009",
-      "tags": [
-        "exhortation",
-        "ordre"
-      ],
-      "book_id": "Jude",
-      "verse_end": 19,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Ordre des consignes aux versets 22-23 (Jude 1.22-23).",
-      "chapter": 1,
-      "reference": "Jude 1.22-23",
-      "items": [
-        "Reprendre ceux qui contestent",
-        "Sauver d'autres en les arrachant du feu",
-        "Avoir pitié mêlée de crainte pour d'autres",
-        "Haïr la tunique souillée par la chair"
-      ],
-      "prompt": "Place dans l'ordre les attitudes que Jude recommande envers différents groupes de personnes.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 22,
-      "id": "Jude-01-010",
-      "tags": [
-        "exhortation",
-        "pastorale"
-      ],
-      "book_id": "Jude",
-      "verse_end": 23,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Doxologie du verset 24 (Jude 1.24).",
-      "chapter": 1,
-      "reference": "Jude 1.24",
-      "prompt": "Vrai ou faux : selon Jude, celui qui peut préserver de toute chute fera paraître les croyants devant sa gloire irrépréhensibles.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 24,
-      "id": "Jude-01-011",
-      "tags": [
-        "doxologie",
-        "préservation"
-      ],
-      "book_id": "Jude",
-      "verse_end": 24,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Le verset 25 attribue ces louanges à Dieu seul, notre Sauveur (Jude 1.25).",
-      "chapter": 1,
-      "reference": "Jude 1.25",
-      "prompt": "À qui sont attribuées la gloire, la majesté, la force et la puissance au verset 25 ?",
-      "type": "mcq",
-      "answer": 2,
-      "passage_hint": null,
-      "verse_start": 25,
-      "id": "Jude-01-012",
-      "tags": [
-        "doxologie"
-      ],
-      "book_id": "Jude",
-      "choices": [
-        "À Jésus seul",
-        "Au Saint-Esprit",
-        "À Dieu seul, notre Sauveur",
-        "Aux apôtres"
-      ],
-      "verse_end": 25,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Jude évoque les trois figures de l'AT comme modèles d'égarement (Jude 11).",
-      "chapter": 1,
-      "reference": "Jude 11",
-      "prompt": "Associe chaque personnage à la faute ou à la voie que Jude lui attribue.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Caïn",
-          "right": "la voie de la violence fratricide"
-        },
-        {
-          "left": "Balaam",
-          "right": "l'égarement recherché pour un salaire"
-        },
-        {
-          "left": "Coré",
-          "right": "la révolte contre l'autorité"
-        }
-      ],
-      "verse_start": 11,
-      "id": "Jude-01-013",
-      "tags": [
-        "personnages",
-        "avertissement"
-      ],
-      "book_id": "Jude",
-      "verse_end": 11,
-      "difficulty": 2
-    },
-    {
-      "explanation": "La foi a été transmise une fois pour toutes (Jude 3).",
-      "chapter": 1,
-      "reference": "Jude 3",
-      "prompt": "Jude exhorte à combattre pour la foi transmise aux saints une fois pour ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "Jude-01-014",
-      "tags": [
-        "foi",
-        "expression"
-      ],
-      "book_id": "Jude",
-      "choices": [
-        "toutes",
-        "chaque",
-        "la",
-        "nos"
-      ],
-      "verse_end": 3,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Jude 4 dénonce ceux qui transforment la grâce en prétexte à la dissolution.",
-      "chapter": 1,
-      "reference": "Jude 4",
-      "prompt": "Vrai ou faux : selon Jude, les hommes infiltrés parmi les croyants changent la grâce de Dieu en dissolution.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 4,
-      "id": "Jude-01-015",
-      "tags": [
-        "avertissement",
-        "grâce"
-      ],
-      "book_id": "Jude",
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "answer": 1,
-      "chapter": 1,
-      "difficulty": 2,
-      "verse_start": 5,
-      "passage_hint": "Rappel de l'histoire de l'Exode.",
-      "verse_end": 5,
-      "book_id": "Jude",
-      "id": "Jude-01-016",
-      "choices": [
-        "Il les dispersa parmi les nations",
-        "Il les fit périr",
-        "Il les rendit à Pharaon",
-        "Il leur donna une nouvelle loi"
-      ],
-      "prompt": "Selon Jude, après avoir sauvé le peuple et l'avoir fait sortir d'Égypte, que fit le Seigneur à ceux qui ne crurent pas ?",
-      "tags": [
-        "exode",
-        "incrédulité"
-      ],
-      "explanation": "Jude rappelle que le Seigneur fit périr les incrédules après la délivrance d'Égypte (Jude 5).",
-      "type": "mcq",
-      "reference": "Jude 5"
-    },
-    {
-      "answer": 2,
-      "chapter": 1,
-      "difficulty": 2,
-      "verse_start": 9,
-      "passage_hint": null,
-      "verse_end": 9,
-      "book_id": "Jude",
-      "id": "Jude-01-017",
-      "choices": [
-        "Gabriel",
-        "Raphaël",
-        "Michel",
-        "Uriel"
-      ],
-      "prompt": "Dans la dispute au sujet du corps de Moïse, quel archange n'osa pas porter contre le diable un jugement injurieux ?",
-      "tags": [
-        "anges",
-        "Moïse"
-      ],
-      "explanation": "Jude 9 désigne l'archange Michel, qui se contenta de dire : « Que le Seigneur te réprime ! ».",
-      "type": "mcq",
-      "reference": "Jude 9"
-    },
-    {
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "chapter": 1,
-      "difficulty": 2,
-      "verse_start": 4,
-      "passage_hint": null,
-      "verse_end": 4,
-      "book_id": "Jude",
-      "id": "Jude-01-018",
-      "prompt": "Associe chaque notion à ce qu'elle désigne dans la mise en garde de Jude contre les faux docteurs.",
-      "pairs": [
-        {
-          "left": "la grâce de notre Dieu",
-          "right": "changée en dissolution"
-        },
-        {
-          "left": "le seul maître et Seigneur",
-          "right": "renié par ces hommes"
-        },
-        {
-          "left": "leur condamnation",
-          "right": "écrite depuis longtemps"
-        }
-      ],
-      "tags": [
-        "faux docteurs",
-        "grâce"
-      ],
-      "explanation": "Jude 4 décrit des impies qui pervertissent la grâce de Dieu et renient Jésus-Christ, dont la condamnation est ancienne.",
-      "type": "match_pairs",
-      "reference": "Jude 4"
-    },
-    {
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "chapter": 1,
-      "difficulty": 2,
-      "verse_start": 20,
-      "passage_hint": null,
-      "items": [
-        "S'édifier sur la très sainte foi",
-        "Prier par le Saint-Esprit",
-        "Se maintenir dans l'amour de Dieu",
-        "Attendre la miséricorde de notre Seigneur Jésus-Christ pour la vie éternelle"
-      ],
-      "verse_end": 21,
-      "book_id": "Jude",
-      "id": "Jude-01-019",
-      "prompt": "Remets dans l'ordre les exhortations que Jude adresse aux bien-aimés pour leur propre affermissement.",
-      "tags": [
-        "exhortation",
-        "persévérance"
-      ],
-      "explanation": "Jude 20-21 présente cette suite : s'édifier, prier par l'Esprit, se maintenir dans l'amour, attendre la miséricorde.",
-      "type": "order_events",
-      "reference": "Jude 20-21"
-    },
-    {
-      "answer": true,
-      "chapter": 1,
+      "reference": "Jude 1.1",
       "difficulty": 1,
-      "verse_start": 24,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « serviteur de Jésus Christ et » ?",
       "passage_hint": null,
-      "verse_end": 24,
-      "book_id": "Jude",
-      "id": "Jude-01-020",
-      "prompt": "Vrai ou faux : selon Jude, celui qui peut préserver de toute chute fera paraître les croyants devant sa gloire irrépréhensibles et dans l'allégresse.",
+      "answer": 2,
+      "explanation": "Jude 1.1 : Jude, serviteur de Jésus-Christ, et frère de Jacques, à ceux qui ont été appelés, qui sont aimés en Dieu le Père, et gardés pour Jésus-Christ:",
       "tags": [
-        "préservation",
-        "gloire"
+        "mcq"
       ],
-      "explanation": "Jude 24 affirme que Dieu peut préserver de toute chute et présenter les croyants irrépréhensibles devant sa gloire.",
+      "choices": [
+        "Sodome",
+        "Gomorrhe",
+        "Jude",
+        "Égypte"
+      ]
+    },
+    {
+      "id": "Jude-01-002",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Jude 1.2",
+      "difficulty": 1,
       "type": "true_false",
-      "reference": "Jude 24"
+      "prompt": "Vrai ou faux : lorsque « que la miséricorde la », La paix et la charité vous soient multipliées ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jude 1.2 : que la miséricorde, la paix et la charité vous soient multipliées! Juste avant, le texte dit : Jude, serviteur de Jésus-Christ, et frère de Jacques, à ceux qui ont été appelés, qui sont aimés en Dieu le Père, et gardés pour Jésus-Ch…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-003",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Jude 1.4",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Jude 1.4 : Car il s’est glissé parmi vous certains hommes, dont la condamnation est écrite depuis longtemps, des impies, qui changent la grâce de notre Dieu en dissolution, et qui renient notre seul maître et Seigneur Jésus-Christ. Juste avant, le texte dit : Bien-aimés, comme je désirais vivement vous écrire au sujet de notre salut commun, je me suis senti obligé de le faire afin de vous exhor…",
+      "tags": [
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "Car il s est",
+          "right": "Qui renient notre seul maître et Seigneur Jésus-Christ"
+        },
+        {
+          "left": "Je veux vous rappeler",
+          "right": "Fit ensuite périr les incrédules"
+        },
+        {
+          "left": "qu il a réservé",
+          "right": "Qui ont abandonné leur propre demeure"
+        }
+      ]
+    },
+    {
+      "id": "Jude-01-004",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Jude 1.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je veux vous rappeler à », Gardés pour Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jude 1.5 : Je veux vous rappeler, à vous qui savez fort bien toutes ces choses, que le Seigneur, après avoir sauvé le peuple et l’avoir tiré du pays d’Égypte, fit ensuite périr les incrédules; Juste avant, le texte dit : Car il s’est glissé parmi vous certains hommes, dont la condamnation est écrite depuis longtemps, des impies, qui changent la grâce de no…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-005",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Jude 1.6",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Jude 1.6 : qu’il a réservé pour le jugement du grand jour, enchaînés éternellement par les ténèbres, les anges qui n’ont pas gardé leur dignité, mais qui ont abandonné leur propre demeure; Juste avant, le texte dit : Je veux vous rappeler, à vous qui savez fort bien toutes ces choses, que le Seigneur, après avoir sauvé le peuple et l’avoir tiré du pays…",
+      "tags": [
+        "order_events"
+      ],
+      "items": [
+        "Qu’il a réservé pour le jugement du grand jour",
+        "Que Sodome et Gomorrhe et les villes voisines",
+        "Entraînés par leurs rêveries"
+      ]
+    },
+    {
+      "id": "Jude-01-006",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Jude 1.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « et Gomorrhe et les villes » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jude 1.7 : que Sodome et Gomorrhe et les villes voisines, qui se livrèrent comme eux à l’impudicité et à des vices contre nature, sont données en exemple, subissant la peine d’un feu éternel. Juste avant, le texte dit : qu’il a réservé pour le jugement du grand jour, enchaînés éternellement par les ténèbres, les anges qui n’ont pas gardé leur dignité, mai…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sodome",
+        "Balaam",
+        "Coré",
+        "Énoch"
+      ]
+    },
+    {
+      "id": "Jude-01-007",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Jude 1.8",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Malgré cela ces hommes aussi » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Jude 1.8 : Malgré cela, ces hommes aussi, entraînés par leurs rêveries, souillent pareillement leur chair, méprisent l’autorité et injurient les gloires. Juste avant, le texte dit : que Sodome et Gomorrhe et les villes voisines, qui se livrèrent comme eux à l’impudicité et à des vices contre nature, sont données en ex…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Lorsqu’il contestait avec le diable et lui disputait le corps de Moïse",
+        "N’osa pas porter contre lui un jugement injurieux",
+        "Que le Seigneur te réprime",
+        "Méprisent l’autorité et injurient les gloires"
+      ]
+    },
+    {
+      "id": "Jude-01-008",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Jude 1.12",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ce sont des écueils dans », Gardés pour Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jude 1.12 : Ce sont des écueils dans vos agapes, faisant impudemment bonne chère, se repaissant eux-mêmes. Ce sont des nuées sans eau, poussées par les vents; des arbres d’automne sans fruits, deux fois morts, déracinés; Juste avant, le texte dit : Malheur à eux! Car ils ont suivi la voie de Caïn, ils se sont jetés pour un salaire dans l’égarement de Balaam, ils se sont perdus par la…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-009",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Jude 1.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « C est aussi pour eux » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jude 1.14 : C’est aussi pour eux qu’Énoch, le septième depuis Adam, a prophétisé en ces termes: Voici, le Seigneur est venu avec ses saintes myriades, Juste avant, le texte dit : des vagues furieuses de la mer, rejetant l’écume de leurs impuretés; des astres errants, auxquels l’obscurité des ténèbres est réservée p…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Caïn",
+        "Énoch",
+        "Michel",
+        "Moïse"
+      ]
+    },
+    {
+      "id": "Jude-01-010",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Jude 1.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « tous et pour faire rendre » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jude 1.15 : pour exercer un jugement contre tous, et pour faire rendre compte à tous les impies parmi eux de tous les actes d’impiété qu’ils ont commis et de toutes les paroles injurieuses qu’ont proférées contre lui des pécheurs impies. Juste avant, le texte dit : C’est aussi pour eux qu’Énoch, le septième depuis Adam, a prophétisé en ces termes: Voici, le Seigneur est venu avec ses saintes myriades,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour exercer un jugement contre tous",
+        "Ce sont des gens qui murmurent",
+        "Qui se plaignent de leur sort",
+        "Qui marchent selon leurs convoitises"
+      ]
+    },
+    {
+      "id": "Jude-01-011",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Jude 1.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ce sont des gens qui », Qui admirent les personnes par motif d’intérêt ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jude 1.16 : Ce sont des gens qui murmurent, qui se plaignent de leur sort, qui marchent selon leurs convoitises, qui ont à la bouche des paroles hautaines, qui admirent les personnes par motif d’intérêt. Juste avant, le texte dit : pour exercer un jugement contre tous, et pour faire rendre compte à tous les impies parmi eux de tous les actes d’impiété qu’ils ont comm…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-012",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Jude 1.19",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « ce sont ceux qui provoquent », Gardés pour Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jude 1.19 : ce sont ceux qui provoquent des divisions, hommes sensuels, n’ayant pas l’esprit. Juste avant, le texte dit : Ils vous disaient qu’au dernier temps il y aurait des moqueurs, marchant selon leurs convoitises impies;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-013",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Jude 1.21",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « en attendant la miséricorde de » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Jude 1.21 : maintenez-vous dans l’amour de Dieu, en attendant la miséricorde de notre Seigneur Jésus-Christ pour la vie éternelle. Juste avant, le texte dit : Pour vous, bien-aimés, vous édifiant vous-mêmes sur votre très sainte foi, et priant par le Saint-Esprit,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour d’autres encore",
+        "Ayez une pitié mêlée de crainte",
+        "Maintenez-vous dans l’amour de Dieu",
+        "Sauvez-en d’autres en les arrachant du feu"
+      ]
+    },
+    {
+      "id": "Jude-01-014",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Jude 1.23",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « sauvez en d autres en » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jude 1.23 : sauvez-en d’autres en les arrachant du feu; et pour d’autres encore, ayez une pitié mêlée de crainte, haïssant jusqu’à la tunique souillée par la chair. Juste avant, le texte dit : Reprenez les uns, ceux qui contestent;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Haïssant jusqu’à la tunique souillée par la chair",
+        "Par Jésus-Christ notre Seigneur",
+        "Dès avant tous les temps",
+        "Dans tous les siècles"
+      ]
+    },
+    {
+      "id": "Jude-01-015",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Jude 1.2",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « que la miséricorde la », Gardés pour Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jude 1.2 : que la miséricorde, la paix et la charité vous soient multipliées! Juste avant, le texte dit : Jude, serviteur de Jésus-Christ, et frère de Jacques, à ceux qui ont été appelés, qui sont aimés en Dieu le Père, et gardés pour Jésus-Ch…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-016",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Jude 1.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car il s est glissé » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Jude 1.4 : Car il s’est glissé parmi vous certains hommes, dont la condamnation est écrite depuis longtemps, des impies, qui changent la grâce de notre Dieu en dissolution, et qui renient notre seul maître et Seigneur Jésus-Christ. Juste avant, le texte dit : Bien-aimés, comme je désirais vivement vous écrire au sujet de notre salut commun, je me suis senti obligé de le faire afin de vous exhor…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je veux vous rappeler",
+        "À vous qui savez fort bien toutes ces choses",
+        "Après avoir sauvé le peuple et l’avoir tiré du pays d’Égypte",
+        "Qui renient notre seul maître et Seigneur Jésus-Christ"
+      ]
+    },
+    {
+      "id": "Jude-01-017",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Jude 1.5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je veux vous rappeler à » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Jude 1.5 : Je veux vous rappeler, à vous qui savez fort bien toutes ces choses, que le Seigneur, après avoir sauvé le peuple et l’avoir tiré du pays d’Égypte, fit ensuite périr les incrédules; Juste avant, le texte dit : Car il s’est glissé parmi vous certains hommes, dont la condamnation est écrite depuis longtemps, des impies, qui changent la grâce de no…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Caïn",
+        "Balaam",
+        "Égypte",
+        "Moïse"
+      ]
+    },
+    {
+      "id": "Jude-01-018",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Jude 1.6",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « qu il a réservé pour », Qui ont abandonné leur propre demeure ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jude 1.6 : qu’il a réservé pour le jugement du grand jour, enchaînés éternellement par les ténèbres, les anges qui n’ont pas gardé leur dignité, mais qui ont abandonné leur propre demeure; Juste avant, le texte dit : Je veux vous rappeler, à vous qui savez fort bien toutes ces choses, que le Seigneur, après avoir sauvé le peuple et l’avoir tiré du pays…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-019",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Jude 1.7",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "que ____ et Gomorrhe et les villes voisines, qui se livrèrent comme eux à l’impudicité et à des vices contre nature, sont données en exemple, subissant la peine d’un feu éternel.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jude 1.7 : que Sodome et Gomorrhe et les villes voisines, qui se livrèrent comme eux à l’impudicité et à des vices contre nature, sont données en exemple, subissant la peine d’un feu éternel. Juste avant, le texte dit : qu’il a réservé pour le jugement du grand jour, enchaînés éternellement par les ténèbres, les anges qui n’ont pas gardé leur dignité, mai…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Sodome",
+        "Balaam",
+        "Coré",
+        "Énoch"
+      ]
+    },
+    {
+      "id": "Jude-01-020",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Jude 1.9",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Or l archange Michel lorsqu », Gardés pour Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Jude 1.9 : Or, l’archange Michel, lorsqu’il contestait avec le diable et lui disputait le corps de Moïse, n’osa pas porter contre lui un jugement injurieux, mais il dit: Que le Seigneur te réprime! Juste avant, le texte dit : Malgré cela, ces hommes aussi, entraînés par leurs rêveries, souillent pareillement leur chair, méprisent l’autorité et injurient les glo…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-021",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Jude 1.11",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Malheur à eux Car ils » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Jude 1.11 : Malheur à eux! Car ils ont suivi la voie de Caïn, ils se sont jetés pour un salaire dans l’égarement de Balaam, ils se sont perdus par la révolte de Coré. Juste avant, le texte dit : Eux, au contraire, ils parlent d’une manière injurieuse de ce qu’ils ignorent, et ils se corrompent dans ce qu’ils savent naturellement c…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Caïn",
+        "Égypte",
+        "Sodome",
+        "Gomorrhe"
+      ]
+    },
+    {
+      "id": "Jude-01-022",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Jude 1.12",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ce sont des écueils dans » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Jude 1.12 : Ce sont des écueils dans vos agapes, faisant impudemment bonne chère, se repaissant eux-mêmes. Ce sont des nuées sans eau, poussées par les vents; des arbres d’automne sans fruits, deux fois morts, déracinés; Juste avant, le texte dit : Malheur à eux! Car ils ont suivi la voie de Caïn, ils se sont jetés pour un salaire dans l’égarement de Balaam, ils se sont perdus par la…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Des vagues furieuses de la mer",
+        "Rejetant l’écume de leurs impuretés",
+        "Auxquels l’obscurité des ténèbres est réservée pour l’éternité",
+        "Des arbres d’automne sans fruits"
+      ]
+    },
+    {
+      "id": "Jude-01-023",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Jude 1.13",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « des vagues furieuses de la », Auxquels l’obscurité des ténèbres est réservée pour l’éternité ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Jude 1.13 : des vagues furieuses de la mer, rejetant l’écume de leurs impuretés; des astres errants, auxquels l’obscurité des ténèbres est réservée pour l’éternité. Juste avant, le texte dit : Ce sont des écueils dans vos agapes, faisant impudemment bonne chère, se repaissant eux-mêmes. Ce sont des nuées sans eau, poussées par l…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Jude-01-024",
+      "book_id": "Jude",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Jude 1.14",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "C’est aussi pour eux qu’____, le septième depuis Adam, a prophétisé en ces termes: Voici, le Seigneur est venu avec ses saintes myriades,",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Jude 1.14 : C’est aussi pour eux qu’Énoch, le septième depuis Adam, a prophétisé en ces termes: Voici, le Seigneur est venu avec ses saintes myriades, Juste avant, le texte dit : des vagues furieuses de la mer, rejetant l’écume de leurs impuretés; des astres errants, auxquels l’obscurité des ténèbres est réservée p…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Caïn",
+        "Énoch",
+        "Michel",
+        "Moïse"
+      ]
     }
   ]
 }

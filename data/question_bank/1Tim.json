@@ -1,1105 +1,1503 @@
 {
   "book_id": "1Tim",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "explanation": "Paul se désigne d'emblée comme apôtre de Jésus-Christ (1 Timothée 1.1).",
-      "chapter": 1,
-      "reference": "1 Timothée 1.1",
-      "prompt": "Qui se présente comme l'auteur de cette lettre à Timothée ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 1,
       "id": "1Tim-01-001",
-      "tags": [
-        "auteur",
-        "introduction"
-      ],
       "book_id": "1Tim",
-      "choices": [
-        "Paul, apôtre de Jésus-Christ",
-        "Jean, disciple bien-aimé",
-        "Pierre, chef des apôtres",
-        "Barnabé, compagnon de voyage"
-      ],
-      "verse_end": 1,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul écrit à Timothée, mon enfant légitime en la foi (1 Timothée 1.2).",
       "chapter": 1,
-      "reference": "1 Timothée 1.2",
-      "prompt": "Vrai ou faux : Paul appelle Timothée « mon enfant légitime en la foi ».",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "1Tim-01-002",
-      "tags": [
-        "destinataire",
-        "introduction"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul demande de ne pas s'attacher à des fables et généalogies sans fin (1 Timothée 1.4).",
-      "chapter": 1,
-      "reference": "1 Timothée 1.3-4",
-      "prompt": "Que Paul demande-t-il à Timothée de empêcher à Éphèse ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Pense à ce qui produit des discussions plutôt que l'œuvre de Dieu.",
-      "verse_start": 3,
-      "id": "1Tim-01-003",
-      "tags": [
-        "doctrine",
-        "Éphèse"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "De s'attacher à des fables et à des généalogies sans fin",
-        "De prêcher aux Macédoniens",
-        "De construire un temple",
-        "De voyager jusqu'à Rome"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le but du commandement est la charité issue d'un cœur pur (1 Timothée 1.5).",
-      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
       "reference": "1 Timothée 1.5",
-      "prompt": "Quel est, selon ce verset, le but du commandement ?",
+      "difficulty": 1,
       "type": "mcq",
-      "answer": 0,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Le but du commandement c » ?",
       "passage_hint": null,
-      "verse_start": 5,
-      "id": "1Tim-01-004",
-      "tags": [
-        "commandement",
-        "charité"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Une charité venant d'un cœur pur, d'une bonne conscience et d'une foi sincère",
-        "L'accumulation de connaissances théologiques",
-        "La stricte observation de rites extérieurs",
-        "La richesse matérielle des croyants"
-      ],
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul dit avoir obtenu miséricorde, car il agissait par ignorance, dans l'incrédulité (1 Timothée 1.13).",
-      "chapter": 1,
-      "reference": "1 Timothée 1.13",
-      "prompt": "Vrai ou faux : Paul affirme avoir obtenu miséricorde parce qu'il agissait par ignorance dans l'incrédulité.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "1Tim-01-005",
-      "tags": [
-        "conversion",
-        "miséricorde"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 13,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul confie à Timothée le bon combat et livre Hyménée et Alexandre à Satan (1 Timothée 1.18-20).",
-      "chapter": 1,
-      "reference": "1 Timothée 1.18-20",
-      "prompt": "Associe chaque personne à ce que Paul dit d'elle ou à son rôle.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Timothée",
-          "right": "celui à qui Paul confie le combat du bon combat"
-        },
-        {
-          "left": "Hyménée",
-          "right": "un homme livré à Satan pour apprendre à ne pas blasphémer"
-        },
-        {
-          "left": "Alexandre",
-          "right": "un compagnon également livré à Satan avec Hyménée"
-        }
-      ],
-      "verse_start": 18,
-      "id": "1Tim-01-006",
-      "tags": [
-        "personnages",
-        "discipline"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 20,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Paul décrit son passé de persécuteur, la miséricorde reçue, son établissement au ministère, puis la surabondance de la grâce (1 Timothée 1.13-14).",
-      "chapter": 1,
-      "reference": "1 Timothée 1.12-16",
-      "items": [
-        "Il était un blasphémateur, un persécuteur, un homme violent",
-        "Il a obtenu miséricorde par ignorance dans l'incrédulité",
-        "Il a été établi dans le ministère",
-        "La grâce de notre Seigneur a surabondé"
-      ],
-      "prompt": "Remets dans l'ordre les étapes du parcours de Paul tel qu'il le décrit.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 12,
-      "id": "1Tim-01-007",
-      "tags": [
-        "Paul",
-        "conversion"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 16,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Jésus est venu sauver les pécheurs, dont Paul se dit le premier (1 Timothée 1.15).",
-      "chapter": 1,
-      "reference": "1 Timothée 1.15",
-      "prompt": "C'est une parole certaine : Jésus-Christ est venu dans le monde pour sauver les ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 15,
-      "id": "1Tim-01-008",
-      "tags": [
-        "salut",
-        "Christ"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "pécheurs",
-        "anges",
-        "prophètes",
-        "rois"
-      ],
-      "verse_end": 15,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le verset affirme qu'il y a un seul Dieu et un seul médiateur entre Dieu et les hommes, Jésus-Christ homme (1 Timothée 2.5).",
-      "chapter": 2,
-      "reference": "1 Timothée 2.5",
-      "prompt": "Vrai ou faux : selon 1 Timothée 2.5, il existe plusieurs médiateurs entre Dieu et les hommes.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": "Cherchez le verset qui parle d'un seul Dieu et d'un seul médiateur.",
-      "verse_start": 5,
-      "id": "1Tim-02-001",
-      "tags": [
-        "médiation",
-        "Christ"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 5,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul exhorte à prier pour tous les hommes, spécialement pour les rois et les dignitaires (1 Timothée 2.1-2).",
-      "chapter": 2,
-      "reference": "1 Timothée 2.1-2",
-      "prompt": "Associez chaque type de demande ou de prière à sa destination mentionnée dans le passage.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "prières pour tous les hommes",
-          "right": "tous les hommes"
-        },
-        {
-          "left": "prières pour les rois",
-          "right": "les rois"
-        },
-        {
-          "left": "actions de grâces",
-          "right": "Dieu"
-        }
-      ],
-      "verse_start": 1,
-      "id": "1Tim-02-002",
-      "tags": [
-        "prière",
-        "autorités"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 2,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Dieu veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité (1 Timothée 2.4).",
-      "chapter": 2,
-      "reference": "1 Timothée 2.4",
-      "prompt": "Selon 1 Timothée 2.4, quelle est la volonté de Dieu notre Sauveur concernant les hommes ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 4,
-      "id": "1Tim-02-003",
-      "tags": [
-        "salut",
-        "volonté de Dieu"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Qu'ils soient sauvés et parviennent à la connaissance de la vérité",
-        "Qu'ils soient jugés dès cette vie",
-        "Qu'ils restent dans l'ignorance du Seigneur",
-        "Qu'ils deviennent tous prédicateurs"
-      ],
-      "verse_end": 4,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul invite les femmes à se parer de bonnes œuvres plutôt que d'ornements extérieurs (1 Timothée 2.9-10).",
-      "chapter": 2,
-      "reference": "1 Timothée 2.9-10",
-      "prompt": "Quels éléments Paul recommande-t-il aux femmes de rechercher dans leur parure, selon 1 Timothée 2.9-10 ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 9,
-      "id": "1Tim-02-004",
-      "tags": [
-        "parure",
-        "bonnes œuvres"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Les bonnes œuvres, en lien avec leur engagement à servir Dieu",
-        "Les bijoux d'or et les perles les plus précieuses",
-        "Des coiffures élaborées et des habits somptueux",
-        "Une apparence pour être admirées dans l'assemblée"
-      ],
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le texte rapporte d'abord la formation d'Adam, puis celle d'Eve, puis la séduction de la femme (1 Timothée 2.13-14).",
-      "chapter": 2,
-      "reference": "1 Timothée 2.13-14",
-      "items": [
-        "Adam est formé le premier",
-        "Eve est formée ensuite",
-        "Eve est séduite",
-        "Adam n'est pas séduit mais suit la transgression"
-      ],
-      "prompt": "Remettez dans l'ordre chronologique les événements évoqués en 1 Timothée 2.13-14.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 13,
-      "id": "1Tim-02-005",
-      "tags": [
-        "création",
-        "chute"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 14,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Le Christ s'est donné lui-même en rançon pour tous (1 Timothée 2.6).",
-      "chapter": 2,
-      "reference": "1 Timothée 2.6",
-      "prompt": "Jésus-Christ s'est donné lui-même en ____ pour tous.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 6,
-      "id": "1Tim-02-006",
-      "tags": [
-        "rédemption",
-        "Christ"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "rançon",
-        "offrande",
-        "sacrifice d'agneau",
-        "témoignage"
-      ],
-      "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Un évêque doit bien diriger sa maison, avant de prendre soin de l'Église (1 Timothée 3.4-5).",
-      "chapter": 3,
-      "reference": "1 Timothée 3.4",
-      "prompt": "L'évêque doit bien diriger sa propre ____ et tenir ses enfants dans la soumission.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": "Relisez le verset 4 : il parle de la gestion du foyer.",
-      "verse_start": 4,
-      "id": "1Tim-03-001",
-      "tags": [
-        "évêque",
-        "famille"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "maison",
-        "ville",
-        "église",
-        "charge"
-      ],
-      "verse_end": 4,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul exige que l'évêque soit hospitalier (1 Timothée 3.2).",
-      "chapter": 3,
-      "reference": "1 Timothée 3.2",
-      "prompt": "Quelle qualité l'apôtre demande-t-il à l'évêque concernant l'accueil des autres ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 2,
-      "id": "1Tim-03-002",
-      "tags": [
-        "évêque",
-        "qualités"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Être hospitalier",
-        "Être riche",
-        "Être célèbre",
-        "Être ancien dans la foi"
-      ],
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "L'évêque ne doit pas être adonné au vin, ni violent (1 Timothée 3.3).",
-      "chapter": 3,
-      "reference": "1 Timothée 3.3",
-      "prompt": "Quel comportement l'évêque doit-il éviter selon ce verset ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Cherchez le contraire des qualités positives énumérées.",
-      "verse_start": 3,
-      "id": "1Tim-03-003",
-      "tags": [
-        "évêque",
-        "sobriété"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Être adonné au vin",
-        "Être sobre",
-        "Être pacifique",
-        "Être désintéressé"
-      ],
-      "verse_end": 3,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul décrit les qualités propres à l'évêque, au diacre et aux femmes (1 Timothée 3.4, 3.9, 3.11).",
-      "chapter": 3,
-      "reference": "1 Timothée 3.1-16",
-      "prompt": "Associez chaque catégorie de ministère à la qualité ou au rôle qui lui est confié dans ce chapitre.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Évêque",
-          "right": "Dirige bien sa maison"
-        },
-        {
-          "left": "Diacre",
-          "right": "Conserve le mystère de la foi dans une conscience pure"
-        },
-        {
-          "left": "Femmes",
-          "right": "Doivent être honnêtes et non médisantes"
-        }
-      ],
-      "verse_start": 1,
-      "id": "1Tim-03-004",
-      "tags": [
-        "ministères",
-        "qualités"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 16,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul désigne l'Église du Dieu vivant comme la colonne et l'appui de la vérité (1 Timothée 3.15).",
-      "chapter": 3,
-      "reference": "1 Timothée 3.15",
-      "prompt": "Vrai ou faux : Selon 1 Timothée 3.15, l'Église du Dieu vivant est la colonne et l'appui de la vérité.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 15,
-      "id": "1Tim-03-005",
-      "tags": [
-        "Église",
-        "vérité"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 15,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Paul met en garde contre l'orgueil d'un converti récent, qui l'exposerait au jugement du diable (1 Timothée 3.6).",
-      "chapter": 3,
-      "reference": "1 Timothée 3.6",
-      "prompt": "Pourquoi l'évêque ne doit-il pas être un nouveau converti, selon ce verset ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": "Regardez ce que l'orgueil peut entraîner.",
-      "verse_start": 6,
-      "id": "1Tim-03-006",
-      "tags": [
-        "évêque",
-        "qualités",
-        "orgueil",
-        "diable"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "De peur qu'enflé d'orgueil il ne tombe sous le jugement du diable",
-        "Parce qu'il doit d'abord apprendre à lire les Écritures pendant cinq ans",
-        "Parce que la loi interdit aux convertis de servir dans le temple",
-        "Parce que la communauté doit éprouver sa fidélité par de longues épreuves matérielles"
-      ],
-      "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Les faux docteurs prescrivent de ne pas se marier et de s'abstenir de certains aliments (1 Timothée 4.3).",
-      "chapter": 4,
-      "reference": "1 Timothée 4.3",
-      "prompt": "Quelle pratique interdite par de faux docteurs est mentionnée au verset 3 ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "1Tim-04-001",
-      "tags": [
-        "faux docteurs",
-        "mariage"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Le jeûne du sabbat",
-        "L'interdiction du mariage",
-        "Le port de vêtements de lin",
-        "La circoncision des enfants"
-      ],
-      "verse_end": 3,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Tout est bon et sanctifié par la parole de Dieu et par la prière (1 Timothée 4.4-5).",
-      "chapter": 4,
-      "reference": "1 Timothée 4.4-5",
-      "prompt": "Associez chaque élément à ce qui le sanctifie ou le rend recevable.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Les aliments créés par Dieu",
-          "right": "la prise avec actions de grâces"
-        },
-        {
-          "left": "Toute créature de Dieu",
-          "right": "sa bonté native"
-        },
-        {
-          "left": "Ce qui est pris",
-          "right": "la parole de Dieu et la prière"
-        }
-      ],
-      "verse_start": 4,
-      "id": "1Tim-04-002",
-      "tags": [
-        "création",
-        "sanctification"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 5,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Verset 8 : c'est la piété qui est utile à tout, l'exercice corporel n'étant utile qu'à peu de chose.",
-      "chapter": 4,
-      "reference": "1 Timothée 4.8",
-      "prompt": "Vrai ou faux : selon 1 Timothée 4.8, l'exercice corporel est utile à tout, tandis que la piété n'est utile qu'à peu de chose.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "1Tim-04-003",
-      "tags": [
-        "piété",
-        "exercice"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 8,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul demande à Timothée d'être un modèle en parole, conduite, charité, foi et pureté (1 Timothée 4.12).",
-      "chapter": 4,
-      "reference": "1 Timothée 4.12",
-      "prompt": "Quels domaines Timothée doit-il présenter comme modèle pour les fidèles selon 1 Timothée 4.12 ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 12,
-      "id": "1Tim-04-004",
-      "tags": [
-        "modèle",
-        "jeunesse"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "La parole, la conduite, la charité, la foi, la pureté",
-        "Le jeûne, la prière, l'aumône, le culte, la lecture",
-        "La richesse, la sagesse, la force, la beauté, la gloire",
-        "L'autorité, l'éloquence, la prudence, le zèle, l'humilité"
-      ],
-      "verse_end": 12,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul énumère ces exhortations en 1 Timothée 4.13-16 selon cet enchaînement logique.",
-      "chapter": 4,
-      "reference": "1 Timothée 4.13-16",
-      "items": [
-        "Appliquer-toi à la lecture, à l'exhortation et à l'enseignement",
-        "Ne pas négliger le don reçu par prophétie et l'imposition des mains",
-        "Veiller sur toi-même et sur ton enseignement",
-        "Persévérer dans ces choses"
-      ],
-      "prompt": "Remettez dans l'ordre les actions que Paul demande à Timothée d'accomplir, selon le passage.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Lis 1 Timothée 4.13-16 en suivant l'ordre des exhortations.",
-      "verse_start": 13,
-      "id": "1Tim-04-005",
-      "tags": [
-        "ministère",
-        "Timothée",
-        "exhortation"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 16,
-      "difficulty": 2
-    },
-    {
-      "explanation": "En 1 Timothée 4.6-8, Paul décrit cette progression de l'enseignement à la piété personnelle.",
-      "chapter": 4,
-      "reference": "1 Timothée 4.6-8",
-      "items": [
-        "Exposer ces choses aux frères",
-        "Être nourri des paroles de la foi et de la bonne doctrine",
-        "Repousser les contes profanes et absurdes",
-        "T'exercer à la piété"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes de la formation spirituelle que Paul présente à Timothée.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Lis 1 Timothée 4.6-8 et observe l'enchaînement des verbes.",
-      "verse_start": 6,
-      "id": "1Tim-04-006",
-      "tags": [
-        "ministère",
-        "piété",
-        "Timothée"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Timothée doit exhorter le vieillard comme un père, sans le réprimander rudement (1 Timothée 5.1).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.1-2",
-      "prompt": "Comment Paul demande-t-il à Timothée d'exhorter les hommes âgés ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Commence par les vieillards et la manière de les exhorter.",
-      "verse_start": 1,
-      "id": "1Tim-05-001",
-      "tags": [
-        "exhortation",
-        "relations"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Avec rudesse et fermeté",
-        "Comme un père",
-        "En les ignorant",
-        "En les punissant publiquement"
-      ],
-      "verse_end": 2,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Ils doivent d'abord pratiquer la piété envers leur famille et rendre à leurs parents ce qu'ils ont reçu (1 Timothée 5.4).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.3-4",
-      "prompt": "Quel devoir premier incombe aux enfants ou petits-enfants d'une veuve, selon 1 Timothée 5.4 ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 3,
-      "id": "1Tim-05-002",
-      "tags": [
-        "famille",
-        "veuves"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Payer les dettes du défunt",
-        "Exercer la piété envers leur propre famille",
-        "Partir s'installer dans une autre ville",
-        "Vendre les biens de la veuve"
-      ],
-      "verse_end": 4,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul écrit qu'elle est morte, quoique vivante (1 Timothée 5.6).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.5-6",
-      "prompt": "Vrai ou faux : selon Paul, une veuve qui vit dans les plaisirs est spirituellement morte, même si elle est vivante.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 5,
-      "id": "1Tim-05-003",
-      "tags": [
-        "veuves",
-        "vie spirituelle"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 6,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul déclare qu'il a renié la foi et qu'il est pire qu'un infidèle (1 Timothée 5.8).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.8",
-      "prompt": "Vrai ou faux : celui qui ne prend pas soin des siens, surtout de sa famille, est pire qu'un infidèle.",
-      "type": "true_false",
-      "answer": true,
-      "passage_hint": null,
-      "verse_start": 8,
-      "id": "1Tim-05-004",
-      "tags": [
-        "famille",
-        "foi"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 8,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul précise qu'elle doit avoir au moins soixante ans (1 Timothée 5.9).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.9-10",
-      "prompt": "Pour être inscrite sur le rôle, une veuve ne doit pas avoir moins de ____ ans.",
-      "type": "fill_fact",
       "answer": 2,
-      "passage_hint": null,
-      "verse_start": 9,
-      "id": "1Tim-05-005",
+      "explanation": "1 Timothée 1.5 : Le but du commandement, c’est une charité venant d’un cœur pur, d’une bonne conscience, et d’une foi sincère. Juste avant, le texte dit : et de ne pas s’attacher à des fables et à des généalogies sans fin, qui produisent des discussions plutôt qu’elles n’avancent l’œuvre de …",
       "tags": [
-        "veuves",
-        "conditions"
+        "mcq"
       ],
-      "book_id": "1Tim",
       "choices": [
-        "quarante",
-        "cinquante",
-        "soixante",
-        "soixante-dix"
-      ],
-      "verse_end": 10,
-      "difficulty": 2
+        "L’Écriture dit",
+        "Paul apôtre de Jésus Christ par ordre de Dieu notre",
+        "D’une foi sincère",
+        "Jésus-Christ homme"
+      ]
     },
     {
-      "explanation": "Paul explique que la volupté les détache du Christ, elles veulent se marier et violent leur premier engagement (1 Timothée 5.11-12).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.11-13",
-      "prompt": "Pourquoi Paul conseille-t-il de ne pas inscrire les jeunes veuves sur le rôle ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Regarde les versets sur les jeunes veuves.",
-      "verse_start": 11,
-      "id": "1Tim-05-006",
-      "tags": [
-        "veuves",
-        "engagement"
-      ],
+      "id": "1Tim-01-002",
       "book_id": "1Tim",
-      "choices": [
-        "Elles sont trop riches pour être aidées",
-        "Elles risquent de se détourner du Christ et de se remarier",
-        "Elles ont déjà trop d'enfants",
-        "Elles refusent de prier"
-      ],
-      "verse_end": 13,
-      "difficulty": 3
-    },
-    {
-      "explanation": "Paul demande que les jeunes se marient, dirigent leur maison et ne donnent aucune occasion de médire (1 Timothée 5.14).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.14-15",
-      "prompt": "Associe chaque mot à son rôle dans la pensée de Paul sur les jeunes veuves.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Mariage",
-          "right": "Vocation légitime pour les jeunes"
-        },
-        {
-          "left": "Maison",
-          "right": "Responsabilité à diriger"
-        },
-        {
-          "left": "Médisance",
-          "right": "À éviter pour ne pas donner prise à l'adversaire"
-        }
-      ],
-      "verse_start": 14,
-      "id": "1Tim-05-007",
-      "tags": [
-        "mariage",
-        "conduite"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 15,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul lui conseille au contraire de faire usage d'un peu de vin à cause de son estomac (1 Timothée 5.23).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.22-23",
-      "prompt": "Vrai ou faux : Paul interdit à Timothée de boire le moindre vin.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
-      "verse_start": 22,
-      "id": "1Tim-05-008",
-      "tags": [
-        "conseil personnel"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 23,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul conseille à Timothée un peu de vin pour son estomac et ses fréquentes maladies (1 Timothée 5.23).",
-      "chapter": 5,
-      "reference": "1 Timothée 5.22-23",
-      "prompt": "Pourquoi Paul autorise-t-il Timothée à boire un peu de vin, alors qu'il lui demande par ailleurs de rester pur ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": "Lis la fin du verset 22 et le verset 23 ; l'accent porte sur la santé de Timothée.",
-      "verse_start": 22,
-      "id": "1Tim-05-009",
-      "tags": [
-        "Timothée",
-        "santé",
-        "vin",
-        "pastorale"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Parce que l'eau de la région est impropre à la consommation",
-        "À cause de son estomac et de ses fréquentes indispositions",
-        "Pour fêter la fin de sa mission à Éphèse",
-        "Parce que le vin était offert au temple lors des fêtes"
-      ],
-      "verse_end": 23,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul part du gain de la piété contentée, puis rappelle notre arrivée et notre départ nus (1 Timothée 6.6-8).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.6-8",
-      "items": [
-        "La piété avec le contentement est une grande source de gain",
-        "Nous n'avons rien apporté dans le monde",
-        "Nous ne pouvons rien en emporter",
-        "La nourriture et le vêtement suffisent"
-      ],
-      "prompt": "Remets dans l'ordre les éléments du raisonnement de Paul sur la piété et le contentement.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Le contentement est ici présenté comme un gain.",
-      "verse_start": 6,
-      "id": "1Tim-06-001",
-      "tags": [
-        "contentement",
-        "piété",
-        "raisonnement"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 8,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Paul demande d'abord de fuir, puis de rechercher les vertus, puis de combattre et de saisir la vie éternelle (1 Timothée 6.11-12).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.11-12",
-      "items": [
-        "Fuir ces choses",
-        "Rechercher la justice et la piété",
-        "Combattre le bon combat de la foi",
-        "Saisir la vie éternelle"
-      ],
-      "prompt": "Place ces exhortations adressées à Timothée dans l'ordre où Paul les énonce.",
-      "type": "order_events",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": null,
-      "verse_start": 11,
-      "id": "1Tim-06-002",
-      "tags": [
-        "exhortation",
-        "Timothée",
-        "vie éternelle"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 12,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul dit que c'est l'amour de l'argent qui est une racine de tous les maux (1 Timothée 6.10).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.10",
-      "prompt": "Vrai ou faux : Paul affirme que l'argent est en soi la racine de tous les maux.",
-      "type": "true_false",
-      "answer": false,
-      "passage_hint": null,
+      "chapter": 1,
       "verse_start": 10,
-      "id": "1Tim-06-003",
-      "tags": [
-        "argent",
-        "racine des maux"
-      ],
-      "book_id": "1Tim",
       "verse_end": 10,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Ces titres décrivent la souveraineté et la majesté de Dieu (1 Timothée 6.15-16).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.15-16",
-      "prompt": "Associe chaque titre divin à ce qu'il exprime dans ce passage.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
+      "reference": "1 Timothée 1.10",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « les impudiques les infâmes les », Tout ce qui est contraire à la saine doctrine ?",
       "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Le bienheureux et seul souverain",
-          "right": "Dieu manifesté en son temps"
-        },
-        {
-          "left": "Le roi des rois",
-          "right": "Sa souveraineté universelle"
-        },
-        {
-          "left": "Celui qui habite une lumière inaccessible",
-          "right": "Son mystère et sa transcendance"
-        }
-      ],
-      "verse_start": 15,
-      "id": "1Tim-06-004",
+      "answer": true,
+      "explanation": "1 Timothée 1.10 : les impudiques, les infâmes, les voleurs d’hommes, les menteurs, les parjures, et tout ce qui est contraire à la saine doctrine, Juste avant, le texte dit : sachant bien que la loi n’est pas faite pour le juste, mais pour les méchants et les rebelles, les impies et les pécheurs, les irréligieu…",
       "tags": [
-        "titres divins",
-        "souveraineté"
-      ],
-      "book_id": "1Tim",
-      "verse_end": 16,
-      "difficulty": 2
+        "true_false"
+      ]
     },
     {
-      "explanation": "Paul oriente les riches vers Dieu et vers les bonnes œuvres (1 Timothée 6.17-19).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.17-19",
-      "prompt": "Relie chaque recommandation adressée aux riches à son objet.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "passage_hint": null,
-      "pairs": [
-        {
-          "left": "Ne pas être orgueilleux",
-          "right": "Ne pas placer sa confiance dans les richesses"
-        },
-        {
-          "left": "Mettre son espérance en Dieu",
-          "right": "Il donne toutes choses avec abondance"
-        },
-        {
-          "left": "Faire du bien et être riche en bonnes œuvres",
-          "right": "S'amasser un trésor solide pour l'avenir"
-        }
-      ],
-      "verse_start": 17,
-      "id": "1Tim-06-005",
-      "tags": [
-        "riches",
-        "générosité"
-      ],
+      "id": "1Tim-01-003",
       "book_id": "1Tim",
-      "verse_end": 19,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul demande à Timothée de garder le dépôt de la saine doctrine (1 Timothée 6.20).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.20",
-      "prompt": "Quel est le dépôt que Paul demande à Timothée de garder ?",
-      "type": "mcq",
-      "answer": 0,
-      "passage_hint": null,
-      "verse_start": 20,
-      "id": "1Tim-06-006",
-      "tags": [
-        "dépôt",
-        "Timothée"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "La doctrine saine confiée à l'Église",
-        "Les biens de la communauté",
-        "Les lettres de Paul",
-        "Le temple de Jérusalem"
-      ],
-      "verse_end": 20,
-      "difficulty": 1
-    },
-    {
-      "explanation": "Ceux qui veulent s'enrichir tombent dans la tentation, le piège et la ruine (1 Timothée 6.9).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.9-10",
-      "prompt": "Selon Paul, que produit le désir de s'enrichir chez ceux qui s'y livrent ?",
-      "type": "mcq",
-      "answer": 1,
-      "passage_hint": null,
-      "verse_start": 9,
-      "id": "1Tim-06-007",
-      "tags": [
-        "richesse",
-        "tentation"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Une vie d'abondance et de paix",
-        "La tentation, le piège et la ruine",
-        "Une meilleure compréhension des Écritures",
-        "Une reconnaissance publique"
-      ],
-      "verse_end": 10,
-      "difficulty": 2
-    },
-    {
-      "explanation": "Paul évoque la belle confession de Jésus devant Ponce Pilate (1 Timothée 6.13).",
-      "chapter": 6,
-      "reference": "1 Timothée 6.13",
-      "prompt": "Paul rappelle que Jésus fit une belle confession devant Ponce ____.",
-      "type": "fill_fact",
-      "answer": 0,
-      "passage_hint": null,
+      "chapter": 1,
       "verse_start": 13,
-      "id": "1Tim-06-008",
-      "tags": [
-        "Passion",
-        "Ponce Pilate"
-      ],
-      "book_id": "1Tim",
-      "choices": [
-        "Pilate",
-        "Hérode",
-        "Caïphe",
-        "Félix"
-      ],
       "verse_end": 13,
-      "difficulty": 2
+      "reference": "1 Timothée 1.13",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 Timothée 1.13 : en m’établissant dans le ministère, moi qui étais auparavant un blasphémateur, un persécuteur, un homme violent. Mais j’ai obtenu miséricorde, parce que j’agissais par ignorance, dans l’incrédulité; Juste avant, le texte dit : Je rends grâces à celui qui m’a fortifié, à Jésus-Christ notre Seigneur, de ce qu’il m’a jugé fidèle,",
+      "tags": [
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "en m établissant dans",
+          "right": "Dans l’incrédulité"
+        },
+        {
+          "left": "et la grâce de",
+          "right": "Avec la foi et la charité qui est en Jésus-Christ"
+        },
+        {
+          "left": "C est une parole",
+          "right": "Dont je suis le premier"
+        }
+      ]
+    },
+    {
+      "id": "1Tim-01-004",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Timothée 1.14",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et la grâce de notre », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 1.14 : et la grâce de notre Seigneur a surabondé, avec la foi et la charité qui est en Jésus-Christ. Juste avant, le texte dit : en m’établissant dans le ministère, moi qui étais auparavant un blasphémateur, un persécuteur, un homme violent. Mais j’ai obtenu miséric…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-01-005",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "1 Timothée 1.15",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 Timothée 1.15 : C’est une parole certaine et entièrement digne d’être reçue, que Jésus-Christ est venu dans le monde pour sauver les pécheurs, dont je suis le premier. Juste avant, le texte dit : et la grâce de notre Seigneur a surabondé, avec la foi et la charité qui est en Jésus-Christ.",
+      "tags": [
+        "order_events"
+      ],
+      "items": [
+        "C’est une parole certaine et entièrement digne d’être reçue",
+        "J’ai obtenu miséricorde",
+        "Au roi des siècles"
+      ]
+    },
+    {
+      "id": "1Tim-01-006",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "1 Timothée 1.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais j ai obtenu miséricorde » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 1.16 : Mais j’ai obtenu miséricorde, afin que Jésus-Christ fît voir en moi le premier toute sa longanimité, pour que je servisse d’exemple à ceux qui croiraient en lui pour la vie éternelle. Juste avant, le texte dit : C’est une parole certaine et entièrement digne d’être reçue, que Jésus-Christ est venu dans le monde pour sauver les pécheurs, dont je su…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Selon les prophéties faites précédemment à ton sujet",
+        "En gardant la foi et une bonne conscience",
+        "Ils ont fait naufrage par rapport à la foi",
+        "Afin que Jésus-Christ fît voir en moi le premier toute sa longanimité"
+      ]
+    },
+    {
+      "id": "1Tim-01-007",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "1 Timothée 1.17",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « immortel invisible seul Dieu soient » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Timothée 1.17 : Au roi des siècles, immortel, invisible, seul Dieu, soient honneur et gloire, aux siècles des siècles! Amen! Juste avant, le texte dit : Mais j’ai obtenu miséricorde, afin que Jésus-Christ fît voir en moi le premier toute sa longanimité, pour que je servisse d’exemple à ceu…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Selon les prophéties faites précédemment à ton sujet",
+        "Tu combattes le bon combat",
+        "Aux siècles des siècles",
+        "Le commandement que je t’adresse"
+      ]
+    },
+    {
+      "id": "1Tim-03-008",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "1 Timothée 3.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « au vin ni violent mais », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 3.3 : Il faut qu’il ne soit ni adonné au vin, ni violent, mais indulgent, pacifique, désintéressé. Juste avant, le texte dit : Il faut donc que l’évêque soit irréprochable, mari d’une seule femme, sobre, modéré, réglé dans sa conduite, hospitalier, propre à l’ense…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-03-009",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "1 Timothée 3.16",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Et sans contredit le mystère » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 3.16 : Et, sans contredit, le mystère de la piété est grand: celui qui a été manifesté en chair, justifié par l’Esprit, vu des anges, prêché aux Gentils, cru dans le monde, élevé dans la gloire. Juste avant, le texte dit : mais afin que tu saches, si je tarde, comment il faut se conduire dans la maison de Dieu, qui est l’Église du Dieu vivant, la colonne et …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ponce",
+        "Gentils",
+        "Adam",
+        "Eve"
+      ]
+    },
+    {
+      "id": "1Tim-04-010",
+      "book_id": "1Tim",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Timothée 4.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais l Esprit dit expressément » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 4.1 : Mais l’Esprit dit expressément que, dans les derniers temps, quelques-uns abandonneront la foi, pour s’attacher à des esprits séducteurs et à des doctrines de démons, Juste avant, le texte dit : Et, sans contredit, le mystère de la piété est grand: celui qui a été manifesté en chair, justifié par l’Esprit, vu des anges, prêché aux…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Tout ce que Dieu a créé est bon",
+        "Pourvu qu’on le prenne avec actions de grâces",
+        "Parce que tout est sanctifié par la parole de Dieu et par la prière",
+        "Pour s’attacher à des esprits séducteurs et à des doctrines de démons"
+      ]
+    },
+    {
+      "id": "1Tim-04-011",
+      "book_id": "1Tim",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Timothée 4.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « pas le don qui est » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Timothée 4.14 : Ne néglige pas le don qui est en toi, et qui t’a été donné par prophétie avec l’imposition des mains de l’assemblée des anciens. Juste avant, le texte dit : Jusqu’à ce que je vienne, applique-toi à la lecture, à l’exhortation, à l’enseignement.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Donne-toi tout entier à elles",
+        "Afin que tes progrès soient évidents pour tous",
+        "Ne néglige pas le don qui est en toi",
+        "Occupe-toi de ces choses"
+      ]
+    },
+    {
+      "id": "1Tim-06-012",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "1 Timothée 6.5",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « les vaines discussions d hommes », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 6.5 : les vaines discussions d’hommes corrompus d’entendement, privés de la vérité, et croyant que la piété est une source de gain. Juste avant, le texte dit : il est enflé d’orgueil, il ne sait rien, et il a la maladie des questions oiseuses et des disputes de mots, d’où naissent l’envie, les qu…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-06-013",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "1 Timothée 6.7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « apporté dans le monde et » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 6.7 : car nous n’avons rien apporté dans le monde, et il est évident que nous n’en pouvons rien emporter; Juste avant, le texte dit : C’est, en effet, une grande source de gain que la piété avec le contentement;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ceux qui veulent s’enrichir tombent dans la tentation",
+        "L’amour de l’argent est une racine de tous les maux",
+        "Se sont égarés loin de la foi",
+        "Il est évident que nous n’en pouvons rien emporter"
+      ]
+    },
+    {
+      "id": "1Tim-06-014",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "1 Timothée 6.9",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « dans le piège et dans » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 6.9 : Mais ceux qui veulent s’enrichir tombent dans la tentation, dans le piège, et dans beaucoup de désirs insensés et pernicieux qui plongent les hommes dans la ruine et la perdition. Juste avant, le texte dit : si donc nous avons la nourriture et le vêtement, cela nous suffira.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Se sont jetés eux-mêmes dans bien des tourments",
+        "Ceux qui veulent s’enrichir tombent dans la tentation",
+        "L’amour de l’argent est une racine de tous les maux",
+        "Se sont égarés loin de la foi"
+      ]
+    },
+    {
+      "id": "1Tim-06-015",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Timothée 6.10",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car l amour de l », Se sont jetés eux-mêmes dans bien des tourments ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 6.10 : Car l’amour de l’argent est une racine de tous les maux; et quelques-uns, en étant possédés, se sont égarés loin de la foi, et se sont jetés eux-mêmes dans bien des tourments. Juste avant, le texte dit : Mais ceux qui veulent s’enrichir tombent dans la tentation, dans le piège, et dans beaucoup de désirs insensés et pernicieux qui plongent…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-06-016",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "1 Timothée 6.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « qui seul possède l immortalité », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 6.16 : qui seul possède l’immortalité, qui habite une lumière inaccessible, que nul homme n’a vu ni ne peut voir, à qui appartiennent l’honneur et la puissance éternelle. Amen! Juste avant, le texte dit : que manifestera en son temps le bienheureux et seul souverain, le roi des rois, et le Seigneur des seigneurs,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-06-017",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "1 Timothée 6.18",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Recommande leur de faire du » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 6.18 : Recommande-leur de faire du bien, d’être riches en bonnes œuvres, d’avoir de la libéralité, de la générosité, Juste avant, le texte dit : Recommande aux riches du présent siècle de ne pas être orgueilleux, et de ne pas mettre leur espérance dans des richesses incertaines, ma…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "D’avoir de la libéralité",
+        "Afin de saisir la vie véritable",
+        "En évitant les discours vains et profanes",
+        "Qui se sont ainsi détournés de la foi"
+      ]
+    },
+    {
+      "id": "1Tim-06-018",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "1 Timothée 6.19",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et de s amasser ainsi » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 6.19 : et de s’amasser ainsi pour l’avenir un trésor placé sur un fondement solide, afin de saisir la vie véritable. Juste avant, le texte dit : Recommande-leur de faire du bien, d’être riches en bonnes œuvres, d’avoir de la libéralité, de la générosité,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "En évitant les discours vains et profanes",
+        "Qui se sont ainsi détournés de la foi",
+        "Que la grâce soit avec vous",
+        "Afin de saisir la vie véritable"
+      ]
+    },
+    {
+      "id": "1Tim-06-019",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "1 Timothée 6.20",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « O Timothée garde le dépôt », En évitant les discours vains et profanes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 6.20 : O Timothée, garde le dépôt, en évitant les discours vains et profanes, Juste avant, le texte dit : et de s’amasser ainsi pour l’avenir un trésor placé sur un fondement solide, afin de saisir la vie véritable.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-01-020",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Timothée 1.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et la grâce de notre » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 1.14 : et la grâce de notre Seigneur a surabondé, avec la foi et la charité qui est en Jésus-Christ. Juste avant, le texte dit : en m’établissant dans le ministère, moi qui étais auparavant un blasphémateur, un persécuteur, un homme violent. Mais j’ai obtenu miséric…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Dont je suis le premier",
+        "Avec la foi et la charité qui est en Jésus-Christ",
+        "C’est une parole certaine et entièrement digne d’être reçue",
+        "Que Jésus-Christ est venu dans le monde pour sauver les pécheurs"
+      ]
+    },
+    {
+      "id": "1Tim-01-021",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "1 Timothée 1.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est une parole certaine » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 1.15 : C’est une parole certaine et entièrement digne d’être reçue, que Jésus-Christ est venu dans le monde pour sauver les pécheurs, dont je suis le premier. Juste avant, le texte dit : et la grâce de notre Seigneur a surabondé, avec la foi et la charité qui est en Jésus-Christ.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Dont je suis le premier",
+        "J’ai obtenu miséricorde",
+        "Au roi des siècles",
+        "Soient honneur et gloire"
+      ]
+    },
+    {
+      "id": "1Tim-01-022",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "1 Timothée 1.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais j ai obtenu miséricorde », Afin que Jésus-Christ fît voir en moi le premier toute sa longanimité ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 1.16 : Mais j’ai obtenu miséricorde, afin que Jésus-Christ fît voir en moi le premier toute sa longanimité, pour que je servisse d’exemple à ceux qui croiraient en lui pour la vie éternelle. Juste avant, le texte dit : C’est une parole certaine et entièrement digne d’être reçue, que Jésus-Christ est venu dans le monde pour sauver les pécheurs, dont je su…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-03-023",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "1 Timothée 3.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « au vin ni violent mais » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Timothée 3.3 : Il faut qu’il ne soit ni adonné au vin, ni violent, mais indulgent, pacifique, désintéressé. Juste avant, le texte dit : Il faut donc que l’évêque soit irréprochable, mari d’une seule femme, sobre, modéré, réglé dans sa conduite, hospitalier, propre à l’ense…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si quelqu’un ne sait pas diriger sa propre maison",
+        "Comment prendra-t-il soin de l’Église de Dieu",
+        "Il faut qu’il ne soit ni adonné au vin",
+        "Il faut qu’il dirige bien sa propre maison"
+      ]
+    },
+    {
+      "id": "1Tim-03-024",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "1 Timothée 3.11",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les femmes de même doivent » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Timothée 3.11 : Les femmes, de même, doivent être honnêtes, non médisantes, sobres, fidèles en toutes choses. Juste avant, le texte dit : Qu’on les éprouve d’abord, et qu’ils exercent ensuite leur ministère, s’ils sont sans reproche.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Diriger bien leurs enfants et leurs propres maisons",
+        "Une grande assurance dans la foi en Jésus-Christ",
+        "Fidèles en toutes choses",
+        "Les diacres doivent être maris d’une seule femme"
+      ]
+    },
+    {
+      "id": "1Tim-01-025",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Timothée 1.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « apôtre de Jésus Christ par » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Timothée 1.1 : Paul, apôtre de Jésus-Christ, par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Éphèse",
+        "Hyménée",
+        "Paul",
+        "Macédoine"
+      ]
+    },
+    {
+      "id": "1Tim-01-026",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "1 Timothée 1.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « ils veulent être docteurs de », Ni ce qu’ils affirment ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 1.7 : ils veulent être docteurs de la loi, et ils ne comprennent ni ce qu’ils disent, ni ce qu’ils affirment. Juste avant, le texte dit : Quelques-uns, s’étant détournés de ces choses, se sont égarés dans de vains discours;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-02-027",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Timothée 2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J exhorte donc avant toutes » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 2.1 : J’exhorte donc, avant toutes choses, à faire des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes, Juste avant, le texte dit : De ce nombre sont Hyménée et Alexandre, que j’ai livrés à Satan, afin qu’ils apprennent à ne pas blasphémer.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Cela est bon et agréable devant Dieu notre Sauveur",
+        "Pour tous les hommes",
+        "Afin que nous menions une vie paisible et tranquille",
+        "En toute piété et honnêteté"
+      ]
+    },
+    {
+      "id": "1Tim-02-028",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Timothée 2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « pour les rois et pour » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 2.2 : pour les rois et pour tous ceux qui sont élevés en dignité, afin que nous menions une vie paisible et tranquille, en toute piété et honnêteté. Juste avant, le texte dit : J’exhorte donc, avant toutes choses, à faire des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "En toute piété et honnêteté",
+        "Cela est bon et agréable devant Dieu notre Sauveur",
+        "Il y a un seul Dieu",
+        "Aussi un seul médiateur entre Dieu et les hommes"
+      ]
+    },
+    {
+      "id": "1Tim-02-029",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "1 Timothée 2.3",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Cela est bon et », Cela est bon et agréable devant Dieu notre Sauveur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 2.3 : Cela est bon et agréable devant Dieu notre Sauveur, Juste avant, le texte dit : pour les rois et pour tous ceux qui sont élevés en dignité, afin que nous menions une vie paisible et tranquille, en toute piété et honnê…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-02-030",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Timothée 2.10",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « mais qu elles se parent », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 2.10 : mais qu’elles se parent de bonnes œuvres, comme il convient à des femmes qui font profession de servir Dieu. Juste avant, le texte dit : Je veux aussi que les femmes, vêtues d’une manière décente, avec pudeur et modestie, ne se parent ni de tresses, ni d’or, ni de perles, n…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-03-031",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Timothée 3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il faut donc que l » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 3.2 : Il faut donc que l’évêque soit irréprochable, mari d’une seule femme, sobre, modéré, réglé dans sa conduite, hospitalier, propre à l’enseignement. Juste avant, le texte dit : Cette parole est certaine: Si quelqu’un aspire à la charge d’évêque, il désire une œuvre excellente.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "L’Écriture dit",
+        "Jésus-Christ homme",
+        "Paul apôtre de Jésus Christ par ordre de Dieu notre",
+        "Propre à l’enseignement"
+      ]
+    },
+    {
+      "id": "1Tim-03-032",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "1 Timothée 3.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « car si quelqu un ne » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 3.5 : car si quelqu’un ne sait pas diriger sa propre maison, comment prendra-t-il soin de l’Église de Dieu? Juste avant, le texte dit : Il faut qu’il dirige bien sa propre maison, et qu’il tienne ses enfants dans la soumission et dans une parfaite honnêteté;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Comment prendra-t-il soin de l’Église de Dieu",
+        "Il ne faut pas qu’il soit un nouveau converti",
+        "De peur qu’enflé d’orgueil il ne tombe sous le jugement du diable",
+        "Il faut aussi qu’il reçoive un bon témoignage de ceux du dehors"
+      ]
+    },
+    {
+      "id": "1Tim-03-033",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "1 Timothée 3.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il faut aussi qu il », Afin de ne pas tomber dans l’opprobre et dans les pièges du diable ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 3.7 : Il faut aussi qu’il reçoive un bon témoignage de ceux du dehors, afin de ne pas tomber dans l’opprobre et dans les pièges du diable. Juste avant, le texte dit : Il ne faut pas qu’il soit un nouveau converti, de peur qu’enflé d’orgueil il ne tombe sous le jugement du diable.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-04-034",
+      "book_id": "1Tim",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "1 Timothée 4.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « En exposant ces choses aux » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Timothée 4.6 : En exposant ces choses aux frères, tu seras un bon ministre de Jésus-Christ, nourri des paroles de la foi et de la bonne doctrine que tu as exactement suivie. Juste avant, le texte dit : parce que tout est sanctifié par la parole de Dieu et par la prière.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Exerce-toi à la piété",
+        "L’exercice corporel est utile à peu de chose",
+        "Tu seras un bon ministre de Jésus-Christ",
+        "Repousse les contes profanes et absurdes"
+      ]
+    },
+    {
+      "id": "1Tim-04-035",
+      "book_id": "1Tim",
+      "chapter": 4,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Timothée 4.10",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous travaillons en effet et », Principalement des croyants ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 4.10 : Nous travaillons, en effet, et nous combattons, parce que nous mettons notre espérance dans le Dieu vivant, qui est le Sauveur de tous les hommes, principalement des croyants. Juste avant, le texte dit : C’est là une parole certaine et entièrement digne d’être reçue.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-05-036",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "1 Timothée 5.6",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais celle qui vit dans », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 5.6 : Mais celle qui vit dans les plaisirs est morte, quoique vivante. Juste avant, le texte dit : Celle qui est véritablement veuve, et qui est demeurée dans l’isolement, met son espérance en Dieu et persévère nuit et jour dans les sup…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-05-037",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Timothée 5.10",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « qu elle soit recommandable par » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 5.10 : qu’elle soit recommandable par de bonnes œuvres, ayant élevé des enfants, exercé l’hospitalité, lavé les pieds des saints, secouru les malheureux, pratiqué toute espèce de bonne œuvre. Juste avant, le texte dit : Qu’une veuve, pour être inscrite sur le rôle, n’ait pas moins de soixante ans, qu’elle ait été femme d’un seul mari,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Elles veulent se marier",
+        "Pratiqué toute espèce de bonne œuvre",
+        "Refuse les jeunes veuves",
+        "Lorsque la volupté les détache du Christ"
+      ]
+    },
+    {
+      "id": "1Tim-05-038",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Timothée 5.14",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je veux donc que les » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 5.14 : Je veux donc que les jeunes se marient, qu’elles aient des enfants, qu’elles dirigent leur maison, qu’elles ne donnent à l’adversaire aucune occasion de médire; Juste avant, le texte dit : Avec cela, étant oisives, elles apprennent à aller de maison en maison; et non seulement elles sont oisives, mais encore causeuses et int…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Afin qu’elle puisse assister celles qui sont véritablement veuves",
+        "Qu’elles ne donnent à l’adversaire aucune occasion de médire",
+        "Déjà quelques-unes se sont détournées pour suivre Satan",
+        "Que l’Église n’en soit point chargée"
+      ]
+    },
+    {
+      "id": "1Tim-06-039",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Timothée 6.13",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je te recommande devant Dieu » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 6.13 : Je te recommande, devant Dieu qui donne la vie à toutes choses, et devant Jésus-Christ, qui fit une belle confession devant Ponce Pilate, de garder le commandement, Juste avant, le texte dit : Combats le bon combat de la foi, saisis la vie éternelle, à laquelle tu as été appelé, et pour laquelle tu as fait une belle confession e…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Satan",
+        "Ponce",
+        "Hyménée",
+        "Alexandre"
+      ]
+    },
+    {
+      "id": "1Tim-06-040",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "1 Timothée 6.15",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « que manifestera en son temps » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 6.15 : que manifestera en son temps le bienheureux et seul souverain, le roi des rois, et le Seigneur des seigneurs, Juste avant, le texte dit : et de vivre sans tache, sans reproche, jusqu’à l’apparition de notre Seigneur Jésus-Christ,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Qui seul possède l’immortalité",
+        "Qui habite une lumière inaccessible",
+        "Que nul homme n’a vu ni ne peut voir",
+        "Le Seigneur des seigneurs"
+      ]
+    },
+    {
+      "id": "1Tim-01-041",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Timothée 1.1",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Paul apôtre de », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 1.1 : Paul, apôtre de Jésus-Christ, par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-01-042",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Timothée 1.12",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je rends grâces à celui », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 1.12 : Je rends grâces à celui qui m’a fortifié, à Jésus-Christ notre Seigneur, de ce qu’il m’a jugé fidèle, Juste avant, le texte dit : conformément à l’Évangile de la gloire du Dieu bienheureux, Évangile qui m’a été confié.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-01-043",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "1 Timothée 1.20",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « et Alexandre que j ai » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 1.20 : De ce nombre sont Hyménée et Alexandre, que j’ai livrés à Satan, afin qu’ils apprennent à ne pas blasphémer. Juste avant, le texte dit : en gardant la foi et une bonne conscience. Cette conscience, quelques-uns l’ont perdue, et ils ont fait naufrage par rapport à la foi.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Macédoine",
+        "Éphèse",
+        "Alexandre",
+        "Hyménée"
+      ]
+    },
+    {
+      "id": "1Tim-02-044",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Timothée 2.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « pour les rois et pour », En toute piété et honnêteté ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 2.2 : pour les rois et pour tous ceux qui sont élevés en dignité, afin que nous menions une vie paisible et tranquille, en toute piété et honnêteté. Juste avant, le texte dit : J’exhorte donc, avant toutes choses, à faire des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-02-045",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "1 Timothée 2.8",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je veux donc que les », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 2.8 : Je veux donc que les hommes prient en tout lieu, en élevant des mains pures, sans colère ni mauvaises pensées. Juste avant, le texte dit : et pour lequel j’ai été établi prédicateur et apôtre, je dis la vérité, je ne mens pas, chargé d’instruire les païens dans la foi et la v…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-02-046",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "1 Timothée 2.11",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Que la femme écoute l » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 2.11 : Que la femme écoute l’instruction en silence, avec une entière soumission. Juste avant, le texte dit : mais qu’elles se parent de bonnes œuvres, comme il convient à des femmes qui font profession de servir Dieu.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je ne permets pas à la femme d’enseigner",
+        "Ni de prendre de l’autorité sur l’homme",
+        "Elle doit demeurer dans le silence",
+        "Avec une entière soumission"
+      ]
+    },
+    {
+      "id": "1Tim-03-047",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "1 Timothée 3.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « car si quelqu un ne », Comment prendra-t-il soin de l’Église de Dieu ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 3.5 : car si quelqu’un ne sait pas diriger sa propre maison, comment prendra-t-il soin de l’Église de Dieu? Juste avant, le texte dit : Il faut qu’il dirige bien sa propre maison, et qu’il tienne ses enfants dans la soumission et dans une parfaite honnêteté;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-04-048",
+      "book_id": "1Tim",
+      "chapter": 4,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "1 Timothée 4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « parce que tout est » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 4.5 : parce que tout est sanctifié par la parole de Dieu et par la prière. Juste avant, le texte dit : Car tout ce que Dieu a créé est bon, et rien ne doit être rejeté, pourvu qu’on le prenne avec actions de grâces,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "En exposant ces choses aux frères",
+        "Tu seras un bon ministre de Jésus-Christ",
+        "Repousse les contes profanes et absurdes",
+        "Parce que tout est sanctifié par la parole de Dieu et par la prière"
+      ]
+    },
+    {
+      "id": "1Tim-01-049",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Timothée 1.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « mon enfant légitime en la » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 1.2 : à Timothée, mon enfant légitime en la foi: que la grâce, la miséricorde et la paix, te soient données de la part de Dieu le Père et de Jésus-Christ notre Seigneur! Juste avant, le texte dit : Paul, apôtre de Jésus-Christ, par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Alexandre",
+        "Timothée",
+        "Éphèse",
+        "Hyménée"
+      ]
+    },
+    {
+      "id": "1Tim-02-050",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Timothée 2.12",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je ne permets pas à » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "1 Timothée 2.12 : Je ne permets pas à la femme d’enseigner, ni de prendre de l’autorité sur l’homme; mais elle doit demeurer dans le silence. Juste avant, le texte dit : Que la femme écoute l’instruction en silence, avec une entière soumission.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ce n’est pas Adam qui a été séduit",
+        "C’est la femme qui",
+        "Elle doit demeurer dans le silence",
+        "Adam a été formé le premier"
+      ]
+    },
+    {
+      "id": "1Tim-02-051",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Timothée 2.13",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « a été formé le premier » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 2.13 : Car Adam a été formé le premier, Eve ensuite; Juste avant, le texte dit : Je ne permets pas à la femme d’enseigner, ni de prendre de l’autorité sur l’homme; mais elle doit demeurer dans le silence.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Satan",
+        "Adam",
+        "Hyménée",
+        "Alexandre"
+      ]
+    },
+    {
+      "id": "1Tim-02-052",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Timothée 2.14",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « et ce n est pas », S’est rendue coupable de transgression ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 2.14 : et ce n’est pas Adam qui a été séduit, c’est la femme qui, séduite, s’est rendue coupable de transgression. Juste avant, le texte dit : Car Adam a été formé le premier, Eve ensuite;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-03-053",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "1 Timothée 3.10",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Qu on les éprouve d » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 3.10 : Qu’on les éprouve d’abord, et qu’ils exercent ensuite leur ministère, s’ils sont sans reproche. Juste avant, le texte dit : conservant le mystère de la foi dans une conscience pure.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Fidèles en toutes choses",
+        "Les diacres doivent être maris d’une seule femme",
+        "Diriger bien leurs enfants et leurs propres maisons",
+        "S’ils sont sans reproche"
+      ]
+    },
+    {
+      "id": "1Tim-03-054",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Timothée 3.12",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les diacres doivent être maris » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 3.12 : Les diacres doivent être maris d’une seule femme, et diriger bien leurs enfants et leurs propres maisons; Juste avant, le texte dit : Les femmes, de même, doivent être honnêtes, non médisantes, sobres, fidèles en toutes choses.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Avec l’espérance d’aller bientôt vers toi",
+        "Diriger bien leurs enfants et leurs propres maisons",
+        "Une grande assurance dans la foi en Jésus-Christ",
+        "Je t’écris ces choses"
+      ]
+    },
+    {
+      "id": "1Tim-03-055",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Timothée 3.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « car ceux qui remplissent convenablement », Une grande assurance dans la foi en Jésus-Christ ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 3.13 : car ceux qui remplissent convenablement leur ministère s’acquièrent un rang honorable, et une grande assurance dans la foi en Jésus-Christ. Juste avant, le texte dit : Les diacres doivent être maris d’une seule femme, et diriger bien leurs enfants et leurs propres maisons;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-05-056",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Timothée 5.1",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ne réprimande pas rudement le », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 5.1 : Ne réprimande pas rudement le vieillard, mais exhorte-le comme un père; exhorte les jeunes gens comme des frères, Juste avant, le texte dit : Veille sur toi-même et sur ton enseignement; persévère dans ces choses, car, en agissant ainsi, tu te sauveras toi-même, et tu sauveras c…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-05-057",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "1 Timothée 5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si une veuve a des » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 5.4 : Si une veuve a des enfants ou des petits-enfants, qu’ils apprennent avant tout à exercer la piété envers leur propre famille, et à rendre à leurs parents ce qu’ils ont reçu d’eux; car cela est agréable à Dieu. Juste avant, le texte dit : Honore les veuves qui sont véritablement veuves.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Celle qui est véritablement veuve",
+        "Qui est demeurée dans l’isolement",
+        "Celle qui vit dans les plaisirs est morte",
+        "Cela est agréable à Dieu"
+      ]
+    },
+    {
+      "id": "1Tim-05-058",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "1 Timothée 5.9",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Qu une veuve pour être », Qu’elle ait été femme d’un seul mari ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 5.9 : Qu’une veuve, pour être inscrite sur le rôle, n’ait pas moins de soixante ans, qu’elle ait été femme d’un seul mari, Juste avant, le texte dit : Si quelqu’un n’a pas soin des siens, et principalement de ceux de sa famille, il a renié la foi, et il est pire qu’un infidèle.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-05-059",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "1 Timothée 5.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Avec cela étant oisives elles », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 5.13 : Avec cela, étant oisives, elles apprennent à aller de maison en maison; et non seulement elles sont oisives, mais encore causeuses et intrigantes, disant ce qu’il ne faut pas dire. Juste avant, le texte dit : et se rendent coupables en ce qu’elles violent leur premier engagement.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-05-060",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "1 Timothée 5.16",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si quelque fidèle homme ou » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "1 Timothée 5.16 : Si quelque fidèle, homme ou femme, a des veuves, qu’il les assiste, et que l’Église n’en soit point chargée, afin qu’elle puisse assister celles qui sont véritablement veuves. Juste avant, le texte dit : car déjà quelques-unes se sont détournées pour suivre Satan.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Surtout ceux qui travaillent à la prédication et à l’enseignement",
+        "Tu n’emmuselleras point le bœuf quand il foule le grain",
+        "L’ouvrier mérite son salaire",
+        "Afin qu’elle puisse assister celles qui sont véritablement veuves"
+      ]
+    },
+    {
+      "id": "1Tim-05-061",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "1 Timothée 5.19",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ne reçois point d accusation » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 5.19 : Ne reçois point d’accusation contre un ancien, si ce n’est sur la déposition de deux ou trois témoins. Juste avant, le texte dit : Car l’Écriture dit: Tu n’emmuselleras point le bœuf quand il foule le grain. Et l’ouvrier mérite son salaire.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Si ce n’est sur la déposition de deux ou trois témoins",
+        "N’ait pas moins de soixante ans",
+        "Paul apôtre de Jésus Christ par ordre de Dieu notre",
+        "À Timothée mon enfant légitime en la foi que la"
+      ]
+    },
+    {
+      "id": "1Tim-06-062",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Timothée 6.1",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Que tous ceux qui sont », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 6.1 : Que tous ceux qui sont sous le joug de la servitude regardent leurs maîtres comme dignes de tout honneur, afin que le nom de Dieu et la doctrine ne soient pas blasphémés. Juste avant, le texte dit : De même, les bonnes œuvres sont manifestes, et celles qui ne le sont pas ne peuvent rester cachées.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-06-063",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Timothée 6.14",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et de vivre sans tache » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 6.14 : et de vivre sans tache, sans reproche, jusqu’à l’apparition de notre Seigneur Jésus-Christ, Juste avant, le texte dit : Je te recommande, devant Dieu qui donne la vie à toutes choses, et devant Jésus-Christ, qui fit une belle confession devant Ponce Pilate,…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jusqu’à l’apparition de notre Seigneur Jésus-Christ",
+        "Que manifestera en son temps le bienheureux et seul souverain",
+        "Le Seigneur des seigneurs",
+        "Qui seul possède l’immortalité"
+      ]
+    },
+    {
+      "id": "1Tim-06-064",
+      "book_id": "1Tim",
+      "chapter": 6,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "1 Timothée 6.21",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et les disputes de la » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 6.21 : et les disputes de la fausse science dont font profession quelques-uns, qui se sont ainsi détournés de la foi. Que la grâce soit avec vous! Juste avant, le texte dit : O Timothée, garde le dépôt, en évitant les discours vains et profanes,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je te rappelle l’exhortation que je te fis",
+        "Que la grâce soit avec vous",
+        "Mon enfant légitime en la foi",
+        "La miséricorde et la paix"
+      ]
+    },
+    {
+      "id": "1Tim-01-065",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Timothée 1.2",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « à Timothée mon enfant légitime », La miséricorde et la paix ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 1.2 : à Timothée, mon enfant légitime en la foi: que la grâce, la miséricorde et la paix, te soient données de la part de Dieu le Père et de Jésus-Christ notre Seigneur! Juste avant, le texte dit : Paul, apôtre de Jésus-Christ, par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-01-066",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "1 Timothée 1.3",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Je te rappelle l’exhortation que je te fis, à mon départ pour la ____, lorsque je t’engageai à rester à Éphèse, afin de recommander à certaines personnes de ne pas enseigner d’autres doctrines,",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 1.3 : Je te rappelle l’exhortation que je te fis, à mon départ pour la Macédoine, lorsque je t’engageai à rester à Éphèse, afin de recommander à certaines personnes de ne pas enseigner d’autres doctrines, Juste avant, le texte dit : à Timothée, mon enfant légitime en la foi: que la grâce, la miséricorde et la paix, te soient données de la part de Dieu le Père et de Jé…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Macédoine",
+        "Hyménée",
+        "Alexandre",
+        "Satan"
+      ]
+    },
+    {
+      "id": "1Tim-01-067",
+      "book_id": "1Tim",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "1 Timothée 1.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous n ignorons pas que », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 1.8 : Nous n’ignorons pas que la loi est bonne, pourvu qu’on en fasse un usage légitime, Juste avant, le texte dit : ils veulent être docteurs de la loi, et ils ne comprennent ni ce qu’ils disent, ni ce qu’ils affirment.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-02-068",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "1 Timothée 2.9",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je veux aussi que les » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 2.9 : Je veux aussi que les femmes, vêtues d’une manière décente, avec pudeur et modestie, ne se parent ni de tresses, ni d’or, ni de perles, ni d’habits somptueux, Juste avant, le texte dit : Je veux donc que les hommes prient en tout lieu, en élevant des mains pures, sans colère ni mauvaises pensées.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Paul apôtre de Jésus Christ par ordre de Dieu notre",
+        "Ni d’habits somptueux",
+        "L’Écriture dit",
+        "Jésus-Christ homme"
+      ]
+    },
+    {
+      "id": "1Tim-02-069",
+      "book_id": "1Tim",
+      "chapter": 2,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "1 Timothée 2.14",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "et ce n’est pas ____ qui a été séduit, c’est la femme qui, séduite, s’est rendue coupable de transgression.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "1 Timothée 2.14 : et ce n’est pas Adam qui a été séduit, c’est la femme qui, séduite, s’est rendue coupable de transgression. Juste avant, le texte dit : Car Adam a été formé le premier, Eve ensuite;",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Adam",
+        "Alexandre",
+        "Satan",
+        "Eve"
+      ]
+    },
+    {
+      "id": "1Tim-03-070",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "1 Timothée 3.1",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Cette parole est certaine Si », Par ordre de Dieu notre Sauveur et de Jésus-Christ notre espérance ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "1 Timothée 3.1 : Cette parole est certaine: Si quelqu’un aspire à la charge d’évêque, il désire une œuvre excellente. Juste avant, le texte dit : Elle sera néanmoins sauvée en devenant mère, si elle persévère avec modestie dans la foi, dans la charité, et dans la sainteté.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-03-071",
+      "book_id": "1Tim",
+      "chapter": 3,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "1 Timothée 3.12",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Les diacres doivent être maris », Diriger bien leurs enfants et leurs propres maisons ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "1 Timothée 3.12 : Les diacres doivent être maris d’une seule femme, et diriger bien leurs enfants et leurs propres maisons; Juste avant, le texte dit : Les femmes, de même, doivent être honnêtes, non médisantes, sobres, fidèles en toutes choses.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "1Tim-05-072",
+      "book_id": "1Tim",
+      "chapter": 5,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "1 Timothée 5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « les femmes âgées comme des » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "1 Timothée 5.2 : les femmes âgées comme des mères, celles qui sont jeunes comme des sœurs, en toute pureté. Juste avant, le texte dit : Ne réprimande pas rudement le vieillard, mais exhorte-le comme un père; exhorte les jeunes gens comme des frères,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "À rendre à leurs parents ce qu’ils ont reçu d’eux",
+        "Celles qui sont jeunes comme des sœurs",
+        "Honore les veuves qui sont véritablement veuves",
+        "Si une veuve a des enfants ou des petits-enfants"
+      ]
     }
   ]
 }

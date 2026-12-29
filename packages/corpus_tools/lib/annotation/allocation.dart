@@ -29,7 +29,8 @@ import 'package:domain/config/parametres.dart';
 ///
 /// 2 : corpus 0.2.0, lexique relu (LUM-022) : 1 279 versets changent de
 /// niveau dans 38 livres, et Néhémie passe de 9 à 8 niveaux.
-const int versionAllocation = 2;
+/// 3 : corpus 0.2.4, banque de questions des 66 livres.
+const int versionAllocation = 3;
 
 /// Nombre maximal de niveaux d'un livre (ANN-ALLOC-1).
 const int nbNiveauxMax = 10;

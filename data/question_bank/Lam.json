@@ -1,1087 +1,2456 @@
 {
   "book_id": "Lam",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Lam-01-001",
-      "prompt": "Au début du livre, à quelle figure féminine la ville de Jérusalem est-elle comparée ?",
-      "reference": "Lamentations 1.1",
-      "verse_start": 1,
-      "choices": [
-        "Une veuve",
-        "Une reine captive",
-        "Une prophétesse",
-        "Une servante fugitive"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Jérusalem est assise solitaire, semblable à une veuve (Lamentations 1.1).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Jérusalem",
-        "comparaison"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Lam-01-002",
-      "prompt": "Qui, selon le verset 2, ne console plus la ville qui pleure durant la nuit ?",
-      "reference": "Lamentations 1.2",
-      "verse_start": 2,
-      "choices": [
-        "Ses anciens",
-        "Ceux qui l'aimaient",
-        "Ses prophètes",
-        "Ses gardes"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Nul de ceux qui l'aimaient ne la console (Lamentations 1.2).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "consolation",
-        "deuil"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 3,
-      "answer": 1,
-      "id": "Lam-01-003",
-      "prompt": "Où Juda habite-t-il selon le verset 3, sans y trouver de repos ?",
-      "reference": "Lamentations 1.3",
-      "verse_start": 3,
-      "choices": [
-        "Dans le désert",
-        "Au milieu des nations",
-        "Sur les montagnes de Basan",
-        "Dans le pays d'Édom"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Juda habite au milieu des nations sans trouver de repos (Lamentations 1.3).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "exil",
-        "Juda"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Lam-01-004",
-      "prompt": "Pourquoi les chemins de Sion sont-ils en deuil selon le verset 4 ?",
-      "reference": "Lamentations 1.4",
-      "verse_start": 4,
-      "choices": [
-        "Parce qu'on ne va plus aux fêtes",
-        "Parce qu'une peste sévit",
-        "Parce que les récoltes ont échoué",
-        "Parce que la route est coupée par l'ennemi"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Les chemins de Sion sont dans le deuil car on ne va plus aux fêtes (Lamentations 1.4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Sion",
-        "fêtes"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 5,
-      "answer": true,
-      "id": "Lam-01-005",
-      "prompt": "Vrai ou faux : selon le verset 5, l'Éternel a humilié Jérusalem à cause de la multitude de ses péchés.",
-      "reference": "Lamentations 1.5",
-      "verse_start": 5,
-      "type": "true_false",
-      "book_id": "Lam",
-      "explanation": "L'Éternel l'a humiliée à cause de la multitude de ses péchés (Lamentations 1.5).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "péché",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 6,
-      "answer": false,
-      "id": "Lam-01-006",
-      "prompt": "Vrai ou faux : au verset 6, les chefs de Sion sont comparés à des lions rugissant de force.",
-      "reference": "Lamentations 1.6",
-      "verse_start": 6,
-      "type": "true_false",
-      "book_id": "Lam",
-      "explanation": "Les chefs sont comparés à des cerfs sans force qui ne trouvent pas de pâture (Lamentations 1.6).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Sion",
-        "image"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-01-007",
-      "pairs": [
-        {
-          "left": "Jérusalem",
-          "right": "Se souvient de ses biens passés"
-        },
-        {
-          "left": "Ses ennemis",
-          "right": "Rient de sa chute"
-        },
-        {
-          "left": "Son peuple",
-          "right": "Tombé sans secours"
-        }
-      ],
-      "prompt": "Associe chaque élément de la ville ou de son peuple à sa situation au verset 7 ou 8.",
-      "reference": "Lamentations 1.7",
-      "verse_start": 7,
-      "type": "match_pairs",
-      "book_id": "Lam",
-      "explanation": "Jérusalem se souvient de ses biens, ses ennemis rient de sa chute et son peuple tombe sans secours (Lamentations 1.7).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Jérusalem",
-        "ennemis"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 12,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Lam-01-008",
-      "items": [
-        "Le peuple cherche du pain",
-        "Il donne ses choses précieuses pour de la nourriture",
-        "La ville s'adresse aux passants",
-        "Elle demande que l'on voie sa douleur"
-      ],
-      "prompt": "Remets dans l'ordre les étapes décrites dans les versets 11 et 12 de la détresse de la ville.",
-      "reference": "Lamentations 1.11-12",
-      "verse_start": 11,
-      "type": "order_events",
-      "book_id": "Lam",
-      "explanation": "Le peuple cherche du pain, donne ses biens, puis la ville appelle les passants à voir sa douleur (Lamentations 1.11-12).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "détresse",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 15,
-      "answer": 0,
-      "id": "Lam-01-009",
-      "prompt": "Le Seigneur a foulé au pressoir la vierge, fille de ____.",
-      "reference": "Lamentations 1.15",
-      "verse_start": 15,
-      "choices": [
-        "Juda",
-        "Benjamin",
-        "Lévi",
-        "Éphraïm"
-      ],
-      "type": "fill_fact",
-      "book_id": "Lam",
-      "explanation": "La vierge foulée au pressoir est la fille de Juda (Lamentations 1.15).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Juda",
-        "pressoir"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 1,
-      "answer": [
-        0,
-        1,
-        2
-      ],
       "id": "Lam-02-001",
-      "pairs": [
-        {
-          "left": "la fille de Sion",
-          "right": "la communauté de Jérusalem"
-        },
-        {
-          "left": "la magnificence d'Israël",
-          "right": "la gloire du peuple"
-        },
-        {
-          "left": "son marchepied",
-          "right": "le temple, lieu de la présence divine"
-        }
-      ],
-      "prompt": "Associez chaque image ou expression de Lamentations 2.1 à ce qu'elle désigne dans le verset.",
-      "reference": "Lamentations 2.1",
-      "verse_start": 1,
-      "type": "match_pairs",
       "book_id": "Lam",
-      "explanation": "Le verset décrit la colère divine qui fait tomber la gloire de Jérusalem (Lamentations 2.1).",
-      "difficulty": 2,
-      "passage_hint": "Lamentations 2.1",
-      "tags": [
-        "Lamentations",
-        "image",
-        "colère"
-      ]
-    },
-    {
       "chapter": 2,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Lam-02-002",
-      "prompt": "Dans Lamentations 2.2, qui a détruit sans pitié les demeures de Jacob ?",
-      "reference": "Lamentations 2.2",
-      "verse_start": 2,
-      "choices": [
-        "Les Babyloniens",
-        "Le Seigneur",
-        "Les rois de Juda",
-        "Les prophètes"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Le texte affirme explicitement que c'est le Seigneur qui a détruit sans pitié les demeures de Jacob (Lamentations 2.2).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "Dieu",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Lam-02-003",
-      "prompt": "Selon Lamentations 2.3-4, quelle image illustre la colère ardente de Dieu contre Jacob ?",
-      "reference": "Lamentations 2.3-4",
-      "verse_start": 3,
-      "choices": [
-        "Des flammes de feu qui dévorent de tous côtés",
-        "Une pluie abondante qui inonde la vallée",
-        "Un vent d'est qui dessèche les récoltes",
-        "Une source qui jaillit dans le désert"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Le Seigneur allume dans Jacob des flammes de feu qui dévorent tout alentour (Lamentations 2.3).",
-      "difficulty": 2,
-      "passage_hint": "Lamentations 2.3",
-      "tags": [
-        "Lamentations",
-        "feu",
-        "colère"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 12,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-02-004",
-      "items": [
-        "Les enfants demandent du blé et du vin à leurs mères",
-        "Les enfants tombent comme des blessés dans les rues",
-        "Ils rendent l'âme sur le sein de leurs mères"
-      ],
-      "prompt": "Mettez dans l'ordre les étapes décrites dans Lamentations 2.11-12, de la plus ancienne à la plus récente.",
-      "reference": "Lamentations 2.11-12",
-      "verse_start": 11,
-      "type": "order_events",
-      "book_id": "Lam",
-      "explanation": "Le récit suit la faim qui pousse les enfants à réclamer du pain, puis à défaillir dans les rues et enfin à mourir (Lamentations 2.12).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "famine",
-        "enfants"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 14,
-      "answer": false,
-      "id": "Lam-02-005",
-      "prompt": "Vrai ou faux : selon Lamentations 2.14, les prophètes de Jérusalem ont dévoilé l'iniquité du peuple afin de détourner la captivité.",
-      "reference": "Lamentations 2.14",
-      "verse_start": 14,
-      "type": "true_false",
-      "book_id": "Lam",
-      "explanation": "Le verset dit qu'ils n'ont pas mis à nu l'iniquité et ont donné des oracles mensongers (Lamentations 2.14).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "prophètes",
-        "faux prophètes"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 20,
-      "answer": 0,
-      "id": "Lam-02-006",
-      "prompt": "Lamentations 2.20 : des sacrificateurs et des prophètes ont été massacrés dans le ____ du Seigneur.",
-      "reference": "Lamentations 2.20",
-      "verse_start": 20,
-      "choices": [
-        "sanctuaire",
-        "jardin",
-        "marché",
-        "désert"
-      ],
-      "type": "fill_fact",
-      "book_id": "Lam",
-      "explanation": "Le verset mentionne le massacre des sacrificateurs et des prophètes dans le sanctuaire du Seigneur (Lamentations 2.20).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "sanctuaire",
-        "massacre"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 7,
-      "answer": 0,
-      "id": "Lam-02-007",
-      "prompt": "Dans Lamentations 2.6-7, quel objet du culte le Seigneur a-t-il dédaigné et repoussé ?",
-      "reference": "Lamentations 2.6-7",
-      "verse_start": 6,
-      "choices": [
-        "L'autel et le sanctuaire",
-        "La table des pains de proposition",
-        "Le chandelier d'or",
-        "L'arche de l'alliance"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Le Seigneur a dédaigné son autel et repoussé son sanctuaire (Lamentations 2.7).",
-      "difficulty": 2,
-      "passage_hint": "Lamentations 2.7",
-      "tags": [
-        "Lamentations",
-        "culte",
-        "sanctuaire"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 16,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-02-008",
-      "pairs": [
-        {
-          "left": "les passants",
-          "right": "le spectacle de la ruine qui les moque"
-        },
-        {
-          "left": "les ennemis ouvrent la bouche",
-          "right": "des paroles de raillerie"
-        },
-        {
-          "left": "ils disent: nous l'avons engloutie",
-          "right": "la joie de l'ennemi devant la chute de la ville"
-        }
-      ],
-      "prompt": "Associez chaque groupe ou geste de Lamentations 2.15-16 à sa signification.",
-      "reference": "Lamentations 2.15-16",
       "verse_start": 15,
-      "type": "match_pairs",
-      "book_id": "Lam",
-      "explanation": "Les passants et les ennemis se moquent de Jérusalem détruite (Lamentations 2.15-16).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "moquerie",
-        "ennemis"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 22,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-02-009",
-      "items": [
-        "Tu as appelé de toutes parts l'épouvante comme à un jour de fête",
-        "Les enfants et les vieillards sont couchés par terre dans les rues",
-        "Mon ennemi a consumé ceux que j'avais soignés et élevés"
-      ],
-      "prompt": "Mettez dans l'ordre les événements évoqués dans Lamentations 2.21-22, du plus général au plus personnel.",
-      "reference": "Lamentations 2.21-22",
-      "verse_start": 21,
-      "type": "order_events",
-      "book_id": "Lam",
-      "explanation": "Le texte passe de l'épouvante générale aux morts dans les rues puis à la perte des enfants du poète (Lamentations 2.21-22).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "épouvante",
-        "deuil"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Lam-03-001",
-      "prompt": "Selon Lamentations 3.2, vers quoi le locuteur dit-il avoir été conduit par Dieu ?",
-      "reference": "Lamentations 3.2",
-      "verse_start": 2,
-      "choices": [
-        "Vers les ténèbres et non la lumière",
-        "Vers la mer Rouge",
-        "Vers le désert de Thébaïde",
-        "Vers la montagne de Sion"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Le verset évoque une conduite dans les ténèbres plutôt que dans la lumière (Lamentations 3.2).",
+      "verse_end": 15,
+      "reference": "Lamentations 2.15",
       "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "image",
-        "souffrance"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 3,
-      "answer": false,
-      "id": "Lam-03-002",
-      "prompt": "Vrai ou faux : selon Lamentations 3.3, Dieu tourne et retourne sa main contre le locuteur durant la nuit seulement.",
-      "reference": "Lamentations 3.3",
-      "verse_start": 3,
       "type": "true_false",
-      "book_id": "Lam",
-      "explanation": "Le texte dit « tout le jour », et non la nuit (Lamentations 3.3).",
-      "difficulty": 2,
+      "prompt": "Vrai ou faux : lorsque « Tous les passants battent des », La joie de toute la terre ?",
       "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 2.15 : Tous les passants battent des mains sur toi, Ils sifflent, ils secouent la tête contre la fille de Jérusalem: Est-ce là cette ville qu’on appelait une beauté parfaite, La joie de toute la terre? Juste avant, le texte dit : Tes prophètes ont eu pour toi des visions vaines et fausses; Ils n’ont pas mis à nu ton iniquité, Afin de détourner de toi la captivité; …",
       "tags": [
-        "detail",
-        "texte"
+        "true_false"
       ]
     },
     {
-      "chapter": 3,
-      "verse_end": 4,
-      "answer": 1,
-      "id": "Lam-03-003",
-      "prompt": "Quelles parties du corps Lamentations 3.4 décrit-il comme affaiblies ou brisées ?",
-      "reference": "Lamentations 3.4",
-      "verse_start": 4,
-      "choices": [
-        "Les yeux et les oreilles",
-        "La chair, la peau et les os",
-        "Les mains et les pieds",
-        "Le cœur et le foie"
-      ],
-      "type": "mcq",
+      "id": "Lam-03-002",
       "book_id": "Lam",
-      "explanation": "Le verset mentionne la chair, la peau et les os (Lamentations 3.4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "detail",
-        "souffrance"
-      ]
-    },
-    {
       "chapter": 3,
-      "verse_end": 5,
-      "answer": 1,
-      "id": "Lam-03-004",
-      "prompt": "Avec quoi le locuteur dit-il être environné en Lamentations 3.5 ?",
-      "reference": "Lamentations 3.5",
-      "verse_start": 5,
-      "choices": [
-        "De lumière et de joie",
-        "De poison et de douleur",
-        "De fleurs et de parfums",
-        "De vignes et d'oliviers"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Il dit avoir été environné de poison et de douleur (Lamentations 3.5).",
-      "difficulty": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Lamentations 3.8",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
       "passage_hint": null,
-      "tags": [
-        "image",
-        "detail"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 11,
       "answer": [
         0,
         1,
         2
       ],
-      "id": "Lam-03-005",
+      "explanation": "Lamentations 3.8 : J’ai beau crier et implorer du secours, Il ne laisse pas accès à ma prière. Juste avant, le texte dit : Il m’a entouré d’un mur, pour que je ne sorte pas; Il m’a donné de pesantes chaînes.",
+      "tags": [
+        "match_pairs"
+      ],
       "pairs": [
         {
-          "left": "Un ours en embuscade",
-          "right": "Un danger caché qui guette"
+          "left": "J ai beau crier",
+          "right": "Il ne laisse pas accès à ma prière"
         },
         {
-          "left": "Un lion dans un lieu caché",
-          "right": "Une menace prédatrice et silencieuse"
+          "left": "Il m a rassasié",
+          "right": "Il m’a enivré d’absinthe"
         },
         {
-          "left": "Des voies détournées",
-          "right": "Un chemin perverti ou égaré"
+          "left": "Quand je pense à",
+          "right": "A l’absinthe et au poison"
         }
-      ],
-      "prompt": "Associez chaque image à son sens dans Lamentations 3.10-11.",
-      "reference": "Lamentations 3.10-11",
-      "verse_start": 10,
-      "type": "match_pairs",
-      "book_id": "Lam",
-      "explanation": "Ces images décrivent Dieu comme un prédateur guettant, puis un chemin détourné (Lamentations 3.10-11).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "image",
-        "texte"
       ]
     },
     {
-      "chapter": 3,
-      "verse_end": 26,
-      "answer": true,
-      "id": "Lam-03-006",
-      "prompt": "Vrai ou faux : selon Lamentations 3.25-26, il est bon d'attendre en silence le secours de l'Éternel.",
-      "reference": "Lamentations 3.25-26",
-      "verse_start": 25,
-      "type": "true_false",
+      "id": "Lam-03-003",
       "book_id": "Lam",
-      "explanation": "Ce passage affirme qu'il est bon d'attendre en silence le secours de l'Éternel (Lamentations 3.26).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "doctrine",
-        "espérance"
-      ]
-    },
-    {
       "chapter": 3,
-      "verse_end": 48,
-      "answer": 0,
-      "id": "Lam-03-007",
-      "prompt": "Le locuteur pleure sur la ruine de la ____ de son peuple.",
-      "reference": "Lamentations 3.48",
-      "verse_start": 48,
-      "choices": [
-        "fille",
-        "maison",
-        "porte",
-        "tour"
-      ],
-      "type": "fill_fact",
-      "book_id": "Lam",
-      "explanation": "Lamentations 3.48 évoque la ruine de la fille de mon peuple, désignant Jérusalem.",
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Lamentations 3.15",
       "difficulty": 1,
-      "passage_hint": "Cherchez la phrase sur les torrents d'eau qui coulent des yeux.",
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il m a rassasié d », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.15 : Il m’a rassasié d’amertume, Il m’a enivré d’absinthe. Juste avant, le texte dit : Je suis pour tout mon peuple un objet de raillerie, Chaque jour l’objet de leurs chansons.",
       "tags": [
-        "Lamentations",
-        "chagrin",
-        "Jérusalem"
+        "true_false"
       ]
     },
     {
+      "id": "Lam-03-004",
+      "book_id": "Lam",
       "chapter": 3,
-      "verse_end": 57,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Lamentations 3.19",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
       "answer": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "id": "Lam-03-008",
+      "explanation": "Lamentations 3.19 : Quand je pense à ma détresse et à ma misère, A l’absinthe et au poison; Juste avant, le texte dit : Et j’ai dit: Ma force est perdue, Je n’ai plus d’espérance en l’Éternel!",
+      "tags": [
+        "order_events"
+      ],
       "items": [
-        "Les eaux inondent sa tête et il pense être perdu",
-        "Il invoque le nom de l'Éternel du fond de la fosse",
-        "Dieu entend sa voix et ne ferme pas l'oreille",
-        "Dieu s'approche au jour de l'appel et dit de ne pas craindre"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes de la prière du locuteur au fond de la fosse.",
-      "reference": "Lamentations 3.54-57",
-      "verse_start": 54,
-      "type": "order_events",
-      "book_id": "Lam",
-      "explanation": "Lamentations 3.54-57 suit cet enchaînement : détresse, invocation, écoute divine puis parole de réconfort.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "prière",
-        "délivrance"
+        "Quand je pense à ma détresse et à ma misère",
+        "Voici ce que je veux repasser en mon cœur",
+        "Les bontés de l’Éternel ne sont pas épuisées"
       ]
     },
     {
+      "id": "Lam-03-005",
+      "book_id": "Lam",
       "chapter": 3,
-      "verse_end": 65,
-      "answer": 0,
-      "id": "Lam-03-009",
-      "prompt": "Selon Lamentations 3.64, que fera l'Éternel à ceux qui persécutent le locuteur ?",
-      "reference": "Lamentations 3.64-65",
-      "verse_start": 64,
-      "choices": [
-        "Il leur donnera un salaire selon l'œuvre de leurs mains",
-        "Il leur accordera le pardon sans condition",
-        "Il les protégera de toute épreuve",
-        "Il les mettra à l'écart du temple"
-      ],
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Lamentations 3.21",
+      "difficulty": 1,
       "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Lamentations 3.64 affirme que l'Éternel donnera un salaire selon l'œuvre de leurs mains.",
-      "difficulty": 2,
-      "passage_hint": "Regardez le verset qui parle d'un salaire donné par l'Éternel.",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Voici ce que je veux » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 3.21 : Voici ce que je veux repasser en mon cœur, Ce qui me donnera de l’espérance. Juste avant, le texte dit : Quand mon âme s’en souvient, Elle est abattue au-dedans de moi.",
       "tags": [
-        "Lamentations",
-        "jugement",
-        "justice divine"
+        "mcq"
+      ],
+      "choices": [
+        "Ce qui me donnera de l’espérance",
+        "Les bontés de l’Éternel ne sont pas épuisées",
+        "Ses compassions ne sont pas à leur terme",
+        "Elles se renouvellent chaque matin"
       ]
     },
     {
-      "chapter": 4,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Lam-04-001",
-      "prompt": "À quoi les nobles fils de Sion sont-ils comparés, avec amertume, dans ce verset ?",
-      "reference": "Lamentations 4.2",
-      "verse_start": 2,
-      "choices": [
-        "À des vases de terre, ouvrage du potier",
-        "À des pierres précieuses taillées",
-        "À des pierres de rivière polies",
-        "À des colonnes de bronze"
-      ],
-      "type": "mcq",
+      "id": "Lam-03-006",
       "book_id": "Lam",
-      "explanation": "Estimés autrefois comme de l'or pur, ils sont désormais regardés comme des vases de terre, ouvrage du potier (Lamentations 4.2).",
-      "difficulty": 2,
+      "chapter": 3,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Lamentations 3.22",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les bontés de l Éternel » ?",
       "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 3.22 : Les bontés de l’Éternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme; Juste avant, le texte dit : Voici ce que je veux repasser en mon cœur, Ce qui me donnera de l’espérance.",
       "tags": [
-        "Lamentations",
-        "comparaison",
+        "mcq"
+      ],
+      "choices": [
+        "Elles se renouvellent chaque matin",
+        "Que ta fidélité est grande",
+        "L’Éternel est mon partage",
+        "Ses compassions ne sont pas à leur terme"
+      ]
+    },
+    {
+      "id": "Lam-03-007",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 30,
+      "verse_end": 30,
+      "reference": "Lamentations 3.30",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il présentera la joue à » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 3.30 : Il présentera la joue à celui qui le frappe, Il se rassasiera d’opprobres. Juste avant, le texte dit : Il mettra sa bouche dans la poussière, Sans perdre toute espérance;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il a compassion selon sa grande miséricorde",
+        "Quand on foule aux pieds Tous les captifs du pays",
+        "Quand on viole la justice humaine A la face du Très-Haut",
+        "Il se rassasiera d’opprobres"
+      ]
+    },
+    {
+      "id": "Lam-03-008",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 32,
+      "verse_end": 32,
+      "reference": "Lamentations 3.32",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais lorsqu il afflige Il » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 3.32 : Mais, lorsqu’il afflige, Il a compassion selon sa grande miséricorde; Juste avant, le texte dit : Car le Seigneur Ne rejette pas à toujours.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Quand on fait tort à autrui dans sa cause",
+        "Il a compassion selon sa grande miséricorde",
+        "Quand on foule aux pieds Tous les captifs du pays",
+        "Quand on viole la justice humaine A la face du Très-Haut"
+      ]
+    },
+    {
+      "id": "Lam-03-009",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 39,
+      "verse_end": 39,
+      "reference": "Lamentations 3.39",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Pourquoi l homme vivant se », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.39 : Pourquoi l’homme vivant se plaindrait-il? Que chacun se plaigne de ses propres péchés. Juste avant, le texte dit : N’est-ce pas de la volonté du Très-Haut que viennent Les maux et les biens?",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-010",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 41,
+      "verse_end": 41,
+      "reference": "Lamentations 3.41",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « nos c urs et nos » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 3.41 : Élevons nos cœurs et nos mains Vers Dieu qui est au ciel: Juste avant, le texte dit : Recherchons nos voies et sondons, Et retournons à l’Éternel;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Élevons nos cœurs et nos mains Vers Dieu qui est au ciel",
+        "Tu t’es caché dans ta colère",
+        "Tu nous as poursuivis",
+        "Tu as tué sans miséricorde"
+      ]
+    },
+    {
+      "id": "Lam-03-011",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 53,
+      "verse_end": 53,
+      "reference": "Lamentations 3.53",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils ont voulu anéantir ma » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 3.53 : Ils ont voulu anéantir ma vie dans une fosse, Et ils ont jeté des pierres sur moi. Juste avant, le texte dit : Ils m’ont donné la chasse comme à un oiseau, Ceux qui sont à tort mes ennemis.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils ont jeté des pierres sur moi",
+        "Les eaux ont inondé ma tête",
+        "J’ai invoqué ton nom",
+        "Du fond de la fosse"
+      ]
+    },
+    {
+      "id": "Lam-03-012",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 54,
+      "verse_end": 54,
+      "reference": "Lamentations 3.54",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je disais Je suis perdu », Les eaux ont inondé ma tête ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.54 : Les eaux ont inondé ma tête; Je disais: Je suis perdu! Juste avant, le texte dit : Ils ont voulu anéantir ma vie dans une fosse, Et ils ont jeté des pierres sur moi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-013",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Lamentations 4.9",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ceux qui périssent par l », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 4.9 : Ceux qui périssent par l’épée sont plus heureux Que ceux qui périssent par la faim, Qui tombent exténués, Privés du fruit des champs. Juste avant, le texte dit : Leur aspect est plus sombre que le noir; On ne les reconnaît pas dans les rues; Ils ont la peau collée sur les os, Sèche comme du bois.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-014",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Lamentations 4.20",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Celui qui nous faisait respirer » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 4.20 : Celui qui nous faisait respirer, l’oint de l’Éternel, A été pris dans leurs fosses, Lui de qui nous disions: Nous vivrons sous son ombre parmi les nations. Juste avant, le texte dit : Nos persécuteurs étaient plus légers Que les aigles du ciel; Ils nous ont poursuivis sur les montagnes, Ils nous ont dressé des embûches …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Nous vivrons sous son ombre parmi les nations",
+        "Habitante du pays d’Uts",
+        "Vers toi aussi passera la coupe",
+        "Tu seras mise à nu"
+      ]
+    },
+    {
+      "id": "Lam-04-015",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Lamentations 4.21",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Réjouis toi tressaille d allégresse » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 4.21 : Réjouis-toi, tressaille d’allégresse, fille d’Édom, Habitante du pays d’Uts! Vers toi aussi passera la coupe; Tu t’enivreras, et tu seras mise à nu. Juste avant, le texte dit : Celui qui nous faisait respirer, l’oint de l’Éternel, A été pris dans leurs fosses, Lui de qui nous disions: Nous vivrons sous son ombre …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Sion",
+        "Jérusalem",
+        "Édom"
+      ]
+    },
+    {
+      "id": "Lam-05-016",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Lamentations 5.16",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « La couronne de notre tête », Parce que nous avons péché ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 5.16 : La couronne de notre tête est tombée! Malheur à nous, parce que nous avons péché! Juste avant, le texte dit : La joie a disparu de nos cœurs, Le deuil a remplacé nos danses.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-017",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Lamentations 3.15",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il m a rassasié d » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 3.15 : Il m’a rassasié d’amertume, Il m’a enivré d’absinthe. Juste avant, le texte dit : Je suis pour tout mon peuple un objet de raillerie, Chaque jour l’objet de leurs chansons.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il m’a couvert de cendre",
+        "Tu m’as enlevé la paix",
+        "Il m’a enivré d’absinthe",
+        "Il a brisé mes dents avec des cailloux"
+      ]
+    },
+    {
+      "id": "Lam-03-018",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Lamentations 3.19",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Quand je pense à ma » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 3.19 : Quand je pense à ma détresse et à ma misère, A l’absinthe et au poison; Juste avant, le texte dit : Et j’ai dit: Ma force est perdue, Je n’ai plus d’espérance en l’Éternel!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Elle est abattue au-dedans de moi",
+        "Voici ce que je veux repasser en mon cœur",
+        "A l’absinthe et au poison",
+        "Quand mon âme s’en souvient"
+      ]
+    },
+    {
+      "id": "Lam-03-019",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Lamentations 3.21",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Voici ce que je veux », Ce qui me donnera de l’espérance ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.21 : Voici ce que je veux repasser en mon cœur, Ce qui me donnera de l’espérance. Juste avant, le texte dit : Quand mon âme s’en souvient, Elle est abattue au-dedans de moi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-020",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 24,
+      "verse_end": 24,
+      "reference": "Lamentations 3.24",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « L Éternel est mon partage », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.24 : L’Éternel est mon partage, dit mon âme; C’est pourquoi je veux espérer en lui. Juste avant, le texte dit : Elles se renouvellent chaque matin. Oh! Que ta fidélité est grande!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-021",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 27,
+      "verse_end": 27,
+      "reference": "Lamentations 3.27",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il est bon pour l » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 3.27 : Il est bon pour l’homme De porter le joug dans sa jeunesse. Juste avant, le texte dit : Il est bon d’attendre en silence Le secours de l’Éternel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Parce que l’Éternel le lui impose",
+        "Il mettra sa bouche dans la poussière",
+        "Il est bon pour l’homme De porter le joug dans sa jeunesse",
+        "Il se tiendra solitaire et silencieux"
+      ]
+    },
+    {
+      "id": "Lam-03-022",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 30,
+      "verse_end": 30,
+      "reference": "Lamentations 3.30",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il présentera la joue à », Il se rassasiera d’opprobres ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.30 : Il présentera la joue à celui qui le frappe, Il se rassasiera d’opprobres. Juste avant, le texte dit : Il mettra sa bouche dans la poussière, Sans perdre toute espérance;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-023",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 37,
+      "verse_end": 37,
+      "reference": "Lamentations 3.37",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Qui dira qu une chose », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.37 : Qui dira qu’une chose arrive, Sans que le Seigneur l’ait ordonnée? Juste avant, le texte dit : Quand on fait tort à autrui dans sa cause, Le Seigneur ne le voit-il pas?",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-024",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 39,
+      "verse_end": 39,
+      "reference": "Lamentations 3.39",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Pourquoi l homme vivant se » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 3.39 : Pourquoi l’homme vivant se plaindrait-il? Que chacun se plaigne de ses propres péchés. Juste avant, le texte dit : N’est-ce pas de la volonté du Très-Haut que viennent Les maux et les biens?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Retournons à l’Éternel",
+        "Élevons nos cœurs et nos mains Vers Dieu qui est au ciel",
+        "Que chacun se plaigne de ses propres péchés",
+        "Recherchons nos voies et sondons"
+      ]
+    },
+    {
+      "id": "Lam-01-025",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Lamentations 1.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Eh quoi Elle est assise » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 1.1 : Eh quoi! Elle est assise solitaire, cette ville si peuplée! Elle est semblable à une veuve! Grande entre les nations, souveraine parmi les états, Elle est réduite à la servitude!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ses joues sont couvertes de larmes",
+        "De tous ceux qui l’aimaient nul ne la console",
+        "Elle est réduite à la servitude",
+        "Elle pleure durant la nuit"
+      ]
+    },
+    {
+      "id": "Lam-01-026",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Lamentations 1.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Elle pleure durant la nuit », Ils sont devenus ses ennemis ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 1.2 : Elle pleure durant la nuit, et ses joues sont couvertes de larmes; De tous ceux qui l’aimaient nul ne la console; Tous ses amis lui sont devenus infidèles, Ils sont devenus ses ennemis. Juste avant, le texte dit : Eh quoi! Elle est assise solitaire, cette ville si peuplée! Elle est semblable à une veuve! Grande entre les nations, souveraine parmi le…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-027",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Lamentations 1.16",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « C est pour cela que », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.16 : C’est pour cela que je pleure, que mes yeux fondent en larmes; Car il s’est éloigné de moi, celui qui me consolerait, Qui ranimerait ma vie. Mes fils sont dans la désolation, parce que l’ennemi a triomphé. Juste avant, le texte dit : Le Seigneur a terrassé tous mes guerriers au milieu de moi; Il a rassemblé contre moi une armée, Pour détruire mes jeunes hommes; Le Seig…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-028",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Lamentations 2.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Le Seigneur a été comme » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 2.5 : Le Seigneur a été comme un ennemi; Il a dévoré Israël, il a dévoré tous ses palais, Il a détruit ses forteresses; Il a rempli la fille de Juda de plaintes et de gémissements. Juste avant, le texte dit : Il a tendu son arc comme un ennemi; Sa droite s’est dressée comme celle d’un assaillant; Il a fait périr tout ce qui plaisait aux regards…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Égypte",
+        "Israël",
+        "Édom",
+        "Uts"
+      ]
+    },
+    {
+      "id": "Lam-02-029",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 2.7",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Le Seigneur a dédaigné son » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 2.7 : Le Seigneur a dédaigné son autel, repoussé son sanctuaire; Il a livré entre les mains de l’ennemi les murs des palais de Sion; Les cris ont retenti dans la maison de l’Éternel, Comme en un jour de fête. Juste avant, le texte dit : Il a dévasté sa tente comme un jardin, Il a détruit le lieu de son assemblée; L’Éternel a fait oublier en Sion les fêtes et le sabbat, Et…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Jérusalem",
+        "Jacob",
         "Sion"
       ]
     },
     {
-      "chapter": 4,
-      "verse_end": 3,
+      "id": "Lam-02-030",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Lamentations 2.11",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mes yeux se consument dans », Des enfants et des nourrissons en défaillance dans les rues de la ville ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 2.11 : Mes yeux se consument dans les larmes, mes entrailles bouillonnent, Ma bile se répand sur la terre, A cause du désastre de la fille de mon peuple, Des enfants et des nourrissons en défaillance dans les rues de la ville. Juste avant, le texte dit : Les anciens de la fille de Sion sont assis à terre, ils sont muets; Ils ont couvert leur tête de poussière, Ils se sont revêtus de sacs; …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-031",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Lamentations 2.13",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Que dois-je te dire? À quoi te comparer, fille de ____? Qui trouver de semblable à toi, et quelle consolation te donner, Vierge, fille de Sion? Car ta plaie est grande comme la mer: Qui pourra te guérir?",
+      "passage_hint": null,
       "answer": 1,
-      "id": "Lam-04-002",
-      "prompt": "Selon le verset 3, quel animal sauvage est présenté comme plus tendre que la fille de Jérusalem ?",
-      "reference": "Lamentations 4.3",
-      "verse_start": 3,
-      "choices": [
-        "Le lion du désert",
-        "Le chacal",
-        "Le loup de la steppe",
-        "Le serpent des rochers"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Les chacals présentent la mamelle et allaitent leurs petits, alors que la fille de mon peuple est devenue cruelle comme les autruches (Lamentations 4.3).",
-      "difficulty": 2,
-      "passage_hint": null,
+      "explanation": "Lamentations 2.13 : Que dois-je te dire? À quoi te comparer, fille de Jérusalem? Qui trouver de semblable à toi, et quelle consolation te donner, Vierge, fille de Sion? Car ta plaie est grande comme la mer: Qui pourra te guérir? Juste avant, le texte dit : Ils disaient à leurs mères: Où y a-t-il du blé et du vin? Et ils tombaient comme des blessés dans les rues de la ville, Ils rendaient l’â…",
       "tags": [
-        "Lamentations",
-        "animaux",
-        "cruauté"
+        "fill_fact"
+      ],
+      "choices": [
+        "Assyrie",
+        "Jérusalem",
+        "Uts",
+        "Égypte"
       ]
     },
     {
-      "chapter": 4,
-      "verse_end": 4,
-      "answer": 0,
-      "id": "Lam-04-003",
-      "prompt": "Qu'est-ce qui est dit de la langue des nourrissons en période de famine ?",
-      "reference": "Lamentations 4.4",
-      "verse_start": 4,
-      "choices": [
-        "Elle s'attache à leur palais, desséchée par la soif",
-        "Elle devient rapide pour réclamer du lait",
-        "Elle s'enfle au point d'empêcher la parole",
-        "Elle se couvre de plaies et de sang"
-      ],
-      "type": "mcq",
+      "id": "Lam-03-032",
       "book_id": "Lam",
-      "explanation": "La langue du nourrisson s'attache à son palais, desséchée par la soif, et personne ne donne de pain aux enfants (Lamentations 4.4).",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 3.7",
       "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il m a entouré d » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 3.7 : Il m’a entouré d’un mur, pour que je ne sorte pas; Il m’a donné de pesantes chaînes. Juste avant, le texte dit : Il me fait habiter dans les ténèbres, Comme ceux qui sont morts dès longtemps.",
       "tags": [
-        "Lamentations",
-        "famine",
-        "enfants"
+        "mcq"
+      ],
+      "choices": [
+        "Il ne laisse pas accès à ma prière",
+        "Il a fermé mon chemin avec des pierres de taille",
+        "Il m’a donné de pesantes chaînes",
+        "J’ai beau crier et implorer du secours"
       ]
     },
     {
+      "id": "Lam-03-033",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Lamentations 3.12",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il a tendu son arc » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 3.12 : Il a tendu son arc, et il m’a placé Comme un but pour sa flèche. Juste avant, le texte dit : Il a détourné mes voies, il m’a déchiré, Il m’a jeté dans la désolation.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Chaque jour l’objet de leurs chansons",
+        "Il m’a placé Comme un but pour sa flèche",
+        "Il a fait entrer dans mes reins Les traits de son carquois",
+        "Je suis pour tout mon peuple un objet de raillerie"
+      ]
+    },
+    {
+      "id": "Lam-04-034",
+      "book_id": "Lam",
       "chapter": 4,
-      "verse_end": 5,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-04-004",
-      "pairs": [
-        {
-          "left": "Ceux qui se nourrissaient de mets délicats",
-          "right": "Périssent dans les rues"
-        },
-        {
-          "left": "Ceux élevés dans la pourpre",
-          "right": "Embrassent les fumiers"
-        },
-        {
-          "left": "La fille de mon peuple",
-          "right": "Châtiment plus grand que Sodome"
-        }
-      ],
-      "prompt": "Associe chaque situation à sa description selon les versets 5 et 6.",
-      "reference": "Lamentations 4.5",
       "verse_start": 5,
-      "type": "match_pairs",
-      "book_id": "Lam",
-      "explanation": "Les anciens riches meurent dans les rues et ceux de la pourpre embrassent les fumiers ; le châtiment dépasse celui de Sodome (Lamentations 4.5-6).",
+      "verse_end": 5,
+      "reference": "Lamentations 4.5",
       "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ceux qui se nourrissaient de » ?",
       "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 4.5 : Ceux qui se nourrissaient de mets délicats Périssent dans les rues; Ceux qui étaient élevés dans la pourpre Embrassent les fumiers. Juste avant, le texte dit : La langue du nourrisson s’attache à son palais, Desséchée par la soif; Les enfants demandent du pain, Et personne ne leur en donne.",
       "tags": [
-        "Lamentations",
-        "contraste",
+        "mcq"
+      ],
+      "choices": [
+        "Sans que personne ait porté la main sur elle",
+        "Ses princes étaient plus éclatants que la neige",
+        "Ils avaient le teint plus vermeil que le corail",
+        "Ceux qui étaient élevés dans la pourpre Embrassent les fumiers"
+      ]
+    },
+    {
+      "id": "Lam-04-035",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Lamentations 4.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Le châtiment de la fille » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 4.6 : Le châtiment de la fille de mon peuple est plus grand Que celui de Sodome, Détruite en un instant, Sans que personne ait porté la main sur elle. Juste avant, le texte dit : Ceux qui se nourrissaient de mets délicats Périssent dans les rues; Ceux qui étaient élevés dans la pourpre Embrassent les fumiers.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Égypte",
+        "Assyrie",
+        "Sodome",
+        "Uts"
+      ]
+    },
+    {
+      "id": "Lam-04-036",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Lamentations 4.8",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Leur aspect est plus sombre », Sèche comme du bois ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 4.8 : Leur aspect est plus sombre que le noir; On ne les reconnaît pas dans les rues; Ils ont la peau collée sur les os, Sèche comme du bois. Juste avant, le texte dit : Ses princes étaient plus éclatants que la neige, Plus blancs que le lait; Ils avaient le teint plus vermeil que le corail; Leur figure ét…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-037",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Lamentations 4.11",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "L’Éternel a épuisé sa fureur, Il a répandu son ardente colère; Il a allumé dans ____ un feu Qui en dévore les fondements.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 4.11 : L’Éternel a épuisé sa fureur, Il a répandu son ardente colère; Il a allumé dans Sion un feu Qui en dévore les fondements. Juste avant, le texte dit : Les femmes, malgré leur tendresse, Font cuire leurs enfants; Ils leur servent de nourriture, Au milieu du désastre de la fille de mon peu…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Uts",
+        "Sion",
+        "Sodome",
+        "Édom"
+      ]
+    },
+    {
+      "id": "Lam-04-038",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Lamentations 4.17",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nos yeux se consumaient encore », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 4.17 : Nos yeux se consumaient encore, Et nous attendions vainement du secours; Nos regards se portaient avec espérance Vers une nation qui ne nous a pas délivrés. Juste avant, le texte dit : L’Éternel les a dispersés dans sa colère, Il ne tourne plus les regards vers eux; On n’a eu ni respect pour les sacrificateurs, Ni pitié …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-039",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 5.7",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nos pères ont péché ils » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 5.7 : Nos pères ont péché, ils ne sont plus, Et c’est nous qui portons la peine de leurs iniquités. Juste avant, le texte dit : Nous avons tendu la main vers l’Égypte, vers l’Assyrie, Pour nous rassasier de pain.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est nous qui portons la peine de leurs iniquités",
+        "Des esclaves dominent sur nous",
+        "Personne ne nous délivre de leurs mains",
+        "Nous cherchons notre pain au péril de notre vie"
+      ]
+    },
+    {
+      "id": "Lam-05-040",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Lamentations 5.17",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si notre c ur est » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 5.17 : Si notre cœur est souffrant, Si nos yeux sont obscurcis, Juste avant, le texte dit : La couronne de notre tête est tombée! Malheur à nous, parce que nous avons péché!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "C’est que les renards s’y promènent",
+        "Tu règnes à jamais",
+        "Si nos yeux sont obscurcis",
+        "C’est que la montagne de Sion est ravagée"
+      ]
+    },
+    {
+      "id": "Lam-01-041",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Lamentations 1.10",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Sur tout ce qu elle », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.10 : L’oppresseur a étendu la main Sur tout ce qu’elle avait de précieux; Elle a vu pénétrer dans son sanctuaire les nations Auxquelles tu avais défendu d’entrer dans ton assemblée. Juste avant, le texte dit : La souillure était dans les pans de sa robe, et elle ne songeait pas à sa fin; Elle est tombée d’une manière étonnante, et nul ne la cons…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-042",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Lamentations 1.18",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel est juste Car » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 1.18 : L’Éternel est juste, Car j’ai été rebelle à ses ordres. Écoutez, vous tous, peuples, et voyez ma douleur! Mes vierges et mes jeunes hommes sont allés en captivité. Juste avant, le texte dit : Sion a étendu les mains, Et personne ne l’a consolée; L’Éternel a envoyé contre Jacob les ennemis d’alentour; Jérusalem a été un objet d’…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Mes sacrificateurs et mes anciens ont expiré dans la ville",
+        "Mes vierges et mes jeunes hommes sont allés en captivité",
+        "J’ai appelé mes amis",
+        "Ils m’ont trompée"
+      ]
+    },
+    {
+      "id": "Lam-02-043",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Lamentations 2.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Le Seigneur a été comme », Il a rempli la fille de Juda de plaintes et de gémissements ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 2.5 : Le Seigneur a été comme un ennemi; Il a dévoré Israël, il a dévoré tous ses palais, Il a détruit ses forteresses; Il a rempli la fille de Juda de plaintes et de gémissements. Juste avant, le texte dit : Il a tendu son arc comme un ennemi; Sa droite s’est dressée comme celle d’un assaillant; Il a fait périr tout ce qui plaisait aux regards…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-044",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 2.7",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Le Seigneur a dédaigné son autel, repoussé son sanctuaire; Il a livré entre les mains de l’ennemi les murs des palais de ____; Les cris ont retenti dans la maison de l’Éternel, Comme en un jour de fête.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 2.7 : Le Seigneur a dédaigné son autel, repoussé son sanctuaire; Il a livré entre les mains de l’ennemi les murs des palais de Sion; Les cris ont retenti dans la maison de l’Éternel, Comme en un jour de fête. Juste avant, le texte dit : Il a dévasté sa tente comme un jardin, Il a détruit le lieu de son assemblée; L’Éternel a fait oublier en Sion les fêtes et le sabbat, Et…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Juda",
+        "Jérusalem",
+        "Jacob",
+        "Sion"
+      ]
+    },
+    {
+      "id": "Lam-03-045",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 3.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il m a entouré d », Il m’a donné de pesantes chaînes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.7 : Il m’a entouré d’un mur, pour que je ne sorte pas; Il m’a donné de pesantes chaînes. Juste avant, le texte dit : Il me fait habiter dans les ténèbres, Comme ceux qui sont morts dès longtemps.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-046",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Lamentations 4.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Estimés à l égal de » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 4.2 : Les nobles fils de Sion, Estimés à l’égal de l’or pur, Sont regardés, hélas! Comme des vases de terre, Ouvrage des mains du potier! Juste avant, le texte dit : Eh quoi! L’or a perdu son éclat! L’or pur est altéré! Les pierres du sanctuaire sont dispersées Aux coins de toutes les rues!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Sodome",
+        "Sion",
+        "Jacob"
+      ]
+    },
+    {
+      "id": "Lam-04-047",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Lamentations 4.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ceux qui se nourrissaient de », Ceux qui étaient élevés dans la pourpre Embrassent les fumiers ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 4.5 : Ceux qui se nourrissaient de mets délicats Périssent dans les rues; Ceux qui étaient élevés dans la pourpre Embrassent les fumiers. Juste avant, le texte dit : La langue du nourrisson s’attache à son palais, Desséchée par la soif; Les enfants demandent du pain, Et personne ne leur en donne.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-048",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Lamentations 4.6",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Le châtiment de la fille de mon peuple est plus grand Que celui de ____, Détruite en un instant, Sans que personne ait porté la main sur elle.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 4.6 : Le châtiment de la fille de mon peuple est plus grand Que celui de Sodome, Détruite en un instant, Sans que personne ait porté la main sur elle. Juste avant, le texte dit : Ceux qui se nourrissaient de mets délicats Périssent dans les rues; Ceux qui étaient élevés dans la pourpre Embrassent les fumiers.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Égypte",
+        "Assyrie",
+        "Sodome",
+        "Uts"
+      ]
+    },
+    {
+      "id": "Lam-01-049",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Lamentations 1.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « sont dans le deuil car » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 1.4 : Les chemins de Sion sont dans le deuil, car on ne va plus aux fêtes; Toutes ses portes sont désertes, Ses sacrificateurs gémissent, Ses vierges sont affligées, et elle est remplie d’amertume. Juste avant, le texte dit : Juda est en exil, victime de l’oppression et d’une grande servitude; Il habite au milieu des nations, Et il n’y trouve point de repos; To…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sodome",
+        "Édom",
+        "Uts",
+        "Sion"
+      ]
+    },
+    {
+      "id": "Lam-01-050",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Lamentations 1.5",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ses oppresseurs triomphent ses ennemis », Ses enfants ont marché captifs devant l’oppresseur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 1.5 : Ses oppresseurs triomphent, ses ennemis sont en paix; Car l’Éternel l’a humiliée, A cause de la multitude de ses péchés; Ses enfants ont marché captifs devant l’oppresseur. Juste avant, le texte dit : Les chemins de Sion sont dans le deuil, car on ne va plus aux fêtes; Toutes ses portes sont désertes, Ses sacrificateurs gémissent, Ses v…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-051",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Lamentations 1.8",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "____ a multiplié ses péchés, C’est pourquoi elle est un objet d’aversion; Tous ceux qui l’honoraient la méprisent, en voyant sa nudité; Elle-même soupire, et détourne la face.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 1.8 : Jérusalem a multiplié ses péchés, C’est pourquoi elle est un objet d’aversion; Tous ceux qui l’honoraient la méprisent, en voyant sa nudité; Elle-même soupire, et détourne la face. Juste avant, le texte dit : Aux jours de sa détresse et de sa misère, Jérusalem s’est souvenue De tous les biens dès longtemps son partage, Quand son peuple est tomb…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Sion",
+        "Jacob",
+        "Israël",
+        "Jérusalem"
+      ]
+    },
+    {
+      "id": "Lam-01-052",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Lamentations 1.13",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « D en haut il a », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.13 : D’en haut il a lancé dans mes os un feu qui les dévore; Il a tendu un filet sous mes pieds, Il m’a fait tomber en arrière; Il m’a jetée dans la désolation, dans une langueur de tous les jours. Juste avant, le texte dit : Je m’adresse à vous, à vous tous qui passez ici! Regardez et voyez s’il est une douleur pareille à ma douleur, A celle dont j’ai été frap…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-053",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Lamentations 2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Le Seigneur a détruit sans » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 2.2 : Le Seigneur a détruit sans pitié toutes les demeures de Jacob; Il a, dans sa fureur, renversé les forteresses de la fille de Juda, Il les a fait rouler à terre; Il a profané le royaume et ses chefs. Juste avant, le texte dit : Eh quoi! Le Seigneur, dans sa colère, a couvert de nuages la fille de Sion! Il a précipité du ciel sur la terre la magnificence d’Israël!…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jacob",
+        "Jérusalem",
+        "Israël",
         "Sodome"
       ]
     },
     {
-      "chapter": 4,
-      "verse_end": 8,
-      "answer": 0,
-      "id": "Lam-04-005",
-      "prompt": "Les princes de Sion étaient autrefois plus blancs que la neige et plus vermeils que le ____, mais leur aspect est devenu plus sombre que le noir.",
-      "reference": "Lamentations 4.7-8",
-      "verse_start": 7,
-      "choices": [
-        "corail",
-        "sable",
-        "bronze",
-        "vin"
-      ],
-      "type": "fill_fact",
+      "id": "Lam-02-054",
       "book_id": "Lam",
-      "explanation": "Leur teint était plus vermeil que le corail (Lamentations 4.7), et ensuite leur aspect devient plus sombre que le noir (Lamentations 4.8).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "couleurs",
-        "princes"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-04-006",
-      "items": [
-        "L'Éternel épuise sa fureur",
-        "L'Éternel répand son ardente colère",
-        "Un feu est allumé dans Sion"
-      ],
-      "prompt": "Remets dans l'ordre les étapes décrites au verset 11 : la fureur de l'Éternel, puis le feu sur Sion.",
-      "reference": "Lamentations 4.11",
-      "verse_start": 11,
-      "type": "order_events",
-      "book_id": "Lam",
-      "explanation": "L'Éternel épuise sa fureur, répand sa colère, puis allume un feu dans Sion qui dévore ses fondements (Lamentations 4.11).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "jugement",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 12,
-      "answer": true,
-      "id": "Lam-04-007",
-      "prompt": "Vrai ou faux : selon Lamentations 4.12, les rois de la terre avaient cru que l'ennemi n'entrerait jamais dans les portes de Jérusalem.",
-      "reference": "Lamentations 4.12",
-      "verse_start": 12,
-      "type": "true_false",
-      "book_id": "Lam",
-      "explanation": "Le verset affirme que les rois de la terre et les habitants du monde n'auraient jamais cru que l'adversaire entre dans les portes de Jérusalem (Lamentations 4.12).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Lamentations",
-        "Jérusalem",
-        "prophétie"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 8,
-      "answer": true,
-      "id": "Lam-04-008",
-      "prompt": "Vrai ou faux : selon Lamentations 4.8, les princes de Sion ont la peau collée sur les os, sèche comme du bois.",
-      "reference": "Lamentations 4.8",
-      "verse_start": 8,
-      "type": "true_false",
-      "book_id": "Lam",
-      "explanation": "Lamentations 4.8 décrit leur aspect devenu plus sombre que le noir, avec la peau collée sur les os, sèche comme du bois.",
-      "difficulty": 2,
-      "passage_hint": "Regarde comment le verset décrit l'état physique de ceux qui étaient autrefois éclatants.",
-      "tags": [
-        "Lamentations",
-        "chapitre 4",
-        "description",
-        "vrai-faux"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Lam-05-001",
-      "prompt": "Dans la prière du chapitre 5, à qui le poète demande-t-il de se souvenir de ce qui est arrivé à son peuple ?",
-      "reference": "Lamentations 5.1",
-      "verse_start": 1,
-      "choices": [
-        "À Moïse",
-        "À l'Éternel",
-        "Au roi David",
-        "Aux prophètes"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Le poète invoque directement l'Éternel : « Souviens-toi, Éternel, de ce qui nous est arrivé » (Lamentations 5.1).",
-      "difficulty": 1,
-      "passage_hint": "Commence par l'invocation du premier verset.",
-      "tags": [
-        "prière",
-        "Éternel",
-        "souvenir"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Lam-05-002",
-      "prompt": "Selon le verset 2, à qui l'héritage du peuple et ses maisons ont-ils été transmis après la catastrophe ?",
-      "reference": "Lamentations 5.2",
-      "verse_start": 2,
-      "choices": [
-        "À des étrangers et des inconnus",
-        "Aux prêtres lévites",
-        "Aux descendants de Caleb",
-        "Aux tribus du nord"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Le texte dit : « Notre héritage a passé à des étrangers, nos maisons à des inconnus » (Lamentations 5.2).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "héritage",
-        "maisons",
-        "perte"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Lam-05-003",
-      "prompt": "Quelle image le poète utilise-t-il pour décrire la condition des familles après la ruine, au verset 3 ?",
-      "reference": "Lamentations 5.3",
-      "verse_start": 3,
-      "choices": [
-        "Des enfants sans père et des mères devenues veuves",
-        "Des soldats enchaînés dans un camp",
-        "Des bergers errant sans troupeau",
-        "Des marchands ruinés au bord du port"
-      ],
-      "type": "mcq",
-      "book_id": "Lam",
-      "explanation": "Le verset 3 dit : « Nous sommes orphelins, sans père ; nos mères sont comme des veuves » (Lamentations 5.3).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "famille",
-        "orphelins",
-        "veuves"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 5,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-05-004",
-      "pairs": [
-        {
-          "left": "Eau",
-          "right": "Il faut la payer à prix d'argent"
-        },
-        {
-          "left": "Bois",
-          "right": "Il faut le payer pour le obtenir"
-        },
-        {
-          "left": "Joug sur le cou",
-          "right": "Poursuite incessante, sans repos"
-        }
-      ],
-      "prompt": "Associe chaque situation à la souffrance décrite dans les versets 4 et 5.",
-      "reference": "Lamentations 5.4-5",
+      "chapter": 2,
       "verse_start": 4,
-      "type": "match_pairs",
-      "book_id": "Lam",
-      "explanation": "Les versets 4 et 5 décrivent eau et bois payés, et un joug qui accable sans repos (Lamentations 5.4-5).",
-      "difficulty": 2,
+      "verse_end": 4,
+      "reference": "Lamentations 2.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Il a tendu son arc » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 2.4 : Il a tendu son arc comme un ennemi; Sa droite s’est dressée comme celle d’un assaillant; Il a fait périr tout ce qui plaisait aux regards; Il a répandu sa fureur comme un feu sur la tente de la fille de Sion. Juste avant, le texte dit : Il a, dans son ardente colère, abattu toute la force d’Israël; Il a retiré sa droite en présence de l’ennemi; Il a allumé dans Jacob des …",
       "tags": [
-        "privation",
-        "joug",
-        "ressources"
+        "mcq"
+      ],
+      "choices": [
+        "Édom",
+        "Uts",
+        "Sion",
+        "Sodome"
       ]
     },
     {
+      "id": "Lam-02-055",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Lamentations 2.6",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il a dévasté sa tente », Il a rejeté le roi et le sacrificateur ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 2.6 : Il a dévasté sa tente comme un jardin, Il a détruit le lieu de son assemblée; L’Éternel a fait oublier en Sion les fêtes et le sabbat, Et, dans sa violente colère, il a rejeté le roi et le sacrificateur. Juste avant, le texte dit : Le Seigneur a été comme un ennemi; Il a dévoré Israël, il a dévoré tous ses palais, Il a détruit ses forteresses; Il a rempli la fille de…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-056",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Lamentations 2.8",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "L’Éternel avait résolu de détruire les murs de la fille de ____; Il a tendu le cordeau, il n’a pas retiré sa main sans les avoir anéantis; Il a plongé dans le deuil rempart et murailles, Qui n’offrent plus ensemble qu’une triste ruine.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 2.8 : L’Éternel avait résolu de détruire les murs de la fille de Sion; Il a tendu le cordeau, il n’a pas retiré sa main sans les avoir anéantis; Il a plongé dans le deuil rempart et murailles, Qui n’offrent plus ensemble qu’une triste ruine. Juste avant, le texte dit : Le Seigneur a dédaigné son autel, repoussé son sanctuaire; Il a livré entre les mains de l’ennemi les murs des palais de Sion; Les cris o…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jacob",
+        "Israël",
+        "Sion",
+        "Jérusalem"
+      ]
+    },
+    {
+      "id": "Lam-02-057",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Lamentations 2.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Les anciens de la fille », Les vierges de Sion laissent retomber leur tête vers la terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 2.10 : Les anciens de la fille de Sion sont assis à terre, ils sont muets; Ils ont couvert leur tête de poussière, Ils se sont revêtus de sacs; Les vierges de Jérusalem laissent retomber leur tête vers la terre. Juste avant, le texte dit : Ses portes sont enfoncées dans la terre; Il en a détruit, rompu les barres. Son roi et ses chefs sont parmi les nations; il n’y a plus de…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-058",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Lamentations 2.21",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les enfants et les vieillards » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 2.21 : Les enfants et les vieillards sont couchés par terre dans les rues; Mes vierges et mes jeunes hommes sont tombés par l’épée; Tu as tué, au jour de ta colère, Tu as égorgé sans pitié. Juste avant, le texte dit : Vois, Éternel, regarde qui tu as ainsi traité! Fallait-il que des femmes dévorassent le fruit de leurs entrailles, Les petits enfants obj…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Au jour de la colère de l’Éternel",
+        "Tu as égorgé sans pitié",
+        "Tu as appelé de toutes parts sur moi l’épouvante",
+        "Comme à un jour de fête"
+      ]
+    },
+    {
+      "id": "Lam-03-059",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Lamentations 3.6",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il me fait habiter dans », Comme ceux qui sont morts dès longtemps ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.6 : Il me fait habiter dans les ténèbres, Comme ceux qui sont morts dès longtemps. Juste avant, le texte dit : Il a bâti autour de moi, Il m’a environné de poison et de douleur.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-060",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 48,
+      "verse_end": 48,
+      "reference": "Lamentations 3.48",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Des torrents d eau coulent », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.48 : Des torrents d’eau coulent de mes yeux, A cause de la ruine de la fille de mon peuple. Juste avant, le texte dit : Notre partage a été la terreur et la fosse, Le ravage et la ruine.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-061",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Lamentations 4.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Eh quoi L or a » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 4.1 : Eh quoi! L’or a perdu son éclat! L’or pur est altéré! Les pierres du sanctuaire sont dispersées Aux coins de toutes les rues! Juste avant, le texte dit : Tu les poursuivras dans ta colère, et tu les extermineras De dessous les cieux, ô Éternel!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les chacals mêmes présentent la mamelle",
+        "La langue du nourrisson s’attache à son palais",
+        "Ceux qui se nourrissaient de mets délicats Périssent dans les rues",
+        "Les pierres du sanctuaire sont dispersées Aux coins de toutes les rues"
+      ]
+    },
+    {
+      "id": "Lam-04-062",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Lamentations 4.3",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Les chacals mêmes présentent la », Allaitent leurs petits ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 4.3 : Les chacals mêmes présentent la mamelle, Et allaitent leurs petits; Mais la fille de mon peuple est devenue cruelle Comme les autruches du désert. Juste avant, le texte dit : Les nobles fils de Sion, Estimés à l’égal de l’or pur, Sont regardés, hélas! Comme des vases de terre, Ouvrage des mains du potier!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-063",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Lamentations 4.19",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nos persécuteurs étaient plus légers », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 4.19 : Nos persécuteurs étaient plus légers Que les aigles du ciel; Ils nous ont poursuivis sur les montagnes, Ils nous ont dressé des embûches dans le désert. Juste avant, le texte dit : On épiait nos pas, Pour nous empêcher d’aller sur nos places; Notre fin s’approchait, nos jours étaient accomplis… Notre fin est arrivée!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-064",
+      "book_id": "Lam",
       "chapter": 5,
-      "verse_end": 11,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Lamentations 5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Notre héritage a passé à » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 5.2 : Notre héritage a passé à des étrangers, Nos maisons à des inconnus. Juste avant, le texte dit : Souviens-toi, Éternel, de ce qui nous est arrivé! Regarde, vois notre opprobre!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Nous payons notre bois",
+        "Nos maisons à des inconnus",
+        "Nos mères sont comme des veuves",
+        "Nous buvons notre eau à prix d’argent"
+      ]
+    },
+    {
+      "id": "Lam-05-065",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Lamentations 5.10",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Notre peau est brûlante comme » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 5.10 : Notre peau est brûlante comme un four, Par l’ardeur de la faim. Juste avant, le texte dit : Nous cherchons notre pain au péril de notre vie, Devant l’épée du désert.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Des chefs ont été pendus par leurs mains",
+        "Par l’ardeur de la faim",
+        "Ils ont déshonoré les femmes dans Sion",
+        "Les vierges dans les villes de Juda"
+      ]
+    },
+    {
+      "id": "Lam-05-066",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Lamentations 5.12",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Des chefs ont été pendus », La personne des vieillards n’a pas été respectée ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 5.12 : Des chefs ont été pendus par leurs mains; La personne des vieillards n’a pas été respectée. Juste avant, le texte dit : Ils ont déshonoré les femmes dans Sion, Les vierges dans les villes de Juda.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-067",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Lamentations 1.4",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Les chemins de ____ sont dans le deuil, car on ne va plus aux fêtes; Toutes ses portes sont désertes, Ses sacrificateurs gémissent, Ses vierges sont affligées, et elle est remplie d’amertume.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 1.4 : Les chemins de Sion sont dans le deuil, car on ne va plus aux fêtes; Toutes ses portes sont désertes, Ses sacrificateurs gémissent, Ses vierges sont affligées, et elle est remplie d’amertume. Juste avant, le texte dit : Juda est en exil, victime de l’oppression et d’une grande servitude; Il habite au milieu des nations, Et il n’y trouve point de repos; To…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Sodome",
+        "Édom",
+        "Uts",
+        "Sion"
+      ]
+    },
+    {
+      "id": "Lam-01-068",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Lamentations 1.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Jérusalem a multiplié ses péchés », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.8 : Jérusalem a multiplié ses péchés, C’est pourquoi elle est un objet d’aversion; Tous ceux qui l’honoraient la méprisent, en voyant sa nudité; Elle-même soupire, et détourne la face. Juste avant, le texte dit : Aux jours de sa détresse et de sa misère, Jérusalem s’est souvenue De tous les biens dès longtemps son partage, Quand son peuple est tomb…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-069",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Lamentations 1.13",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « D en haut il a » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 1.13 : D’en haut il a lancé dans mes os un feu qui les dévore; Il a tendu un filet sous mes pieds, Il m’a fait tomber en arrière; Il m’a jetée dans la désolation, dans une langueur de tous les jours. Juste avant, le texte dit : Je m’adresse à vous, à vous tous qui passez ici! Regardez et voyez s’il est une douleur pareille à ma douleur, A celle dont j’ai été frap…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Elles se sont entrelacées",
+        "Appliquées sur mon cou",
+        "Dans une langueur de tous les jours",
+        "Sa main a lié le joug de mes iniquités"
+      ]
+    },
+    {
+      "id": "Lam-01-070",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Lamentations 1.15",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Le Seigneur a terrassé tous » ?",
+      "passage_hint": null,
       "answer": 0,
-      "id": "Lam-05-005",
-      "prompt": "Au verset 11, le poète évoque le déshonneur fait aux femmes dans ____, et aux vierges dans les villes de Juda.",
-      "reference": "Lamentations 5.11",
+      "explanation": "Lamentations 1.15 : Le Seigneur a terrassé tous mes guerriers au milieu de moi; Il a rassemblé contre moi une armée, Pour détruire mes jeunes hommes; Le Seigneur a foulé au pressoir la vierge, fille de Juda. Juste avant, le texte dit : Sa main a lié le joug de mes iniquités; Elles se sont entrelacées, appliquées sur mon cou; Il a brisé ma force; Le Seigneur m’a livrée à …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Jérusalem",
+        "Jacob",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Lam-02-071",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Lamentations 2.2",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Le Seigneur a détruit sans », Il a profané le royaume et ses chefs ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 2.2 : Le Seigneur a détruit sans pitié toutes les demeures de Jacob; Il a, dans sa fureur, renversé les forteresses de la fille de Juda, Il les a fait rouler à terre; Il a profané le royaume et ses chefs. Juste avant, le texte dit : Eh quoi! Le Seigneur, dans sa colère, a couvert de nuages la fille de Sion! Il a précipité du ciel sur la terre la magnificence d’Israël!…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-072",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Lamentations 2.4",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Il a tendu son arc comme un ennemi; Sa droite s’est dressée comme celle d’un assaillant; Il a fait périr tout ce qui plaisait aux regards; Il a répandu sa fureur comme un feu sur la tente de la fille de ____.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 2.4 : Il a tendu son arc comme un ennemi; Sa droite s’est dressée comme celle d’un assaillant; Il a fait périr tout ce qui plaisait aux regards; Il a répandu sa fureur comme un feu sur la tente de la fille de Sion. Juste avant, le texte dit : Il a, dans son ardente colère, abattu toute la force d’Israël; Il a retiré sa droite en présence de l’ennemi; Il a allumé dans Jacob des …",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Édom",
+        "Uts",
+        "Sion",
+        "Sodome"
+      ]
+    },
+    {
+      "id": "Lam-01-073",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Lamentations 1.14",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Sa main a lié le » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 1.14 : Sa main a lié le joug de mes iniquités; Elles se sont entrelacées, appliquées sur mon cou; Il a brisé ma force; Le Seigneur m’a livrée à des mains auxquelles je ne puis résister. Juste avant, le texte dit : D’en haut il a lancé dans mes os un feu qui les dévore; Il a tendu un filet sous mes pieds, Il m’a fait tomber en arrière; Il m’a jetée d…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour détruire mes jeunes hommes",
+        "Le Seigneur m’a livrée à des mains auxquelles je ne puis résister",
+        "Le Seigneur a terrassé tous mes guerriers au milieu de moi",
+        "Il a rassemblé contre moi une armée"
+      ]
+    },
+    {
+      "id": "Lam-01-074",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Lamentations 1.19",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai appelé mes amis », Afin de ranimer leur vie ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 1.19 : J’ai appelé mes amis, et ils m’ont trompée. Mes sacrificateurs et mes anciens ont expiré dans la ville: Ils cherchaient de la nourriture, Afin de ranimer leur vie. Juste avant, le texte dit : L’Éternel est juste, Car j’ai été rebelle à ses ordres. Écoutez, vous tous, peuples, et voyez ma douleur! Mes vierges et mes jeunes homme…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-075",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Lamentations 2.1",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Eh quoi Le Seigneur dans », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 2.1 : Eh quoi! Le Seigneur, dans sa colère, a couvert de nuages la fille de Sion! Il a précipité du ciel sur la terre la magnificence d’Israël! Il ne s’est pas souvenu de son marchepied, Au jour de sa colère! Juste avant, le texte dit : Que toute leur méchanceté vienne devant toi, Et traite-les comme tu m’as traitée, A cause de toutes mes transgressions! Car mes soupirs s…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-076",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Lamentations 3.2",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il m a conduit mené », Non dans la lumière ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.2 : Il m’a conduit, mené dans les ténèbres, Et non dans la lumière. Juste avant, le texte dit : Je suis l’homme qui a vu la misère Sous la verge de sa fureur.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-077",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Lamentations 3.9",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il a fermé mon chemin », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.9 : Il a fermé mon chemin avec des pierres de taille, Il a détruit mes sentiers. Juste avant, le texte dit : J’ai beau crier et implorer du secours, Il ne laisse pas accès à ma prière.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-078",
+      "book_id": "Lam",
+      "chapter": 3,
       "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Lamentations 3.11",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il a détourné mes voies » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 3.11 : Il a détourné mes voies, il m’a déchiré, Il m’a jeté dans la désolation. Juste avant, le texte dit : Il a été pour moi un ours en embuscade, Un lion dans un lieu caché.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il m’a placé Comme un but pour sa flèche",
+        "Il a fait entrer dans mes reins Les traits de son carquois",
+        "Il m’a jeté dans la désolation",
+        "Il a tendu son arc"
+      ]
+    },
+    {
+      "id": "Lam-03-079",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Lamentations 3.14",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je suis pour tout mon » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 3.14 : Je suis pour tout mon peuple un objet de raillerie, Chaque jour l’objet de leurs chansons. Juste avant, le texte dit : Il a fait entrer dans mes reins Les traits de son carquois.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Il m’a rassasié d’amertume",
+        "Il m’a enivré d’absinthe",
+        "Il a brisé mes dents avec des cailloux",
+        "Chaque jour l’objet de leurs chansons"
+      ]
+    },
+    {
+      "id": "Lam-03-080",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Lamentations 3.16",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il a brisé mes dents », Il m’a couvert de cendre ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.16 : Il a brisé mes dents avec des cailloux, Il m’a couvert de cendre. Juste avant, le texte dit : Il m’a rassasié d’amertume, Il m’a enivré d’absinthe.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-081",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 4.7",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ses princes étaient plus éclatants », Leur figure était comme le saphir ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 4.7 : Ses princes étaient plus éclatants que la neige, Plus blancs que le lait; Ils avaient le teint plus vermeil que le corail; Leur figure était comme le saphir. Juste avant, le texte dit : Le châtiment de la fille de mon peuple est plus grand Que celui de Sodome, Détruite en un instant, Sans que personne ait porté la main su…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-082",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Lamentations 5.3",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous sommes orphelins sans père », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 5.3 : Nous sommes orphelins, sans père; Nos mères sont comme des veuves. Juste avant, le texte dit : Notre héritage a passé à des étrangers, Nos maisons à des inconnus.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-083",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Lamentations 5.15",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La joie a disparu de » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 5.15 : La joie a disparu de nos cœurs, Le deuil a remplacé nos danses. Juste avant, le texte dit : Les vieillards ne vont plus à la porte, Les jeunes hommes ont cessé leurs chants.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Le deuil a remplacé nos danses",
+        "La couronne de notre tête est tombée",
+        "Parce que nous avons péché",
+        "Si notre cœur est souffrant"
+      ]
+    },
+    {
+      "id": "Lam-05-084",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Lamentations 5.18",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « C est que la montagne » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 5.18 : C’est que la montagne de Sion est ravagée, C’est que les renards s’y promènent. Juste avant, le texte dit : Si notre cœur est souffrant, Si nos yeux sont obscurcis,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Uts",
+        "Sion",
+        "Sodome",
+        "Édom"
+      ]
+    },
+    {
+      "id": "Lam-01-085",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Lamentations 1.20",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Éternel regarde ma détresse Mes », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.20 : Éternel, regarde ma détresse! Mes entrailles bouillonnent, Mon cœur est bouleversé au-dedans de moi, Car j’ai été rebelle. Au-dehors l’épée a fait ses ravages, au-dedans la mort. Juste avant, le texte dit : J’ai appelé mes amis, et ils m’ont trompée. Mes sacrificateurs et mes anciens ont expiré dans la ville: Ils cherchaient de la nourriture,…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-086",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Lamentations 2.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Eh quoi Le Seigneur dans » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 2.1 : Eh quoi! Le Seigneur, dans sa colère, a couvert de nuages la fille de Sion! Il a précipité du ciel sur la terre la magnificence d’Israël! Il ne s’est pas souvenu de son marchepied, Au jour de sa colère! Juste avant, le texte dit : Que toute leur méchanceté vienne devant toi, Et traite-les comme tu m’as traitée, A cause de toutes mes transgressions! Car mes soupirs s…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Sion",
+        "Jérusalem",
+        "Jacob"
+      ]
+    },
+    {
+      "id": "Lam-02-087",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Lamentations 2.18",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Leur c ur crie vers » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 2.18 : Leur cœur crie vers le Seigneur… Mur de la fille de Sion, répands jour et nuit des torrents de larmes! Ne te donne aucun relâche, Et que ton œil n’ait point de repos! Juste avant, le texte dit : L’Éternel a exécuté ce qu’il avait résolu, Il a accompli la parole qu’il avait dès longtemps arrêtée, Il a détruit sans pitié; Il a fait …",
+      "tags": [
+        "mcq"
+      ],
       "choices": [
         "Sion",
-        "Babylone",
-        "Jérusalem",
-        "Samarie"
-      ],
-      "type": "fill_fact",
-      "book_id": "Lam",
-      "explanation": "Le verset 11 nomme Sion : « Ils ont déshonoré les femmes dans Sion » (Lamentations 5.11).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Sion",
-        "déshonneur",
-        "Juda"
+        "Sodome",
+        "Édom",
+        "Uts"
       ]
     },
     {
-      "chapter": 5,
-      "verse_end": 19,
-      "answer": true,
-      "id": "Lam-05-006",
-      "prompt": "Vrai ou faux : au verset 19, le poète affirme que le trône de l'Éternel subsiste de génération en génération.",
-      "reference": "Lamentations 5.19",
-      "verse_start": 19,
+      "id": "Lam-03-088",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Lamentations 3.4",
+      "difficulty": 4,
       "type": "true_false",
-      "book_id": "Lam",
-      "explanation": "Le verset 19 déclare : « Toi, l'Éternel, tu règnes à jamais ; ton trône subsiste de génération en génération » (Lamentations 5.19).",
-      "difficulty": 1,
+      "prompt": "Vrai ou faux : lorsque « Il a brisé mes os », Elle est réduite à la servitude ?",
       "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.4 : Il a fait dépérir ma chair et ma peau, Il a brisé mes os. Juste avant, le texte dit : Contre moi il tourne et retourne sa main Tout le jour.",
       "tags": [
-        "trône",
-        "règne",
-        "éternité"
+        "true_false"
       ]
     },
     {
-      "chapter": 5,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Lam-05-007",
-      "items": [
-        "Les pères ont péché",
-        "Les pères ne sont plus",
-        "La génération présente porte la peine de leurs iniquités"
-      ],
-      "prompt": "Remets dans l'ordre les étapes décrites au verset 7 : la faute des pères, leur disparition, puis la peine portée par la génération suivante.",
-      "reference": "Lamentations 5.7",
-      "verse_start": 7,
-      "type": "order_events",
+      "id": "Lam-03-089",
       "book_id": "Lam",
-      "explanation": "Le verset 7 présente d'abord la faute des pères, puis leur disparition, et enfin le fardeau qui retombe sur le peuple présent (Lamentations 5.7).",
-      "difficulty": 2,
-      "passage_hint": "Le verset commence par « Nos pères ont péché ».",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Lamentations 3.9",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il a fermé mon chemin » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 3.9 : Il a fermé mon chemin avec des pierres de taille, Il a détruit mes sentiers. Juste avant, le texte dit : J’ai beau crier et implorer du secours, Il ne laisse pas accès à ma prière.",
       "tags": [
-        "iniquité",
-        "génération",
-        "ordre des événements"
+        "mcq"
+      ],
+      "choices": [
+        "Il a détruit mes sentiers",
+        "Il a été pour moi un ours en embuscade",
+        "Un lion dans un lieu caché",
+        "Il a détourné mes voies"
+      ]
+    },
+    {
+      "id": "Lam-03-090",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Lamentations 3.11",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il a détourné mes voies », Il m’a jeté dans la désolation ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.11 : Il a détourné mes voies, il m’a déchiré, Il m’a jeté dans la désolation. Juste avant, le texte dit : Il a été pour moi un ours en embuscade, Un lion dans un lieu caché.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-04-091",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Lamentations 4.14",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ils erraient en aveugles dans », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 4.14 : Ils erraient en aveugles dans les rues, Souillés de sang; On ne pouvait Toucher leurs vêtements. Juste avant, le texte dit : Voilà le fruit des péchés de ses prophètes, Des iniquités de ses sacrificateurs, Qui ont répandu dans son sein Le sang des justes!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-092",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Lamentations 5.3",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous sommes orphelins sans père » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 5.3 : Nous sommes orphelins, sans père; Nos mères sont comme des veuves. Juste avant, le texte dit : Notre héritage a passé à des étrangers, Nos maisons à des inconnus.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Nos mères sont comme des veuves",
+        "Nous buvons notre eau à prix d’argent",
+        "Nous payons notre bois",
+        "Le joug sur le cou"
+      ]
+    },
+    {
+      "id": "Lam-05-093",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Lamentations 5.5",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous sommes poursuivis le joug » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 5.5 : Nous sommes poursuivis, le joug sur le cou; Nous sommes épuisés, nous n’avons point de repos. Juste avant, le texte dit : Nous buvons notre eau à prix d’argent, Nous payons notre bois.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Pour nous rassasier de pain",
+        "Nos pères ont péché",
+        "Nous n’avons point de repos",
+        "Nous avons tendu la main vers l’Égypte"
+      ]
+    },
+    {
+      "id": "Lam-05-094",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Lamentations 5.15",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « La joie a disparu de », Le deuil a remplacé nos danses ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 5.15 : La joie a disparu de nos cœurs, Le deuil a remplacé nos danses. Juste avant, le texte dit : Les vieillards ne vont plus à la porte, Les jeunes hommes ont cessé leurs chants.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-095",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Lamentations 5.18",
+      "difficulty": 4,
+      "type": "fill_fact",
+      "prompt": "C’est que la montagne de ____ est ravagée, C’est que les renards s’y promènent.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 5.18 : C’est que la montagne de Sion est ravagée, C’est que les renards s’y promènent. Juste avant, le texte dit : Si notre cœur est souffrant, Si nos yeux sont obscurcis,",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Uts",
+        "Sion",
+        "Sodome",
+        "Édom"
+      ]
+    },
+    {
+      "id": "Lam-01-096",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Lamentations 1.14",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Sa main a lié le », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.14 : Sa main a lié le joug de mes iniquités; Elles se sont entrelacées, appliquées sur mon cou; Il a brisé ma force; Le Seigneur m’a livrée à des mains auxquelles je ne puis résister. Juste avant, le texte dit : D’en haut il a lancé dans mes os un feu qui les dévore; Il a tendu un filet sous mes pieds, Il m’a fait tomber en arrière; Il m’a jetée d…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-097",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Lamentations 1.3",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « est en exil victime de » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 1.3 : Juda est en exil, victime de l’oppression et d’une grande servitude; Il habite au milieu des nations, Et il n’y trouve point de repos; Tous ses persécuteurs l’ont surpris dans l’angoisse. Juste avant, le texte dit : Elle pleure durant la nuit, et ses joues sont couvertes de larmes; De tous ceux qui l’aimaient nul ne la console; Tous ses amis lui sont …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Israël",
+        "Sodome",
+        "Édom"
+      ]
+    },
+    {
+      "id": "Lam-01-098",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Lamentations 1.6",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « La fille de Sion a », Qui fuient sans force devant celui qui les chasse ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 1.6 : La fille de Sion a perdu toute sa gloire; Ses chefs sont comme des cerfs Qui ne trouvent point de pâture, Et qui fuient sans force devant celui qui les chasse. Juste avant, le texte dit : Ses oppresseurs triomphent, ses ennemis sont en paix; Car l’Éternel l’a humiliée, A cause de la multitude de ses péchés; Ses enfants ont …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-099",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 1.7",
+      "difficulty": 5,
+      "type": "fill_fact",
+      "prompt": "Aux jours de sa détresse et de sa misère, ____ s’est souvenue De tous les biens dès longtemps son partage, Quand son peuple est tombé sans secours sous la main de l’oppresseur; Ses ennemis l’ont vue, et ils ont ri de sa chute.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 1.7 : Aux jours de sa détresse et de sa misère, Jérusalem s’est souvenue De tous les biens dès longtemps son partage, Quand son peuple est tombé sans secours sous la main de l’oppresseur; Ses ennemis l’ont vue, et ils ont ri de sa chute. Juste avant, le texte dit : La fille de Sion a perdu toute sa gloire; Ses chefs sont comme des cerfs Qui ne trouvent point de pâture, Et qui fuient sans force devant…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Juda",
+        "Sion",
+        "Jacob"
+      ]
+    },
+    {
+      "id": "Lam-01-100",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Lamentations 1.17",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Sion a étendu les mains », Assyrie a été un objet d’horreur au milieu d’eux ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.17 : Sion a étendu les mains, Et personne ne l’a consolée; L’Éternel a envoyé contre Jacob les ennemis d’alentour; Jérusalem a été un objet d’horreur au milieu d’eux. Juste avant, le texte dit : C’est pour cela que je pleure, que mes yeux fondent en larmes; Car il s’est éloigné de moi, celui qui me consolerait, Qui ranimerait ma v…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-02-101",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Lamentations 2.3",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Il a dans son ardente » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 2.3 : Il a, dans son ardente colère, abattu toute la force d’Israël; Il a retiré sa droite en présence de l’ennemi; Il a allumé dans Jacob des flammes de feu, Qui dévorent de tous côtés. Juste avant, le texte dit : Le Seigneur a détruit sans pitié toutes les demeures de Jacob; Il a, dans sa fureur, renversé les forteresses de la fille de Juda, Il les…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jacob",
+        "Sodome",
+        "Édom",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Lam-03-102",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 36,
+      "verse_end": 36,
+      "reference": "Lamentations 3.36",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Quand on fait tort à », Le Seigneur ne le voit-il pas ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.36 : Quand on fait tort à autrui dans sa cause, Le Seigneur ne le voit-il pas? Juste avant, le texte dit : Quand on viole la justice humaine A la face du Très-Haut,",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-103",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 51,
+      "verse_end": 51,
+      "reference": "Lamentations 3.51",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mon il me fait souffrir », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 3.51 : Mon œil me fait souffrir, A cause de toutes les filles de ma ville. Juste avant, le texte dit : Jusqu’à ce que l’Éternel regarde et voie Du haut des cieux;",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-104",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 62,
+      "verse_end": 62,
+      "reference": "Lamentations 3.62",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les discours de mes adversaires » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 3.62 : Les discours de mes adversaires, et les projets Qu’ils formaient chaque jour contre moi. Juste avant, le texte dit : Éternel, tu as entendu leurs outrages, Tous leurs complots contre moi,",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Regarde quand ils sont assis et quand ils se lèvent",
+        "Je suis l’objet de leurs chansons",
+        "Tu leur donneras un salaire",
+        "Les projets Qu’ils formaient chaque jour contre moi"
+      ]
+    },
+    {
+      "id": "Lam-03-105",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 63,
+      "verse_end": 63,
+      "reference": "Lamentations 3.63",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Regarde quand ils sont assis », Je suis l’objet de leurs chansons ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 3.63 : Regarde quand ils sont assis et quand ils se lèvent: Je suis l’objet de leurs chansons. Juste avant, le texte dit : Les discours de mes adversaires, et les projets Qu’ils formaient chaque jour contre moi.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-106",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Lamentations 5.4",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « eau à prix d argent » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Lamentations 5.4 : Nous buvons notre eau à prix d’argent, Nous payons notre bois. Juste avant, le texte dit : Nous sommes orphelins, sans père; Nos mères sont comme des veuves.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Le joug sur le cou",
+        "Nous n’avons point de repos",
+        "Nous avons tendu la main vers l’Égypte",
+        "Nous payons notre bois"
+      ]
+    },
+    {
+      "id": "Lam-05-107",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Lamentations 5.6",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Nous avons tendu la main », Pour nous rassasier de pain ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 5.6 : Nous avons tendu la main vers l’Égypte, vers l’Assyrie, Pour nous rassasier de pain. Juste avant, le texte dit : Nous sommes poursuivis, le joug sur le cou; Nous sommes épuisés, nous n’avons point de repos.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-108",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Lamentations 5.11",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ils ont déshonoré les femmes », Les vierges dans les villes de Jacob ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 5.11 : Ils ont déshonoré les femmes dans Sion, Les vierges dans les villes de Juda. Juste avant, le texte dit : Notre peau est brûlante comme un four, Par l’ardeur de la faim.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-109",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Lamentations 5.14",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les vieillards ne vont plus » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 5.14 : Les vieillards ne vont plus à la porte, Les jeunes hommes ont cessé leurs chants. Juste avant, le texte dit : Les jeunes hommes ont porté la meule, Les enfants chancelaient sous des fardeaux de bois.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "La couronne de notre tête est tombée",
+        "Les jeunes hommes ont cessé leurs chants",
+        "La joie a disparu de nos cœurs",
+        "Le deuil a remplacé nos danses"
+      ]
+    },
+    {
+      "id": "Lam-01-110",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Lamentations 1.3",
+      "difficulty": 5,
+      "type": "fill_fact",
+      "prompt": "____ est en exil, victime de l’oppression et d’une grande servitude; Il habite au milieu des nations, Et il n’y trouve point de repos; Tous ses persécuteurs l’ont surpris dans l’angoisse.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 1.3 : Juda est en exil, victime de l’oppression et d’une grande servitude; Il habite au milieu des nations, Et il n’y trouve point de repos; Tous ses persécuteurs l’ont surpris dans l’angoisse. Juste avant, le texte dit : Elle pleure durant la nuit, et ses joues sont couvertes de larmes; De tous ceux qui l’aimaient nul ne la console; Tous ses amis lui sont …",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Juda",
+        "Israël",
+        "Sodome",
+        "Édom"
+      ]
+    },
+    {
+      "id": "Lam-01-111",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Lamentations 1.7",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Aux jours de sa détresse », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 1.7 : Aux jours de sa détresse et de sa misère, Jérusalem s’est souvenue De tous les biens dès longtemps son partage, Quand son peuple est tombé sans secours sous la main de l’oppresseur; Ses ennemis l’ont vue, et ils ont ri de sa chute. Juste avant, le texte dit : La fille de Sion a perdu toute sa gloire; Ses chefs sont comme des cerfs Qui ne trouvent point de pâture, Et qui fuient sans force devant…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-01-112",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Lamentations 1.17",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « a étendu les mains Et » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 1.17 : Sion a étendu les mains, Et personne ne l’a consolée; L’Éternel a envoyé contre Jacob les ennemis d’alentour; Jérusalem a été un objet d’horreur au milieu d’eux. Juste avant, le texte dit : C’est pour cela que je pleure, que mes yeux fondent en larmes; Car il s’est éloigné de moi, celui qui me consolerait, Qui ranimerait ma v…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sodome",
+        "Édom",
+        "Sion",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Lam-01-113",
+      "book_id": "Lam",
+      "chapter": 1,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Lamentations 1.22",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Que toute leur méchanceté vienne » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 1.22 : Que toute leur méchanceté vienne devant toi, Et traite-les comme tu m’as traitée, A cause de toutes mes transgressions! Car mes soupirs sont nombreux, et mon cœur est souffrant. Juste avant, le texte dit : On a entendu mes soupirs, et personne ne m’a consolée; Tous mes ennemis ont appris mon malheur, Ils se sont réjouis de ce que tu l’as cau…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Au jour de sa colère",
+        "Mon cœur est souffrant",
+        "A couvert de nuages la fille de Sion",
+        "Il ne s’est pas souvenu de son marchepied"
+      ]
+    },
+    {
+      "id": "Lam-02-114",
+      "book_id": "Lam",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Lamentations 2.3",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il a dans son ardente », Qui dévorent de tous côtés ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 2.3 : Il a, dans son ardente colère, abattu toute la force d’Israël; Il a retiré sa droite en présence de l’ennemi; Il a allumé dans Jacob des flammes de feu, Qui dévorent de tous côtés. Juste avant, le texte dit : Le Seigneur a détruit sans pitié toutes les demeures de Jacob; Il a, dans sa fureur, renversé les forteresses de la fille de Juda, Il les…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-03-115",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 51,
+      "verse_end": 51,
+      "reference": "Lamentations 3.51",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mon il me fait souffrir » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Lamentations 3.51 : Mon œil me fait souffrir, A cause de toutes les filles de ma ville. Juste avant, le texte dit : Jusqu’à ce que l’Éternel regarde et voie Du haut des cieux;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ceux qui sont à tort mes ennemis",
+        "Ils ont voulu anéantir ma vie dans une fosse",
+        "A cause de toutes les filles de ma ville",
+        "Ils m’ont donné la chasse comme à un oiseau"
+      ]
+    },
+    {
+      "id": "Lam-03-116",
+      "book_id": "Lam",
+      "chapter": 3,
+      "verse_start": 52,
+      "verse_end": 52,
+      "reference": "Lamentations 3.52",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils m ont donné la » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Lamentations 3.52 : Ils m’ont donné la chasse comme à un oiseau, Ceux qui sont à tort mes ennemis. Juste avant, le texte dit : Mon œil me fait souffrir, A cause de toutes les filles de ma ville.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Les eaux ont inondé ma tête",
+        "Ceux qui sont à tort mes ennemis",
+        "Ils ont voulu anéantir ma vie dans une fosse",
+        "Ils ont jeté des pierres sur moi"
+      ]
+    },
+    {
+      "id": "Lam-04-117",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Lamentations 4.16",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel les a dispersés » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 4.16 : L’Éternel les a dispersés dans sa colère, Il ne tourne plus les regards vers eux; On n’a eu ni respect pour les sacrificateurs, Ni pitié pour les vieillards. Juste avant, le texte dit : Éloignez-vous, impurs! Leur criait-on, Éloignez-vous, éloignez-vous, ne nous touchez pas! Ils sont en fuite, ils errent çà et là; On dit …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ni pitié pour les vieillards",
+        "Nos yeux se consumaient encore",
+        "Nous attendions vainement du secours",
+        "Pour nous empêcher d’aller sur nos places"
+      ]
+    },
+    {
+      "id": "Lam-04-118",
+      "book_id": "Lam",
+      "chapter": 4,
+      "verse_start": 18,
+      "verse_end": 18,
+      "reference": "Lamentations 4.18",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « On épiait nos pas Pour », Nos jours étaient accomplis… Notre fin est arrivée ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Lamentations 4.18 : On épiait nos pas, Pour nous empêcher d’aller sur nos places; Notre fin s’approchait, nos jours étaient accomplis… Notre fin est arrivée! Juste avant, le texte dit : Nos yeux se consumaient encore, Et nous attendions vainement du secours; Nos regards se portaient avec espérance Vers une nation qui ne n…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-119",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Lamentations 5.8",
+      "difficulty": 5,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Des esclaves dominent sur nous », Elle est réduite à la servitude ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Lamentations 5.8 : Des esclaves dominent sur nous, Et personne ne nous délivre de leurs mains. Juste avant, le texte dit : Nos pères ont péché, ils ne sont plus, Et c’est nous qui portons la peine de leurs iniquités.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Lam-05-120",
+      "book_id": "Lam",
+      "chapter": 5,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Lamentations 5.11",
+      "difficulty": 5,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Ils ont déshonoré les femmes » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Lamentations 5.11 : Ils ont déshonoré les femmes dans Sion, Les vierges dans les villes de Juda. Juste avant, le texte dit : Notre peau est brûlante comme un four, Par l’ardeur de la faim.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sion",
+        "Sodome",
+        "Édom",
+        "Uts"
       ]
     }
   ]

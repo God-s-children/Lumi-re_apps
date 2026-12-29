@@ -1,1678 +1,1977 @@
 {
   "book_id": "Amos",
-  "version": 1,
+  "version": 2,
   "questions": [
     {
-      "chapter": 1,
-      "verse_end": 1,
-      "answer": 1,
       "id": "Amos-01-001",
-      "prompt": "Amos se présente comme l'un des bergers de quelle localité ?",
-      "reference": "Amos 1.1",
-      "verse_start": 1,
-      "choices": [
-        "Béthel",
-        "Tekoa",
-        "Samarie",
-        "Guilgal"
-      ],
-      "type": "mcq",
       "book_id": "Amos",
-      "explanation": "Amos 1.1 : « Paroles d'Amos, l'un des bergers de Tekoa ».",
+      "chapter": 1,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Amos 1.12",
       "difficulty": 1,
-      "passage_hint": "Regarde le début du livre, la présentation du prophète.",
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « J enverrai le feu dans » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 1.12 : J’enverrai le feu dans Théman, Et il dévorera les palais de Botsra. Juste avant, le texte dit : Ainsi parle l’Éternel: A cause de trois crimes d’Édom, Même de quatre, je ne révoque pas mon arrêt, Parce qu’il a poursuivi ses frères av…",
       "tags": [
-        "prophète",
-        "introduction"
+        "mcq"
+      ],
+      "choices": [
+        "Hazaël",
+        "Ben",
+        "Hadad",
+        "Théman"
       ]
     },
     {
-      "chapter": 1,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Amos-01-002",
-      "prompt": "De quelle ville l'Éternel fait-il entendre sa voix, selon Amos 1.2 ?",
-      "reference": "Amos 1.2",
-      "verse_start": 2,
-      "choices": [
-        "De Damas",
-        "De Jérusalem",
-        "De Gaza",
-        "De Tyr"
-      ],
-      "type": "mcq",
+      "id": "Amos-03-002",
       "book_id": "Amos",
-      "explanation": "Amos 1.2 : « De Jérusalem il fait entendre sa voix ».",
+      "chapter": 3,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Amos 3.2",
       "difficulty": 1,
-      "passage_hint": "Le verset associe le rugissement divin à deux lieux, dont Sion.",
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je vous ai choisis vous », C’est pourquoi je vous châtierai pour toutes vos iniquités ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 3.2 : Je vous ai choisis, vous seuls parmi toutes les familles de la terre; C’est pourquoi je vous châtierai pour toutes vos iniquités. Juste avant, le texte dit : Écoutez cette parole que l’Éternel prononce contre vous, enfants d’Israël, Contre toute la famille que j’ai fait monter du pays d’Égypte!",
       "tags": [
-        "jugement",
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-03-003",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Amos 3.7",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Amos 3.7 : Car le Seigneur, l’Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes. Juste avant, le texte dit : Sonne-t-on de la trompette dans une ville, Sans que le peuple soit dans l’épouvante? Arrive-t-il un malheur dans une ville, Sans que l’Ét…",
+      "tags": [
+        "match_pairs"
+      ],
+      "pairs": [
+        {
+          "left": "Car le Seigneur l",
+          "right": "Ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes"
+        },
+        {
+          "left": "Le lion rugit qui",
+          "right": "Qui ne prophétiserait"
+        },
+        {
+          "left": "Je vous ai bouleversés",
+          "right": "Vous n’êtes pas revenus à moi"
+        }
+      ]
+    },
+    {
+      "id": "Amos-03-004",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Amos 3.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Le lion rugit qui ne », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 3.8 : Le lion rugit: qui ne serait effrayé? Le Seigneur, l’Éternel, parle: qui ne prophétiserait? Juste avant, le texte dit : Car le Seigneur, l’Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-04-005",
+      "book_id": "Amos",
+      "chapter": 4,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Amos 4.11",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Amos 4.11 : Je vous ai bouleversés, Comme Sodome et Gomorrhe, que Dieu détruisit; Et vous avez été comme un tison arraché de l’incendie. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel… Juste avant, le texte dit : J’ai envoyé parmi vous la peste, comme en Égypte; J’ai tué vos jeunes gens par l’épée, Et laissé prendre vos chevaux; J’ai fait monter à …",
+      "tags": [
+        "order_events"
+      ],
+      "items": [
+        "Je vous ai bouleversés",
+        "Ainsi parle l’Éternel à la maison d’Israël",
+        "Cherchez l’Éternel"
+      ]
+    },
+    {
+      "id": "Amos-05-006",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Amos 5.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Car ainsi parle l Éternel » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 5.4 : Car ainsi parle l’Éternel à la maison d’Israël: Cherchez-moi, et vous vivrez! Juste avant, le texte dit : Car ainsi parle le Seigneur, l’Éternel: La ville qui mettait en campagne mille hommes N’en conservera que cent, Et celle qui mettait en c…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jéroboam",
+        "Joas",
+        "Sion",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Amos-05-007",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Amos 5.6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Cherchez l Éternel et vous » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 5.6 : Cherchez l’Éternel, et vous vivrez! Craignez qu’il ne saisisse comme un feu la maison de Joseph, Et que ce feu ne la dévore, sans personne à Béthel pour l’éteindre, Juste avant, le texte dit : Ne cherchez pas Béthel, N’allez pas à Guilgal, Ne passez pas à Beer-Schéba. Car Guilgal sera captif, Et Béthel anéanti.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Joseph",
+        "Joas",
+        "Sion"
+      ]
+    },
+    {
+      "id": "Amos-05-008",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Amos 5.7",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « O vous qui changez le », Qui foulez à terre la justice ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 5.7 : O vous qui changez le droit en absinthe, Et qui foulez à terre la justice! Juste avant, le texte dit : Cherchez l’Éternel, et vous vivrez! Craignez qu’il ne saisisse comme un feu la maison de Joseph, Et que ce feu ne la dévore, sans personn…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-05-009",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Amos 5.14",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Recherchez le bien et non », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 5.14 : Recherchez le bien et non le mal, afin que vous viviez, Et qu’ainsi l’Éternel, le Dieu des armées, soit avec vous, Comme vous le dites. Juste avant, le texte dit : Voilà pourquoi, en des temps comme ceux-ci, le sage se tait; Car ces temps sont mauvais.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-05-010",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Amos 5.19",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous serez comme un homme » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 5.19 : Vous serez comme un homme qui fuit devant un lion Et que rencontre un ours, Qui gagne sa demeure, appuie sa main sur la muraille, Et que mord un serpent. Juste avant, le texte dit : Malheur à ceux qui désirent le jour de l’Éternel! Qu’attendez-vous du jour de l’Éternel? Il sera ténèbres et non lumière.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Que mord un serpent",
+        "N’est-il pas obscur et sans éclat",
+        "Je méprise vos fêtes",
+        "Je ne puis sentir vos assemblées"
+      ]
+    },
+    {
+      "id": "Amos-05-011",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 21,
+      "verse_end": 21,
+      "reference": "Amos 5.21",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je hais je méprise vos » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 5.21 : Je hais, je méprise vos fêtes, Je ne puis sentir vos assemblées. Juste avant, le texte dit : Le jour de l’Éternel n’est-il pas ténèbres et non lumière? N’est-il pas obscur et sans éclat?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je n’y prends aucun plaisir",
+        "Les veaux engraissés que vous sacrifiez en actions de grâces",
+        "Je ne puis sentir vos assemblées",
+        "Quand vous me présentez des holocaustes et des offrandes"
+      ]
+    },
+    {
+      "id": "Amos-05-012",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 22,
+      "verse_end": 22,
+      "reference": "Amos 5.22",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Quand vous me présentez des », Je ne les regarde pas ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 5.22 : Quand vous me présentez des holocaustes et des offrandes, Je n’y prends aucun plaisir; Et les veaux engraissés que vous sacrifiez en actions de grâces, Je ne les regarde pas. Juste avant, le texte dit : Je hais, je méprise vos fêtes, Je ne puis sentir vos assemblées.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-06-013",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Amos 6.3",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Vous croyez éloigné le jour », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 6.3 : Vous croyez éloigné le jour du malheur, Et vous faites approcher le règne de la violence. Juste avant, le texte dit : Passez à Calné et voyez, Allez de là jusqu’à Hamath la grande, Et descendez à Gath chez les Philistins: Ces villes sont-elles plus prospè…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-06-014",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Amos 6.6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Ils boivent le vin dans » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 6.6 : Ils boivent le vin dans de larges coupes, Ils s’oignent avec la meilleure huile, Et ils ne s’attristent pas sur la ruine de Joseph! Juste avant, le texte dit : Ils extravaguent au son du luth, Ils se croient habiles comme David sur les instruments de musique.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Joseph",
+        "Joas",
+        "Sion",
         "Jérusalem"
       ]
     },
     {
-      "chapter": 1,
+      "id": "Amos-07-015",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 3,
       "verse_end": 3,
-      "answer": true,
-      "id": "Amos-01-003",
-      "prompt": "Vrai ou faux : selon Amos 1.3, Damas est condamnée pour avoir foulé Galaad sous des traîneaux de fer.",
-      "reference": "Amos 1.3",
-      "verse_start": 3,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Amos 1.3 : « Parce qu'ils ont foulé Galaad sous des traîneaux de fer ».",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Damas",
-        "oracles contre les nations"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-01-004",
-      "pairs": [
-        {
-          "left": "Gaza",
-          "right": "feu dans ses murs et palais dévorés"
-        },
-        {
-          "left": "Asdod",
-          "right": "habitants exterminés"
-        },
-        {
-          "left": "Ékron",
-          "right": "main de l'Éternel tournée contre elle"
-        }
-      ],
-      "prompt": "Associe chaque cité philistine à son sort annoncé.",
-      "reference": "Amos 1.6-8",
-      "verse_start": 6,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Amos 1.6-8 décrit le feu sur Gaza, l'extermination à Asdod et la main tournée contre Ékron.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Philistins",
-        "oracles contre les nations"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 14,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-01-005",
-      "items": [
-        "Damas",
-        "Gaza",
-        "Tyr",
-        "Édom"
-      ],
-      "prompt": "Remets dans l'ordre les oracles prononcés contre les nations, tels qu'ils apparaissent dans le chapitre.",
-      "reference": "Amos 1.3-14",
-      "verse_start": 3,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Amos 1.3-11 énumère successivement Damas, Gaza, Tyr puis Édom.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "structure",
-        "oracles contre les nations"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 13,
-      "answer": 1,
-      "id": "Amos-01-006",
-      "prompt": "Amos accuse les enfants d'____ d'avoir fendu le ventre des femmes enceintes de Galaad.",
-      "reference": "Amos 1.13",
-      "verse_start": 13,
-      "choices": [
-        "Moab",
-        "Ammon",
-        "Édom",
-        "Philistie"
-      ],
-      "type": "fill_fact",
-      "book_id": "Amos",
-      "explanation": "Amos 1.13 : « A cause de trois crimes des enfants d'Ammon ».",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Ammon",
-        "oracles contre les nations"
-      ]
-    },
-    {
-      "chapter": 1,
-      "verse_end": 7,
-      "answer": 1,
-      "id": "Amos-01-007",
-      "prompt": "Contre quelle ville l'Éternel annonce-t-il qu'il enverra le feu sur ses murs et ses palais, après avoir reproché la déportation de captifs livrés à Édom ?",
-      "reference": "Amos 1.6-7",
-      "verse_start": 6,
-      "choices": [
-        "Tyr",
-        "Gaza",
-        "Rabba",
-        "Botsra"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 1.6-7 : l'oracle vise Gaza, accusée d'avoir livré une foule de captifs à Édom.",
-      "difficulty": 2,
-      "passage_hint": "Le troisième oracle concerne une cité philistine.",
-      "tags": [
-        "oracles_nations",
-        "philistins",
-        "amos_1"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 1,
-      "answer": true,
-      "id": "Amos-02-001",
-      "prompt": "Vrai ou faux : Le premier oracle de ce chapitre est adressé à Moab, pour un crime commis contre le roi d'Édom.",
-      "reference": "Amos 2.1",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Amos 2.1 : Moab est condamné parce qu'il a brûlé et calciné les os du roi d'Édom.",
+      "reference": "Amos 7.3",
       "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "oracles_nations",
-        "Moab"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Amos-02-002",
-      "prompt": "Quelle ville de Moab est nommément menacée par le feu annoncé par l'Éternel ?",
-      "reference": "Amos 2.2",
-      "verse_start": 2,
-      "choices": [
-        "Kerijoth",
-        "Jéricho",
-        "Ninive",
-        "Tyr"
-      ],
       "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 2.2 : le feu dévorera les palais de Kerijoth, ville de Moab.",
-      "difficulty": 1,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel se repentit de » ?",
       "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 7.3 : L’Éternel se repentit de cela. Cela n’arrivera pas, dit l’Éternel. Juste avant, le texte dit : Et comme elles dévoraient entièrement l’herbe de la terre, Je dis: Seigneur Éternel, pardonne donc! Comment Jacob subsistera-t-il? Car il…",
       "tags": [
-        "Moab",
-        "villes"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Amos-02-003",
-      "prompt": "Que déclare l'Éternel qu'il fera au juge de Moab et à ses chefs ?",
-      "reference": "Amos 2.3",
-      "verse_start": 3,
-      "choices": [
-        "Il les exterminera",
-        "Il les rétablira",
-        "Il les couronnera",
-        "Il les déportera en Égypte"
+        "mcq"
       ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 2.3 : l'Éternel exterminera le juge et tuera tous ses chefs.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Moab",
-        "jugement"
+      "choices": [
+        "Nous diminuerons l’épha",
+        "Ils tomberont",
+        "Cela n’arrivera pas",
+        "Comment Jacob subsistera-t-il"
       ]
     },
     {
-      "chapter": 2,
-      "verse_end": 5,
-      "answer": 0,
-      "id": "Amos-02-004",
-      "prompt": "Quel est le reproche principal adressé à Juda, selon l'oracle d'Amos ?",
-      "reference": "Amos 2.4-5",
+      "id": "Amos-08-016",
+      "book_id": "Amos",
+      "chapter": 8,
       "verse_start": 4,
-      "choices": [
-        "Avoir méprisé la loi de l'Éternel",
-        "Avoir refusé de payer ses impôts",
-        "Avoir livré le temple aux Philistins",
-        "Avoir fui devant Babylone"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 2.4 : Juda a méprisé la loi de l'Éternel et n'a pas gardé ses ordonnances.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Juda",
-        "loi"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 6,
-      "answer": 0,
-      "id": "Amos-02-005",
-      "prompt": "Quel abus social est reproché à Israël dans le sixième verset ?",
-      "reference": "Amos 2.6",
-      "verse_start": 6,
-      "choices": [
-        "Avoir vendu le juste pour de l'argent et le pauvre pour une paire de souliers",
-        "Avoir bâti des villes sans murailles",
-        "Avoir refusé la circoncision",
-        "Avoir levé une armée sans roi"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 2.6 : Israël vend le juste pour de l'argent et le pauvre pour une paire de souliers.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Israël",
-        "justice_sociale"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 8,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-02-006",
-      "pairs": [
-        {
-          "left": "Vêtements pris en gage gardés près de l'autel",
-          "right": "Mépris de la loi sur les gages"
-        },
-        {
-          "left": "Vin des condamnés bu dans la maison des dieux",
-          "right": "Profanation du culte par l'injustice"
-        },
-        {
-          "left": "Père et fils vers la même fille",
-          "right": "Profanation du nom saint de l'Éternel"
-        }
-      ],
-      "prompt": "Associez chaque pratique dénoncée en Amos 2.7-8 à ce qu'elle révèle.",
-      "reference": "Amos 2.7-8",
-      "verse_start": 7,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Amos 2.7-8 : ces pratiques injustes et impures profanent le nom et le culte de l'Éternel.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Israël",
-        "culte",
-        "justice_sociale"
-      ]
-    },
-    {
-      "chapter": 2,
-      "verse_end": 11,
-      "answer": [
-        1,
-        2,
-        0,
-        3
-      ],
-      "id": "Amos-02-007",
-      "items": [
-        "Destruction des Amoréens devant Israël",
-        "Sortie d'Égypte",
-        "Quarante ans dans le désert",
-        "Suscitation de prophètes et de naziréens"
-      ],
-      "prompt": "Remettez dans l'ordre les actes de Dieu rappelés en Amos 2.9-11.",
-      "reference": "Amos 2.9-11",
-      "verse_start": 9,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Amos 2.9-11 : sortie d'Égypte, quarante ans dans le désert, puis destruction des Amoréens, et enfin suscitation de prophètes parmi les fils d'Israël.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Israël",
-        "histoire"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 3,
-      "answer": 0,
-      "id": "Amos-03-001",
-      "prompt": "Deux hommes marchent-ils ensemble, sans en être ____ ?",
-      "reference": "Amos 3.3",
-      "verse_start": 3,
-      "choices": [
-        "convenus",
-        "avertis",
-        "fatigués",
-        "retenus"
-      ],
-      "type": "fill_fact",
-      "book_id": "Amos",
-      "explanation": "Amos utilise l'image de deux personnes qui marchent ensemble : elles doivent s'être entendues au préalable (Amos 3.3).",
-      "difficulty": 2,
-      "passage_hint": "Amos 3.3",
-      "tags": [
-        "Amos",
-        "chapitre 3",
-        "image"
-      ]
-    },
-    {
-      "chapter": 3,
       "verse_end": 4,
-      "answer": false,
-      "id": "Amos-03-002",
-      "prompt": "Vrai ou faux : selon Amos 3.4, le lion rugit dans la forêt sans avoir une proie.",
-      "reference": "Amos 3.4",
-      "verse_start": 4,
+      "reference": "Amos 8.4",
+      "difficulty": 1,
       "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Amos demande rhétoriquement si le lion rugit sans avoir de proie : la réponse implicite est non (Amos 3.4).",
-      "difficulty": 2,
+      "prompt": "Vrai ou faux : lorsque « Écoutez ceci vous qui dévorez », Qui ruinez les malheureux du pays ?",
       "passage_hint": null,
-      "tags": [
-        "Amos",
-        "chapitre 3",
-        "question rhétorique"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 2,
       "answer": true,
-      "id": "Amos-03-003",
-      "prompt": "Vrai ou faux : dans Amos 3.2, l'Éternel dit avoir choisi Israël parmi toutes les familles de la terre.",
-      "reference": "Amos 3.1-2",
-      "verse_start": 1,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "L'Éternel déclare : « Je vous ai choisis, vous seuls parmi toutes les familles de la terre » (Amos 3.2).",
-      "difficulty": 2,
-      "passage_hint": null,
+      "explanation": "Amos 8.4 : Écoutez ceci, vous qui dévorez l’indigent, Et qui ruinez les malheureux du pays! Juste avant, le texte dit : En ce jour-là, les chants du palais seront des gémissements, Dit le Seigneur, l’Éternel; On jettera partout en silence une multitude de c…",
       "tags": [
-        "Amos",
-        "chapitre 3",
-        "élection"
+        "true_false"
       ]
     },
     {
-      "chapter": 3,
-      "verse_end": 10,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-03-004",
-      "pairs": [
-        {
-          "left": "Palais d'Asdod",
-          "right": "Appel à être témoins des violences de Samarie"
-        },
-        {
-          "left": "Samarie",
-          "right": "Entassement de produits de la violence et de la rapine"
-        },
-        {
-          "left": "Pays d'Égypte",
-          "right": "Convoqué comme témoin des désordres"
-        }
-      ],
-      "prompt": "Associe chaque lieu ou peuple cité à ce qui lui est reproché ou annoncé.",
-      "reference": "Amos 3.9-10",
+      "id": "Amos-08-017",
+      "book_id": "Amos",
+      "chapter": 8,
       "verse_start": 9,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Amos appelle les palais d'Asdod et d'Égypte à témoigner contre Samarie, qui accumule la violence et la rapine (Amos 3.9-10).",
-      "difficulty": 3,
-      "passage_hint": "Amos 3.9-10",
-      "tags": [
-        "Amos",
-        "chapitre 3",
-        "appel aux nations"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 14,
-      "answer": 0,
-      "id": "Amos-03-005",
-      "prompt": "Quels éléments de culte sont frappés par l'Éternel selon Amos 3.14 ?",
-      "reference": "Amos 3.14",
-      "verse_start": 14,
-      "choices": [
-        "Les autels de Béthel",
-        "Les portes du temple de Jérusalem",
-        "Les lampes du tabernacle",
-        "Les tables de la Loi"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Le jour du châtiment, l'Éternel frappe les autels de Béthel et leurs cornes (Amos 3.14).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "chapitre 3",
-        "Béthel"
-      ]
-    },
-    {
-      "chapter": 3,
-      "verse_end": 7,
-      "answer": 0,
-      "id": "Amos-03-006",
-      "prompt": "À qui le Seigneur révèle-t-il son secret avant d'agir, selon Amos 3.7 ?",
-      "reference": "Amos 3.7",
-      "verse_start": 7,
-      "choices": [
-        "À ses serviteurs les prophètes",
-        "Aux rois des nations",
-        "Aux prêtres du temple",
-        "Aux anges du ciel"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Le Seigneur ne fait rien sans révéler son secret à ses serviteurs les prophètes (Amos 3.7).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "chapitre 3",
-        "prophètes"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 5,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-04-001",
-      "items": [
-        "Offrir des sacrifices chaque matin",
-        "Apporter des dîmes tous les trois jours",
-        "Faire des sacrifices d'actions de grâces avec du levain",
-        "Proclamer des offrandes volontaires"
-      ],
-      "prompt": "Remettez dans l'ordre les actions que le prophète décrit comme des démarches religieuses offertes à Béthel et Guilgal.",
-      "reference": "Amos 4.4-5",
-      "verse_start": 4,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Amos 4.4-5 énumère ces pratiques dans l'ordre où le texte les présente, dans un ton ironique.",
-      "difficulty": 2,
-      "passage_hint": "Lis le verset 4 puis le début du verset 5.",
-      "tags": [
-        "Amos",
-        "sacrifices",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-04-002",
-      "items": [
-        "La famine dans les villes",
-        "Le refus de la pluie trois mois avant la moisson",
-        "La rouille, la nielle et les sauterelles",
-        "La peste comme en Égypte et la mort des jeunes gens par l'épée"
-      ],
-      "prompt": "Mettez dans l'ordre les châtiments que l'Éternel dit avoir envoyés à Israël avant le refrain « Vous n'êtes pas revenus à moi ».",
-      "reference": "Amos 4.6-11",
-      "verse_start": 6,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Amos 4.6-10 présente une succession de fléaux suivie à chaque fois du refrain.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "jugement",
-        "chronologie"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Amos-04-003",
-      "prompt": "L'Éternel jure par sa sainteté que l'on enlèvera les Israélites avec des ____ et leur postérité avec des hameçons.",
-      "reference": "Amos 4.2",
-      "verse_start": 2,
-      "choices": [
-        "crochets",
-        "filets",
-        "chaînes",
-        "cordes"
-      ],
-      "type": "fill_fact",
-      "book_id": "Amos",
-      "explanation": "Amos 4.2 emploie l'image de la pêche pour décrire la déportation annoncée.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "image",
-        "déportation"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 13,
-      "answer": 0,
-      "id": "Amos-04-004",
-      "prompt": "Quel nom est donné à celui qui forme les montagnes, crée le vent et fait connaître à l'homme ses pensées ?",
-      "reference": "Amos 4.13",
-      "verse_start": 13,
-      "choices": [
-        "L'Éternel, le Dieu des armées",
-        "Le roi de Samarie",
-        "Le Dieu de Béthel",
-        "Le Maître des moissons"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 4.13 conclut le chapitre par ce titre divin solennel.",
-      "difficulty": 2,
-      "passage_hint": "Regarde la dernière phrase du verset 13.",
-      "tags": [
-        "Amos",
-        "Dieu",
-        "titre"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 3,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-04-005",
-      "pairs": [
-        {
-          "left": "Génisses de Basan",
-          "right": "Femmes riches de Samarie"
-        },
-        {
-          "left": "Montagne de Samarie",
-          "right": "Lieu où vivent les oppresseurs"
-        },
-        {
-          "left": "Brèches des murs",
-          "right": "Sortie forcée vers l'exil"
-        }
-      ],
-      "prompt": "Associez chaque expression du chapitre à ce qu'elle désigne.",
-      "reference": "Amos 4.1-3",
-      "verse_start": 1,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Amos 4.1-3 désigne ainsi les dames aisées de Samarie et annonce leur déportation.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "vocabulaire"
-      ]
-    },
-    {
-      "chapter": 4,
-      "verse_end": 12,
-      "answer": true,
-      "id": "Amos-04-006",
-      "prompt": "Vrai ou faux : Amos 4.12 invite Israël à se préparer à la rencontre de son Dieu.",
-      "reference": "Amos 4.12",
-      "verse_start": 12,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Le verset 12 appelle explicitement Israël à se préparer à rencontrer son Dieu.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "appel"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 1,
-      "answer": 0,
-      "id": "Amos-05-001",
-      "prompt": "À qui le prophète Amos adresse-t-il sa complainte au début du chapitre 5 ?",
-      "reference": "Amos 5.1",
-      "verse_start": 1,
-      "choices": [
-        "À la maison d'Israël",
-        "Aux rois de Moab",
-        "Aux prêtres de Béthel uniquement",
-        "Aux habitants de Damas"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos commence par appeler la maison d'Israël à écouter sa complainte (Amos 5.1).",
-      "difficulty": 1,
-      "passage_hint": "Regarde l'appel initial du verset.",
-      "tags": [
-        "Amos",
-        "complainte",
-        "Israël"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Amos-05-002",
-      "prompt": "Le prophète parle de la vierge d'Israël, tombée et qui ne se relèvera plus : elle est comparée à une ____ abandonnée.",
-      "reference": "Amos 5.2",
-      "verse_start": 2,
-      "choices": [
-        "fille",
-        "tour",
-        "vigne",
-        "source"
-      ],
-      "type": "fill_fact",
-      "book_id": "Amos",
-      "explanation": "Amos désigne la nation comme la vierge d'Israël, tombée sans relèvement possible (Amos 5.2).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "image",
-        "Israël"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 3,
-      "answer": 1,
-      "id": "Amos-05-003",
-      "prompt": "Selon Amos 5.3, combien d'hommes restera-t-il d'une ville qui mettait en campagne mille hommes ?",
-      "reference": "Amos 5.3",
-      "verse_start": 3,
-      "choices": [
-        "Dix",
-        "Cent",
-        "Cinquante",
-        "Deux cents"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "La ville qui envoyait mille hommes n'en conservera que cent (Amos 5.3).",
-      "difficulty": 2,
-      "passage_hint": "Le verset donne des proportions précises.",
-      "tags": [
-        "Amos",
-        "jugement",
-        "chiffres"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 4,
-      "answer": true,
-      "id": "Amos-05-004",
-      "prompt": "Vrai ou faux : l'Éternel dit à la maison d'Israël : « Cherchez-moi, et vous vivrez ! »",
-      "reference": "Amos 5.4",
-      "verse_start": 4,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Le verset 4 contient cette exhortation directe à chercher l'Éternel pour vivre (Amos 5.4).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "appel",
-        "vie"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 5,
-      "answer": 1,
-      "id": "Amos-05-005",
-      "prompt": "Quels lieux de culte Amos interdit-il de rechercher au verset 5 ?",
-      "reference": "Amos 5.5",
-      "verse_start": 5,
-      "choices": [
-        "Jérusalem et Hébron",
-        "Béthel, Guilgal et Beer-Schéba",
-        "Samarie et Sichem",
-        "Mispa et Ramoth"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos demande de ne pas chercher Béthel, Guilgal ni Beer-Schéba (Amos 5.5).",
-      "difficulty": 2,
-      "passage_hint": "Trois localités sont nommées.",
-      "tags": [
-        "Amos",
-        "idolâtrie",
-        "lieux"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 6,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-05-006",
-      "pairs": [
-        {
-          "left": "Cherchez l'Éternel",
-          "right": "condition de vie"
-        },
-        {
-          "left": "Un feu qui dévore",
-          "right": "jugement à venir"
-        },
-        {
-          "left": "Personne pour l'éteindre",
-          "right": "absence de secours"
-        }
-      ],
-      "prompt": "Associe chaque expression à son sens dans le contexte du verset 6.",
-      "reference": "Amos 5.6",
-      "verse_start": 6,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Le verset relie la recherche de Dieu à la vie et décrit le feu du jugement sur la maison de Joseph (Amos 5.6).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "jugement",
-        "vie"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 7,
-      "answer": true,
-      "id": "Amos-05-007",
-      "prompt": "Vrai ou faux : selon Amos 5.7, certains changent le droit en absinthe et foulent la justice à terre.",
-      "reference": "Amos 5.7",
-      "verse_start": 7,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Le verset dénonce ceux qui pervertissent le droit et piétinent la justice (Amos 5.7).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "justice"
-      ]
-    },
-    {
-      "chapter": 5,
       "verse_end": 9,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-05-008",
-      "items": [
-        "Il a créé les Pléiades et l'Orion",
-        "Il change les ténèbres en aurore",
-        "Il appelle les eaux de la mer",
-        "Il fait lever la ruine sur les puissants"
-      ],
-      "prompt": "Remets dans l'ordre les actions de Dieu décrites dans Amos 5.8-9.",
-      "reference": "Amos 5.8-9",
-      "verse_start": 8,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Le texte énumère la création, puis les transformations du jour et des eaux, avant le jugement sur les puissants (Amos 5.8-9).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "création",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 5,
-      "verse_end": 21,
-      "answer": 1,
-      "id": "Amos-05-009",
-      "prompt": "Que déclare Dieu au sujet des fêtes et des assemblées d'Israël au verset 21 ?",
-      "reference": "Amos 5.21",
-      "verse_start": 21,
-      "choices": [
-        "Il les approuve pleinement",
-        "Il les hait et les méprise",
-        "Il les ordonne à Béthel",
-        "Il les déplace à Jérusalem"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Dieu déclare haïr et mépriser les fêtes et ne pas pouvoir sentir les assemblées (Amos 5.21).",
+      "reference": "Amos 8.9",
       "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "Amos",
-        "culte",
-        "fêtes"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 1,
-      "answer": 1,
-      "id": "Amos-06-001",
-      "prompt": "À qui le prophète Amos adresse-t-il le « Malheur » du chapitre 6 ?",
-      "reference": "Amos 6.1",
-      "verse_start": 1,
-      "choices": [
-        "Aux prêtres du temple de Jérusalem",
-        "À ceux qui vivent tranquilles dans Sion et sur la montagne de Samarie",
-        "Aux soldats philistins de Gath",
-        "Aux bergers du désert de Thékoa"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 6.1 vise les grands, les notables de Sion et de Samarie qui vivent dans la sécurité et l'insouciance.",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "prophétie",
-        "jugement",
-        "Samarie"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 2,
-      "answer": 1,
-      "id": "Amos-06-002",
-      "prompt": "Quelle ville Amos invite-t-il ses auditeurs à aller voir pour comparer leur situation avec celle de Calné, Hamath et Gath ?",
-      "reference": "Amos 6.2",
-      "verse_start": 2,
-      "choices": [
-        "Babylone",
-        "Ninive",
-        "Damas",
-        "Tyr"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 6.2 cite Calné, Hamath la grande et Gath, villes qui ne sont pas plus prospères que les royaumes d'Israël et de Juda.",
-      "difficulty": 2,
-      "passage_hint": "Regarder les villes citées au verset 2.",
-      "tags": [
-        "géographie",
-        "comparaison"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 4,
-      "answer": 1,
-      "id": "Amos-06-003",
-      "prompt": "Quel type de nourriture les riches décrits par Amos consomment-ils selon le verset 4 ?",
-      "reference": "Amos 6.4",
-      "verse_start": 4,
-      "choices": [
-        "Des fruits du sycomore",
-        "Les agneaux du troupeau et les veaux engraissés",
-        "Du pain d'orge et des lentilles",
-        "Du poisson séché du lac de Génésareth"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 6.4 dénonce ceux qui mangent les agneaux du troupeau et les veaux mis à l'engrais, signe d'un luxe égoïste.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "luxe",
-        "richesse"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 7,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-06-004",
-      "pairs": [
-        {
-          "left": "Lits d'ivoire",
-          "right": "Repos ostentatoire des riches"
-        },
-        {
-          "left": "Vin bu dans de larges coupes",
-          "right": "Excès de boisson"
-        },
-        {
-          "left": "Luth et instruments de musique",
-          "right": "Divertissement insouciant"
-        }
-      ],
-      "prompt": "Associe chaque élément de luxe ou de négligence à la pratique décrite par Amos.",
-      "reference": "Amos 6.1-7",
-      "verse_start": 1,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Amos 6.4-6 décrit ces signes de confort et de plaisir qui contrastent avec l'indifférence face à la ruine de Joseph.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "luxe",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 11,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-06-005",
-      "items": [
-        "Le Seigneur jure par lui-même qu'il a en horreur l'orgueil de Jacob",
-        "La ville et tout ce qu'elle renferme sont livrés",
-        "Dix hommes restant dans une maison meurent",
-        "Un parent prend un mort pour le brûler et enlève les ossements"
-      ],
-      "prompt": "Remets dans l'ordre les étapes annoncées dans la suite du passage sur le jugement de la maison.",
-      "reference": "Amos 6.8-11",
-      "verse_start": 8,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Amos 6.8-10 présente d'abord le serment divin, puis la livraison de la ville, puis la mort des survivants et enfin le rite funéraire.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "ordre"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 12,
-      "answer": 0,
-      "id": "Amos-06-006",
-      "prompt": "Amos reproche au peuple de changer la droiture en ____ et le fruit de la justice en absinthe.",
-      "reference": "Amos 6.12",
-      "verse_start": 12,
-      "choices": [
-        "poison",
-        "miel",
-        "vin",
-        "sel"
-      ],
-      "type": "fill_fact",
-      "book_id": "Amos",
-      "explanation": "Amos 6.12 emploie le mot poison pour décrire la perversion de la justice par le peuple.",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "justice",
-        "image"
-      ]
-    },
-    {
-      "chapter": 6,
-      "verse_end": 14,
-      "answer": true,
-      "id": "Amos-06-007",
-      "prompt": "Vrai ou faux : Dans ce passage, l'Éternel annonce qu'il fera lever contre Israël une nation qui opprimera le peuple depuis l'entrée de Hamath jusqu'au torrent du désert.",
-      "reference": "Amos 6.13-14",
-      "verse_start": 13,
       "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Amos 6.14 annonce l'oppression d'Israël par une nation venue depuis Hamath jusqu'au torrent du désert.",
-      "difficulty": 2,
+      "prompt": "Vrai ou faux : lorsque « là dit le Seigneur l », Deux ans avant le tremblement de terre ?",
       "passage_hint": null,
-      "tags": [
-        "jugement",
-        "nation"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 3,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-07-001",
-      "pairs": [
-        {
-          "left": "Les sauterelles",
-          "right": "Un fléau envoyé par l'Éternel sur les récoltes"
-        },
-        {
-          "left": "Le regain après la coupe du roi",
-          "right": "La récolte tardive qui devait nourrir le peuple"
-        },
-        {
-          "left": "Le repentir de l'Éternel",
-          "right": "Le Seigneur renonce à détruire Israël par ce fléau"
-        }
-      ],
-      "prompt": "Associe chaque fléau ou élément de la vision à ce qu'il représente ou menace dans le texte.",
-      "reference": "Amos 7.1-3",
-      "verse_start": 1,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Les sauterelles menacent la récolte, et l'Éternel se repent après l'intercession d'Amos (Amos 7.1-3).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "vision",
-        "sauterelles",
-        "intercession"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 3,
-      "answer": 1,
-      "id": "Amos-07-002",
-      "prompt": "Qui intercède auprès de l'Éternel pour que le fléau des sauterelles cesse ?",
-      "reference": "Amos 7.2-3",
-      "verse_start": 2,
-      "choices": [
-        "Le roi Jéroboam",
-        "Le prophète Amos",
-        "Le prêtre Amatsia",
-        "Le berger Jacob"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos supplie l'Éternel de pardonner, car Jacob est si faible (Amos 7.2).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "intercession",
-        "Amos"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 6,
-      "answer": 1,
-      "id": "Amos-07-003",
-      "prompt": "Quel élément naturel la deuxième vision décrit-elle comme dévorant le grand abîme et le champ ?",
-      "reference": "Amos 7.4-6",
-      "verse_start": 4,
-      "choices": [
-        "Une inondation",
-        "Un feu",
-        "Une grêle",
-        "Une sécheresse"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Le Seigneur proclame un châtiment par le feu qui dévore l'abîme et le champ (Amos 7.4).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "vision",
-        "feu"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 8,
-      "answer": 1,
-      "id": "Amos-07-004",
-      "prompt": "Que tient le Seigneur dans la main lorsqu'il se tient sur un mur tiré au cordeau ?",
-      "reference": "Amos 7.7-8",
-      "verse_start": 7,
-      "choices": [
-        "Une faucille",
-        "Un niveau",
-        "Un sceptre",
-        "Une corde de mesure"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Le Seigneur a un niveau dans la main, symbole de jugement sur son peuple (Amos 7.7-8).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "vision",
-        "niveau"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 13,
-      "answer": 1,
-      "id": "Amos-07-005",
-      "prompt": "Quel prêtre de Béthel dénonce Amos auprès du roi d'Israël ?",
-      "reference": "Amos 7.10-13",
-      "verse_start": 10,
-      "choices": [
-        "Hilkija",
-        "Amatsia",
-        "Élie",
-        "Zadok"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amatsia, prêtre de Béthel, accuse Amos de conspirer contre Jéroboam (Amos 7.10).",
-      "difficulty": 3,
-      "passage_hint": null,
-      "tags": [
-        "Béthel",
-        "conflit",
-        "prêtre"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 17,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-07-006",
-      "items": [
-        "Amatsia fait dire au roi qu'Amos conspire",
-        "Amatsia ordonne à Amos de fuir vers Juda",
-        "Amos répond qu'il est berger et cultivateur de sycomores",
-        "L'Éternel annonce à Amos le jugement sur la famille d'Amatsia"
-      ],
-      "prompt": "Remets ces événements de la confrontation d'Amos avec Amatsia dans l'ordre où ils se déroulent.",
-      "reference": "Amos 7.10-17",
-      "verse_start": 10,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Amatsia accuse d'abord, puis ordonne la fuite ; Amos répond, et l'Éternel prononce enfin la sentence (Amos 7.10-17).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "Amatsia",
-        "chronologie"
-      ]
-    },
-    {
-      "chapter": 7,
-      "verse_end": 15,
       "answer": false,
-      "id": "Amos-07-007",
-      "prompt": "Vrai ou faux : Amos affirme être prophète de profession, fils de prophète.",
-      "reference": "Amos 7.14-15",
-      "verse_start": 14,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Amos déclare qu'il n'est ni prophète ni fils de prophète, mais berger (Amos 7.14).",
-      "difficulty": 1,
-      "passage_hint": null,
+      "explanation": "Amos 8.9 : En ce jour-là, dit le Seigneur, l’Éternel, Je ferai coucher le soleil à midi, Et j’obscurcirai la terre en plein jour; Juste avant, le texte dit : Le pays, à cause d’elles, ne sera-t-il pas ébranlé, Et tous ses habitants ne seront-ils pas dans le deuil? Le pays montera tout entier co…",
       "tags": [
-        "Amos",
-        "vocation"
+        "true_false"
       ]
     },
     {
-      "chapter": 8,
-      "verse_end": 2,
-      "answer": 0,
-      "id": "Amos-08-001",
-      "prompt": "Le prophète voit une corbeille de ____ ; Dieu déclare que la fin est venue pour Israël.",
-      "reference": "Amos 8.1-2",
-      "verse_start": 1,
-      "choices": [
-        "fruits",
-        "pierres",
-        "blé",
-        "sel"
-      ],
-      "type": "fill_fact",
+      "id": "Amos-09-018",
       "book_id": "Amos",
-      "explanation": "La vision d'Amos présente une corbeille de fruits, symbole de la fin imminente d'Israël (Amos 8.1-2).",
-      "difficulty": 1,
-      "passage_hint": "Vision donnée à Amos.",
-      "tags": [
-        "vision",
-        "symbole"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 6,
-      "answer": 0,
-      "id": "Amos-08-002",
-      "prompt": "Quelle pratique Amos reproche-t-il aux marchands qui attendent la fin des fêtes pour vendre leur blé ?",
-      "reference": "Amos 8.4-6",
-      "verse_start": 4,
-      "choices": [
-        "Falsifier les balances et vendre la criblure",
-        "Donner gratuitement le pain aux veuves",
-        "Refuser de travailler le jour du sabbat",
-        "Construire des temples à Béthel"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos dénonce la fraude sur les mesures et la vente de criblure aux pauvres (Amos 8.5-6).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "justice sociale",
-        "commerce"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 10,
-      "answer": [
-        0,
-        2,
-        1,
-        3
-      ],
-      "id": "Amos-08-003",
-      "items": [
-        "Le soleil se couche à midi",
-        "Les fêtes se changent en deuil",
-        "Le pays est obscurci en plein jour",
-        "Les têtes sont rendues chauves"
-      ],
-      "prompt": "Remets dans l'ordre les signes annoncés par l'Éternel en ce jour-là.",
-      "reference": "Amos 8.9-10",
-      "verse_start": 9,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "Amos décrit d'abord l'obscurcissement du soleil, puis l'obscurité en plein jour, avant le deuil des fêtes et les marques de deuil (Amos 8.9-10).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "jugement",
-        "chronologie"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 12,
-      "answer": true,
-      "id": "Amos-08-004",
-      "prompt": "Vrai ou faux : Dieu annonce une famine de pain et d'eau, mais surtout une famine de la parole de l'Éternel.",
-      "reference": "Amos 8.11-12",
-      "verse_start": 11,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Le texte précise que la faim porte sur l'écoute des paroles de l'Éternel, plus que sur le pain (Amos 8.11).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "parole",
-        "jugement"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 14,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "id": "Amos-08-005",
-      "pairs": [
-        {
-          "left": "Samarie",
-          "right": "le péché de Samarie"
-        },
-        {
-          "left": "Dan",
-          "right": "le dieu de Dan"
-        },
-        {
-          "left": "Beer-Schéba",
-          "right": "la voie de Beer-Schéba"
-        }
-      ],
-      "prompt": "Associe chaque lieu ou divinité à la fausse confiance qu'Amos dénonce.",
-      "reference": "Amos 8.14",
-      "verse_start": 14,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Les Israélites jurent par le péché de Samarie et par les cultes de Dan et de Beer-Schéba (Amos 8.14).",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "idolâtrie",
-        "lieux"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 7,
-      "answer": 0,
-      "id": "Amos-08-006",
-      "prompt": "L'Éternel jure par la gloire de ____ qu'il n'oubliera aucune de leurs œuvres.",
-      "reference": "Amos 8.7",
-      "verse_start": 7,
-      "choices": [
-        "Jacob",
-        "Abraham",
-        "Moïse",
-        "David"
-      ],
-      "type": "fill_fact",
-      "book_id": "Amos",
-      "explanation": "Le serment divin est fait par la gloire de Jacob (Amos 8.7).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "serment",
-        "patriarches"
-      ]
-    },
-    {
-      "chapter": 8,
-      "verse_end": 13,
-      "answer": 0,
-      "id": "Amos-08-007",
-      "prompt": "Quel sort attend, selon Amos, les belles jeunes filles et les jeunes hommes en ce jour-là ?",
-      "reference": "Amos 8.13",
-      "verse_start": 13,
-      "choices": [
-        "Ils mourront de soif",
-        "Ils seront emmenés en exil à Babylone",
-        "Ils deviendront prêtres à Béthel",
-        "Ils seront guéris par un prophète"
-      ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos annonce que les jeunes gens mourront de soif (Amos 8.13).",
-      "difficulty": 1,
-      "passage_hint": null,
-      "tags": [
-        "jugement"
-      ]
-    },
-    {
       "chapter": 9,
-      "verse_end": 4,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-09-001",
-      "pairs": [
-        {
-          "left": "Le séjour des morts",
-          "right": "Le Seigneur en arrachera ceux qui s'y cachent"
-        },
-        {
-          "left": "Les cieux",
-          "right": "Le Seigneur fera descendre ceux qui y montent"
-        },
-        {
-          "left": "Le sommet du Carmel",
-          "right": "Le Seigneur ira les y chercher et les saisir"
-        },
-        {
-          "left": "Le fond de la mer",
-          "right": "Le serpent y mordra ceux qui s'y dérobent"
-        }
-      ],
-      "prompt": "Associez chaque lieu mentionné à la situation où le Seigneur promet d'atteindre les fuyards.",
-      "reference": "Amos 9.2-4",
       "verse_start": 2,
-      "type": "match_pairs",
-      "book_id": "Amos",
-      "explanation": "Amos 9.2-3 énumère ces lieux où l'on tente de fuir le jugement divin, sans échapper au Seigneur.",
-      "difficulty": 2,
-      "passage_hint": "Les lieux sont décrits comme des refuges illusoires.",
-      "tags": [
-        "jugement",
-        "fuite",
-        "Amos"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 4,
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "id": "Amos-09-002",
-      "items": [
-        "Le Seigneur se tient sur l'autel et ordonne de frapper les chapiteaux",
-        "Les seuils s'ébranlent et les chapiteaux sont brisés sur les têtes",
-        "Le reste est frappé par l'épée et nul ne peut fuir",
-        "Le Seigneur fait chercher les fuyards jusque dans les profondeurs"
-      ],
-      "prompt": "Remettez dans l'ordre les étapes décrites dans la vision du Seigneur sur l'autel jusqu'à l'exécution du jugement.",
-      "reference": "Amos 9.1-4",
-      "verse_start": 1,
-      "type": "order_events",
-      "book_id": "Amos",
-      "explanation": "La vision d'Amos 9.1 commence par l'ordre donné, puis suit la destruction et la poursuite (versets 1-4).",
-      "difficulty": 2,
-      "passage_hint": "Suivez la progression du verset 1 au verset 4.",
-      "tags": [
-        "vision",
-        "jugement",
-        "Amos"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 7,
-      "answer": 0,
-      "id": "Amos-09-003",
-      "prompt": "Au verset 7, à quels peuples le Seigneur compare-t-il Israël dans sa relation d'élection ?",
-      "reference": "Amos 9.7",
-      "verse_start": 7,
-      "choices": [
-        "Les Éthiopiens, les Philistins et les Syriens",
-        "Les Égyptiens, les Assyriens et les Moabites",
-        "Les Édomites, les Ammonites et les Hittites",
-        "Les Babyloniens, les Perses et les Mèdes"
-      ],
+      "verse_end": 2,
+      "reference": "Amos 9.2",
+      "difficulty": 1,
       "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 9.7 rapproche Israël des Éthiopiens et rappelle la sortie d'Égypte comme celle des Philistins et des Syriens.",
-      "difficulty": 2,
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « S ils pénètrent dans le » ?",
       "passage_hint": null,
-      "tags": [
-        "élection",
-        "Amos"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 11,
       "answer": 1,
-      "id": "Amos-09-004",
-      "prompt": "Au verset 11, quelle maison le Seigneur promet-il de relever de sa chute ?",
-      "reference": "Amos 9.11",
-      "verse_start": 11,
-      "choices": [
-        "La maison de Saül",
-        "La maison de David",
-        "La maison d'Acab",
-        "La maison de Salomon"
+      "explanation": "Amos 9.2 : S’ils pénètrent dans le séjour des morts, Ma main les en arrachera; S’ils montent aux cieux, Je les en ferai descendre. Juste avant, le texte dit : Je vis le Seigneur qui se tenait sur l’autel. Et il dit: Frappe les chapiteaux et que les seuils s’ébranlent, Et brise-les sur leurs tête…",
+      "tags": [
+        "mcq"
       ],
-      "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 9.11 annonce que le Seigneur relèvera la maison de David, en réparant ses brèches.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "restauration",
-        "David",
-        "Amos"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 13,
-      "answer": 0,
-      "id": "Amos-09-005",
-      "prompt": "Au verset 13, quelle image décrit l'abondance des temps à venir ?",
-      "reference": "Amos 9.13",
-      "verse_start": 13,
       "choices": [
-        "Le moût ruisselle des montagnes et coule des collines",
-        "Les sources se tarissent et la terre se dessèche",
-        "Les troupeaux sont dispersés sur les routes",
-        "Les murailles tombent et le feu consume les palais"
-      ],
+        "S’ils se dérobent à mes regards dans le fond de la mer",
+        "Je les en ferai descendre",
+        "S’ils se cachent au sommet du Carmel",
+        "Je les y chercherai et je les saisirai"
+      ]
+    },
+    {
+      "id": "Amos-09-019",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Amos 9.3",
+      "difficulty": 1,
       "type": "mcq",
-      "book_id": "Amos",
-      "explanation": "Amos 9.13 décrit une abondance si grande que le moût ruisselle des montagnes et coule des collines.",
-      "difficulty": 3,
+      "prompt": "Qui intervient dans le passage où il est question de « S ils se cachent au » ?",
       "passage_hint": null,
-      "tags": [
-        "bénédiction",
-        "Amos"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 6,
-      "answer": true,
-      "id": "Amos-09-006",
-      "prompt": "Vrai ou faux : au verset 6, le Seigneur est présenté comme celui qui a bâti sa demeure dans les cieux et répand les eaux de la mer sur la terre.",
-      "reference": "Amos 9.5-6",
-      "verse_start": 5,
-      "type": "true_false",
-      "book_id": "Amos",
-      "explanation": "Amos 9.6 affirme que le Seigneur a bâti sa demeure dans les cieux et répand les eaux de la mer sur la terre.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "création",
-        "Amos"
-      ]
-    },
-    {
-      "chapter": 9,
-      "verse_end": 8,
       "answer": 0,
-      "id": "Amos-09-007",
-      "prompt": "Au verset 8, le Seigneur déclare qu'il ne détruira pas entièrement la maison de ____.",
-      "reference": "Amos 9.8",
+      "explanation": "Amos 9.3 : S’ils se cachent au sommet du Carmel, Je les y chercherai et je les saisirai; S’ils se dérobent à mes regards dans le fond de la mer, Là j’ordonnerai au serpent de les mordre. Juste avant, le texte dit : S’ils pénètrent dans le séjour des morts, Ma main les en arrachera; S’ils montent aux cieux, Je les en ferai descendre.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Carmel",
+        "Ozias",
+        "Juda",
+        "Jéroboam"
+      ]
+    },
+    {
+      "id": "Amos-09-020",
+      "book_id": "Amos",
+      "chapter": 9,
       "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Amos 9.8",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Voici le Seigneur l Éternel », Toutefois je ne détruirai pas entièrement la maison de Jacob ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 9.8 : Voici, le Seigneur, l’Éternel, a les yeux sur le royaume coupable. Je le détruirai de dessus la face de la terre; Toutefois je ne détruirai pas entièrement la maison de Jacob, Dit l’Éternel. Juste avant, le texte dit : N’êtes-vous pas pour moi comme les enfants des Éthiopiens, Enfants d’Israël? Dit l’Éternel. N’ai-je pas fait sortir Israël du pays d’Égyp…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-09-021",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Amos 9.9",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "Car voici, je donnerai mes ordres, Et je secouerai la maison d’____ parmi toutes les nations, Comme on secoue avec le crible, Sans qu’il tombe à terre un seul grain.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 9.9 : Car voici, je donnerai mes ordres, Et je secouerai la maison d’Israël parmi toutes les nations, Comme on secoue avec le crible, Sans qu’il tombe à terre un seul grain. Juste avant, le texte dit : Voici, le Seigneur, l’Éternel, a les yeux sur le royaume coupable. Je le détruirai de dessus la face de la terre; Toutefois je ne détruir…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Galaad",
+        "Hazaël",
+        "Israël",
+        "Damas"
+      ]
+    },
+    {
+      "id": "Amos-09-022",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Amos 9.11",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « En ce temps là je », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 9.11 : En ce temps-là, je relèverai de sa chute la maison de David, J’en réparerai les brèches, j’en redresserai les ruines, Et je la rebâtirai comme elle était autrefois, Juste avant, le texte dit : Tous les pécheurs de mon peuple mourront par l’épée, Ceux qui disent: Le malheur n’approchera pas, ne nous atteindra pas.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-09-023",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Amos 9.13",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Voici les jours viennent dit » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 9.13 : Voici, les jours viennent, dit l’Éternel, Où le laboureur suivra de près le moissonneur, Et celui qui foule le raisin celui qui répand la semence, Où le moût ruissellera des montagnes Et coulera de toutes les collines. Juste avant, le texte dit : Afin qu’ils possèdent le reste d’Édom et toutes les nations Sur lesquelles mon nom a été invoqué, Dit l’Éternel, qui accomplira ces choses.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ils rebâtiront les villes dévastées et les habiteront",
+        "Ils planteront des vignes et en boiront le vin",
+        "Où le moût ruissellera des montagnes Et coulera de toutes les collines",
+        "Je ramènerai les captifs de mon peuple d’Israël"
+      ]
+    },
+    {
+      "id": "Amos-09-024",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Amos 9.14",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Je ramènerai les captifs de » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 9.14 : Je ramènerai les captifs de mon peuple d’Israël; Ils rebâtiront les villes dévastées et les habiteront, Ils planteront des vignes et en boiront le vin, Ils établiront des jardins et en mangeront les fruits. Juste avant, le texte dit : Voici, les jours viennent, dit l’Éternel, Où le laboureur suivra de près le moissonneur, Et celui qui foule le raisin celui qui répand la…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Kir",
+        "Israël",
+        "Éden",
+        "Syrie"
+      ]
+    },
+    {
+      "id": "Amos-01-025",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Amos 1.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « l Éternel rugit De Jérusalem » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 1.2 : Il dit: De Sion l’Éternel rugit, De Jérusalem il fait entendre sa voix. Les pâturages des bergers sont dans le deuil, Et le sommet du Carmel est desséché. Juste avant, le texte dit : Paroles d’Amos, l’un des bergers de Tekoa, visions qu’il eut sur Israël, au temps d’Ozias, roi de Juda, et au temps de Jéroboam, fils de …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Sion",
+        "Israël",
+        "Ozias"
+      ]
+    },
+    {
+      "id": "Amos-01-026",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Amos 1.4",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J enverrai le feu dans », Il dévorera les palais de Ben-Hadad ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 1.4 : J’enverrai le feu dans la maison de Hazaël, Et il dévorera les palais de Ben-Hadad. Juste avant, le texte dit : Ainsi parle l’Éternel: A cause de trois crimes de Damas, Même de quatre, je ne révoque pas mon arrêt, Parce qu’ils ont foulé Galaad sous …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-01-027",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Amos 1.7",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "J’enverrai le feu dans les murs de ____, Et il en dévorera les palais.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 1.7 : J’enverrai le feu dans les murs de Gaza, Et il en dévorera les palais. Juste avant, le texte dit : Ainsi parle l’Éternel: A cause de trois crimes de Gaza, Même de quatre, je ne révoque pas mon arrêt, Parce qu’ils ont fait une foule de c…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Gaza",
+        "Sion",
+        "Jérusalem",
+        "Carmel"
+      ]
+    },
+    {
+      "id": "Amos-01-028",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Amos 1.11",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ainsi parle l Éternel A », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 1.11 : Ainsi parle l’Éternel: A cause de trois crimes d’Édom, Même de quatre, je ne révoque pas mon arrêt, Parce qu’il a poursuivi ses frères avec l’épée, En étouffant sa compassion, Parce que sa colère déchire toujours, Et qu’il garde éternellement sa fureur. Juste avant, le texte dit : J’enverrai le feu dans les murs de Tyr, Et il en dévorera les palais.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-02-029",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Amos 2.14",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Celui qui est agile ne » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 2.14 : Celui qui est agile ne pourra fuir, Celui qui a de la force ne pourra s’en servir, Et l’homme vaillant ne sauvera pas sa vie; Juste avant, le texte dit : Voici, je vous écraserai, Comme foule la terre un chariot chargé de gerbes.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "L’homme vaillant ne sauvera pas sa vie",
+        "Celui qui manie l’arc ne résistera pas",
+        "Celui qui a les pieds légers n’échappera pas",
+        "Le cavalier ne sauvera pas sa vie"
+      ]
+    },
+    {
+      "id": "Amos-02-030",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Amos 2.15",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Celui qui manie l arc » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 2.15 : Celui qui manie l’arc ne résistera pas, Celui qui a les pieds légers n’échappera pas, Et le cavalier ne sauvera pas sa vie; Juste avant, le texte dit : Celui qui est agile ne pourra fuir, Celui qui a de la force ne pourra s’en servir, Et l’homme vaillant ne sauvera pas sa vie;",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Le plus courageux des guerriers S’enfuira nu dans ce jour-là",
+        "Écoutez cette parole que l’Éternel prononce contre vous",
+        "Contre toute la famille que j’ai fait monter du pays d’Égypte",
+        "Le cavalier ne sauvera pas sa vie"
+      ]
+    },
+    {
+      "id": "Amos-04-031",
+      "book_id": "Amos",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Amos 4.1",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Écoutez cette parole génisses de », Qui dites à vos maris ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 4.1 : Écoutez cette parole, génisses de Basan qui êtes sur la montagne de Samarie, Vous qui opprimez les misérables, qui écrasez les indigents, Et qui dites à vos maris: Apportez, et buvons! Juste avant, le texte dit : Je renverserai les maisons d’hiver et les maisons d’été; Les palais d’ivoire périront, Les maisons des grands disparaîtront, dit l’Éternel.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-04-032",
+      "book_id": "Amos",
+      "chapter": 4,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Amos 4.7",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et moi je vous ai », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 4.7 : Et moi, je vous ai refusé la pluie, Lorsqu’il y avait encore trois mois jusqu’à la moisson; J’ai fait pleuvoir sur une ville, Et je n’ai pas fait pleuvoir sur une autre ville; Un champ a reçu la pluie, Et un autre qui ne l’a pas reçue s’est desséché. Juste avant, le texte dit : Et moi, je vous ai envoyé la famine dans toutes vos villes, Le manque de pain dans toutes vos demeures. Malgré cela, vous n’êtes pas reve…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-04-033",
+      "book_id": "Amos",
+      "chapter": 4,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Amos 4.9",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je vous ai frappés par » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 4.9 : Je vous ai frappés par la rouille et par la nielle; Vos nombreux jardins, vos vignes, vos figuiers et vos oliviers Ont été dévorés par les sauterelles. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel. Juste avant, le texte dit : Deux, trois villes sont allées vers une autre pour boire de l’eau, Et elles n’ont point apaisé leur soif. Malgré cela, vous n’êtes pas re…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "J’ai envoyé parmi vous la peste",
+        "J’ai tué vos jeunes gens par l’épée",
+        "Laissé prendre vos chevaux",
+        "Vous n’êtes pas revenus à moi"
+      ]
+    },
+    {
+      "id": "Amos-04-034",
+      "book_id": "Amos",
+      "chapter": 4,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Amos 4.13",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car voici celui qui a » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 4.13 : Car voici celui qui a formé les montagnes et créé le vent, Et qui fait connaître à l’homme ses pensées, Celui qui change l’aurore en ténèbres, Et qui marche sur les hauteurs de la terre: Son nom est l’Éternel, le Dieu des armées. Juste avant, le texte dit : C’est pourquoi je te traiterai de la même manière, Israël; Et puisque je te traiterai de la même manière, Prépare-toi à la rencontre de t…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Cette complainte que je prononce sur vous",
+        "Elle ne se relèvera plus",
+        "Elle est couchée par terre",
+        "Le Dieu des armées"
+      ]
+    },
+    {
+      "id": "Amos-05-035",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Amos 5.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ne cherchez pas Béthel N », Guilgal sera captif ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 5.5 : Ne cherchez pas Béthel, N’allez pas à Guilgal, Ne passez pas à Beer-Schéba. Car Guilgal sera captif, Et Béthel anéanti. Juste avant, le texte dit : Car ainsi parle l’Éternel à la maison d’Israël: Cherchez-moi, et vous vivrez!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-05-036",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Amos 5.8",
+      "difficulty": 2,
+      "type": "fill_fact",
+      "prompt": "Il a créé les ____ et l’Orion, Il change les ténèbres en aurore, Il obscurcit le jour pour en faire la nuit, Il appelle les eaux de la mer, Et les répand à la surface de la terre: L’Éternel est son nom.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 5.8 : Il a créé les Pléiades et l’Orion, Il change les ténèbres en aurore, Il obscurcit le jour pour en faire la nuit, Il appelle les eaux de la mer, Et les répand à la surface de la terre: L’Éternel est son nom. Juste avant, le texte dit : O vous qui changez le droit en absinthe, Et qui foulez à terre la justice!",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Carmel",
+        "Damas",
+        "Pléiades"
+      ]
+    },
+    {
+      "id": "Amos-05-037",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Amos 5.12",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Car je le sais vos », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 5.12 : Car, je le sais, vos crimes sont nombreux, Vos péchés se sont multipliés; Vous opprimez le juste, vous recevez des présents, Et vous violez à la porte le droit des pauvres. Juste avant, le texte dit : Aussi, parce que vous avez foulé le misérable, Et que vous avez pris de lui du blé en présent, Vous avez bâti des maisons en pierres de t…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-05-038",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 20,
+      "verse_end": 20,
+      "reference": "Amos 5.20",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Le jour de l Éternel » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 5.20 : Le jour de l’Éternel n’est-il pas ténèbres et non lumière? N’est-il pas obscur et sans éclat? Juste avant, le texte dit : Vous serez comme un homme qui fuit devant un lion Et que rencontre un ours, Qui gagne sa demeure, appuie sa main sur la muraille, Et que …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je méprise vos fêtes",
+        "Je ne puis sentir vos assemblées",
+        "Quand vous me présentez des holocaustes et des offrandes",
+        "N’est-il pas obscur et sans éclat"
+      ]
+    },
+    {
+      "id": "Amos-05-039",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 25,
+      "verse_end": 25,
+      "reference": "Amos 5.25",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « M avez vous fait des » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 5.25 : M’avez-vous fait des sacrifices et des offrandes Pendant les quarante années du désert, maison d’Israël?… Juste avant, le texte dit : Mais que la droiture soit comme un courant d’eau, Et la justice comme un torrent qui jamais ne tarit.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ammon",
+        "Rabba",
+        "Israël",
+        "Botsra"
+      ]
+    },
+    {
+      "id": "Amos-05-040",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 26,
+      "verse_end": 26,
+      "reference": "Amos 5.26",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Emportez donc la tente de », L’étoile de votre Dieu Que vous vous êtes fabriqué ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 5.26 : Emportez donc la tente de votre roi, Le piédestal de vos idoles, L’étoile de votre Dieu Que vous vous êtes fabriqué! Juste avant, le texte dit : M’avez-vous fait des sacrifices et des offrandes Pendant les quarante années du désert, maison d’Israël?…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-07-041",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Amos 7.13",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Mais ne continue pas à », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 7.13 : Mais ne continue pas à prophétiser à Béthel, car c’est un sanctuaire du roi, et c’est une maison royale. Juste avant, le texte dit : Et Amatsia dit à Amos: Homme à visions, va-t-en, fuis dans le pays de Juda; manges-y ton pain, et là tu prophétiseras.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-07-042",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Amos 7.15",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « L Éternel m a pris » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 7.15 : L’Éternel m’a pris derrière le troupeau, et l’Éternel m’a dit: Va, prophétise à mon peuple d’Israël. Juste avant, le texte dit : Amos répondit à Amatsia: Je ne suis ni prophète, ni fils de prophète; mais je suis berger, et je cultive des sycomores.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Kir",
+        "Gaza",
+        "Israël",
+        "Syrie"
+      ]
+    },
+    {
+      "id": "Amos-07-043",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Amos 7.16",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Écoute maintenant la parole de » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 7.16 : Écoute maintenant la parole de l’Éternel, toi qui dis: Ne prophétise pas contre Israël, et ne parle pas contre la maison d’Isaac. Juste avant, le texte dit : L’Éternel m’a pris derrière le troupeau, et l’Éternel m’a dit: Va, prophétise à mon peuple d’Israël.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Édom",
+        "Israël",
+        "Kir",
+        "Gaza"
+      ]
+    },
+    {
+      "id": "Amos-08-044",
+      "book_id": "Amos",
+      "chapter": 8,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Amos 8.5",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Vous dites Quand la nouvelle », Nous falsifierons les balances pour tromper ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 8.5 : Vous dites: Quand la nouvelle lune sera-t-elle passée, Afin que nous vendions du blé? Quand finira le sabbat, afin que nous ouvrions les greniers? Nous diminuerons l’épha, nous augmenterons le prix, Nous falsifierons les balances pour tromper; Juste avant, le texte dit : Écoutez ceci, vous qui dévorez l’indigent, Et qui ruinez les malheureux du pays!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-08-045",
+      "book_id": "Amos",
+      "chapter": 8,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Amos 8.13",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « En ce jour les », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 8.13 : En ce jour, les belles jeunes filles et les jeunes hommes mourront de soif. Juste avant, le texte dit : Ils seront alors errants d’une mer à l’autre, Du septentrion à l’orient, Ils iront çà et là pour chercher la parole de l’Éternel, Et ils …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-09-046",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Amos 9.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « S ils vont en captivité » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 9.4 : S’ils vont en captivité devant leurs ennemis, Là j’ordonnerai à l’épée de les faire périr; Je dirigerai contre eux mes regards Pour faire du mal et non du bien. Juste avant, le texte dit : S’ils se cachent au sommet du Carmel, Je les y chercherai et je les saisirai; S’ils se dérobent à mes regards dans le fond de la mer, Là …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Tous ses habitants sont dans le deuil",
+        "Elle monte tout entière comme le fleuve",
+        "Elle s’affaisse comme le fleuve d’Égypte",
+        "Je dirigerai contre eux mes regards Pour faire du mal et non du bien"
+      ]
+    },
+    {
+      "id": "Amos-09-047",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Amos 9.6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il a bâti sa demeure » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 9.6 : Il a bâti sa demeure dans les cieux, Et fondé sa voûte sur la terre; Il appelle les eaux de la mer, Et les répand à la surface de la terre: L’Éternel est son nom. Juste avant, le texte dit : Le Seigneur, l’Éternel des armées, touche la terre, et elle tremble, Et tous ses habitants sont dans le deuil; Elle monte tout entière co…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Comme les Philistins de Caphtor et les Syriens de Kir",
+        "L’Éternel est son nom",
+        "N’êtes-vous pas pour moi comme les enfants des Éthiopiens",
+        "N’ai-je pas fait sortir Israël du pays d’Égypte"
+      ]
+    },
+    {
+      "id": "Amos-01-048",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Amos 1.2",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Il dit De Sion l », Le sommet du Carmel est desséché ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 1.2 : Il dit: De Sion l’Éternel rugit, De Jérusalem il fait entendre sa voix. Les pâturages des bergers sont dans le deuil, Et le sommet du Carmel est desséché. Juste avant, le texte dit : Paroles d’Amos, l’un des bergers de Tekoa, visions qu’il eut sur Israël, au temps d’Ozias, roi de Juda, et au temps de Jéroboam, fils de …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-01-049",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Amos 1.6",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ainsi parle l Éternel A », Parce qu’ils ont fait une foule de captifs pour les livrer à Édom ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 1.6 : Ainsi parle l’Éternel: A cause de trois crimes de Gaza, Même de quatre, je ne révoque pas mon arrêt, Parce qu’ils ont fait une foule de captifs pour les livrer à Édom. Juste avant, le texte dit : Je briserai les verrous de Damas, J’exterminerai de Bikath-Aven les habitants, Et de Beth-Éden celui qui tient le sceptre; Et le peuple d…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-01-050",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Amos 1.8",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "J’exterminerai d’____ les habitants, Et d’Askalon celui qui tient le sceptre; Je tournerai ma main contre Ékron, Et le reste des Philistins périra, dit le Seigneur, l’Éternel.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 1.8 : J’exterminerai d’Asdod les habitants, Et d’Askalon celui qui tient le sceptre; Je tournerai ma main contre Ékron, Et le reste des Philistins périra, dit le Seigneur, l’Éternel. Juste avant, le texte dit : J’enverrai le feu dans les murs de Gaza, Et il en dévorera les palais.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Jérusalem",
+        "Carmel",
+        "Damas",
+        "Asdod"
+      ]
+    },
+    {
+      "id": "Amos-02-051",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Amos 2.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J exterminerai de son sein » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 2.3 : J’exterminerai de son sein le juge, Et je tuerai tous ses chefs avec lui, dit l’Éternel. Juste avant, le texte dit : J’enverrai le feu dans Moab, Et il dévorera les palais de Kerijoth; Et Moab périra au milieu du tumulte, Au milieu des cris de guerre et …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je ne révoque pas mon arrêt",
+        "J’enverrai le feu dans Juda",
+        "Il dévorera les palais de Jérusalem",
+        "Je tuerai tous ses chefs avec lui"
+      ]
+    },
+    {
+      "id": "Amos-02-052",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Amos 2.6",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ainsi parle l Éternel A », Le pauvre pour une paire de souliers ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 2.6 : Ainsi parle l’Éternel: A cause de trois crimes d’Israël, Même de quatre, je ne révoque pas mon arrêt, Parce qu’ils ont vendu le juste pour de l’argent, Et le pauvre pour une paire de souliers. Juste avant, le texte dit : J’enverrai le feu dans Juda, Et il dévorera les palais de Jérusalem.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-02-053",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Amos 2.12",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et vous avez fait boire », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 2.12 : Et vous avez fait boire du vin aux naziréens! Et aux prophètes vous avez donné cet ordre: Ne prophétisez pas! Juste avant, le texte dit : J’ai suscité parmi vos fils des prophètes, Et parmi vos jeunes hommes des naziréens. N’en est-il pas ainsi, enfants d’Israël? Dit l’Éternel…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-03-054",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Amos 3.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Écoutez cette parole que l » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 3.1 : Écoutez cette parole que l’Éternel prononce contre vous, enfants d’Israël, Contre toute la famille que j’ai fait monter du pays d’Égypte! Juste avant, le texte dit : Le plus courageux des guerriers S’enfuira nu dans ce jour-là, dit l’Éternel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Tekoa",
+        "Ozias",
+        "Juda"
+      ]
+    },
+    {
+      "id": "Amos-03-055",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Amos 3.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Deux hommes marchent ils ensemble » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 3.3 : Deux hommes marchent-ils ensemble, Sans en être convenus? Juste avant, le texte dit : Je vous ai choisis, vous seuls parmi toutes les familles de la terre; C’est pourquoi je vous châtierai pour toutes vos iniquités.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Sans avoir une proie",
+        "Le lionceau pousse-t-il des cris du fond de sa tanière",
+        "Sans en être convenus",
+        "Le lion rugit-il dans la forêt"
+      ]
+    },
+    {
+      "id": "Amos-03-056",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Amos 3.10",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « dit l Éternel Ils entassent », Ils ne savent pas agir avec droiture ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 3.10 : Ils ne savent pas agir avec droiture, dit l’Éternel, Ils entassent dans leurs palais les produits de la violence et de la rapine. Juste avant, le texte dit : Faites retentir votre voix dans les palais d’Asdod Et dans les palais du pays d’Égypte, Et dites: Rassemblez-vous sur les montagnes de Sa…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-04-057",
+      "book_id": "Amos",
+      "chapter": 4,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Amos 4.10",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "J’ai envoyé parmi vous la peste, comme en ____; J’ai tué vos jeunes gens par l’épée, Et laissé prendre vos chevaux; J’ai fait monter à vos narines l’infection de votre camp. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 4.10 : J’ai envoyé parmi vous la peste, comme en Égypte; J’ai tué vos jeunes gens par l’épée, Et laissé prendre vos chevaux; J’ai fait monter à vos narines l’infection de votre camp. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel. Juste avant, le texte dit : Je vous ai frappés par la rouille et par la nielle; Vos nombreux jardins, vos vignes, vos figuiers et vos oliviers Ont été dévorés par le…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Galaad",
+        "Hazaël",
+        "Égypte",
+        "Damas"
+      ]
+    },
+    {
+      "id": "Amos-05-058",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "Amos 5.17",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Dans toutes les vignes on », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 5.17 : Dans toutes les vignes on se lamentera, Lorsque je passerai au milieu de toi, dit l’Éternel. Juste avant, le texte dit : C’est pourquoi ainsi parle l’Éternel, le Dieu des armées, le Seigneur; Dans toutes les places on se lamentera, Dans toutes les rues on di…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-06-059",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Amos 6.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Malheur à ceux qui vivent » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 6.1 : Malheur à ceux qui vivent tranquilles dans Sion, Et en sécurité sur la montagne de Samarie, A ces grands de la première des nations, Auprès desquels va la maison d’Israël!… Juste avant, le texte dit : Et je vous emmènerai captifs au-delà de Damas, Dit l’Éternel, dont le nom est le Dieu des armées.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ozias",
+        "Sion",
+        "Tekoa",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Amos-06-060",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Amos 6.7",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est pourquoi ils seront » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 6.7 : C’est pourquoi ils seront emmenés à la tête des captifs; Et les cris de joie de ces voluptueux cesseront. Juste avant, le texte dit : Ils boivent le vin dans de larges coupes, Ils s’oignent avec la meilleure huile, Et ils ne s’attristent pas sur la ruine de Joseph!",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "L’a juré par lui-même",
+        "Le Dieu des armées",
+        "J’ai en horreur l’orgueil de Jacob",
+        "Les cris de joie de ces voluptueux cesseront"
+      ]
+    },
+    {
+      "id": "Amos-06-061",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Amos 6.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Le Seigneur l Éternel l », Je livrerai la ville et tout ce qu’elle renferme ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 6.8 : Le Seigneur, l’Éternel, l’a juré par lui-même; L’Éternel, le Dieu des armées, a dit: J’ai en horreur l’orgueil de Jacob, Et je hais ses palais; Je livrerai la ville et tout ce qu’elle renferme. Juste avant, le texte dit : C’est pourquoi ils seront emmenés à la tête des captifs; Et les cris de joie de ces voluptueux cesseront.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-06-062",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Amos 6.9",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Et s’il reste ____ hommes dans une maison, ils mourront.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 6.9 : Et s’il reste dix hommes dans une maison, ils mourront. Juste avant, le texte dit : Le Seigneur, l’Éternel, l’a juré par lui-même; L’Éternel, le Dieu des armées, a dit: J’ai en horreur l’orgueil de Jacob, Et je hais ses p…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "quarante",
+        "dix",
+        "trois",
+        "quatre"
+      ]
+    },
+    {
+      "id": "Amos-07-063",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Amos 7.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Le Seigneur l Éternel m » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 7.4 : Le Seigneur, l’Éternel, m’envoya cette vision. Voici, le Seigneur, l’Éternel, proclamait le châtiment par le feu; Et le feu dévorait le grand abîme Et dévorait le champ. Juste avant, le texte dit : L’Éternel se repentit de cela. Cela n’arrivera pas, dit l’Éternel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Cela non plus n’arrivera pas",
+        "Le feu dévorait le grand abîme Et dévorait le champ",
+        "Il est si faible",
+        "L’Éternel se repentit de cela"
+      ]
+    },
+    {
+      "id": "Amos-07-064",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Amos 7.7",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il m envoya cette vision » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 7.7 : Il m’envoya cette vision. Voici, le Seigneur se tenait sur un mur tiré au cordeau, Et il avait un niveau dans la main. Juste avant, le texte dit : L’Éternel se repentit de cela. Cela non plus n’arrivera pas, dit le Seigneur, l’Éternel.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Je mettrai le niveau au milieu de mon peuple d’Israël",
+        "Je ne lui pardonnerai plus",
+        "Il avait un niveau dans la main",
+        "Le Seigneur dit"
+      ]
+    },
+    {
+      "id": "Amos-07-065",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Amos 7.8",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « L Éternel me dit Que », Je ne lui pardonnerai plus ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 7.8 : L’Éternel me dit: Que vois-tu, Amos? Je répondis: Un niveau. Et le Seigneur dit: Je mettrai le niveau au milieu de mon peuple d’Israël, Je ne lui pardonnerai plus; Juste avant, le texte dit : Il m’envoya cette vision. Voici, le Seigneur se tenait sur un mur tiré au cordeau, Et il avait un niveau dans la main.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-07-066",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Amos 7.10",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Alors ____, prêtre de Béthel, fit dire à Jéroboam, roi d’Israël: Amos conspire contre toi au milieu de la maison d’Israël; le pays ne peut supporter toutes ses paroles.",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 7.10 : Alors Amatsia, prêtre de Béthel, fit dire à Jéroboam, roi d’Israël: Amos conspire contre toi au milieu de la maison d’Israël; le pays ne peut supporter toutes ses paroles. Juste avant, le texte dit : Les hauts lieux d’Isaac seront ravagés; Les sanctuaires d’Israël seront détruits, Et je me lèverai contre la maison de Jéroboam avec l’épée.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Damas",
+        "Galaad",
+        "Hazaël",
+        "Amatsia"
+      ]
+    },
+    {
+      "id": "Amos-07-067",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Amos 7.12",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Et Amatsia dit à Amos », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 7.12 : Et Amatsia dit à Amos: Homme à visions, va-t-en, fuis dans le pays de Juda; manges-y ton pain, et là tu prophétiseras. Juste avant, le texte dit : Car voici ce que dit Amos: Jéroboam mourra par l’épée, et Israël sera emmené captif loin de son pays.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-08-068",
+      "book_id": "Amos",
+      "chapter": 8,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Amos 8.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Il dit Que vois tu » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 8.2 : Il dit: Que vois-tu, Amos? Je répondis: Une corbeille de fruits. Et l’Éternel me dit: La fin est venue pour mon peuple d’Israël; Je ne lui pardonnerai plus. Juste avant, le texte dit : Le Seigneur, l’Éternel, m’envoya cette vision. Voici, c’était une corbeille de fruits.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Juda",
+        "Jéroboam",
+        "Amos",
+        "Ozias"
+      ]
+    },
+    {
+      "id": "Amos-09-069",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Amos 9.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Le Seigneur l Éternel des » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 9.5 : Le Seigneur, l’Éternel des armées, touche la terre, et elle tremble, Et tous ses habitants sont dans le deuil; Elle monte tout entière comme le fleuve, Et elle s’affaisse comme le fleuve d’Égypte. Juste avant, le texte dit : S’ils vont en captivité devant leurs ennemis, Là j’ordonnerai à l’épée de les faire périr; Je dirigerai contre eux mes regards Pour faire…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Joas",
+        "Sion",
+        "Égypte",
+        "Jéroboam"
+      ]
+    },
+    {
+      "id": "Amos-01-070",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 3,
+      "reference": "Amos 1.3",
+      "difficulty": 3,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Ainsi parle l Éternel A », Parce qu’ils ont foulé Galaad sous des traîneaux de fer ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 1.3 : Ainsi parle l’Éternel: A cause de trois crimes de Damas, Même de quatre, je ne révoque pas mon arrêt, Parce qu’ils ont foulé Galaad sous des traîneaux de fer. Juste avant, le texte dit : Il dit: De Sion l’Éternel rugit, De Jérusalem il fait entendre sa voix. Les pâturages des bergers sont dans le deuil, Et le sommet du Car…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-01-071",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Amos 1.6",
+      "difficulty": 3,
+      "type": "fill_fact",
+      "prompt": "Ainsi parle l’Éternel: A cause de ____ crimes de Gaza, Même de quatre, je ne révoque pas mon arrêt, Parce qu’ils ont fait une foule de captifs pour les livrer à Édom.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 1.6 : Ainsi parle l’Éternel: A cause de trois crimes de Gaza, Même de quatre, je ne révoque pas mon arrêt, Parce qu’ils ont fait une foule de captifs pour les livrer à Édom. Juste avant, le texte dit : Je briserai les verrous de Damas, J’exterminerai de Bikath-Aven les habitants, Et de Beth-Éden celui qui tient le sceptre; Et le peuple d…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "mille",
+        "trois",
+        "quatre",
+        "quarante"
+      ]
+    },
+    {
+      "id": "Amos-01-072",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Amos 1.15",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et leur roi s en » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 1.15 : Et leur roi s’en ira en captivité, Lui, et ses chefs avec lui, dit l’Éternel. Juste avant, le texte dit : J’allumerai le feu dans les murs de Rabba, Et il en dévorera les palais, Au milieu des cris de guerre au jour du combat, Au milieu de l’o…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ses chefs avec lui",
+        "Je ne révoque pas mon arrêt",
+        "Parce qu’il a brûlé",
+        "Calciné les os du roi d’Édom"
+      ]
+    },
+    {
+      "id": "Amos-01-073",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Amos 1.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « l un des bergers de » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 1.1 : Paroles d’Amos, l’un des bergers de Tekoa, visions qu’il eut sur Israël, au temps d’Ozias, roi de Juda, et au temps de Jéroboam, fils de Joas, roi d’Israël, deux ans avant le tremblement de terre.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Ozias",
+        "Juda",
+        "Amos",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Amos-01-074",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Amos 1.5",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je briserai les verrous de », Le peuple de Syrie sera mené captif à Kir ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 1.5 : Je briserai les verrous de Damas, J’exterminerai de Bikath-Aven les habitants, Et de Beth-Éden celui qui tient le sceptre; Et le peuple de Syrie sera mené captif à Kir, dit l’Éternel. Juste avant, le texte dit : J’enverrai le feu dans la maison de Hazaël, Et il dévorera les palais de Ben-Hadad.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-02-075",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Amos 2.1",
+      "difficulty": 4,
+      "type": "fill_fact",
+      "prompt": "Ainsi parle l’Éternel: A cause de ____ crimes de Moab, Même de quatre, je ne révoque pas mon arrêt, Parce qu’il a brûlé, calciné les os du roi d’Édom.",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 2.1 : Ainsi parle l’Éternel: A cause de trois crimes de Moab, Même de quatre, je ne révoque pas mon arrêt, Parce qu’il a brûlé, calciné les os du roi d’Édom. Juste avant, le texte dit : Et leur roi s’en ira en captivité, Lui, et ses chefs avec lui, dit l’Éternel.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "cent",
+        "trois",
+        "quarante",
+        "mille"
+      ]
+    },
+    {
+      "id": "Amos-02-076",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Amos 2.10",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Et pourtant je vous ai » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 2.10 : Et pourtant je vous ai fait monter du pays d’Égypte, Et je vous ai conduits quarante ans dans le désert, Pour vous mettre en possession du pays des Amoréens. Juste avant, le texte dit : Et pourtant j’ai détruit devant eux les Amoréens, Dont la hauteur égalait celle des cèdres, Et la force celle des chênes; J’ai détruit le…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Égypte",
+        "Damas",
+        "Galaad",
+        "Hazaël"
+      ]
+    },
+    {
+      "id": "Amos-02-077",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Amos 2.11",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « J ai suscité parmi vos » ?",
+      "passage_hint": null,
+      "answer": 3,
+      "explanation": "Amos 2.11 : J’ai suscité parmi vos fils des prophètes, Et parmi vos jeunes hommes des naziréens. N’en est-il pas ainsi, enfants d’Israël? Dit l’Éternel… Juste avant, le texte dit : Et pourtant je vous ai fait monter du pays d’Égypte, Et je vous ai conduits quarante ans dans le désert, Pour vous mettre en possession d…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Hazaël",
+        "Ben",
+        "Hadad",
+        "Israël"
+      ]
+    },
+    {
+      "id": "Amos-02-078",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Amos 2.13",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Voici je vous écraserai Comme », Comme foule la terre un chariot chargé de gerbes ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 2.13 : Voici, je vous écraserai, Comme foule la terre un chariot chargé de gerbes. Juste avant, le texte dit : Et vous avez fait boire du vin aux naziréens! Et aux prophètes vous avez donné cet ordre: Ne prophétisez pas!",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-03-079",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Amos 3.9",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Faites retentir votre voix dans », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 3.9 : Faites retentir votre voix dans les palais d’Asdod Et dans les palais du pays d’Égypte, Et dites: Rassemblez-vous sur les montagnes de Samarie, Et voyez quelle immense confusion au milieu d’elle, Quelles violences dans son sein! Juste avant, le texte dit : Le lion rugit: qui ne serait effrayé? Le Seigneur, l’Éternel, parle: qui ne prophétiserait?",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-03-080",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Amos 3.13",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Écoutez et déclarez ceci à » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 3.13 : Écoutez, et déclarez ceci à la maison de Jacob! Dit le Seigneur, l’Éternel, le Dieu des armées. Juste avant, le texte dit : Ainsi parle l’Éternel: Comme le berger arrache de la gueule du lion Deux jambes ou un bout d’oreille, Ainsi se sauveront les enfants d’Is…",
+      "tags": [
+        "mcq"
+      ],
       "choices": [
         "Jacob",
-        "Juda",
-        "Lévi",
-        "Abraham"
-      ],
-      "type": "fill_fact",
-      "book_id": "Amos",
-      "explanation": "Amos 9.8 précise que le Seigneur ne détruira pas entièrement la maison de Jacob, malgré le jugement sur le royaume coupable.",
-      "difficulty": 2,
-      "passage_hint": null,
-      "tags": [
-        "grâce",
-        "Amos"
+        "Ben",
+        "Hadad",
+        "Éden"
       ]
     },
     {
-      "explanation": "Chaque image pose une cause qui entraîne nécessairement un effet, appuyant l'idée qu'Israël ne peut ignorer le jugement annoncé (Amos 3.3-6).",
-      "chapter": 3,
-      "reference": "Amos 3.3-6",
-      "prompt": "Associe chaque image de la question rhétorique à ce qu'elle illustre dans l'argument d'Amos.",
-      "type": "match_pairs",
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "passage_hint": "Amos 3.3-6, suite de questions rhétoriques",
-      "pairs": [
-        {
-          "left": "Deux hommes marchant ensemble",
-          "right": "l'accord préalable nécessaire à une marche commune"
-        },
-        {
-          "left": "Le lion rugissant dans la forêt",
-          "right": "une proie qui la précède"
-        },
-        {
-          "left": "L'oiseau pris au filet",
-          "right": "un piège préparé à l'avance"
-        },
-        {
-          "left": "La trompette sonnée dans la ville",
-          "right": "une alerte annonçant un danger"
-        }
-      ],
-      "verse_start": 3,
-      "id": "Amos-03-007",
-      "tags": [
-        "Amos",
-        "chapitre 3",
-        "images",
-        "rhétorique"
-      ],
+      "id": "Amos-03-081",
       "book_id": "Amos",
-      "verse_end": 6,
-      "difficulty": 2
+      "chapter": 3,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Amos 3.14",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Le jour où je punirai », Tomberont à terre ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 3.14 : Le jour où je punirai Israël pour ses transgressions, Je frapperai sur les autels de Béthel; Les cornes de l’autel seront brisées, Et tomberont à terre. Juste avant, le texte dit : Écoutez, et déclarez ceci à la maison de Jacob! Dit le Seigneur, l’Éternel, le Dieu des armées.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-04-082",
+      "book_id": "Amos",
+      "chapter": 4,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Amos 4.4",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Allez à Béthel et péchez », Vos dîmes tous les dix jours ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 4.4 : Allez à Béthel, et péchez! Allez à Guilgal, et péchez davantage! Offrez vos sacrifices chaque matin, Et vos dîmes tous les trois jours! Juste avant, le texte dit : Vous sortirez par les brèches, chacune devant soi, Et vous serez jetées dans la forteresse, dit l’Éternel.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-05-083",
+      "book_id": "Amos",
+      "chapter": 5,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Amos 5.9",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « sur les puissants Et la », La ruine vient sur les forteresses ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 5.9 : Il fait lever la ruine sur les puissants, Et la ruine vient sur les forteresses. Juste avant, le texte dit : Il a créé les Pléiades et l’Orion, Il change les ténèbres en aurore, Il obscurcit le jour pour en faire la nuit, Il appelle les eaux de l…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-06-084",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 10,
+      "verse_end": 10,
+      "reference": "Amos 6.10",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Lorsqu un parent prendra un », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 6.10 : Lorsqu’un parent prendra un mort pour le brûler Et qu’il enlèvera de la maison les ossements, Il dira à celui qui est au fond de la maison: Y a-t-il encore quelqu’un avec toi? Et cet homme répondra: Personne… Et l’autre dira: Silence! Ce n’est pas le moment de prononcer le nom de l’Éternel. Juste avant, le texte dit : Et s’il reste dix hommes dans une maison, ils mourront.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-06-085",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Amos 6.13",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vous vous réjouissez de ce » ?",
+      "passage_hint": null,
+      "answer": 1,
+      "explanation": "Amos 6.13 : Vous vous réjouissez de ce qui n’est que néant, Vous dites: N’est-ce pas par notre force Que nous avons acquis de la puissance? Juste avant, le texte dit : Est-ce que les chevaux courent sur un rocher, Est-ce qu’on y laboure avec des bœufs, Pour que vous ayez changé la droiture en poison, Et …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Comme elles dévoraient entièrement l’herbe de la terre",
+        "N’est-ce pas par notre force Que nous avons acquis de la puissance",
+        "Au moment où le regain commençait à croître",
+        "C’était le regain après la coupe du roi"
+      ]
+    },
+    {
+      "id": "Amos-06-086",
+      "book_id": "Amos",
+      "chapter": 6,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Amos 6.14",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « C est pourquoi voici je » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 6.14 : C’est pourquoi voici, je ferai lever contre vous, maison d’Israël, Dit l’Éternel, le Dieu des armées, une nation Qui vous opprimera depuis l’entrée de Hamath Jusqu’au torrent du désert. Juste avant, le texte dit : Vous vous réjouissez de ce qui n’est que néant, Vous dites: N’est-ce pas par notre force Que nous avons acquis de la puissance?",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Israël",
+        "Éden",
+        "Syrie",
+        "Kir"
+      ]
+    },
+    {
+      "id": "Amos-07-087",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Amos 7.5",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Je dis Seigneur Éternel arrête », Il est si faible ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 7.5 : Je dis: Seigneur Éternel, arrête donc! Comment Jacob subsistera-t-il? Car il est si faible! Juste avant, le texte dit : Le Seigneur, l’Éternel, m’envoya cette vision. Voici, le Seigneur, l’Éternel, proclamait le châtiment par le feu; Et le feu dévorait le g…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-07-088",
+      "book_id": "Amos",
+      "chapter": 7,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Amos 7.9",
+      "difficulty": 4,
+      "type": "fill_fact",
+      "prompt": "Les hauts lieux d’____ seront ravagés; Les sanctuaires d’Israël seront détruits, Et je me lèverai contre la maison de Jéroboam avec l’épée.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 7.9 : Les hauts lieux d’Isaac seront ravagés; Les sanctuaires d’Israël seront détruits, Et je me lèverai contre la maison de Jéroboam avec l’épée. Juste avant, le texte dit : L’Éternel me dit: Que vois-tu, Amos? Je répondis: Un niveau. Et le Seigneur dit: Je mettrai le niveau au milieu de mon peuple d’Israël, J…",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Isaac",
+        "Carmel",
+        "Damas",
+        "Galaad"
+      ]
+    },
+    {
+      "id": "Amos-08-089",
+      "book_id": "Amos",
+      "chapter": 8,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Amos 8.14",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « Ils jurent par le péché » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 8.14 : Ils jurent par le péché de Samarie, Et ils disent: Vive ton Dieu, Dan! Vive la voie de Beer-Schéba! Mais ils tomberont, et ne se relèveront plus. Juste avant, le texte dit : En ce jour, les belles jeunes filles et les jeunes hommes mourront de soif.",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Éden",
+        "Syrie",
+        "Samarie",
+        "Hadad"
+      ]
+    },
+    {
+      "id": "Amos-09-090",
+      "book_id": "Amos",
+      "chapter": 9,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Amos 9.7",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Qui intervient dans le passage où il est question de « N êtes vous pas pour » ?",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Amos 9.7 : N’êtes-vous pas pour moi comme les enfants des Éthiopiens, Enfants d’Israël? Dit l’Éternel. N’ai-je pas fait sortir Israël du pays d’Égypte, Comme les Philistins de Caphtor et les Syriens de Kir? Juste avant, le texte dit : Il a bâti sa demeure dans les cieux, Et fondé sa voûte sur la terre; Il appelle les eaux de la mer, Et les répand à la surface de la terr…",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Éthiopiens",
+        "Sion",
+        "Jérusalem",
+        "Carmel"
+      ]
+    },
+    {
+      "id": "Amos-01-091",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Amos 1.1",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « Paroles d Amos l un », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 1.1 : Paroles d’Amos, l’un des bergers de Tekoa, visions qu’il eut sur Israël, au temps d’Ozias, roi de Juda, et au temps de Jéroboam, fils de Joas, roi d’Israël, deux ans avant le tremblement de terre.",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-01-092",
+      "book_id": "Amos",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Amos 1.5",
+      "difficulty": 4,
+      "type": "fill_fact",
+      "prompt": "Je briserai les verrous de ____, J’exterminerai de Bikath-Aven les habitants, Et de Beth-Éden celui qui tient le sceptre; Et le peuple de Syrie sera mené captif à Kir, dit l’Éternel.",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 1.5 : Je briserai les verrous de Damas, J’exterminerai de Bikath-Aven les habitants, Et de Beth-Éden celui qui tient le sceptre; Et le peuple de Syrie sera mené captif à Kir, dit l’Éternel. Juste avant, le texte dit : J’enverrai le feu dans la maison de Hazaël, Et il dévorera les palais de Ben-Hadad.",
+      "tags": [
+        "fill_fact"
+      ],
+      "choices": [
+        "Joas",
+        "Sion",
+        "Damas",
+        "Jéroboam"
+      ]
+    },
+    {
+      "id": "Amos-02-093",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Amos 2.2",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J enverrai le feu dans », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 2.2 : J’enverrai le feu dans Moab, Et il dévorera les palais de Kerijoth; Et Moab périra au milieu du tumulte, Au milieu des cris de guerre et du bruit de la trompette. Juste avant, le texte dit : Ainsi parle l’Éternel: A cause de trois crimes de Moab, Même de quatre, je ne révoque pas mon arrêt, Parce qu’il a brûlé, calciné les os …",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-02-094",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 8,
+      "reference": "Amos 2.8",
+      "difficulty": 4,
+      "type": "mcq",
+      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et ils boivent dans la » ?",
+      "passage_hint": null,
+      "answer": 2,
+      "explanation": "Amos 2.8 : Ils s’étendent près de chaque autel sur des vêtements pris en gage, Et ils boivent dans la maison de leurs dieux le vin de ceux qu’ils condamnent. Juste avant, le texte dit : Ils aspirent à voir la poussière de la terre sur la tête des misérables, Et ils violent le droit des malheureux. Le fils et le père vont …",
+      "tags": [
+        "mcq"
+      ],
+      "choices": [
+        "Dont la hauteur égalait celle des cèdres",
+        "J’ai détruit leurs fruits en haut",
+        "Ils s’étendent près de chaque autel sur des vêtements pris en gage",
+        "Pourtant j’ai détruit devant eux les Amoréens"
+      ]
+    },
+    {
+      "id": "Amos-02-095",
+      "book_id": "Amos",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 11,
+      "reference": "Amos 2.11",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « J ai suscité parmi vos », N’en est-il pas ainsi ?",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Amos 2.11 : J’ai suscité parmi vos fils des prophètes, Et parmi vos jeunes hommes des naziréens. N’en est-il pas ainsi, enfants d’Israël? Dit l’Éternel… Juste avant, le texte dit : Et pourtant je vous ai fait monter du pays d’Égypte, Et je vous ai conduits quarante ans dans le désert, Pour vous mettre en possession d…",
+      "tags": [
+        "true_false"
+      ]
+    },
+    {
+      "id": "Amos-03-096",
+      "book_id": "Amos",
+      "chapter": 3,
+      "verse_start": 5,
+      "verse_end": 5,
+      "reference": "Amos 3.5",
+      "difficulty": 4,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : lorsque « L oiseau tombe t il », Deux ans avant le tremblement de terre ?",
+      "passage_hint": null,
+      "answer": false,
+      "explanation": "Amos 3.5 : L’oiseau tombe-t-il dans le filet qui est à terre, Sans qu’il y ait un piège? Le filet s’élève-t-il de terre, Sans qu’il y ait rien de pris? Juste avant, le texte dit : Le lion rugit-il dans la forêt, Sans avoir une proie? Le lionceau pousse-t-il des cris du fond de sa tanière, Sans avoir fait une capture?",
+      "tags": [
+        "true_false"
+      ]
     }
   ]
 }

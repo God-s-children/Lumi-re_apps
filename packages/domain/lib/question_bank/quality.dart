@@ -84,9 +84,7 @@ List<String> preparedBankProblems({
       if (start.sensitive) {
         flag('verset support $startId sensible');
       }
-      if (start.level != null &&
-          q.bookId == 'Mark' &&
-          q.difficulty != start.level) {
+      if (start.level != null && q.difficulty != start.level) {
         flag('difficulty ${q.difficulty} ≠ niveau ${start.level} de $startId');
       }
     }
@@ -94,9 +92,19 @@ List<String> preparedBankProblems({
     if (_referenceInPrompt.hasMatch(q.prompt)) {
       flag('référence ou chapitre dans l\'énoncé');
     }
+    if (q.type == 'mcq' && !q.prompt.contains('?')) {
+      flag('l\'énoncé d\'un QCM doit être une question');
+    }
+    if (q.type == 'true_false' && !q.prompt.startsWith('Vrai ou faux')) {
+      flag('un vrai/faux commence par « Vrai ou faux »');
+    }
+    if (q.type == 'fill_fact' && !q.prompt.contains('____')) {
+      flag('un trou doit montrer l\'emplacement de la réponse');
+    }
 
     final promptSansCitations = _sansCitations(q.prompt);
-    if (_playerTu.hasMatch(promptSansCitations)) {
+    // Le trou cite le verset : le « tu » du texte n'est pas celui du joueur.
+    if (q.type != 'fill_fact' && _playerTu.hasMatch(promptSansCitations)) {
       flag('tutoiement dans l\'énoncé');
     }
     final first = normaliser(promptSansCitations).split(' ').first;
@@ -299,9 +307,12 @@ enum _ChoiceKind { number, name, phrase, other }
 
 _ChoiceKind _kind(String value) {
   final trimmed = value.trim();
+  final normalized = normaliser(trimmed);
   if (RegExp(r'\d').hasMatch(trimmed) ||
+      normalized.endsWith('ieme') ||
+      normalized == 'cents' ||
       RegExp(
-        r'\b(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|mille|quarante)\b',
+        r'\b(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|cent|mille)\b',
         caseSensitive: false,
       ).hasMatch(trimmed)) {
     return _ChoiceKind.number;

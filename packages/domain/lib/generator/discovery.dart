@@ -100,6 +100,10 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
       seed: seed,
     );
     if (bankSeries != null) return bankSeries;
+    // Un livre couvert par la banque ne retombe pas sur le générateur
+    // classique : s'il ne reste plus assez de versets non vus, le niveau
+    // est épuisé.
+    if ((await _preparedPool(request.bookId)).isNotEmpty) return null;
 
     final levelAnns = await corpus.levelAnnotations(
       request.bookId,
@@ -233,13 +237,20 @@ class DiscoverySeriesGenerator implements SeriesGenerator {
     required int seed,
   }) async {
     final pool = await _preparedPool(request.bookId);
-    if (pool.length < length) return null;
+    if (pool.isEmpty) return null;
+    // Comme le générateur classique : un verset déjà vu ne revient pas.
+    final seen = request.seenVerseIds.toSet();
+    final unseen = [
+      for (final q in pool)
+        if (!seen.contains(q.supportVerseId)) q,
+    ];
+    if (unseen.length < length) return null;
     // On tire large : une entrée invalide (verset absent, payload
     // incomplet) est sautée, sans abandonner toute la série.
     final candidates = pickPreparedForSeries(
-      pool: pool,
+      pool: unseen,
       level: request.level,
-      length: pool.length,
+      length: unseen.length,
       seed: seed,
     );
     if (candidates.length < length) return null;
