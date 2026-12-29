@@ -339,12 +339,11 @@ Future<bool> _repondreALEcran(
     case TrueFalseAnswerKey(:final isTrue):
       await toucher(tester, find.text(isTrue != fausse ? 'Vrai' : 'Faux'));
       return !fausse;
-    case MatchingAnswerKey(:final correctRightIndices):
-      // Le widget paires exige une sélection complète ; on valide après
-      // avoir laissé l'ordre initial (souvent incomplet → Valider inactif).
-      // Pour la recette, on envoie via Valider seulement si tout est rempli ;
-      // sinon on considère le cas hors périmètre UI actuelle.
+    case MatchingAnswerKey() && final cle:
+      // Chaque ligne choisit un libellé ; Valider reste inactif tant
+      // qu'une paire manque.
+      await associerPaires(tester, cle, juste: !fausse);
       await toucher(tester, find.text('Valider'));
-      return !fausse && correctRightIndices.indexed.every((e) => e.$1 == e.$2);
+      return !fausse;
   }
 }

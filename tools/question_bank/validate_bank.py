@@ -69,7 +69,7 @@ def validate_file(path: Path, con) -> list[str]:
             ids.add(q["id"])
         if q.get("book_id") != book_id:
             errs.append(f"{pref}: book_id incohérent")
-        if q.get("difficulty") not in (1, 2, 3):
+        if q.get("difficulty") not in range(1, 11):
             errs.append(f"{pref}: difficulty invalide")
         t = q.get("type")
         if t not in TYPES:

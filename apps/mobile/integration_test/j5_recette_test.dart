@@ -180,7 +180,8 @@ Future<int> _jouerUneSerie(WidgetTester tester, Appareil appareil) async {
         await toucher(tester, find.text('Valider'));
       case TrueFalseAnswerKey(:final isTrue):
         await toucher(tester, find.text(isTrue ? 'Vrai' : 'Faux'));
-      case MatchingAnswerKey():
+      case MatchingAnswerKey() && final cle:
+        await associerPaires(tester, cle, juste: true);
         await toucher(tester, find.text('Valider'));
     }
     await toucher(

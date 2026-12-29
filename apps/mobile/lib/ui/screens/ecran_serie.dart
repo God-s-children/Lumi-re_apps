@@ -243,51 +243,54 @@ class _EcranSerieState extends ConsumerState<EcranSerie> {
               ),
           ],
         ),
-        body: FutureBuilder<SessionSerie?>(
-          future: _ouverture,
-          builder: (context, etat) {
-            if (etat.hasError) throw etat.error!;
-            if (etat.connectionState != ConnectionState.done) {
-              return Center(child: Text(l10n.serieChargement));
-            }
-            final s = etat.data;
-            if (s == null) {
-              return _fin(
-                _verrouille
-                    ? l10n.serieVerrouillee(passedSeriesToUnlockNextLevel)
-                    : widget.niveau != null
-                    ? l10n.serieEpuisee
-                    : _revisionSansQuestion
-                    ? l10n.revisionSansQuestion
-                    : l10n.revisionIndisponible(reviewMinDueItems),
-              );
-            }
-            if (s.bilan case final bilan?) {
-              return VueBilan(
-                report: bilan,
+        body: SafeArea(
+          top: false,
+          child: FutureBuilder<SessionSerie?>(
+            future: _ouverture,
+            builder: (context, etat) {
+              if (etat.hasError) throw etat.error!;
+              if (etat.connectionState != ConnectionState.done) {
+                return Center(child: Text(l10n.serieChargement));
+              }
+              final s = etat.data;
+              if (s == null) {
+                return _fin(
+                  _verrouille
+                      ? l10n.serieVerrouillee(passedSeriesToUnlockNextLevel)
+                      : widget.niveau != null
+                      ? l10n.serieEpuisee
+                      : _revisionSansQuestion
+                      ? l10n.revisionSansQuestion
+                      : l10n.revisionIndisponible(reviewMinDueItems),
+                );
+              }
+              if (s.bilan case final bilan?) {
+                return VueBilan(
+                  report: bilan,
+                  bookName: widget.nomLivre,
+                  messages: s.encouragementsBilan,
+                  onBack: () => context.go('/livre/${widget.idLivre}'),
+                );
+              }
+              if (s.finie || s.toutesRepondues) {
+                return _fin(
+                  l10n.serieTerminee(s.justes, s.serie.questions.length),
+                );
+              }
+              return VueQuestion(
+                question: s.question,
+                position: s.index + 1,
+                total: s.serie.questions.length,
+                verses: s.versets,
                 bookName: widget.nomLivre,
-                messages: s.encouragementsBilan,
-                onBack: () => context.go('/livre/${widget.idLivre}'),
+                result: s.resultat,
+                encouragement: s.encouragement?.text,
+                isLast: s.derniere,
+                onValidate: _valider,
+                onNext: _suivante,
               );
-            }
-            if (s.finie || s.toutesRepondues) {
-              return _fin(
-                l10n.serieTerminee(s.justes, s.serie.questions.length),
-              );
-            }
-            return VueQuestion(
-              question: s.question,
-              position: s.index + 1,
-              total: s.serie.questions.length,
-              verses: s.versets,
-              bookName: widget.nomLivre,
-              result: s.resultat,
-              encouragement: s.encouragement?.text,
-              isLast: s.derniere,
-              onValidate: _valider,
-              onNext: _suivante,
-            );
-          },
+            },
+          ),
         ),
       ),
     );

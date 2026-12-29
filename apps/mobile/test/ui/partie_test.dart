@@ -88,6 +88,54 @@ void main() {
     expect((envoyee! as ChoiceUserAnswer).choiceIndex, 1);
   });
 
+  testWidgets('une association se joue avec les paires, pas Vrai ou Faux', (
+    tester,
+  ) async {
+    UserAnswer? envoyee;
+    await monter(
+      tester,
+      EcranPartie(
+        phase: PhasePartie.question,
+        nomLivre: 'Marc',
+        question: const Question(
+          fingerprint: 'partie-4',
+          patternId: PatternId.bankMatch,
+          gridRow: 8,
+          prompt: 'Associez chaque geste de Jésus dans le temple.',
+          passage: [],
+          supportVerseIds: [],
+          answerKey: AnswerKey.matching(
+            left: ['Vendeurs et acheteurs', 'Tables des changeurs'],
+            right: ['Il les renverse', 'Il les chasse'],
+            correctRightIndices: [1, 0],
+          ),
+          seed: 0,
+          generatorVersion: 'bank-1',
+          corpusVersion: '1',
+        ),
+        onValider: (reponse) async => envoyee = reponse,
+        onQuitter: () {},
+        onLivres: () {},
+      ),
+    );
+    expect(find.text('Vrai'), findsNothing);
+    expect(find.text('Faux'), findsNothing);
+    expect(find.text('Vendeurs et acheteurs'), findsOneWidget);
+    expect(find.text('Valider'), findsOneWidget);
+    await tester.tap(find.byType(DropdownButtonFormField<int>).first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Il les chasse').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(DropdownButtonFormField<int>).last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Il les renverse').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Valider'));
+    await tester.pump();
+    expect(envoyee, isA<MatchingUserAnswer>());
+    expect((envoyee! as MatchingUserAnswer).rightIndices, [1, 0]);
+  });
+
   testWidgets('petit téléphone, texte à 200 %, discussion ouverte : le temps '
       'restant tient et le lecteur d\'écran le dit en entier (LUM-169)', (
     tester,

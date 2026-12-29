@@ -25,6 +25,7 @@ export 'progress/series_report.dart';
 export 'progress/user_state.dart';
 export 'ports/ports.dart';
 export 'question_bank/prepared_question.dart';
+export 'question_bank/quality.dart';
 export 'text/normaliser.dart';
 export 'validator/distance.dart';
 export 'validator/lexical_answer_validator.dart';

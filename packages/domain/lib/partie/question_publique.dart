@@ -56,6 +56,8 @@ const clesInterditesQuestionPublique = {
   'correct_bool',
   'isTrue',
   'is_true',
+  'correctRightIndices',
+  'correct_right_indices',
   'fingerprint',
   'seed',
   'supportVerseIds',

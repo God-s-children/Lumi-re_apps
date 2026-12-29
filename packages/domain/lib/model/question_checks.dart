@@ -41,10 +41,16 @@ List<String> questionProblems(Question q, {Map<String, Verse>? verses}) {
     for (final s in q.passage)
       if (s case BlankSegment(:final blankIndex)) blankIndex,
   ];
+  final hideBankPassage =
+      q.patternId == PatternId.bankMcq ||
+      q.patternId == PatternId.bankTrueFalse ||
+      q.patternId == PatternId.bankMatch;
   if (q.patternId == PatternId.order || q.patternId == PatternId.bankOrder) {
     if (q.passage.isNotEmpty || q.passageVerseId != null) {
       problem('le patron order n\'affiche pas de passage');
     }
+  } else if (hideBankPassage && q.passage.isEmpty) {
+    // QCM / VF / paires de la banque : le verset est montré au retour.
   } else {
     if (q.passage.isEmpty || q.passageVerseId == null) {
       problem('passage manquant');

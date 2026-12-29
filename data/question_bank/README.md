@@ -20,6 +20,15 @@ sans indice grammatical français.
 4. **`order_events`** — 3–4 événements à ordonner
 5. **`fill_fact`** — trou sur un **fait / nom propre** uniquement (≤ 15 % du livre)
 
+## Pilote Marc (qualité)
+
+`Mark.json` (version 2) est le pilote exigeant : le verset n’est plus
+affiché pendant un QCM / vrai-faux / paires, les trous portent sur un nom
+ou un nombre, et `difficulty` reprend le niveau du verset (1–10).
+Contrôle : `packages/domain/test/question_bank/mark_quality_test.dart`.
+Régénération du fichier : `python3 tools/question_bank/build_mark_exigeante.py`.
+Les 65 autres livres restent inchangés.
+
 ## Pipeline (`tools/question_bank/`)
 
 ```bash

@@ -203,6 +203,22 @@ void main() {
     );
     expect(clesInterditesPresentes(vf), isEmpty);
 
+    final paires = questionPublique(
+      avec(
+        PatternId.bankMatch,
+        const AnswerKey.matching(
+          left: ['Vendeurs', 'Tables'],
+          right: ['Il les renverse', 'Il les chasse'],
+          correctRightIndices: [1, 0],
+        ),
+      ),
+    );
+    expect(clesInterditesPresentes(paires), isEmpty);
+    expect(paires['mode'], 'matching');
+    expect(paires['gauche'], ['Vendeurs', 'Tables']);
+    expect(paires['droite'], ['Il les renverse', 'Il les chasse']);
+    expect('$paires', isNot(contains('correctRightIndices')));
+
     // « Quel chapitre ? » : aucun identifiant de verset, il contient le
     // numéro du chapitre.
     final chapitre = questionPublique(

@@ -22,4 +22,18 @@ void main() {
     }, index: 0);
     expect(q.patternId, PatternId.who);
   });
+
+  test('une association garde ses paires, sans la clé', () {
+    final q = questionDepuisPublique({
+      'mode': 'matching',
+      'patternId': 'bankMatch',
+      'prompt': 'Associez chaque geste.',
+      'gauche': ['Vendeurs', 'Tables'],
+      'droite': ['Il les renverse', 'Il les chasse'],
+    }, index: 2);
+    expect(q.patternId, PatternId.bankMatch);
+    final cle = q.answerKey as MatchingAnswerKey;
+    expect(cle.left, ['Vendeurs', 'Tables']);
+    expect(cle.right, ['Il les renverse', 'Il les chasse']);
+  });
 }

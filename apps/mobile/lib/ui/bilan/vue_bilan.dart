@@ -51,7 +51,10 @@ class VueBilan extends StatelessWidget {
         : l10n.bilanNonValidee;
     return LargeurLisible(
       builder: (context, marges) => ListView(
-        padding: const EdgeInsets.all(24) + marges,
+        padding:
+            const EdgeInsets.all(24) +
+            marges +
+            EdgeInsets.only(bottom: MediaQuery.paddingOf(context).bottom),
         children: [
           Text(
             l10n.bilanTitre,

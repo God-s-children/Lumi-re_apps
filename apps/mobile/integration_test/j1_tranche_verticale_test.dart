@@ -121,7 +121,15 @@ void main() {
         await toucher(tester, find.text('Valider'));
       case TrueFalseAnswerKey(:final isTrue):
         await toucher(tester, find.text(juste == isTrue ? 'Vrai' : 'Faux'));
-      case MatchingAnswerKey():
+      case MatchingAnswerKey(:final right, :final correctRightIndices):
+        for (final (i, attendu) in correctRightIndices.indexed) {
+          final voulu = juste ? attendu : (attendu + 1) % right.length;
+          await toucher(
+            tester,
+            find.byType(DropdownButtonFormField<int>).at(i),
+          );
+          await toucher(tester, find.text(right[voulu]).last);
+        }
         await toucher(tester, find.text('Valider'));
     }
     // Le retour : une phrase, et la réponse attendue, sauf après une
