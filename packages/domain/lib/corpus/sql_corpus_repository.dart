@@ -295,9 +295,12 @@ class SqlCorpusRepository implements CorpusRepository {
     final cached = _hasPreparedQuestionsTable;
     if (cached != null) return cached;
     try {
+      // Paramètres, pas de chaînes dans le SQL : DriftSqlReader refuse les
+      // apostrophes (SQL-03). Sans cela, l'app croit la table absente.
       final rows = await _db.select(
-        "SELECT 1 AS ok FROM sqlite_master "
-        "WHERE type = 'table' AND name = 'prepared_questions' LIMIT 1",
+        'SELECT 1 AS ok FROM sqlite_master '
+        'WHERE type = ? AND name = ? LIMIT 1',
+        ['table', 'prepared_questions'],
       );
       final ok = rows.isNotEmpty;
       _hasPreparedQuestionsTable = ok;

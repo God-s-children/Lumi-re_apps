@@ -17,6 +17,7 @@ class CarteRetour extends StatelessWidget {
     required this.verses,
     required this.reference,
     this.encouragement,
+    this.explanation,
     this.answerShown = false,
     this.verdictKey,
     super.key,
@@ -32,6 +33,9 @@ class CarteRetour extends StatelessWidget {
 
   /// Le message d'encouragement, s'il y en a un (banque relue).
   final String? encouragement;
+
+  /// Explication de la banque préparée, montrée après la réponse.
+  final String? explanation;
 
   /// Vrai quand l'écran montre déjà la bonne réponse telle quelle : la
   /// case verte d'un choix ou d'un vrai/faux, l'ordre remis par
@@ -122,6 +126,10 @@ class CarteRetour extends StatelessWidget {
                     ),
                   ),
                 ),
+            if (explanation case final texte? when texte.trim().isNotEmpty) ...[
+              const SizedBox(height: 8),
+              Text(texte),
+            ],
             if (encouragement case final message?) ...[
               const SizedBox(height: 8),
               Text(
