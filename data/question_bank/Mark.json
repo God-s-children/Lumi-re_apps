@@ -5681,6 +5681,170 @@
       ]
     },
     {
+      "id": "Mark-01-021",
+      "book_id": "Mark",
+      "chapter": 1,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Marc 1.2",
+      "difficulty": 1,
+      "type": "fill_fact",
+      "prompt": "Marc rattache l'ouverture de l'Évangile à ce qui est écrit dans ____, le prophète.",
+      "passage_hint": null,
+      "answer": 0,
+      "explanation": "Marc 1.2 : « Selon ce qui est écrit dans Ésaïe, le prophète. »",
+      "tags": [
+        "nom"
+      ],
+      "choices": [
+        "Ésaïe",
+        "Jérémie",
+        "Ézéchiel",
+        "Daniel"
+      ]
+    },
+    {
+      "id": "Mark-10-017",
+      "book_id": "Mark",
+      "chapter": 10,
+      "verse_start": 43,
+      "verse_end": 44,
+      "reference": "Marc 10.43-44",
+      "difficulty": 1,
+      "type": "match_pairs",
+      "prompt": "Associez chaque désir de grandeur à ce que Jésus demande à la place.",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Marc 10.43-44 : qui veut être grand sera serviteur ; qui veut être le premier sera l'esclave de tous.",
+      "tags": [
+        "service"
+      ],
+      "pairs": [
+        {
+          "left": "Être grand parmi vous",
+          "right": "Être votre serviteur"
+        },
+        {
+          "left": "Être le premier parmi vous",
+          "right": "Être l'esclave de tous"
+        },
+        {
+          "left": "Au milieu de vous",
+          "right": "Il n'en est pas de même"
+        }
+      ]
+    },
+    {
+      "id": "Mark-04-016",
+      "book_id": "Mark",
+      "chapter": 4,
+      "verse_start": 26,
+      "verse_end": 29,
+      "reference": "Marc 4.26-29",
+      "difficulty": 1,
+      "type": "order_events",
+      "prompt": "Remettez dans l'ordre ces moments de la parabole de la semence qui croît d'elle-même.",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Marc 4.26-29 : l'homme jette la semence, elle germe sans qu'il sache comment, le fruit mûrit, on met la faucille.",
+      "tags": [
+        "parabole"
+      ],
+      "items": [
+        "Un homme jette de la semence en terre",
+        "La semence germe et croît sans qu'il sache comment",
+        "Le fruit est mûr",
+        "On y met la faucille, car la moisson est là"
+      ]
+    },
+    {
+      "id": "Mark-08-018",
+      "book_id": "Mark",
+      "chapter": 8,
+      "verse_start": 30,
+      "verse_end": 30,
+      "reference": "Marc 8.30",
+      "difficulty": 8,
+      "type": "true_false",
+      "prompt": "Vrai ou faux : après la confession de Pierre, Jésus recommande sévèrement de ne dire à personne qu'il est le Christ.",
+      "passage_hint": null,
+      "answer": true,
+      "explanation": "Marc 8.30 : Jésus leur recommanda sévèrement de ne dire cela de lui à personne.",
+      "tags": [
+        "christ"
+      ]
+    },
+    {
+      "id": "Mark-11-014",
+      "book_id": "Mark",
+      "chapter": 11,
+      "verse_start": 15,
+      "verse_end": 16,
+      "reference": "Marc 11.15-16",
+      "difficulty": 8,
+      "type": "match_pairs",
+      "prompt": "Associez chaque geste de Jésus dans le temple à ce que Marc précise.",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Marc 11.15-16 : il chasse vendeurs et acheteurs, renverse les tables des changeurs, et ne laisse personne transporter d'objet à travers le temple.",
+      "tags": [
+        "temple"
+      ],
+      "pairs": [
+        {
+          "left": "Vendeurs et acheteurs",
+          "right": "Il les chasse"
+        },
+        {
+          "left": "Tables des changeurs",
+          "right": "Il les renverse"
+        },
+        {
+          "left": "Objets transportés",
+          "right": "Il ne laisse personne en porter à travers le temple"
+        }
+      ]
+    },
+    {
+      "id": "Mark-15-023",
+      "book_id": "Mark",
+      "chapter": 15,
+      "verse_start": 1,
+      "verse_end": 16,
+      "reference": "Marc 15.1-16",
+      "difficulty": 8,
+      "type": "order_events",
+      "prompt": "Remettez dans l'ordre ces moments du matin, après l'arrestation.",
+      "passage_hint": null,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Marc 15.1 puis 15.15-16 : le sanhédrin livre Jésus à Pilate, Pilate le fait battre, les soldats le conduisent au prétoire.",
+      "tags": [
+        "passion"
+      ],
+      "items": [
+        "Le sanhédrin lie Jésus et le livre à Pilate",
+        "Pilate fait battre Jésus de verges",
+        "Les soldats le conduisent dans le prétoire"
+      ]
+    },
+    {
       "id": "Mark-02-013",
       "book_id": "Mark",
       "chapter": 2,

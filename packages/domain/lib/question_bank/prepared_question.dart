@@ -112,7 +112,7 @@ class PreparedQuestion {
   /// Marc (pilote) : [difficulty] = niveau du verset (1..10).
   /// Autres livres : bandes 1→1-3, 2→4-7, 3→8-10.
   bool matchesDiscoveryLevel(int level) {
-    if (difficulty > 3) return difficulty == level;
+    if (bookId == 'Mark') return difficulty == level;
     final band = switch (difficulty) {
       1 => (1, 4),
       2 => (4, 8),
@@ -310,8 +310,11 @@ List<PreparedQuestion> pickPreparedForSeries({
   final shuffledPreferred = Prng(seed).shuffle(preferred);
   final shuffledNearby = Prng(seed ^ 0x1111).shuffle(nearby);
   final shuffledRest = Prng(seed ^ 0x2222).shuffle(rest);
-  final candidates = [...shuffledPreferred, ...shuffledNearby, ...shuffledRest];
-  if (candidates.isEmpty) return const [];
+  if (shuffledPreferred.isEmpty &&
+      shuffledNearby.isEmpty &&
+      shuffledRest.isEmpty) {
+    return const [];
+  }
 
   final out = <PreparedQuestion>[];
   var fillFacts = 0;
@@ -328,15 +331,18 @@ List<PreparedQuestion> pickPreparedForSeries({
     return true;
   }
 
-  // Passe 1 : variété de formats (priorité difficulté).
-  for (final q in candidates) {
-    if (out.length >= length) break;
-    tryAdd(q, requireNewType: true);
-  }
-  // Passe 2 : compléter jusqu'à [length].
-  for (final q in candidates) {
-    if (out.length >= length) break;
-    tryAdd(q, requireNewType: false);
+  // D'abord le niveau demandé, puis les niveaux voisins, puis le reste.
+  // La variété de formats ne doit pas faire entrer une question trop facile
+  // ou trop dure tant que le niveau courant peut encore fournir la série.
+  for (final band in [shuffledPreferred, shuffledNearby, shuffledRest]) {
+    for (final q in band) {
+      if (out.length >= length) break;
+      tryAdd(q, requireNewType: true);
+    }
+    for (final q in band) {
+      if (out.length >= length) break;
+      tryAdd(q, requireNewType: false);
+    }
   }
   return out;
 }
@@ -348,7 +354,7 @@ int _difficultyBand(int level) {
 }
 
 bool _procheNiveau(PreparedQuestion q, int level) {
-  if (q.difficulty > 3) return (q.difficulty - level).abs() <= 1;
+  if (q.bookId == 'Mark') return (q.difficulty - level).abs() <= 1;
   return (q.difficulty - _difficultyBand(level)).abs() <= 1;
 }
 
