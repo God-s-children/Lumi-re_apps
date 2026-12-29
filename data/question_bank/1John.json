@@ -1,1351 +1,1031 @@
 {
   "book_id": "1John",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "1John-01-001",
-      "book_id": "1John",
+      "explanation": "Jean parle d'avoir entendu, vu de ses yeux, contemplé et touché ; le goût n'est pas évoqué (1 Jean 1.1).",
       "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "1 Jean 1.7",
-      "difficulty": 1,
+      "reference": "1 Jean 1.1",
+      "prompt": "Dans le prologue de sa lettre, Jean dit ce qu'il a fait de la « parole de vie » avec ses sens. Lequel de ces verbes n'apparaît pas dans ce verset ?",
       "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais si nous marchons dans » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "1 Jean 1.7 : Mais si nous marchons dans la lumière, comme il est lui-même dans la lumière, nous sommes mutuellement en communion, et le sang de Jésus son Fils nous purifie de tout péché. Juste avant, le texte dit : Si nous disons que nous sommes en communion avec lui, et que nous marchions dans les ténèbres, nous mentons, et nous ne pratiquons pas la…",
+      "answer": 2,
+      "passage_hint": "Relire le début du verset, où se succèdent les verbes de perception.",
+      "verse_start": 1,
+      "id": "1John-01-001",
       "tags": [
-        "mcq"
+        "prologue",
+        "témoignage",
+        "parole de vie"
       ],
+      "book_id": "1John",
       "choices": [
-        "Le sang de Jésus son Fils nous purifie de tout péché",
-        "Si nous disons que nous n’avons pas de péché",
-        "Nous nous séduisons nous-mêmes",
-        "La vérité n’est point en nous"
-      ]
+        "entendre",
+        "voir",
+        "goûter",
+        "toucher"
+      ],
+      "verse_end": 1,
+      "difficulty": 1
     },
     {
+      "explanation": "Le verset affirme que la vie éternelle « était auprès du Père et qui nous a été manifestée » (1 Jean 1.2).",
+      "chapter": 1,
+      "reference": "1 Jean 1.2",
+      "prompt": "Selon 1 Jean 1.2, la vie éternelle qui est annoncée était auprès de qui avant d'être manifestée ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 2,
       "id": "1John-01-002",
-      "book_id": "1John",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "1 Jean 1.8",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Si nous disons que nous », La vérité n’est point en nous ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 1.8 : Si nous disons que nous n’avons pas de péché, nous nous séduisons nous-mêmes, et la vérité n’est point en nous. Juste avant, le texte dit : Mais si nous marchons dans la lumière, comme il est lui-même dans la lumière, nous sommes mutuellement en communion, et le sang de Jésus …",
       "tags": [
-        "true_false"
-      ]
+        "vie éternelle",
+        "Père",
+        "manifestation"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "auprès des apôtres",
+        "auprès du Père",
+        "auprès de Moïse",
+        "auprès du temple"
+      ],
+      "verse_end": 2,
+      "difficulty": 2
     },
     {
-      "id": "1John-01-003",
-      "book_id": "1John",
+      "explanation": "Jean annonce ce qu'il a vu « afin que vous aussi vous soyez en communion avec nous » (1 Jean 1.3).",
       "chapter": 1,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "1 Jean 1.10",
-      "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "reference": "1 Jean 1.3",
+      "prompt": "Quel est le but que Jean donne à l'annonce de ce qu'il a vu et entendu, selon 1 Jean 1.3 ?",
+      "type": "mcq",
+      "answer": 1,
       "passage_hint": null,
+      "verse_start": 3,
+      "id": "1John-01-003",
+      "tags": [
+        "communion",
+        "annonce",
+        "but"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "que les lecteurs deviennent riches",
+        "que les lecteurs soient en communion avec eux",
+        "que les lecteurs quittent Jérusalem",
+        "que les lecteurs écrivent à leur tour"
+      ],
+      "verse_end": 3,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le message reçu de Christ est que « Dieu est lumière, et qu'il n'y a point en lui de ténèbres » (1 Jean 1.5).",
+      "chapter": 1,
+      "reference": "1 Jean 1.5",
+      "prompt": "Vrai ou faux : selon 1 Jean 1.5, Dieu est lumière et il n'y a en lui aucune ténèbre.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "1John-01-004",
+      "tags": [
+        "Dieu",
+        "lumière",
+        "ténèbres"
+      ],
+      "book_id": "1John",
+      "verse_end": 5,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Ces trois couples reprennent exactement les conséquences énoncées en 1 Jean 1.6-7.",
+      "chapter": 1,
+      "reference": "1 Jean 1.6-7",
+      "prompt": "Associe chaque situation décrite en 1 Jean 1.6-7 à ce qu'elle entraîne.",
+      "type": "match_pairs",
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "1 Jean 1.10 : Si nous disons que nous n’avons pas péché, nous le faisons menteur, et sa parole n’est point en nous. Juste avant, le texte dit : Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité.",
-      "tags": [
-        "match_pairs"
-      ],
+      "passage_hint": null,
       "pairs": [
         {
-          "left": "Si nous disons que",
-          "right": "Sa parole n’est point en nous"
+          "left": "Dire être en communion avec Dieu tout en marchant dans les ténèbres",
+          "right": "on ment et on ne pratique pas la vérité"
         },
         {
-          "left": "Il est lui même",
-          "right": "Aussi pour ceux du monde entier"
+          "left": "Marcher dans la lumière comme Dieu est dans la lumière",
+          "right": "communion mutuelle et purification par le sang de Jésus"
         },
         {
-          "left": "Si nous gardons ses",
-          "right": "Par là nous savons que nous l’avons connu"
+          "left": "Le sang de Jésus son Fils",
+          "right": "nous purifie de tout péché"
         }
-      ]
-    },
-    {
-      "id": "1John-02-004",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "1 Jean 2.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il est lui même une », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 2.2 : Il est lui-même une victime expiatoire pour nos péchés, non seulement pour les nôtres, mais aussi pour ceux du monde entier. Juste avant, le texte dit : Mes petits enfants, je vous écris ces choses, afin que vous ne péchiez point. Et si quelqu’un a péché, nous avons un avocat auprès du Pèr…",
+      ],
+      "verse_start": 6,
+      "id": "1John-01-005",
       "tags": [
-        "true_false"
-      ]
+        "communion",
+        "lumière",
+        "purification"
+      ],
+      "book_id": "1John",
+      "verse_end": 7,
+      "difficulty": 2
     },
     {
-      "id": "1John-02-005",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "1 Jean 2.3",
-      "difficulty": 1,
+      "explanation": "Le passage suit l'ordre : prétendre ne pas avoir péché, confesser, recevoir le pardon et la purification (1 Jean 1.8-9).",
+      "chapter": 1,
+      "reference": "1 Jean 1.8-10",
+      "items": [
+        "Nous disons que nous n'avons pas de péché",
+        "Nous confessons nos péchés",
+        "Dieu est fidèle et juste pour nous les pardonner",
+        "Il nous purifie de toute iniquité"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites en 1 Jean 1.8-10 lorsqu'une personne reconnaît sa condition.",
       "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
       "passage_hint": null,
+      "verse_start": 8,
+      "id": "1John-01-006",
+      "tags": [
+        "confession",
+        "pardon",
+        "péché"
+      ],
+      "book_id": "1John",
+      "verse_end": 10,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Jésus-Christ est présenté comme notre avocat auprès du Père (1 Jean 2.1).",
+      "chapter": 2,
+      "reference": "1 Jean 2.1",
+      "prompt": "Si quelqu'un a péché, nous avons un ____ auprès du Père, Jésus-Christ le juste.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Premiers mots sur le péché et le pardon.",
+      "verse_start": 1,
+      "id": "1John-02-001",
+      "tags": [
+        "avocat",
+        "intercession",
+        "péché"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "avocat",
+        "témoin",
+        "prophète",
+        "berger"
+      ],
+      "verse_end": 1,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Christ est décrit comme victime expiatoire pour les péchés du monde entier (1 Jean 2.2).",
+      "chapter": 2,
+      "reference": "1 Jean 2.2",
+      "prompt": "Il est lui-même une victime ____ pour nos péchés, non seulement pour les nôtres, mais aussi pour ceux du monde entier.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Le sacrifice du Christ et sa portée universelle.",
+      "verse_start": 2,
+      "id": "1John-02-002",
+      "tags": [
+        "expiation",
+        "propitiation",
+        "monde"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "expiatoire",
+        "offerte",
+        "sans tache",
+        "royale"
+      ],
+      "verse_end": 2,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean affirme que celui qui ne garde pas les commandements et prétend connaître Dieu est un menteur (1 Jean 2.4).",
+      "chapter": 2,
+      "reference": "1 Jean 2.3-4",
+      "prompt": "Vrai ou faux : celui qui dit connaître Dieu sans garder ses commandements est un menteur.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 3,
+      "id": "1John-02-003",
+      "tags": [
+        "commandements",
+        "connaissance",
+        "vérité"
+      ],
+      "book_id": "1John",
+      "verse_end": 4,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Celui qui dit demeurer en Dieu doit marcher comme lui-même a marché (1 Jean 2.6).",
+      "chapter": 2,
+      "reference": "1 Jean 2.5-6",
+      "prompt": "Vrai ou faux : demeurer en Dieu implique de marcher comme Jésus a marché.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "1John-02-004",
+      "tags": [
+        "marche",
+        "demeurer",
+        "imitation"
+      ],
+      "book_id": "1John",
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le commandement d'aimer les frères est ancien depuis le commencement et nouveau en Christ (1 Jean 2.7-8).",
+      "chapter": 2,
+      "reference": "1 Jean 2.7-8",
+      "prompt": "Quel commandement Jean décrit-il comme à la fois ancien et nouveau ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Jean parle d'un commandement ancien que ses lecteurs ont entendu dès le début.",
+      "verse_start": 7,
+      "id": "1John-02-005",
+      "tags": [
+        "amour",
+        "commandement"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Aimer les frères",
+        "Jeûner chaque semaine",
+        "Construire un temple",
+        "Offrir des sacrifices d'animaux"
+      ],
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Celui qui hait son frère est encore dans les ténèbres (1 Jean 2.9, 11).",
+      "chapter": 2,
+      "reference": "1 Jean 2.9-11",
+      "prompt": "Selon ce passage, dans quel état se trouve celui qui hait son frère tout en prétendant être dans la lumière ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Opposition entre lumière et ténèbres selon l'amour fraternel.",
+      "verse_start": 9,
+      "id": "1John-02-006",
+      "tags": [
+        "lumière",
+        "ténèbres",
+        "haine"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Dans les ténèbres",
+        "Dans le désert",
+        "Dans la joie",
+        "Dans le temple"
+      ],
+      "verse_end": 11,
+      "difficulty": 2
+    },
+    {
+      "explanation": "La convoitise de la chair, des yeux et l'orgueil de la vie viennent du monde (1 Jean 2.16).",
+      "chapter": 2,
+      "reference": "1 Jean 2.15-16",
+      "prompt": "Parmi ces réalités, laquelle Jean range-t-il parmi ce qui ne vient pas du Père mais du monde ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Trois réalités énumérées dans un même verset.",
+      "verse_start": 15,
+      "id": "1John-02-007",
+      "tags": [
+        "monde",
+        "convoitise"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "La convoitise des yeux",
+        "La prière",
+        "La foi",
+        "La miséricorde"
+      ],
+      "verse_end": 16,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le monde passe, mais celui qui fait la volonté de Dieu demeure éternellement (1 Jean 2.17).",
+      "chapter": 2,
+      "reference": "1 Jean 2.17",
+      "prompt": "Qu'est-ce qui demeure éternellement selon 1 Jean 2.17 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Contraste entre ce qui passe et ce qui dure.",
+      "verse_start": 17,
+      "id": "1John-02-008",
+      "tags": [
+        "éternité",
+        "volonté de Dieu"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Celui qui fait la volonté de Dieu",
+        "Le monde et ses plaisirs",
+        "Les richesses",
+        "Le palais des rois"
+      ],
+      "verse_end": 17,
+      "difficulty": 1
+    },
+    {
+      "explanation": "L'onction vient de celui qui est saint, les croyants ont la connaissance (1 Jean 2.20, 17).",
+      "chapter": 2,
+      "reference": "1 Jean 2.20",
+      "prompt": "Associe chaque élément à son rôle ou sa nature.",
+      "type": "match_pairs",
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "1 Jean 2.3 : Si nous gardons ses commandements, par là nous savons que nous l’avons connu. Juste avant, le texte dit : Il est lui-même une victime expiatoire pour nos péchés, non seulement pour les nôtres, mais aussi pour ceux du monde entier.",
-      "tags": [
-        "order_events"
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Celui qui est saint",
+          "right": "source de l'onction"
+        },
+        {
+          "left": "Vous",
+          "right": "ayant la connaissance"
+        },
+        {
+          "left": "Le monde",
+          "right": "passe avec sa convoitise"
+        }
       ],
-      "items": [
-        "Si nous gardons ses commandements",
-        "Qui ne garde pas ses commandements",
-        "Celui qui garde sa parole"
-      ]
-    },
-    {
-      "id": "1John-02-006",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "1 Jean 2.4",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Celui qui dit Je l » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "1 Jean 2.4 : Celui qui dit: Je l’ai connu, et qui ne garde pas ses commandements, est un menteur, et la vérité n’est point en lui. Juste avant, le texte dit : Si nous gardons ses commandements, par là nous savons que nous l’avons connu.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "L’amour de Dieu est véritablement parfait en lui",
-        "Par là nous savons que nous sommes en lui",
-        "La vérité n’est point en lui",
-        "Celui qui garde sa parole"
-      ]
-    },
-    {
-      "id": "1John-02-007",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "1 Jean 2.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais celui qui garde sa » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "1 Jean 2.5 : Mais celui qui garde sa parole, l’amour de Dieu est véritablement parfait en lui: par là nous savons que nous sommes en lui. Juste avant, le texte dit : Celui qui dit: Je l’ai connu, et qui ne garde pas ses commandements, est un menteur, et la vérité n’est point en lui.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "C’est la parole que vous avez entendue",
-        "Par là nous savons que nous sommes en lui",
-        "Ce n’est pas un commandement nouveau que je vous écris",
-        "Un commandement ancien que vous avez eu dès le commencement"
-      ]
-    },
-    {
-      "id": "1John-02-008",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "1 Jean 2.15",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « le monde ni les choses », L’amour du Père n’est point en lui ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.15 : N’aimez point le monde, ni les choses qui sont dans le monde. Si quelqu’un aime le monde, l’amour du Père n’est point en lui; Juste avant, le texte dit : Je vous ai écrit, pères, parce que vous avez connu celui qui est dès le commencement. Je vous ai écrit, jeunes gens, parce que vous êtes …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-009",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "1 Jean 3.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Bien aimés nous sommes maintenant », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 3.2 : Bien-aimés, nous sommes maintenant enfants de Dieu, et ce que nous serons n’a pas encore été manifesté; mais nous savons que, lorsque cela sera manifesté, nous serons semblables à lui, parce que nous le verrons tel qu’il est. Juste avant, le texte dit : Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu! Et nous le sommes. Si le monde ne nous connaît pa…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-010",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "1 Jean 3.16",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous avons connu l amour » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "1 Jean 3.16 : Nous avons connu l’amour, en ce qu’il a donné sa vie pour nous; nous aussi, nous devons donner notre vie pour les frères. Juste avant, le texte dit : Quiconque hait son frère est un meurtrier, et vous savez qu’aucun meurtrier n’a la vie éternelle demeurant en lui.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Il lui ferme ses entrailles",
-        "Nous devons donner notre vie pour les frères",
-        "Si quelqu’un possède les biens du monde",
-        "Voyant son frère dans le besoin"
-      ]
-    },
-    {
-      "id": "1John-03-011",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "1 Jean 3.18",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Petits enfants n aimons pas » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "1 Jean 3.18 : Petits enfants, n’aimons pas en paroles et avec la langue, mais en actions et avec vérité. Juste avant, le texte dit : Si quelqu’un possède les biens du monde, et que, voyant son frère dans le besoin, il lui ferme ses entrailles, comment l’amour de Dieu de…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Par là nous connaîtrons que nous sommes de la vérité",
-        "Nous rassurerons nos cœurs devant lui",
-        "Si notre cœur nous condamne",
-        "En actions et avec vérité"
-      ]
-    },
-    {
-      "id": "1John-03-012",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "1 Jean 3.19",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Par là nous connaîtrons que », Nous rassurerons nos cœurs devant lui ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 3.19 : Par là nous connaîtrons que nous sommes de la vérité, et nous rassurerons nos cœurs devant lui; Juste avant, le texte dit : Petits enfants, n’aimons pas en paroles et avec la langue, mais en actions et avec vérité.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-04-013",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "1 Jean 4.4",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Vous petits enfants vous êtes », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 4.4 : Vous, petits enfants, vous êtes de Dieu, et vous les avez vaincus, parce que celui qui est en vous est plus grand que celui qui est dans le monde. Juste avant, le texte dit : et tout esprit qui ne confesse pas Jésus n’est pas de Dieu, c’est celui de l’antéchrist, dont vous avez appris la venue, et qui maintenan…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-04-014",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "1 Jean 4.9",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L amour de Dieu a » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "1 Jean 4.9 : L’amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui. Juste avant, le texte dit : Celui qui n’aime pas n’a pas connu Dieu, car Dieu est amour.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Cet amour consiste",
-        "Non point en ce que nous avons aimé Dieu",
-        "Si Dieu nous a ainsi aimés",
-        "Afin que nous vivions par lui"
-      ]
-    },
-    {
-      "id": "1John-04-015",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "1 Jean 4.10",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et cet amour consiste non » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "1 Jean 4.10 : Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu’il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés. Juste avant, le texte dit : L’amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Nous devons aussi nous aimer les uns les autres",
-        "Personne n’a jamais vu Dieu",
-        "Non point en ce que nous avons aimé Dieu",
-        "Si Dieu nous a ainsi aimés"
-      ]
-    },
-    {
-      "id": "1John-04-016",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "1 Jean 4.11",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Bien aimés si Dieu nous », Nous devons aussi nous aimer les uns les autres ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 4.11 : Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres. Juste avant, le texte dit : Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu’il nous a aimés et a envoyé son Fils comme victime expiato…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-05-017",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "1 Jean 5.2",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous connaissons que nous aimons » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "1 Jean 5.2 : Nous connaissons que nous aimons les enfants de Dieu, lorsque nous aimons Dieu, et que nous pratiquons ses commandements. Juste avant, le texte dit : Quiconque croit que Jésus est le Christ, est né de Dieu, et quiconque aime celui qui l’a engendré aime aussi celui qui est né de lui.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Parce que tout ce qui est né de Dieu triomphe du monde",
-        "Que nous pratiquons ses commandements",
-        "L’amour de Dieu consiste à garder ses commandements",
-        "Ses commandements ne sont pas pénibles"
-      ]
-    },
-    {
-      "id": "1John-05-018",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "1 Jean 5.4",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « parce que tout ce qui », La victoire qui triomphe du monde ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 5.4 : parce que tout ce qui est né de Dieu triomphe du monde; et la victoire qui triomphe du monde, c’est notre foi. Juste avant, le texte dit : Car l’amour de Dieu consiste à garder ses commandements. Et ses commandements ne sont pas pénibles,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-05-019",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "1 Jean 5.14",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Nous avons auprès de lui », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 5.14 : Nous avons auprès de lui cette assurance, que si nous demandons quelque chose selon sa volonté, il nous écoute. Juste avant, le texte dit : Je vous ai écrit ces choses, afin que vous sachiez que vous avez la vie éternelle, vous qui croyez au nom du Fils de Dieu.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-05-020",
-      "book_id": "1John",
-      "chapter": 5,
       "verse_start": 20,
+      "id": "1John-02-009",
+      "tags": [
+        "onction",
+        "connaissance"
+      ],
+      "book_id": "1John",
       "verse_end": 20,
-      "reference": "1 Jean 5.20",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Nous savons aussi que le » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "1 Jean 5.20 : Nous savons aussi que le Fils de Dieu est venu, et qu’il nous a donné l’intelligence pour connaître le Véritable; et nous sommes dans le Véritable, en son Fils Jésus-Christ. C’est lui qui est le Dieu véritable, et la vie éternelle. Juste avant, le texte dit : Nous savons que nous sommes de Dieu, et que le monde entier est sous la puissance du malin.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Mes petits enfants",
-        "Jésus-Christ le juste",
-        "Celui-là est l’antéchrist",
-        "La vie éternelle"
-      ]
+      "difficulty": 3
     },
     {
-      "id": "1John-01-021",
-      "book_id": "1John",
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "1 Jean 1.1",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ce qui était dès le » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "1 Jean 1.1 : Ce qui était dès le commencement, ce que nous avons entendu, ce que nous avons vu de nos yeux, ce que nous avons contemplé et que nos mains ont touché, concernant la parole de vie,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Nous l’avons vue et nous lui rendons témoignage",
-        "Nous vous annonçons la vie éternelle",
-        "Concernant la parole de vie",
-        "La vie a été manifestée"
-      ]
-    },
-    {
-      "id": "1John-01-022",
-      "book_id": "1John",
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "1 Jean 1.2",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « car la vie a été », Qui était auprès du Père et qui nous a été manifestée ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 1.2 : car la vie a été manifestée, et nous l’avons vue et nous lui rendons témoignage, et nous vous annonçons la vie éternelle, qui était auprès du Père et qui nous a été manifestée, Juste avant, le texte dit : Ce qui était dès le commencement, ce que nous avons entendu, ce que nous avons vu de nos yeux, ce que nous avons contemplé et que nos mai…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-01-023",
-      "book_id": "1John",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "1 Jean 1.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Si nous disons que nous », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 1.6 : Si nous disons que nous sommes en communion avec lui, et que nous marchions dans les ténèbres, nous mentons, et nous ne pratiquons pas la vérité. Juste avant, le texte dit : La nouvelle que nous avons apprise de lui, et que nous vous annonçons, c’est que Dieu est lumière, et qu’il n’y a point en lui de ténèbres.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-024",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "1 Jean 2.10",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Celui qui aime son frère » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "1 Jean 2.10 : Celui qui aime son frère demeure dans la lumière, et aucune occasion de chute n’est en lui. Juste avant, le texte dit : Celui qui dit qu’il est dans la lumière, et qui hait son frère, est encore dans les ténèbres.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Aucune occasion de chute n’est en lui",
-        "Celui qui hait son frère est dans les ténèbres",
-        "Il marche dans les ténèbres",
-        "Il ne sait où il va"
-      ]
-    },
-    {
-      "id": "1John-02-025",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "1 Jean 2.20",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « reçu l onction de la », Vous avez tous de la connaissance ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.20 : Pour vous, vous avez reçu l’onction de la part de celui qui est saint, et vous avez tous de la connaissance. Juste avant, le texte dit : Ils sont sortis du milieu de nous, mais ils n’étaient pas des nôtres; car s’ils eussent été des nôtres, ils seraient demeurés avec nous, …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-026",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 29,
-      "verse_end": 29,
-      "reference": "1 Jean 2.29",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Si vous savez qu il », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 2.29 : Si vous savez qu’il est juste, reconnaissez que quiconque pratique la justice est né de lui. Juste avant, le texte dit : Et maintenant, petits enfants, demeurez en lui, afin que, lorsqu’il paraîtra, nous ayons de l’assurance, et qu’à son avènement nous ne so…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-027",
-      "book_id": "1John",
+      "explanation": "Jean écrit que le Père nous a témoigné son amour pour que nous soyons appelés enfants de Dieu (1 Jean 3.1).",
       "chapter": 3,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "1 Jean 3.5",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Or vous le savez Jésus » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "1 Jean 3.5 : Or, vous le savez, Jésus a paru pour ôter les péchés, et il n’y a point en lui de péché. Juste avant, le texte dit : Quiconque pèche transgresse la loi, et le péché est la transgression de la loi.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Il n’y a point en lui de péché",
-        "Quiconque demeure en lui ne pèche point",
-        "Quiconque pèche ne l’a pas vu",
-        "Ne l’a pas connu"
-      ]
-    },
-    {
-      "id": "1John-03-028",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "1 Jean 3.9",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « ne pratique pas le péché », Parce qu’il est né de Dieu ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 3.9 : Quiconque est né de Dieu ne pratique pas le péché, parce que la semence de Dieu demeure en lui; et il ne peut pécher, parce qu’il est né de Dieu. Juste avant, le texte dit : Celui qui pèche est du diable, car le diable pèche dès le commencement. Le Fils de Dieu a paru afin de détruire les œuvres du diable.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-029",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "1 Jean 3.15",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Quiconque hait son frère est », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 3.15 : Quiconque hait son frère est un meurtrier, et vous savez qu’aucun meurtrier n’a la vie éternelle demeurant en lui. Juste avant, le texte dit : Nous savons que nous sommes passés de la mort à la vie, parce que nous aimons les frères. Celui qui n’aime pas demeure dans la mort.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-030",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "1 Jean 3.20",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « car si notre c ur » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "1 Jean 3.20 : car si notre cœur nous condamne, Dieu est plus grand que notre cœur, et il connaît toutes choses. Juste avant, le texte dit : Par là nous connaîtrons que nous sommes de la vérité, et nous rassurerons nos cœurs devant lui;",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Quoi que ce soit que nous demandions",
-        "Il connaît toutes choses",
-        "Si notre cœur ne nous condamne pas",
-        "Nous avons de l’assurance devant Dieu"
-      ]
-    },
-    {
-      "id": "1John-03-031",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 23,
-      "verse_end": 23,
-      "reference": "1 Jean 3.23",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et c est ici son » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "1 Jean 3.23 : Et c’est ici son commandement: que nous croyions au nom de son Fils Jésus-Christ, et que nous nous aimions les uns les autres, selon le commandement qu’il nous a donné. Juste avant, le texte dit : Quoi que ce soit que nous demandions, nous le recevons de lui, parce que nous gardons ses commandements et que nous faisons ce qui lui es…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "N’ajoutez pas foi à tout esprit",
-        "Éprouvez les esprits",
-        "Selon le commandement qu’il nous a donné",
-        "Celui qui garde ses commandements demeure en Dieu"
-      ]
-    },
-    {
-      "id": "1John-03-032",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 24,
-      "verse_end": 24,
-      "reference": "1 Jean 3.24",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « en lui et nous connaissons », Celui qui garde ses commandements demeure en Dieu ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 3.24 : Celui qui garde ses commandements demeure en Dieu, et Dieu en lui; et nous connaissons qu’il demeure en nous par l’Esprit qu’il nous a donné. Juste avant, le texte dit : Et c’est ici son commandement: que nous croyions au nom de son Fils Jésus-Christ, et que nous nous aimions les uns les autres, selon le c…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-04-033",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "1 Jean 4.7",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Bien aimés aimons nous les », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 4.7 : Bien-aimés, aimons nous les uns les autres; car l’amour est de Dieu, et quiconque aime est né de Dieu et connaît Dieu. Juste avant, le texte dit : Nous, nous sommes de Dieu; celui qui connaît Dieu nous écoute; celui qui n’est pas de Dieu ne nous écoute pas: c’est par là que nous conn…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-04-034",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "1 Jean 4.20",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si quelqu un dit J » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "1 Jean 4.20 : Si quelqu’un dit: J’aime Dieu, et qu’il haïsse son frère, c’est un menteur; car celui qui n’aime pas son frère qu’il voit, comment peut-il aimer Dieu qu’il ne voit pas? Juste avant, le texte dit : Pour nous, nous l’aimons, parce qu’il nous a aimés le premier.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Comment peut-il aimer Dieu qu’il ne voit pas",
-        "Nous avons de lui ce commandement",
-        "Que celui qui aime Dieu aime aussi son frère",
-        "Quiconque croit que Jésus est le Christ"
-      ]
-    },
-    {
-      "id": "1John-04-035",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "1 Jean 4.21",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et nous avons de lui » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "1 Jean 4.21 : Et nous avons de lui ce commandement: que celui qui aime Dieu aime aussi son frère. Juste avant, le texte dit : Si quelqu’un dit: J’aime Dieu, et qu’il haïsse son frère, c’est un menteur; car celui qui n’aime pas son frère qu’il voit, comment peut-i…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Quiconque croit que Jésus est le Christ",
-        "Nous connaissons que nous aimons les enfants de Dieu",
-        "Lorsque nous aimons Dieu",
-        "Que celui qui aime Dieu aime aussi son frère"
-      ]
-    },
-    {
-      "id": "1John-05-036",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "1 Jean 5.1",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « est né de Dieu et », Quiconque croit que Jésus est le Christ ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 5.1 : Quiconque croit que Jésus est le Christ, est né de Dieu, et quiconque aime celui qui l’a engendré aime aussi celui qui est né de lui. Juste avant, le texte dit : Et nous avons de lui ce commandement: que celui qui aime Dieu aime aussi son frère.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-05-037",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "1 Jean 5.13",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je vous ai écrit ces », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 5.13 : Je vous ai écrit ces choses, afin que vous sachiez que vous avez la vie éternelle, vous qui croyez au nom du Fils de Dieu. Juste avant, le texte dit : Celui qui a le Fils a la vie; celui qui n’a pas le Fils de Dieu n’a pas la vie.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-01-038",
-      "book_id": "1John",
-      "chapter": 1,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "1 Jean 1.3",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « ce que nous avons vu », Notre communion est avec le Père et avec son Fils Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 1.3 : ce que nous avons vu et entendu, nous vous l’annonçons, à vous aussi, afin que vous aussi vous soyez en communion avec nous. Or, notre communion est avec le Père et avec son Fils Jésus-Christ. Juste avant, le texte dit : car la vie a été manifestée, et nous l’avons vue et nous lui rendons témoignage, et nous vous annonçons la vie éternelle, qui était auprè…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-039",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "1 Jean 2.20",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « reçu l onction de la » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "1 Jean 2.20 : Pour vous, vous avez reçu l’onction de la part de celui qui est saint, et vous avez tous de la connaissance. Juste avant, le texte dit : Ils sont sortis du milieu de nous, mais ils n’étaient pas des nôtres; car s’ils eussent été des nôtres, ils seraient demeurés avec nous, …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Parce que vous la connaissez",
-        "Parce qu’aucun mensonge ne vient de la vérité",
-        "Vous avez tous de la connaissance",
-        "Non que vous ne connaissiez pas la vérité"
-      ]
-    },
-    {
-      "id": "1John-02-040",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 25,
-      "verse_end": 25,
-      "reference": "1 Jean 2.25",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et la promesse qu il », C’est la vie éternelle ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.25 : Et la promesse qu’il nous a faite, c’est la vie éternelle. Juste avant, le texte dit : Que ce que vous avez entendu dès le commencement demeure en vous. Si ce que vous avez entendu dès le commencement demeure en vous, vous d…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-041",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
       "reference": "1 Jean 3.1",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Voyez quel amour le Père », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 3.1 : Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu! Et nous le sommes. Si le monde ne nous connaît pas, c’est qu’il ne l’a pas connu. Juste avant, le texte dit : Si vous savez qu’il est juste, reconnaissez que quiconque pratique la justice est né de lui.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-042",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "1 Jean 3.9",
-      "difficulty": 2,
+      "prompt": "Selon 1 Jean 3.1, quel est le qualificatif donné à ceux qui croient au Père ?",
       "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « ne pratique pas le péché » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "1 Jean 3.9 : Quiconque est né de Dieu ne pratique pas le péché, parce que la semence de Dieu demeure en lui; et il ne peut pécher, parce qu’il est né de Dieu. Juste avant, le texte dit : Celui qui pèche est du diable, car le diable pèche dès le commencement. Le Fils de Dieu a paru afin de détruire les œuvres du diable.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Parce qu’il est né de Dieu",
-        "Quiconque ne pratique pas la justice n’est pas de Dieu",
-        "Non plus que celui qui n’aime pas son frère",
-        "C’est que nous devons nous aimer les uns les autres"
-      ]
-    },
-    {
-      "id": "1John-03-043",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "1 Jean 3.13",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ne vous étonnez pas frères », Si le monde vous hait ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 3.13 : Ne vous étonnez pas, frères, si le monde vous hait. Juste avant, le texte dit : et ne pas ressembler à Caïn, qui était du malin, et qui tua son frère. Et pourquoi le tua-t-il? parce que ses œuvres étaient mauvaises, e…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-044",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "1 Jean 3.17",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Si quelqu un possède les », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 3.17 : Si quelqu’un possède les biens du monde, et que, voyant son frère dans le besoin, il lui ferme ses entrailles, comment l’amour de Dieu demeure-t-il en lui? Juste avant, le texte dit : Nous avons connu l’amour, en ce qu’il a donné sa vie pour nous; nous aussi, nous devons donner notre vie pour les frères.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-01-045",
-      "book_id": "1John",
-      "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "1 Jean 1.4",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et nous écrivons ces choses » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "1 Jean 1.4 : Et nous écrivons ces choses, afin que notre joie soit parfaite. Juste avant, le texte dit : ce que nous avons vu et entendu, nous vous l’annonçons, à vous aussi, afin que vous aussi vous soyez en communion avec nous. Or, notre co…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La nouvelle que nous avons apprise de lui",
-        "Que nous vous annonçons",
-        "C’est que Dieu est lumière",
-        "Afin que notre joie soit parfaite"
-      ]
-    },
-    {
-      "id": "1John-02-046",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "1 Jean 2.1",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mes petits enfants je vous », Jésus-Christ le juste ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.1 : Mes petits enfants, je vous écris ces choses, afin que vous ne péchiez point. Et si quelqu’un a péché, nous avons un avocat auprès du Père, Jésus-Christ le juste. Juste avant, le texte dit : Si nous disons que nous n’avons pas péché, nous le faisons menteur, et sa parole n’est point en nous.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-047",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "1 Jean 2.11",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mais celui qui hait son », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 2.11 : Mais celui qui hait son frère est dans les ténèbres, il marche dans les ténèbres, et il ne sait où il va, parce que les ténèbres ont aveuglé ses yeux. Juste avant, le texte dit : Celui qui aime son frère demeure dans la lumière, et aucune occasion de chute n’est en lui.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-048",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "1 Jean 2.14",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je vous ai écrit pères » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "1 Jean 2.14 : Je vous ai écrit, pères, parce que vous avez connu celui qui est dès le commencement. Je vous ai écrit, jeunes gens, parce que vous êtes forts, et que la parole de Dieu demeure en vous, et que vous avez vaincu le malin. Juste avant, le texte dit : Je vous écris, pères, parce que vous avez connu celui qui est dès le commencement. Je vous écris, jeunes gens, parce que vous avez vaincu…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Que vous avez vaincu le malin",
-        "N’aimez point le monde",
-        "Ni les choses qui sont dans le monde",
-        "Si quelqu’un aime le monde"
-      ]
-    },
-    {
-      "id": "1John-02-049",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "1 Jean 2.18",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Petits enfants c est la », Par là nous connaissons que c’est la dernière heure ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.18 : Petits enfants, c’est la dernière heure, et comme vous avez appris qu’un antéchrist vient, il y a maintenant plusieurs antéchrists: par là nous connaissons que c’est la dernière heure. Juste avant, le texte dit : Et le monde passe, et sa convoitise aussi; mais celui qui fait la volonté de Dieu demeure éternellement.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-050",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 22,
-      "verse_end": 22,
-      "reference": "1 Jean 2.22",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Qui est menteur sinon celui », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 2.22 : Qui est menteur, sinon celui qui nie que Jésus est le Christ? Celui-là est l’antéchrist, qui nie le Père et le Fils. Juste avant, le texte dit : Je vous ai écrit, non que vous ne connaissiez pas la vérité, mais parce que vous la connaissez, et parce qu’aucun mensonge ne vient de la…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-051",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 24,
-      "verse_end": 24,
-      "reference": "1 Jean 2.24",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Que ce que vous avez » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "1 Jean 2.24 : Que ce que vous avez entendu dès le commencement demeure en vous. Si ce que vous avez entendu dès le commencement demeure en vous, vous demeurerez aussi dans le Fils et dans le Père. Juste avant, le texte dit : Quiconque nie le Fils n’a pas non plus le Père; quiconque confesse le Fils a aussi le Père.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "C’est la vie éternelle",
-        "Je vous ai écrit ces choses au sujet de ceux qui vous égarent",
-        "Vous demeurerez aussi dans le Fils et dans le Père",
-        "La promesse qu’il nous a faite"
-      ]
-    },
-    {
-      "id": "1John-02-052",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 26,
-      "verse_end": 26,
-      "reference": "1 Jean 2.26",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « de ceux qui vous » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "1 Jean 2.26 : Je vous ai écrit ces choses au sujet de ceux qui vous égarent. Juste avant, le texte dit : Et la promesse qu’il nous a faite, c’est la vie éternelle.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Je vous ai écrit ces choses au sujet de ceux qui vous égarent",
-        "L’onction que vous avez reçue de lui demeure en vous",
-        "Vous n’avez pas besoin qu’on vous enseigne",
-        "Comme son onction vous enseigne toutes choses"
-      ]
-    },
-    {
-      "id": "1John-02-053",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 28,
-      "verse_end": 28,
-      "reference": "1 Jean 2.28",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et maintenant petits enfants demeurez », Qu’à son avènement nous ne soyons pas confus et éloignés de lui ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.28 : Et maintenant, petits enfants, demeurez en lui, afin que, lorsqu’il paraîtra, nous ayons de l’assurance, et qu’à son avènement nous ne soyons pas confus et éloignés de lui. Juste avant, le texte dit : Pour vous, l’onction que vous avez reçue de lui demeure en vous, et vous n’avez pas besoin qu’on vous enseigne; mais comme son onction vo…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-054",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "1 Jean 3.7",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Petits enfants que personne ne », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 3.7 : Petits enfants, que personne ne vous séduise. Celui qui pratique la justice est juste, comme lui-même est juste. Juste avant, le texte dit : Quiconque demeure en lui ne pèche point; quiconque pèche ne l’a pas vu, et ne l’a pas connu.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-03-055",
-      "book_id": "1John",
-      "chapter": 3,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "1 Jean 3.12",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et ne pas ressembler à » ?",
-      "passage_hint": null,
       "answer": 1,
-      "explanation": "1 Jean 3.12 : et ne pas ressembler à Caïn, qui était du malin, et qui tua son frère. Et pourquoi le tua-t-il? parce que ses œuvres étaient mauvaises, et que celles de son frère étaient justes. Juste avant, le texte dit : Car ce qui vous a été annoncé et ce que vous avez entendu dès le commencement, c’est que nous devons nous aimer les uns les autres,",
+      "passage_hint": "Regarde le début du chapitre, où Jean parle de l'amour du Père.",
+      "verse_start": 1,
+      "id": "1John-03-001",
       "tags": [
-        "mcq"
+        "identité",
+        "filiation"
       ],
+      "book_id": "1John",
       "choices": [
-        "Nous savons que nous sommes passés de la mort à la vie",
-        "Que celles de son frère étaient justes",
-        "Ne vous étonnez pas",
-        "Si le monde vous hait"
-      ]
+        "Des serviteurs appelés à obéir",
+        "Des enfants de Dieu",
+        "Des étrangers de passage",
+        "Des prophètes envoyés au monde"
+      ],
+      "verse_end": 1,
+      "difficulty": 1
     },
     {
-      "id": "1John-04-056",
-      "book_id": "1John",
-      "chapter": 4,
+      "explanation": "Jean décrit le présent (enfants de Dieu), puis l'avenir non manifesté, la manifestation future et enfin la vision de Dieu tel qu'il est.",
+      "chapter": 3,
+      "reference": "1 Jean 3.2",
+      "items": [
+        "Nous sommes maintenant enfants de Dieu",
+        "Ce que nous serons n'est pas encore manifesté",
+        "Cela sera manifesté",
+        "Nous le verrons tel qu'il est"
+      ],
+      "prompt": "Remets dans l'ordre les étapes évoquées en 1 Jean 3.2.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
       "verse_start": 2,
+      "id": "1John-03-002",
+      "tags": [
+        "eschatologie",
+        "chronologie"
+      ],
+      "book_id": "1John",
       "verse_end": 2,
-      "reference": "1 Jean 4.2",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Reconnaissez à ceci l », Tout esprit qui confesse Jésus-Christ venu en chair est de Dieu ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 4.2 : Reconnaissez à ceci l’Esprit de Dieu: tout esprit qui confesse Jésus-Christ venu en chair est de Dieu; Juste avant, le texte dit : Bien-aimés, n’ajoutez pas foi à tout esprit; mais éprouvez les esprits, pour savoir s’ils sont de Dieu, car plusieurs faux prophètes sont…",
-      "tags": [
-        "true_false"
-      ]
+      "difficulty": 2
     },
     {
-      "id": "1John-04-057",
-      "book_id": "1John",
-      "chapter": 4,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "1 Jean 4.17",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Tel il est tels nous », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 4.17 : Tel il est, tels nous sommes aussi dans ce monde: c’est en cela que l’amour est parfait en nous, afin que nous ayons de l’assurance au jour du jugement. Juste avant, le texte dit : Et nous, nous avons connu l’amour que Dieu a pour nous, et nous y avons cru. Dieu est amour; et celui qui demeure dans l’amour demeure en…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-05-058",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "1 Jean 5.6",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est lui Jésus Christ » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "1 Jean 5.6 : C’est lui, Jésus-Christ, qui est venu avec de l’eau et du sang; non avec l’eau seulement, mais avec l’eau et avec le sang; et c’est l’Esprit qui rend témoignage, parce que l’Esprit est la vérité. Juste avant, le texte dit : Qui est celui qui a triomphé du monde, sinon celui qui croit que Jésus est le Fils de Dieu?",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Celui qui croit au Fils de Dieu a ce témoignage en lui-même",
-        "Parce que l’Esprit est la vérité",
-        "Si nous recevons le témoignage des hommes",
-        "Le témoignage de Dieu est plus grand"
-      ]
-    },
-    {
-      "id": "1John-05-059",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "1 Jean 5.8",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « l Esprit l eau et » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "1 Jean 5.8 : l’Esprit, l’eau et le sang, et les trois sont d’accord. Juste avant, le texte dit : Car il y en a trois qui rendent témoignage:",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ce qui était dès le commencement ce que nous avons",
-        "La vie a été manifestée et nous l avons",
-        "Ce que nous avons vu et entendu nous vous l",
-        "Les trois sont d’accord"
-      ]
-    },
-    {
-      "id": "1John-05-060",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "1 Jean 5.9",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « consiste en ce qu il », Le témoignage de Dieu est plus grand ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 5.9 : Si nous recevons le témoignage des hommes, le témoignage de Dieu est plus grand; car le témoignage de Dieu consiste en ce qu’il a rendu témoignage à son Fils. Juste avant, le texte dit : l’Esprit, l’eau et le sang, et les trois sont d’accord.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-05-061",
-      "book_id": "1John",
-      "chapter": 5,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "1 Jean 5.18",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Nous savons que quiconque est », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 5.18 : Nous savons que quiconque est né de Dieu ne pèche point; mais celui qui est né de Dieu se garde lui-même, et le malin ne le touche pas. Juste avant, le texte dit : Toute iniquité est un péché, et il y a tel péché qui ne mène pas à la mort.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-062",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "1 Jean 2.1",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mes petits enfants je vous » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "1 Jean 2.1 : Mes petits enfants, je vous écris ces choses, afin que vous ne péchiez point. Et si quelqu’un a péché, nous avons un avocat auprès du Père, Jésus-Christ le juste. Juste avant, le texte dit : Si nous disons que nous n’avons pas péché, nous le faisons menteur, et sa parole n’est point en nous.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La vie a été manifestée et nous l avons",
-        "Jésus-Christ le juste",
-        "Celui-là est l’antéchrist",
-        "Ce qui était dès le commencement ce que nous avons"
-      ]
-    },
-    {
-      "id": "1John-02-063",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "1 Jean 2.7",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Bien aimés ce n est », C’est la parole que vous avez entendue ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.7 : Bien-aimés, ce n’est pas un commandement nouveau que je vous écris, mais un commandement ancien que vous avez eu dès le commencement; ce commandement ancien, c’est la parole que vous avez entendue. Juste avant, le texte dit : Celui qui dit qu’il demeure en lui doit marcher aussi comme il a marché lui-même.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-064",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "1 Jean 2.12",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je vous écris petits enfants », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 2.12 : Je vous écris, petits enfants, parce que vos péchés vous sont pardonnés à cause de son nom. Juste avant, le texte dit : Mais celui qui hait son frère est dans les ténèbres, il marche dans les ténèbres, et il ne sait où il va, parce que les ténèbres ont aveu…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-065",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "1 Jean 2.19",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ils sont sortis du milieu », Ils seraient demeurés avec nous ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 2.19 : Ils sont sortis du milieu de nous, mais ils n’étaient pas des nôtres; car s’ils eussent été des nôtres, ils seraient demeurés avec nous, mais cela est arrivé afin qu’il fût manifeste que tous ne sont pas des nôtres. Juste avant, le texte dit : Petits enfants, c’est la dernière heure, et comme vous avez appris qu’un antéchrist vient, il y a maintenant plusieurs antéchrists: par l…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-066",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 23,
-      "verse_end": 23,
-      "reference": "1 Jean 2.23",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « n a pas non plus », Concernant la parole de vie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "1 Jean 2.23 : Quiconque nie le Fils n’a pas non plus le Père; quiconque confesse le Fils a aussi le Père. Juste avant, le texte dit : Qui est menteur, sinon celui qui nie que Jésus est le Christ? Celui-là est l’antéchrist, qui nie le Père et le Fils.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "1John-02-067",
-      "book_id": "1John",
-      "chapter": 2,
-      "verse_start": 28,
-      "verse_end": 28,
-      "reference": "1 Jean 2.28",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et maintenant petits enfants demeurez » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "1 Jean 2.28 : Et maintenant, petits enfants, demeurez en lui, afin que, lorsqu’il paraîtra, nous ayons de l’assurance, et qu’à son avènement nous ne soyons pas confus et éloignés de lui. Juste avant, le texte dit : Pour vous, l’onction que vous avez reçue de lui demeure en vous, et vous n’avez pas besoin qu’on vous enseigne; mais comme son onction vo…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Reconnaissez que quiconque pratique la justice est né de lui",
-        "Voyez quel amour le Père nous a témoigné",
-        "Qu’à son avènement nous ne soyons pas confus et éloignés de lui",
-        "Si vous savez qu’il est juste"
-      ]
-    },
-    {
-      "id": "1John-03-068",
-      "book_id": "1John",
+      "explanation": "Quiconque a cette espérance se purifie, comme le Christ lui-même est pur (1 Jean 3.3).",
       "chapter": 3,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "1 Jean 3.4",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « transgresse la loi et le », Le péché est la transgression de la loi ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "1 Jean 3.4 : Quiconque pèche transgresse la loi, et le péché est la transgression de la loi. Juste avant, le texte dit : Quiconque a cette espérance en lui se purifie, comme lui-même est pur.",
+      "reference": "1 Jean 3.3",
+      "prompt": "Qu'est-ce que l'espérance en la venue du Christ produit en celui qui l'a, selon 1 Jean 3.3 ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Cherche le verbe qui désigne l'effet de l'espérance sur le croyant.",
+      "verse_start": 3,
+      "id": "1John-03-003",
       "tags": [
-        "true_false"
-      ]
+        "espérance",
+        "sanctification"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Il se détourne de la prière",
+        "Il se purifie",
+        "Il s'isole du monde",
+        "Il se réjouit de sa richesse"
+      ],
+      "verse_end": 3,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Jésus a paru pour ôter les péchés, et il n'y a point en lui de péché (1 Jean 3.5).",
+      "chapter": 3,
+      "reference": "1 Jean 3.5",
+      "prompt": "Vrai ou faux : selon 1 Jean 3.5, Jésus est venu pour ôter les péchés, et il n'y a aucun péché en lui.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "1John-03-004",
+      "tags": [
+        "christologie",
+        "péché"
+      ],
+      "book_id": "1John",
+      "verse_end": 5,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Quiconque demeure en lui ne pèche point (1 Jean 3.6).",
+      "chapter": 3,
+      "reference": "1 Jean 3.6",
+      "prompt": "Selon 1 Jean 3.6, que peut-on dire de celui qui demeure en Christ ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Regarde la relation entre demeurer en lui et pécher.",
+      "verse_start": 6,
+      "id": "1John-03-005",
+      "tags": [
+        "demeurer",
+        "péché"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Il pèche sans le savoir",
+        "Il ne pèche point",
+        "Il pèche seulement le dimanche",
+        "Il pèche mais est pardonné d'avance"
+      ],
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le Fils de Dieu a paru afin de détruire les œuvres du diable (1 Jean 3.8).",
+      "chapter": 3,
+      "reference": "1 Jean 3.8",
+      "prompt": "Le Fils de Dieu a paru afin de détruire les œuvres du ____.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 8,
+      "id": "1John-03-006",
+      "tags": [
+        "diable",
+        "mission du Christ"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "diable",
+        "monde",
+        "juge",
+        "Caïn"
+      ],
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Caïn tua son frère parce que ses œuvres étaient mauvaises, et celles de son frère justes (1 Jean 3.12).",
+      "chapter": 3,
+      "reference": "1 Jean 3.12",
+      "prompt": "Pourquoi Caïn a-t-il tué son frère, selon 1 Jean 3.12 ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Le verset parle explicitement des œuvres des deux frères.",
+      "verse_start": 12,
+      "id": "1John-03-007",
+      "tags": [
+        "Caïn",
+        "amour fraternel"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Parce qu'il était jaloux de sa richesse",
+        "Parce que ses œuvres étaient mauvaises et celles de son frère justes",
+        "Parce que son frère l'avait insulté",
+        "Parce qu'il voulait prendre sa place"
+      ],
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean oppose d'abord l'amour en paroles à l'amour en actions et en vérité (1 Jean 3.18).",
+      "chapter": 3,
+      "reference": "1 Jean 3.18",
+      "items": [
+        "N'aimons pas en paroles",
+        "ni avec la langue",
+        "mais en actions",
+        "et avec vérité"
+      ],
+      "prompt": "Remets dans l'ordre les éléments de l'exhortation de 1 Jean 3.18 selon leur place dans la phrase.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 18,
+      "id": "1John-03-008",
+      "tags": [
+        "amour",
+        "action"
+      ],
+      "book_id": "1John",
+      "verse_end": 18,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Jean rattache l'amour fraternel à la vie passée de la mort à la vie, et la haine du frère à l'homicide (1 Jean 3.13-15).",
+      "chapter": 3,
+      "reference": "1 Jean 3.13-15",
+      "prompt": "Associe chaque attitude à ce que Jean en dit selon 1 Jean 3.13-15.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Être haï par le monde",
+          "right": "Ne pas s'étonner, car c'est attendu"
+        },
+        {
+          "left": "Aimer ses frères",
+          "right": "Signe d'être passé de la mort à la vie"
+        },
+        {
+          "left": "Haïr son frère",
+          "right": "Assimilé à un meurtrier"
+        }
+      ],
+      "verse_start": 13,
+      "id": "1John-03-009",
+      "tags": [
+        "amour fraternel",
+        "haine",
+        "vie éternelle"
+      ],
+      "book_id": "1John",
+      "verse_end": 15,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean demande d'éprouver les esprits et distingue l'Esprit de Dieu de l'esprit de l'antéchrist (1 Jean 4.1-3).",
+      "chapter": 4,
+      "reference": "1 Jean 4.1-3",
+      "prompt": "Associe chaque notion à sa définition selon le passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Éprouver les esprits",
+          "right": "Vérifier si un esprit vient de Dieu"
+        },
+        {
+          "left": "Confesser Jésus venu en chair",
+          "right": "Marque de l'Esprit de Dieu"
+        },
+        {
+          "left": "L'antéchrist",
+          "right": "Esprit qui ne confesse pas Jésus"
+        }
+      ],
+      "verse_start": 1,
+      "id": "1John-04-001",
+      "tags": [
+        "discernement",
+        "faux prophètes"
+      ],
+      "book_id": "1John",
+      "verse_end": 3,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean affirme que l'amour vient de Dieu, que celui qui aime est né de Dieu, et que celui qui n'aime pas n'a pas connu Dieu (1 Jean 4.7-8).",
+      "chapter": 4,
+      "reference": "1 Jean 4.7-8",
+      "prompt": "Associe chaque affirmation à la vérité qu'elle exprime sur Dieu et l'amour.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "L'amour",
+          "right": "Est de Dieu"
+        },
+        {
+          "left": "Celui qui aime",
+          "right": "Est né de Dieu"
+        },
+        {
+          "left": "Celui qui n'aime pas",
+          "right": "N'a pas connu Dieu"
+        }
+      ],
+      "verse_start": 7,
+      "id": "1John-04-002",
+      "tags": [
+        "amour",
+        "connaissance de Dieu"
+      ],
+      "book_id": "1John",
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le texte présente d'abord l'amour de Dieu envers nous, puis l'envoi du Fils, puis son sacrifice expiatoire (1 Jean 4.9-10).",
+      "chapter": 4,
+      "reference": "1 Jean 4.9-10",
+      "items": [
+        "Dieu nous a aimés le premier",
+        "Dieu a envoyé son Fils unique dans le monde",
+        "Le Fils est donné comme victime expiatoire pour nos péchés"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la manifestation de l'amour de Dieu selon ce passage.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "1John-04-003",
+      "tags": [
+        "amour de Dieu",
+        "expiation"
+      ],
+      "book_id": "1John",
+      "verse_end": 10,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean décrit la connaissance de l'amour, la demeure en Dieu, le bannissement de la crainte, puis l'assurance au jugement (1 Jean 4.16-18).",
+      "chapter": 4,
+      "reference": "1 Jean 4.16-18",
+      "items": [
+        "Nous avons connu et cru à l'amour que Dieu a pour nous",
+        "Celui qui demeure dans l'amour demeure en Dieu",
+        "L'amour parfait bannit la crainte",
+        "Nous avons de l'assurance au jour du jugement"
+      ],
+      "prompt": "Remets dans l'ordre le cheminement décrit par Jean de la crainte vers l'assurance.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 16,
+      "id": "1John-04-004",
+      "tags": [
+        "amour parfait",
+        "jugement"
+      ],
+      "book_id": "1John",
+      "verse_end": 18,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le verset dit au contraire que l'amour parfait bannit la crainte (1 Jean 4.18).",
+      "chapter": 4,
+      "reference": "1 Jean 4.18",
+      "prompt": "Vrai ou faux : selon 1 Jean 4.18, la crainte est nécessaire pour que l'amour soit parfait.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 18,
+      "id": "1John-04-005",
+      "tags": [
+        "crainte",
+        "amour parfait"
+      ],
+      "book_id": "1John",
+      "verse_end": 18,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Jean qualifie cette personne de menteur, car on ne peut aimer Dieu qu'on ne voit pas en haïssant son frère qu'on voit (1 Jean 4.20).",
+      "chapter": 4,
+      "reference": "1 Jean 4.20-21",
+      "prompt": "Que dit Jean de celui qui affirme aimer Dieu tout en haïssant son frère ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 20,
+      "id": "1John-04-006",
+      "tags": [
+        "amour du frère",
+        "mensonge"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "C'est un menteur",
+        "C'est un homme sage",
+        "C'est un prophète",
+        "C'est un ancien"
+      ],
+      "verse_end": 21,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean écrit que nous le savons parce qu'il nous a donné de son Esprit (1 Jean 4.13).",
+      "chapter": 4,
+      "reference": "1 Jean 4.12-13",
+      "prompt": "Par quel signe savons-nous que nous demeurons en Dieu et qu'il demeure en nous ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 12,
+      "id": "1John-04-007",
+      "tags": [
+        "Esprit Saint",
+        "demeure en Dieu"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Par la prière publique",
+        "Parce qu'il nous a donné de son Esprit",
+        "Par le jeûne régulier",
+        "Par la circoncision"
+      ],
+      "verse_end": 13,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le verset 14 identifie le Fils envoyé par le Père comme Sauveur du monde (1 Jean 4.14).",
+      "chapter": 4,
+      "reference": "1 Jean 4.14",
+      "prompt": "Jean atteste que le Père a envoyé le Fils comme ____ du monde.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 14,
+      "id": "1John-04-008",
+      "tags": [
+        "Sauveur",
+        "Fils"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Sauveur",
+        "Juge",
+        "Roi",
+        "Prophète"
+      ],
+      "verse_end": 14,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jean affirme que quiconque croit que Jésus est le Christ est né de Dieu (1 Jean 5.1).",
+      "chapter": 5,
+      "reference": "1 Jean 5.1",
+      "prompt": "Vrai ou faux : selon 1 Jean 5.1, celui qui croit que Jésus est le Christ est né de Dieu.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "1John-05-001",
+      "tags": [
+        "foi",
+        "nouvelle naissance"
+      ],
+      "book_id": "1John",
+      "verse_end": 1,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Jean précise que les commandements de Dieu ne sont pas pénibles (1 Jean 5.3).",
+      "chapter": 5,
+      "reference": "1 Jean 5.3",
+      "prompt": "Vrai ou faux : selon 1 Jean 5.3, les commandements de Dieu sont pénibles à observer.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": null,
+      "verse_start": 3,
+      "id": "1John-05-002",
+      "tags": [
+        "commandements",
+        "amour de Dieu"
+      ],
+      "book_id": "1John",
+      "verse_end": 3,
+      "difficulty": 1
+    },
+    {
+      "explanation": "La victoire qui triomphe du monde est notre foi (1 Jean 5.4).",
+      "chapter": 5,
+      "reference": "1 Jean 5.4",
+      "prompt": "Selon 1 Jean 5.4, qu'est-ce qui triomphe du monde ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 4,
+      "id": "1John-05-003",
+      "tags": [
+        "victoire",
+        "foi"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "La sagesse humaine",
+        "Notre foi",
+        "La richesse",
+        "Le courage personnel"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Jésus-Christ est venu avec de l'eau et du sang (1 Jean 5.6).",
+      "chapter": 5,
+      "reference": "1 Jean 5.6",
+      "prompt": "Par quels éléments, selon 1 Jean 5.6, Jésus-Christ est-il venu ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 6,
+      "id": "1John-05-004",
+      "tags": [
+        "témoignage",
+        "Christ"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Par le feu et la lumière",
+        "Par l'eau et le sang",
+        "Par la terre et le vent",
+        "Par la parole et la loi"
+      ],
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Cette vie est dans le Fils de Dieu, et celui qui a le Fils a la vie (1 Jean 5.11-12).",
+      "chapter": 5,
+      "reference": "1 Jean 5.11-12",
+      "prompt": "Selon 1 Jean 5.11-12, où se trouve la vie éternelle ?",
+      "type": "mcq",
+      "answer": 2,
+      "passage_hint": null,
+      "verse_start": 11,
+      "id": "1John-05-005",
+      "tags": [
+        "vie éternelle",
+        "Fils"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Dans la loi de Moïse",
+        "Dans le temple",
+        "Dans son Fils",
+        "Dans la charité des hommes"
+      ],
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Si nous demandons selon sa volonté, il nous écoute (1 Jean 5.14).",
+      "chapter": 5,
+      "reference": "1 Jean 5.14-15",
+      "prompt": "Selon 1 Jean 5.14, quelle condition accompagne l'assurance d'être exaucé dans la prière ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 14,
+      "id": "1John-05-006",
+      "tags": [
+        "prière",
+        "volonté de Dieu"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "Jeûner chaque semaine",
+        "Demander selon sa volonté",
+        "Prier dans le temple",
+        "Être nombreux à prier"
+      ],
+      "verse_end": 15,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Jean relie ces expressions à la foi et à la naissance venant de Dieu (1 Jean 5.4, 5.11-13, 5.18).",
+      "chapter": 5,
+      "reference": "1 Jean 5.13",
+      "prompt": "Associe chaque expression de 1 Jean 5 à son sens.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Vie éternelle",
+          "right": "Don de Dieu accordé à ceux qui croient"
+        },
+        {
+          "left": "Victoire sur le monde",
+          "right": "Fruit de la foi"
+        },
+        {
+          "left": "Ne pas pécher",
+          "right": "Propre à celui qui est né de Dieu"
+        }
+      ],
+      "verse_start": 13,
+      "id": "1John-05-007",
+      "tags": [
+        "vocabulaire",
+        "foi"
+      ],
+      "book_id": "1John",
+      "verse_end": 13,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Jean distingue le péché qui ne mène pas à la mort de celui qui mène à la mort (1 Jean 5.16).",
+      "chapter": 5,
+      "reference": "1 Jean 5.16",
+      "prompt": "Jean dit qu'il ne faut pas forcément prier pour un frère qui commet un péché qui mène à la ____.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 16,
+      "id": "1John-05-008",
+      "tags": [
+        "péché",
+        "prière"
+      ],
+      "book_id": "1John",
+      "choices": [
+        "mort",
+        "victoire",
+        "sagesse",
+        "lumière"
+      ],
+      "verse_end": 16,
+      "difficulty": 3
     }
   ]
 }

@@ -1,501 +1,517 @@
 {
   "book_id": "Titus",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Titus-01-001",
-      "book_id": "Titus",
+      "explanation": "Paul écrit à Tite qu'il l'a laissé en Crète pour mettre en ordre ce qui restait à régler (Tite 1.5).",
       "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Tite 1.1",
-      "difficulty": 1,
+      "reference": "Tite 1.5",
+      "prompt": "Dans quelle île Paul a-t-il laissé Tite pour organiser les communautés ?",
       "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « serviteur de Dieu et apôtre » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Tite 1.1 : Paul, serviteur de Dieu, et apôtre de Jésus-Christ pour la foi des élus de Dieu et la connaissance de la vérité qui est selon la piété,",
+      "answer": 1,
+      "passage_hint": "Regarde le verset où Paul rappelle où il a laissé son collaborateur.",
+      "verse_start": 5,
+      "id": "Titus-01-001",
       "tags": [
-        "mcq"
+        "géographie",
+        "Tite"
       ],
+      "book_id": "Titus",
       "choices": [
-        "Crétois",
-        "Artémas",
-        "Paul",
-        "Crète"
-      ]
+        "Chypre",
+        "Crète",
+        "Malte",
+        "Rhodes"
+      ],
+      "verse_end": 5,
+      "difficulty": 1
     },
     {
+      "explanation": "Tite 1.8 demande à l'évêque d'être hospitalier, ami des gens de bien, modéré, juste, saint et tempérant.",
+      "chapter": 1,
+      "reference": "Tite 1.7-8",
+      "prompt": "Quelle qualité est attendue de l'évêque en plus d'être hospitalier et juste ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 7,
       "id": "Titus-01-002",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Tite 1.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « lesquelles reposent sur l espérance », Promise dès les plus anciens temps par le Dieu qui ne ment point ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Tite 1.2 : lesquelles reposent sur l’espérance de la vie éternelle, promise dès les plus anciens temps par le Dieu qui ne ment point, Juste avant, le texte dit : Paul, serviteur de Dieu, et apôtre de Jésus-Christ pour la foi des élus de Dieu et la connaissance de la vérité qui est selon la piété,",
       "tags": [
-        "true_false"
-      ]
+        "ministère",
+        "qualités"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "Être riche et influent",
+        "Être saint et tempérant",
+        "Être éloquent devant les foules",
+        "Être âgé de plus de cinquante ans"
+      ],
+      "verse_end": 8,
+      "difficulty": 2
     },
     {
-      "id": "Titus-01-003",
-      "book_id": "Titus",
+      "explanation": "Paul cite l'un des prophètes crétois qui a parlé de ses compatriotes (Tite 1.12).",
       "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Tite 1.4",
-      "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "reference": "Tite 1.12",
+      "prompt": "Qui Paul cite-t-il au sujet des Crétois, en qualifiant son propos de témoignage ?",
+      "type": "mcq",
+      "answer": 0,
       "passage_hint": null,
+      "verse_start": 12,
+      "id": "Titus-01-003",
+      "tags": [
+        "citations",
+        "Crète"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "Un de leurs propres prophètes",
+        "Un philosophe grec",
+        "Un ancien roi de Crète",
+        "Un apôtre de Jérusalem"
+      ],
+      "verse_end": 12,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Tite 1.2 précise que l'espérance de la vie éternelle a été promise dès les plus anciens temps par le Dieu qui ne ment point.",
+      "chapter": 1,
+      "reference": "Tite 1.2",
+      "prompt": "Vrai ou faux : Paul affirme que Dieu, qui ne ment point, a promis la vie éternelle dès les plus anciens temps.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Titus-01-004",
+      "tags": [
+        "promesse",
+        "vie éternelle"
+      ],
+      "book_id": "Titus",
+      "verse_end": 3,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Tite 1.1 et 1.4 présentent Paul comme serviteur et apôtre, Tite comme enfant légitime et Jésus-Christ comme Sauveur.",
+      "chapter": 1,
+      "reference": "Tite 1.4",
+      "prompt": "Associe chaque personne à la qualité qui lui est attribuée dans l'introduction de la lettre.",
+      "type": "match_pairs",
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Tite 1.4 : à Tite, mon enfant légitime en notre commune foi: que la grâce et la paix te soient données de la part de Dieu le Père et de Jésus-Christ notre Sauveur! Juste avant, le texte dit : et qui a manifesté sa parole en son temps par la prédication qui m’a été confiée d’après l’ordre de Dieu notre Sauveur,",
-      "tags": [
-        "match_pairs"
-      ],
+      "passage_hint": null,
       "pairs": [
         {
-          "left": "à Tite mon enfant",
-          "right": "Mon enfant légitime en notre commune foi"
+          "left": "Paul",
+          "right": "serviteur de Dieu et apôtre"
         },
         {
-          "left": "Je t ai laissé",
-          "right": "Tu établisses des anciens dans chaque ville"
+          "left": "Tite",
+          "right": "enfant légitime dans la foi"
         },
         {
-          "left": "s il s y",
-          "right": "Qui ne soient ni accusés de débauche ni rebelles"
+          "left": "Jésus-Christ",
+          "right": "notre Sauveur"
         }
-      ]
-    },
-    {
-      "id": "Titus-01-004",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Tite 1.5",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je t ai laissé en », Promise dès les plus anciens temps par le Dieu qui ne ment point ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Tite 1.5 : Je t’ai laissé en Crète, afin que tu mettes en ordre ce qui reste à régler, et que, selon mes instructions, tu établisses des anciens dans chaque ville, Juste avant, le texte dit : à Tite, mon enfant légitime en notre commune foi: que la grâce et la paix te soient données de la part de Dieu le Père et de Jésus-Christ…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
+      ],
+      "verse_start": 4,
       "id": "Titus-01-005",
+      "tags": [
+        "personnages",
+        "introduction"
+      ],
       "book_id": "Titus",
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Tite 1.5-6 décrit d'abord le départ de Paul, puis la mise en ordre, puis l'établissement des anciens après vérification de leur irréprochabilité.",
       "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Tite 1.6",
-      "difficulty": 1,
+      "reference": "Tite 1.5-6",
+      "items": [
+        "Paul laisse Tite en Crète",
+        "Tite met en ordre ce qui reste à régler",
+        "Tite établit des anciens dans chaque ville",
+        "Tite vérifie que les candidats sont irréprochables"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de l'action demandée à Tite en Crète.",
       "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
       "passage_hint": null,
+      "verse_start": 5,
+      "id": "Titus-01-006",
+      "tags": [
+        "chronologie",
+        "ministère"
+      ],
+      "book_id": "Titus",
+      "verse_end": 6,
+      "difficulty": 2
+    },
+    {
+      "explanation": "La citation de Tite 1.12 commence par « Crétois toujours menteurs », désignant le peuple de l'île.",
+      "chapter": 1,
+      "reference": "Tite 1.12",
+      "prompt": "Paul cite un prophète crétois qui qualifie ses compatriotes de ____ toujours menteurs.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 12,
+      "id": "Titus-01-007",
+      "tags": [
+        "citations",
+        "peuples"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "Crétois",
+        "Juifs",
+        "Syriens",
+        "Macédoniens"
+      ],
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Tite 2.1 : « Pour toi, dis les choses qui sont conformes à la saine doctrine. »",
+      "chapter": 2,
+      "reference": "Tite 2.1",
+      "prompt": "Vrai ou faux : Paul demande à Tite d'enseigner ce qui est conforme à la saine doctrine.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "Titus-02-001",
+      "tags": [
+        "doctrine",
+        "Tite"
+      ],
+      "book_id": "Titus",
+      "verse_end": 1,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Tite 2.2 énumère la sobriété, l'honnêteté et la modération chez les vieillards.",
+      "chapter": 2,
+      "reference": "Tite 2.2",
+      "prompt": "Quelles qualités Paul demande-t-il aux vieillards de posséder dans la foi, la charité et la patience ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Regarde les qualités morales attendues des vieillards.",
+      "verse_start": 2,
+      "id": "Titus-02-002",
+      "tags": [
+        "vieillards",
+        "qualités"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "Être sobres, honnêtes et modérés",
+        "Être riches et influents",
+        "Être savants et éloquents",
+        "Être accueillants et voyageurs"
+      ],
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Tite 2.3 : elles ne doivent être ni médisantes, ni adonnées au vin.",
+      "chapter": 2,
+      "reference": "Tite 2.3",
+      "prompt": "Quel vice Paul interdit-il explicitement aux femmes âgées dans Tite 2.3 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Le verset associe deux défauts à éviter.",
+      "verse_start": 3,
+      "id": "Titus-02-003",
+      "tags": [
+        "femmes âgées",
+        "conduite"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "Être médisantes et adonnées au vin",
+        "Porter des vêtements simples",
+        "Visiter les malades",
+        "Chanter des psaumes"
+      ],
+      "verse_end": 3,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Tite 2.5 : la conduite des jeunes femmes doit éviter que la parole de Dieu soit blasphémée.",
+      "chapter": 2,
+      "reference": "Tite 2.5",
+      "prompt": "Afin que quoi ne soit pas blasphémée, selon Tite 2.5 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Le but final de ces conduites est le témoignage rendu à Dieu.",
+      "verse_start": 5,
+      "id": "Titus-02-004",
+      "tags": [
+        "témoignage",
+        "parole"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "La parole de Dieu",
+        "Le nom du temple",
+        "La loi de Moïse",
+        "La promesse faite à David"
+      ],
+      "verse_end": 5,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Tite 2.6-8 : modération pour les jeunes gens, modèle pour Tite, et parole saine pour confondre l'adversaire.",
+      "chapter": 2,
+      "reference": "Tite 2.6-8",
+      "prompt": "Associe chaque groupe à l'exhortation que Paul lui adresse.",
+      "type": "match_pairs",
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Tite 1.6 : s’il s’y trouve quelque homme irréprochable, mari d’une seule femme, ayant des enfants fidèles, qui ne soient ni accusés de débauche ni rebelles. Juste avant, le texte dit : Je t’ai laissé en Crète, afin que tu mettes en ordre ce qui reste à régler, et que, selon mes instructions, tu établisses des anciens dan…",
-      "tags": [
-        "order_events"
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Jeunes gens",
+          "right": "Être modérés"
+        },
+        {
+          "left": "Tite",
+          "right": "Être un modèle de bonnes œuvres"
+        },
+        {
+          "left": "Adversaire",
+          "right": "Être confus par une parole irréprochable"
+        }
       ],
-      "items": [
-        "S’il s’y trouve quelque homme irréprochable",
-        "Il faut que l’évêque soit irréprochable",
-        "Qu’il soit hospitalier"
-      ]
-    },
-    {
-      "id": "Titus-01-006",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Tite 1.7",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car il faut que l » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Tite 1.7 : Car il faut que l’évêque soit irréprochable, comme économe de Dieu; qu’il ne soit ni arrogant, ni colère, ni adonné au vin, ni violent, ni porté à un gain déshonnête; Juste avant, le texte dit : s’il s’y trouve quelque homme irréprochable, mari d’une seule femme, ayant des enfants fidèles, qui ne soient ni accusés de débauche ni r…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ni porté à un gain déshonnête",
-        "Qu’il soit hospitalier",
-        "Ami des gens de bien",
-        "Attaché à la vraie parole telle qu’elle a été enseignée"
-      ]
-    },
-    {
-      "id": "Titus-01-007",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Tite 1.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « mais qu il soit hospitalier » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Tite 1.8 : mais qu’il soit hospitalier, ami des gens de bien, modéré, juste, saint, tempérant, Juste avant, le texte dit : Car il faut que l’évêque soit irréprochable, comme économe de Dieu; qu’il ne soit ni arrogant, ni colère, ni adonné au vin, ni violent, n…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Attaché à la vraie parole telle qu’elle a été enseignée",
-        "Surtout parmi les circoncis",
-        "Beaucoup de gens rebelles",
-        "Ami des gens de bien"
-      ]
-    },
-    {
-      "id": "Titus-01-008",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Tite 1.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « afin d être capable d », Attaché à la vraie parole telle qu’elle a été enseignée ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Tite 1.9 : attaché à la vraie parole telle qu’elle a été enseignée, afin d’être capable d’exhorter selon la saine doctrine et de réfuter les contradicteurs. Juste avant, le texte dit : mais qu’il soit hospitalier, ami des gens de bien, modéré, juste, saint, tempérant,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-01-009",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Tite 1.12",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L un d entre eux », Tychique toujours menteurs ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Tite 1.12 : L’un d’entre eux, leur propre prophète, a dit: Crétois toujours menteurs, méchantes bêtes, ventres paresseux. Juste avant, le texte dit : auxquels il faut fermer la bouche. Ils bouleversent des familles entières, enseignant pour un gain honteux ce qu’on ne doit pas enseigner.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-01-010",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Tite 1.15",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Tout est pur pour ceux » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Tite 1.15 : Tout est pur pour ceux qui sont purs; mais rien n’est pur pour ceux qui sont souillés et incrédules, leur intelligence et leur conscience sont souillées. Juste avant, le texte dit : et qu’ils ne s’attachent pas à des fables judaïques et à des commandements d’hommes qui se détournent de la vérité.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Leur intelligence et leur conscience sont souillées",
-        "Ils font profession de connaître Dieu",
-        "Ils le renient par leurs œuvres",
-        "Incapables d’aucune bonne œuvre"
-      ]
-    },
-    {
-      "id": "Titus-01-011",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Tite 1.16",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ils font profession de connaître », Incapables d’aucune bonne œuvre ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Tite 1.16 : Ils font profession de connaître Dieu, mais ils le renient par leurs œuvres, étant abominables, rebelles, et incapables d’aucune bonne œuvre. Juste avant, le texte dit : Tout est pur pour ceux qui sont purs; mais rien n’est pur pour ceux qui sont souillés et incrédules, leur intelligence et leur conscience…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-02-012",
-      "book_id": "Titus",
-      "chapter": 2,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Tite 2.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Dis que les femmes âgées », Promise dès les plus anciens temps par le Dieu qui ne ment point ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Tite 2.3 : Dis que les femmes âgées doivent aussi avoir l’extérieur qui convient à la sainteté, n’être ni médisantes, ni adonnées au vin; qu’elles doivent donner de bonnes instructions, Juste avant, le texte dit : Dis que les vieillards doivent être sobres, honnêtes, modérés, sains dans la foi, dans la charité, dans la patience.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-02-013",
-      "book_id": "Titus",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Tite 2.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « à être retenues chastes occupées » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Tite 2.5 : à être retenues, chastes, occupées aux soins domestiques, bonnes, soumises à leurs maris, afin que la parole de Dieu ne soit pas blasphémée. Juste avant, le texte dit : dans le but d’apprendre aux jeunes femmes à aimer leurs maris et leurs enfants,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Donnant un enseignement pur",
-        "Afin que la parole de Dieu ne soit pas blasphémée",
-        "Exhorte de même les jeunes gens à être modérés",
-        "Te montrant toi-même à tous égards un modèle de bonnes œuvres"
-      ]
-    },
-    {
-      "id": "Titus-02-014",
-      "book_id": "Titus",
-      "chapter": 2,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Tite 2.10",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « à ne rien dérober mais », Promise dès les plus anciens temps par le Dieu qui ne ment point ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Tite 2.10 : à ne rien dérober, mais à montrer toujours une parfaite fidélité, afin de faire honorer en tout la doctrine de Dieu notre Sauveur. Juste avant, le texte dit : Exhorte les serviteurs à être soumis à leurs maîtres, à leur plaire en toutes choses, à n’être point contredisants,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-02-015",
-      "book_id": "Titus",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Tite 2.12",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Elle nous enseigne à renoncer » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Tite 2.12 : Elle nous enseigne à renoncer à l’impiété et aux convoitises mondaines, et à vivre dans le siècle présent selon la sagesse, la justice et la piété, Juste avant, le texte dit : Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Qui s’est donné lui-même pour nous",
-        "Afin de nous racheter de toute iniquité",
-        "La justice et la piété",
-        "En attendant la bienheureuse espérance"
-      ]
-    },
-    {
-      "id": "Titus-02-016",
-      "book_id": "Titus",
-      "chapter": 2,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Tite 2.13",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et la manifestation de la » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Tite 2.13 : en attendant la bienheureuse espérance, et la manifestation de la gloire du grand Dieu et de notre Sauveur Jésus-Christ, Juste avant, le texte dit : Elle nous enseigne à renoncer à l’impiété et aux convoitises mondaines, et à vivre dans le siècle présent selon la sagesse, la justice et…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "De se faire un peuple qui lui appartienne",
-        "En attendant la bienheureuse espérance",
-        "Qui s’est donné lui-même pour nous",
-        "Afin de nous racheter de toute iniquité"
-      ]
-    },
-    {
-      "id": "Titus-02-017",
-      "book_id": "Titus",
-      "chapter": 2,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Tite 2.14",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « qui s est donné lui », Purifié par lui et zélé pour les bonnes œuvres ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Tite 2.14 : qui s’est donné lui-même pour nous, afin de nous racheter de toute iniquité, et de se faire un peuple qui lui appartienne, purifié par lui et zélé pour les bonnes œuvres. Juste avant, le texte dit : en attendant la bienheureuse espérance, et la manifestation de la gloire du grand Dieu et de notre Sauveur Jésus-Christ,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-03-018",
-      "book_id": "Titus",
-      "chapter": 3,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Tite 3.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « de ne médire de personne », Promise dès les plus anciens temps par le Dieu qui ne ment point ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Tite 3.2 : de ne médire de personne, d’être pacifiques, modérés, pleins de douceur envers tous les hommes. Juste avant, le texte dit : Rappelle-leur d’être soumis aux magistrats et aux autorités, d’obéir, d’être prêts à toute bonne œuvre,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-03-019",
-      "book_id": "Titus",
-      "chapter": 3,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Tite 3.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « il nous a sauvés non » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Tite 3.5 : il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde, par le baptême de la régénération et le renouvellement du Saint-Esprit, Juste avant, le texte dit : Mais, lorsque la bonté de Dieu notre Sauveur et son amour pour les hommes ont été manifestés,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Par le baptême de la régénération et le renouvellement du Saint-Esprit",
-        "Qu’il a répandu sur nous avec abondance par Jésus-Christ notre Sauveur",
-        "Je veux que tu affirmes ces choses",
-        "Voilà ce qui est bon et utile aux hommes"
-      ]
-    },
-    {
-      "id": "Titus-03-020",
-      "book_id": "Titus",
-      "chapter": 3,
       "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Tite 3.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « sur nous avec », Qu’il a répandu sur nous avec abondance par Jésus-Christ notre Sauveur ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Tite 3.6 : qu’il a répandu sur nous avec abondance par Jésus-Christ notre Sauveur, Juste avant, le texte dit : il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde, par le baptême de la régénération…",
+      "id": "Titus-02-005",
       "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Titus-03-021",
-      "book_id": "Titus",
-      "chapter": 3,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Tite 3.12",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « ou Tychique hâte toi de » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Tite 3.12 : Lorsque je t’enverrai Artémas ou Tychique, hâte-toi de venir me rejoindre à Nicopolis; car c’est là que j’ai résolu de passer l’hiver. Juste avant, le texte dit : sachant qu’un homme de cette espèce est perverti, et qu’il pèche, en se condamnant lui-même.",
-      "tags": [
-        "mcq"
+        "exhortations",
+        "jeunes gens"
       ],
-      "choices": [
-        "Crète",
-        "Artémas",
-        "Paul",
-        "Tite"
-      ]
+      "book_id": "Titus",
+      "verse_end": 8,
+      "difficulty": 2
     },
     {
-      "id": "Titus-03-022",
-      "book_id": "Titus",
-      "chapter": 3,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Tite 3.13",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Aie soin de pourvoir au » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Tite 3.13 : Aie soin de pourvoir au voyage de Zénas, le docteur de la loi, et d’Apollos, en sorte que rien ne leur manque. Juste avant, le texte dit : Lorsque je t’enverrai Artémas ou Tychique, hâte-toi de venir me rejoindre à Nicopolis; car c’est là que j’ai résolu de passer l’hiver.",
-      "tags": [
-        "mcq"
+      "explanation": "Tite 2.11-14 suit cet ordre : manifestation de la grâce, enseignement, attente, puis don du Christ.",
+      "chapter": 2,
+      "reference": "Tite 2.11-14",
+      "items": [
+        "La grâce de Dieu a été manifestée",
+        "Elle nous enseigne à renoncer à l'impiété",
+        "Nous attendons la bienheureuse espérance",
+        "Jésus-Christ s'est donné pour nous racheter"
       ],
-      "choices": [
-        "Zénas",
-        "Tite",
-        "Crète",
-        "Crétois"
-      ]
-    },
-    {
-      "id": "Titus-03-023",
+      "prompt": "Remets dans l'ordre les étapes de l'enseignement de la grâce tel que présenté en Tite 2.11-14.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 11,
+      "id": "Titus-02-006",
+      "tags": [
+        "grâce",
+        "enseignement"
+      ],
       "book_id": "Titus",
-      "chapter": 3,
-      "verse_start": 14,
       "verse_end": 14,
-      "reference": "Tite 3.14",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il faut que les nôtres », Afin qu’ils ne soient pas sans produire des fruits ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Tite 3.14 : Il faut que les nôtres aussi apprennent à pratiquer de bonnes œuvres pour subvenir aux besoins pressants, afin qu’ils ne soient pas sans produire des fruits. Juste avant, le texte dit : Aie soin de pourvoir au voyage de Zénas, le docteur de la loi, et d’Apollos, en sorte que rien ne leur manque.",
-      "tags": [
-        "true_false"
-      ]
+      "difficulty": 3
     },
     {
-      "id": "Titus-01-024",
-      "book_id": "Titus",
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Tite 1.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « lesquelles reposent sur l espérance », Mon enfant légitime en notre commune foi ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Tite 1.2 : lesquelles reposent sur l’espérance de la vie éternelle, promise dès les plus anciens temps par le Dieu qui ne ment point, Juste avant, le texte dit : Paul, serviteur de Dieu, et apôtre de Jésus-Christ pour la foi des élus de Dieu et la connaissance de la vérité qui est selon la piété,",
+      "explanation": "Le salut vient de la miséricorde de Dieu, non de nos propres mérites (Tite 3.5).",
+      "chapter": 3,
+      "reference": "Tite 3.5",
+      "prompt": "Dieu nous a sauvés non par nos œuvres de justice, mais selon sa ____, par le baptême de la régénération.",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Verset 5 : l'auteur insiste sur ce qui est à l'origine du salut.",
+      "verse_start": 5,
+      "id": "Titus-03-001",
       "tags": [
-        "true_false"
-      ]
+        "salut",
+        "grâce",
+        "baptême"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "miséricorde",
+        "colère",
+        "sagesse",
+        "puissance"
+      ],
+      "verse_end": 5,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Au contraire, les croyants doivent être soumis aux magistrats et ne médire de personne (Tite 3.1-2).",
+      "chapter": 3,
+      "reference": "Tite 3.1-2",
+      "prompt": "Vrai ou faux : Paul demande à Tite de rappeler aux croyants de médire des autorités civiles pour défendre la vérité.",
+      "type": "true_false",
+      "answer": false,
+      "passage_hint": "Le passage porte sur la conduite envers les autorités et envers tous les hommes.",
+      "verse_start": 1,
+      "id": "Titus-03-002",
+      "tags": [
+        "autorités",
+        "conduite",
+        "soumission"
+      ],
+      "book_id": "Titus",
+      "verse_end": 2,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Tite 3.8 demande d'affirmer ces choses afin que les croyants pratiquent de bonnes œuvres.",
+      "chapter": 3,
+      "reference": "Tite 3.8",
+      "prompt": "Vrai ou faux : Paul désire que Tite affirme avec force que ceux qui croient doivent s'appliquer à pratiquer de bonnes œuvres.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 8,
+      "id": "Titus-03-003",
+      "tags": [
+        "bonnes œuvres",
+        "enseignement"
+      ],
+      "book_id": "Titus",
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Paul écrit à Tite de le rejoindre à Nicopolis, où il a résolu de passer l'hiver (Tite 3.12).",
+      "chapter": 3,
+      "reference": "Tite 3.12",
+      "prompt": "Dans quelle ville Paul a-t-il décidé de passer l'hiver, où il demande à Tite de venir le rejoindre ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Verset 12 : les noms cités sont ceux de collaborateurs et d'une ville.",
+      "verse_start": 12,
+      "id": "Titus-03-004",
+      "tags": [
+        "lieux",
+        "voyage",
+        "Paul"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "Éphèse",
+        "Nicopolis",
+        "Corinthe",
+        "Rome"
+      ],
+      "verse_end": 12,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Paul met en garde contre les discussions folles, généalogies, querelles et disputes relatives à la loi (Tite 3.9).",
+      "chapter": 3,
+      "reference": "Tite 3.9",
+      "prompt": "Quel type de discussions Paul demande-t-il à Tite d'éviter, les jugeant inutiles et vaines ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "Titus-03-005",
+      "tags": [
+        "controverses",
+        "doctrine"
+      ],
+      "book_id": "Titus",
+      "choices": [
+        "Les discussions sur la prière",
+        "Les querelles au sujet de la loi et des généalogies",
+        "Les débats sur le baptême",
+        "Les conversations sur la résurrection"
+      ],
+      "verse_end": 9,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Ces trois couples correspondent aux personnes et aux instructions données en Tite 3.12-13.",
+      "chapter": 3,
+      "reference": "Tite 3.12-14",
+      "prompt": "Associe chaque personne à son rôle ou à la recommandation qui la concerne dans ce passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": "Les versets 12 et 13 citent plusieurs collaborateurs et leurs besoins.",
+      "pairs": [
+        {
+          "left": "Artémas ou Tychique",
+          "right": "envoyés que Paul enverra à Tite"
+        },
+        {
+          "left": "Zénas et Apollos",
+          "right": "à qui Tite doit pourvoir le voyage"
+        },
+        {
+          "left": "Tite",
+          "right": "invité à rejoindre Paul à Nicopolis"
+        }
+      ],
+      "verse_start": 12,
+      "id": "Titus-03-006",
+      "tags": [
+        "personnages",
+        "collaborateurs"
+      ],
+      "book_id": "Titus",
+      "verse_end": 14,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le texte suit l'ordre : état passé, manifestation de la bonté de Dieu, salut par miséricorde, héritage de la vie éternelle (Tite 3.3-7).",
+      "chapter": 3,
+      "reference": "Tite 3.3-7",
+      "items": [
+        "Nous étions autrefois insensés et désobéissants",
+        "La bonté de Dieu notre Sauveur est manifestée",
+        "Il nous a sauvés par sa miséricorde",
+        "Nous devenons héritiers de la vie éternelle"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites dans ce passage du salut du croyant.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": null,
+      "verse_start": 3,
+      "id": "Titus-03-007",
+      "tags": [
+        "salut",
+        "chronologie",
+        "doctrine"
+      ],
+      "book_id": "Titus",
+      "verse_end": 7,
+      "difficulty": 3
     }
   ]
 }

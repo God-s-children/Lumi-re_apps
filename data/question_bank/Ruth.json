@@ -1,1023 +1,525 @@
 {
   "book_id": "Ruth",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Ruth-01-001",
+      "passage_hint": "Cherche le lieu de séjour choisi pendant la famine.",
+      "difficulty": 1,
+      "choices": [
+        "Le pays de Moab",
+        "Le pays d'Égypte",
+        "Le pays de Canaan",
+        "Le pays de Basan"
+      ],
+      "verse_end": 2,
+      "type": "mcq",
+      "tags": [
+        "Ruth",
+        "famille",
+        "Moab"
+      ],
       "book_id": "Ruth",
       "chapter": 1,
       "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Ruth 1.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Du temps des juges il » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Ruth 1.1 : Du temps des juges, il y eut une famine dans le pays. Un homme de Bethléhem de Juda partit, avec sa femme et ses deux fils, pour faire un séjour dans le pays de Moab.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Élimélec",
-        "Naomi",
-        "Bethléhem",
-        "Moab"
-      ]
-    },
-    {
-      "id": "Ruth-01-002",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Ruth 1.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Puis elle se leva elle », Afin de quitter le pays de Moab ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Ruth 1.6 : Puis elle se leva, elle et ses belles-filles, afin de quitter le pays de Moab, car elle apprit au pays de Moab que l’Éternel avait visité son peuple et lui avait donné du pain. Juste avant, le texte dit : Machlon et Kiljon moururent aussi tous les deux, et Naomi resta privée de ses deux fils et de son mari.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-01-003",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Ruth 1.11",
-      "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
-      "passage_hint": null,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Ruth 1.11 : Naomi, dit: Retournez, mes filles! Pourquoi viendriez-vous avec moi? Ai-je encore dans mon sein des fils qui puissent devenir vos maris? Juste avant, le texte dit : et elles lui dirent: Non, nous irons avec toi vers ton peuple.",
-      "tags": [
-        "match_pairs"
-      ],
-      "pairs": [
-        {
-          "left": "Naomi dit Retournez mes",
-          "right": "Ai-je encore dans mon sein des fils qui puissent devenir vos maris"
-        },
-        {
-          "left": "Retournez mes filles allez",
-          "right": "Que j’enfanterais des fils"
-        },
-        {
-          "left": "attendriez vous pour cela",
-          "right": "Refuseriez-vous pour cela de vous marier"
-        }
-      ]
-    },
-    {
-      "id": "Ruth-01-004",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Ruth 1.12",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Retournez mes filles allez Je », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 1.12 : Retournez, mes filles, allez! Je suis trop vieille pour me remarier. Et quand je dirais: J’ai de l’espérance; quand cette nuit même je serais avec un mari, et que j’enfanterais des fils, Juste avant, le texte dit : Naomi, dit: Retournez, mes filles! Pourquoi viendriez-vous avec moi? Ai-je encore dans mon sein des fils qui puissent devenir vos maris?",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-01-005",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Ruth 1.13",
-      "difficulty": 1,
-      "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
-      "passage_hint": null,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Ruth 1.13 : attendriez-vous pour cela qu’ils eussent grandi, refuseriez-vous pour cela de vous marier? Non, mes filles! Car à cause de vous je suis dans une grande affliction de ce que la main de l’Éternel s’est étendue contre moi. Juste avant, le texte dit : Retournez, mes filles, allez! Je suis trop vieille pour me remarier. Et quand je dirais: J’ai de l’espérance; quand cette nuit même je se…",
-      "tags": [
-        "order_events"
-      ],
-      "items": [
-        "Attendriez-vous pour cela qu’ils eussent grandi",
-        "Elles élevèrent la voix",
-        "Ta belle-sœur est retournée vers son peuple et vers ses dieux"
-      ]
-    },
-    {
-      "id": "Ruth-01-006",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Ruth 1.14",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Et elles élevèrent la voix » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Ruth 1.14 : Et elles élevèrent la voix, et pleurèrent encore. Orpa baisa sa belle-mère, mais Ruth s’attacha à elle. Juste avant, le texte dit : attendriez-vous pour cela qu’ils eussent grandi, refuseriez-vous pour cela de vous marier? Non, mes filles! Car à cause de vous je suis d…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Éphrata",
-        "Orpa",
-        "Rachel",
-        "Léa"
-      ]
-    },
-    {
-      "id": "Ruth-01-007",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Ruth 1.15",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « dit à Ruth Voici ta » ?",
-      "passage_hint": null,
+      "explanation": "Élimélec quitte Bethléhem de Juda pour séjourner au pays de Moab. Référence : Ruth 1.1.",
       "answer": 0,
-      "explanation": "Ruth 1.15 : Naomi dit à Ruth: Voici, ta belle-sœur est retournée vers son peuple et vers ses dieux; retourne, comme ta belle-sœur. Juste avant, le texte dit : Et elles élevèrent la voix, et pleurèrent encore. Orpa baisa sa belle-mère, mais Ruth s’attacha à elle.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Naomi",
-        "Léa",
-        "Éphrata",
-        "Pérets"
-      ]
+      "id": "Ruth-01-001",
+      "prompt": "Pendant la famine, dans quel pays Élimélec et sa famille s'installent-ils ?",
+      "reference": "Ruth 1.1-2"
     },
     {
-      "id": "Ruth-01-008",
+      "passage_hint": "Les deux belles-filles moabites portent des noms différents ; repère celle qui reste.",
+      "difficulty": 2,
+      "choices": [
+        "Orpa",
+        "Tamar",
+        "Abigaïl",
+        "Michal"
+      ],
+      "verse_end": 5,
+      "type": "mcq",
+      "tags": [
+        "Ruth",
+        "personnages"
+      ],
+      "book_id": "Ruth",
+      "chapter": 1,
+      "verse_start": 4,
+      "explanation": "Ruth, l'une des deux épouses moabites, reste attachée à Naomi. Référence : Ruth 1.4.",
+      "answer": 1,
+      "id": "Ruth-01-002",
+      "prompt": "Comment s'appelle la belle-fille de Naomi qui choisit de la suivre jusqu'à Bethléhem ?",
+      "reference": "Ruth 1.4-5"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 20,
+      "type": "true_false",
+      "tags": [
+        "Ruth",
+        "noms",
+        "amertume"
+      ],
       "book_id": "Ruth",
       "chapter": 1,
       "verse_start": 20,
-      "verse_end": 20,
-      "reference": "Ruth 1.20",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Elle leur dit Ne m », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 1.20 : Elle leur dit: Ne m’appelez pas Naomi; appelez-moi Mara, car le Tout-Puissant m’a remplie d’amertume. Juste avant, le texte dit : Elles firent ensemble le voyage jusqu’à leur arrivée à Bethléhem. Et lorsqu’elles entrèrent dans Bethléhem, toute la ville fut émue à cau…",
-      "tags": [
-        "true_false"
-      ]
+      "explanation": "Naomi signifie « agréable » et elle se fait appeler Mara (amertume). Référence : Ruth 1.20.",
+      "answer": true,
+      "id": "Ruth-01-003",
+      "prompt": "Vrai ou faux : Naomi demande qu'on l'appelle Mara parce que le Tout-Puissant l'a remplie d'amertume.",
+      "reference": "Ruth 1.20"
     },
     {
-      "id": "Ruth-02-009",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 4,
+      "passage_hint": null,
+      "difficulty": 2,
       "verse_end": 4,
-      "reference": "Ruth 2.4",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « vint de Bethléhem et il » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Ruth 2.4 : Et voici, Boaz vint de Bethléhem, et il dit aux moissonneurs: Que l’Éternel soit avec vous! Ils lui répondirent: Que l’Éternel te bénisse! Juste avant, le texte dit : Elle alla glaner dans un champ, derrière les moissonneurs. Et il se trouva par hasard que la pièce de terre appartenait à Boaz, qui était…",
+      "type": "match_pairs",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Machlon",
-        "Kiljon",
-        "Boaz",
-        "Naomi"
-      ]
-    },
-    {
-      "id": "Ruth-02-010",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Ruth 2.10",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Alors elle tomba sur sa » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 2.10 : Alors elle tomba sur sa face et se prosterna contre terre, et elle lui dit: Comment ai-je trouvé grâce à tes yeux, pour que tu t’intéresses à moi, à moi qui suis une étrangère? Juste avant, le texte dit : Regarde où l’on moissonne dans le champ, et va après elles. J’ai défendu à mes serviteurs de te toucher. Et quand tu auras soif, tu iras …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "À moi qui suis une étrangère",
-        "Pour aller vers un peuple que tu ne connaissais point auparavant",
-        "Que l’Éternel te rende ce que tu as fait",
-        "Que ta récompense soit entière de la part de l’Éternel"
-      ]
-    },
-    {
-      "id": "Ruth-02-011",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Ruth 2.12",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Que l’Éternel te rende ce que tu as fait, et que ta récompense soit entière de la part de l’Éternel, le Dieu d’____, sous les ailes duquel tu es venue te réfugier!",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Ruth 2.12 : Que l’Éternel te rende ce que tu as fait, et que ta récompense soit entière de la part de l’Éternel, le Dieu d’Israël, sous les ailes duquel tu es venue te réfugier! Juste avant, le texte dit : Boaz lui répondit: On m’a rapporté tout ce que tu as fait pour ta belle-mère depuis la mort de ton mari, et comment tu as quitté ton père…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Boaz",
-        "Rachel",
-        "Israël",
-        "Moabite"
-      ]
-    },
-    {
-      "id": "Ruth-02-012",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Ruth 2.18",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Elle l emporta et rentra », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 2.18 : Elle l’emporta et rentra dans la ville, et sa belle-mère vit ce qu’elle avait glané. Elle sortit aussi les restes de son repas, et les lui donna. Juste avant, le texte dit : Elle glana dans le champ jusqu’au soir, et elle battit ce qu’elle avait glané. Il y eut environ un épha d’orge.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-02-013",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 23,
-      "verse_end": 23,
-      "reference": "Ruth 2.23",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Elle resta donc avec les » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Ruth 2.23 : Elle resta donc avec les servantes de Boaz, pour glaner, jusqu’à la fin de la moisson des orges et de la moisson du froment. Et elle demeurait avec sa belle-mère. Juste avant, le texte dit : Et Naomi dit à Ruth, sa belle-fille: Il est bon, ma fille, que tu sortes avec ses servantes, et qu’on ne te rencontre pas dans un autre c…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ram",
-        "Amminadab",
-        "Nachschon",
-        "Boaz"
-      ]
-    },
-    {
-      "id": "Ruth-03-014",
-      "book_id": "Ruth",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Ruth 3.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « sa belle mère lui dit » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 3.1 : Naomi, sa belle-mère, lui dit: Ma fille, je voudrais assurer ton repos, afin que tu fusses heureuse. Juste avant, le texte dit : Elle resta donc avec les servantes de Boaz, pour glaner, jusqu’à la fin de la moisson des orges et de la moisson du froment. Et elle deme…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Naomi",
-        "Juda",
-        "Moab",
-        "Élimélec"
-      ]
-    },
-    {
-      "id": "Ruth-03-015",
-      "book_id": "Ruth",
-      "chapter": 3,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Ruth 3.9",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Il dit: Qui es-tu? Elle répondit: Je suis ____, ta servante; étends ton aile sur ta servante, car tu as droit de rachat.",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 3.9 : Il dit: Qui es-tu? Elle répondit: Je suis Ruth, ta servante; étends ton aile sur ta servante, car tu as droit de rachat. Juste avant, le texte dit : Au milieu de la nuit, cet homme eut une frayeur; il se pencha, et voici, une femme était couchée à ses pieds.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
         "Ruth",
-        "Orpa",
-        "Mara",
-        "Moabite"
-      ]
-    },
-    {
-      "id": "Ruth-03-016",
-      "book_id": "Ruth",
-      "chapter": 3,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Ruth 3.11",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Maintenant ma fille ne crains », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 3.11 : Maintenant, ma fille, ne crains point; je ferai pour toi tout ce que tu diras; car toute la porte de mon peuple sait que tu es une femme vertueuse. Juste avant, le texte dit : Et il dit: Sois bénie de l’Éternel, ma fille! Ce dernier trait témoigne encore plus en ta faveur que le premier, car tu n’as pas recherch…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-04-017",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Ruth 4.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « monta à la porte et » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Ruth 4.1 : Boaz monta à la porte, et s’y arrêta. Or voici, celui qui avait droit de rachat, et dont Boaz avait parlé, vint à passer. Boaz lui dit: Approche, reste ici, toi un tel. Et il s’approcha, et s’arrêta. Juste avant, le texte dit : Et Naomi dit: Sois tranquille, ma fille, jusqu’à ce que tu saches comment finira la chose, car cet homme ne se donnera point de repos qu’…",
-      "tags": [
-        "mcq"
+        "famille"
       ],
-      "choices": [
-        "Il dit à celui qui avait le droit de rachat",
-        "Revenue du pays de Moab",
-        "J’ai cru devoir t’en informer",
-        "Dont Boaz avait parlé"
-      ]
-    },
-    {
-      "id": "Ruth-04-018",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Ruth 4.2",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « prit alors dix hommes parmi » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Ruth 4.2 : Boaz prit alors dix hommes parmi les anciens de la ville, et il dit: Asseyez-vous ici. Et ils s’assirent. Juste avant, le texte dit : Boaz monta à la porte, et s’y arrêta. Or voici, celui qui avait droit de rachat, et dont Boaz avait parlé, vint à passer. Boaz lui dit: A…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Élimélec",
-        "Naomi",
-        "Boaz",
-        "Moab"
-      ]
-    },
-    {
-      "id": "Ruth-04-019",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Ruth 4.5",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Boaz dit Le jour où », Pour relever le nom du défunt dans son héritage ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Ruth 4.5 : Boaz dit: Le jour où tu acquerras le champ de la main de Naomi, tu l’acquerras en même temps de Ruth la Moabite, femme du défunt, pour relever le nom du défunt dans son héritage. Juste avant, le texte dit : J’ai cru devoir t’en informer, et te dire: Acquiers-la, en présence des habitants et en présence des anciens de mon peuple. Si tu veux ra…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-04-020",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Ruth 4.10",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et que je me suis », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 4.10 : et que je me suis également acquis pour femme Ruth la Moabite, femme de Machlon, pour relever le nom du défunt dans son héritage, et afin que le nom du défunt ne soit point retranché d’entre ses frères et de la porte de son lieu. Vous en êtes témoins aujourd’hui! Juste avant, le texte dit : Alors Boaz dit aux anciens et à tout le peuple: Vous êtes témoins aujourd’hui que j’ai acquis de la main de Naomi tout ce qui appartenait…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-04-021",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Ruth 4.12",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Puisse la postérité que l » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 4.12 : Puisse la postérité que l’Éternel te donnera par cette jeune femme rendre ta maison semblable à la maison de Pérets, qui fut enfanté à Juda par Tamar! Juste avant, le texte dit : Tout le peuple qui était à la porte et les anciens dirent: Nous en sommes témoins! Que l’Éternel rende la femme qui entre dans ta maison …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Pérets",
-        "Moabite",
-        "Boaz",
-        "Israël"
-      ]
-    },
-    {
-      "id": "Ruth-04-022",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Ruth 4.14",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Béni soit l Éternel qui » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Ruth 4.14 : Les femmes dirent à Naomi: Béni soit l’Éternel, qui ne t’a point laissé manquer aujourd’hui d’un homme ayant droit de rachat, et dont le nom sera célébré en Israël! Juste avant, le texte dit : Boaz prit Ruth, qui devint sa femme, et il alla vers elle. L’Éternel permit à Ruth de concevoir, et elle enfanta un fils.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Léa",
-        "Éphrata",
-        "Naomi",
-        "Rachel"
-      ]
-    },
-    {
-      "id": "Ruth-04-023",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Ruth 4.16",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "____ prit l’enfant et le mit sur son sein, et elle fut sa garde.",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 4.16 : Naomi prit l’enfant et le mit sur son sein, et elle fut sa garde. Juste avant, le texte dit : Cet enfant restaurera ton âme, et sera le soutien de ta vieillesse; car ta belle-fille, qui t’aime, l’a enfanté, elle qui vaut mieux pour…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Naomi",
-        "Éphrata",
-        "Pérets",
-        "Tamar"
-      ]
-    },
-    {
-      "id": "Ruth-01-024",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Ruth 1.1",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Du temps des juges il », Pour faire un séjour dans le pays de Juda ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 1.1 : Du temps des juges, il y eut une famine dans le pays. Un homme de Bethléhem de Juda partit, avec sa femme et ses deux fils, pour faire un séjour dans le pays de Moab.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-01-025",
       "book_id": "Ruth",
       "chapter": 1,
       "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Ruth 1.2",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Le nom de cet homme » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Ruth 1.2 : Le nom de cet homme était Élimélec, celui de sa femme Naomi, et ses deux fils s’appelaient Machlon et Kiljon; ils étaient Éphratiens, de Bethléhem de Juda. Arrivés au pays de Moab, ils y fixèrent leur demeure. Juste avant, le texte dit : Du temps des juges, il y eut une famine dans le pays. Un homme de Bethléhem de Juda partit, avec sa femme et ses deux fils, pour faire un…",
-      "tags": [
-        "mcq"
+      "explanation": "Élimélec meurt au pays de Moab, et ses deux fils Machlon et Kiljon prennent des femmes moabites. Référence : Ruth 1.2-4.",
+      "pairs": [
+        {
+          "left": "Élimélec",
+          "right": "mari de Naomi, mort au pays de Moab"
+        },
+        {
+          "left": "Machlon",
+          "right": "l'un des deux fils de Naomi"
+        },
+        {
+          "left": "Kiljon",
+          "right": "l'autre fils de Naomi"
+        }
       ],
-      "choices": [
-        "Machlon",
-        "Élimélec",
-        "Moab",
-        "Naomi"
-      ]
-    },
-    {
-      "id": "Ruth-01-026",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Ruth 1.3",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Élimélec mari de Naomi mourut », Elle resta avec ses deux fils ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Ruth 1.3 : Élimélec, mari de Naomi, mourut, et elle resta avec ses deux fils. Juste avant, le texte dit : Le nom de cet homme était Élimélec, celui de sa femme Naomi, et ses deux fils s’appelaient Machlon et Kiljon; ils étaient Éphratiens, de …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-01-027",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Ruth 1.4",
-      "difficulty": 2,
-      "type": "fill_fact",
-      "prompt": "Ils prirent des femmes ____, dont l’une se nommait Orpa, et l’autre Ruth, et ils habitèrent là environ dix ans.",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Ruth 1.4 : Ils prirent des femmes Moabites, dont l’une se nommait Orpa, et l’autre Ruth, et ils habitèrent là environ dix ans. Juste avant, le texte dit : Élimélec, mari de Naomi, mourut, et elle resta avec ses deux fils.",
-      "tags": [
-        "fill_fact"
+      "answer": [
+        0,
+        1,
+        2
       ],
-      "choices": [
-        "Naomi",
-        "Machlon",
-        "Kiljon",
-        "Moabites"
-      ]
+      "id": "Ruth-01-004",
+      "prompt": "Associe chaque personnage de la famille à sa description dans ce chapitre.",
+      "reference": "Ruth 1.2-4"
     },
     {
-      "id": "Ruth-01-028",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Ruth 1.7",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Elle sortit du lieu qu », Elle se mit en route pour retourner dans le pays de Moabites ?",
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 1.7 : Elle sortit du lieu qu’elle habitait, accompagnée de ses deux belles-filles, et elle se mit en route pour retourner dans le pays de Juda. Juste avant, le texte dit : Puis elle se leva, elle et ses belles-filles, afin de quitter le pays de Moab, car elle apprit au pays de Moab que l’Éternel avait visité…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-01-029",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "Ruth 1.19",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Elles firent ensemble le voyage » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 1.19 : Elles firent ensemble le voyage jusqu’à leur arrivée à Bethléhem. Et lorsqu’elles entrèrent dans Bethléhem, toute la ville fut émue à cause d’elles, et les femmes disaient: Est-ce là Naomi? Juste avant, le texte dit : Naomi, la voyant décidée à aller avec elle, cessa ses instances.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Naomi",
-        "Obed",
-        "Isaï",
-        "David"
-      ]
-    },
-    {
-      "id": "Ruth-01-030",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 22,
-      "verse_end": 22,
-      "reference": "Ruth 1.22",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Ainsi revinrent du pays de » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Ruth 1.22 : Ainsi revinrent du pays de Moab Naomi et sa belle-fille, Ruth la Moabite. Elles arrivèrent à Bethléhem au commencement de la moisson des orges. Juste avant, le texte dit : J’étais dans l’abondance à mon départ, et l’Éternel me ramène les mains vides. Pourquoi m’appelleriez-vous Naomi, après que l’Éternel s’e…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Amminadab",
-        "Naomi",
-        "Hetsron",
-        "Ram"
-      ]
-    },
-    {
-      "id": "Ruth-02-031",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Ruth 2.1",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Naomi avait un parent de », Qui se nommait Boaz ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Ruth 2.1 : Naomi avait un parent de son mari. C’était un homme puissant et riche, de la famille d’Élimélec, et qui se nommait Boaz. Juste avant, le texte dit : Ainsi revinrent du pays de Moab Naomi et sa belle-fille, Ruth la Moabite. Elles arrivèrent à Bethléhem au commencement de la moisson des …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-02-032",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Ruth 2.5",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et Boaz dit à son », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 2.5 : Et Boaz dit à son serviteur chargé de surveiller les moissonneurs: A qui est cette jeune femme? Juste avant, le texte dit : Et voici, Boaz vint de Bethléhem, et il dit aux moissonneurs: Que l’Éternel soit avec vous! Ils lui répondirent: Que l’Éternel te bénisse!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-02-033",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Ruth 2.7",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Elle a dit Permettez moi » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Ruth 2.7 : Elle a dit: Permettez-moi de glaner et de ramasser des épis entre les gerbes, derrière les moissonneurs. Et depuis ce matin qu’elle est venue, elle a été debout jusqu’à présent, et ne s’est reposée qu’un moment dans la maison. Juste avant, le texte dit : Le serviteur chargé de surveiller les moissonneurs répondit: C’est une jeune femme Moabite, qui est revenue avec Naomi du pays de Moab.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ne va pas glaner dans un autre champ",
-        "Ne t’éloigne pas d’ici",
-        "Reste avec mes servantes",
-        "Ne s’est reposée qu’un moment dans la maison"
-      ]
-    },
-    {
-      "id": "Ruth-02-034",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 8,
+      "difficulty": 3,
       "verse_end": 8,
-      "reference": "Ruth 2.8",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « dit à Ruth Écoute ma » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Ruth 2.8 : Boaz dit à Ruth: Écoute, ma fille, ne va pas glaner dans un autre champ; ne t’éloigne pas d’ici, et reste avec mes servantes. Juste avant, le texte dit : Elle a dit: Permettez-moi de glaner et de ramasser des épis entre les gerbes, derrière les moissonneurs. Et depuis ce matin qu’elle est v…",
+      "type": "order_events",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Orpa",
         "Ruth",
-        "Boaz",
-        "Moabites"
-      ]
-    },
-    {
-      "id": "Ruth-02-035",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Ruth 2.14",
-      "difficulty": 2,
-      "type": "fill_fact",
-      "prompt": "Au moment du repas, ____ dit à Ruth: Approche, mange du pain, et trempe ton morceau dans le vinaigre. Elle s’assit à côté des moissonneurs. On lui donna du grain rôti; elle mangea et se rassasia, et elle garda le reste.",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 2.14 : Au moment du repas, Boaz dit à Ruth: Approche, mange du pain, et trempe ton morceau dans le vinaigre. Elle s’assit à côté des moissonneurs. On lui donna du grain rôti; elle mangea et se rassasia, et elle garda le reste. Juste avant, le texte dit : Et elle dit: Oh! Que je trouve grâce à tes yeux, mon seigneur! Car tu m’as consolée, et tu as parlé au cœur de ta servante. Et pourtant j…",
-      "tags": [
-        "fill_fact"
+        "chronologie"
       ],
-      "choices": [
-        "Boaz",
-        "Rachel",
-        "Léa",
-        "Éphrata"
-      ]
-    },
-    {
-      "id": "Ruth-02-036",
       "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Ruth 2.16",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et même vous ôterez pour », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 2.16 : et même vous ôterez pour elle des gerbes quelques épis, que vous la laisserez glaner, sans lui faire de reproches. Juste avant, le texte dit : Puis elle se leva pour glaner. Boaz donna cet ordre à ses serviteurs: Qu’elle glane aussi entre les gerbes, et ne l’inquiétez pas,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-02-037",
-      "book_id": "Ruth",
-      "chapter": 2,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Ruth 2.21",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « la Moabite ajouta Il m » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Ruth 2.21 : Ruth la Moabite ajouta: Il m’a dit aussi: Reste avec mes serviteurs, jusqu’à ce qu’ils aient achevé toute ma moisson. Juste avant, le texte dit : Naomi dit à sa belle-fille: Qu’il soit béni de l’Éternel, qui se montre miséricordieux pour les vivants comme il le fut pour ceux qui son…",
-      "tags": [
-        "mcq"
+      "items": [
+        "Naomi apprend que l'Éternel a visité son peuple et donné du pain",
+        "Naomi et ses belles-filles se mettent en route pour le pays de Juda",
+        "Machlon et Kiljon meurent au pays de Moab",
+        "Naomi exhorte ses belles-filles à retourner dans la maison de leur mère"
       ],
-      "choices": [
-        "Ram",
-        "Ruth",
-        "David",
-        "Hetsron"
-      ]
-    },
-    {
-      "id": "Ruth-03-038",
-      "book_id": "Ruth",
-      "chapter": 3,
+      "chapter": 1,
       "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Ruth 3.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Elle descendit à l aire », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 3.6 : Elle descendit à l’aire, et fit tout ce qu’avait ordonné sa belle-mère. Juste avant, le texte dit : Elle lui répondit: Je ferai tout ce que tu as dit.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-03-039",
-      "book_id": "Ruth",
-      "chapter": 3,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Ruth 3.8",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Au milieu de la nuit » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Ruth 3.8 : Au milieu de la nuit, cet homme eut une frayeur; il se pencha, et voici, une femme était couchée à ses pieds. Juste avant, le texte dit : Boaz mangea et but, et son cœur était joyeux. Il alla se coucher à l’extrémité d’un tas de gerbes. Ruth vint alors tout doucement, découv…",
-      "tags": [
-        "mcq"
+      "explanation": "Après la mort des fils, Naomi apprend la nouvelle, renvoie ses belles-filles, puis se met en route. Référence : Ruth 1.5-8.",
+      "answer": [
+        2,
+        0,
+        3,
+        1
       ],
-      "choices": [
-        "Sois bénie de l’Éternel",
-        "Une femme était couchée à ses pieds",
-        "Étends ton aile sur ta servante",
-        "Tu as droit de rachat"
-      ]
+      "id": "Ruth-01-005",
+      "prompt": "Remets dans l'ordre chronologique les événements qui conduisent Naomi à quitter le pays de Moab.",
+      "reference": "Ruth 1.6-8"
     },
     {
-      "id": "Ruth-03-040",
-      "book_id": "Ruth",
-      "chapter": 3,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Ruth 3.13",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Passe ici la nuit Et » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Ruth 3.13 : Passe ici la nuit. Et demain, s’il veut user envers toi du droit de rachat, à la bonne heure, qu’il le fasse; mais s’il ne lui plaît pas d’en user envers toi, j’en userai, moi, l’Éternel est vivant! Reste couchée jusqu’au matin. Juste avant, le texte dit : Il est bien vrai que j’ai droit de rachat, mais il en existe un autre plus proche que moi.",
-      "tags": [
-        "mcq"
-      ],
+      "passage_hint": "Le chapitre s'ouvre sur la présentation d'un proche de la famille d'Élimélec.",
+      "difficulty": 1,
       "choices": [
-        "Reste couchée jusqu’au matin",
-        "Elle resta couchée à ses pieds jusqu’au matin",
-        "Elle se leva avant qu’on pût se reconnaître l’un l’autre",
-        "Qu’on ne sache pas qu’une femme est entrée dans l’aire"
-      ]
-    },
-    {
-      "id": "Ruth-03-041",
-      "book_id": "Ruth",
-      "chapter": 3,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Ruth 3.14",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Elle resta couchée à ses », Qu’on ne sache pas qu’une femme est entrée dans l’aire ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Ruth 3.14 : Elle resta couchée à ses pieds jusqu’au matin, et elle se leva avant qu’on pût se reconnaître l’un l’autre. Boaz dit: Qu’on ne sache pas qu’une femme est entrée dans l’aire. Juste avant, le texte dit : Passe ici la nuit. Et demain, s’il veut user envers toi du droit de rachat, à la bonne heure, qu’il le fasse; mais s’il ne lui plaît pas …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-04-042",
-      "book_id": "Ruth",
-      "chapter": 4,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Ruth 4.3",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Puis il dit à celui » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Ruth 4.3 : Puis il dit à celui qui avait le droit de rachat: Naomi, revenue du pays de Moab, a vendu la pièce de terre qui appartenait à notre frère Élimélec. Juste avant, le texte dit : Boaz prit alors dix hommes parmi les anciens de la ville, et il dit: Asseyez-vous ici. Et ils s’assirent.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Kiljon",
-        "Naomi",
         "Élimélec",
-        "Machlon"
-      ]
+        "Boaz",
+        "Mahlon",
+        "Kilion"
+      ],
+      "verse_end": 1,
+      "type": "mcq",
+      "tags": [
+        "personnages",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 1,
+      "explanation": "Boaz est présenté comme un homme puissant et riche, parent du mari de Naomi (Ruth 2.1).",
+      "answer": 1,
+      "id": "Ruth-02-001",
+      "prompt": "Comment s'appelle le parent riche de Naomi, de la famille d'Élimélec, qui apparaît au début du chapitre 2 ?",
+      "reference": "Ruth 2.1"
     },
     {
-      "id": "Ruth-04-043",
+      "passage_hint": "Le geste est lié au droit accordé aux pauvres lors de la moisson.",
+      "difficulty": 1,
+      "choices": [
+        "Filer de la laine au marché",
+        "Glaner des épis dans un champ",
+        "Garder des troupeaux de chèvres",
+        "Vendre des fruits sur la route"
+      ],
+      "verse_end": 3,
+      "type": "mcq",
+      "tags": [
+        "actions",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 2,
+      "explanation": "Ruth demande à aller glaner des épis et se rend dans un champ derrière les moissonneurs (Ruth 2.2-3).",
+      "answer": 1,
+      "id": "Ruth-02-002",
+      "prompt": "Que va faire Ruth la Moabite pour subvenir aux besoins de Naomi, selon le récit ?",
+      "reference": "Ruth 2.2-3"
+    },
+    {
+      "passage_hint": "C'est la ville qui deviendra célèbre comme lieu de naissance de David.",
+      "difficulty": 2,
+      "choices": [
+        "Jérusalem",
+        "Bethléhem",
+        "Moab",
+        "Samarie"
+      ],
+      "verse_end": 4,
+      "type": "fill_fact",
+      "tags": [
+        "lieux",
+        "salutations"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 4,
+      "explanation": "Le texte précise que Boaz vint de Bethléhem avant de saluer ses moissonneurs (Ruth 2.4).",
+      "answer": 1,
+      "id": "Ruth-02-003",
+      "prompt": "Boaz vint de ____ et salua les moissonneurs en disant : Que l'Éternel soit avec vous !",
+      "reference": "Ruth 2.4"
+    },
+    {
+      "passage_hint": "Observe le ton des paroles de Boaz à l'égard des choix de Ruth.",
+      "difficulty": 2,
+      "verse_end": 12,
+      "type": "true_false",
+      "tags": [
+        "vrai-faux",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 11,
+      "explanation": "Boaz loue au contraire la fidélité de Ruth et lui souhaite une récompense entière de la part de l'Éternel (Ruth 2.11-12).",
+      "answer": false,
+      "id": "Ruth-02-004",
+      "prompt": "Vrai ou faux : Boaz reproche à Ruth d'avoir quitté son pays et sa famille pour suivre Naomi.",
+      "reference": "Ruth 2.11-12"
+    },
+    {
+      "passage_hint": "Pense aux échanges entre Ruth et Naomi après la journée de glanage.",
+      "difficulty": 3,
+      "verse_end": 20,
+      "type": "match_pairs",
+      "tags": [
+        "dialogues",
+        "ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 2,
+      "verse_start": 19,
+      "explanation": "Naomi bénit l'homme inconnu, Ruth révèle le nom de Boaz, et l'ordre de laisser tomber des épis est donné par Boaz (Ruth 2.16, 2.19-20).",
+      "pairs": [
+        {
+          "left": "Naomi",
+          "right": "Bénit soit celui qui s'est intéressé à toi"
+        },
+        {
+          "left": "Ruth",
+          "right": "Le nom de l'homme chez qui elle a travaillé : Boaz"
+        },
+        {
+          "left": "Boaz",
+          "right": "Ordonne de laisser des épis pour Ruth"
+        }
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Ruth-02-005",
+      "prompt": "Associe chaque personne à la parole ou au fait qui lui est attribué dans le récit de Ruth 2.19-20.",
+      "reference": "Ruth 2.19-20"
+    },
+    {
+      "passage_hint": "Une femme âgée, mère de son époux défunt, s'adresse à sa belle-fille.",
+      "difficulty": 2,
+      "choices": [
+        "Orpa",
+        "Naomi",
+        "Rachel",
+        "Abigaïl"
+      ],
+      "verse_end": 4,
+      "type": "mcq",
+      "tags": [
+        "personnages",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 1,
+      "explanation": "C'est Naomi, sa belle-mère, qui lui donne ces instructions précises (Ruth 3.1-4).",
+      "answer": 1,
+      "id": "Ruth-03-001",
+      "prompt": "Qui conseille à Ruth de se rendre à l'aire de battage pour attirer l'attention de Boaz ?",
+      "reference": "Ruth 3.1-4"
+    },
+    {
+      "passage_hint": "Le lieu n'est pas une maison : c'est l'endroit où l'on bat et vanne les céréales.",
+      "difficulty": 2,
+      "choices": [
+        "Près de la porte de la ville",
+        "À l'extrémité d'un tas de gerbes",
+        "Dans la tente de ses serviteurs",
+        "Sous un figuier près du puits"
+      ],
+      "verse_end": 8,
+      "type": "mcq",
+      "tags": [
+        "lieux",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 7,
+      "explanation": "Le texte précise qu'il alla se coucher à l'extrémité d'un tas de gerbes (Ruth 3.7).",
+      "answer": 1,
+      "id": "Ruth-03-002",
+      "prompt": "Où Boaz se couche-t-il après avoir mangé et bu, dans le récit de la nuit à l'aire ?",
+      "reference": "Ruth 3.7-8"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 13,
+      "type": "order_events",
+      "tags": [
+        "chronologie",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "items": [
+        "Ruth découvre les pieds de Boaz et se couche",
+        "Boaz se réveille au milieu de la nuit et découvre Ruth",
+        "Boaz mange, boit et s'endort à l'extrémité du tas de gerbes",
+        "Ruth demande à Boaz d'étendre son aile sur elle"
+      ],
+      "chapter": 3,
+      "verse_start": 10,
+      "explanation": "Ruth 3.7-9 raconte cette séquence : repas, coucher, frayeur de Boaz, puis la demande de Ruth.",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Ruth-03-003",
+      "prompt": "Remettez ces étapes de la nuit à l'aire dans l'ordre où elles surviennent dans le récit.",
+      "reference": "Ruth 3.10-13"
+    },
+    {
+      "passage_hint": "Une céréale moins noble que le froment, souvent associée à la moisson du printemps.",
+      "difficulty": 3,
+      "choices": [
+        "froment",
+        "orge",
+        "lentilles",
+        "huile"
+      ],
+      "verse_end": 15,
+      "type": "fill_fact",
+      "tags": [
+        "objets",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 15,
+      "explanation": "Il mesure six mesures d'orge pour Ruth avant de rentrer à la ville (Ruth 3.15).",
+      "answer": 1,
+      "id": "Ruth-03-004",
+      "prompt": "Boaz remplit le manteau de Ruth de six mesures d'____, qu'il lui charge sur les épaules.",
+      "reference": "Ruth 3.15"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 1,
+      "verse_end": 18,
+      "type": "true_false",
+      "tags": [
+        "paroles",
+        "Ruth"
+      ],
+      "book_id": "Ruth",
+      "chapter": 3,
+      "verse_start": 18,
+      "explanation": "Naomi déclare que cet homme ne se donnera point de repos qu'il n'ait terminé cette affaire aujourd'hui (Ruth 3.18).",
+      "answer": true,
+      "id": "Ruth-03-005",
+      "prompt": "Vrai ou faux : Naomi affirme que Boaz ne se donnera point de repos avant d'avoir réglé l'affaire ce jour-là.",
+      "reference": "Ruth 3.18"
+    },
+    {
+      "passage_hint": "Boaz monte à la porte de la ville.",
+      "difficulty": 1,
+      "choices": [
+        "Dix hommes parmi les anciens de la ville",
+        "Douze prêtres du temple",
+        "Sept femmes du village",
+        "Trois juges venus de Jérusalem"
+      ],
+      "verse_end": 2,
+      "type": "mcq",
+      "tags": [
+        "Boaz",
+        "rachat",
+        "témoins"
+      ],
       "book_id": "Ruth",
       "chapter": 4,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Ruth 4.4",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J ai cru devoir t » ?",
-      "passage_hint": null,
+      "verse_start": 1,
+      "explanation": "Boaz prit dix hommes parmi les anciens pour témoigner (Ruth 4.2).",
       "answer": 0,
-      "explanation": "Ruth 4.4 : J’ai cru devoir t’en informer, et te dire: Acquiers-la, en présence des habitants et en présence des anciens de mon peuple. Si tu veux racheter, rachète; mais si tu ne veux pas, déclare-le-moi, afin que je le sache. Car il n’y a personne avant toi qui ait le droit de rachat, et je l’ai après toi. Et il répondit: je rachèterai. Juste avant, le texte dit : Puis il dit à celui qui avait le droit de rachat: Naomi, revenue du pays de Moab, a vendu la pièce de terre qui appartenait à notre frère…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Je l’ai après toi",
-        "Le jour où tu acquerras le champ de la main de Naomi",
-        "Tu l’acquerras en même temps de Ruth la Moabite",
-        "Pour relever le nom du défunt dans son héritage"
-      ]
+      "id": "Ruth-04-001",
+      "prompt": "À la porte de la ville, qui Boaz fit-il asseoir avec lui comme témoins de l'affaire du rachat ?",
+      "reference": "Ruth 4.1-2"
     },
     {
-      "id": "Ruth-04-044",
+      "passage_hint": "Une coutume ancienne liée aux affaires de rachat.",
+      "difficulty": 2,
+      "choices": [
+        "Donner un sceau d'anneau",
+        "Ôter son soulier et le donner à l'autre",
+        "Se couper une mèche de cheveux",
+        "Prononcer un serment devant le temple"
+      ],
+      "verse_end": 8,
+      "type": "mcq",
+      "tags": [
+        "coutume",
+        "rachat",
+        "témoignage"
+      ],
       "book_id": "Ruth",
       "chapter": 4,
       "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Ruth 4.7",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « pour valider une affaire quelconque », Cela servait de témoignage en Israël ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Ruth 4.7 : Autrefois en Israël, pour valider une affaire quelconque relative à un rachat ou à un échange, l’un ôtait son soulier et le donnait à l’autre: cela servait de témoignage en Israël. Juste avant, le texte dit : Et celui qui avait le droit de rachat répondit: Je ne puis pas racheter pour mon compte, crainte de détruire mon héritage; prends pour to…",
-      "tags": [
-        "true_false"
-      ]
+      "explanation": "L'un ôtait son soulier et le donnait à l'autre, ce qui servait de témoignage (Ruth 4.7).",
+      "answer": 1,
+      "id": "Ruth-04-002",
+      "prompt": "Selon l'usage ancien d'Israël, quel geste servait de témoignage pour valider un rachat ou un échange ?",
+      "reference": "Ruth 4.7-8"
     },
     {
-      "id": "Ruth-04-045",
+      "passage_hint": null,
+      "difficulty": 2,
+      "verse_end": 22,
+      "type": "match_pairs",
+      "tags": [
+        "généalogie",
+        "David",
+        "Pérets"
+      ],
       "book_id": "Ruth",
       "chapter": 4,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Ruth 4.9",
-      "difficulty": 2,
-      "type": "fill_fact",
-      "prompt": "Alors ____ dit aux anciens et à tout le peuple: Vous êtes témoins aujourd’hui que j’ai acquis de la main de Naomi tout ce qui appartenait à Élimélec, à Kiljon et à Machlon,",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Ruth 4.9 : Alors Boaz dit aux anciens et à tout le peuple: Vous êtes témoins aujourd’hui que j’ai acquis de la main de Naomi tout ce qui appartenait à Élimélec, à Kiljon et à Machlon, Juste avant, le texte dit : Celui qui avait le droit de rachat dit donc à Boaz: Acquiers pour ton compte! Et il ôta son soulier.",
-      "tags": [
-        "fill_fact"
+      "verse_start": 18,
+      "explanation": "La généalogie de Ruth 4.18-22 relie Pérets à David en passant par Boaz, Obed et Isaï.",
+      "pairs": [
+        {
+          "left": "Pérets",
+          "right": "ancêtre initial de la lignée à Juda"
+        },
+        {
+          "left": "Salmon",
+          "right": "père de Boaz"
+        },
+        {
+          "left": "Obed",
+          "right": "père d'Isaï"
+        },
+        {
+          "left": "Isaï",
+          "right": "père de David"
+        }
       ],
-      "choices": [
-        "Orpa",
-        "Ruth",
-        "Mara",
-        "Boaz"
-      ]
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Ruth-04-003",
+      "prompt": "Associe chaque personnage à la place qu'il occupe dans la généalogie qui mène à David.",
+      "reference": "Ruth 4.18-22"
     },
     {
-      "id": "Ruth-01-046",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Ruth 1.2",
+      "passage_hint": null,
       "difficulty": 2,
+      "verse_end": 17,
+      "type": "order_events",
+      "tags": [
+        "chronologie",
+        "mariage",
+        "naissance"
+      ],
+      "book_id": "Ruth",
+      "items": [
+        "Boaz prend Ruth pour femme",
+        "Ruth enfante un fils",
+        "Les femmes bénissent l'Éternel devant Naomi",
+        "Naomi prend l'enfant sur son sein"
+      ],
+      "chapter": 4,
+      "verse_start": 13,
+      "explanation": "Ruth 4.13-16 présente successivement le mariage, la naissance, la bénédiction des femmes puis Naomi prenant l'enfant.",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Ruth-04-004",
+      "prompt": "Remets dans l'ordre les événements de la fin du récit de Ruth.",
+      "reference": "Ruth 4.13-17"
+    },
+    {
+      "passage_hint": null,
+      "difficulty": 3,
+      "verse_end": 6,
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Le nom de cet homme », Pour faire un séjour dans le pays de Moab ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Ruth 1.2 : Le nom de cet homme était Élimélec, celui de sa femme Naomi, et ses deux fils s’appelaient Machlon et Kiljon; ils étaient Éphratiens, de Bethléhem de Juda. Arrivés au pays de Moab, ils y fixèrent leur demeure. Juste avant, le texte dit : Du temps des juges, il y eut une famine dans le pays. Un homme de Bethléhem de Juda partit, avec sa femme et ses deux fils, pour faire un…",
       "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Ruth-01-047",
+        "rachat",
+        "Ruth",
+        "droit"
+      ],
       "book_id": "Ruth",
-      "chapter": 1,
+      "chapter": 4,
       "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Ruth 1.4",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « dont l une se nommait » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Ruth 1.4 : Ils prirent des femmes Moabites, dont l’une se nommait Orpa, et l’autre Ruth, et ils habitèrent là environ dix ans. Juste avant, le texte dit : Élimélec, mari de Naomi, mourut, et elle resta avec ses deux fils.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Naomi",
-        "Machlon",
-        "Kiljon",
-        "Moabites"
-      ]
-    },
-    {
-      "id": "Ruth-01-048",
-      "book_id": "Ruth",
-      "chapter": 1,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Ruth 1.5",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « et Kiljon moururent aussi tous » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Ruth 1.5 : Machlon et Kiljon moururent aussi tous les deux, et Naomi resta privée de ses deux fils et de son mari. Juste avant, le texte dit : Ils prirent des femmes Moabites, dont l’une se nommait Orpa, et l’autre Ruth, et ils habitèrent là environ dix ans.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Éphratiens",
-        "Moabites",
-        "Machlon",
-        "Kiljon"
-      ]
+      "explanation": "Il répond d'abord « je rachèterai », puis renonce en Ruth 4.6 quand il apprend la condition liée à Ruth la Moabite.",
+      "answer": true,
+      "id": "Ruth-04-005",
+      "prompt": "Vrai ou faux : le parent qui avait le droit de rachat accepte d'abord d'acheter le champ, puis renonce quand il apprend qu'il doit aussi prendre Ruth pour femme.",
+      "reference": "Ruth 4.4-6"
     }
   ]
 }

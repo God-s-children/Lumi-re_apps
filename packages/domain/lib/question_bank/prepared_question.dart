@@ -109,8 +109,17 @@ class PreparedQuestion {
   @override
   int get hashCode => Object.hash(id, bookId, chapter, verseStart, verseEnd);
 
-  /// [difficulty] reprend le niveau alloué du verset (1..10).
-  bool matchesDiscoveryLevel(int level) => difficulty == level;
+  /// Marc (pilote) : [difficulty] = niveau du verset (1..10).
+  /// Autres livres : bandes 1→1-3, 2→4-7, 3→8-10.
+  bool matchesDiscoveryLevel(int level) {
+    if (bookId == 'Mark') return difficulty == level;
+    final band = switch (difficulty) {
+      1 => (1, 4),
+      2 => (4, 8),
+      _ => (7, 11),
+    };
+    return level >= band.$1 && level < band.$2;
+  }
 }
 
 PatternId patternIdForPreparedType(String type) => switch (type) {
@@ -338,8 +347,16 @@ List<PreparedQuestion> pickPreparedForSeries({
   return out;
 }
 
-bool _procheNiveau(PreparedQuestion q, int level) =>
-    (q.difficulty - level).abs() <= 1;
+int _difficultyBand(int level) {
+  if (level <= 3) return 1;
+  if (level <= 7) return 2;
+  return 3;
+}
+
+bool _procheNiveau(PreparedQuestion q, int level) {
+  if (q.bookId == 'Mark') return (q.difficulty - level).abs() <= 1;
+  return (q.difficulty - _difficultyBand(level)).abs() <= 1;
+}
 
 bool _hintSpoils(String hint, String answer) {
   final a = answer.trim();

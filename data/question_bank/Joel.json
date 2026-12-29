@@ -1,992 +1,518 @@
 {
   "book_id": "Joel",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 0,
       "id": "Joel-01-001",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Joël 1.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Réveillez vous ivrognes et pleurez » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 1.5 : Réveillez-vous, ivrognes, et pleurez! Vous tous, buveurs de vin, gémissez, Parce que le moût vous est enlevé de la bouche! Juste avant, le texte dit : Ce qu’a laissé le gazam, la sauterelle l’a dévoré; Ce qu’a laissé la sauterelle, le jélek l’a dévoré; Ce qu’a laissé le jélek, le hasil l…",
-      "tags": [
-        "mcq"
-      ],
+      "prompt": "À qui la parole de l'Éternel fut-elle adressée au début du livre de Joël ?",
+      "reference": "Joël 1.1",
+      "verse_start": 1,
       "choices": [
-        "Il a les dents d’un lion",
-        "Les mâchoires d’une lionne",
-        "Parce que le moût vous est enlevé de la bouche",
-        "Un peuple est venu fondre sur mon pays"
-      ]
-    },
-    {
-      "id": "Joel-01-002",
+        "À Joël, fils de Pethuel",
+        "À Osée, fils de Béeri",
+        "À Amos, berger de Tekoa",
+        "À Michée, de Morésheth"
+      ],
+      "type": "mcq",
       "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Joël 1.15",
+      "explanation": "La parole de l'Éternel fut adressée à Joël, fils de Pethuel (Joël 1.1).",
       "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ah Quel jour Car le », Il vient comme un ravage du Tout-Puissant ?",
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 1.15 : Ah! Quel jour! Car le jour de l’Éternel est proche: Il vient comme un ravage du Tout-Puissant. Juste avant, le texte dit : Publiez un jeûne, une convocation solennelle! Assemblez les vieillards, tous les habitants du pays, Dans la maison de l’Éternel, votre Di…",
       "tags": [
-        "true_false"
+        "prophète",
+        "introduction"
       ]
     },
     {
-      "id": "Joel-02-003",
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Joel-01-002",
+      "prompt": "À qui le prophète s'adresse-t-il en premier lieu en demandant de prêter l'oreille ?",
+      "reference": "Joël 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Aux rois de Juda",
+        "Aux vieillards et aux habitants du pays",
+        "Aux prêtres de Baal",
+        "Aux étrangers installés à Jérusalem"
+      ],
+      "type": "mcq",
       "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Joël 2.10",
+      "explanation": "Le prophète interpelle les vieillards et tous les habitants du pays (Joël 1.2).",
       "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
       "passage_hint": null,
+      "tags": [
+        "auditoire"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Joel-01-003",
+      "prompt": "Quel fléau est décrit en Joël 1.4 comme ayant dévoré ce que le gazam avait laissé ?",
+      "reference": "Joël 1.4",
+      "verse_start": 4,
+      "choices": [
+        "La sécheresse",
+        "La sauterelle",
+        "La grêle",
+        "Le feu du ciel"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Le texte énumère gazam, sauterelle, jélek et hasil comme quatre vagues successives de dévastation (Joël 1.4).",
+      "difficulty": 2,
+      "passage_hint": "Les quatre noms hébreux désignent des insectes ravageurs.",
+      "tags": [
+        "fléau",
+        "sauterelles"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Joel-01-004",
+      "prompt": "Vrai ou faux : le prophète appelle les ivrognes et les buveurs de vin à pleurer, parce que le moût leur est enlevé de la bouche.",
+      "reference": "Joël 1.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Joel",
+      "explanation": "Joël 1.5 appelle les ivrognes et les buveurs de vin à se réveiller, pleurer et gémir (Joël 1.5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "appel"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 9,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Joël 2.10 : Devant eux la terre tremble, Les cieux sont ébranlés, Le soleil et la lune s’obscurcissent, Et les étoiles retirent leur éclat. Juste avant, le texte dit : Ils se répandent dans la ville, Courent sur les murailles, Montent sur les maisons, Entrent par les fenêtres comme un voleur.",
-      "tags": [
-        "match_pairs"
-      ],
+      "id": "Joel-01-005",
       "pairs": [
         {
-          "left": "Devant eux la terre",
-          "right": "Les étoiles retirent leur éclat"
+          "left": "Offrandes et libations",
+          "right": "disparaissent de la maison de l'Éternel"
         },
         {
-          "left": "L Éternel fait entendre",
-          "right": "Qui pourra le soutenir"
+          "left": "Les sacrificateurs",
+          "right": "sont dans le deuil"
         },
         {
-          "left": "Maintenant encore dit l",
-          "right": "Avec des pleurs et des lamentations"
+          "left": "Les serviteurs de l'Éternel",
+          "right": "sont plongés dans le chagrin"
         }
-      ]
-    },
-    {
-      "id": "Joel-02-004",
+      ],
+      "prompt": "Associez chaque élément du culte ou du sanctuaire à ce qui lui arrive selon Joël 1.9.",
+      "reference": "Joël 1.9",
+      "verse_start": 9,
+      "type": "match_pairs",
       "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Joël 2.11",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel fait entendre sa », La parole de l’Éternel qui fut adressée à Joël ?",
+      "explanation": "Joël 1.9 décrit la disparition des offrandes et le deuil des sacrificateurs dans la maison de l'Éternel.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 2.11 : L’Éternel fait entendre sa voix devant son armée; Car son camp est immense, Et l’exécuteur de sa parole est puissant; Car le jour de l’Éternel est grand, il est terrible: Qui pourra le soutenir? Juste avant, le texte dit : Devant eux la terre tremble, Les cieux sont ébranlés, Le soleil et la lune s’obscurcissent, Et les étoiles retirent leur éclat.",
       "tags": [
-        "true_false"
+        "culte",
+        "deuil"
       ]
     },
     {
-      "id": "Joel-02-005",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Joël 2.12",
-      "difficulty": 1,
-      "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
-      "passage_hint": null,
+      "chapter": 1,
+      "verse_end": 15,
       "answer": [
         0,
         1,
-        2
+        2,
+        3
       ],
-      "explanation": "Joël 2.12 : Maintenant encore, dit l’Éternel, Revenez à moi de tout votre cœur, Avec des jeûnes, avec des pleurs et des lamentations! Juste avant, le texte dit : L’Éternel fait entendre sa voix devant son armée; Car son camp est immense, Et l’exécuteur de sa parole est puissant; Car le jour de l’Ét…",
-      "tags": [
-        "order_events"
-      ],
+      "id": "Joel-01-006",
       "items": [
-        "Revenez à moi de tout votre cœur",
-        "Déchirez vos cœurs et non vos vêtements",
-        "Qui sait s’il ne reviendra pas et ne se repentira pas"
-      ]
-    },
-    {
-      "id": "Joel-02-006",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Joël 2.13",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Déchirez vos c urs et » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Joël 2.13 : Déchirez vos cœurs et non vos vêtements, Et revenez à l’Éternel, votre Dieu; Car il est compatissant et miséricordieux, Lent à la colère et riche en bonté, Et il se repent des maux qu’il envoie. Juste avant, le texte dit : Maintenant encore, dit l’Éternel, Revenez à moi de tout votre cœur, Avec des jeûnes, avec des pleurs et des lamentations!",
-      "tags": [
-        "mcq"
+        "Le prophète s'exclame : « Ah ! Quel jour ! »",
+        "Publication d'un jeûne et d'une convocation solennelle",
+        "Assemblée des vieillards et des habitants dans la maison de l'Éternel",
+        "Cri adressé à l'Éternel"
       ],
-      "choices": [
-        "Des offrandes et des libations pour l’Éternel",
-        "Il se repent des maux qu’il envoie",
-        "Qui sait s’il ne reviendra pas et ne se repentira pas",
-        "S’il ne laissera pas après lui la bénédiction"
-      ]
-    },
-    {
-      "id": "Joel-02-007",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Joël 2.14",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Qui sait s il ne » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Joël 2.14 : Qui sait s’il ne reviendra pas et ne se repentira pas, Et s’il ne laissera pas après lui la bénédiction, Des offrandes et des libations pour l’Éternel, votre Dieu? Juste avant, le texte dit : Déchirez vos cœurs et non vos vêtements, Et revenez à l’Éternel, votre Dieu; Car il est compatissant et miséricordieux, Lent à la colère …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Des offrandes et des libations pour l’Éternel",
-        "Sonnez de la trompette en Sion",
-        "Formez une sainte réunion",
-        "Même les nourrissons à la mamelle"
-      ]
-    },
-    {
-      "id": "Joel-02-008",
-      "book_id": "Joel",
-      "chapter": 2,
+      "prompt": "Remettez dans l'ordre les étapes décrites dans les appels du prophète : d'abord l'annonce du jour, puis la convocation du peuple, puis le cri vers l'Éternel, enfin la proclamation du jeûne.",
+      "reference": "Joël 1.15",
       "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Joël 2.15",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Sonnez de la trompette en », Une convocation solennelle ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 2.15 : Sonnez de la trompette en Sion! Publiez un jeûne, une convocation solennelle! Juste avant, le texte dit : Qui sait s’il ne reviendra pas et ne se repentira pas, Et s’il ne laissera pas après lui la bénédiction, Des offrandes et des libations p…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-009",
+      "type": "order_events",
       "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Joël 2.18",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel est ému de », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 2.18 : L’Éternel est ému de jalousie pour son pays, Et il épargne son peuple. Juste avant, le texte dit : Qu’entre le portique et l’autel Pleurent les sacrificateurs, Serviteurs de l’Éternel, Et qu’ils disent: Éternel, épargne ton peuple! Ne l…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-010",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 24,
-      "verse_end": 24,
-      "reference": "Joël 2.24",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les aires se rempliront de » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 2.24 : Les aires se rempliront de blé, Et les cuves regorgeront de moût et d’huile. Juste avant, le texte dit : Et vous, enfants de Sion, soyez dans l’allégresse et réjouissez-vous En l’Éternel, votre Dieu, Car il vous donnera la pluie en son temps,…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Le hasil et le gazam",
-        "Ma grande armée que j’avais envoyée contre vous",
-        "Les cuves regorgeront de moût et d’huile",
-        "Je vous remplacerai les années Qu’ont dévorées la sauterelle"
-      ]
-    },
-    {
-      "id": "Joel-02-011",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 25,
-      "verse_end": 25,
-      "reference": "Joël 2.25",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je vous remplacerai les années » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Joël 2.25 : Je vous remplacerai les années Qu’ont dévorées la sauterelle, Le jélek, le hasil et le gazam, Ma grande armée que j’avais envoyée contre vous. Juste avant, le texte dit : Les aires se rempliront de blé, Et les cuves regorgeront de moût et d’huile.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Qui aura fait pour vous des prodiges",
-        "Ma grande armée que j’avais envoyée contre vous",
-        "Vous mangerez et vous vous rassasierez",
-        "Vous célébrerez le nom de l’Éternel"
-      ]
-    },
-    {
-      "id": "Joel-02-012",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 26,
-      "verse_end": 26,
-      "reference": "Joël 2.26",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Vous mangerez et vous vous », Mon peuple ne sera plus jamais dans la confusion ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 2.26 : Vous mangerez et vous vous rassasierez, Et vous célébrerez le nom de l’Éternel, votre Dieu, Qui aura fait pour vous des prodiges; Et mon peuple ne sera plus jamais dans la confusion. Juste avant, le texte dit : Je vous remplacerai les années Qu’ont dévorées la sauterelle, Le jélek, le hasil et le gazam, Ma grande armée que j’avais envoyée contre …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-013",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 27,
-      "verse_end": 27,
-      "reference": "Joël 2.27",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Et vous saurez que je suis au milieu d’____, Que je suis l’Éternel, votre Dieu, et qu’il n’y en a point d’autre, Et mon peuple ne sera plus jamais dans la confusion.",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Joël 2.27 : Et vous saurez que je suis au milieu d’Israël, Que je suis l’Éternel, votre Dieu, et qu’il n’y en a point d’autre, Et mon peuple ne sera plus jamais dans la confusion. Juste avant, le texte dit : Vous mangerez et vous vous rassasierez, Et vous célébrerez le nom de l’Éternel, votre Dieu, Qui aura fait pour vous des prodiges; Et mon …",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Pethuel",
-        "Sion",
-        "Éden",
-        "Israël"
-      ]
-    },
-    {
-      "id": "Joel-02-014",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 29,
-      "verse_end": 29,
-      "reference": "Joël 2.29",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Même sur les serviteurs et », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 2.29 : Même sur les serviteurs et sur les servantes, Dans ces jours-là, je répandrai mon esprit. Juste avant, le texte dit : Après cela, je répandrai mon esprit sur toute chair; Vos fils et vos filles prophétiseront, Vos vieillards auront des songes, Et vos jeun…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-015",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 31,
-      "verse_end": 31,
-      "reference": "Joël 2.31",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Le soleil se changera en » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Joël 2.31 : Le soleil se changera en ténèbres, Et la lune en sang, Avant l’arrivée du jour de l’Éternel, De ce jour grand et terrible. Juste avant, le texte dit : Je ferai paraître des prodiges dans les cieux et sur la terre, Du sang, du feu, et des colonnes de fumée;",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Quiconque invoquera le nom de l’Éternel sera sauvé",
-        "Le salut sera sur la montagne de Sion et à Jérusalem",
-        "Comme a dit l’Éternel",
-        "De ce jour grand et terrible"
-      ]
-    },
-    {
-      "id": "Joel-02-016",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 32,
-      "verse_end": 32,
-      "reference": "Joël 2.32",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Alors quiconque invoquera le nom » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 2.32 : Alors quiconque invoquera le nom de l’Éternel sera sauvé; Le salut sera sur la montagne de Sion et à Jérusalem, Comme a dit l’Éternel, Et parmi les réchappés que l’Éternel appellera. Juste avant, le texte dit : Le soleil se changera en ténèbres, Et la lune en sang, Avant l’arrivée du jour de l’Éternel, De ce jour grand et terrible.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Tyr",
-        "Sidon",
-        "Sion",
-        "Josaphat"
-      ]
-    },
-    {
-      "id": "Joel-03-017",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Joël 3.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Vous avez vendu les enfants », Afin de les éloigner de leur territoire ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 3.6 : Vous avez vendu les enfants de Juda et de Jérusalem aux enfants de Javan, Afin de les éloigner de leur territoire. Juste avant, le texte dit : Vous avez pris mon argent et mon or; Et ce que j’avais de plus précieux et de plus beau, Vous l’avez emporté dans vos temples.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-03-018",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Joël 3.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Publiez ces choses parmi les », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 3.9 : Publiez ces choses parmi les nations! Préparez la guerre! Réveillez les héros! Qu’ils s’approchent, qu’ils montent, Tous les hommes de guerre! Juste avant, le texte dit : Je vendrai vos fils et vos filles aux enfants de Juda, Et ils les vendront aux Sabéens, nation lointaine; Car l’Éternel a parlé.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-03-019",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Joël 3.11",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Hâtez vous et venez vous » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 3.11 : Hâtez-vous et venez, vous toutes, nations d’alentour, Et rassemblez-vous! Là, ô Éternel, fais descendre tes héros! Juste avant, le texte dit : De vos hoyaux forgez des épées, Et de vos serpes des lances! Que le faible dise: Je suis fort!",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Qu’elles montent Vers la vallée de Josaphat",
-        "Là je siégerai pour juger toutes les nations d’alentour",
-        "Fais descendre tes héros",
-        "Que les nations se réveillent"
-      ]
-    },
-    {
-      "id": "Joel-03-020",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Joël 3.12",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Que les nations se réveillent » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Joël 3.12 : Que les nations se réveillent, et qu’elles montent Vers la vallée de Josaphat! Car là je siégerai pour juger toutes les nations d’alentour. Juste avant, le texte dit : Hâtez-vous et venez, vous toutes, nations d’alentour, Et rassemblez-vous! Là, ô Éternel, fais descendre tes héros!",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Édom",
-        "Josaphat",
-        "Sittim",
-        "Égypte"
-      ]
-    },
-    {
-      "id": "Joel-03-021",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Joël 3.13",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Saisissez la faucille Car la », Grande est leur méchanceté ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 3.13 : Saisissez la faucille, Car la moisson est mûre! Venez, foulez, Car le pressoir est plein, Les cuves regorgent! Car grande est leur méchanceté, Juste avant, le texte dit : Que les nations se réveillent, et qu’elles montent Vers la vallée de Josaphat! Car là je siégerai pour juger toutes les nations d’alentour.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-03-022",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Joël 3.16",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « De Sion l Éternel rugit », Un abri pour les enfants d’Pethuel ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 3.16 : De Sion l’Éternel rugit, De Jérusalem il fait entendre sa voix; Les cieux et la terre sont ébranlés. Mais l’Éternel est un refuge pour son peuple, Un abri pour les enfants d’Israël. Juste avant, le texte dit : Le soleil et la lune s’obscurcissent, Et les étoiles retirent leur éclat.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-03-023",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Joël 3.18",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « En ce temps là le » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Joël 3.18 : En ce temps-là, le moût ruissellera des montagnes, Le lait coulera des collines, Et il y aura de l’eau dans tous les torrents de Juda; Une source sortira aussi de la maison de l’Éternel, Et arrosera la vallée de Sittim. Juste avant, le texte dit : Et vous saurez que je suis l’Éternel, votre Dieu, Résidant à Sion, ma sainte montagne. Jérusalem sera sainte, Et les étrangers n’y passer…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Jérusalem",
-        "Josaphat",
-        "Tyr",
-        "Juda"
-      ]
-    },
-    {
-      "id": "Joel-03-024",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "Joël 3.20",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « sera toujours habité Et Jérusalem » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Joël 3.20 : Mais Juda sera toujours habité, Et Jérusalem, de génération en génération. Juste avant, le texte dit : L’Égypte sera dévastée, Édom sera réduit en désert, A cause des violences contre les enfants de Juda, Dont ils ont répandu le sang innoce…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Philistins",
-        "Juda",
-        "Tyr",
-        "Sidon"
-      ]
-    },
-    {
-      "id": "Joel-01-025",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Joël 1.1",
+      "explanation": "Le chapitre suit l'ordre : cri sur le jour proche (1.15), puis jeûne et convocation (1.14 développée), assemblée puis cri à l'Éternel (1.14).",
       "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « La parole de l Éternel » ?",
       "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 1.1 : La parole de l’Éternel qui fut adressée à Joël, fils de Pethuel.",
       "tags": [
-        "mcq"
-      ],
+        "ordre",
+        "jeûne"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Joel-02-001",
+      "prompt": "Le prophète ordonne de sonner de la ____ en Sion, car le jour de l'Éternel est proche.",
+      "reference": "Joël 2.1",
+      "verse_start": 1,
       "choices": [
-        "Éden",
-        "Israël",
-        "Joël",
+        "trompette",
+        "harpe",
+        "flûte",
+        "cymbale"
+      ],
+      "type": "fill_fact",
+      "book_id": "Joel",
+      "explanation": "Joël 2.1 : « Sonnez de la trompette en Sion ! » L'appel d'alarme retentit sur la montagne sainte.",
+      "difficulty": 1,
+      "passage_hint": "Chercher l'instrument d'alerte utilisé pour annoncer un danger.",
+      "tags": [
+        "jour de l'Éternel",
+        "alarme",
         "Sion"
       ]
     },
     {
-      "id": "Joel-01-026",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 2,
+      "chapter": 2,
       "verse_end": 2,
-      "reference": "Joël 1.2",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Écoutez ceci vieillards Prêtez l », Ou du temps de vos pères ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 1.2 : Écoutez ceci, vieillards! Prêtez l’oreille, vous tous, habitants du pays! Rien de pareil est-il arrivé de votre temps, Ou du temps de vos pères? Juste avant, le texte dit : La parole de l’Éternel qui fut adressée à Joël, fils de Pethuel.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-01-027",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Joël 1.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car un peuple est venu », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 1.6 : Car un peuple est venu fondre sur mon pays, Puissant et innombrable. Il a les dents d’un lion, Les mâchoires d’une lionne. Juste avant, le texte dit : Réveillez-vous, ivrognes, et pleurez! Vous tous, buveurs de vin, gémissez, Parce que le moût vous est enlevé de la bouche!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-01-028",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Joël 1.9",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Offrandes et libations disparaissent de » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 1.9 : Offrandes et libations disparaissent de la maison de l’Éternel; Les sacrificateurs, serviteurs de l’Éternel, sont dans le deuil. Juste avant, le texte dit : Lamente-toi, comme la vierge qui se revêt d’un sac Pour pleurer l’ami de sa jeunesse!",
-      "tags": [
-        "mcq"
-      ],
+      "answer": 0,
+      "id": "Joel-02-002",
+      "prompt": "Le jour de l'Éternel est un jour de ténèbres, de nuées et de ____, comme une aurore qui se répand sur les montagnes.",
+      "reference": "Joël 2.2",
+      "verse_start": 2,
       "choices": [
-        "La terre est attristée",
-        "Les blés sont détruits",
-        "Sont dans le deuil",
-        "Les champs sont ravagés"
-      ]
-    },
-    {
-      "id": "Joel-01-029",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Joël 1.10",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les champs sont ravagés La », L’huile est desséchée ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 1.10 : Les champs sont ravagés, La terre est attristée; Car les blés sont détruits, Le moût est tari, l’huile est desséchée. Juste avant, le texte dit : Offrandes et libations disparaissent de la maison de l’Éternel; Les sacrificateurs, serviteurs de l’Éternel, sont dans le deuil.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-01-030",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Joël 1.13",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Sacrificateurs ceignez vous et pleurez », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 1.13 : Sacrificateurs, ceignez-vous et pleurez! Lamentez-vous, serviteurs de l’autel! Venez, passez la nuit revêtus de sacs, Serviteurs de mon Dieu! Car offrandes et libations ont disparu de la maison de votre Dieu. Juste avant, le texte dit : La vigne est confuse, Le figuier languissant; Le grenadier, le palmier, le pommier, Tous les arbres des champs sont flétris… La joie a ce…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-01-031",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Joël 1.16",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La joie et l allégresse » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Joël 1.16 : La nourriture n’est-elle pas enlevée sous nos yeux? La joie et l’allégresse n’ont-elles pas disparu de la maison de notre Dieu? Juste avant, le texte dit : Ah! Quel jour! Car le jour de l’Éternel est proche: Il vient comme un ravage du Tout-Puissant.",
-      "tags": [
-        "mcq"
+        "brouillards",
+        "tempêtes",
+        "poussière",
+        "tonnerre"
       ],
-      "choices": [
-        "Les semences ont séché sous les mottes",
-        "Les greniers sont vides",
-        "Les magasins sont en ruines",
-        "La nourriture n’est-elle pas enlevée sous nos yeux"
-      ]
-    },
-    {
-      "id": "Joel-01-032",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Joël 1.17",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les semences ont séché sous » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 1.17 : Les semences ont séché sous les mottes; Les greniers sont vides, Les magasins sont en ruines, Car il n’y a point de blé. Juste avant, le texte dit : La nourriture n’est-elle pas enlevée sous nos yeux? La joie et l’allégresse n’ont-elles pas disparu de la maison de notre Dieu?",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Les troupeaux de bœufs sont consternés",
-        "Parce qu’ils sont sans pâturage",
-        "Il n’y a point de blé",
-        "Comme les bêtes gémissent"
-      ]
-    },
-    {
-      "id": "Joel-01-033",
-      "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Joël 1.18",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Comme les bêtes gémissent Les », Même les troupeaux de brebis sont en souffrance ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 1.18 : Comme les bêtes gémissent! Les troupeaux de bœufs sont consternés, Parce qu’ils sont sans pâturage; Et même les troupeaux de brebis sont en souffrance. Juste avant, le texte dit : Les semences ont séché sous les mottes; Les greniers sont vides, Les magasins sont en ruines, Car il n’y a point de blé.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-034",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Joël 2.1",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Sonnez de la trompette en », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 2.1 : Sonnez de la trompette en Sion! Faites-la retentir sur ma montagne sainte! Que tous les habitants du pays tremblent! Car le jour de l’Éternel vient, car il est proche, Juste avant, le texte dit : Les bêtes des champs crient aussi vers toi; Car les torrents sont à sec, Et le feu a dévoré les plaines du désert.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-035",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Joël 2.4",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « A les voir on dirait » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 2.4 : A les voir, on dirait des chevaux, Et ils courent comme des cavaliers. Juste avant, le texte dit : Devant lui est un feu dévorant, Et derrière lui une flamme brûlante; Le pays était auparavant comme un jardin d’Éden, Et depuis, c’est un…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Quand elle consume le chaume",
-        "C’est comme une armée puissante Qui se prépare au combat",
-        "Ils courent comme des cavaliers",
-        "On dirait un pétillement de la flamme du feu"
-      ]
-    },
-    {
-      "id": "Joel-02-036",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Joël 2.5",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « A les entendre on dirait » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Joël 2.5 : A les entendre, on dirait un bruit de chars Sur le sommet des montagnes où ils bondissent, On dirait un pétillement de la flamme du feu, Quand elle consume le chaume. C’est comme une armée puissante Qui se prépare au combat. Juste avant, le texte dit : A les voir, on dirait des chevaux, Et ils courent comme des cavaliers.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ils s’élancent comme des guerriers",
-        "C’est comme une armée puissante Qui se prépare au combat",
-        "Devant eux les peuples tremblent",
-        "Tous les visages pâlissent"
-      ]
-    },
-    {
-      "id": "Joel-02-037",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Joël 2.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Devant eux les peuples tremblent », Tous les visages pâlissent ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 2.6 : Devant eux les peuples tremblent, Tous les visages pâlissent. Juste avant, le texte dit : A les entendre, on dirait un bruit de chars Sur le sommet des montagnes où ils bondissent, On dirait un pétillement de la flamme du feu, …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-038",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Joël 2.9",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ils se répandent dans la », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 2.9 : Ils se répandent dans la ville, Courent sur les murailles, Montent sur les maisons, Entrent par les fenêtres comme un voleur. Juste avant, le texte dit : Ils ne se pressent point les uns les autres, Chacun garde son rang; Ils se précipitent au travers des traits Sans arrêter leur marche.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-02-039",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "Joël 2.20",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « J éloignerai de vous l » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 2.20 : J’éloignerai de vous l’ennemi du nord, Je le chasserai vers une terre aride et déserte, Son avant-garde dans la mer orientale, Son arrière-garde dans la mer occidentale; Et son infection se répandra, Sa puanteur s’élèvera dans les airs, Parce qu’il a fait de grandes choses. Juste avant, le texte dit : L’Éternel répond, il dit à son peuple: Voici, je vous enverrai du blé, Du moût et de l’huile, Et vous en serez rassasiés; Et je ne vous l…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "L’Éternel fait de grandes choses",
-        "Les plaines du désert reverdiront",
-        "Parce qu’il a fait de grandes choses",
-        "Sois dans l’allégresse et réjouis-toi"
-      ]
-    },
-    {
-      "id": "Joel-02-040",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Joël 2.21",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Terre ne crains pas Sois » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Joël 2.21 : Terre, ne crains pas, Sois dans l’allégresse et réjouis-toi, Car l’Éternel fait de grandes choses! Juste avant, le texte dit : J’éloignerai de vous l’ennemi du nord, Je le chasserai vers une terre aride et déserte, Son avant-garde dans la mer orientale, Son arrièr…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Le figuier et la vigne donneront leurs richesses",
-        "L’Éternel fait de grandes choses",
-        "Les plaines du désert reverdiront",
-        "Les arbres porteront leurs fruits"
-      ]
-    },
-    {
-      "id": "Joel-02-041",
-      "book_id": "Joel",
-      "chapter": 2,
-      "verse_start": 22,
-      "verse_end": 22,
-      "reference": "Joël 2.22",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Bêtes des champs ne craignez », Le figuier et la vigne donneront leurs richesses ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 2.22 : Bêtes des champs, ne craignez pas, Car les plaines du désert reverdiront, Car les arbres porteront leurs fruits, Le figuier et la vigne donneront leurs richesses. Juste avant, le texte dit : Terre, ne crains pas, Sois dans l’allégresse et réjouis-toi, Car l’Éternel fait de grandes choses!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Joel-03-042",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Joël 3.1",
-      "difficulty": 2,
       "type": "fill_fact",
-      "prompt": "Car voici, en ces jours, en ce temps-là, Quand je ramènerai les captifs de ____ et de Jérusalem,",
+      "book_id": "Joel",
+      "explanation": "Joël 2.2 décrit un jour de ténèbres et d'obscurité, de nuées et de brouillards.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": 0,
-      "explanation": "Joël 3.1 : Car voici, en ces jours, en ce temps-là, Quand je ramènerai les captifs de Juda et de Jérusalem, Juste avant, le texte dit : Alors quiconque invoquera le nom de l’Éternel sera sauvé; Le salut sera sur la montagne de Sion et à Jérusalem, Comme a dit l’Éternel, Et…",
       "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Juda",
-        "Pethuel",
-        "Sion",
-        "Éden"
+        "jour de l'Éternel",
+        "ténèbres",
+        "image"
       ]
     },
     {
-      "id": "Joel-03-043",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 3,
+      "chapter": 2,
       "verse_end": 3,
-      "reference": "Joël 3.3",
-      "difficulty": 2,
+      "answer": true,
+      "id": "Joel-02-003",
+      "prompt": "Vrai ou faux : selon Joël 2.3, le pays était auparavant comparé à un jardin d'Éden avant de devenir un désert affreux.",
+      "reference": "Joël 2.3",
+      "verse_start": 3,
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ils ont tiré mon peuple », La parole de l’Éternel qui fut adressée à Joël ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Joël 3.3 : Ils ont tiré mon peuple au sort; Ils ont donné le jeune garçon pour une prostituée, Ils ont vendu la jeune fille pour du vin, et ils ont bu. Juste avant, le texte dit : Je rassemblerai toutes les nations, Et je les ferai descendre dans la vallée de Josaphat; Là, j’entrerai en jugement avec elles, Au sujet…",
+      "book_id": "Joel",
+      "explanation": "Joël 2.3 : « Le pays était auparavant comme un jardin d'Éden, et depuis, c'est un désert affreux. »",
+      "difficulty": 2,
+      "passage_hint": "Lire la description du pays avant et après l'invasion.",
       "tags": [
-        "true_false"
+        "dévastation",
+        "Éden",
+        "ravage"
       ]
     },
     {
-      "id": "Joel-03-044",
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Joel-02-004",
+      "prompt": "À quoi le prophète compare-t-il l'aspect des envahisseurs en Joël 2.4 ?",
+      "reference": "Joël 2.4",
+      "verse_start": 4,
+      "choices": [
+        "À des chevaux",
+        "À des lions",
+        "À des sauterelles",
+        "À des serpents"
+      ],
+      "type": "mcq",
       "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 5,
+      "explanation": "Joël 2.4 : « A les voir, on dirait des chevaux, et ils courent comme des cavaliers. »",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "envahisseurs",
+        "comparaison",
+        "cavaliers"
+      ]
+    },
+    {
+      "chapter": 2,
       "verse_end": 5,
-      "reference": "Joël 3.5",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « pris mon argent et mon » ?",
-      "passage_hint": null,
       "answer": 0,
-      "explanation": "Joël 3.5 : Vous avez pris mon argent et mon or; Et ce que j’avais de plus précieux et de plus beau, Vous l’avez emporté dans vos temples. Juste avant, le texte dit : Que me voulez-vous, Tyr et Sidon, Et vous tous, districts des Philistins? Voulez-vous tirer vengeance de moi? Si vous voulez vous venger,…",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Joel-02-005",
+      "prompt": "Quel bruit Joël 2.5 associe-t-il au passage de l'armée ?",
+      "reference": "Joël 2.5",
+      "verse_start": 5,
       "choices": [
-        "Vous l’avez emporté dans vos temples",
-        "Vous avez vendu les enfants de Juda et de Jérusalem aux enfants de Javan",
-        "Afin de les éloigner de leur territoire",
-        "Je les ferai revenir du lieu où vous les avez vendus"
-      ]
-    },
-    {
-      "id": "Joel-03-045",
-      "book_id": "Joel",
-      "chapter": 3,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "Joël 3.19",
-      "difficulty": 2,
+        "Un bruit de chars sur les montagnes",
+        "Un chant de moissonneurs",
+        "Le fracas d'une cascade",
+        "Le grondement d'un tremblement de terre"
+      ],
       "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « sera dévastée Édom sera réduit » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Joël 3.19 : L’Égypte sera dévastée, Édom sera réduit en désert, A cause des violences contre les enfants de Juda, Dont ils ont répandu le sang innocent dans leur pays. Juste avant, le texte dit : En ce temps-là, le moût ruissellera des montagnes, Le lait coulera des collines, Et il y aura de l’eau dans tous les torrents de Juda; Un…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Josaphat",
-        "Tyr",
-        "Égypte",
-        "Juda"
-      ]
-    },
-    {
-      "id": "Joel-01-046",
       "book_id": "Joel",
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Joël 1.1",
+      "explanation": "Joël 2.5 : « on dirait un bruit de chars sur le sommet des montagnes où ils bondissent. »",
       "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « fils de Pethuel », La parole de l’Éternel qui fut adressée à Joël ?",
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 1.1 : La parole de l’Éternel qui fut adressée à Joël, fils de Pethuel.",
       "tags": [
-        "true_false"
+        "armée",
+        "chars",
+        "bruit"
       ]
     },
     {
-      "id": "Joel-01-047",
+      "chapter": 2,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Joel-02-006",
+      "prompt": "Quelle est la réaction des peuples devant l'armée décrite en Joël 2.6 ?",
+      "reference": "Joël 2.6",
+      "verse_start": 6,
+      "choices": [
+        "Ils tremblent et leurs visages pâlissent",
+        "Ils chantent des cantiques",
+        "Ils se réjouissent de la victoire",
+        "Ils offrent des sacrifices"
+      ],
+      "type": "mcq",
       "book_id": "Joel",
-      "chapter": 1,
+      "explanation": "Joël 2.6 : « Devant eux les peuples tremblent, tous les visages pâlissent. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "peuples",
+        "effroi",
+        "réaction"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Joel-02-007",
+      "pairs": [
+        {
+          "left": "Ils escaladent les murs",
+          "right": "comme des gens de guerre"
+        },
+        {
+          "left": "Chacun va son chemin",
+          "right": "sans s'écarter de sa route"
+        },
+        {
+          "left": "Ils se précipitent au travers des traits",
+          "right": "sans arrêter leur marche"
+        }
+      ],
+      "prompt": "Associe chaque élément de la vision à la caractéristique décrite en Joël 2.7-8.",
+      "reference": "Joël 2.7-8",
       "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Joël 1.7",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il a mis en morceaux » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Joël 1.7 : Il a dévasté ma vigne; Il a mis en morceaux mon figuier, Il l’a dépouillé, abattu; Les rameaux de la vigne ont blanchi. Juste avant, le texte dit : Car un peuple est venu fondre sur mon pays, Puissant et innombrable. Il a les dents d’un lion, Les mâchoires d’une lionne.",
+      "type": "match_pairs",
+      "book_id": "Joel",
+      "explanation": "Joël 2.7-8 décrit une armée disciplinée, qui avance sans se détourner ni se presser.",
+      "difficulty": 3,
+      "passage_hint": "Observer la discipline et la marche de l'armée.",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Les rameaux de la vigne ont blanchi",
-        "Comme la vierge qui se revêt d’un sac Pour pleurer l’ami de sa jeunesse",
-        "Offrandes et libations disparaissent de la maison de l’Éternel",
-        "Sont dans le deuil"
+        "armée",
+        "discipline",
+        "marche"
       ]
     },
     {
-      "id": "Joel-01-048",
-      "book_id": "Joel",
-      "chapter": 1,
+      "chapter": 2,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Joel-02-008",
+      "items": [
+        "Ils se répandent dans la ville",
+        "Ils courent sur les murailles",
+        "Ils montent sur les maisons",
+        "Ils entrent par les fenêtres comme un voleur"
+      ],
+      "prompt": "Remets dans l'ordre les actions de l'armée telles que décrites en Joël 2.9-10.",
+      "reference": "Joël 2.9-10",
       "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Joël 1.9",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Offrandes et libations disparaissent de », Sont dans le deuil ?",
+      "type": "order_events",
+      "book_id": "Joel",
+      "explanation": "Joël 2.9 présente l'invasion progressive : la ville, les murailles, les maisons, puis les fenêtres.",
+      "difficulty": 3,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Joël 1.9 : Offrandes et libations disparaissent de la maison de l’Éternel; Les sacrificateurs, serviteurs de l’Éternel, sont dans le deuil. Juste avant, le texte dit : Lamente-toi, comme la vierge qui se revêt d’un sac Pour pleurer l’ami de sa jeunesse!",
       "tags": [
-        "true_false"
+        "invasion",
+        "ville",
+        "progression"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": true,
+      "id": "Joel-03-001",
+      "prompt": "Vrai ou faux : Dieu annonce qu'il rassemblera toutes les nations dans la vallée de Josaphat pour entrer en jugement avec elles.",
+      "reference": "Joël 3.1-2",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Joel",
+      "explanation": "Joël 3.2 : l'Éternel rassemble les nations dans la vallée de Josaphat pour un jugement au sujet de son peuple.",
+      "difficulty": 1,
+      "passage_hint": "Cherchez le moment où l'Éternel parle de rassembler les nations.",
+      "tags": [
+        "jugement",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": false,
+      "id": "Joel-03-002",
+      "prompt": "Vrai ou faux : Selon ce verset, les nations ont vendu une jeune fille en échange de bétail.",
+      "reference": "Joël 3.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Joel",
+      "explanation": "Joël 3.3 : la jeune fille est vendue pour du vin, et non pour du bétail.",
+      "difficulty": 2,
+      "passage_hint": "Relisez la phrase sur la jeune fille et ce qui est donné en échange.",
+      "tags": [
+        "peuple",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Joel-03-003",
+      "prompt": "Ils ont tiré mon peuple au ____ ; ils ont donné le jeune garçon pour une prostituée.",
+      "reference": "Joël 3.3",
+      "verse_start": 3,
+      "choices": [
+        "sort",
+        "feu",
+        "fleuve",
+        "commerce"
+      ],
+      "type": "fill_fact",
+      "book_id": "Joel",
+      "explanation": "Joël 3.3 : le peuple de Dieu a été traité comme un objet de tirage au sort.",
+      "difficulty": 2,
+      "passage_hint": "Pensez à la manière dont on décide d'un partage sans choix humain.",
+      "tags": [
+        "peuple",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Joel-03-004",
+      "pairs": [
+        {
+          "left": "Tyr et Sidon",
+          "right": "ont pris l'argent et l'or de Dieu"
+        },
+        {
+          "left": "Les Philistins",
+          "right": "sont interpellés pour leur vengeance"
+        },
+        {
+          "left": "Les enfants de Juda",
+          "right": "ont été vendus aux Javanais"
+        }
+      ],
+      "prompt": "Associez chaque peuple ou lieu cité à ce qui lui est reproché ou attribué dans ces versets.",
+      "reference": "Joël 3.4-5",
+      "verse_start": 4,
+      "type": "match_pairs",
+      "book_id": "Joel",
+      "explanation": "Joël 3.4-6 : Tyr, Sidon et les Philistins sont interpellés, et Juda est vendu aux enfants de Javan.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "nations",
+        "accusation"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 11,
+      "answer": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "id": "Joel-03-005",
+      "items": [
+        "Publier l'appel parmi les nations",
+        "Forger les hoyaux en épées",
+        "Réveiller les héros",
+        "Que le faible dise : je suis fort"
+      ],
+      "prompt": "Remettez dans l'ordre les appels successifs lancés aux nations pour la guerre.",
+      "reference": "Joël 3.9-11",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "Joel",
+      "explanation": "Joël 3.9-10 : l'appel est publié, les héros sont réveillés, puis les outils agricoles sont transformés en armes.",
+      "difficulty": 2,
+      "passage_hint": "Commencez par ce qui est proclamé à l'extérieur avant la préparation concrète.",
+      "tags": [
+        "guerre",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 17,
+      "answer": 1,
+      "id": "Joel-03-006",
+      "prompt": "Selon Joël 3.17, que deviendra Jérusalem ?",
+      "reference": "Joël 3.17",
+      "verse_start": 17,
+      "choices": [
+        "Elle sera détruite par le feu",
+        "Elle sera sainte et les étrangers n'y passeront plus",
+        "Elle sera donnée aux Sabéens",
+        "Elle sera reconstruite par Édom"
+      ],
+      "type": "mcq",
+      "book_id": "Joel",
+      "explanation": "Joël 3.17 : Jérusalem sera sainte et les étrangers n'y passeront plus.",
+      "difficulty": 3,
+      "passage_hint": "Cherchez la promesse concernant la sainteté de la ville.",
+      "tags": [
+        "Jérusalem",
+        "promesse"
       ]
     }
   ]

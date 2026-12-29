@@ -1,512 +1,520 @@
 {
   "book_id": "Jonah",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Jonah-01-001",
-      "book_id": "Jonah",
       "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Jonas 1.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « La parole de l Éternel » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Jonas 1.1 : La parole de l’Éternel fut adressée à Jonas, fils d’Amitthaï, en ces mots:",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Tarsis",
-        "Japho",
-        "Jonas",
-        "Ninive"
-      ]
-    },
-    {
-      "id": "Jonah-01-002",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Jonas 1.4",
-      "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
-      "passage_hint": null,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Jonas 1.4 : Mais l’Éternel fit souffler sur la mer un vent impétueux, et il s’éleva sur la mer une grande tempête. Le navire menaçait de faire naufrage. Juste avant, le texte dit : Et Jonas se leva pour s’enfuir à Tarsis, loin de la face de l’Éternel. Il descendit à Japho, et il trouva un navire qui allait à Tarsis; …",
-      "tags": [
-        "match_pairs"
-      ],
-      "pairs": [
-        {
-          "left": "Mais l Éternel fit",
-          "right": "Le navire menaçait de faire naufrage"
-        },
-        {
-          "left": "Les mariniers eurent peur",
-          "right": "S’endormit profondément"
-        },
-        {
-          "left": "Le pilote s approcha",
-          "right": "Nous ne périrons pas"
-        }
-      ]
-    },
-    {
-      "id": "Jonah-01-003",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Jonas 1.5",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les mariniers eurent peur ils », La parole de l’Éternel fut adressée à Jonas ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Jonas 1.5 : Les mariniers eurent peur, ils implorèrent chacun leur dieu, et ils jetèrent dans la mer les objets qui étaient sur le navire, afin de se le rendre plus léger. Jonas descendit au fond du navire, se coucha, et s’endormit profondément. Juste avant, le texte dit : Mais l’Éternel fit souffler sur la mer un vent impétueux, et il s’éleva sur la mer une grande tempête. Le navire menaçait de faire naufrage.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-01-004",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Jonas 1.6",
-      "difficulty": 1,
-      "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
-      "passage_hint": null,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Jonas 1.6 : Le pilote s’approcha de lui, et lui dit: Pourquoi dors-tu? Lève-toi, invoque ton Dieu! Peut-être voudra-t-il penser à nous, et nous ne périrons pas. Juste avant, le texte dit : Les mariniers eurent peur, ils implorèrent chacun leur dieu, et ils jetèrent dans la mer les objets qui étaient sur le navire, afin de se…",
-      "tags": [
-        "order_events"
-      ],
-      "items": [
-        "Le pilote s’approcha de lui",
-        "Ils se dirent l’un à l’autre",
-        "Ils lui dirent"
-      ]
-    },
-    {
-      "id": "Jonah-01-005",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Jonas 1.7",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Et ils se dirent l » ?",
-      "passage_hint": null,
+      "verse_end": 2,
       "answer": 0,
-      "explanation": "Jonas 1.7 : Et ils se dirent l’un à l’autre: Venez, et tirons au sort, pour savoir qui nous attire ce malheur. Ils tirèrent au sort, et le sort tomba sur Jonas. Juste avant, le texte dit : Le pilote s’approcha de lui, et lui dit: Pourquoi dors-tu? Lève-toi, invoque ton Dieu! Peut-être voudra-t-il penser à nous, et nous ne pé…",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Jonah-01-001",
+      "prompt": "À qui la parole de l'Éternel fut-elle d'abord adressée en premier lieu, dans le livre de Jonas ?",
+      "reference": "Jonas 1.1-2",
+      "verse_start": 1,
       "choices": [
-        "Jonas",
+        "À Jonas, fils d'Amitthaï",
+        "À Élie, fils de Thischbi",
+        "À Amos, berger de Tekoa",
+        "À Michée, fils d'Imla"
+      ],
+      "type": "mcq",
+      "book_id": "Jonah",
+      "explanation": "La parole de l'Éternel fut adressée à Jonas, fils d'Amitthaï (Jonas 1.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "prophète",
+        "vocation"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Jonah-01-002",
+      "prompt": "Vers quelle grande ville l'Éternel envoie-t-il Jonas pour crier contre elle ?",
+      "reference": "Jonas 1.2",
+      "verse_start": 2,
+      "choices": [
         "Ninive",
+        "Babylone",
         "Tarsis",
         "Japho"
-      ]
-    },
-    {
-      "id": "Jonah-01-006",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Jonas 1.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Alors ils lui dirent Dis » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Jonas 1.8 : Alors ils lui dirent: Dis-nous qui nous attire ce malheur. Quelles sont tes affaires, et d’où viens-tu? Quel est ton pays, et de quel peuple es-tu? Juste avant, le texte dit : Et ils se dirent l’un à l’autre: Venez, et tirons au sort, pour savoir qui nous attire ce malheur. Ils tirèrent au sort, et le sort tomba…",
-      "tags": [
-        "mcq"
       ],
-      "choices": [
-        "Je crains l’Éternel",
-        "Qui a fait la mer et la terre",
-        "Ces hommes eurent une grande frayeur",
-        "De quel peuple es-tu"
-      ]
-    },
-    {
-      "id": "Jonah-01-007",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Jonas 1.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il leur répondit Je suis », Qui a fait la mer et la terre ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Jonas 1.9 : Il leur répondit: Je suis Hébreu, et je crains l’Éternel, le Dieu des cieux, qui a fait la mer et la terre. Juste avant, le texte dit : Alors ils lui dirent: Dis-nous qui nous attire ce malheur. Quelles sont tes affaires, et d’où viens-tu? Quel est ton pays, et de quel peu…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-01-008",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Jonas 1.12",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il leur répondit Prenez moi », La parole de l’Éternel fut adressée à Jonas ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Jonas 1.12 : Il leur répondit: Prenez-moi, et jetez-moi dans la mer, et la mer se calmera envers vous; car je sais que c’est moi qui attire sur vous cette grande tempête. Juste avant, le texte dit : Ils lui dirent: Que te ferons-nous, pour que la mer se calme envers nous? Car la mer était de plus en plus orageuse.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-01-009",
-      "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Jonas 1.14",
-      "difficulty": 1,
       "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Alors ils invoquèrent l Éternel » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Jonas 1.14 : Alors ils invoquèrent l’Éternel, et dirent: O Éternel, ne nous fais pas périr à cause de la vie de cet homme, et ne nous charge pas du sang innocent! Car toi, Éternel, tu fais ce que tu veux. Juste avant, le texte dit : Ces hommes ramaient pour gagner la terre, mais ils ne le purent, parce que la mer s’agitait toujours plus contre eux.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La fureur de la mer s’apaisa",
-        "Tu fais ce que tu veux",
-        "Ils prirent Jonas",
-        "Le jetèrent dans la mer"
-      ]
-    },
-    {
-      "id": "Jonah-01-010",
       "book_id": "Jonah",
-      "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Jonas 1.15",
+      "explanation": "Dieu lui ordonne d'aller à Ninive, la grande ville, à cause de sa méchanceté (Jonas 1.2).",
       "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « et le jetèrent dans la » ?",
       "passage_hint": null,
-      "answer": 0,
-      "explanation": "Jonas 1.15 : Puis ils prirent Jonas, et le jetèrent dans la mer. Et la fureur de la mer s’apaisa. Juste avant, le texte dit : Alors ils invoquèrent l’Éternel, et dirent: O Éternel, ne nous fais pas périr à cause de la vie de cet homme, et ne nous charge pas du sa…",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Jonas",
-        "Amitthaï",
-        "Ninive",
-        "Tarsis"
+        "géographie",
+        "mission"
       ]
     },
     {
-      "id": "Jonah-01-011",
-      "book_id": "Jonah",
       "chapter": 1,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Jonas 1.16",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ces hommes furent saisis d », Firent des vœux ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Jonas 1.16 : Ces hommes furent saisis d’une grande crainte de l’Éternel, et ils offrirent un sacrifice à l’Éternel, et firent des vœux. Juste avant, le texte dit : Puis ils prirent Jonas, et le jetèrent dans la mer. Et la fureur de la mer s’apaisa.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-02-012",
-      "book_id": "Jonah",
-      "chapter": 2,
-      "verse_start": 3,
       "verse_end": 3,
-      "reference": "Jonas 2.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il dit Dans ma détresse », La parole de l’Éternel fut adressée à Jonas ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Jonas 2.3 : Il dit: Dans ma détresse, j’ai invoqué l’Éternel, Et il m’a exaucé; Du sein du séjour des morts j’ai crié, Et tu as entendu ma voix. Juste avant, le texte dit : Jonas, dans le ventre du poisson, pria l’Éternel, son Dieu.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-02-013",
-      "book_id": "Jonah",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Jonas 2.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je disais Je suis chassé » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Jonas 2.5 : Je disais: Je suis chassé loin de ton regard! Mais je verrai encore ton saint temple. Juste avant, le texte dit : Tu m’as jeté dans l’abîme, dans le cœur de la mer, Et les courants d’eau m’ont environné; Toutes tes vagues et tous tes flots ont passé s…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Je suis descendu jusqu’aux racines des montagnes",
-        "Je verrai encore ton saint temple",
-        "Les eaux m’ont couvert jusqu’à m’ôter la vie",
-        "Les roseaux ont entouré ma tête"
-      ]
-    },
-    {
-      "id": "Jonah-02-014",
-      "book_id": "Jonah",
-      "chapter": 2,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Jonas 2.6",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les eaux m ont couvert » ?",
-      "passage_hint": null,
       "answer": 0,
-      "explanation": "Jonas 2.6 : Les eaux m’ont couvert jusqu’à m’ôter la vie, L’abîme m’a enveloppé, Les roseaux ont entouré ma tête. Juste avant, le texte dit : Je disais: Je suis chassé loin de ton regard! Mais je verrai encore ton saint temple.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Jonah-01-003",
+      "prompt": "Dans quelle direction Jonas choisit-il de fuir la présence de l'Éternel après avoir reçu sa mission ?",
+      "reference": "Jonas 1.3",
+      "verse_start": 3,
       "choices": [
-        "Les roseaux ont entouré ma tête",
-        "Je suis descendu jusqu’aux racines des montagnes",
-        "Les barres de la terre m’enfermaient pour toujours",
-        "Tu m’as fait remonter vivant de la fosse"
-      ]
-    },
-    {
-      "id": "Jonah-02-015",
-      "book_id": "Jonah",
-      "chapter": 2,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Jonas 2.10",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Pour moi je t offrirai », La parole de l’Éternel fut adressée à Jonas ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Jonas 2.10 : Pour moi, je t’offrirai des sacrifices avec un cri d’actions de grâces, J’accomplirai les vœux que j’ai faits: Le salut vient de l’Éternel. Juste avant, le texte dit : Ceux qui s’attachent à de vaines idoles Éloignent d’eux la miséricorde.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-03-016",
-      "book_id": "Jonah",
-      "chapter": 3,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Jonas 3.2",
-      "difficulty": 1,
+        "Vers Tarsis, en embarquant sur un navire",
+        "Vers Ninive, par la route de terre",
+        "Vers Samarie, à travers le désert",
+        "Vers Jérusalem, pour le temple"
+      ],
       "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « la grande ville et proclames » ?",
+      "book_id": "Jonah",
+      "explanation": "Jonas s'enfuit à Tarsis, descend à Japho et s'embarque sur un navire (Jonas 1.3).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": 3,
-      "explanation": "Jonas 3.2 : Lève-toi, va à Ninive, la grande ville, et proclames-y la publication que je t’ordonne! Juste avant, le texte dit : La parole de l’Éternel fut adressée à Jonas une seconde fois, en ces mots:",
       "tags": [
-        "mcq"
+        "désobéissance",
+        "voyage"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Jonah-01-004",
+      "prompt": "Vrai ou faux : c'est la fuite de Jonas qui provoque la tempête, car les mariniers jettent alors leur cargaison à la mer pour alléger le navire.",
+      "reference": "Jonas 1.4-5",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Jonah",
+      "explanation": "La tempête vient de l'Éternel qui fait souffler un vent impétueux (Jonas 1.4); les marins jettent la cargaison par peur, sans que cela soit la cause de la tempête.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "tempête",
+        "navire"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
       ],
+      "id": "Jonah-01-005",
+      "pairs": [
+        {
+          "left": "Les mariniers",
+          "right": "implorent chacun leur dieu"
+        },
+        {
+          "left": "Jonas",
+          "right": "descend au fond du navire et s'endort"
+        },
+        {
+          "left": "Le pilote",
+          "right": "l'invite à invoquer son Dieu"
+        }
+      ],
+      "prompt": "Associe chaque personnage ou groupe à l'action qu'il accomplit dans le navire pendant la tempête.",
+      "reference": "Jonas 1.5-6",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Jonah",
+      "explanation": "Les mariniers prient leurs dieux, Jonas dort dans la cale et le pilote l'exhorte à invoquer son Dieu (Jonas 1.5-6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "personnages",
+        "tempête"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Jonah-01-006",
+      "items": [
+        "Le sort désigne Jonas",
+        "Jonas avoue qu'il fuit l'Éternel",
+        "Les hommes jettent Jonas à la mer",
+        "La mer s'apaise et les hommes offrent un sacrifice"
+      ],
+      "prompt": "Remets dans l'ordre chronologique les événements qui suivent la découverte de Jonas comme responsable de la tempête.",
+      "reference": "Jonas 1.7-16",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Jonah",
+      "explanation": "Le sort tombe sur Jonas, il avoue sa fuite, est jeté à la mer, puis la mer s'apaise et les hommes sacrifient (Jonas 1.7-16).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "récit",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Jonah-02-001",
+      "prompt": "L'Éternel fit venir un grand ____ pour engloutir Jonas.",
+      "reference": "Jonas 2.1",
+      "verse_start": 1,
       "choices": [
-        "Tarsis",
-        "Japho",
-        "Hébreu",
+        "poisson",
+        "navire",
+        "nuage",
+        "rocher"
+      ],
+      "type": "fill_fact",
+      "book_id": "Jonah",
+      "explanation": "Le texte parle d'un grand poisson qui engloutit Jonas (Jonas 2.1).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "poisson",
+        "engloutissement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Jonah-02-002",
+      "prompt": "Vrai ou faux : Jonas resta dans le ventre du poisson pendant trois jours et trois nuits.",
+      "reference": "Jonas 2.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Jonah",
+      "explanation": "Jonas 2.1 précise qu'il fut dans le ventre du poisson trois jours et trois nuits.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "durée",
+        "poisson"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Jonah-02-003",
+      "prompt": "Depuis le ventre du poisson, à qui Jonas adressa-t-il sa prière ?",
+      "reference": "Jonas 2.2",
+      "verse_start": 2,
+      "choices": [
+        "À l'Éternel, son Dieu",
+        "À Ninive, la grande ville",
+        "Aux marins du navire",
+        "Au roi de Ninive"
+      ],
+      "type": "mcq",
+      "book_id": "Jonah",
+      "explanation": "Jonas pria l'Éternel, son Dieu, du ventre du poisson (Jonas 2.2).",
+      "difficulty": 2,
+      "passage_hint": "Regarde le verset 2 et ce qu'il dit de la prière.",
+      "tags": [
+        "prière"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Jonah-02-004",
+      "pairs": [
+        {
+          "left": "Le poisson",
+          "right": "vomit Jonas sur la terre"
+        },
+        {
+          "left": "Jonas",
+          "right": "est dans le ventre du poisson"
+        },
+        {
+          "left": "L'Éternel",
+          "right": "parle au poisson"
+        }
+      ],
+      "prompt": "Associe chaque élément à ce qui lui correspond dans le récit.",
+      "reference": "Jonas 2.11",
+      "verse_start": 11,
+      "type": "match_pairs",
+      "book_id": "Jonah",
+      "explanation": "Jonas 2.11 relate que l'Éternel parla au poisson, qui vomit Jonas sur la terre.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "récit",
+        "poisson"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Jonah-03-001",
+      "prompt": "À qui la parole de l'Éternel est-elle adressée une seconde fois, avec l'ordre d'aller à Ninive ?",
+      "reference": "Jonas 3.1-2",
+      "verse_start": 1,
+      "choices": [
+        "Élie",
+        "Jonas",
+        "Osée",
+        "Amos"
+      ],
+      "type": "mcq",
+      "book_id": "Jonah",
+      "explanation": "Après l'échec de sa première mission, l'Éternel renouvelle son appel à Jonas (Jonas 3.1-2).",
+      "difficulty": 1,
+      "passage_hint": "Le prophète qui fuyait vers Tarsis reçoit une nouvelle chance.",
+      "tags": [
+        "Jonas",
+        "vocation",
         "Ninive"
       ]
     },
     {
-      "id": "Jonah-03-017",
-      "book_id": "Jonah",
       "chapter": 3,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Jonah-03-002",
+      "prompt": "Combien de temps de marche représente la ville de Ninive, selon le récit ?",
+      "reference": "Jonas 3.3-4",
       "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Jonas 3.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et Jonas se leva et », De trois jours de marche ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Jonas 3.3 : Et Jonas se leva, et alla à Ninive, selon la parole de l’Éternel. Or Ninive était une très grande ville, de trois jours de marche. Juste avant, le texte dit : Lève-toi, va à Ninive, la grande ville, et proclames-y la publication que je t’ordonne!",
+      "choices": [
+        "Une journée",
+        "Trois jours",
+        "Sept jours",
+        "Quarante jours"
+      ],
+      "type": "mcq",
+      "book_id": "Jonah",
+      "explanation": "Ninive est décrite comme une très grande ville, de trois jours de marche (Jonas 3.3).",
+      "difficulty": 2,
+      "passage_hint": "Le texte mesure la taille de la cité, non ses habitants.",
       "tags": [
-        "true_false"
+        "Ninive",
+        "géographie"
       ]
     },
     {
-      "id": "Jonah-03-018",
-      "book_id": "Jonah",
       "chapter": 3,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Jonas 3.4",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "____ fit d’abord dans la ville une journée de marche; il criait et disait: Encore quarante jours, et Ninive est détruite!",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Jonas 3.4 : Jonas fit d’abord dans la ville une journée de marche; il criait et disait: Encore quarante jours, et Ninive est détruite! Juste avant, le texte dit : Et Jonas se leva, et alla à Ninive, selon la parole de l’Éternel. Or Ninive était une très grande ville, de trois jours de marche.",
-      "tags": [
-        "fill_fact"
+      "verse_end": 10,
+      "answer": [
+        2,
+        1,
+        3,
+        0
       ],
+      "id": "Jonah-03-003",
+      "items": [
+        "Dieu voit leur conversion et se repent du mal annoncé",
+        "Le roi se lève de son trône et s'assoit sur la cendre",
+        "Les gens de Ninive croient à Dieu et publient un jeûne",
+        "Le roi ordonne que hommes et bêtes soient couverts de sacs"
+      ],
+      "prompt": "Remets dans l'ordre les réactions qui suivent la prédication de Jonas.",
+      "reference": "Jonas 3.5-10",
+      "verse_start": 5,
+      "type": "order_events",
+      "book_id": "Jonah",
+      "explanation": "Le peuple croit d'abord, puis le roi agit, puis le roi ordonne le jeûne général, et enfin Dieu se repent (Jonas 3.5-10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Ninive",
+        "repentance",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Jonah-03-004",
+      "prompt": "Le roi de Ninive se leva de son trône, ôta son manteau, se couvrit d'un ____ et s'assit sur la cendre.",
+      "reference": "Jonas 3.6-9",
+      "verse_start": 6,
       "choices": [
-        "Japho",
+        "sac",
+        "bouclier",
+        "voile",
+        "turban"
+      ],
+      "type": "fill_fact",
+      "book_id": "Jonah",
+      "explanation": "Le roi se couvre d'un sac en signe de deuil et de repentance (Jonas 3.6).",
+      "difficulty": 2,
+      "passage_hint": "Ce vêtement grossier est un signe de pénitence.",
+      "tags": [
+        "Ninive",
+        "deuil",
+        "repentance"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 10,
+      "answer": true,
+      "id": "Jonah-03-005",
+      "prompt": "Vrai ou faux : Dieu se repent du mal qu'il avait résolu de faire à Ninive, lorsqu'il voit que le peuple revient de sa mauvaise voie.",
+      "reference": "Jonas 3.10",
+      "verse_start": 10,
+      "type": "true_false",
+      "book_id": "Jonah",
+      "explanation": "Voyant leur retour, Dieu se repent du mal annoncé et ne le fait pas (Jonas 3.10).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Dieu",
+        "repentance",
+        "Ninive"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Jonah-04-001",
+      "prompt": "Pourquoi Jonas dit-il qu'il avait fui à Tarsis ?",
+      "reference": "Jonas 4.2",
+      "verse_start": 2,
+      "choices": [
+        "Il craignait que Dieu ne pardonne à Ninive",
+        "Il voulait fonder une nouvelle ville",
+        "Il devait accompagner un marchand de cuivre",
+        "Il cherchait à éviter la persécution des prêtres"
+      ],
+      "type": "mcq",
+      "book_id": "Jonah",
+      "explanation": "Jonas explique qu'il voulait prévenir la miséricorde de Dieu envers Ninive (Jonas 4.2).",
+      "difficulty": 2,
+      "passage_hint": "Relis sa plainte adressée à l'Éternel.",
+      "tags": [
+        "Jonas",
+        "motivation",
+        "miséricorde"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "Jonah-04-002",
+      "prompt": "Où Jonas s'installe-t-il pour observer ce qui va arriver à la ville ?",
+      "reference": "Jonas 4.5",
+      "verse_start": 5,
+      "choices": [
+        "Sur le toit de la maison la plus haute",
+        "À l'orient de la ville, dans une cabane",
+        "Au bord du fleuve Tigre",
+        "Dans une grotte au sommet d'une colline"
+      ],
+      "type": "mcq",
+      "book_id": "Jonah",
+      "explanation": "Jonas sort de la ville, s'assoit à l'orient et se fait une cabane (Jonas 4.5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Jonas",
+        "lieu",
+        "cabane"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Jonah-04-003",
+      "items": [
+        "Dieu fait croître un ricin qui fait de l'ombre à Jonas",
+        "Dieu envoie un ver qui pique le ricin",
+        "Le ricin sèche",
+        "Dieu fait souffler un vent chaud d'orient"
+      ],
+      "prompt": "Remets dans l'ordre les événements survenus après que Jonas s'est installé hors de la ville.",
+      "reference": "Jonas 4.6-8",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Jonah",
+      "explanation": "Le ricin pousse, puis le ver le pique, il sèche, et enfin le vent brûlant se lève (Jonas 4.6-8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jonas",
+        "chronologie",
+        "ricin"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Jonah-04-004",
+      "pairs": [
+        {
+          "left": "Le ricin",
+          "right": "objet de la pitié de Jonas"
+        },
+        {
+          "left": "Le ver",
+          "right": "cause de la mort du ricin"
+        },
+        {
+          "left": "Ninive",
+          "right": "ville dont Dieu a pitié"
+        }
+      ],
+      "prompt": "Associe chaque élément de la leçon de Dieu à Jonas à sa fonction dans le récit.",
+      "reference": "Jonas 4.9-10",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Jonah",
+      "explanation": "Dieu oppose la compassion de Jonas pour le ricin à sa propre miséricorde pour Ninive (Jonas 4.10-11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jonas",
+        "leçon",
+        "miséricorde"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 11,
+      "answer": true,
+      "id": "Jonah-04-005",
+      "prompt": "Vrai ou faux : Dieu dit à Jonas qu'il y a dans Ninive plus de cent vingt mille personnes qui ne savent pas distinguer leur droite de leur gauche.",
+      "reference": "Jonas 4.11",
+      "verse_start": 11,
+      "type": "true_false",
+      "book_id": "Jonah",
+      "explanation": "Dieu mentionne ce nombre de personnes ignorantes du bien et du mal à Ninive (Jonas 4.11).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
         "Jonas",
         "Ninive",
-        "Tarsis"
-      ]
-    },
-    {
-      "id": "Jonah-03-019",
-      "book_id": "Jonah",
-      "chapter": 3,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Jonas 3.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « La chose parvint au roi », La parole de l’Éternel fut adressée à Jonas ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Jonas 3.6 : La chose parvint au roi de Ninive; il se leva de son trône, ôta son manteau, se couvrit d’un sac, et s’assit sur la cendre. Juste avant, le texte dit : Les gens de Ninive crurent à Dieu, ils publièrent un jeûne, et se revêtirent de sacs, depuis les plus grands jusqu’aux plus petits.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-03-020",
-      "book_id": "Jonah",
-      "chapter": 3,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Jonas 3.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Que les hommes et les » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Jonas 3.8 : Que les hommes et les bêtes soient couverts de sacs, qu’ils crient à Dieu avec force, et qu’ils reviennent tous de leur mauvaise voie et des actes de violence dont leurs mains sont coupables! Juste avant, le texte dit : Et il fit faire dans Ninive cette publication, par ordre du roi et de ses grands; Que les hommes et les bêtes, les bœufs et les brebis, n…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "En sorte que nous ne périssions point",
-        "Qu’ils crient à Dieu avec force",
-        "Qui sait si Dieu ne reviendra pas et ne se repentira pas",
-        "S’il ne renoncera pas à son ardente colère"
-      ]
-    },
-    {
-      "id": "Jonah-03-021",
-      "book_id": "Jonah",
-      "chapter": 3,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Jonas 3.9",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Qui sait si Dieu ne » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Jonas 3.9 : Qui sait si Dieu ne reviendra pas et ne se repentira pas, et s’il ne renoncera pas à son ardente colère, en sorte que nous ne périssions point? Juste avant, le texte dit : Que les hommes et les bêtes soient couverts de sacs, qu’ils crient à Dieu avec force, et qu’ils reviennent tous de leur mauvaise voie et …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "En sorte que nous ne périssions point",
-        "Dieu se repentit du mal qu’il avait résolu de leur faire",
-        "Il ne le fit pas",
-        "Cela déplut fort à Jonas"
-      ]
-    },
-    {
-      "id": "Jonah-03-022",
-      "book_id": "Jonah",
-      "chapter": 3,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Jonas 3.10",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Dieu vit qu ils agissaient », Il ne le fit pas ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Jonas 3.10 : Dieu vit qu’ils agissaient ainsi et qu’ils revenaient de leur mauvaise voie. Alors Dieu se repentit du mal qu’il avait résolu de leur faire, et il ne le fit pas. Juste avant, le texte dit : Qui sait si Dieu ne reviendra pas et ne se repentira pas, et s’il ne renoncera pas à son ardente colère, en sorte que nous ne périssions …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Jonah-04-023",
-      "book_id": "Jonah",
-      "chapter": 4,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Jonas 4.1",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Cela déplut fort à ____, et il fut irrité.",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Jonas 4.1 : Cela déplut fort à Jonas, et il fut irrité. Juste avant, le texte dit : Dieu vit qu’ils agissaient ainsi et qu’ils revenaient de leur mauvaise voie. Alors Dieu se repentit du mal qu’il avait résolu de leur fai…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Ninive",
-        "Tarsis",
-        "Japho",
-        "Jonas"
-      ]
-    },
-    {
-      "id": "Jonah-04-024",
-      "book_id": "Jonah",
-      "chapter": 4,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Jonas 4.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Maintenant Éternel prends moi donc », La parole de l’Éternel fut adressée à Jonas ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Jonas 4.3 : Maintenant, Éternel, prends-moi donc la vie, car la mort m’est préférable à la vie. Juste avant, le texte dit : Il implora l’Éternel, et il dit: Ah! Éternel, n’est-ce pas ce que je disais quand j’étais encore dans mon pays? C’est ce que je voulais p…",
-      "tags": [
-        "true_false"
+        "chiffres"
       ]
     }
   ]

@@ -1,512 +1,519 @@
 {
   "book_id": "Hab",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Hab-01-001",
-      "book_id": "Hab",
       "chapter": 1,
-      "verse_start": 1,
       "verse_end": 1,
+      "answer": 0,
+      "id": "Hab-01-001",
+      "prompt": "À qui fut révélé l'oracle qui ouvre le livre d'Habacuc ?",
       "reference": "Habacuc 1.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Oracle révélé à » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Habacuc 1.1 : Oracle révélé à Habacuc, le prophète.",
-      "tags": [
-        "mcq"
-      ],
+      "verse_start": 1,
       "choices": [
-        "Théman",
-        "Paran",
-        "Habacuc",
-        "Liban"
+        "Au prophète Habacuc",
+        "Au roi Ézéchias",
+        "Au prophète Jonas",
+        "À la reine Esther"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "Le livre s'ouvre sur « l'oracle révélé à Habacuc, le prophète » (Habacuc 1.1).",
+      "difficulty": 1,
+      "passage_hint": "Le premier verset présente l'auteur du message.",
+      "tags": [
+        "introduction",
+        "prophète"
       ]
     },
     {
-      "id": "Hab-01-002",
-      "book_id": "Hab",
       "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Habacuc 1.4",
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Hab-01-002",
+      "prompt": "Quelle plainte le prophète adresse-t-il à l'Éternel au début de sa prière ?",
+      "reference": "Habacuc 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Il lui demande jusqu'à quand il restera sans répondre à ses appels contre la violence",
+        "Il lui demande de rebâtir le temple détruit",
+        "Il lui demande de bénir les récoltes de son peuple",
+        "Il lui demande de rappeler les exilés d'Égypte"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "Habacuc s'écrie : « Jusqu'à quand, ô Éternel ?… Tu ne secours pas ! » (Habacuc 1.2).",
       "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
-      "passage_hint": null,
+      "passage_hint": "Regarde la plainte exprimée au verset 2.",
+      "tags": [
+        "plainte",
+        "prière"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": false,
+      "id": "Hab-01-003",
+      "prompt": "Vrai ou faux : selon Habacuc 1.4, la loi a encore de la vie et la justice de la force, mais le méchant échoue toujours face au juste.",
+      "reference": "Habacuc 1.3-4",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Hab",
+      "explanation": "Habacuc 1.4 affirme au contraire que la loi n'a plus de vie, la justice plus de force, et que le méchant triomphe du juste.",
+      "difficulty": 2,
+      "passage_hint": "Compare ce que dit le verset 4 avec l'affirmation proposée.",
+      "tags": [
+        "justice",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "Hab-01-004",
+      "prompt": "Quel peuple l'Éternel déclare-t-il susciter comme instrument de son jugement ?",
+      "reference": "Habacuc 1.6-8",
+      "verse_start": 6,
+      "choices": [
+        "Les Chaldéens",
+        "Les Philistins",
+        "Les Assyriens de Ninive",
+        "Les Moabites"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "L'Éternel annonce : « Voici, je vais susciter les Chaldéens » (Habacuc 1.6).",
+      "difficulty": 2,
+      "passage_hint": "Le verset 6 nomme directement ce peuple.",
+      "tags": [
+        "jugement",
+        "peuples"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 11,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Habacuc 1.4 : Aussi la loi n’a point de vie, La justice n’a point de force; Car le méchant triomphe du juste, Et l’on rend des jugements iniques. Juste avant, le texte dit : Pourquoi me fais-tu voir l’iniquité, Et contemples-tu l’injustice? Pourquoi l’oppression et la violence sont-elles devant moi? Il y a des…",
-      "tags": [
-        "match_pairs"
-      ],
+      "id": "Hab-01-005",
       "pairs": [
         {
-          "left": "Aussi la loi n",
-          "right": "L’on rend des jugements iniques"
+          "left": "Les chevaux du peuple envahisseur",
+          "right": "Plus rapides que les léopards"
         },
         {
-          "left": "Jetez les yeux parmi",
-          "right": "Que vous ne croiriez pas si on la racontait"
+          "left": "Les cavaliers",
+          "right": "Arrivent de loin comme l'aigle sur sa proie"
         },
         {
-          "left": "Voici je vais susciter",
-          "right": "Pour s’emparer de demeures qui ne sont pas à lui"
+          "left": "Les rois",
+          "right": "Sont l'objet de moqueries de l'envahisseur"
         }
-      ]
-    },
-    {
-      "id": "Hab-01-003",
-      "book_id": "Hab",
-      "chapter": 1,
+      ],
+      "prompt": "Associe chaque image du passage à ce qu'elle désigne.",
+      "reference": "Habacuc 1.5-11",
       "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Habacuc 1.5",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Jetez les yeux parmi les », Oracle révélé à Habacuc ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Habacuc 1.5 : Jetez les yeux parmi les nations, regardez, Et soyez saisis d’étonnement, d’épouvante! Car je vais faire en vos jours une œuvre, Que vous ne croiriez pas si on la racontait. Juste avant, le texte dit : Aussi la loi n’a point de vie, La justice n’a point de force; Car le méchant triomphe du juste, Et l’on rend des jugements iniques.",
+      "type": "match_pairs",
+      "book_id": "Hab",
+      "explanation": "Habacuc 1.8 compare les chevaux aux léopards et les cavaliers à l'aigle ; Habacuc 1.10 dit qu'il se moque des rois.",
+      "difficulty": 2,
+      "passage_hint": "Relis les versets 8 à 10 pour les images utilisées.",
       "tags": [
-        "true_false"
+        "images",
+        "chaldéens"
       ]
     },
     {
-      "id": "Hab-01-004",
-      "book_id": "Hab",
       "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Habacuc 1.6",
-      "difficulty": 1,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Hab-01-006",
+      "items": [
+        "Dieu est trop pur pour voir le mal",
+        "Le méchant dévore celui qui est plus juste que lui",
+        "Habacuc interroge Dieu sur son silence",
+        "L'homme est traité comme les poissons de la mer"
+      ],
+      "prompt": "Remets dans l'ordre les éléments de la plainte de Habacuc telle qu'elle apparaît dans ces versets.",
+      "reference": "Habacuc 1.13-14",
+      "verse_start": 13,
       "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "book_id": "Hab",
+      "explanation": "Habacuc 1.13 pose la pureté de Dieu, puis la question sur le silence face au méchant ; 1.14 compare ensuite l'homme aux poissons.",
+      "difficulty": 3,
+      "passage_hint": "Suis l'argument du prophète verset par verset.",
+      "tags": [
+        "argument",
+        "plainte"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Hab-02-001",
+      "prompt": "Mais le juste vivra par sa ____.",
+      "reference": "Habacuc 2.4",
+      "verse_start": 4,
+      "choices": [
+        "foi",
+        "force",
+        "sagesse",
+        "richesse"
+      ],
+      "type": "fill_fact",
+      "book_id": "Hab",
+      "explanation": "Le verset central du livre affirme que le juste vit par la foi (Habacuc 2.4).",
+      "difficulty": 2,
+      "passage_hint": "Chercher la phrase qui résume la pensée centrale de Habacuc.",
+      "tags": [
+        "foi",
+        "justice",
+        "vie"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Hab-02-002",
+      "prompt": "Vrai ou faux : le prophète se tient sur la tour pour attendre la réponse de Dieu.",
+      "reference": "Habacuc 2.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Hab",
+      "explanation": "Habacuc déclare qu'il se tient sur la tour et veille pour voir ce que l'Éternel lui dira (Habacuc 2.1).",
+      "difficulty": 1,
       "passage_hint": null,
+      "tags": [
+        "prophète",
+        "attente",
+        "veille"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Hab-02-003",
+      "prompt": "Quel ordre Dieu donne-t-il à Habacuc pour que la vision soit transmise ?",
+      "reference": "Habacuc 2.2",
+      "verse_start": 2,
+      "choices": [
+        "Écris la vision et grave-la sur des tables",
+        "Va proclamer la vision sur la place publique",
+        "Cache la vision jusqu'au temps fixé",
+        "Chante la vision accompagné de la harpe"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "Dieu ordonne d'écrire la prophétie et de la graver sur des tables, afin qu'on la lise couramment (Habacuc 2.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "ordre divin",
+        "écriture",
+        "révélation"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Hab-02-004",
+      "prompt": "Selon Habacuc 2.3, que doit faire le lecteur si la prophétie tarde à s'accomplir ?",
+      "reference": "Habacuc 2.3",
+      "verse_start": 3,
+      "choices": [
+        "L'interpréter selon ses propres idées",
+        "Attendre, car elle s'accomplira certainement",
+        "La réécrire pour en accélérer l'accomplissement",
+        "Abandonner la foi en attendant un signe"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "Le texte dit : si elle tarde, attends-la, car elle s'accomplira certainement (Habacuc 2.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "patience",
+        "accomplissement",
+        "promesse"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 5,
+      "answer": 1,
+      "id": "Hab-02-005",
+      "prompt": "Quel trait caractérise, dans ce verset, celui qui ne demeure jamais tranquille et veut tout attirer à lui ?",
+      "reference": "Habacuc 2.5",
+      "verse_start": 5,
+      "choices": [
+        "La générosité envers les pauvres",
+        "L'orgueil qui l'emporte sur tout",
+        "La crainte de l'Éternel",
+        "La sagesse du conseiller"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "L'orgueilleux, comparé à un homme ivre et insatiable, attire à lui toutes les nations (Habacuc 2.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "orgueil",
+        "nations",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 9,
+      "answer": 1,
+      "id": "Hab-02-006",
+      "prompt": "Pourquoi celui qui amasse des gains iniques veut-il placer son nid dans un lieu élevé ?",
+      "reference": "Habacuc 2.9",
+      "verse_start": 9,
+      "choices": [
+        "Pour observer les étoiles et les saisons",
+        "Pour se garantir de la main du malheur",
+        "Pour mieux entendre les plaintes du peuple",
+        "Pour bâtir un temple à une divinité"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "Il veut se garantir de la main du malheur en se mettant hors d'atteinte (Habacuc 2.9).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "richesse",
+        "malheur",
+        "sécurité illusoire"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 19,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Habacuc 1.6 : Voici, je vais susciter les Chaldéens, Peuple furibond et impétueux, Qui traverse de vastes étendues de pays, Pour s’emparer de demeures qui ne sont pas à lui. Juste avant, le texte dit : Jetez les yeux parmi les nations, regardez, Et soyez saisis d’étonnement, d’épouvante! Car je vais faire en vos jours une œuvre, Que vous…",
-      "tags": [
-        "order_events"
+      "id": "Hab-02-007",
+      "pairs": [
+        {
+          "left": "image taillée",
+          "right": "ouvrier qui la fabrique"
+        },
+        {
+          "left": "idole muette",
+          "right": "absence de souffle"
+        },
+        {
+          "left": "bois et pierre",
+          "right": "appel vain à se lever"
+        }
       ],
-      "items": [
-        "Je vais susciter les Chaldéens",
-        "Il est terrible et formidable",
-        "Ses chevaux sont plus rapides que les léopards"
-      ]
-    },
-    {
-      "id": "Hab-01-005",
-      "book_id": "Hab",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Habacuc 1.7",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il est terrible et formidable » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Habacuc 1.7 : Il est terrible et formidable; De lui seul viennent son droit et sa grandeur. Juste avant, le texte dit : Voici, je vais susciter les Chaldéens, Peuple furibond et impétueux, Qui traverse de vastes étendues de pays, Pour s’emparer de demeures …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "De lui seul viennent son droit et sa grandeur",
-        "Ses chevaux sont plus rapides que les léopards",
-        "Plus agiles que les loups du soir",
-        "Ses cavaliers s’avancent avec orgueil"
-      ]
-    },
-    {
-      "id": "Hab-01-006",
-      "book_id": "Hab",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Habacuc 1.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ses chevaux sont plus rapides » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Habacuc 1.8 : Ses chevaux sont plus rapides que les léopards, Plus agiles que les loups du soir, Et ses cavaliers s’avancent avec orgueil; Ses cavaliers arrivent de loin, Ils volent comme l’aigle qui fond sur sa proie. Juste avant, le texte dit : Il est terrible et formidable; De lui seul viennent son droit et sa grandeur.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Tout ce peuple vient pour se livrer au pillage",
-        "Ses regards avides se portent en avant",
-        "Il assemble des prisonniers comme du sable",
-        "Ils volent comme l’aigle qui fond sur sa proie"
-      ]
-    },
-    {
-      "id": "Hab-01-007",
-      "book_id": "Hab",
-      "chapter": 1,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Habacuc 1.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Tout ce peuple vient pour », Il assemble des prisonniers comme du sable ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Habacuc 1.9 : Tout ce peuple vient pour se livrer au pillage; Ses regards avides se portent en avant, Et il assemble des prisonniers comme du sable. Juste avant, le texte dit : Ses chevaux sont plus rapides que les léopards, Plus agiles que les loups du soir, Et ses cavaliers s’avancent avec orgueil; Ses cavalier…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Hab-01-008",
-      "book_id": "Hab",
-      "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Habacuc 1.15",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il les fait tous monter » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Habacuc 1.15 : Il les fait tous monter avec l’hameçon, Il les attire dans son filet, Il les assemble dans ses rets: Aussi est-il dans la joie et dans l’allégresse. Juste avant, le texte dit : Traiterais-tu l’homme comme les poissons de la mer, Comme le reptile qui n’a point de maître?",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Aussi est-il dans la joie et dans l’allégresse",
-        "C’est pourquoi il sacrifie à son filet",
-        "Il offre de l’encens à ses rets",
-        "Par eux sa portion est grasse"
-      ]
-    },
-    {
-      "id": "Hab-01-009",
-      "book_id": "Hab",
-      "chapter": 1,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Habacuc 1.16",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « C est pourquoi il sacrifie », Sa nourriture succulente ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Habacuc 1.16 : C’est pourquoi il sacrifie à son filet, Il offre de l’encens à ses rets; Car par eux sa portion est grasse, Et sa nourriture succulente. Juste avant, le texte dit : Il les fait tous monter avec l’hameçon, Il les attire dans son filet, Il les assemble dans ses rets: Aussi est-il dans la joie et dans l’…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Hab-02-010",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Habacuc 2.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel m adressa la », Oracle révélé à Habacuc ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Habacuc 2.2 : L’Éternel m’adressa la parole, et il dit: Écris la prophétie: Grave-la sur des tables, Afin qu’on la lise couramment. Juste avant, le texte dit : J’étais à mon poste, Et je me tenais sur la tour; Je veillais, pour voir ce que l’Éternel me dirait, Et ce que je répliquerais après ma p…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Hab-02-011",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Habacuc 2.4",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Voici son âme s est » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Habacuc 2.4 : Voici, son âme s’est enflée, elle n’est pas droite en lui; Mais le juste vivra par sa foi. Juste avant, le texte dit : Car c’est une prophétie dont le temps est déjà fixé, Elle marche vers son terme, et elle ne mentira pas; Si elle tarde, attends-la, Car e…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "L’orgueilleux ne demeure pas tranquille",
-        "Il élargit sa bouche comme le séjour des morts",
-        "Le juste vivra par sa foi",
-        "Pareil à celui qui est ivre et arrogant"
-      ]
-    },
-    {
-      "id": "Hab-02-012",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Habacuc 2.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Pareil à celui qui est » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Habacuc 2.5 : Pareil à celui qui est ivre et arrogant, L’orgueilleux ne demeure pas tranquille; Il élargit sa bouche comme le séjour des morts, Il est insatiable comme la mort; Il attire à lui toutes les nations, Il assemble auprès de lui tous les peuples. Juste avant, le texte dit : Voici, son âme s’est enflée, elle n’est pas droite en lui; Mais le juste vivra par sa foi.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Malheur à celui qui accumule ce qui n’est pas à lui",
-        "Il assemble auprès de lui tous les peuples",
-        "Ne sera-t-il pas pour tous un sujet de sarcasme",
-        "De railleries et d’énigmes"
-      ]
-    },
-    {
-      "id": "Hab-02-013",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Habacuc 2.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ne sera t il pas », … Malheur à celui qui augmente le fardeau de ses dettes ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Habacuc 2.6 : Ne sera-t-il pas pour tous un sujet de sarcasme, De railleries et d’énigmes? On dira: Malheur à celui qui accumule ce qui n’est pas à lui! Jusques à quand?… Malheur à celui qui augmente le fardeau de ses dettes! Juste avant, le texte dit : Pareil à celui qui est ivre et arrogant, L’orgueilleux ne demeure pas tranquille; Il élargit sa bouche comme le séjour des morts, Il est …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Hab-02-014",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Habacuc 2.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « à celui qui amasse pour », Oracle révélé à Habacuc ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Habacuc 2.9 : Malheur à celui qui amasse pour sa maison des gains iniques, Afin de placer son nid dans un lieu élevé, Pour se garantir de la main du malheur! Juste avant, le texte dit : Parce que tu as pillé beaucoup de nations, Tout le reste des peuples te pillera; Car tu as répandu le sang des hommes, Tu as commis des v…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Hab-02-015",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Habacuc 2.11",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car la pierre crie du » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Habacuc 2.11 : Car la pierre crie du milieu de la muraille, Et le bois qui lie la charpente lui répond. Juste avant, le texte dit : C’est l’opprobre de ta maison que tu as résolu, En détruisant des peuples nombreux, Et c’est contre toi-même que tu as péché.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Malheur à celui qui bâtit une ville avec le sang",
-        "Qui fonde une ville avec l’iniquité",
-        "Quand l’Éternel des armées l’a résolu",
-        "Le bois qui lie la charpente lui répond"
-      ]
-    },
-    {
-      "id": "Hab-02-016",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Habacuc 2.12",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Malheur à celui qui bâtit » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Habacuc 2.12 : Malheur à celui qui bâtit une ville avec le sang, Qui fonde une ville avec l’iniquité! Juste avant, le texte dit : Car la pierre crie du milieu de la muraille, Et le bois qui lie la charpente lui répond.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Les peuples travaillent pour le feu",
-        "Les nations se fatiguent en vain",
-        "Qui fonde une ville avec l’iniquité",
-        "Quand l’Éternel des armées l’a résolu"
-      ]
-    },
-    {
-      "id": "Hab-02-017",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Habacuc 2.13",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Voici quand l Éternel des », Les nations se fatiguent en vain ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Habacuc 2.13 : Voici, quand l’Éternel des armées l’a résolu, Les peuples travaillent pour le feu, Les nations se fatiguent en vain. Juste avant, le texte dit : Malheur à celui qui bâtit une ville avec le sang, Qui fonde une ville avec l’iniquité!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Hab-02-018",
-      "book_id": "Hab",
-      "chapter": 2,
+      "prompt": "Associez chaque élément à ce qu'il représente dans la critique des idoles.",
+      "reference": "Habacuc 2.18-19",
       "verse_start": 18,
+      "type": "match_pairs",
+      "book_id": "Hab",
+      "explanation": "Habacuc se moque des idoles faites de main d'homme, sans esprit ni parole (Habacuc 2.18-19).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "idolâtrie",
+        "critique",
+        "mensonge"
+      ]
+    },
+    {
+      "chapter": 3,
       "verse_end": 18,
-      "reference": "Habacuc 2.18",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « A quoi sert une image » ?",
-      "passage_hint": null,
       "answer": 0,
-      "explanation": "Habacuc 2.18 : A quoi sert une image taillée, pour qu’un ouvrier la taille? A quoi sert une image en fonte et qui enseigne le mensonge, Pour que l’ouvrier qui l’a faite place en elle sa confiance, Tandis qu’il fabrique des idoles muettes? Juste avant, le texte dit : Car les violences contre le Liban retomberont sur toi, Et les ravages des bêtes t’effraieront, Parce que tu as répandu le sang des hommes…",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Hab-03-001",
+      "prompt": "Malgré la ruine des cultures, Habacuc déclare vouloir se réjouir en l'Éternel, le Dieu de son ____.",
+      "reference": "Habacuc 3.17-18",
+      "verse_start": 17,
       "choices": [
-        "Tandis qu’il fabrique des idoles muettes",
-        "Malheur à celui qui dit au bois",
-        "A une pierre muette",
-        "Elle est garnie d’or et d’argent"
-      ]
-    },
-    {
-      "id": "Hab-02-019",
-      "book_id": "Hab",
-      "chapter": 2,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "Habacuc 2.20",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel est dans son », Que toute la terre fasse silence devant lui ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Habacuc 2.20 : L’Éternel est dans son saint temple. Que toute la terre fasse silence devant lui! Juste avant, le texte dit : Malheur à celui qui dit au bois: Lève-toi! A une pierre muette: Réveille-toi! Donnera-t-elle instruction? Voici, elle est garnie d’or et …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Hab-03-020",
-      "book_id": "Hab",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Habacuc 3.1",
-      "difficulty": 1,
+        "salut",
+        "trésor",
+        "pays",
+        "temple"
+      ],
       "type": "fill_fact",
-      "prompt": "Prière d’____, le prophète. (Sur le mode des complaintes.)",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Habacuc 3.1 : Prière d’Habacuc, le prophète. (Sur le mode des complaintes.) Juste avant, le texte dit : L’Éternel est dans son saint temple. Que toute la terre fasse silence devant lui!",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Habacuc",
-        "Liban",
-        "Théman",
-        "Paran"
-      ]
-    },
-    {
-      "id": "Hab-03-021",
       "book_id": "Hab",
-      "chapter": 3,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Habacuc 3.3",
+      "explanation": "Habacuc 3.18 affirme qu'il se réjouira dans le Dieu de son salut, même lorsque le figuier ne fleurit plus.",
       "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Dieu vient de Théman Le », Oracle révélé à Habacuc ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Habacuc 3.3 : Dieu vient de Théman, Le Saint vient de la montagne de Paran… — Pause. Sa majesté couvre les cieux, Et sa gloire remplit la terre. Juste avant, le texte dit : Éternel, j’ai entendu ce que tu as annoncé, je suis saisi de crainte. Accomplis ton œuvre dans le cours des années, ô Éternel! Dans le co…",
+      "passage_hint": "Hab 3.18",
       "tags": [
-        "true_false"
+        "joie",
+        "foi"
       ]
     },
     {
-      "id": "Hab-03-022",
-      "book_id": "Hab",
       "chapter": 3,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Habacuc 3.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Devant lui marche la » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Habacuc 3.5 : Devant lui marche la peste, Et la peste est sur ses traces. Juste avant, le texte dit : C’est comme l’éclat de la lumière; Des rayons partent de sa main; Là réside sa force.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La peste est sur ses traces",
-        "De l’œil il mesure la terre",
-        "Il fait trembler les nations",
-        "Les montagnes éternelles se brisent"
-      ]
-    },
-    {
-      "id": "Hab-03-023",
-      "book_id": "Hab",
-      "chapter": 3,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Habacuc 3.6",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il s arrête et de » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Habacuc 3.6 : Il s’arrête, et de l’œil il mesure la terre; Il regarde, et il fait trembler les nations; Les montagnes éternelles se brisent, Les collines antiques s’abaissent; Les sentiers d’autrefois s’ouvrent devant lui. Juste avant, le texte dit : Devant lui marche la peste, Et la peste est sur ses traces.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Je vois dans la détresse les tentes de l’Éthiopie",
-        "Les tentes du pays de Madian sont dans l’épouvante",
-        "L’Éternel est-il irrité contre les fleuves",
-        "Les sentiers d’autrefois s’ouvrent devant lui"
-      ]
-    },
-    {
-      "id": "Hab-03-024",
-      "book_id": "Hab",
-      "chapter": 3,
-      "verse_start": 7,
       "verse_end": 7,
+      "answer": false,
+      "id": "Hab-03-002",
+      "prompt": "Vrai ou faux : Dans la vision d'Habacuc 3.7, ce sont les tentes de Madian qui sont dans la détresse et celles de l'Éthiopie dans l'épouvante.",
       "reference": "Habacuc 3.7",
-      "difficulty": 1,
+      "verse_start": 7,
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je vois dans la détresse », Les tentes du pays de Madian sont dans l’épouvante ?",
+      "book_id": "Hab",
+      "explanation": "Habacuc 3.7 dit l'inverse : ce sont les tentes de l'Éthiopie qui sont dans la détresse et celles de Madian dans l'épouvante.",
+      "difficulty": 1,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Habacuc 3.7 : Je vois dans la détresse les tentes de l’Éthiopie, Et les tentes du pays de Madian sont dans l’épouvante. Juste avant, le texte dit : Il s’arrête, et de l’œil il mesure la terre; Il regarde, et il fait trembler les nations; Les montagnes éternelles se brisent, Les collin…",
       "tags": [
-        "true_false"
+        "nations",
+        "détail"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 19,
+      "answer": false,
+      "id": "Hab-03-003",
+      "prompt": "Vrai ou faux : Selon Habacuc 3.19, l'Éternel rend les pieds du prophète semblables à ceux des lions pour qu'il puisse marcher sur les hauts lieux.",
+      "reference": "Habacuc 3.19",
+      "verse_start": 19,
+      "type": "true_false",
+      "book_id": "Hab",
+      "explanation": "Le verset compare les pieds aux pieds des biches, et non des lions.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "image",
+        "cantique"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Hab-03-004",
+      "pairs": [
+        {
+          "left": "Crainte",
+          "right": "saisi devant ce qu'il a entendu"
+        },
+        {
+          "left": "Œuvre de Dieu",
+          "right": "qu'elle s'accomplisse dans les années"
+        },
+        {
+          "left": "Colère divine",
+          "right": "le souvenir de la compassion"
+        }
+      ],
+      "prompt": "Associe chaque élément de la prière d'Habacuc 3.2 à sa demande ou à son sentiment.",
+      "reference": "Habacuc 3.2",
+      "verse_start": 2,
+      "type": "match_pairs",
+      "book_id": "Hab",
+      "explanation": "Habacuc 3.2 associe la crainte, la prière pour l'œuvre divine et l'appel à la compassion au milieu de la colère.",
+      "difficulty": 2,
+      "passage_hint": "Hab 3.2",
+      "tags": [
+        "prière",
+        "vocabulaire"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Hab-03-005",
+      "prompt": "Dans Habacuc 3.4, à quoi la splendeur de Dieu est-elle comparée ?",
+      "reference": "Habacuc 3.4",
+      "verse_start": 4,
+      "choices": [
+        "À l'éclat de la lumière",
+        "Au tonnerre des montagnes",
+        "À la mer agitée",
+        "Au feu du sacrifice"
+      ],
+      "type": "mcq",
+      "book_id": "Hab",
+      "explanation": "Habacuc 3.4 compare la manifestation divine à « l'éclat de la lumière », avec des rayons qui partent de sa main.",
+      "difficulty": 2,
+      "passage_hint": "Hab 3.4",
+      "tags": [
+        "image",
+        "théophanie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Hab-03-006",
+      "items": [
+        "Il regarde et fait trembler les nations",
+        "Il s'arrête et mesure la terre de l'œil",
+        "Les collines antiques s'abaissent",
+        "Les sentiers d'autrefois s'ouvrent devant lui"
+      ],
+      "prompt": "Remets dans l'ordre les actions de Dieu décrites en Habacuc 3.6.",
+      "reference": "Habacuc 3.6",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Hab",
+      "explanation": "Habacuc 3.6 décrit d'abord l'arrêt et le regard de Dieu, puis ses effets sur les nations et sur le relief.",
+      "difficulty": 2,
+      "passage_hint": "Observe les verbes successifs du verset.",
+      "tags": [
+        "Dieu",
+        "théophanie",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Hab-03-007",
+      "items": [
+        "Le prophète voit les tentes de l'Éthiopie dans la détresse",
+        "Les tentes du pays de Madian sont dans l'épouvante",
+        "Le prophète déclare voir ces scènes dans sa vision"
+      ],
+      "prompt": "Remets dans l'ordre les éléments de la vision d'Habacuc 3.7 en partant de ce que le prophète voit en premier.",
+      "reference": "Habacuc 3.7",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Hab",
+      "explanation": "Le verset commence par « Je vois », puis décrit l'Éthiopie avant de mentionner la terreur de Madian.",
+      "difficulty": 2,
+      "passage_hint": "Lis le début du verset et l'ordre des peuples cités.",
+      "tags": [
+        "vision",
+        "nations",
+        "ordre"
       ]
     }
   ]

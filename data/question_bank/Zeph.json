@@ -1,500 +1,506 @@
 {
   "book_id": "Zeph",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Zeph-01-001",
-      "book_id": "Zeph",
       "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Sophonie 1.2",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Dit l Éternel » ?",
-      "passage_hint": null,
+      "verse_end": 1,
       "answer": 1,
-      "explanation": "Sophonie 1.2 : Je détruirai tout sur la face de la terre, Dit l’Éternel. Juste avant, le texte dit : La parole de l’Éternel qui fut adressée à Sophonie, fils de Cuschi, fils de Guedalia, fils d’Amaria, fils d’Ézéchias, au temps de Josias,…",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Zeph-01-001",
+      "prompt": "Sous quel roi de Juda la parole de l'Éternel fut-elle adressée à Sophonie ?",
+      "reference": "Sophonie 1.1",
+      "verse_start": 1,
       "choices": [
-        "Les objets de scandale",
-        "Je détruirai tout sur la face de la terre",
-        "Je détruirai les hommes et les bêtes",
-        "Les oiseaux du ciel et les poissons de la mer"
-      ]
-    },
-    {
-      "id": "Zeph-01-002",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Sophonie 1.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et les bêtes Les oiseaux », J’exterminerai les hommes de la face de la terre ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Sophonie 1.3 : Je détruirai les hommes et les bêtes, Les oiseaux du ciel et les poissons de la mer, Les objets de scandale, et les méchants avec eux; J’exterminerai les hommes de la face de la terre, Dit l’Éternel. Juste avant, le texte dit : Je détruirai tout sur la face de la terre, Dit l’Éternel.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-01-003",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Sophonie 1.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ceux qui se sont détournés », Je détruirai tout sur la face de la terre ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Sophonie 1.6 : Ceux qui se sont détournés de l’Éternel, Et ceux qui ne cherchent pas l’Éternel, Qui ne le consultent pas. Juste avant, le texte dit : Ceux qui se prosternent sur les toits devant l’armée des cieux, Ceux qui se prosternent en jurant par l’Éternel Et en jurant par leur roi,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-01-004",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Sophonie 1.7",
-      "difficulty": 1,
-      "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
-      "passage_hint": null,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Sophonie 1.7 : Silence devant le Seigneur, l’Éternel! Car le jour de l’Éternel est proche, Car l’Éternel a préparé le sacrifice, Il a choisi ses conviés. Juste avant, le texte dit : Ceux qui se sont détournés de l’Éternel, Et ceux qui ne cherchent pas l’Éternel, Qui ne le consultent pas.",
-      "tags": [
-        "order_events"
-      ],
-      "items": [
-        "Silence devant le Seigneur",
-        "Au jour du sacrifice de l’Éternel",
-        "Je châtierai tous ceux qui sautent par-dessus le seuil"
-      ]
-    },
-    {
-      "id": "Zeph-01-005",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Sophonie 1.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Au jour du sacrifice de » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Sophonie 1.8 : Au jour du sacrifice de l’Éternel, Je châtierai les princes et les fils du roi, Et tous ceux qui portent des vêtements étrangers. Juste avant, le texte dit : Silence devant le Seigneur, l’Éternel! Car le jour de l’Éternel est proche, Car l’Éternel a préparé le sacrifice, Il a choisi ses conviés.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Je châtierai tous ceux qui sautent par-dessus le seuil",
-        "Ceux qui remplissent de violence et de fraude la maison de leur maître",
-        "Il y aura des cris à la porte des poissons",
-        "Tous ceux qui portent des vêtements étrangers"
-      ]
-    },
-    {
-      "id": "Zeph-01-006",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Sophonie 1.10",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « En ce jour là dit », Un grand désastre sur les collines ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Sophonie 1.10 : En ce jour-là, dit l’Éternel, Il y aura des cris à la porte des poissons, Des lamentations dans l’autre quartier de la ville, Et un grand désastre sur les collines. Juste avant, le texte dit : En ce jour-là, je châtierai tous ceux qui sautent par-dessus le seuil, Ceux qui remplissent de violence et de fraude la maison de leur ma…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-01-007",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Sophonie 1.11",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Gémissez, habitants de ____! Car tous ceux qui trafiquent sont détruits, Tous les hommes chargés d’argent sont exterminés.",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Sophonie 1.11 : Gémissez, habitants de Macthesch! Car tous ceux qui trafiquent sont détruits, Tous les hommes chargés d’argent sont exterminés. Juste avant, le texte dit : En ce jour-là, dit l’Éternel, Il y aura des cris à la porte des poissons, Des lamentations dans l’autre quartier de la ville, Et un grand…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Macthesch",
-        "Askalon",
-        "Asdod",
-        "Ékron"
-      ]
-    },
-    {
-      "id": "Zeph-01-008",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Sophonie 1.12",
-      "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
-      "passage_hint": null,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Sophonie 1.12 : En ce temps-là, je fouillerai Jérusalem avec des lampes, Et je châtierai les hommes qui reposent sur leurs lies, Et qui disent dans leur cœur: L’Éternel ne fait ni bien ni mal. Juste avant, le texte dit : Gémissez, habitants de Macthesch! Car tous ceux qui trafiquent sont détruits, Tous les hommes chargés d’argent sont exterminés.",
-      "tags": [
-        "match_pairs"
-      ],
-      "pairs": [
-        {
-          "left": "En ce temps là",
-          "right": "L’Éternel ne fait ni bien ni mal"
-        },
-        {
-          "left": "Leurs biens seront au",
-          "right": "Dont ils ne boiront plus le vin"
-        },
-        {
-          "left": "Le grand jour de",
-          "right": "Le héros pousse des cris amers"
-        }
-      ]
-    },
-    {
-      "id": "Zeph-01-009",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Sophonie 1.13",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Leurs biens seront au pillage », Je détruirai tout sur la face de la terre ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Sophonie 1.13 : Leurs biens seront au pillage, Et leurs maisons seront dévastées; Ils auront bâti des maisons, qu’ils n’habiteront plus, Ils auront planté des vignes, dont ils ne boiront plus le vin. Juste avant, le texte dit : En ce temps-là, je fouillerai Jérusalem avec des lampes, Et je châtierai les hommes qui reposent sur leurs lies, Et qui disent dans leur …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-01-010",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Sophonie 1.15",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « de détresse et d angoisse » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Sophonie 1.15 : Ce jour est un jour de fureur, Un jour de détresse et d’angoisse, Un jour de ravage et de destruction, Un jour de ténèbres et d’obscurité, Un jour de nuées et de brouillards, Juste avant, le texte dit : Le grand jour de l’Éternel est proche, Il est proche, il arrive en toute hâte; Le jour de l’Éternel fait entendre sa voix, Et le héros po…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Un jour de nuées et de brouillards",
-        "Je mettrai les hommes dans la détresse",
-        "Ils marcheront comme des aveugles",
-        "Parce qu’ils ont péché contre l’Éternel"
-      ]
-    },
-    {
-      "id": "Zeph-01-011",
-      "book_id": "Zeph",
-      "chapter": 1,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Sophonie 1.17",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je mettrai les hommes dans », Leur chair comme de l’ordure ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Sophonie 1.17 : Je mettrai les hommes dans la détresse, Et ils marcheront comme des aveugles, Parce qu’ils ont péché contre l’Éternel; Je répandrai leur sang comme de la poussière, Et leur chair comme de l’ordure. Juste avant, le texte dit : Un jour où retentiront la trompette et les cris de guerre Contre les villes fortes et les tours élevées.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-02-012",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Sophonie 2.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Avant que le décret s », Je détruirai tout sur la face de la terre ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Sophonie 2.2 : Avant que le décret s’exécute Et que ce jour passe comme la balle, Avant que la colère ardente de l’Éternel fonde sur vous, Avant que le jour de la colère de l’Éternel fonde sur vous! Juste avant, le texte dit : Rentrez en vous-mêmes, examinez-vous, Nation sans pudeur,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-02-013",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Sophonie 2.4",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « sera délaissée Askalon sera réduite » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Sophonie 2.4 : Car Gaza sera délaissée, Askalon sera réduite en désert, Asdod sera chassée en plein midi, Ékron sera déracinée. Juste avant, le texte dit : Cherchez l’Éternel, vous tous, humbles du pays, Qui pratiquez ses ordonnances! Recherchez la justice, recherchez l’humilité! Peut-être se…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
+        "Ézéchias",
         "Josias",
         "Amon",
-        "Gaza",
-        "Ézéchias"
-      ]
-    },
-    {
-      "id": "Zeph-02-014",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Sophonie 2.5",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Malheur aux habitants des côtes » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Sophonie 2.5 : Malheur aux habitants des côtes de la mer, à la nation des Kéréthiens! L’Éternel a parlé contre toi, Canaan, pays des Philistins! Je te détruirai, tu n’auras plus d’habitants. Juste avant, le texte dit : Car Gaza sera délaissée, Askalon sera réduite en désert, Asdod sera chassée en plein midi, Ékron sera déracinée.",
-      "tags": [
-        "mcq"
+        "Manassé"
       ],
-      "choices": [
-        "Juda",
-        "Kéréthiens",
-        "Josias",
-        "Amon"
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Le verset 1 précise « au temps de Josias, fils d'Amon, roi de Juda ». Sophonie 1.1.",
+      "difficulty": 1,
+      "passage_hint": "Regarde la fin du premier verset.",
+      "tags": [
+        "contexte",
+        "roi"
       ]
     },
     {
-      "id": "Zeph-02-015",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Sophonie 2.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les côtes de la mer », Des parcs pour les troupeaux ?",
-      "passage_hint": null,
+      "chapter": 1,
+      "verse_end": 3,
       "answer": true,
-      "explanation": "Sophonie 2.6 : Les côtes de la mer seront des pâturages, des demeures pour les bergers, Et des parcs pour les troupeaux. Juste avant, le texte dit : Malheur aux habitants des côtes de la mer, à la nation des Kéréthiens! L’Éternel a parlé contre toi, Canaan, pays des Philistins! Je te d…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-02-016",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Sophonie 2.7",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Ces côtes seront pour les restes de la maison de ____; C’est là qu’ils paîtront; Ils reposeront le soir dans les maisons d’Askalon; Car l’Éternel, leur Dieu, ne les oubliera pas, Et il ramènera leurs captifs.",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Sophonie 2.7 : Ces côtes seront pour les restes de la maison de Juda; C’est là qu’ils paîtront; Ils reposeront le soir dans les maisons d’Askalon; Car l’Éternel, leur Dieu, ne les oubliera pas, Et il ramènera leurs captifs. Juste avant, le texte dit : Les côtes de la mer seront des pâturages, des demeures pour les bergers, Et des parcs pour les troupeaux.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Jérusalem",
-        "Baal",
-        "Macthesch",
-        "Juda"
-      ]
-    },
-    {
-      "id": "Zeph-02-017",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Sophonie 2.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « C est pourquoi je suis », Je détruirai tout sur la face de la terre ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Sophonie 2.9 : C’est pourquoi, je suis vivant! Dit l’Éternel des armées, le Dieu d’Israël, Moab sera comme Sodome, et les enfants d’Ammon comme Gomorrhe, Un lieu couvert de ronces, une mine de sel, un désert pour toujours; Le reste de mon peuple les pillera, Le reste de ma nation les possédera. Juste avant, le texte dit : J’ai entendu les injures de Moab Et les outrages des enfants d’Ammon, Quand ils insultaient mon peuple Et s’élevaient avec arrogance cont…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-02-018",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Sophonie 2.11",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel sera terrible contre » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Sophonie 2.11 : L’Éternel sera terrible contre eux, Car il anéantira tous les dieux de la terre; Et chacun se prosternera devant lui dans son pays, Dans toutes les îles des nations. Juste avant, le texte dit : Cela leur arrivera pour leur orgueil, Parce qu’ils ont insulté et traité avec arrogance Le peuple de l’Éternel des armées.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Il étendra sa main sur le septentrion",
-        "Il fera de Ninive une solitude",
-        "Une terre aride comme le désert",
-        "Dans toutes les îles des nations"
-      ]
-    },
-    {
-      "id": "Zeph-02-019",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Sophonie 2.13",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Il étendra sa main sur » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Sophonie 2.13 : Il étendra sa main sur le septentrion, Il détruira l’Assyrie, Et il fera de Ninive une solitude, Une terre aride comme le désert. Juste avant, le texte dit : Vous aussi, Éthiopiens, Vous serez frappés par mon épée.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Kéréthiens",
-        "Assyrie",
-        "Asdod",
-        "Ékron"
-      ]
-    },
-    {
-      "id": "Zeph-02-020",
-      "book_id": "Zeph",
-      "chapter": 2,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Sophonie 2.14",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Des troupeaux se coucheront au », Les lambris de cèdre seront arrachés ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Sophonie 2.14 : Des troupeaux se coucheront au milieu d’elle, Des animaux de toute espèce; Le pélican et le hérisson Habiteront parmi les chapiteaux de ses colonnes; Des cris retentiront aux fenêtres; La dévastation sera sur le seuil, Car les lambris de cèdre seront arrachés. Juste avant, le texte dit : Il étendra sa main sur le septentrion, Il détruira l’Assyrie, Et il fera de Ninive une solitude, Une terre aride comme le désert.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zeph-03-021",
-      "book_id": "Zeph",
-      "chapter": 3,
+      "id": "Zeph-01-002",
+      "prompt": "Vrai ou faux : Dans ce passage, l'Éternel annonce qu'il détruira aussi les oiseaux du ciel et les poissons de la mer.",
+      "reference": "Sophonie 1.2-3",
       "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Sophonie 3.2",
-      "difficulty": 1,
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Elle n écoute aucune voix », Je détruirai tout sur la face de la terre ?",
+      "book_id": "Zeph",
+      "explanation": "Au verset 3, l'Éternel dit qu'il détruira « les oiseaux du ciel et les poissons de la mer ». Sophonie 1.3.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Sophonie 3.2 : Elle n’écoute aucune voix, Elle n’a point égard à la correction, Elle ne se confie pas en l’Éternel, Elle ne s’approche pas de son Dieu. Juste avant, le texte dit : Malheur à la ville rebelle et souillée, A la ville pleine d’oppresseurs!",
       "tags": [
-        "true_false"
+        "jugement",
+        "création"
       ]
     },
     {
-      "id": "Zeph-03-022",
-      "book_id": "Zeph",
-      "chapter": 3,
-      "verse_start": 4,
+      "chapter": 1,
       "verse_end": 4,
-      "reference": "Sophonie 3.4",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ses prophètes sont téméraires infidèles » ?",
-      "passage_hint": null,
       "answer": 1,
-      "explanation": "Sophonie 3.4 : Ses prophètes sont téméraires, infidèles; Ses sacrificateurs profanent les choses saintes, violent la loi. Juste avant, le texte dit : Ses chefs au milieu d’elle sont des lions rugissants; Ses juges sont des loups du soir qui ne gardent rien pour le matin.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Zeph-01-003",
+      "prompt": "Quel faux dieu l'Éternel promet-il d'exterminer en Juda et à Jérusalem ?",
+      "reference": "Sophonie 1.4",
+      "verse_start": 4,
       "choices": [
-        "Chaque matin il produit à la lumière ses jugements",
-        "Ses sacrificateurs profanent les choses saintes",
-        "L’Éternel est juste au milieu d’elle",
-        "Il ne commet point d’iniquité"
+        "Moloc",
+        "Baal",
+        "Astarté",
+        "Dagon"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Au verset 4, l'Éternel dit qu'il exterminera « les restes de Baal ». Sophonie 1.4.",
+      "difficulty": 2,
+      "passage_hint": "Le verset parle des restes d'un culte idolâtre.",
+      "tags": [
+        "idolâtrie"
       ]
     },
     {
-      "id": "Zeph-03-023",
-      "book_id": "Zeph",
-      "chapter": 3,
-      "verse_start": 6,
+      "chapter": 1,
       "verse_end": 6,
-      "reference": "Sophonie 3.6",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « J ai exterminé des nations », Leurs villes sont ravagées ?",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zeph-01-004",
+      "pairs": [
+        {
+          "left": "Ceux qui se prosternent sur les toits",
+          "right": "devant l'armée des cieux"
+        },
+        {
+          "left": "Ceux qui jurent par leur roi",
+          "right": "en plus de l'Éternel"
+        },
+        {
+          "left": "Ceux qui ne le consultent pas",
+          "right": "l'Éternel lui-même"
+        }
+      ],
+      "prompt": "Associe chaque groupe à l'attitude que Sophonie lui reproche.",
+      "reference": "Sophonie 1.5-6",
+      "verse_start": 5,
+      "type": "match_pairs",
+      "book_id": "Zeph",
+      "explanation": "Versets 5-6 : cultes astraux, serments mêlés à l'Éternel et refus de le chercher. Sophonie 1.5-6.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Sophonie 3.6 : J’ai exterminé des nations; leurs tours sont détruites; J’ai dévasté leurs rues, plus de passants! Leurs villes sont ravagées, plus d’hommes, plus d’habitants! Juste avant, le texte dit : L’Éternel est juste au milieu d’elle, Il ne commet point d’iniquité; Chaque matin il produit à la lumière ses jugements, Sans jamais y ma…",
       "tags": [
-        "true_false"
+        "idolâtrie",
+        "pratiques"
       ]
     },
     {
-      "id": "Zeph-03-024",
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zeph-01-005",
+      "items": [
+        "Silence devant le Seigneur",
+        "Le jour de l'Éternel est proche",
+        "L'Éternel a préparé le sacrifice",
+        "Il a choisi ses conviés"
+      ],
+      "prompt": "Remets dans l'ordre les éléments annoncés au verset 7.",
+      "reference": "Sophonie 1.7",
+      "verse_start": 7,
+      "type": "order_events",
       "book_id": "Zeph",
-      "chapter": 3,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Sophonie 3.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Alors je donnerai aux peuples », Je détruirai tout sur la face de la terre ?",
+      "explanation": "Le verset 7 suit exactement cet enchaînement : silence, proximité du jour, préparation du sacrifice, choix des conviés. Sophonie 1.7.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Sophonie 3.9 : Alors je donnerai aux peuples des lèvres pures, Afin qu’ils invoquent tous le nom de l’Éternel, Pour le servir d’un commun accord. Juste avant, le texte dit : Attendez-moi donc, dit l’Éternel, Au jour où je me lèverai pour le butin, Car j’ai résolu de rassembler les nations, De rassembler les ro…",
       "tags": [
-        "true_false"
+        "jour de l'Éternel"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Zeph-01-006",
+      "prompt": "Au jour de l'Éternel, il y aura des cris à la porte des ____.",
+      "reference": "Sophonie 1.10-11",
+      "verse_start": 10,
+      "choices": [
+        "poissons",
+        "brebis",
+        "anges",
+        "ruines"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zeph",
+      "explanation": "Le verset 10 mentionne « la porte des poissons » à Jérusalem. Sophonie 1.10.",
+      "difficulty": 3,
+      "passage_hint": "Pense à une porte précise de la ville.",
+      "tags": [
+        "géographie",
+        "jérusalem"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 12,
+      "answer": 1,
+      "id": "Zeph-01-007",
+      "prompt": "Que disent dans leur cœur les hommes que l'Éternel veut châtier à Jérusalem ?",
+      "reference": "Sophonie 1.12",
+      "verse_start": 12,
+      "choices": [
+        "Le jour du Seigneur est loin",
+        "L'Éternel ne fait ni bien ni mal",
+        "Il n'y a plus de prophètes",
+        "Les richesses nous sauveront"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Au verset 12 : « L'Éternel ne fait ni bien ni mal ». Sophonie 1.12.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "incrédulité"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": true,
+      "id": "Zeph-02-001",
+      "prompt": "Vrai ou faux : Le prophète appelle les humbles du pays à chercher l'Éternel et à rechercher l'humilité.",
+      "reference": "Sophonie 2.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.3 exhorte les humbles du pays à chercher l'Éternel et la justice, avec l'humilité.",
+      "difficulty": 1,
+      "passage_hint": "Regardez le verset où l'appel s'adresse aux humbles du pays.",
+      "tags": [
+        "appel",
+        "humilité"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Zeph-02-002",
+      "prompt": "Quelle ville philistine doit être réduite en désert selon Sophonie 2.4 ?",
+      "reference": "Sophonie 2.4",
+      "verse_start": 4,
+      "choices": [
+        "Askalon",
+        "Tyr",
+        "Sidon",
+        "Jéricho"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.4 annonce qu'Askalon sera réduite en désert, parmi les villes philistines citées.",
+      "difficulty": 2,
+      "passage_hint": "Le verset énumère quatre villes philistines.",
+      "tags": [
+        "philistins",
+        "villes"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 9,
+      "answer": 2,
+      "id": "Zeph-02-003",
+      "prompt": "À quelle ville Moab est-il comparé pour sa ruine en Sophonie 2.9 ?",
+      "reference": "Sophonie 2.9",
+      "verse_start": 9,
+      "choices": [
+        "Ninive",
+        "Babylone",
+        "Sodome",
+        "Tyr"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.9 déclare que Moab sera comme Sodome, et les enfants d'Ammon comme Gomorrhe.",
+      "difficulty": 2,
+      "passage_hint": "Le verset associe Moab et Ammon à deux villes détruites jadis.",
+      "tags": [
+        "jugement",
+        "Moab"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Zeph-02-004",
+      "prompt": "Quelle grande cité du nord Dieu fera-t-il devenir une solitude selon Sophonie 2.13 ?",
+      "reference": "Sophonie 2.13",
+      "verse_start": 13,
+      "choices": [
+        "Ninive",
+        "Ékron",
+        "Askalon",
+        "Gaza"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.13 annonce la destruction de l'Assyrie et fait de Ninive une solitude, une terre aride.",
+      "difficulty": 2,
+      "passage_hint": "Le verset parle de l'Assyrie et de sa capitale.",
+      "tags": [
+        "Assyrie",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 15,
+      "answer": 0,
+      "id": "Zeph-02-005",
+      "prompt": "Quelle attitude orgueilleuse la ville joyeuse exprime-t-elle en son cœur selon Sophonie 2.15 ?",
+      "reference": "Sophonie 2.15",
+      "verse_start": 15,
+      "choices": [
+        "Moi, et rien que moi",
+        "Qui est comme Dieu",
+        "Nous sommes libres",
+        "Le Seigneur est avec nous"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Sophonie 2.15 cite la ville qui dit en son cœur : Moi, et rien que moi ! avant de tomber en ruines.",
+      "difficulty": 3,
+      "passage_hint": "La ville se croit à l'abri et sûre d'elle-même.",
+      "tags": [
+        "orgueil",
+        "ville"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zeph-02-006",
+      "items": [
+        "Gaza sera délaissée",
+        "Askalon sera réduite en désert",
+        "Les côtes deviendront des pâturages",
+        "Les restes de Juda y paîtront"
+      ],
+      "prompt": "Remets dans l'ordre les annonces de Sophonie 2.4-7.",
+      "reference": "Sophonie 2.4-7",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Zeph",
+      "explanation": "Dans Sophonie 2.4-7, l'annonce suit l'ordre des villes philistines, puis le sort des côtes et des restes de Juda.",
+      "difficulty": 2,
+      "passage_hint": "Suis l'ordre de lecture des versets.",
+      "tags": [
+        "ordre",
+        "philistins"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zeph-03-001",
+      "pairs": [
+        {
+          "left": "Elle n’écoute aucune voix",
+          "right": "refus de la correction"
+        },
+        {
+          "left": "Elle ne se confie pas en l’Éternel",
+          "right": "absence de confiance en Dieu"
+        },
+        {
+          "left": "Elle ne s’approche pas de son Dieu",
+          "right": "éloignement de Dieu"
+        }
+      ],
+      "prompt": "Associe chaque reproche de Sophonie à la ville de Jérusalem.",
+      "reference": "Sophonie 3.1-2",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Zeph",
+      "explanation": "Ces trois accusations décrivent la rébellion de la ville (Sophonie 3.2).",
+      "difficulty": 1,
+      "passage_hint": "Regarde le verset 2 qui énumère les fautes.",
+      "tags": [
+        "jérusalem",
+        "reproches"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Zeph-03-002",
+      "prompt": "Les juges de la ville sont décrits comme des loups du soir qui ne gardent rien pour le ____.",
+      "reference": "Sophonie 3.3",
+      "verse_start": 3,
+      "choices": [
+        "matin",
+        "soir",
+        "midi",
+        "jour"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zeph",
+      "explanation": "Les juges dévorent tout et ne laissent rien jusqu'au lendemain (Sophonie 3.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "juges",
+        "image"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": false,
+      "id": "Zeph-03-003",
+      "prompt": "Vrai ou faux : selon Sophonie 3.4, les prophètes de Jérusalem sont décrits comme fidèles et prudents.",
+      "reference": "Sophonie 3.4",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Zeph",
+      "explanation": "Le texte les qualifie de téméraires et infidèles (Sophonie 3.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prophètes"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Zeph-03-004",
+      "prompt": "Vrai ou faux : selon Sophonie 3.5, l’Éternel est juste au milieu de la ville et ne commet aucune iniquité.",
+      "reference": "Sophonie 3.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Zeph",
+      "explanation": "Dieu reste juste au milieu de son peuple malgré le mal (Sophonie 3.5).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "justice de dieu"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zeph-03-005",
+      "items": [
+        "Dieu rappelle qu’il a exterminé des nations",
+        "Dieu espérait que Jérusalem le craindrait",
+        "Dieu constate que la ville s’est hâtée de pervertir ses actions",
+        "Dieu annonce le jugement qui vient"
+      ],
+      "prompt": "Remets dans l’ordre les étapes du discours de Dieu selon Sophonie 3.6-7.",
+      "reference": "Sophonie 3.6-7",
+      "verse_start": 6,
+      "type": "order_events",
+      "book_id": "Zeph",
+      "explanation": "Le texte expose d’abord les jugements passés, puis l’espoir déçu, la perversion, et enfin la conséquence (Sophonie 3.6-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zeph-03-006",
+      "pairs": [
+        {
+          "left": "des lèvres pures",
+          "right": "un langage purifié"
+        },
+        {
+          "left": "invoquent le nom de l’Éternel",
+          "right": "prière commune à Dieu"
+        },
+        {
+          "left": "servir d’un commun accord",
+          "right": "unité dans le culte"
+        }
+      ],
+      "prompt": "Associe chaque élément de Sophonie 3.9 à son sens.",
+      "reference": "Sophonie 3.9",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Zeph",
+      "explanation": "Dieu promet une purification et une adoration unie des peuples (Sophonie 3.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "promesse",
+        "adoration"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 17,
+      "answer": 0,
+      "id": "Zeph-03-007",
+      "prompt": "Selon Sophonie 3.17, comment l’Éternel se présente-t-il au milieu de son peuple ?",
+      "reference": "Sophonie 3.17",
+      "verse_start": 17,
+      "choices": [
+        "Comme un héros qui sauve",
+        "Comme un juge qui se tait",
+        "Comme un roi absent",
+        "Comme un marchand qui compte"
+      ],
+      "type": "mcq",
+      "book_id": "Zeph",
+      "explanation": "Le verset le compare à un héros qui sauve, au milieu de Jérusalem (Sophonie 3.17).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "dieu",
+        "promesse"
       ]
     }
   ]

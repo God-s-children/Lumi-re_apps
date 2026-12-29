@@ -1,2633 +1,2468 @@
 {
   "book_id": "Zech",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Zech-02-001",
+      "chapter": 1,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Zech-01-001",
+      "prompt": "À quel roi perse la parole de l'Éternel fut-elle adressée à Zacharie la deuxième année de son règne ?",
+      "reference": "Zacharie 1.1",
+      "verse_start": 1,
+      "choices": [
+        "Cyrus",
+        "Darius",
+        "Artaxerxès",
+        "Assuérus"
+      ],
+      "type": "mcq",
       "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Zacharie 2.5",
+      "explanation": "Zacharie reçoit la parole de l'Éternel la seconde année de Darius (Zacharie 1.1).",
       "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « pour elle dit l Éternel », Je serai sa gloire au milieu d’elle ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 2.5 : je serai pour elle, dit l’Éternel, une muraille de feu tout autour, et je serai sa gloire au milieu d’elle. Juste avant, le texte dit : Il lui dit: Cours, parle à ce jeune homme, et dis: Jérusalem sera une ville ouverte, à cause de la multitude d’hommes et de bêtes qui ser…",
+      "passage_hint": "Le premier verset donne la datation du message.",
       "tags": [
-        "true_false"
+        "Zacharie",
+        "datation",
+        "rois perses"
       ]
     },
     {
-      "id": "Zech-02-002",
+      "chapter": 1,
+      "verse_end": 4,
+      "answer": true,
+      "id": "Zech-01-002",
+      "prompt": "Vrai ou faux : l'Éternel exhorte le peuple à ne pas imiter ses pères, qui n'ont pas écouté les premiers prophètes.",
+      "reference": "Zacharie 1.2-4",
+      "verse_start": 2,
+      "type": "true_false",
       "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 2.9",
+      "explanation": "Zacharie 1.4 : « Ne soyez pas comme vos pères… Mais ils n'écoutèrent pas. »",
       "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
       "passage_hint": null,
+      "tags": [
+        "appel à la repentance",
+        "pères"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Zech-01-003",
+      "prompt": "Quelle parole résume l'appel central adressé au peuple dans ce verset ?",
+      "reference": "Zacharie 1.3",
+      "verse_start": 3,
+      "choices": [
+        "Bâtissez le temple",
+        "Revenez à moi",
+        "Multipliez vos troupeaux",
+        "Chantez devant l'arche"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 1.3 : « Revenez à moi, dit l'Éternel des armées, et je reviendrai à vous. »",
+      "difficulty": 1,
+      "passage_hint": "Cherchez l'injonction répétée au début du message.",
+      "tags": [
+        "repentance",
+        "appel"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 8,
+      "answer": 2,
+      "id": "Zech-01-004",
+      "prompt": "Dans la vision nocturne, de quelle couleur est le cheval de l'homme qui se tient parmi les myrtes ?",
+      "reference": "Zacharie 1.7-8",
+      "verse_start": 7,
+      "choices": [
+        "Blanc",
+        "Noir",
+        "Roux",
+        "Pommelé"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "L'homme est monté sur un cheval roux (Zacharie 1.8).",
+      "difficulty": 2,
+      "passage_hint": "La vision commence par « Je regardai pendant la nuit ».",
+      "tags": [
+        "visions",
+        "chevaux"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 12,
+      "answer": false,
+      "id": "Zech-01-005",
+      "prompt": "Vrai ou faux : les cavaliers rapportent que toute la terre est agitée et en guerre.",
+      "reference": "Zacharie 1.11-12",
+      "verse_start": 11,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 1.11 : « toute la terre est en repos et tranquille ». Le contraste prépare l'intercession de l'ange.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "visions",
+        "repos de la terre"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 11,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Zacharie 2.9 : Voici, je lève ma main contre elles, Et elles seront la proie de ceux qui leur étaient asservis. Et vous saurez que l’Éternel des armées m’a envoyé. Juste avant, le texte dit : Car ainsi parle l’Éternel des armées: Après cela, viendra la gloire! Il m’a envoyé vers les nations qui vous ont dépouillés; Car celui qu…",
-      "tags": [
-        "match_pairs"
-      ],
+      "id": "Zech-01-006",
       "pairs": [
         {
-          "left": "Voici je lève ma",
-          "right": "Vous saurez que l’Éternel des armées m’a envoyé"
+          "left": "Cavalier sur cheval roux",
+          "right": "Homme parmi les myrtes"
         },
         {
-          "left": "Pousse des cris d",
-          "right": "J’habiterai au milieu de toi"
+          "left": "Chevaux roux, fauves et blancs",
+          "right": "Ceux que l'Éternel envoie parcourir la terre"
         },
         {
-          "left": "Beaucoup de nations s",
-          "right": "Tu sauras que l’Éternel des armées m’a envoyé vers toi"
+          "left": "Ange qui parle avec Zacharie",
+          "right": "Interprète de la vision"
         }
-      ]
-    },
-    {
-      "id": "Zech-02-003",
+      ],
+      "prompt": "Associez chaque élément de la vision à son rôle.",
+      "reference": "Zacharie 1.8-11",
+      "verse_start": 8,
+      "type": "match_pairs",
       "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Zacharie 2.10",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Pousse des cris d allégresse », L’Éternel a été très irrité contre vos pères ?",
+      "explanation": "Ces correspondances sont données en Zacharie 1.8-11.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 2.10 : Pousse des cris d’allégresse et réjouis-toi, Fille de Sion! Car voici, je viens, et j’habiterai au milieu de toi, Dit l’Éternel. Juste avant, le texte dit : Voici, je lève ma main contre elles, Et elles seront la proie de ceux qui leur étaient asservis. Et vous saurez que l’Éternel des armées …",
       "tags": [
-        "true_false"
+        "visions",
+        "anges"
       ]
     },
     {
-      "id": "Zech-02-004",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 2.11",
-      "difficulty": 1,
+      "chapter": 1,
+      "verse_end": 17,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-01-007",
+      "items": [
+        "L'Éternel déclare qu'il est ému de jalousie pour Jérusalem",
+        "L'Éternel dit qu'il revient à Jérusalem avec compassion",
+        "La maison de Dieu sera rebâtie et le cordeau étendu",
+        "Les villes auront encore des biens en abondance"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes du message de consolation annoncé à Zacharie.",
+      "reference": "Zacharie 1.14-17",
+      "verse_start": 14,
       "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
-      "passage_hint": null,
+      "book_id": "Zech",
+      "explanation": "L'ordre suit le texte : jalousie pour Jérusalem, retour avec compassion, reconstruction, puis abondance (Zacharie 1.14-17).",
+      "difficulty": 2,
+      "passage_hint": "Suivez l'ordre des versets 14 à 17.",
+      "tags": [
+        "consolation",
+        "restauration"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 19,
+      "answer": 0,
+      "id": "Zech-01-008",
+      "prompt": "Zacharie voit quatre ____ qui ont dispersé Juda, Israël et Jérusalem.",
+      "reference": "Zacharie 1.18-19",
+      "verse_start": 18,
+      "choices": [
+        "cornes",
+        "chars",
+        "lions",
+        "fleuves"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Zacharie 1.19 identifie ces quatre cornes comme les puissances qui ont dispersé Juda, Israël et Jérusalem.",
+      "difficulty": 3,
+      "passage_hint": "Le premier verset de la seconde vision parle de cet élément.",
+      "tags": [
+        "visions",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Zech-02-001",
+      "prompt": "Vrai ou faux : Zacharie voit un homme tenant un cordeau pour mesurer.",
+      "reference": "Zacharie 2.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Le prophète lève les yeux et voit un homme avec un cordeau à mesurer (Zacharie 2.1).",
+      "difficulty": 1,
+      "passage_hint": "Le prophète lève les yeux.",
+      "tags": [
+        "vision",
+        "mesure"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Zacharie 2.11 : Beaucoup de nations s’attacheront à l’Éternel en ce jour-là, Et deviendront mon peuple; J’habiterai au milieu de toi, Et tu sauras que l’Éternel des armées m’a envoyé vers toi. Juste avant, le texte dit : Pousse des cris d’allégresse et réjouis-toi, Fille de Sion! Car voici, je viens, et j’habiterai au milieu de toi, Dit l’Éternel.",
-      "tags": [
-        "order_events"
+      "id": "Zech-02-002",
+      "pairs": [
+        {
+          "left": "L'ange qui parlait avec Zacharie",
+          "right": "Celui qui s'avance à la rencontre"
+        },
+        {
+          "left": "Le second ange",
+          "right": "Il transmet l'annonce au jeune homme"
+        },
+        {
+          "left": "Le jeune homme",
+          "right": "Destinataire du message sur Jérusalem"
+        }
       ],
-      "items": [
-        "Beaucoup de nations s’attacheront à l’Éternel en ce jour-là",
-        "Que toute chair fasse silence devant l’Éternel",
-        "Il me fit voir Josué"
-      ]
-    },
-    {
-      "id": "Zech-02-005",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Zacharie 2.13",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Que toute chair fasse silence » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 2.13 : Que toute chair fasse silence devant l’Éternel! Car il s’est réveillé de sa demeure sainte. Juste avant, le texte dit : L’Éternel possédera Juda comme sa part Dans la terre sainte, Et il choisira encore Jérusalem.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Satan qui se tenait à sa droite pour l’accuser",
-        "Il s’est réveillé de sa demeure sainte",
-        "Il me fit voir Josué",
-        "Debout devant l’ange de l’Éternel"
-      ]
-    },
-    {
-      "id": "Zech-03-006",
-      "book_id": "Zech",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Zacharie 3.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « le souverain sacrificateur debout devant » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 3.1 : Il me fit voir Josué, le souverain sacrificateur, debout devant l’ange de l’Éternel, et Satan qui se tenait à sa droite pour l’accuser. Juste avant, le texte dit : Que toute chair fasse silence devant l’Éternel! Car il s’est réveillé de sa demeure sainte.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Josué",
-        "Zacharie",
-        "Bérékia",
-        "Iddo"
-      ]
-    },
-    {
-      "id": "Zech-03-007",
-      "book_id": "Zech",
-      "chapter": 3,
+      "prompt": "Associe chaque personnage ou élément à son rôle dans la vision.",
+      "reference": "Zacharie 2.3-4",
       "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 3.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Or Josué était couvert de », Il se tenait debout devant l’ange ?",
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Le premier ange s'avance, un autre vient à sa rencontre, puis le message est confié au jeune homme (Zacharie 2.3-4).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 3.3 : Or Josué était couvert de vêtements sales, et il se tenait debout devant l’ange. Juste avant, le texte dit : L’Éternel dit à Satan: Que l’Éternel te réprime, Satan! Que l’Éternel te réprime, lui qui a choisi Jérusalem! N’est-ce pas là un tison ar…",
       "tags": [
-        "true_false"
+        "anges",
+        "vision"
       ]
     },
     {
-      "id": "Zech-04-008",
-      "book_id": "Zech",
-      "chapter": 4,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 4.6",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Alors il reprit et me dit: C’est ici la parole que l’Éternel adresse à ____: Ce n’est ni par la puissance ni par la force, mais c’est par mon esprit, dit l’Éternel des armées.",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 4.6 : Alors il reprit et me dit: C’est ici la parole que l’Éternel adresse à Zorobabel: Ce n’est ni par la puissance ni par la force, mais c’est par mon esprit, dit l’Éternel des armées. Juste avant, le texte dit : L’ange qui parlait avec moi me répondit: Ne sais-tu pas ce que signifient ces choses? Je dis: Non, mon seigneur.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Sion",
-        "Israël",
-        "Zorobabel",
-        "Juda"
-      ]
-    },
-    {
-      "id": "Zech-07-009",
-      "book_id": "Zech",
-      "chapter": 7,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 7.11",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mais ils refusèrent d être », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 7.11 : Mais ils refusèrent d’être attentifs, ils eurent l’épaule rebelle, et ils endurcirent leurs oreilles pour ne pas entendre. Juste avant, le texte dit : N’opprimez pas la veuve et l’orphelin, l’étranger et le pauvre, Et ne méditez pas l’un contre l’autre le mal dans vos cœurs.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-08-010",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Zacharie 8.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Je les ramènerai et ils » ?",
-      "passage_hint": null,
+      "chapter": 2,
+      "verse_end": 4,
       "answer": 0,
-      "explanation": "Zacharie 8.8 : Je les ramènerai, et ils habiteront au milieu de Jérusalem; ils seront mon peuple, et je serai leur Dieu avec vérité et droiture. Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Voici, je délivre mon peuple du pays de l’orient et du pays du soleil couchant.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Zech-02-003",
+      "prompt": "Pourquoi Jérusalem sera-t-elle une ville ouverte selon la vision ?",
+      "reference": "Zacharie 2.4",
+      "verse_start": 4,
       "choices": [
+        "À cause de la multitude d'hommes et de bêtes qui seront en elle",
+        "Parce que ses murailles ont été détruites par l'ennemi",
+        "Parce que le roi a ordonné de démolir les portes",
+        "Parce que les habitants ont fui vers le désert"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Sa population nombreuse, avec hommes et bêtes, rendra la ville ouverte (Zacharie 2.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
         "Jérusalem",
-        "Babylone",
-        "Josué",
-        "Satan"
+        "prophétie"
       ]
     },
     {
-      "id": "Zech-08-011",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "Zacharie 8.20",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il viendra encore des peuples » ?",
-      "passage_hint": null,
+      "chapter": 2,
+      "verse_end": 5,
       "answer": 0,
-      "explanation": "Zacharie 8.20 : Ainsi parle l’Éternel des armées: Il viendra encore des peuples et des habitants d’un grand nombre de villes. Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Le jeûne du quatrième mois, le jeûne du cinquième, le jeûne du septième et le jeûne du dixième se chang…",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Zech-02-004",
+      "prompt": "Quelle protection l'Éternel promet-il d'être pour Jérusalem ?",
+      "reference": "Zacharie 2.5",
+      "verse_start": 5,
       "choices": [
-        "Ainsi parle l’Éternel des armées",
-        "Les habitants d’une ville iront à l’autre",
-        "Allons implorer l’Éternel et chercher l’Éternel des armées",
-        "Nous irons avec vous"
-      ]
-    },
-    {
-      "id": "Zech-08-012",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Zacharie 8.21",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les habitants d une ville », Allons implorer l’Éternel et chercher l’Éternel des armées ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 8.21 : Les habitants d’une ville iront à l’autre, en disant: Allons implorer l’Éternel et chercher l’Éternel des armées! Nous irons aussi! Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Il viendra encore des peuples et des habitants d’un grand nombre de villes.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-09-013",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Zacharie 9.14",
-      "difficulty": 1,
+        "Une muraille de feu tout autour",
+        "Une armée de chars de bronze",
+        "Un fleuve infranchissable au nord",
+        "Un rempart de pierres taillées"
+      ],
       "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel au dessus d » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 9.14 : L’Éternel au-dessus d’eux apparaîtra, Et sa flèche partira comme l’éclair; Le Seigneur, l’Éternel, sonnera de la trompette, Il s’avancera dans l’ouragan du midi. Juste avant, le texte dit : Car je bande Juda comme un arc, Je m’arme d’Éphraïm comme d’un arc, Et je soulèverai tes enfants, ô Sion, Contre tes enfants, ô Javan! Je…",
+      "book_id": "Zech",
+      "explanation": "L'Éternel dit qu'il sera une muraille de feu tout autour de la ville (Zacharie 2.5).",
+      "difficulty": 2,
+      "passage_hint": "Il s'agit de l'Éternel lui-même.",
       "tags": [
-        "mcq"
+        "promesse",
+        "protection"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
       ],
-      "choices": [
-        "Ils seront bruyants comme pris de vin",
-        "Il s’avancera dans l’ouragan du midi",
-        "L’Éternel des armées les protégera",
-        "Ils vaincront les pierres de la fronde"
-      ]
-    },
-    {
-      "id": "Zech-09-014",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Zacharie 9.16",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel leur Dieu les » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 9.16 : L’Éternel, leur Dieu, les sauvera en ce jour-là, Comme le troupeau de son peuple; Car ils sont les pierres d’un diadème, Qui brilleront dans son pays. Juste avant, le texte dit : L’Éternel des armées les protégera; Ils dévoreront, ils vaincront les pierres de la fronde; Ils boiront, ils seront bruyants comme pris d…",
-      "tags": [
-        "mcq"
+      "id": "Zech-02-005",
+      "items": [
+        "L'Éternel dit de fuir du pays du septentrion",
+        "Il a dispersé les habitants aux quatre vents des cieux",
+        "Il appelle Sion à se sauver de la fille de Babylone",
+        "Il annonce que la gloire viendra après cela"
       ],
-      "choices": [
-        "Quelle prospérité pour eux",
-        "Le froment fera croître les jeunes hommes",
-        "Le moût les jeunes filles",
-        "Qui brilleront dans son pays"
-      ]
-    },
-    {
-      "id": "Zech-09-015",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Zacharie 9.17",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Oh Quelle prospérité pour eux », Le moût les jeunes filles ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 9.17 : Oh! Quelle prospérité pour eux! Quelle beauté! Le froment fera croître les jeunes hommes, Et le moût les jeunes filles. Juste avant, le texte dit : L’Éternel, leur Dieu, les sauvera en ce jour-là, Comme le troupeau de son peuple; Car ils sont les pierres d’un diadème, Qui brilleront d…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-10-016",
-      "book_id": "Zech",
-      "chapter": 10,
+      "prompt": "Remets dans l'ordre les actions du passage.",
+      "reference": "Zacharie 2.6-8",
       "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 10.6",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Je fortifierai la maison de ____, Et je délivrerai la maison de Joseph; Je les ramènerai, car j’ai compassion d’eux, Et ils seront comme si je ne les avais pas rejetés; Car je suis l’Éternel, leur Dieu, et je les exaucerai.",
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Le texte suit l'ordre : appel à fuir, rappel de la dispersion, appel à Sion, puis annonce de la gloire (Zacharie 2.6-8).",
+      "difficulty": 3,
       "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 10.6 : Je fortifierai la maison de Juda, Et je délivrerai la maison de Joseph; Je les ramènerai, car j’ai compassion d’eux, Et ils seront comme si je ne les avais pas rejetés; Car je suis l’Éternel, leur Dieu, et je les exaucerai. Juste avant, le texte dit : Ils seront comme des héros foulant dans la bataille la boue des rues; Ils combattront, parce que l’Éternel sera avec eux; Et ceux qui ser…",
       "tags": [
-        "fill_fact"
-      ],
+        "chronologie",
+        "exil"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 12,
+      "answer": 0,
+      "id": "Zech-02-006",
+      "prompt": "L'Éternel possédera ____ comme sa part dans la terre sainte.",
+      "reference": "Zacharie 2.12",
+      "verse_start": 12,
       "choices": [
         "Juda",
-        "Sion",
-        "Israël",
-        "Babylone"
-      ]
-    },
-    {
-      "id": "Zech-10-017",
-      "book_id": "Zech",
-      "chapter": 10,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 10.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je les disperserai parmi les », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 10.9 : Je les disperserai parmi les peuples, Et au loin ils se souviendront de moi; Ils vivront avec leurs enfants, et ils reviendront. Juste avant, le texte dit : Je les sifflerai et les rassemblerai, car je les rachète, Et ils multiplieront comme ils multipliaient.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-11-018",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Zacharie 11.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Quel nombre le texte donne-t-il à propos de « pasteurs en un mois mon » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 11.8 : J’exterminai les trois pasteurs en un mois; mon âme était impatiente à leur sujet, et leur âme avait aussi pour moi du dégoût. Juste avant, le texte dit : Alors je me mis à paître les brebis destinées à la boucherie, assurément les plus misérables du troupeau. Je pris deux houlettes: j’appel…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "quatrième",
-        "trois",
-        "huitième",
-        "vingt"
-      ]
-    },
-    {
-      "id": "Zech-12-019",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 12.9",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « En ce jour là Je » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 12.9 : En ce jour-là, Je m’efforcerai de détruire toutes les nations Qui viendront contre Jérusalem. Juste avant, le texte dit : En ce jour-là, l’Éternel protégera les habitants de Jérusalem, Et le faible parmi eux sera dans ce jour comme David; La maison de David s…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Josué",
-        "Satan",
-        "Zorobabel",
-        "Jérusalem"
-      ]
-    },
-    {
-      "id": "Zech-13-020",
-      "book_id": "Zech",
-      "chapter": 13,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Zacharie 13.1",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « En ce jour là une », Pour le péché et pour l’impureté ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 13.1 : En ce jour-là, une source sera ouverte Pour la maison de David et les habitants de Jérusalem, Pour le péché et pour l’impureté. Juste avant, le texte dit : Toutes les autres familles, chaque famille séparément, Et les femmes à part.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-021",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 14.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel paraîtra et il », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 14.3 : L’Éternel paraîtra, et il combattra ces nations, Comme il combat au jour de la bataille. Juste avant, le texte dit : Je rassemblerai toutes les nations pour qu’elles attaquent Jérusalem; La ville sera prise, les maisons seront pillées, et les femmes viol…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-022",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 14.9",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel sera roi de » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 14.9 : L’Éternel sera roi de toute la terre; En ce jour-là, l’Éternel sera le seul Éternel, Et son nom sera le seul nom. Juste avant, le texte dit : En ce jour-là, des eaux vives sortiront de Jérusalem, Et couleront moitié vers la mer orientale, Moitié vers la mer occidentale; Il en se…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Jérusalem sera élevée et restera à sa place",
-        "Son nom sera le seul nom",
-        "Tout le pays deviendra comme la plaine",
-        "Au midi de Jérusalem"
-      ]
-    },
-    {
-      "id": "Zech-08-023",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 22,
-      "verse_end": 22,
-      "reference": "Zacharie 8.22",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Et beaucoup de peuples et de nombreuses nations viendront chercher l’Éternel des armées à ____ et implorer l’Éternel.",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 8.22 : Et beaucoup de peuples et de nombreuses nations viendront chercher l’Éternel des armées à Jérusalem et implorer l’Éternel. Juste avant, le texte dit : Les habitants d’une ville iront à l’autre, en disant: Allons implorer l’Éternel et chercher l’Éternel des armées! Nous irons aussi!",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Scharetser",
-        "Réguem",
-        "Jérusalem",
-        "Béthel"
-      ]
-    },
-    {
-      "id": "Zech-01-024",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Zacharie 1.5",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Vos pères où sont ils » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 1.5 : Vos pères, où sont-ils? Et les prophètes pouvaient-ils vivre éternellement? Juste avant, le texte dit : Ne soyez pas comme vos pères, auxquels s’adressaient les premiers prophètes, en disant: Ainsi parle l’Éternel des armées: Détournez-vous …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "N’ont-ils pas atteint vos pères",
-        "Ils se sont retournés",
-        "Les prophètes pouvaient-ils vivre éternellement",
-        "Cependant mes paroles et les ordres que j’avais donnés à mes serviteurs"
-      ]
-    },
-    {
-      "id": "Zech-01-025",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 1.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Cependant mes paroles et les », Ils se sont retournés ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 1.6 : Cependant mes paroles et les ordres que j’avais donnés à mes serviteurs, les prophètes, n’ont-ils pas atteint vos pères? Ils se sont retournés, et ils ont dit: L’Éternel des armées nous a traités comme il avait résolu de le faire selon nos voies et nos actions. Juste avant, le texte dit : Vos pères, où sont-ils? Et les prophètes pouvaient-ils vivre éternellement?",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-03-026",
-      "book_id": "Zech",
-      "chapter": 3,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Zacharie 3.2",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel dit à Satan », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 3.2 : L’Éternel dit à Satan: Que l’Éternel te réprime, Satan! Que l’Éternel te réprime, lui qui a choisi Jérusalem! N’est-ce pas là un tison arraché du feu? Juste avant, le texte dit : Il me fit voir Josué, le souverain sacrificateur, debout devant l’ange de l’Éternel, et Satan qui se tenait à sa droite pour l’accuser.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-03-027",
-      "book_id": "Zech",
-      "chapter": 3,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Zacharie 3.8",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « souverain sacrificateur toi et tes » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 3.8 : Écoute donc, Josué, souverain sacrificateur, toi et tes compagnons qui sont assis devant toi! Car ce sont des hommes qui serviront de signes. Voici, je ferai venir mon serviteur, le germe. Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Si tu marches dans mes voies et si tu observes mes ordres, tu jugeras ma maison et tu garderas mes parv…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Satan",
-        "Josué",
-        "Israël",
-        "Babylone"
-      ]
-    },
-    {
-      "id": "Zech-04-028",
-      "book_id": "Zech",
-      "chapter": 4,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 4.7",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Qui es tu grande montagne » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 4.7 : Qui es-tu, grande montagne, devant Zorobabel? Tu seras aplanie. Il posera la pierre principale au milieu des acclamations: Grâce, grâce pour elle! Juste avant, le texte dit : Alors il reprit et me dit: C’est ici la parole que l’Éternel adresse à Zorobabel: Ce n’est ni par la puissance ni par la force, mais c’es…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
         "Babylone",
-        "Zorobabel",
-        "Sion",
-        "Israël"
-      ]
-    },
-    {
-      "id": "Zech-04-029",
-      "book_id": "Zech",
-      "chapter": 4,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Zacharie 4.10",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car ceux qui méprisaient le », Qui parcourent toute la terre ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 4.10 : Car ceux qui méprisaient le jour des faibles commencements se réjouiront en voyant le niveau dans la main de Zorobabel. Ces sept sont les yeux de l’Éternel, qui parcourent toute la terre. Juste avant, le texte dit : Les mains de Zorobabel ont fondé cette maison, et ses mains l’achèveront; et tu sauras que l’Éternel des armées m’a envoyé vers vous.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-07-030",
-      "book_id": "Zech",
-      "chapter": 7,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 7.9",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ainsi parlait l Éternel des », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 7.9 : Ainsi parlait l’Éternel des armées: Rendez véritablement la justice, Et ayez l’un pour l’autre de la bonté et de la miséricorde. Juste avant, le texte dit : La parole de l’Éternel fut adressée à Zacharie, en ces mots:",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-07-031",
-      "book_id": "Zech",
-      "chapter": 7,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Zacharie 7.12",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ils rendirent leur c ur » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 7.12 : Ils rendirent leur cœur dur comme le diamant, pour ne pas écouter la loi et les paroles que l’Éternel des armées leur adressait par son esprit, par les premiers prophètes. Ainsi l’Éternel des armées s’enflamma d’une grande colère. Juste avant, le texte dit : Mais ils refusèrent d’être attentifs, ils eurent l’épaule rebelle, et ils endurcirent leurs oreilles pour ne pas entendre.",
-      "tags": [
-        "mcq"
+        "Édom",
+        "Moab"
       ],
-      "choices": [
-        "Je les ai dispersés parmi toutes les nations qu’ils ne connaissaient pas",
-        "Ainsi l’Éternel des armées s’enflamma d’une grande colère",
-        "Aussi n’ai-je pas écouté",
-        "Dit l’Éternel des armées"
-      ]
-    },
-    {
-      "id": "Zech-08-032",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 8.11",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Maintenant je ne suis pas » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 8.11 : Maintenant je ne suis pas pour le reste de ce peuple comme j’étais dans le temps passé, dit l’Éternel des armées. Juste avant, le texte dit : Car avant ce temps, le travail de l’homme ne recevait pas sa récompense, et le salaire des bêtes était nul; il n’y avait point de paix po…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La terre donnera ses produits",
-        "Dit l’Éternel des armées",
-        "Les semailles prospéreront",
-        "La vigne rendra son fruit"
-      ]
-    },
-    {
-      "id": "Zech-08-033",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Zacharie 8.12",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car les semailles prospéreront la », Je ferai jouir de toutes ces choses le reste de ce peuple ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 8.12 : Car les semailles prospéreront, la vigne rendra son fruit, la terre donnera ses produits, et les cieux enverront leur rosée; je ferai jouir de toutes ces choses le reste de ce peuple. Juste avant, le texte dit : Maintenant je ne suis pas pour le reste de ce peuple comme j’étais dans le temps passé, dit l’Éternel des armées.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-08-034",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Zacharie 8.13",
-      "difficulty": 2,
       "type": "fill_fact",
-      "prompt": "De même que vous avez été en malédiction parmi les nations, maison de ____ et maison d’Israël, de même je vous sauverai, et vous serez en bénédiction. Ne craignez pas, et que vos mains se fortifient!",
+      "book_id": "Zech",
+      "explanation": "Il est écrit que l'Éternel possédera Juda comme sa part (Zacharie 2.12).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 8.13 : De même que vous avez été en malédiction parmi les nations, maison de Juda et maison d’Israël, de même je vous sauverai, et vous serez en bénédiction. Ne craignez pas, et que vos mains se fortifient! Juste avant, le texte dit : Car les semailles prospéreront, la vigne rendra son fruit, la terre donnera ses produits, et les cieux enverront leur rosée; je ferai jou…",
       "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Heldaï",
-        "Tobija",
-        "Jedaeja",
-        "Juda"
+        "terre sainte",
+        "héritage"
       ]
     },
     {
-      "id": "Zech-09-035",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 9.9",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Sois transportée d allégresse fille » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 9.9 : Sois transportée d’allégresse, fille de Sion! Pousse des cris de joie, fille de Jérusalem! Voici, ton roi vient à toi; Il est juste et victorieux, Il est humble et monté sur un âne, Sur un âne, le petit d’une ânesse. Juste avant, le texte dit : Je camperai autour de ma maison pour la défendre contre une armée, Contre les allants et les venants, Et l’oppresseur ne passera plus prè…",
-      "tags": [
-        "mcq"
-      ],
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Zech-03-001",
+      "prompt": "Dans la vision, qui se tient à la droite de Josué, le souverain sacrificateur, pour l'accuser ?",
+      "reference": "Zacharie 3.1-2",
+      "verse_start": 1,
       "choices": [
+        "Un ange de l'Éternel",
         "Satan",
         "Zorobabel",
-        "Sion",
+        "Un prophète inconnu"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Satan se tient à la droite de Josué pour l'accuser (Zacharie 3.1).",
+      "difficulty": 2,
+      "passage_hint": "Il me fit voir Josué...",
+      "tags": [
+        "vision",
+        "Satan",
         "Josué"
       ]
     },
     {
-      "id": "Zech-09-036",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Zacharie 9.10",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Je détruirai les chars d » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 9.10 : Je détruirai les chars d’Éphraïm, Et les chevaux de Jérusalem; Et les arcs de guerre seront anéantis. Il annoncera la paix aux nations, Et il dominera d’une mer à l’autre, Depuis le fleuve jusqu’aux extrémités de la terre. Juste avant, le texte dit : Sois transportée d’allégresse, fille de Sion! Pousse des cris de joie, fille de Jérusalem! Voici, ton roi vient à toi; Il est juste et vi…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Zorobabel",
-        "Éphraïm",
-        "Josué",
-        "Satan"
-      ]
-    },
-    {
-      "id": "Zech-09-037",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Zacharie 9.15",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel des armées les », Comme les coins de l’autel ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 9.15 : L’Éternel des armées les protégera; Ils dévoreront, ils vaincront les pierres de la fronde; Ils boiront, ils seront bruyants comme pris de vin; Ils seront pleins comme une coupe, Comme les coins de l’autel. Juste avant, le texte dit : L’Éternel au-dessus d’eux apparaîtra, Et sa flèche partira comme l’éclair; Le Seigneur, l’Éternel, sonnera de la trompette, Il s’avancera…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-12-038",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 12.3",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « En ce jour là je », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 12.3 : En ce jour-là, je ferai de Jérusalem une pierre pesante pour tous les peuples; Tous ceux qui la soulèveront seront meurtris; Et toutes les nations de la terre s’assembleront contre elle. Juste avant, le texte dit : Voici, je ferai de Jérusalem une coupe d’étourdissement Pour tous les peuples d’alentour, Et aussi pour Juda dans le siège de Jérusalem.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-12-039",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Zacharie 12.10",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Alors je répandrai sur la », Ils pleureront amèrement sur lui comme on pleure sur un premier-né ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 12.10 : Alors je répandrai sur la maison de David et sur les habitants de Jérusalem Un esprit de grâce et de supplication, Et ils tourneront les regards vers moi, celui qu’ils ont percé. Ils pleureront sur lui comme on pleure sur un fils unique, Ils pleureront amèrement sur lui comme on pleure sur un premier-né. Juste avant, le texte dit : En ce jour-là, Je m’efforcerai de détruire toutes les nations Qui viendront contre Jérusalem.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-040",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 14.7",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ce sera un jour unique », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 14.7 : Ce sera un jour unique, connu de l’Éternel, Et qui ne sera ni jour ni nuit; Mais vers le soir la lumière paraîtra. Juste avant, le texte dit : En ce jour-là, il n’y aura point de lumière; Il y aura du froid et de la glace.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-041",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "Zacharie 14.20",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « En ce jour là il » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 14.20 : En ce jour-là, il sera écrit sur les clochettes des chevaux: Sainteté à L’Éternel! Et les chaudières dans la maison de l’Éternel Seront comme les coupes devant l’autel. Juste avant, le texte dit : Ce sera le châtiment de l’Égypte, Le châtiment de toutes les nations Qui ne monteront pas pour célébrer la fête des tabernacles.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Israël et Jérusalem",
-        "Que viennent-ils faire",
-        "Sainteté à L’Éternel",
-        "Éternel des armées"
-      ]
-    },
-    {
-      "id": "Zech-01-042",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 1.4",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ne soyez pas comme vos » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 1.4 : Ne soyez pas comme vos pères, auxquels s’adressaient les premiers prophètes, en disant: Ainsi parle l’Éternel des armées: Détournez-vous de vos mauvaises voies, de vos mauvaises actions! Mais ils n’écoutèrent pas, ils ne firent pas attention à moi, dit l’Éternel. Juste avant, le texte dit : Dis-leur donc: Ainsi parle l’Éternel des armées: Revenez à moi, dit l’Éternel des armées, et je reviendrai à vous, dit l’Éternel des armées.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Les prophètes pouvaient-ils vivre éternellement",
-        "N’ont-ils pas atteint vos pères",
-        "Ils se sont retournés",
-        "Ils ne firent pas attention à moi"
-      ]
-    },
-    {
-      "id": "Zech-01-043",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Zacharie 1.13",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel répondit par de », À l’ange qui parlait avec moi ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 1.13 : L’Éternel répondit par de bonnes paroles, par des paroles de consolation, à l’ange qui parlait avec moi. Juste avant, le texte dit : Alors l’ange de l’Éternel prit la parole et dit: Éternel des armées, jusques à quand n’auras-tu pas compassion de Jérusalem et des villes…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-02-044",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 2.7",
-      "difficulty": 3,
-      "type": "fill_fact",
-      "prompt": "Sauve-toi, ____, Toi qui habites chez la fille de Babylone!",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 2.7 : Sauve-toi, Sion, Toi qui habites chez la fille de Babylone! Juste avant, le texte dit : Fuyez, fuyez du pays du septentrion! Dit l’Éternel. Car je vous ai dispersés aux quatre vents des cieux, Dit l’Éternel.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Israël",
-        "Babylone",
-        "Josué",
-        "Sion"
-      ]
-    },
-    {
-      "id": "Zech-05-045",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 5.3",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et il me dit C », Selon elle tout parjure sera chassé d’ici ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 5.3 : Et il me dit: C’est la malédiction qui se répand sur tout le pays; car selon elle tout voleur sera chassé d’ici, et selon elle tout parjure sera chassé d’ici. Juste avant, le texte dit : Il me dit: Que vois-tu? Je répondis: Je vois un rouleau qui vole; il a vingt coudées de longueur, et dix coudées de largeur.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-07-046",
-      "book_id": "Zech",
-      "chapter": 7,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 7.6",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « n est ce pas vous », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 7.6 : Et quand vous mangez et buvez, n’est-ce pas vous qui mangez et vous qui buvez? Juste avant, le texte dit : Dis à tout le peuple du pays et aux sacrificateurs: Quand vous avez jeûné et pleuré au cinquième et au septième mois, et cela depuis soix…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-08-047",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 8.3",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Ainsi parle l Éternel Je » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 8.3 : Ainsi parle l’Éternel: Je retourne à Sion, et je veux habiter au milieu de Jérusalem. Jérusalem sera appelée ville fidèle, et la montagne de l’Éternel des armées montagne sainte. Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Je suis ému pour Sion d’une grande jalousie, et je suis saisi pour elle d’une grande fureur.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Jérusalem",
-        "Sion",
-        "Iddo",
-        "Schebat"
-      ]
-    },
-    {
-      "id": "Zech-08-048",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Zacharie 8.5",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « de la ville seront remplies » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 8.5 : Les rues de la ville seront remplies de jeunes garçons et de jeunes filles, jouant dans les rues. Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Des vieillards et des femmes âgées s’assiéront encore dans les rues de Jérusalem, chacun le bâton à la …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ainsi parle l’Éternel des armées",
-        "Sera-t-elle de même étonnante à mes yeux",
-        "Dit l’Éternel des armées",
-        "Jouant dans les rues"
-      ]
-    },
-    {
-      "id": "Zech-08-049",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 8.6",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Si la chose paraît étonnante », Dit l’Éternel des armées ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 8.6 : Ainsi parle l’Éternel des armées: Si la chose paraît étonnante aux yeux du reste de ce peuple en ces jours-là, sera-t-elle de même étonnante à mes yeux? Dit l’Éternel des armées. Juste avant, le texte dit : Les rues de la ville seront remplies de jeunes garçons et de jeunes filles, jouant dans les rues.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-10-050",
-      "book_id": "Zech",
-      "chapter": 10,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 10.4",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « De lui sortira l angle », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 10.4 : De lui sortira l’angle, de lui le clou, de lui l’arc de guerre; De lui sortiront tous les chefs ensembles. Juste avant, le texte dit : Ma colère s’est enflammée contre les pasteurs, Et je châtierai les boucs; Car l’Éternel des armées visite son troupeau, la maison de Juda…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-11-051",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Zacharie 11.12",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Quel nombre le texte donne-t-il à propos de « Je leur dis Si vous » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 11.12 : Je leur dis: Si vous le trouvez bon, donnez-moi mon salaire; sinon, ne le donnez pas. Et ils pesèrent pour mon salaire trente sicles d’argent. Juste avant, le texte dit : Elle fut rompue ce jour-là; et les malheureuses brebis, qui prirent garde à moi, reconnurent ainsi que c’était la parole de l’Éternel.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "quatrième",
-        "trente",
-        "huitième",
-        "vingt"
-      ]
-    },
-    {
-      "id": "Zech-11-052",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Zacharie 11.17",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Malheur au pasteur de néant », Que son œil droit s’éteigne ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 11.17 : Malheur au pasteur de néant, qui abandonne ses brebis! Que l’épée fonde sur son bras et sur son œil droit! Que son bras se dessèche, Et que son œil droit s’éteigne! Juste avant, le texte dit : Car voici, je susciterai dans le pays un pasteur qui n’aura pas souci des brebis qui périssent; il n’ira pas à la recherche des plus jeun…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-12-053",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 12.4",
-      "difficulty": 3,
-      "type": "fill_fact",
-      "prompt": "En ce jour-là, dit l’Éternel, Je frapperai d’étourdissement tous les chevaux, Et de délire ceux qui les monteront; Mais j’aurai les yeux ouverts sur la maison de ____, Quand je frapperai d’aveuglement tous les chevaux des peuples.",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 12.4 : En ce jour-là, dit l’Éternel, Je frapperai d’étourdissement tous les chevaux, Et de délire ceux qui les monteront; Mais j’aurai les yeux ouverts sur la maison de Juda, Quand je frapperai d’aveuglement tous les chevaux des peuples. Juste avant, le texte dit : En ce jour-là, je ferai de Jérusalem une pierre pesante pour tous les peuples; Tous ceux qui la soulèveront seront meurtris; Et toutes le…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Juda",
-        "Schebat",
-        "Jérusalem",
-        "Sion"
-      ]
-    },
-    {
-      "id": "Zech-12-054",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 12.11",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « En ce jour là le », Comme le deuil d’Satan dans la vallée de Meguiddon ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 12.11 : En ce jour-là, le deuil sera grand à Jérusalem, Comme le deuil d’Hadadrimmon dans la vallée de Meguiddon. Juste avant, le texte dit : Alors je répandrai sur la maison de David et sur les habitants de Jérusalem Un esprit de grâce et de supplication, Et ils tourneront les …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-055",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 14.6",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « En ce jour là il », Il y aura du froid et de la glace ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 14.6 : En ce jour-là, il n’y aura point de lumière; Il y aura du froid et de la glace. Juste avant, le texte dit : Vous fuirez alors dans la vallée de mes montagnes, Car la vallée des montagnes s’étendra jusqu’à Atzel; Vous fuirez comme vous avez fui d…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-056",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 14.11",
-      "difficulty": 3,
-      "type": "fill_fact",
-      "prompt": "On habitera dans son sein, et il n’y aura plus d’interdit; ____ sera en sécurité.",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 14.11 : On habitera dans son sein, et il n’y aura plus d’interdit; Jérusalem sera en sécurité. Juste avant, le texte dit : Tout le pays deviendra comme la plaine, de Guéba à Rimmon, Au midi de Jérusalem; Et Jérusalem sera élevée et restera à sa place, Depuis l…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Zorobabel",
-        "Schinear",
-        "Heldaï",
-        "Jérusalem"
-      ]
-    },
-    {
-      "id": "Zech-14-057",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Zacharie 14.18",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Si la famille d Égypte », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 14.18 : Si la famille d’Égypte ne monte pas, si elle ne vient pas, La pluie ne tombera pas sur elle; Elle sera frappée de la plaie dont l’Éternel frappera les nations Qui ne monteront pas pour célébrer la fête des tabernacles. Juste avant, le texte dit : S’il y a des familles de la terre qui ne montent pas à Jérusalem Pour se prosterner devant le roi, l’Éternel des armées, La pluie ne tomb…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-058",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Zacharie 14.21",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « et dans Juda Sera consacrée » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 14.21 : Toute chaudière à Jérusalem et dans Juda Sera consacrée à l’Éternel des armées; Tous ceux qui offriront des sacrifices viendront Et s’en serviront pour cuire les viandes; Et il n’y aura plus de marchands dans la maison de l’Éternel des armées, En ce jour-là. Juste avant, le texte dit : En ce jour-là, il sera écrit sur les clochettes des chevaux: Sainteté à L’Éternel! Et les chaudières dans la maison de l’Éternel Seront c…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Scharetser",
-        "Jérusalem",
-        "Kisleu",
-        "Béthel"
-      ]
-    },
-    {
-      "id": "Zech-01-059",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Zacharie 1.18",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Quel nombre le texte donne-t-il à propos de « Je levai les yeux et » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 1.18 : Je levai les yeux et je regardai, et voici, il y avait quatre cornes. Juste avant, le texte dit : Crie de nouveau, et dis: Ainsi parle l’Éternel des armées: Mes villes auront encore des biens en abondance; l’Éternel consolera encore Si…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "quatrième",
-        "quatre",
-        "huitième",
-        "vingt"
-      ]
-    },
-    {
-      "id": "Zech-01-060",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "Zacharie 1.19",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je dis à l ange », Israël et Jérusalem ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 1.19 : Je dis à l’ange qui parlait avec moi: Qu’est-ce que ces cornes? Et il me dit: Ce sont les cornes qui ont dispersé Juda, Israël et Jérusalem. Juste avant, le texte dit : Je levai les yeux et je regardai, et voici, il y avait quatre cornes.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-01-061",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 20,
-      "verse_end": 20,
-      "reference": "Zacharie 1.20",
-      "difficulty": 4,
-      "type": "fill_fact",
-      "prompt": "L’Éternel me fit voir ____ forgerons.",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 1.20 : L’Éternel me fit voir quatre forgerons. Juste avant, le texte dit : Je dis à l’ange qui parlait avec moi: Qu’est-ce que ces cornes? Et il me dit: Ce sont les cornes qui ont dispersé Juda, Israël et Jérusalem.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "neuvième",
-        "cinquième",
-        "septième",
-        "quatre"
-      ]
-    },
-    {
-      "id": "Zech-02-062",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 2.4",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il lui dit Cours parle », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 2.4 : Il lui dit: Cours, parle à ce jeune homme, et dis: Jérusalem sera une ville ouverte, à cause de la multitude d’hommes et de bêtes qui seront au milieu d’elle; Juste avant, le texte dit : Et voici, l’ange qui parlait avec moi s’avança, et un autre ange vint à sa rencontre.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-02-063",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Zacharie 2.12",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « comme sa part Dans la » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 2.12 : L’Éternel possédera Juda comme sa part Dans la terre sainte, Et il choisira encore Jérusalem. Juste avant, le texte dit : Beaucoup de nations s’attacheront à l’Éternel en ce jour-là, Et deviendront mon peuple; J’habiterai au milieu de toi, Et tu sauras que l’…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Heldaï",
-        "Tobija",
-        "Juda",
-        "Schinear"
-      ]
-    },
-    {
-      "id": "Zech-03-064",
-      "book_id": "Zech",
       "chapter": 3,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Zacharie 3.5",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je dis Qu on mette » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 3.5 : Je dis: Qu’on mette sur sa tête un turban pur! Et ils mirent un turban pur sur sa tête, et ils lui mirent des vêtements. L’ange de l’Éternel était là. Juste avant, le texte dit : L’ange, prenant la parole, dit à ceux qui étaient devant lui: Otez-lui les vêtements sales! Puis il dit à Josué: Vois, je t’enlève ton in…",
-      "tags": [
-        "mcq"
-      ],
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Zech-03-002",
+      "prompt": "Quel était l'état des vêtements de Josué avant que l'ange intervienne ?",
+      "reference": "Zacharie 3.3-4",
+      "verse_start": 3,
       "choices": [
-        "L’ange de l’Éternel était là",
-        "L’ange de l’Éternel fit à Josué cette déclaration",
-        "Ainsi parle l’Éternel des armées",
-        "Si tu marches dans mes voies et si tu observes mes ordres"
+        "Des habits de fête",
+        "Des vêtements sales",
+        "Un turban pur",
+        "Une tunique royale"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Josué était couvert de vêtements sales avant d'être revêtu d'habits de fête (Zacharie 3.3-4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vêtements",
+        "iniquité",
+        "Josué"
       ]
     },
     {
-      "id": "Zech-03-065",
-      "book_id": "Zech",
       "chapter": 3,
-      "verse_start": 9,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "Zech-03-003",
+      "prompt": "L'Éternel promet à Josué le libre accès parmi ceux qui sont ici, et annonce la venue de son serviteur appelé le ____.",
+      "reference": "Zacharie 3.7-8",
+      "verse_start": 7,
+      "choices": [
+        "germe",
+        "prophète",
+        "roi",
+        "berger"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Le serviteur annoncé est nommé le germe (Zacharie 3.8).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "messie",
+        "germe",
+        "promesse"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 6,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "id": "Zech-03-004",
+      "items": [
+        "On lui met un turban pur sur la tête",
+        "On ôte les vêtements sales de Josué",
+        "On lui met des vêtements purs",
+        "L'ange de l'Éternel adresse une déclaration à Josué"
+      ],
+      "prompt": "Remettez dans l'ordre les actions de la scène de la purification de Josué.",
+      "reference": "Zacharie 3.5-6",
+      "verse_start": 5,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Les vêtements sales sont ôtés, puis le turban et les vêtements sont mis, avant la déclaration (Zacharie 3.4-6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "ordre",
+        "purification",
+        "Josué"
+      ]
+    },
+    {
+      "chapter": 3,
       "verse_end": 9,
-      "reference": "Zacharie 3.9",
-      "difficulty": 4,
-      "type": "fill_fact",
-      "prompt": "Car voici, pour ce qui est de la pierre que j’ai placée devant ____, il y a sept yeux sur cette seule pierre; voici, je graverai moi-même ce qui doit y être gravé, dit l’Éternel des armées; et j’enlèverai l’iniquité de ce pays, en un jour.",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 3.9 : Car voici, pour ce qui est de la pierre que j’ai placée devant Josué, il y a sept yeux sur cette seule pierre; voici, je graverai moi-même ce qui doit y être gravé, dit l’Éternel des armées; et j’enlèverai l’iniquité de ce pays, en un jour. Juste avant, le texte dit : Écoute donc, Josué, souverain sacrificateur, toi et tes compagnons qui sont assis devant toi! Car ce sont des hommes qui serviront de sig…",
-      "tags": [
-        "fill_fact"
+      "answer": [
+        0,
+        1,
+        2
       ],
+      "id": "Zech-03-005",
+      "pairs": [
+        {
+          "left": "La pierre posée devant Josué",
+          "right": "Symbole placé sous les yeux de Josué"
+        },
+        {
+          "left": "Les sept yeux",
+          "right": "Surveillance attentive de l'Éternel"
+        },
+        {
+          "left": "L'iniquité du pays",
+          "right": "Enlevée en un seul jour"
+        }
+      ],
+      "prompt": "Associez chaque élément à sa signification dans la vision de la pierre.",
+      "reference": "Zacharie 3.9",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "L'Éternel grave lui-même la pierre et enlève l'iniquité en un jour (Zacharie 3.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "pierre",
+        "yeux",
+        "iniquité"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 10,
+      "answer": true,
+      "id": "Zech-03-006",
+      "prompt": "Vrai ou faux : en ce jour-là, les hommes s'inviteront à s'asseoir sous la vigne et sous le figuier.",
+      "reference": "Zacharie 3.10",
+      "verse_start": 10,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Le verset 10 annonce cette paix où chacun invitera son voisin sous la vigne et le figuier (Zacharie 3.10).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "paix",
+        "vigne",
+        "figuier"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Zech-04-001",
+      "prompt": "L'Éternel déclare à Zorobabel : ce n'est ni par la puissance ni par la force, mais par mon ____, dit l'Éternel des armées.",
+      "reference": "Zacharie 4.6",
+      "verse_start": 6,
       "choices": [
-        "Josué",
-        "Babylone",
-        "Satan",
+        "esprit",
+        "bras",
+        "nom",
+        "trône"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Zacharie 4.6 : l'œuvre de reconstruction se fera par l'Esprit de Dieu et non par la force humaine.",
+      "difficulty": 1,
+      "passage_hint": "Message adressé à Zorobabel.",
+      "tags": [
+        "Zorobabel",
+        "Esprit",
+        "reconstruction"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Zech-04-002",
+      "prompt": "Quel objet liturgique le prophète voit-il dans sa première vision, surmonté de sept lampes ?",
+      "reference": "Zacharie 4.2-3",
+      "verse_start": 2,
+      "choices": [
+        "Un autel d'airain",
+        "Un chandelier tout d'or",
+        "Une arche couverte d'or",
+        "Une table de pains"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 4.2 : le chandelier d'or à sept lampes, entouré de deux oliviers.",
+      "difficulty": 2,
+      "passage_hint": "Première vision de la nuit.",
+      "tags": [
+        "vision",
+        "chandelier"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 1,
+      "answer": 1,
+      "id": "Zech-04-003",
+      "prompt": "Comment l'ange réveille-t-il Zacharie avant la vision ?",
+      "reference": "Zacharie 4.1",
+      "verse_start": 1,
+      "choices": [
+        "Il le touche de sa main",
+        "Il le réveille comme un homme tiré de son sommeil",
+        "Il l'appelle par son nom depuis le ciel",
+        "Il frappe à la porte du temple"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 4.1 : l'ange le réveille comme un homme que l'on tire de son sommeil.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "ange",
+        "visions"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 14,
+      "answer": 2,
+      "id": "Zech-04-004",
+      "prompt": "Qui sont, selon l'ange, les deux rameaux d'olivier placés près du chandelier ?",
+      "reference": "Zacharie 4.11-14",
+      "verse_start": 11,
+      "choices": [
+        "Deux anges gardiens du temple",
+        "Les deux fils de Zorobabel",
+        "Les deux oints qui se tiennent devant le Seigneur de toute la terre",
+        "Les deux chefs militaires de Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 4.14 : ces deux oliviers désignent les deux oints présents devant le Seigneur.",
+      "difficulty": 3,
+      "passage_hint": "Demande finale du prophète à l'ange.",
+      "tags": [
+        "oliviers",
+        "oints"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "Zech-04-005",
+      "prompt": "Que déclare l'Éternel au sujet de la grande montagne qui se dresse devant Zorobabel ?",
+      "reference": "Zacharie 4.7",
+      "verse_start": 7,
+      "choices": [
+        "Elle sera aplanie",
+        "Elle sera engloutie par la mer",
+        "Elle deviendra un temple",
+        "Elle sera couronnée d'or"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 4.7 : la grande montagne sera aplanie, et la pierre principale sera posée au milieu des acclamations.",
+      "difficulty": 2,
+      "passage_hint": "Image de l'obstacle levé.",
+      "tags": [
+        "montagne",
         "Zorobabel"
       ]
     },
     {
-      "id": "Zech-04-066",
-      "book_id": "Zech",
       "chapter": 4,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 4.3",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et il y a près », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 4.3 : et il y a près de lui deux oliviers, l’un à la droite du vase, et l’autre à sa gauche. Juste avant, le texte dit : Il me dit: Que vois-tu? Je répondis: Je regarde, et voici, il y a un chandelier tout d’or, surmonté d’un vase et portant sept lampes, ave…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-06-067",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 6.4",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « et je dis à l » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 6.4 : Je pris la parole et je dis à l’ange qui parlait avec moi: Qu’est-ce, mon seigneur? Juste avant, le texte dit : au troisième char des chevaux blancs, et au quatrième char des chevaux tachetés, rouges.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Les tachetés se dirigent vers le pays du midi",
-        "Les rouges sortent et demandent à aller parcourir la terre",
-        "Je pris la parole et je dis à l’ange qui parlait avec moi",
-        "Les blancs vont après eux"
-      ]
-    },
-    {
-      "id": "Zech-08-068",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 8.7",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi parle l Éternel des » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 8.7 : Ainsi parle l’Éternel des armées: Voici, je délivre mon peuple du pays de l’orient et du pays du soleil couchant. Juste avant, le texte dit : Ainsi parle l’Éternel des armées: Si la chose paraît étonnante aux yeux du reste de ce peuple en ces jours-là, sera-t-elle de même étonna…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Le travail de l’homme ne recevait pas sa récompense",
-        "Je délivre mon peuple du pays de l’orient et du pays du soleil couchant",
-        "Ils habiteront au milieu de Jérusalem",
-        "Je serai leur Dieu avec vérité et droiture"
-      ]
-    },
-    {
-      "id": "Zech-08-069",
-      "book_id": "Zech",
-      "chapter": 8,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 8.9",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ainsi parle l Éternel des », Où le temple allait être bâti ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 8.9 : Ainsi parle l’Éternel des armées: Fortifiez vos mains, vous qui entendez aujourd’hui ces paroles de la bouche des prophètes qui parurent au temps où fut fondée la maison de l’Éternel des armées, où le temple allait être bâti. Juste avant, le texte dit : Je les ramènerai, et ils habiteront au milieu de Jérusalem; ils seront mon peuple, et je serai leur Dieu avec vérité et droiture.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-09-070",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 9.6",
-      "difficulty": 4,
-      "type": "fill_fact",
-      "prompt": "L’étranger s’établira dans ____, Et j’abattrai l’orgueil des Philistins.",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 9.6 : L’étranger s’établira dans Asdod, Et j’abattrai l’orgueil des Philistins. Juste avant, le texte dit : Askalon le verra, et elle sera dans la crainte; Gaza aussi, et un violent tremblement la saisira; Ékron aussi, car son espoir sera confon…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Israël",
-        "Asdod",
-        "Juda",
-        "Sion"
-      ]
-    },
-    {
-      "id": "Zech-10-071",
-      "book_id": "Zech",
-      "chapter": 10,
-      "verse_start": 10,
       "verse_end": 10,
-      "reference": "Zacharie 10.10",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je les ramènerai du pays », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 10.10 : Je les ramènerai du pays d’Égypte, Et je les rassemblerai de l’Assyrie; Je les ferai venir au pays de Galaad et au Liban, Et l’espace ne leur suffira pas. Juste avant, le texte dit : Je les disperserai parmi les peuples, Et au loin ils se souviendront de moi; Ils vivront avec leurs enfants, et ils reviendront.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-11-072",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Zacharie 11.1",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « ouvre tes portes Et que » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 11.1 : Liban, ouvre tes portes, Et que le feu dévore tes cèdres! Juste avant, le texte dit : Je les fortifierai par l’Éternel, Et ils marcheront en son nom, Dit l’Éternel.",
-      "tags": [
-        "mcq"
+      "answer": [
+        0,
+        1,
+        2
       ],
-      "choices": [
-        "Liban",
-        "Zacharie",
-        "Bérékia",
-        "Iddo"
-      ]
-    },
-    {
-      "id": "Zech-11-073",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Zacharie 11.5",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ceux qui les achètent les » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 11.5 : Ceux qui les achètent les égorgent impunément; Celui qui les vend dit: Béni soit l’Éternel, car je m’enrichis! Et leurs pasteurs ne les épargnent pas. Juste avant, le texte dit : Ainsi parle l’Éternel, mon Dieu: Pais les brebis destinées à la boucherie!",
-      "tags": [
-        "mcq"
+      "id": "Zech-04-006",
+      "pairs": [
+        {
+          "left": "Zorobabel",
+          "right": "celui dont les mains fondent et achèvent la maison"
+        },
+        {
+          "left": "Le chandelier",
+          "right": "l'image du peuple éclairé par Dieu"
+        },
+        {
+          "left": "Les sept lampes",
+          "right": "les yeux de l'Éternel qui parcourent la terre"
+        }
       ],
-      "choices": [
-        "Leurs pasteurs ne les épargnent pas",
-        "Je n’ai plus de pitié pour les habitants du pays",
-        "Ils ravageront le pays",
-        "Je ne délivrerai pas de leurs mains"
-      ]
-    },
-    {
-      "id": "Zech-11-074",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Zacharie 11.9",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et je dis Je ne », Que celles qui restent se dévorent les unes les autres ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 11.9 : Et je dis: Je ne vous paîtrai plus! Que celle qui va mourir meure, que celle qui va périr périsse, et que celles qui restent se dévorent les unes les autres! Juste avant, le texte dit : J’exterminai les trois pasteurs en un mois; mon âme était impatiente à leur sujet, et leur âme avait aussi pour moi du dégoût.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-11-075",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Zacharie 11.13",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « me dit Jette le au », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 11.13 : L’Éternel me dit: Jette-le au potier, ce prix magnifique auquel ils m’ont estimé! Et je pris les trente sicles d’argent, et je les jetai dans la maison de l’Éternel, pour le potier. Juste avant, le texte dit : Je leur dis: Si vous le trouvez bon, donnez-moi mon salaire; sinon, ne le donnez pas. Et ils pesèrent pour mon salaire trente sicles d’ar…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-12-076",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Zacharie 12.14",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Toutes les autres familles chaque » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 12.14 : Toutes les autres familles, chaque famille séparément, Et les femmes à part. Juste avant, le texte dit : La famille de la maison de Lévi séparément, et les femmes à part; La famille de Schimeï séparément, et les femmes à part;",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Dit l’Éternel des armées",
-        "J’exterminerai du pays les noms des idoles",
-        "Les femmes à part",
-        "Pour le péché et pour l’impureté"
-      ]
-    },
-    {
-      "id": "Zech-13-077",
-      "book_id": "Zech",
-      "chapter": 13,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 13.3",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si quelqu un prophétise encore » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 13.3 : Si quelqu’un prophétise encore, Son père et sa mère, qui l’ont engendré, lui diront: Tu ne vivras pas, car tu dis des mensonges au nom de l’Éternel! Et son père et sa mère, qui l’ont engendré, le transperceront Quand il prophétisera. Juste avant, le texte dit : En ce jour-là, dit l’Éternel des armées, J’exterminerai du pays les noms des idoles, Afin qu’on ne s’en souvienne plus; J’ôterai aussi du…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Le transperceront Quand il prophétisera",
-        "Les prophètes rougiront de leurs visions Quand ils prophétiseront",
-        "Ils ne revêtiront plus un manteau de poil pour mentir",
-        "Je ne suis pas prophète"
-      ]
-    },
-    {
-      "id": "Zech-14-078",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 14.4",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ses pieds se poseront en », Une moitié vers le midi ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 14.4 : Ses pieds se poseront en ce jour sur la montagne des oliviers, Qui est vis-à-vis de Jérusalem, du côté de l’orient; La montagne des oliviers se fendra par le milieu, à l’orient et à l’occident, Et il se formera une très grande vallée: Une moitié de la montagne reculera vers le septentrion, Et une moitié vers le midi. Juste avant, le texte dit : L’Éternel paraîtra, et il combattra ces nations, Comme il combat au jour de la bataille.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-079",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Zacharie 14.5",
-      "difficulty": 4,
-      "type": "fill_fact",
-      "prompt": "Vous fuirez alors dans la vallée de mes montagnes, Car la vallée des montagnes s’étendra jusqu’à ____; Vous fuirez comme vous avez fui devant le tremblement de terre, Au temps d’Ozias, roi de Juda. Et l’Éternel, mon Dieu, viendra, et tous ses saints avec lui.",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 14.5 : Vous fuirez alors dans la vallée de mes montagnes, Car la vallée des montagnes s’étendra jusqu’à Atzel; Vous fuirez comme vous avez fui devant le tremblement de terre, Au temps d’Ozias, roi de Juda. Et l’Éternel, mon Dieu, viendra, et tous ses saints avec lui. Juste avant, le texte dit : Ses pieds se poseront en ce jour sur la montagne des oliviers, Qui est vis-à-vis de Jérusalem, du côté de l’orient; La montagne des olivi…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Sion",
-        "Atzel",
-        "Jérusalem",
-        "Juda"
-      ]
-    },
-    {
-      "id": "Zech-14-080",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Zacharie 14.12",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Voici la plaie dont l », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 14.12 : Voici la plaie dont l’Éternel frappera tous les peuples Qui auront combattu contre Jérusalem: Leur chair tombera en pourriture tandis qu’ils seront sur leurs pieds, Leurs yeux tomberont en pourriture dans leurs orbites, Et leur langue tombera en pourriture dans leur bouche. Juste avant, le texte dit : On habitera dans son sein, et il n’y aura plus d’interdit; Jérusalem sera en sécurité.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-01-081",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "Zacharie 1.19",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Je dis à l ange » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 1.19 : Je dis à l’ange qui parlait avec moi: Qu’est-ce que ces cornes? Et il me dit: Ce sont les cornes qui ont dispersé Juda, Israël et Jérusalem. Juste avant, le texte dit : Je levai les yeux et je regardai, et voici, il y avait quatre cornes.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Juda",
-        "Hélem",
-        "Hen",
-        "Kisleu"
-      ]
-    },
-    {
-      "id": "Zech-02-082",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 2.6",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Fuyez fuyez du pays du », Je vous ai dispersés aux sept vents des cieux ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 2.6 : Fuyez, fuyez du pays du septentrion! Dit l’Éternel. Car je vous ai dispersés aux quatre vents des cieux, Dit l’Éternel. Juste avant, le texte dit : je serai pour elle, dit l’Éternel, une muraille de feu tout autour, et je serai sa gloire au milieu d’elle.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-01-083",
-      "book_id": "Zech",
-      "chapter": 1,
+      "prompt": "Associe chaque personnage ou symbole à son rôle dans ce passage.",
+      "reference": "Zacharie 4.8-10",
       "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Zacharie 1.8",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je regardai pendant la nuit », Il y avait derrière lui des chevaux roux ?",
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Zacharie 4.9-10 : Zorobabel achève le temple ; les sept yeux de l'Éternel parcourent toute la terre.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 1.8 : Je regardai pendant la nuit, et voici, un homme était monté sur un cheval roux, et se tenait parmi des myrtes dans un lieu ombragé; il y avait derrière lui des chevaux roux, fauves, et blancs. Juste avant, le texte dit : Le vingt-quatrième jour du onzième mois, qui est le mois de Schebat, la seconde année de Darius, la parole de l’Éternel fut adressée à Za…",
       "tags": [
-        "true_false"
+        "Zorobabel",
+        "symboles"
       ]
     },
     {
-      "id": "Zech-01-084",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Zacharie 1.17",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Crie de nouveau et dis » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 1.17 : Crie de nouveau, et dis: Ainsi parle l’Éternel des armées: Mes villes auront encore des biens en abondance; l’Éternel consolera encore Sion, il choisira encore Jérusalem. Juste avant, le texte dit : C’est pourquoi ainsi parle l’Éternel: Je reviens à Jérusalem avec compassion; ma maison y sera rebâtie, et le cordeau sera étendu sur Jér…",
-      "tags": [
-        "mcq"
+      "chapter": 5,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2,
+        3
       ],
+      "id": "Zech-05-001",
+      "items": [
+        "Le prophète lève les yeux et voit un rouleau qui vole",
+        "L'Éternel annonce qu'il répand la malédiction sur le pays",
+        "Le rouleau doit entrer dans la maison du voleur et du parjure",
+        "La malédiction consumera la maison avec son bois et ses pierres"
+      ],
+      "prompt": "Mets dans l'ordre les éléments de la vision du rouleau volant, selon le récit.",
+      "reference": "Zacharie 5.1-4",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "La vision commence par le rouleau volant (Zacharie 5.1), puis l'explication de la malédiction (5.3), son envoi (5.4).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "malédiction",
+        "rouleau"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-05-002",
+      "items": [
+        "L'ange demande au prophète de regarder ce qui sort",
+        "Une masse de plomb s'élève et une femme est assise dans l'épha",
+        "Deux femmes ailées enlèvent l'épha entre la terre et le ciel",
+        "L'épha est destiné à être déposé dans un lieu au pays de Schinear"
+      ],
+      "prompt": "Mets dans l'ordre les étapes de la deuxième vision de l'épha.",
+      "reference": "Zacharie 5.5-11",
+      "verse_start": 5,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Après l'ordre de l'ange (5.5), apparaissent la femme dans l'épha (5.7), les deux femmes (5.9), puis la destination (5.11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "épha",
+        "iniquité"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 3,
+      "answer": true,
+      "id": "Zech-05-003",
+      "prompt": "Vrai ou faux : selon la malédiction du rouleau, tout voleur et tout parjure seront chassés du pays.",
+      "reference": "Zacharie 5.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 5.3 affirme que tout voleur et tout parjure seront chassés d'ici selon la malédiction.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "malédiction",
+        "voleur",
+        "parjure"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 8,
+      "answer": 1,
+      "id": "Zech-05-004",
+      "prompt": "Que représente, selon l'ange, l'épha qui sort de la vision ?",
+      "reference": "Zacharie 5.6-8",
+      "verse_start": 6,
+      "choices": [
+        "La richesse du temple",
+        "L'iniquité de tout le pays",
+        "Le tribut envoyé par les nations",
+        "La moisson des champs de Juda"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "L'ange déclare que l'épha est l'iniquité de tout le pays (Zacharie 5.6), symbole ensuite repoussé dans l'épha (5.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "épha",
+        "iniquité",
+        "symbole"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 11,
+      "answer": 2,
+      "id": "Zech-05-005",
+      "prompt": "Dans quel pays les deux femmes ailées doivent-elles bâtir une maison pour l'épha ?",
+      "reference": "Zacharie 5.9-11",
+      "verse_start": 9,
+      "choices": [
+        "Le pays de Moab",
+        "Le pays d'Égypte",
+        "Le pays de Schinear",
+        "Le pays de Edom"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Les femmes vont bâtir une maison dans le pays de Schinear, où l'épha sera déposé (Zacharie 5.11).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "épha",
+        "Schinear",
+        "vision"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-05-006",
+      "pairs": [
+        {
+          "left": "Le rouleau volant",
+          "right": "La malédiction répandue sur le pays"
+        },
+        {
+          "left": "L'épha",
+          "right": "L'iniquité du pays"
+        },
+        {
+          "left": "La masse de plomb",
+          "right": "Elle est jetée sur l'ouverture de l'épha"
+        },
+        {
+          "left": "Les deux femmes ailées",
+          "right": "Elles emportent l'épha vers Schinear"
+        }
+      ],
+      "prompt": "Associe chaque élément de la vision à sa signification ou à son rôle.",
+      "reference": "Zacharie 5.1-11",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Chaque symbole de la vision correspond à un message : Zacharie 5.3, 5.6-8 et 5.9-11.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "symboles",
+        "vision",
+        "iniquité"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Zech-06-001",
+      "prompt": "Vrai ou faux : Dans la quatrième vision de ce chapitre, le prophète voit quatre chars sortir d'entre deux montagnes d'airain.",
+      "reference": "Zacharie 6.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 6.1 décrit quatre chars sortant d'entre deux montagnes d'airain.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "chars"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Zech-06-002",
+      "prompt": "Vrai ou faux : L'ange explique au prophète que les chars représentent les douze tribus d'Israël.",
+      "reference": "Zacharie 6.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 6.5 précise qu'il s'agit des quatre vents des cieux, et non des tribus d'Israël.",
+      "difficulty": 2,
+      "passage_hint": "Écoute la réponse de l'ange.",
+      "tags": [
+        "interprétation",
+        "vision"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 11,
+      "answer": 0,
+      "id": "Zech-06-003",
+      "prompt": "Le prophète doit faire des couronnes d'argent et d'or et les poser sur la tête de Josué, fils de ____, le souverain sacrificateur.",
+      "reference": "Zacharie 6.11",
+      "verse_start": 11,
       "choices": [
         "Jotsadak",
-        "Hélem",
-        "Sion",
-        "Sophonie"
-      ]
-    },
-    {
-      "id": "Zech-02-085",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 2.3",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « qui parlait avec moi s » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 2.3 : Et voici, l’ange qui parlait avec moi s’avança, et un autre ange vint à sa rencontre. Juste avant, le texte dit : Je dis: Où vas-tu? Et il me dit: Je vais mesurer Jérusalem, pour voir de quelle largeur et de quelle longueur elle doit être.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Parle à ce jeune homme",
-        "Jérusalem sera une ville ouverte",
-        "Je serai pour elle",
-        "Un autre ange vint à sa rencontre"
-      ]
-    },
-    {
-      "id": "Zech-05-086",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Zacharie 5.5",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L ange qui parlait avec », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 5.5 : L’ange qui parlait avec moi s’avança, et il me dit: Lève les yeux, et regarde ce qui sort là. Juste avant, le texte dit : Je la répands, dit l’Éternel des armées, afin qu’elle entre dans la maison du voleur et de celui qui jure faussement en mon nom, afin qu’…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-05-087",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Zacharie 5.10",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je dis à l ange » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 5.10 : Je dis à l’ange qui parlait avec moi: Où emportent-elles l’épha? Juste avant, le texte dit : Je levai les yeux et je regardai, et voici, deux femmes parurent. Le vent soufflait dans leurs ailes; elles avaient des ailes comme celle…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Fortifiez vos mains",
-        "Où emportent-elles l’épha",
-        "L’ange me répondit",
-        "Ainsi parle l’Éternel"
-      ]
-    },
-    {
-      "id": "Zech-06-088",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 6.6",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les chevaux noirs attelés à » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 6.6 : Les chevaux noirs attelés à l’un des chars se dirigent vers le pays du septentrion, et les blancs vont après eux; les tachetés se dirigent vers le pays du midi. Juste avant, le texte dit : L’ange me répondit: Ce sont les quatre vents des cieux, qui sortent du lieu où ils se tenaient devant le Seigneur de toute la terre.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Les tachetés se dirigent vers le pays du midi",
-        "Les rouges sortent et demandent à aller parcourir la terre",
-        "Ils parcoururent la terre",
-        "La parole de l’Éternel me fut adressée"
-      ]
-    },
-    {
-      "id": "Zech-06-089",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 6.7",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les rouges sortent et demandent », Ils parcoururent la terre ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 6.7 : Les rouges sortent et demandent à aller parcourir la terre. L’ange leur dit: Allez, parcourez la terre! Et ils parcoururent la terre. Juste avant, le texte dit : Les chevaux noirs attelés à l’un des chars se dirigent vers le pays du septentrion, et les blancs vont après eux; les tachetés se dirigen…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-09-090",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 9.3",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Tyr s est bâti une », L’or comme la boue des rues ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 9.3 : Tyr s’est bâti une forteresse; Elle a amassé l’argent comme la poussière, Et l’or comme la boue des rues. Juste avant, le texte dit : Elle s’arrête aussi sur Hamath, à la frontière de Damas, Sur Tyr et Sidon, malgré toute leur sagesse.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-10-091",
-      "book_id": "Zech",
-      "chapter": 10,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Zacharie 10.2",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car les théraphim ont des », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 10.2 : Car les théraphim ont des paroles de néant, Les devins prophétisent des faussetés, Les songes mentent et consolent par la vanité. C’est pourquoi ils sont errants comme un troupeau, Ils sont malheureux parce qu’il n’y a point de pasteur. Juste avant, le texte dit : Demandez à l’Éternel la pluie, la pluie du printemps! L’Éternel produira des éclairs, Et il vous enverra une abondante pluie, Il donnera …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-11-092",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 11.7",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Alors je me mis à » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 11.7 : Alors je me mis à paître les brebis destinées à la boucherie, assurément les plus misérables du troupeau. Je pris deux houlettes: j’appelai l’une Grâce, et j’appelai l’autre Union. Et je fis paître les brebis. Juste avant, le texte dit : Car je n’ai plus de pitié pour les habitants du pays, Dit l’Éternel; Et voici, je livre les hommes Aux mains les uns des autres et aux ma…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Leur âme avait aussi pour moi du dégoût",
-        "Je ne vous paîtrai plus",
-        "Je fis paître les brebis",
-        "Mon âme était impatiente à leur sujet"
-      ]
-    },
-    {
-      "id": "Zech-11-093",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Zacharie 11.16",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car voici je susciterai dans », Il déchirera jusqu’aux cornes de leurs pieds ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 11.16 : Car voici, je susciterai dans le pays un pasteur qui n’aura pas souci des brebis qui périssent; il n’ira pas à la recherche des plus jeunes, il ne guérira pas les blessées, il ne soignera pas les saines; mais il dévorera la chair des plus grasses, et il déchirera jusqu’aux cornes de leurs pieds. Juste avant, le texte dit : L’Éternel me dit: Prends encore l’équipage d’un pasteur insensé!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-12-094",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Zacharie 12.13",
-      "difficulty": 5,
-      "type": "fill_fact",
-      "prompt": "La famille de la maison de ____ séparément, et les femmes à part; La famille de Schimeï séparément, et les femmes à part;",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 12.13 : La famille de la maison de Lévi séparément, et les femmes à part; La famille de Schimeï séparément, et les femmes à part; Juste avant, le texte dit : Le pays sera dans le deuil, chaque famille séparément: La famille de la maison de David séparément, et les femmes à part; La famille de l…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Schinear",
+        "Sophonie",
         "Heldaï",
-        "Tobija",
-        "Lévi"
-      ]
-    },
-    {
-      "id": "Zech-14-095",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Zacharie 14.14",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Juda combattra aussi dans Jérusalem », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 14.14 : Juda combattra aussi dans Jérusalem, Et l’on amassera les richesses de toutes les nations d’alentour, L’or, l’argent, et des vêtements en très grand nombre. Juste avant, le texte dit : En ce jour-là, l’Éternel produira un grand trouble parmi eux; L’un saisira la main de l’autre, Et ils lèveront la main les uns sur les au…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-01-096",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Zacharie 1.8",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je regardai pendant la nuit » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 1.8 : Je regardai pendant la nuit, et voici, un homme était monté sur un cheval roux, et se tenait parmi des myrtes dans un lieu ombragé; il y avait derrière lui des chevaux roux, fauves, et blancs. Juste avant, le texte dit : Le vingt-quatrième jour du onzième mois, qui est le mois de Schebat, la seconde année de Darius, la parole de l’Éternel fut adressée à Za…",
-      "tags": [
-        "mcq"
+        "Jedaeja"
       ],
-      "choices": [
-        "Qui sont ces chevaux",
-        "L’ange qui parlait avec moi me dit",
-        "Je te ferai voir qui sont ces chevaux",
-        "Il y avait derrière lui des chevaux roux"
-      ]
-    },
-    {
-      "id": "Zech-01-097",
+      "type": "fill_fact",
       "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Zacharie 1.14",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et l ange qui parlait », Je suis ému d’une grande jalousie pour Tobija et pour Sion ?",
+      "explanation": "Zacharie 6.11 nomme Josué, fils de Jotsadak, comme souverain sacrificateur.",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 1.14 : Et l’ange qui parlait avec moi me dit: Crie, et dis: Ainsi parle l’Éternel des armées: Je suis ému d’une grande jalousie pour Jérusalem et pour Sion, Juste avant, le texte dit : L’Éternel répondit par de bonnes paroles, par des paroles de consolation, à l’ange qui parlait avec moi.",
       "tags": [
-        "true_false"
+        "personnages",
+        "sacerdoce"
       ]
     },
     {
-      "id": "Zech-04-098",
-      "book_id": "Zech",
-      "chapter": 4,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 4.11",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je pris la parole et », À la droite du chandelier et à sa gauche ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 4.11 : Je pris la parole et je lui dis: Que signifient ces deux oliviers, à la droite du chandelier et à sa gauche? Juste avant, le texte dit : Car ceux qui méprisaient le jour des faibles commencements se réjouiront en voyant le niveau dans la main de Zorobabel. Ces sept sont les…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-05-099",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 5.7",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et voici une masse de », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 5.7 : Et voici, une masse de plomb s’éleva, et il y avait une femme assise au milieu de l’épha. Juste avant, le texte dit : Je répondis: Qu’est-ce? Et il dit: C’est l’épha qui sort. Il ajouta: C’est leur iniquité dans tout le pays.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-06-100",
-      "book_id": "Zech",
       "chapter": 6,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 6.7",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les rouges sortent et demandent » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 6.7 : Les rouges sortent et demandent à aller parcourir la terre. L’ange leur dit: Allez, parcourez la terre! Et ils parcoururent la terre. Juste avant, le texte dit : Les chevaux noirs attelés à l’un des chars se dirigent vers le pays du septentrion, et les blancs vont après eux; les tachetés se dirigen…",
-      "tags": [
-        "mcq"
-      ],
+      "verse_end": 12,
+      "answer": 0,
+      "id": "Zech-06-004",
+      "prompt": "Quel nom messianique est donné à l'homme qui bâtira le temple de l'Éternel ?",
+      "reference": "Zacharie 6.12",
+      "verse_start": 12,
       "choices": [
-        "La parole de l’Éternel me fut adressée",
-        "Tu recevras les dons des captifs",
-        "Tu iras toi-même ce jour-là",
-        "Ils parcoururent la terre"
+        "Germe",
+        "Berger",
+        "Serviteur",
+        "Roc"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 6.12 annonce un homme dont le nom est « Germe », qui bâtira le temple.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "messianisme",
+        "temple"
       ]
     },
     {
-      "id": "Zech-09-101",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 9.3",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « s est bâti une forteresse » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 9.3 : Tyr s’est bâti une forteresse; Elle a amassé l’argent comme la poussière, Et l’or comme la boue des rues. Juste avant, le texte dit : Elle s’arrête aussi sur Hamath, à la frontière de Damas, Sur Tyr et Sidon, malgré toute leur sagesse.",
-      "tags": [
-        "mcq"
-      ],
+      "chapter": 6,
+      "verse_end": 7,
+      "answer": 1,
+      "id": "Zech-06-005",
+      "prompt": "Vers quel pays se dirigent les chevaux tachetés selon la vision ?",
+      "reference": "Zacharie 6.6-7",
+      "verse_start": 6,
       "choices": [
-        "Tyr",
-        "Iddo",
-        "Schebat",
+        "Le septentrion",
+        "Le midi",
+        "L'orient",
+        "L'occident"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 6.6 indique que les chevaux tachetés se dirigent vers le pays du midi.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "vision",
+        "géographie"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-06-006",
+      "pairs": [
+        {
+          "left": "Heldaï",
+          "right": "captif venu de Babylone"
+        },
+        {
+          "left": "Josué",
+          "right": "souverain sacrificateur"
+        },
+        {
+          "left": "Josias",
+          "right": "maison où les captifs se rendent"
+        }
+      ],
+      "prompt": "Associe chaque personnage à son rôle dans ce passage.",
+      "reference": "Zacharie 6.10-14",
+      "verse_start": 10,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Zacharie 6.10-11 et 6.14 décrivent ces trois personnages dans leurs rôles respectifs.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "personnages"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 7,
+      "answer": 2,
+      "id": "Zech-06-007",
+      "prompt": "Lorsque les chevaux roux sortent et demandent à parcourir la terre, quelle réponse reçoivent-ils de l'ange ?",
+      "reference": "Zacharie 6.7",
+      "verse_start": 7,
+      "choices": [
+        "Ils doivent rester auprès du trône de Dieu jusqu'à nouvel ordre",
+        "Ils doivent retourner immédiatement dans les montagnes d'airain",
+        "Ils doivent aller parcourir la terre",
+        "Ils doivent conduire le prophète jusqu'à Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "L'ange leur dit d'aller parcourir la terre, et ils la parcourent (Zacharie 6.7).",
+      "difficulty": 2,
+      "passage_hint": "Ce verset décrit les chevaux rouges sortant pour parcourir la terre.",
+      "tags": [
+        "vision",
+        "chars",
+        "anges"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 3,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "id": "Zech-07-001",
+      "items": [
+        "Envoi de Scharetser et Réguem-Mélec à Jérusalem",
+        "La parole de l'Éternel est adressée à Zacharie le quatrième jour du neuvième mois",
+        "Question posée aux sacrificateurs sur le jeûne du cinquième mois",
+        "Réponse de l'Éternel à Zacharie"
+      ],
+      "prompt": "Remettez ces événements dans l'ordre chronologique du récit de Zacharie 7.",
+      "reference": "Zacharie 7.1-3",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Le texte mentionne d'abord la parole reçue en Kisleu (Zacharie 7.1), puis l'envoi de délégués de Béthel (7.2), puis leur question aux sacrificateurs (7.3), et enfin la réponse divine (7.4).",
+      "difficulty": 2,
+      "passage_hint": "Lis attentivement l'ordre des phrases depuis le début du chapitre.",
+      "tags": [
+        "Zacharie",
+        "chronologie",
+        "jeûne"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 6,
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "id": "Zech-07-002",
+      "items": [
+        "Le peuple et les sacrificateurs sont interpellés sur leurs jeûnes",
+        "La parole de l'Éternel parvient à Zacharie",
+        "L'Éternel demande si les jeûnes étaient réellement pour lui",
+        "L'Éternel rappelle que les repas restent des repas humains"
+      ],
+      "prompt": "Ordonnez les étapes du message de l'Éternel en Zacharie 7.4-6.",
+      "reference": "Zacharie 7.4-6",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Après l'introduction « La parole de l'Éternel des armées me fut adressée » (7.4), le Seigneur ordonne de parler au peuple (7.5), pose la question sur les jeûnes (7.5), puis évoque les repas (7.6).",
+      "difficulty": 2,
+      "passage_hint": "Repère le moment où la parole est transmise à Zacharie puis les adresses au peuple.",
+      "tags": [
+        "Zacharie",
+        "discours",
+        "jeûne"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 10,
+      "answer": 0,
+      "id": "Zech-07-003",
+      "prompt": "L'Éternel demande de rendre véritablement la ____ et d'avoir de la bonté et de la miséricorde.",
+      "reference": "Zacharie 7.9-10",
+      "verse_start": 8,
+      "choices": [
+        "justice",
+        "guerre",
+        "richesse",
+        "sagesse"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Zacharie 7.9 exhorte à rendre véritablement la justice et à pratiquer la bonté et la miséricorde l'un envers l'autre.",
+      "difficulty": 1,
+      "passage_hint": "Cherche l'exhortation centrale adressée au peuple au verset 9.",
+      "tags": [
+        "Zacharie",
+        "justice",
+        "éthique"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 12,
+      "answer": false,
+      "id": "Zech-07-004",
+      "prompt": "Vrai ou faux : selon Zacharie 7.11-12, le peuple a écouté avec empressement les paroles de l'Éternel.",
+      "reference": "Zacharie 7.11-12",
+      "verse_start": 11,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Le texte dit au contraire qu'ils ont refusé d'être attentifs, ont eu l'épaule rebelle et ont endurci leurs oreilles.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Zacharie",
+        "désobéissance",
+        "écoute"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-07-005",
+      "pairs": [
+        {
+          "left": "Épaule rebelle",
+          "right": "refus de se soumettre"
+        },
+        {
+          "left": "Cœur dur comme le diamant",
+          "right": "refus d'écouter la loi"
+        },
+        {
+          "left": "Dispersion parmi les nations",
+          "right": "conséquence du jugement divin"
+        }
+      ],
+      "prompt": "Associez chaque expression de Zacharie 7.11-14 à sa signification.",
+      "reference": "Zacharie 7.11-14",
+      "verse_start": 11,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Ces images décrivent l'obstination du peuple (7.11-12) et la sanction de l'Éternel : la dispersion parmi les nations (7.14).",
+      "difficulty": 2,
+      "passage_hint": "Relis les versets 11 à 14 et leurs images.",
+      "tags": [
+        "Zacharie",
+        "images",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "Zech-07-006",
+      "prompt": "Que devient le pays d'après Zacharie 7.14, après la dispersion du peuple ?",
+      "reference": "Zacharie 7.13-14",
+      "verse_start": 13,
+      "choices": [
+        "Il devient un désert",
+        "Il devient un port florissant",
+        "Il est couvert de forêts",
+        "Il est donné aux prophètes"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 7.14 déclare que d'un pays de délices le peuple a fait un désert.",
+      "difficulty": 2,
+      "passage_hint": "Regarde la fin du verset 14.",
+      "tags": [
+        "Zacharie",
+        "jugement",
+        "pays"
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "Zech-07-007",
+      "prompt": "Selon Zacharie 7.7, à quelle époque Jérusalem était-elle habitée et tranquille ?",
+      "reference": "Zacharie 7.5-7",
+      "verse_start": 5,
+      "choices": [
+        "Lorsque les premiers prophètes proclamaient la parole de l'Éternel",
+        "Pendant le règne de Darius uniquement",
+        "Après la captivité à Babylone",
+        "Au temps du roi Salomon seulement"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Le verset 7 rappelle les paroles proclamées par les premiers prophètes lorsque Jérusalem était habitée et tranquille.",
+      "difficulty": 2,
+      "passage_hint": "Repère la proposition introduite par « lorsque » au verset 7.",
+      "tags": [
+        "Zacharie",
+        "prophètes",
         "Jérusalem"
       ]
     },
     {
-      "id": "Zech-09-102",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 9.4",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Voici le Seigneur s en », Elle sera consumée par le feu ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 9.4 : Voici, le Seigneur s’en emparera, Il précipitera sa puissance dans la mer, Et elle sera consumée par le feu. Juste avant, le texte dit : Tyr s’est bâti une forteresse; Elle a amassé l’argent comme la poussière, Et l’or comme la boue des rues.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-11-103",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Zacharie 11.2",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Gémis cyprès car le cèdre », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 11.2 : Gémis, cyprès, car le cèdre est tombé, Ceux qui s’élevaient sont détruits! Gémissez, chênes de Basan, Car la forêt inaccessible est renversée! Juste avant, le texte dit : Liban, ouvre tes portes, Et que le feu dévore tes cèdres!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-11-104",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Zacharie 11.16",
-      "difficulty": 5,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car voici je susciterai dans » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 11.16 : Car voici, je susciterai dans le pays un pasteur qui n’aura pas souci des brebis qui périssent; il n’ira pas à la recherche des plus jeunes, il ne guérira pas les blessées, il ne soignera pas les saines; mais il dévorera la chair des plus grasses, et il déchirera jusqu’aux cornes de leurs pieds. Juste avant, le texte dit : L’Éternel me dit: Prends encore l’équipage d’un pasteur insensé!",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Que l’épée fonde sur son bras et sur son œil droit",
-        "Il déchirera jusqu’aux cornes de leurs pieds",
-        "Malheur au pasteur de néant",
-        "Qui abandonne ses brebis"
-      ]
-    },
-    {
-      "id": "Zech-12-105",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Zacharie 12.13",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « La famille de la maison », Les femmes à part ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 12.13 : La famille de la maison de Lévi séparément, et les femmes à part; La famille de Schimeï séparément, et les femmes à part; Juste avant, le texte dit : Le pays sera dans le deuil, chaque famille séparément: La famille de la maison de David séparément, et les femmes à part; La famille de l…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-14-106",
-      "book_id": "Zech",
-      "chapter": 14,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Zacharie 14.15",
-      "difficulty": 5,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « frappera de même les chevaux », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 14.15 : La plaie frappera de même les chevaux, Les mulets, les chameaux, les ânes, Et toutes les bêtes qui seront dans ces camps: Cette plaie sera semblable à l’autre. Juste avant, le texte dit : Juda combattra aussi dans Jérusalem, Et l’on amassera les richesses de toutes les nations d’alentour, L’or, l’argent, et des vêtements en…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-01-107",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 1.11",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et ils s adressèrent à » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 1.11 : Et ils s’adressèrent à l’ange de l’Éternel, qui se tenait parmi les myrtes, et ils dirent: Nous avons parcouru la terre, et voici, toute la terre est en repos et tranquille. Juste avant, le texte dit : L’homme qui se tenait parmi les myrtes prit la parole et dit: Ce sont ceux que l’Éternel a envoyés pour parcourir la terre.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Toute la terre est en repos et tranquille",
-        "L’ange de l’Éternel prit la parole et dit",
-        "L’Éternel répondit par de bonnes paroles",
-        "Par des paroles de consolation"
-      ]
-    },
-    {
-      "id": "Zech-01-108",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Zacharie 1.21",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je dis Que viennent ils », Afin d’en disperser les habitants ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 1.21 : Je dis: Que viennent-ils faire? Et il dit: Ce sont les cornes qui ont dispersé Juda, tellement que nul ne lève la tête; et ces forgerons sont venus pour les effrayer, et pour abattre les cornes des nations qui ont levé la corne contre le pays de Juda, afin d’en disperser les habitants. Juste avant, le texte dit : L’Éternel me fit voir quatre forgerons.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-02-109",
-      "book_id": "Zech",
-      "chapter": 2,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Zacharie 2.2",
-      "difficulty": 6,
-      "type": "fill_fact",
-      "prompt": "Je dis: Où vas-tu? Et il me dit: Je vais mesurer ____, pour voir de quelle largeur et de quelle longueur elle doit être.",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 2.2 : Je dis: Où vas-tu? Et il me dit: Je vais mesurer Jérusalem, pour voir de quelle largeur et de quelle longueur elle doit être. Juste avant, le texte dit : Je levai les yeux et je regardai, et voici, il y avait un homme tenant dans la main un cordeau pour mesurer.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Jérusalem",
-        "Bérékia",
-        "Iddo",
-        "Schebat"
-      ]
-    },
-    {
-      "id": "Zech-04-110",
-      "book_id": "Zech",
-      "chapter": 4,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Zacharie 4.4",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et reprenant la parole je », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 4.4 : Et reprenant la parole, je dis à l’ange qui parlait avec moi: Que signifient ces choses, mon seigneur? Juste avant, le texte dit : et il y a près de lui deux oliviers, l’un à la droite du vase, et l’autre à sa gauche.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-04-111",
-      "book_id": "Zech",
-      "chapter": 4,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Zacharie 4.12",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je pris une seconde fois » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 4.12 : Je pris une seconde fois la parole, et je lui dis: Que signifient les deux rameaux d’olivier, qui sont près des deux conduits d’or d’où découle l’or? Juste avant, le texte dit : Je pris la parole et je lui dis: Que signifient ces deux oliviers, à la droite du chandelier et à sa gauche?",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Qui sont près des deux conduits d’or d’où découle l’or",
-        "Il a vingt coudées de longueur",
-        "Dix coudées de largeur",
-        "Deux femmes parurent"
-      ]
-    },
-    {
-      "id": "Zech-05-112",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Zacharie 5.2",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Quel nombre le texte donne-t-il à propos de « Il me dit Que vois » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Zacharie 5.2 : Il me dit: Que vois-tu? Je répondis: Je vois un rouleau qui vole; il a vingt coudées de longueur, et dix coudées de largeur. Juste avant, le texte dit : Je levai de nouveau les yeux et je regardai, et voici, il y avait un rouleau qui volait.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "onzième",
-        "vingt",
-        "huitième",
-        "quatrième"
-      ]
-    },
-    {
-      "id": "Zech-05-113",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Zacharie 5.6",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je répondis Qu est ce », C’est leur iniquité dans tout le pays ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 5.6 : Je répondis: Qu’est-ce? Et il dit: C’est l’épha qui sort. Il ajouta: C’est leur iniquité dans tout le pays. Juste avant, le texte dit : L’ange qui parlait avec moi s’avança, et il me dit: Lève les yeux, et regarde ce qui sort là.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-05-114",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 5.11",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il me répondit Elles vont », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 5.11 : Il me répondit: Elles vont lui bâtir une maison dans le pays de Schinear; et quand elle sera prête, il sera déposé là dans son lieu. Juste avant, le texte dit : Je dis à l’ange qui parlait avec moi: Où emportent-elles l’épha?",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-06-115",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Zacharie 6.10",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Tu recevras les dons des » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 6.10 : Tu recevras les dons des captifs, Heldaï, Tobija et Jedaeja, et tu iras toi-même ce jour-là, tu iras dans la maison de Josias, fils de Sophonie, où ils se sont rendus en arrivant de Babylone. Juste avant, le texte dit : La parole de l’Éternel me fut adressée, en ces mots:",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Heldaï",
-        "Josué",
-        "Satan",
-        "Zorobabel"
-      ]
-    },
-    {
-      "id": "Zech-06-116",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Zacharie 6.11",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Tu prendras de l argent » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 6.11 : Tu prendras de l’argent et de l’or, et tu en feras des couronnes, que tu mettras sur la tête de Josué, fils de Jotsadak, le souverain sacrificateur. Juste avant, le texte dit : Tu recevras les dons des captifs, Heldaï, Tobija et Jedaeja, et tu iras toi-même ce jour-là, tu iras dans la maison de Josias, fils de So…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Zorobabel",
-        "Schinear",
-        "Heldaï",
-        "Josué"
-      ]
-    },
-    {
-      "id": "Zech-06-117",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Zacharie 6.14",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les couronnes seront pour Hélem », Un souvenir dans le temple de l’Éternel ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 6.14 : Les couronnes seront pour Hélem, Tobija et Jedaeja, et pour Hen, fils de Sophonie, un souvenir dans le temple de l’Éternel. Juste avant, le texte dit : Il bâtira le temple de l’Éternel; il portera les insignes de la majesté; il s’assiéra et dominera sur son trône, il sera sacrificateur su…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-07-118",
-      "book_id": "Zech",
-      "chapter": 7,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 7.7",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Ne connaissez vous pas les » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 7.7 : Ne connaissez-vous pas les paroles qu’a proclamées l’Éternel par les premiers prophètes, lorsque Jérusalem était habitée et tranquille avec ses villes à l’entour, et que le midi et la plaine étaient habités? Juste avant, le texte dit : Et quand vous mangez et buvez, n’est-ce pas vous qui mangez et vous qui buvez?",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Babylone",
-        "Josué",
-        "Jérusalem",
-        "Israël"
-      ]
-    },
-    {
-      "id": "Zech-08-119",
-      "book_id": "Zech",
       "chapter": 8,
-      "verse_start": 2,
       "verse_end": 2,
-      "reference": "Zacharie 8.2",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ainsi parle l Éternel des », Je suis saisi pour elle d’une grande fureur ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 8.2 : Ainsi parle l’Éternel des armées: Je suis ému pour Sion d’une grande jalousie, et je suis saisi pour elle d’une grande fureur. Juste avant, le texte dit : La parole de l’Éternel des armées se révéla, en ces mots:",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-09-120",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Zacharie 9.2",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Elle s arrête aussi sur », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 9.2 : Elle s’arrête aussi sur Hamath, à la frontière de Damas, Sur Tyr et Sidon, malgré toute leur sagesse. Juste avant, le texte dit : Oracle, parole de l’Éternel sur le pays de Hadrac. Elle s’arrête sur Damas, Car l’Éternel a l’œil sur les hommes Comme sur toutes les tri…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-09-121",
-      "book_id": "Zech",
-      "chapter": 9,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Zacharie 9.7",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « J ôterai le sang de » ?",
-      "passage_hint": null,
       "answer": 0,
-      "explanation": "Zacharie 9.7 : J’ôterai le sang de sa bouche, Et les abominations d’entre ses dents; Lui aussi restera pour notre Dieu; Il sera comme un chef en Juda, Et Ékron sera comme les Jébusiens. Juste avant, le texte dit : L’étranger s’établira dans Asdod, Et j’abattrai l’orgueil des Philistins.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Zech-08-001",
+      "prompt": "L'Éternel dit qu'il est ému pour Sion d'une grande ____ .",
+      "reference": "Zacharie 8.2",
+      "verse_start": 2,
       "choices": [
-        "Juda",
-        "Israël",
-        "Babylone",
-        "Josué"
+        "jalousie",
+        "colère",
+        "tristesse",
+        "joie"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "L'Éternel dit être ému pour Sion d'une grande jalousie, et saisi d'une grande fureur (Zacharie 8.2).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Dieu",
+        "Sion"
       ]
     },
     {
-      "id": "Zech-10-122",
-      "book_id": "Zech",
-      "chapter": 10,
-      "verse_start": 3,
+      "chapter": 8,
       "verse_end": 3,
-      "reference": "Zacharie 10.3",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Ma colère s est enflammée » ?",
+      "answer": true,
+      "id": "Zech-08-002",
+      "prompt": "Vrai ou faux : l'Éternel dit qu'il retourne à Sion et veut habiter au milieu de Jérusalem.",
+      "reference": "Zacharie 8.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 8.3 annonce le retour de l'Éternel à Sion et sa présence au milieu de Jérusalem.",
+      "difficulty": 1,
       "passage_hint": null,
-      "answer": 3,
-      "explanation": "Zacharie 10.3 : Ma colère s’est enflammée contre les pasteurs, Et je châtierai les boucs; Car l’Éternel des armées visite son troupeau, la maison de Juda, Et il en fera comme son cheval de gloire dans la bataille; Juste avant, le texte dit : Car les théraphim ont des paroles de néant, Les devins prophétisent des faussetés, Les songes mentent et consolent par la vanité. C’est p…",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Iddo",
-        "Schebat",
+        "Dieu",
+        "Jérusalem"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 5,
+      "answer": false,
+      "id": "Zech-08-003",
+      "prompt": "Vrai ou faux : selon la prophétie, les rues de Jérusalem seront désertes et silencieuses.",
+      "reference": "Zacharie 8.5",
+      "verse_start": 5,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 8.5 décrit au contraire des rues remplies de jeunes garçons et de jeunes filles qui jouent.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
         "Jérusalem",
+        "restauration"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Zech-08-004",
+      "prompt": "Qui, selon Zacharie 8.4, s'assiéra encore dans les rues de Jérusalem, le bâton à la main ?",
+      "reference": "Zacharie 8.4",
+      "verse_start": 4,
+      "choices": [
+        "Des vieillards et des femmes âgées",
+        "Des soldats armés",
+        "Des prêtres lévites",
+        "Des marchands étrangers"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 8.4 mentionne les vieillards et les femmes âgées assis dans les rues, le bâton à la main.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jérusalem",
+        "paix"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Zech-08-005",
+      "prompt": "À quel moment précis les prophètes de Zacharie 8.9 parlaient-ils, selon le verset ?",
+      "reference": "Zacharie 8.9",
+      "verse_start": 9,
+      "choices": [
+        "Au temps où fut fondée la maison de l'Éternel des armées",
+        "Pendant l'exil à Babylone",
+        "Après la destruction des murailles",
+        "Au moment du couronnement d'un roi"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 8.9 situe les prophètes au temps où la maison de l'Éternel fut fondée et où le temple allait être bâti.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "temple",
+        "prophètes"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 19,
+      "answer": 0,
+      "id": "Zech-08-006",
+      "prompt": "Que deviendront, selon Zacharie 8.19, les jeûnes du quatrième, cinquième, septième et dixième mois pour la maison de Juda ?",
+      "reference": "Zacharie 8.19",
+      "verse_start": 19,
+      "choices": [
+        "Des jours d'allégresse et de joie",
+        "Des jours de deuil plus sévères",
+        "Des jours de travail obligatoire",
+        "Des jours de sacrifices sanglants"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 8.19 annonce que ces jeûnes se changeront en jours d'allégresse, de joie et de fêtes de réjouissance.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "jeûne",
+        "fêtes"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 16,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-08-007",
+      "pairs": [
+        {
+          "left": "Dire la vérité",
+          "right": "à son prochain"
+        },
+        {
+          "left": "Juger selon la vérité",
+          "right": "dans les portes"
+        },
+        {
+          "left": "Ne pas penser le mal",
+          "right": "en son cœur"
+        }
+      ],
+      "prompt": "Associe chaque exhortation à son contenu selon Zacharie 8.16-17.",
+      "reference": "Zacharie 8.16",
+      "verse_start": 16,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Zacharie 8.16-17 demande de dire la vérité, de juger selon la vérité dans les portes et de ne pas méditer le mal.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "éthique",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_end": 23,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-08-008",
+      "items": [
+        "Des peuples et des villes s'appellent entre eux pour implorer l'Éternel",
+        "Des peuples viennent chercher l'Éternel à Jérusalem",
+        "Dix hommes saisissent un Juif par le pan de son vêtement",
+        "Ils disent : Nous irons avec vous, car Dieu est avec vous"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites dans Zacharie 8.20-23 : (A) Des peuples viennent chercher l'Éternel à Jérusalem ; (B) Des peuples et des villes s'appellent entre eux pour implorer l'Éternel ; (C) Dix hommes saisissent un Juif par le pan de son vêtement ; (D) Ils disent : Nous irons avec vous, car Dieu est avec vous.",
+      "reference": "Zacharie 8.20-23",
+      "verse_start": 20,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Zacharie 8.20-23 présente d'abord l'appel mutuel, puis la venue des peuples à Jérusalem, puis le geste des dix hommes et leur déclaration.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "nations",
+        "Jérusalem"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Zech-09-001",
+      "prompt": "Le roi qui vient à Sion est monté sur un âne, le petit d'une ____.",
+      "reference": "Zacharie 9.9",
+      "verse_start": 9,
+      "choices": [
+        "ânesse",
+        "brebis",
+        "chamelle",
+        "jument"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Zacharie 9.9 décrit le roi monté sur un âne, le petit d'une ânesse.",
+      "difficulty": 1,
+      "passage_hint": "Pousse des cris de joie, fille de Jérusalem.",
+      "tags": [
+        "messie",
+        "entrée",
+        "prophétie"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Zech-09-002",
+      "prompt": "Quelle ville s'est bâti une forteresse et amassé l'argent comme la poussière ?",
+      "reference": "Zacharie 9.3",
+      "verse_start": 3,
+      "choices": [
+        "Tyr",
+        "Askalon",
+        "Gaza",
+        "Ékron"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 9.3 décrit Tyr qui s'est bâti une forteresse et amassé richesses.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "nations",
+        "villes",
+        "richesse"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 10,
+      "answer": 1,
+      "id": "Zech-09-003",
+      "prompt": "Que doit annoncer le roi aux nations selon ce passage ?",
+      "reference": "Zacharie 9.10",
+      "verse_start": 10,
+      "choices": [
+        "La guerre",
+        "La paix",
+        "Le jugement",
+        "La famine"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 9.10 annonce qu'il proclamera la paix aux nations.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "paix",
+        "messie",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Zech-09-004",
+      "prompt": "À quoi sont comparées les pierres que l'Éternel sauvera en ce jour-là ?",
+      "reference": "Zacharie 9.16",
+      "verse_start": 16,
+      "choices": [
+        "Aux pierres d'un diadème",
+        "Aux pierres d'un mur",
+        "Aux pierres d'un temple",
+        "Aux pierres d'une fronde"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 9.16 compare le peuple aux pierres d'un diadème qui brilleront dans le pays.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "peuple",
+        "image",
+        "salut"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-09-005",
+      "pairs": [
+        {
+          "left": "Damas",
+          "right": "Oracle sur le pays de Hadrac"
+        },
+        {
+          "left": "Hamath",
+          "right": "À la frontière de Damas"
+        },
+        {
+          "left": "Tyr et Sidon",
+          "right": "Connues pour leur sagesse"
+        }
+      ],
+      "prompt": "Associez chaque ville ou région à la situation annoncée.",
+      "reference": "Zacharie 9.1-2",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Zacharie 9.1-2 mentionne Hadrac, Damas, Hamath, Tyr et Sidon.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "nations",
+        "géographie"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 7,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-09-006",
+      "items": [
+        "Askalon voit le jugement et tremble",
+        "Gaza est saisie d'un violent tremblement",
+        "Le roi disparaît de Gaza",
+        "L'étranger s'établit dans Asdod"
+      ],
+      "prompt": "Mettez dans l'ordre les événements annoncés contre les villes philistines.",
+      "reference": "Zacharie 9.5-7",
+      "verse_start": 5,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Zacharie 9.5-6 présente ces événements dans cet ordre.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "philistins",
+        "prophétie",
+        "ordre"
+      ]
+    },
+    {
+      "chapter": 9,
+      "verse_end": 8,
+      "answer": true,
+      "id": "Zech-09-007",
+      "prompt": "Vrai ou faux : l'Éternel dit qu'il camperait autour de sa maison pour la défendre.",
+      "reference": "Zacharie 9.8",
+      "verse_start": 8,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 9.8 affirme que l'Éternel campera autour de sa maison pour la défendre.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "protection",
+        "maison de Dieu"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Zech-10-001",
+      "prompt": "Demandez à l'Éternel la pluie, la pluie du ____ !",
+      "reference": "Zacharie 10.1",
+      "verse_start": 1,
+      "choices": [
+        "printemps",
+        "automne",
+        "été",
+        "hiver"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Zacharie 10.1 invite à demander à l'Éternel la pluie du printemps, qui donne l'herbe dans les champs.",
+      "difficulty": 1,
+      "passage_hint": "Ce verset parle de pluie et d'herbe dans les champs.",
+      "tags": [
+        "agriculture",
+        "prière",
+        "pluie"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Zech-10-002",
+      "prompt": "Selon Zacharie 10.2, que dit-on des devins et des songes ?",
+      "reference": "Zacharie 10.2",
+      "verse_start": 2,
+      "choices": [
+        "Ils prophétisent des faussetés et mentent",
+        "Ils annoncent fidèlement la volonté de Dieu",
+        "Ils sont envoyés par le roi de Babylone",
+        "Ils guident le peuple vers la paix éternelle"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 10.2 affirme que les devins prophétisent des faussetés et que les songes mentent.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "faux prophètes",
+        "divination"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Zech-10-003",
+      "prompt": "Contre qui la colère de l'Éternel s'enflamme-t-elle en Zacharie 10.3 ?",
+      "reference": "Zacharie 10.3",
+      "verse_start": 3,
+      "choices": [
+        "Contre les pasteurs et les boucs",
+        "Contre les étrangers du pays de Moab",
+        "Contre les prêtres de la ville de Lévi",
+        "Contre les marchands du temple seulement"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 10.3 dit que la colère de l'Éternel s'est enflammée contre les pasteurs et les boucs.",
+      "difficulty": 2,
+      "passage_hint": "Le verset compare les chefs à des bergers et à des animaux du troupeau.",
+      "tags": [
+        "jugement",
+        "pasteurs",
+        "troupeau"
+      ]
+    },
+    {
+      "chapter": 10,
+      "verse_end": 4,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-10-004",
+      "pairs": [
+        {
+          "left": "Cheval de gloire",
+          "right": "Puissance de l'Éternel dans la bataille"
+        },
+        {
+          "left": "Angle",
+          "right": "Chef issu de Juda"
+        },
+        {
+          "left": "Arc de guerre",
+          "right": "Force militaire du peuple"
+        }
+      ],
+      "prompt": "Associe chaque image de Zacharie 10.3-4 à son sens.",
+      "reference": "Zacharie 10.3-4",
+      "verse_start": 3,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Zacharie 10.3-4 emploie ces images guerrières pour décrire la restauration de Juda.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "images",
+        "restauration",
         "Juda"
       ]
     },
     {
-      "id": "Zech-11-123",
-      "book_id": "Zech",
-      "chapter": 11,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Zacharie 11.3",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les bergers poussent des cris », Parce que l’orgueil du Jourdain est abattu ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 11.3 : Les bergers poussent des cris lamentables, Parce que leur magnificence est détruite; Les lionceaux rugissent, Parce que l’orgueil du Jourdain est abattu. Juste avant, le texte dit : Gémis, cyprès, car le cèdre est tombé, Ceux qui s’élevaient sont détruits! Gémissez, chênes de Basan, Car la forêt inaccessible est renve…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-12-124",
-      "book_id": "Zech",
-      "chapter": 12,
-      "verse_start": 12,
+      "chapter": 10,
       "verse_end": 12,
-      "reference": "Zacharie 12.12",
-      "difficulty": 6,
+      "answer": true,
+      "id": "Zech-10-005",
+      "prompt": "Vrai ou faux : Selon Zacharie 10.12, l'Éternel dit qu'il fortifiera les siens et qu'ils marcheront en son nom.",
+      "reference": "Zacharie 10.12",
+      "verse_start": 12,
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Le pays sera dans le », L’Éternel a été très irrité contre vos pères ?",
+      "book_id": "Zech",
+      "explanation": "Zacharie 10.12 affirme : « Je les fortifierai par l'Éternel, et ils marcheront en son nom. »",
+      "difficulty": 1,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 12.12 : Le pays sera dans le deuil, chaque famille séparément: La famille de la maison de David séparément, et les femmes à part; La famille de la maison de Nathan séparément, et les femmes à part; Juste avant, le texte dit : En ce jour-là, le deuil sera grand à Jérusalem, Comme le deuil d’Hadadrimmon dans la vallée de Meguiddon.",
       "tags": [
-        "true_false"
+        "promesse",
+        "fidélité"
       ]
     },
     {
-      "id": "Zech-01-125",
-      "book_id": "Zech",
-      "chapter": 1,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Zacharie 1.21",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je dis Que viennent ils » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Zacharie 1.21 : Je dis: Que viennent-ils faire? Et il dit: Ce sont les cornes qui ont dispersé Juda, tellement que nul ne lève la tête; et ces forgerons sont venus pour les effrayer, et pour abattre les cornes des nations qui ont levé la corne contre le pays de Juda, afin d’en disperser les habitants. Juste avant, le texte dit : L’Éternel me fit voir quatre forgerons.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Il y avait un homme tenant dans la main un cordeau pour mesurer",
-        "Je vais mesurer Jérusalem",
-        "Afin d’en disperser les habitants",
-        "Je levai les yeux et je regardai"
-      ]
-    },
-    {
-      "id": "Zech-05-126",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 6,
+      "chapter": 10,
       "verse_end": 6,
-      "reference": "Zacharie 5.6",
-      "difficulty": 6,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je répondis Qu est ce » ?",
-      "passage_hint": null,
       "answer": 1,
-      "explanation": "Zacharie 5.6 : Je répondis: Qu’est-ce? Et il dit: C’est l’épha qui sort. Il ajouta: C’est leur iniquité dans tout le pays. Juste avant, le texte dit : L’ange qui parlait avec moi s’avança, et il me dit: Lève les yeux, et regarde ce qui sort là.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Zech-10-006",
+      "prompt": "En Zacharie 10.6, quelle maison l'Éternel promet-il de fortifier avant de la délivrer ?",
+      "reference": "Zacharie 10.6",
+      "verse_start": 6,
       "choices": [
-        "Il la repoussa dans l’épha",
-        "C’est leur iniquité dans tout le pays",
-        "Une masse de plomb s’éleva",
-        "Il y avait une femme assise au milieu de l’épha"
-      ]
-    },
-    {
-      "id": "Zech-05-127",
-      "book_id": "Zech",
-      "chapter": 5,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Zacharie 5.8",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il dit C est l », Il jeta sur l’ouverture la masse de plomb ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 5.8 : Il dit: C’est l’iniquité. Et il la repoussa dans l’épha, et il jeta sur l’ouverture la masse de plomb. Juste avant, le texte dit : Et voici, une masse de plomb s’éleva, et il y avait une femme assise au milieu de l’épha.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-06-128",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Zacharie 6.1",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je levai de nouveau les », L’Éternel a été très irrité contre vos pères ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Zacharie 6.1 : Je levai de nouveau les yeux et je regardai, et voici, quatre chars sortaient d’entre deux montagnes; et les montagnes étaient des montagnes d’airain. Juste avant, le texte dit : Il me répondit: Elles vont lui bâtir une maison dans le pays de Schinear; et quand elle sera prête, il sera déposé là dans son lieu.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Zech-06-129",
-      "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Zacharie 6.14",
-      "difficulty": 6,
+        "La maison de Lévi",
+        "La maison de Juda",
+        "La maison de Benjamin",
+        "La maison d'Israël"
+      ],
       "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Tobija et Jedaeja et pour » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Zacharie 6.14 : Les couronnes seront pour Hélem, Tobija et Jedaeja, et pour Hen, fils de Sophonie, un souvenir dans le temple de l’Éternel. Juste avant, le texte dit : Il bâtira le temple de l’Éternel; il portera les insignes de la majesté; il s’assiéra et dominera sur son trône, il sera sacrificateur su…",
+      "book_id": "Zech",
+      "explanation": "Zacharie 10.6 : « Je fortifierai la maison de Juda, Et je délivrerai la maison de Joseph. »",
+      "difficulty": 2,
+      "passage_hint": "Cherche le verset qui parle d'une maison fortifiée puis délivrée.",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Hélem",
-        "Heldaï",
-        "Tobija",
-        "Jedaeja"
+        "Zacharie",
+        "restauration",
+        "Juda",
+        "Joseph"
       ]
     },
     {
-      "id": "Zech-06-130",
+      "chapter": 11,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-11-001",
+      "items": [
+        "Le feu dévore les cèdres du Liban",
+        "Les bergers poussent des cris lamentables",
+        "Les lionceaux rugissent",
+        "L'orgueil du Jourdain est abattu"
+      ],
+      "prompt": "Remets dans l'ordre les images de destruction annoncées dans le passage (du premier au dernier).",
+      "reference": "Zacharie 11.1-3",
+      "verse_start": 1,
+      "type": "order_events",
       "book_id": "Zech",
-      "chapter": 6,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Zacharie 6.15",
-      "difficulty": 6,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ceux qui sont éloignés viendront », Si vous écoutez la voix de l’Éternel ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Zacharie 6.15 : Ceux qui sont éloignés viendront et travailleront au temple de l’Éternel; et vous saurez que l’Éternel des armées m’a envoyé vers vous. Cela arrivera, si vous écoutez la voix de l’Éternel, votre Dieu. Juste avant, le texte dit : Les couronnes seront pour Hélem, Tobija et Jedaeja, et pour Hen, fils de Sophonie, un souvenir dans le temple de l’Éternel.",
+      "explanation": "Le feu sur les cèdres ouvre la scène (Zacharie 11.1), puis les bergers gémissent et les lionceaux rugissent (11.3).",
+      "difficulty": 2,
+      "passage_hint": "Commence par l'appel au Liban.",
       "tags": [
-        "true_false"
+        "prophétie",
+        "jugement"
       ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-11-002",
+      "items": [
+        "Pais les brebis destinées à la boucherie",
+        "Ceux qui les achètent les égorgent impunément",
+        "Je n'ai plus de pitié pour les habitants du pays",
+        "Je livre les hommes aux mains de leur roi"
+      ],
+      "prompt": "Remets dans l'ordre les étapes de la parole de l'Éternel rapportée par le prophète.",
+      "reference": "Zacharie 11.4-6",
+      "verse_start": 4,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "L'ordre suit le texte : l'ordre de paître (11.4), la violence des acheteurs (11.5), puis l'absence de pitié et la livraison aux mains du roi (11.6).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "prophétie",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 7,
+      "answer": 0,
+      "id": "Zech-11-003",
+      "prompt": "Le prophète prend deux houlettes : l'une s'appelle Grâce, l'autre ____.",
+      "reference": "Zacharie 11.7",
+      "verse_start": 7,
+      "choices": [
+        "Union",
+        "Sagesse",
+        "Justice",
+        "Espérance"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Les deux houlettes sont nommées Grâce et Union (Zacharie 11.7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "symbolique",
+        "houlettes"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 9,
+      "answer": false,
+      "id": "Zech-11-004",
+      "prompt": "Vrai ou faux : Le prophète décide de continuer à paître le troupeau sans jamais y renoncer.",
+      "reference": "Zacharie 11.8-9",
+      "verse_start": 8,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Au verset 9, il déclare : « Je ne vous paîtrai plus ! » (Zacharie 11.9).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "prophète",
+        "troupeau"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Zech-11-005",
+      "prompt": "Combien de sicles d'argent pèsent-ils comme salaire du prophète ?",
+      "reference": "Zacharie 11.12-13",
+      "verse_start": 12,
+      "choices": [
+        "Trente",
+        "Vingt",
+        "Quarante",
+        "Cinquante"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Ils pèsent trente sicles d'argent comme salaire (Zacharie 11.12).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "salaire",
+        "argent"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Zech-11-006",
+      "prompt": "À qui l'Éternel ordonne-t-il de jeter le prix de l'argent ?",
+      "reference": "Zacharie 11.13",
+      "verse_start": 13,
+      "choices": [
+        "Au potier",
+        "Au roi",
+        "Au pasteur insensé",
+        "Au temple de Jérusalem"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "L'Éternel dit : « Jette-le au potier » (Zacharie 11.13).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "argent",
+        "potier"
+      ]
+    },
+    {
+      "chapter": 11,
+      "verse_end": 17,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-11-007",
+      "pairs": [
+        {
+          "left": "Houlette Union",
+          "right": "Rompre la fraternité entre Juda et Israël"
+        },
+        {
+          "left": "Pasteur insensé",
+          "right": "Abandonne et dévore les brebis"
+        },
+        {
+          "left": "Houlette Grâce",
+          "right": "Rompre l'alliance avec les peuples"
+        }
+      ],
+      "prompt": "Associe chaque élément à sa fonction dans la scène des pasteurs.",
+      "reference": "Zacharie 11.14-17",
+      "verse_start": 14,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Chaque houlette est brisée pour rompre un lien (11.10, 11.14), et le pasteur de néant est maudit (11.16-17).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "pasteurs",
+        "alliance"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Zech-12-001",
+      "prompt": "En ce jour-là, Dieu fera de Jérusalem une ____ pesante pour tous les peuples.",
+      "reference": "Zacharie 12.3",
+      "verse_start": 3,
+      "choices": [
+        "pierre",
+        "coupe",
+        "torche",
+        "tente"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Jérusalem deviendra une pierre pesante pour les nations, voir Zacharie 12.3.",
+      "difficulty": 2,
+      "passage_hint": "Cherche l'image de la pierre dans le verset 3.",
+      "tags": [
+        "Jérusalem",
+        "nations",
+        "image"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Zech-12-002",
+      "prompt": "Vrai ou faux : Zacharie 12 commence par la mention que l'Éternel a formé l'esprit de l'homme au-dedans de lui.",
+      "reference": "Zacharie 12.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 12.1 affirme que l'Éternel a formé l'esprit de l'homme au-dedans de lui.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "création",
+        "oracle"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Zech-12-003",
+      "prompt": "Que deviendra Jérusalem pour les peuples d'alentour selon Zacharie 12.2 ?",
+      "reference": "Zacharie 12.2",
+      "verse_start": 2,
+      "choices": [
+        "Une coupe d'étourdissement",
+        "Une source d'eau vive",
+        "Une forteresse de bronze",
+        "Un temple de lumière"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 12.2 annonce que Jérusalem sera une coupe d'étourdissement pour les peuples.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Jérusalem",
+        "image"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Zech-12-004",
+      "prompt": "Que frappera l'Éternel d'étourdissement en ce jour-là, selon Zacharie 12.4 ?",
+      "reference": "Zacharie 12.4",
+      "verse_start": 4,
+      "choices": [
+        "Les chevaux et leurs cavaliers",
+        "Les murailles de la ville",
+        "Les récoltes des champs",
+        "Les navires de la mer"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 12.4 parle de frapper d'étourdissement les chevaux et de délire ceux qui les montent.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jugement",
+        "chevaux"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Zech-12-005",
+      "prompt": "À quoi les chefs de Juda sont-ils comparés selon Zacharie 12.6 ?",
+      "reference": "Zacharie 12.6",
+      "verse_start": 6,
+      "choices": [
+        "Un foyer ardent parmi du bois",
+        "Un fleuve qui déborde",
+        "Un rocher au bord de la mer",
+        "Un arbre sans fruit"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 12.6 compare les chefs de Juda à un foyer ardent parmi du bois et à une torche enflammée.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Juda",
+        "image"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 10,
+      "answer": 0,
+      "id": "Zech-12-006",
+      "prompt": "Sur qui l'Éternel répandra-t-il un esprit de grâce et de supplication selon Zacharie 12.10 ?",
+      "reference": "Zacharie 12.10",
+      "verse_start": 10,
+      "choices": [
+        "La maison de David et les habitants de Jérusalem",
+        "Les prêtres seulement",
+        "Les nations étrangères",
+        "Les marchands du pays"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 12.10 annonce que l'esprit de grâce et de supplication sera répandu sur la maison de David et les habitants de Jérusalem.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "repentance"
+      ]
+    },
+    {
+      "chapter": 12,
+      "verse_end": 11,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-12-007",
+      "items": [
+        "Esprit de grâce et de supplication répandu",
+        "Regard tourné vers celui qu'ils ont percé",
+        "Deuil comme pour un fils unique",
+        "Deuil grand comme celui d'Hadadrimmon"
+      ],
+      "prompt": "Remets dans l'ordre les éléments du passage de Zacharie 12.10-11 : deuil, esprit répandu, regard vers celui qu'ils ont percé, deuil d'Hadadrimmon.",
+      "reference": "Zacharie 12.11",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Zacharie 12.10-11 présente l'effusion de l'esprit, puis le regard, puis le deuil profond.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "ordre",
+        "deuil"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-13-001",
+      "pairs": [
+        {
+          "left": "Une source ouverte",
+          "right": "le péché et l'impureté"
+        },
+        {
+          "left": "La maison de David",
+          "right": "les habitants de Jérusalem"
+        },
+        {
+          "left": "Ce jour-là",
+          "right": "l'ouverture de la source"
+        }
+      ],
+      "prompt": "Associez chaque élément de la purification annoncée à ce qu'il purifie.",
+      "reference": "Zacharie 13.1",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Une source est ouverte pour la maison de David et les habitants de Jérusalem, pour le péché et l'impureté (Zacharie 13.1).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "purification",
+        "source",
+        "Jérusalem"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-13-002",
+      "pairs": [
+        {
+          "left": "Les noms des idoles",
+          "right": "objets du culte rejeté"
+        },
+        {
+          "left": "Les prophètes",
+          "right": "porteurs de fausses paroles"
+        },
+        {
+          "left": "L'esprit d'impureté",
+          "right": "souillure intérieure"
+        }
+      ],
+      "prompt": "Associez chaque élément retiré du pays à la catégorie qu'il désigne.",
+      "reference": "Zacharie 13.2",
+      "verse_start": 2,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "L'Éternel déclare qu'il exterminera les noms des idoles, ôtera les prophètes et l'esprit d'impureté du pays (Zacharie 13.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "idoles",
+        "prophètes",
+        "impureté"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 5,
+      "answer": true,
+      "id": "Zech-13-003",
+      "prompt": "Vrai ou faux : dans ce jour-là, un faux prophète déclare qu'il est laboureur parce qu'on l'a acheté dès sa jeunesse.",
+      "reference": "Zacharie 13.4-5",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Chacun déclare : « Je ne suis pas prophète, je suis laboureur, car on m'a acheté dès ma jeunesse » (Zacharie 13.5).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "prophètes",
+        "fausseté"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-13-004",
+      "items": [
+        "L'épée est appelée à se lever contre le pasteur",
+        "Le pasteur est frappé",
+        "Les brebis se dispersent",
+        "Les deux tiers du pays sont exterminés"
+      ],
+      "prompt": "Mettez dans l'ordre les étapes annoncées dans ce passage.",
+      "reference": "Zacharie 13.7-8",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "L'épée est invoquée, le pasteur est frappé, les brebis se dispersent, puis les deux tiers du pays sont exterminés (Zacharie 13.7-8).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "pasteur",
+        "brebis",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 13,
+      "verse_end": 9,
+      "answer": 1,
+      "id": "Zech-13-005",
+      "prompt": "Quel est le sort du tiers restant du peuple selon Zacharie 13.9 ?",
+      "reference": "Zacharie 13.9",
+      "verse_start": 9,
+      "choices": [
+        "Il est jeté dans le désert",
+        "Il est mis dans le feu puis purifié comme l'argent et l'or",
+        "Il est emmené en captivité à Babylone",
+        "Il est réduit en servitude par ses voisins"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Le tiers restant est mis dans le feu, purifié comme on purifie l'argent et éprouvé comme on éprouve l'or (Zacharie 13.9).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "purification",
+        "remnant",
+        "épreuve"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Zech-14-001",
+      "prompt": "Voici, le jour de l'Éternel arrive, et tes dépouilles seront ____ au milieu de toi.",
+      "reference": "Zacharie 14.1",
+      "verse_start": 1,
+      "choices": [
+        "partagées",
+        "brûlées",
+        "enfermées",
+        "vendues"
+      ],
+      "type": "fill_fact",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.1 annonce que les dépouilles de Jérusalem seront partagées lorsque le jour de l'Éternel arrivera.",
+      "difficulty": 1,
+      "passage_hint": "Commence par « Voici, le jour de l'Éternel arrive ».",
+      "tags": [
+        "jour de l'Éternel",
+        "Jérusalem"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 2,
+      "answer": true,
+      "id": "Zech-14-002",
+      "prompt": "Vrai ou faux : selon Zacharie 14.2, la moitié de la ville ira en captivité, mais le reste du peuple ne sera pas exterminé.",
+      "reference": "Zacharie 14.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.2 précise que la moitié de la ville partira en captivité, tandis que le reste du peuple ne sera pas retranché.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "captivité",
+        "Jérusalem",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 3,
+      "answer": 1,
+      "id": "Zech-14-003",
+      "prompt": "Qui combattra les nations qui attaquent Jérusalem, comme il combat au jour de la bataille ?",
+      "reference": "Zacharie 14.3",
+      "verse_start": 3,
+      "choices": [
+        "Le roi de Babylone",
+        "L'Éternel",
+        "Un ange de la mort",
+        "Les anciens de Juda"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.3 déclare que l'Éternel paraîtra et combattra ces nations.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Éternel",
+        "bataille",
+        "nations"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 4,
+      "answer": 2,
+      "id": "Zech-14-004",
+      "prompt": "Sur quelle montagne les pieds de l'Éternel se poseront-ils ce jour-là, face à Jérusalem à l'orient ?",
+      "reference": "Zacharie 14.4",
+      "verse_start": 4,
+      "choices": [
+        "Le Sinaï",
+        "Le Carmel",
+        "La montagne des oliviers",
+        "Le Thabor"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.4 situe l'arrivée de l'Éternel sur la montagne des oliviers, à l'orient de Jérusalem.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "montagne des oliviers",
+        "géographie"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 5,
+      "answer": 2,
+      "id": "Zech-14-005",
+      "prompt": "Au temps de quel roi de Juda un tremblement de terre a-t-il eu lieu, rappelé en Zacharie 14.5 ?",
+      "reference": "Zacharie 14.5",
+      "verse_start": 5,
+      "choices": [
+        "Ézéchias",
+        "Josias",
+        "Ozias",
+        "Manassé"
+      ],
+      "type": "mcq",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.5 fait référence au tremblement de terre au temps d'Ozias, roi de Juda.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "Ozias",
+        "tremblement de terre",
+        "rois de Juda"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 7,
+      "answer": false,
+      "id": "Zech-14-006",
+      "prompt": "Vrai ou faux : selon Zacharie 14.6-7, il y aura de la lumière intense durant tout ce jour unique.",
+      "reference": "Zacharie 14.6-7",
+      "verse_start": 6,
+      "type": "true_false",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.6-7 décrit l'absence de lumière et du froid, la lumière ne paraissant que vers le soir.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "jour de l'Éternel",
+        "lumière"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Zech-14-007",
+      "pairs": [
+        {
+          "left": "Eaux vives",
+          "right": "sortent de Jérusalem"
+        },
+        {
+          "left": "Mer orientale",
+          "right": "reçoit la moitié des eaux"
+        },
+        {
+          "left": "Mer occidentale",
+          "right": "reçoit l'autre moitié des eaux"
+        }
+      ],
+      "prompt": "Associe chaque élément à sa description en Zacharie 14.8.",
+      "reference": "Zacharie 14.8",
+      "verse_start": 8,
+      "type": "match_pairs",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.8 annonce que des eaux vives sortiront de Jérusalem et couleront vers les deux mers.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "eaux vives",
+        "Jérusalem"
+      ]
+    },
+    {
+      "chapter": 14,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Zech-14-008",
+      "items": [
+        "L'arrivée du jour de l'Éternel",
+        "L'attaque des nations contre Jérusalem",
+        "L'Éternel combat ces nations",
+        "Les pieds de l'Éternel se posent sur la montagne des oliviers"
+      ],
+      "prompt": "Remets dans l'ordre les étapes annoncées dans les versets 1 à 4 du chapitre 14 de Zacharie : 1) l'arrivée du jour de l'Éternel 2) l'attaque des nations contre Jérusalem 3) l'Éternel combat ces nations 4) les pieds de l'Éternel se posent sur la montagne des oliviers.",
+      "reference": "Zacharie 14.9",
+      "verse_start": 9,
+      "type": "order_events",
+      "book_id": "Zech",
+      "explanation": "Zacharie 14.1 à 14.4 présente cet enchaînement d'événements dans cet ordre.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "ordre des événements",
+        "jour de l'Éternel"
+      ]
+    },
+    {
+      "explanation": "L'Éternel déclare que la grande montagne sera aplanie, et que Zorobabel posera la pierre principale au milieu des acclamations (Zacharie 4.7).",
+      "chapter": 4,
+      "reference": "Zacharie 4.7",
+      "prompt": "Dans la parole adressée à Zorobabel, quel est le sort promis à la « grande montagne » qui se dresse devant lui ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Lis la question adressée à la montagne et ce qui suit immédiatement.",
+      "verse_start": 7,
+      "id": "Zech-04-007",
+      "tags": [
+        "Zacharie",
+        "Zorobabel",
+        "vision",
+        "reconstruction"
+      ],
+      "book_id": "Zech",
+      "choices": [
+        "Elle sera aplanie.",
+        "Elle sera déplacée dans la mer.",
+        "Elle sera couverte d'or.",
+        "Elle sera détruite par le feu."
+      ],
+      "verse_end": 7,
+      "difficulty": 2
     }
   ]
 }

@@ -1,512 +1,516 @@
 {
   "book_id": "Nah",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Nah-01-001",
-      "book_id": "Nah",
       "chapter": 1,
-      "verse_start": 1,
       "verse_end": 1,
+      "answer": 0,
+      "id": "Nah-01-001",
+      "prompt": "Quel est le sujet principal annoncé dans le titre du livre de Nahum ?",
       "reference": "Nahum 1.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Livre de la prophétie de » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Nahum 1.1 : Oracle sur Ninive. Livre de la prophétie de Nahum, d’Elkosch.",
-      "tags": [
-        "mcq"
-      ],
+      "verse_start": 1,
       "choices": [
-        "Basan",
-        "Carmel",
-        "Ninive",
-        "Elkosch"
-      ]
-    },
-    {
-      "id": "Nah-01-002",
+        "Un oracle sur la ville de Ninive",
+        "Une lettre adressée aux rois de Juda",
+        "Un récit de la fondation de Jérusalem",
+        "Un cantique de louange du roi David"
+      ],
+      "type": "mcq",
       "book_id": "Nah",
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Nahum 1.2",
+      "explanation": "Le verset d'ouverture présente le livre comme une prophétie, un oracle sur Ninive (Nahum 1.1).",
       "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éternel est un Dieu », Il garde rancune à ses ennemis ?",
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Nahum 1.2 : L’Éternel est un Dieu jaloux, il se venge; L’Éternel se venge, il est plein de fureur; L’Éternel se venge de ses adversaires, Il garde rancune à ses ennemis. Juste avant, le texte dit : Oracle sur Ninive. Livre de la prophétie de Nahum, d’Elkosch.",
       "tags": [
-        "true_false"
+        "introduction",
+        "prophétie",
+        "Ninive"
       ]
     },
     {
-      "id": "Nah-01-003",
-      "book_id": "Nah",
       "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Nahum 1.4",
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Nah-01-002",
+      "prompt": "Comment le verset 2 décrit-il l'Éternel face à ses adversaires ?",
+      "reference": "Nahum 1.2",
+      "verse_start": 2,
+      "choices": [
+        "Il se venge et garde rancune à ses ennemis",
+        "Il pardonne toujours sans jamais juger",
+        "Il reste neutre dans les conflits des nations",
+        "Il délègue entièrement son jugement à des anges"
+      ],
+      "type": "mcq",
+      "book_id": "Nah",
+      "explanation": "Le verset affirme que l'Éternel est jaloux, se venge et garde rancune à ses adversaires (Nahum 1.2).",
       "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
       "passage_hint": null,
+      "tags": [
+        "attributs de Dieu",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Nah-01-003",
+      "prompt": "Quelle image le verset 3 utilise-t-il pour évoquer la présence de Dieu dans sa venue ?",
+      "reference": "Nahum 1.3",
+      "verse_start": 3,
+      "choices": [
+        "Il marche dans la tempête et le tourbillon, les nuées étant la poussière de ses pieds",
+        "Il descend sur une montagne couverte d'une lumière éclatante",
+        "Il apparaît dans un buisson qui brûle sans se consumer",
+        "Il s'assied sur un trône entouré de quatre êtres vivants"
+      ],
+      "type": "mcq",
+      "book_id": "Nah",
+      "explanation": "Le verset décrit l'Éternel qui marche dans la tempête, les nuées étant la poussière de ses pieds (Nahum 1.3).",
+      "difficulty": 2,
+      "passage_hint": "Regarde la manière dont l'Éternel se déplace dans les éléments naturels.",
+      "tags": [
+        "théophanie",
+        "images"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 3,
+      "answer": false,
+      "id": "Nah-01-004",
+      "prompt": "Vrai ou faux : selon Nahum 1.3, l'Éternel est prompt à la colère et se hâte de punir.",
+      "reference": "Nahum 1.3",
+      "verse_start": 3,
+      "type": "true_false",
+      "book_id": "Nah",
+      "explanation": "Le verset dit au contraire que l'Éternel est lent à la colère, même s'il ne laisse pas le mal impuni (Nahum 1.3).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "attributs de Dieu",
+        "colère"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 5,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Nahum 1.4 : Il menace la mer et la dessèche, Il fait tarir tous les fleuves; Le Basan et le Carmel languissent, La fleur du Liban se flétrit. Juste avant, le texte dit : L’Éternel est lent à la colère, il est grand par sa force; Il ne laisse pas impuni. L’Éternel marche dans la tempête, dans le tourbillon;…",
-      "tags": [
-        "match_pairs"
-      ],
+      "id": "Nah-01-005",
       "pairs": [
         {
-          "left": "Il menace la mer",
-          "right": "La fleur du Liban se flétrit"
+          "left": "La mer",
+          "right": "Elle est desséchée"
         },
         {
-          "left": "Les montagnes s ébranlent",
-          "right": "Le monde et tous ses habitants"
+          "left": "Les montagnes",
+          "right": "Elles s'ébranlent devant lui"
         },
         {
-          "left": "Qui résistera devant sa",
-          "right": "Les rochers se brisent devant lui"
+          "left": "Les fleuves",
+          "right": "Ils tarissent"
         }
-      ]
-    },
-    {
-      "id": "Nah-01-004",
+      ],
+      "prompt": "Associe chaque élément de la nature à l'effet produit par la venue de l'Éternel.",
+      "reference": "Nahum 1.4-5",
+      "verse_start": 4,
+      "type": "match_pairs",
       "book_id": "Nah",
-      "chapter": 1,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Nahum 1.5",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les montagnes s ébranlent devant », Livre de la prophétie de Nahum ?",
+      "explanation": "L'Éternel menace la mer et la dessèche, fait tarir les fleuves, et les montagnes s'ébranlent devant lui (Nahum 1.4-5).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Nahum 1.5 : Les montagnes s’ébranlent devant lui, Et les collines se fondent; La terre se soulève devant sa face, Le monde et tous ses habitants. Juste avant, le texte dit : Il menace la mer et la dessèche, Il fait tarir tous les fleuves; Le Basan et le Carmel languissent, La fleur du Liban se flétrit.",
       "tags": [
-        "true_false"
+        "théophanie",
+        "nature"
       ]
     },
     {
-      "id": "Nah-01-005",
-      "book_id": "Nah",
       "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Nahum 1.6",
-      "difficulty": 1,
-      "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
-      "passage_hint": null,
+      "verse_end": 10,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Nahum 1.6 : Qui résistera devant sa fureur? Qui tiendra contre son ardente colère? Sa fureur se répand comme le feu, Et les rochers se brisent devant lui. Juste avant, le texte dit : Les montagnes s’ébranlent devant lui, Et les collines se fondent; La terre se soulève devant sa face, Le monde et tous ses habitants.",
-      "tags": [
-        "order_events"
-      ],
-      "items": [
-        "Qui résistera devant sa fureur",
-        "Il est un refuge au jour de la détresse",
-        "Avec des flots qui déborderont Il détruira la ville"
-      ]
-    },
-    {
       "id": "Nah-01-006",
-      "book_id": "Nah",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Nahum 1.7",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « L Éternel est bon Il » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Nahum 1.7 : L’Éternel est bon, Il est un refuge au jour de la détresse; Il connaît ceux qui se confient en lui. Juste avant, le texte dit : Qui résistera devant sa fureur? Qui tiendra contre son ardente colère? Sa fureur se répand comme le feu, Et les rochers se brisent devant…",
-      "tags": [
-        "mcq"
+      "items": [
+        "Les ennemis sont entrelacés comme des épines",
+        "Ils deviennent comme ivres de leur vin",
+        "Ils sont consumés comme la paille sèche"
       ],
-      "choices": [
-        "Il connaît ceux qui se confient en lui",
-        "Avec des flots qui déborderont Il détruira la ville",
-        "Il poursuivra ses ennemis jusque dans les ténèbres",
-        "Que méditez-vous contre l’Éternel"
-      ]
-    },
-    {
-      "id": "Nah-01-007",
-      "book_id": "Nah",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Nahum 1.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais avec des flots qui » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Nahum 1.8 : Mais avec des flots qui déborderont Il détruira la ville, Et il poursuivra ses ennemis jusque dans les ténèbres. Juste avant, le texte dit : L’Éternel est bon, Il est un refuge au jour de la détresse; Il connaît ceux qui se confient en lui.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Que méditez-vous contre l’Éternel",
-        "C’est lui qui détruit",
-        "Entrelacés comme des épines",
-        "Il poursuivra ses ennemis jusque dans les ténèbres"
-      ]
-    },
-    {
-      "id": "Nah-01-008",
-      "book_id": "Nah",
-      "chapter": 1,
+      "prompt": "Remets dans l'ordre les étapes annoncées dans le jugement décrit aux versets 9 et 10.",
+      "reference": "Nahum 1.9-10",
       "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Nahum 1.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Que méditez vous contre l », La détresse ne paraîtra pas deux fois ?",
+      "type": "order_events",
+      "book_id": "Nah",
+      "explanation": "Le texte décrit d'abord les ennemis entrelacés comme des épines, puis ivres de leur vin, puis consumés comme la paille sèche (Nahum 1.10).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Nahum 1.9 : Que méditez-vous contre l’Éternel? C’est lui qui détruit. La détresse ne paraîtra pas deux fois. Juste avant, le texte dit : Mais avec des flots qui déborderont Il détruira la ville, Et il poursuivra ses ennemis jusque dans les ténèbres.",
       "tags": [
-        "true_false"
+        "jugement",
+        "images"
       ]
     },
     {
-      "id": "Nah-01-009",
-      "book_id": "Nah",
-      "chapter": 1,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Nahum 1.12",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ainsi parle l Éternel Quoique », Livre de la prophétie de Nahum ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Nahum 1.12 : Ainsi parle l’Éternel: Quoique intacts et nombreux, Ils seront moissonnés et disparaîtront. Je veux t’humilier, Pour ne plus avoir à t’humilier… Juste avant, le texte dit : De toi est sorti Celui qui méditait le mal contre l’Éternel, Celui qui avait de méchants desseins.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Nah-01-010",
-      "book_id": "Nah",
-      "chapter": 1,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Nahum 1.14",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Voici ce qu a ordonné » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Nahum 1.14 : Voici ce qu’a ordonné sur toi l’Éternel: Tu n’auras plus de descendants qui portent ton nom; J’enlèverai de la maison de ton dieu les images taillées ou en fonte; Je préparerai ton sépulcre, car tu es trop léger. Juste avant, le texte dit : Je briserai maintenant son joug de dessus toi, Et je romprai tes liens…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Le destructeur marche contre toi",
-        "Tu es trop léger",
-        "Le méchant ne passera plus au milieu de toi",
-        "Il est entièrement exterminé…"
-      ]
-    },
-    {
-      "id": "Nah-02-011",
-      "book_id": "Nah",
       "chapter": 2,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Nahum 2.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Voici sur les montagnes Les » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Nahum 2.1 : Voici sur les montagnes Les pieds du messager qui annonce la paix! Célèbre tes fêtes, Juda, accomplis tes vœux! Car le méchant ne passera plus au milieu de toi, Il est entièrement exterminé… Juste avant, le texte dit : Voici ce qu’a ordonné sur toi l’Éternel: Tu n’auras plus de descendants qui portent ton nom; J’enlèverai de la maison de ton dieu les ima…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Basan",
-        "Juda",
-        "Nahum",
-        "Elkosch"
-      ]
-    },
-    {
-      "id": "Nah-02-012",
-      "book_id": "Nah",
-      "chapter": 2,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Nahum 2.3",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Car l’Éternel rétablit la gloire de ____ Et la gloire d’Israël, Parce que les pillards les ont pillés Et ont détruit leurs ceps…",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Nahum 2.3 : Car l’Éternel rétablit la gloire de Jacob Et la gloire d’Israël, Parce que les pillards les ont pillés Et ont détruit leurs ceps… Juste avant, le texte dit : Le destructeur marche contre toi. Garde la forteresse! Veille sur la route! Affermis tes reins! Recueille toute ta force!…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Basan",
-        "Carmel",
-        "Liban",
-        "Jacob"
-      ]
-    },
-    {
-      "id": "Nah-02-013",
-      "book_id": "Nah",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Nahum 2.5",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Les chars s élancent dans », Livre de la prophétie de Nahum ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Nahum 2.5 : Les chars s’élancent dans la campagne, Se précipitent sur les places; A les voir, on dirait des flambeaux, Ils courent comme des éclairs… Juste avant, le texte dit : Les boucliers de ses héros sont rouges, Les guerriers sont vêtus de pourpre; Avec le fer qui étincelle apparaissent les chars, Au jour qu…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Nah-02-014",
-      "book_id": "Nah",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Nahum 2.7",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Les portes des fleuves sont » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Nahum 2.7 : Les portes des fleuves sont ouvertes, Et le palais s’écroule!… Juste avant, le texte dit : Il se souvient de ses vaillants hommes, Mais ils chancellent dans leur marche; On se hâte vers les murs, Et l’on se prépare à la défense…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Les genoux chancellent",
-        "Pleine de mensonge",
-        "Les cavaliers s’élancent",
-        "Le palais s’écroule"
-      ]
-    },
-    {
-      "id": "Nah-02-015",
-      "book_id": "Nah",
-      "chapter": 2,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Nahum 2.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C en est fait elle » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Nahum 2.8 : C’en est fait: elle est mise à nu, elle est emmenée; Ses servantes gémissent comme des colombes, Et se frappent la poitrine. Juste avant, le texte dit : Les portes des fleuves sont ouvertes, Et le palais s’écroule!…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Il y a des trésors sans fin",
-        "Des richesses en objets précieux de toute espèce",
-        "Se frappent la poitrine",
-        "… Mais nul ne se retourne…"
-      ]
-    },
-    {
-      "id": "Nah-02-016",
-      "book_id": "Nah",
-      "chapter": 2,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Nahum 2.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ninive était jadis comme un », … Mais nul ne se retourne… ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Nahum 2.9 : Ninive était jadis comme un réservoir plein d’eau… Les voilà qui fuient… Arrêtez! Arrêtez!… Mais nul ne se retourne… Juste avant, le texte dit : C’en est fait: elle est mise à nu, elle est emmenée; Ses servantes gémissent comme des colombes, Et se frappent la poitrine.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Nah-02-017",
-      "book_id": "Nah",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Nahum 2.12",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Qu est devenu ce repaire », Livre de la prophétie de Nahum ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Nahum 2.12 : Qu’est devenu ce repaire de lions, Ce pâturage des lionceaux, Où se retiraient le lion, la lionne, le petit du lion, Sans qu’il y eût personne pour les troubler? Juste avant, le texte dit : On pille, on dévaste, on ravage! Et les cœurs sont abattus, Les genoux chancellent, Tous les reins souffrent, Tous les visages pâlissent.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Nah-02-018",
-      "book_id": "Nah",
-      "chapter": 2,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Nahum 2.14",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Voici j en veux à » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Nahum 2.14 : Voici, j’en veux à toi, dit l’Éternel des armées; Je réduirai tes chars en fumée, L’épée dévorera tes lionceaux, J’arracherai du pays ta proie, Et l’on n’entendra plus la voix de tes messagers. Juste avant, le texte dit : Le lion déchirait pour ses petits, Etranglait pour ses lionnes; Il remplissait de proie ses antres, De dépouilles ses repaires.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "L’on n’entendra plus la voix de tes messagers",
-        "Malheur à la ville sanguinaire",
-        "Qui ne cesse de se livrer à la rapine",
-        "On entend le bruit du fouet"
-      ]
-    },
-    {
-      "id": "Nah-03-019",
-      "book_id": "Nah",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Nahum 3.1",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Malheur à la ville sanguinaire » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Nahum 3.1 : Malheur à la ville sanguinaire, Pleine de mensonge, pleine de violence, Et qui ne cesse de se livrer à la rapine!… Juste avant, le texte dit : Voici, j’en veux à toi, dit l’Éternel des armées; Je réduirai tes chars en fumée, L’épée dévorera tes lionceaux, J’arracherai du pays ta …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Qui ne cesse de se livrer à la rapine",
-        "On entend le bruit du fouet",
-        "Le bruit des roues",
-        "Le galop des chevaux"
-      ]
-    },
-    {
-      "id": "Nah-03-020",
-      "book_id": "Nah",
-      "chapter": 3,
-      "verse_start": 2,
       "verse_end": 2,
-      "reference": "Nahum 3.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « On entend le bruit du », Le roulement des chars ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Nahum 3.2 : On entend le bruit du fouet, Le bruit des roues, Le galop des chevaux, Le roulement des chars. Juste avant, le texte dit : Malheur à la ville sanguinaire, Pleine de mensonge, pleine de violence, Et qui ne cesse de se livrer à la rapine!…",
+      "answer": 0,
+      "id": "Nah-02-001",
+      "prompt": "Dans la vision de Nahum, le destructeur marche contre Ninive : il faut garder la forteresse, veiller sur la ____, affermir ses reins et recueillir toute sa force.",
+      "reference": "Nahum 2.2",
+      "verse_start": 2,
+      "choices": [
+        "route",
+        "source",
+        "muraille",
+        "vallée"
+      ],
+      "type": "fill_fact",
+      "book_id": "Nah",
+      "explanation": "Nahum 2.2 demande de veiller sur la route alors que l'ennemi approche.",
+      "difficulty": 2,
+      "passage_hint": "Le destructeur marche contre toi. Garde la forteresse!",
       "tags": [
-        "true_false"
+        "Nahum",
+        "chap2",
+        "fill_fact"
       ]
     },
     {
-      "id": "Nah-03-021",
-      "book_id": "Nah",
-      "chapter": 3,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Nahum 3.5",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Voici j en veux à », Livre de la prophétie de Nahum ?",
-      "passage_hint": null,
+      "chapter": 2,
+      "verse_end": 1,
       "answer": false,
-      "explanation": "Nahum 3.5 : Voici, j’en veux à toi, dit l’Éternel des armées, Je relèverai tes pans jusque sur ton visage, Je montrerai ta nudité aux nations, Et ta honte aux royaumes. Juste avant, le texte dit : C’est à cause des nombreuses prostitutions de la prostituée, Pleine d’attraits, habile enchanteresse, Qui vendait les nations par ses pro…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Nah-03-022",
-      "book_id": "Nah",
-      "chapter": 3,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Nahum 3.7",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Tous ceux qui te verront » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Nahum 3.7 : Tous ceux qui te verront fuiront loin de toi, Et l’on dira: Ninive est détruite! Qui la plaindra? Où te chercherai-je des consolateurs? Juste avant, le texte dit : Je jetterai sur toi des impuretés, je t’avilirai, Et je te donnerai en spectacle.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Amon",
-        "Éthiopie",
-        "Ninive",
-        "Israël"
-      ]
-    },
-    {
-      "id": "Nah-03-023",
-      "book_id": "Nah",
-      "chapter": 3,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Nahum 3.8",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Es tu meilleure que No » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Nahum 3.8 : Es-tu meilleure que No-Amon, Qui était assise au milieu des fleuves, Entourée par les eaux, Ayant la mer pour rempart, La mer pour murailles? Juste avant, le texte dit : Tous ceux qui te verront fuiront loin de toi, Et l’on dira: Ninive est détruite! Qui la plaindra? Où te chercherai-je des consolateurs?",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Égyptiens",
-        "Amon",
-        "Israël",
-        "Éthiopie"
-      ]
-    },
-    {
-      "id": "Nah-03-024",
-      "book_id": "Nah",
-      "chapter": 3,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Nahum 3.9",
-      "difficulty": 1,
+      "id": "Nah-02-002",
+      "prompt": "Vrai ou faux : selon Nahum 2.1, le méchant doit passer au milieu de Juda pour y semer le désordre.",
+      "reference": "Nahum 2.1",
+      "verse_start": 1,
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « L Éthiopie et les Égyptiens », Puth et les Libyens étaient ses auxiliaires ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Nahum 3.9 : L’Éthiopie et les Égyptiens innombrables faisaient sa force, Puth et les Libyens étaient ses auxiliaires. Juste avant, le texte dit : Es-tu meilleure que No-Amon, Qui était assise au milieu des fleuves, Entourée par les eaux, Ayant la mer pour rempart, La mer pour murail…",
+      "book_id": "Nah",
+      "explanation": "Nahum 2.1 annonce que le méchant ne passera plus au milieu de Juda, car il est exterminé.",
+      "difficulty": 1,
+      "passage_hint": "Car le méchant ne passera plus au milieu de toi.",
       "tags": [
+        "Nahum",
+        "chap2",
         "true_false"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": 0,
+      "id": "Nah-02-003",
+      "prompt": "Pourquoi l'Éternel rétablit-il la gloire de Jacob selon Nahum 2.3 ?",
+      "reference": "Nahum 2.3",
+      "verse_start": 3,
+      "choices": [
+        "Parce que les pillards ont pillé Israël et détruit ses ceps",
+        "Parce que Jacob a vaincu les Assyriens sur le fleuve",
+        "Parce que Ninive a reconnu la royauté de Jérusalem",
+        "Parce que les prêtres ont offert un sacrifice au temple"
+      ],
+      "type": "mcq",
+      "book_id": "Nah",
+      "explanation": "Nahum 2.3 explique que les pillards ont pillé Israël et détruit ses ceps, d'où le rétablissement.",
+      "difficulty": 2,
+      "passage_hint": "Car l'Éternel rétablit la gloire de Jacob.",
+      "tags": [
+        "Nahum",
+        "chap2",
+        "mcq"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 4,
+      "answer": 0,
+      "id": "Nah-02-004",
+      "prompt": "Quelle est la couleur des boucliers des héros dans la vision de Nahum 2.4 ?",
+      "reference": "Nahum 2.4",
+      "verse_start": 4,
+      "choices": [
+        "Rouges",
+        "Blancs",
+        "Noirs",
+        "Dorés"
+      ],
+      "type": "mcq",
+      "book_id": "Nah",
+      "explanation": "Nahum 2.4 décrit les boucliers des héros comme rouges, et les guerriers vêtus de pourpre.",
+      "difficulty": 2,
+      "passage_hint": "Les boucliers de ses héros sont rouges.",
+      "tags": [
+        "Nahum",
+        "chap2",
+        "mcq"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 9,
+      "answer": 0,
+      "id": "Nah-02-005",
+      "prompt": "Que rappelle Nahum 2.9 au sujet de Ninive ?",
+      "reference": "Nahum 2.9",
+      "verse_start": 9,
+      "choices": [
+        "Elle était jadis comme un réservoir plein d'eau",
+        "Elle était jadis une forêt de cèdres sans fin",
+        "Elle était jadis une île fortifiée au milieu de la mer",
+        "Elle était jadis un temple dédié à Juda"
+      ],
+      "type": "mcq",
+      "book_id": "Nah",
+      "explanation": "Nahum 2.9 compare Ninive à un réservoir plein d'eau, image de sa richesse passée.",
+      "difficulty": 2,
+      "passage_hint": "Ninive était jadis comme un réservoir plein d'eau.",
+      "tags": [
+        "Nahum",
+        "chap2",
+        "mcq"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Nah-02-006",
+      "prompt": "Qu'est-ce que le lion remplissait selon Nahum 2.13 ?",
+      "reference": "Nahum 2.13",
+      "verse_start": 13,
+      "choices": [
+        "Ses antres de proie et ses repaires de dépouilles",
+        "Ses champs de blé et ses greniers de grain",
+        "Ses troupeaux de brebis et ses étables",
+        "Ses fleuves de sang et ses montagnes de bois"
+      ],
+      "type": "mcq",
+      "book_id": "Nah",
+      "explanation": "Nahum 2.13 décrit le lion qui remplit ses antres de proie et ses repaires de dépouilles.",
+      "difficulty": 3,
+      "passage_hint": "Il remplissait de proie ses antres.",
+      "tags": [
+        "Nahum",
+        "chap2",
+        "mcq"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Nah-02-007",
+      "items": [
+        "Le messager annonce la paix sur les montagnes",
+        "Le méchant ne passe plus au milieu de Juda",
+        "Les pillards pillent Israël et détruisent ses ceps",
+        "L'Éternel rétablit la gloire de Jacob"
+      ],
+      "prompt": "Remettez dans l'ordre les étapes de l'annonce de Nahum 2.1-3 : la proclamation de la paix, la fin du méchant, le rétablissement de Jacob, le pillage de ses ceps.",
+      "reference": "Nahum 2.1-3",
+      "verse_start": 1,
+      "type": "order_events",
+      "book_id": "Nah",
+      "explanation": "Nahum 2.1-3 suit la progression : annonce de paix, fin du méchant, pillage passé, puis rétablissement.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Nahum",
+        "chap2",
+        "order_events"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 1,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Nah-03-001",
+      "pairs": [
+        {
+          "left": "Ville sanguinaire",
+          "right": "Violence"
+        },
+        {
+          "left": "Pleine de mensonge",
+          "right": "Tromperie"
+        },
+        {
+          "left": "Rapine",
+          "right": "Pillage"
+        }
+      ],
+      "prompt": "Associe chaque caractéristique de la ville décrite à son aspect.",
+      "reference": "Nahum 3.1",
+      "verse_start": 1,
+      "type": "match_pairs",
+      "book_id": "Nah",
+      "explanation": "Nahum 3.1 dénonce Ninive comme ville de sang, de mensonge et de pillage.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Ninive",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Nah-03-002",
+      "items": [
+        "Le bruit du fouet et des roues retentit",
+        "Les cavaliers s'élancent, l'épée étincelle",
+        "Une multitude de blessés et de cadavres s'accumule"
+      ],
+      "prompt": "Remets dans l'ordre les éléments de la bataille décrite par Nahum.",
+      "reference": "Nahum 3.2-3",
+      "verse_start": 2,
+      "type": "order_events",
+      "book_id": "Nah",
+      "explanation": "Nahum 3.2-3 décrit d'abord le vacarme de l'armée, puis l'attaque et enfin le carnage.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Ninive",
+        "bataille"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 4,
+      "answer": true,
+      "id": "Nah-03-003",
+      "prompt": "Vrai ou faux : Nahum compare Ninive à une prostituée séductrice qui a vendu les nations par ses enchantements.",
+      "reference": "Nahum 3.4",
+      "verse_start": 4,
+      "type": "true_false",
+      "book_id": "Nah",
+      "explanation": "Nahum 3.4 parle de la prostituée habile enchanteresse qui vendait les nations et les peuples.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Ninive",
+        "image"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 6,
+      "answer": 0,
+      "id": "Nah-03-004",
+      "prompt": "L'Éternel annonce qu'il montrera la nudité de Ninive aux nations et qu'il la donnera en ____.",
+      "reference": "Nahum 3.5-6",
+      "verse_start": 5,
+      "choices": [
+        "spectacle",
+        "héritage",
+        "refuge",
+        "cadeau"
+      ],
+      "type": "fill_fact",
+      "book_id": "Nah",
+      "explanation": "Nahum 3.6 : « je te donnerai en spectacle », image de la honte publique infligée à la ville.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Ninive",
+        "jugement"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 10,
+      "answer": true,
+      "id": "Nah-03-005",
+      "prompt": "Vrai ou faux : Nahum prend pour exemple la ville de No-Amon, située près des fleuves, pour rappeler que Ninive n'est pas à l'abri de la chute.",
+      "reference": "Nahum 3.8-10",
+      "verse_start": 8,
+      "type": "true_false",
+      "book_id": "Nah",
+      "explanation": "Nahum 3.8-10 rappelle la chute de No-Amon malgré ses eaux et ses alliés, avertissant Ninive.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "No-Amon",
+        "comparaison"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 10,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Nah-03-006",
+      "pairs": [
+        {
+          "left": "L'Éthiopie",
+          "right": "Force de No-Amon"
+        },
+        {
+          "left": "Puth",
+          "right": "Auxiliaire"
+        },
+        {
+          "left": "Les Libyens",
+          "right": "Auxiliaire"
+        }
+      ],
+      "prompt": "Associe chaque alliés ou peuples cités à leur rôle décrit dans ce passage.",
+      "reference": "Nahum 3.9-10",
+      "verse_start": 9,
+      "type": "match_pairs",
+      "book_id": "Nah",
+      "explanation": "Nahum 3.9 indique que l'Éthiopie et les Égyptiens faisaient la force de No-Amon, Puth et les Libyens étant ses auxiliaires.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "No-Amon",
+        "alliés"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 18,
+      "answer": 0,
+      "id": "Nah-03-007",
+      "prompt": "Qui sont appelés « bergers » dans Nahum 3.18 ?",
+      "reference": "Nahum 3.18",
+      "verse_start": 18,
+      "choices": [
+        "Les chefs de l'Assyrie",
+        "Les prophètes d'Israël",
+        "Les marchands de Ninive",
+        "Les prêtres de Dagon"
+      ],
+      "type": "mcq",
+      "book_id": "Nah",
+      "explanation": "Nahum 3.18 : « Tes bergers sommeillent, roi d'Assyrie », désignant les dirigeants de l'Assyrie.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Ninive",
+        "image"
       ]
     }
   ]

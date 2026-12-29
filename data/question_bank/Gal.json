@@ -1,1673 +1,1245 @@
 {
   "book_id": "Gal",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "Gal-01-001",
-      "book_id": "Gal",
       "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Galates 1.15",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais lorsqu il plut à » ?",
-      "passage_hint": null,
+      "verse_end": 1,
       "answer": 0,
-      "explanation": "Galates 1.15 : Mais, lorsqu’il plut à celui qui m’avait mis à part dès le sein de ma mère, et qui m’a appelé par sa grâce, Juste avant, le texte dit : et comment j’étais plus avancé dans le judaïsme que beaucoup de ceux de mon âge et de ma nation, étant animé d’un zèle excessif pour les …",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Gal-01-001",
+      "prompt": "Par qui Paul affirme-t-il avoir été envoyé comme apôtre, non par des hommes ?",
+      "reference": "Galates 1.1",
+      "verse_start": 1,
       "choices": [
-        "Qui m’a appelé par sa grâce",
-        "De révéler en moi son Fils",
-        "Afin que je l’annonçasse parmi les païens",
-        "Je ne consultai ni la chair ni le sang"
-      ]
-    },
-    {
-      "id": "Gal-02-002",
+        "Par Jésus-Christ et Dieu le Père",
+        "Par Pierre et Jacques",
+        "Par l'Église de Jérusalem",
+        "Par un ange de Galilée"
+      ],
+      "type": "mcq",
       "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "Galates 2.19",
+      "explanation": "Paul précise que sa mission ne vient ni des hommes ni d'un homme, mais de Jésus-Christ et de Dieu le Père (Galates 1.1).",
       "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « car c est par la », Afin de vivre pour Dieu ?",
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 2.19 : car c’est par la loi que je suis mort à la loi, afin de vivre pour Dieu. Juste avant, le texte dit : Car, si je rebâtis les choses que j’ai détruites, je me constitue moi-même un transgresseur,",
       "tags": [
-        "true_false"
+        "apôtre",
+        "mission"
       ]
     },
     {
-      "id": "Gal-03-003",
+      "chapter": 1,
+      "verse_end": 7,
+      "answer": true,
+      "id": "Gal-01-002",
+      "prompt": "Vrai ou faux : Paul s'étonne que les Galates se détournent rapidement vers un autre Évangile qui n'en est pas réellement un.",
+      "reference": "Galates 1.6-7",
+      "verse_start": 6,
+      "type": "true_false",
       "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 9,
+      "explanation": "Paul exprime son étonnement et précise qu'il n'existe pas d'autre Évangile, mais que certains troublent les croyants (Galates 1.6-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "évangile",
+        "avertissement"
+      ]
+    },
+    {
+      "chapter": 1,
       "verse_end": 9,
-      "reference": "Galates 3.9",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « que ceux qui », De sorte que ceux qui croient sont bénis avec Judée le croyant ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 3.9 : de sorte que ceux qui croient sont bénis avec Abraham le croyant. Juste avant, le texte dit : Aussi l’Écriture, prévoyant que Dieu justifierait les païens par la foi, a d’avance annoncé cette bonne nouvelle à Abraham: Toutes les na…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-03-004",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Galates 3.11",
-      "difficulty": 1,
-      "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
-      "passage_hint": null,
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Galates 3.11 : Et que nul ne soit justifié devant Dieu par la loi, cela est évident, puisqu’il est dit: Le juste vivra par la foi. Juste avant, le texte dit : Car tous ceux qui s’attachent aux œuvres de la loi sont sous la malédiction; car il est écrit: Maudit est quiconque n’observe pas tout ce…",
-      "tags": [
-        "order_events"
-      ],
-      "items": [
-        "Que nul ne soit justifié devant Dieu par la loi",
-        "Christ nous a rachetés de la malédiction de la loi",
-        "Vous êtes tous fils de Dieu par la foi en Jésus-Christ"
-      ]
-    },
-    {
-      "id": "Gal-03-005",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Galates 3.13",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Christ nous a rachetés de » ?",
-      "passage_hint": null,
       "answer": 0,
-      "explanation": "Galates 3.13 : Christ nous a rachetés de la malédiction de la loi, étant devenu malédiction pour nous, car il est écrit: Maudit est quiconque est pendu au bois, Juste avant, le texte dit : Or, la loi ne procède pas de la foi; mais elle dit: Celui qui mettra ces choses en pratique vivra par elles.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Gal-01-003",
+      "prompt": "Quelle sanction Paul prononce-t-il contre quiconque annoncerait un autre Évangile, même un ange du ciel ?",
+      "reference": "Galates 1.8-9",
+      "verse_start": 8,
       "choices": [
-        "Maudit est quiconque est pendu au bois",
-        "Que nous reçussions par la foi l’Esprit qui avait été promis",
-        "Frères (je parle à la manière des hommes",
-        "Une disposition en bonne forme"
-      ]
-    },
-    {
-      "id": "Gal-03-006",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 26,
-      "verse_end": 26,
-      "reference": "Galates 3.26",
-      "difficulty": 1,
+        "Qu'il soit anathème",
+        "Qu'il soit chassé de la synagogue",
+        "Qu'il jeûne quarante jours",
+        "Qu'il soit lapidé à Jérusalem"
+      ],
       "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « par la foi en » ?",
+      "book_id": "Gal",
+      "explanation": "Par deux fois Paul déclare anathème celui qui annoncerait un autre Évangile (Galates 1.8-9).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 3.26 : Car vous êtes tous fils de Dieu par la foi en Jésus-Christ; Juste avant, le texte dit : La foi étant venue, nous ne sommes plus sous ce pédagogue.",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Qui avez été baptisés en Christ",
-        "Vous avez revêtu Christ",
-        "Il n’y a plus ni Juif ni Grec",
-        "Vous êtes tous fils de Dieu par la foi en Jésus-Christ"
+        "évangile",
+        "anathème"
       ]
     },
     {
-      "id": "Gal-03-007",
+      "chapter": 1,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "Gal-01-004",
+      "prompt": "Dans quel domaine Paul dit-il avoir autrefois persécuté l'Église de Dieu avec un zèle excessif ?",
+      "reference": "Galates 1.13-14",
+      "verse_start": 13,
+      "choices": [
+        "Dans le judaïsme",
+        "Dans la philosophie grecque",
+        "Dans le culte de Rome",
+        "Dans le commerce de Tarse"
+      ],
+      "type": "mcq",
       "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 27,
-      "verse_end": 27,
-      "reference": "Galates 3.27",
-      "difficulty": 1,
+      "explanation": "Paul rappelle sa conduite passée dans le judaïsme, où il persécutait l'Église avec un zèle excessif (Galates 1.13-14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "persécution"
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_end": 18,
+      "answer": false,
+      "id": "Gal-01-005",
+      "prompt": "Vrai ou faux : Après sa conversion, Paul monte aussitôt à Jérusalem consulter les apôtres qui l'ont précédé.",
+      "reference": "Galates 1.17-18",
+      "verse_start": 17,
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « vous tous qui », Vous avez revêtu Christ ?",
+      "book_id": "Gal",
+      "explanation": "Paul affirme qu'il ne monta pas à Jérusalem vers les apôtres, mais partit pour l'Arabie avant de revenir à Damas (Galates 1.17).",
+      "difficulty": 3,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 3.27 : vous tous, qui avez été baptisés en Christ, vous avez revêtu Christ. Juste avant, le texte dit : Car vous êtes tous fils de Dieu par la foi en Jésus-Christ;",
       "tags": [
-        "true_false"
+        "conversion",
+        "Arabie"
       ]
     },
     {
-      "id": "Gal-03-008",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 28,
-      "verse_end": 28,
-      "reference": "Galates 3.28",
-      "difficulty": 1,
-      "type": "fill_fact",
-      "prompt": "Il n’y a plus ni ____ ni Grec, il n’y a plus ni esclave ni libre, il n’y a plus ni homme ni femme; car tous vous êtes un en Jésus-Christ.",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 3.28 : Il n’y a plus ni Juif ni Grec, il n’y a plus ni esclave ni libre, il n’y a plus ni homme ni femme; car tous vous êtes un en Jésus-Christ. Juste avant, le texte dit : vous tous, qui avez été baptisés en Christ, vous avez revêtu Christ.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Judée",
-        "Juif",
-        "Syrie",
-        "Cilicie"
-      ]
-    },
-    {
-      "id": "Gal-03-009",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 29,
-      "verse_end": 29,
-      "reference": "Galates 3.29",
-      "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
-      "passage_hint": null,
+      "chapter": 1,
+      "verse_end": 19,
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "Galates 3.29 : Et si vous êtes à Christ, vous êtes donc la postérité d’Abraham, héritiers selon la promesse. Juste avant, le texte dit : Il n’y a plus ni Juif ni Grec, il n’y a plus ni esclave ni libre, il n’y a plus ni homme ni femme; car tous vous êtes un en Jésus-Christ.",
-      "tags": [
-        "match_pairs"
-      ],
+      "id": "Gal-01-006",
       "pairs": [
         {
-          "left": "Et si vous êtes",
-          "right": "Héritiers selon la promesse"
+          "left": "Céphas",
+          "right": "visité pendant quinze jours"
         },
         {
-          "left": "mais lorsque les temps",
-          "right": "Dieu a envoyé son Fils"
+          "left": "Jacques",
+          "right": "frère du Seigneur rencontré"
         },
         {
-          "left": "afin qu il rachetât",
-          "right": "Afin que nous reçussions l’adoption"
+          "left": "Damas",
+          "right": "ville où Paul revient"
         }
-      ]
-    },
-    {
-      "id": "Gal-04-010",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Galates 4.4",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « mais lorsque les temps ont », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 4.4 : mais, lorsque les temps ont été accomplis, Dieu a envoyé son Fils, né d’une femme, né sous la loi, Juste avant, le texte dit : Nous aussi, de la même manière, lorsque nous étions enfants, nous étions sous l’esclavage des rudiments du monde;",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-011",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Galates 4.6",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et parce que vous êtes » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 4.6 : Et parce que vous êtes fils, Dieu a envoyé dans nos cœurs l’Esprit de son Fils, lequel crie: Abba! Père! Juste avant, le texte dit : afin qu’il rachetât ceux qui étaient sous la loi, afin que nous reçussions l’adoption.",
-      "tags": [
-        "mcq"
       ],
-      "choices": [
-        "Tu es aussi héritier par la grâce de Dieu",
-        "Ne connaissant pas Dieu",
-        "Dieu a envoyé dans nos cœurs l’Esprit de son Fils",
-        "Ainsi tu n’es plus esclave"
-      ]
-    },
-    {
-      "id": "Gal-04-012",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 26,
-      "verse_end": 26,
-      "reference": "Galates 4.26",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « c est notre mère », La Jérusalem d’en haut est libre ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 4.26 : Mais la Jérusalem d’en haut est libre, c’est notre mère; Juste avant, le texte dit : car Agar, c’est le mont Sinaï en Arabie, et elle correspond à la Jérusalem actuelle, qui est dans la servitude avec ses enfants.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-05-013",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Galates 5.7",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Vous couriez bien qui vous », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 5.7 : Vous couriez bien: qui vous a arrêtés, pour vous empêcher d’obéir à la vérité? Juste avant, le texte dit : Car, en Jésus-Christ, ni la circoncision ni l’incirconcision n’a de valeur, mais la foi qui est agissante par la charité.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-05-014",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Galates 5.14",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car toute la loi est » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 5.14 : Car toute la loi est accomplie dans une seule parole, dans celle-ci: Tu aimeras ton prochain comme toi-même. Juste avant, le texte dit : Frères, vous avez été appelés à la liberté, seulement ne faites pas de cette liberté un prétexte de vivre selon la chair; mais rendez-vou…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Vous n’accomplirez pas les désirs de la chair",
-        "Tu aimeras ton prochain comme toi-même",
-        "Si vous vous mordez et vous dévorez les uns les autres",
-        "Prenez garde que vous ne soyez détruits les uns par les autres"
-      ]
-    },
-    {
-      "id": "Gal-05-015",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Galates 5.16",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je dis donc Marchez selon » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 5.16 : Je dis donc: Marchez selon l’Esprit, et vous n’accomplirez pas les désirs de la chair. Juste avant, le texte dit : Mais si vous vous mordez et vous dévorez les uns les autres, prenez garde que vous ne soyez détruits les uns par les autres.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La chair a des désirs contraires à ceux de l’Esprit",
-        "L’Esprit en a de contraires à ceux de la chair",
-        "Ils sont opposés entre eux",
-        "Vous n’accomplirez pas les désirs de la chair"
-      ]
-    },
-    {
-      "id": "Gal-05-016",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Galates 5.17",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car la chair a des », Afin que vous ne fassiez point ce que vous voudriez ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 5.17 : Car la chair a des désirs contraires à ceux de l’Esprit, et l’Esprit en a de contraires à ceux de la chair; ils sont opposés entre eux, afin que vous ne fassiez point ce que vous voudriez. Juste avant, le texte dit : Je dis donc: Marchez selon l’Esprit, et vous n’accomplirez pas les désirs de la chair.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-05-017",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Galates 5.21",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « l envie l ivrognerie les », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 5.21 : l’envie, l’ivrognerie, les excès de table, et les choses semblables. Je vous dis d’avance, comme je l’ai déjà dit, que ceux qui commettent de telles choses n’hériteront point le royaume de Dieu. Juste avant, le texte dit : l’idolâtrie, la magie, les inimitiés, les querelles, les jalousies, les animosités, les disputes, les divisions, les sectes,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-05-018",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 25,
-      "verse_end": 25,
-      "reference": "Galates 5.25",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Si nous vivons par l » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 5.25 : Si nous vivons par l’Esprit, marchons aussi selon l’Esprit. Juste avant, le texte dit : Ceux qui sont à Jésus-Christ ont crucifié la chair avec ses passions et ses désirs.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "En nous provoquant les uns les autres",
-        "En nous portant envie les uns aux autres",
-        "Marchons aussi selon l’Esprit",
-        "Ne cherchons pas une vaine gloire"
-      ]
-    },
-    {
-      "id": "Gal-06-019",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Galates 6.2",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Portez les fardeaux les uns », Vous accomplirez ainsi la loi de Christ ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 6.2 : Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ. Juste avant, le texte dit : Frères, si un homme vient à être surpris en quelque faute, vous qui êtes spirituels, redressez-le avec un esprit de douceur. Prends garde…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-06-020",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Galates 6.8",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « de l Esprit la vie », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 6.8 : Celui qui sème pour sa chair moissonnera de la chair la corruption; mais celui qui sème pour l’Esprit moissonnera de l’Esprit la vie éternelle. Juste avant, le texte dit : Ne vous y trompez pas: on ne se moque pas de Dieu. Ce qu’un homme aura semé, il le moissonnera aussi.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-06-021",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Galates 6.10",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi donc pendant que nous » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Galates 6.10 : Ainsi donc, pendant que nous en avons l’occasion, pratiquons le bien envers tous, et surtout envers les frères en la foi. Juste avant, le texte dit : Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Surtout envers les frères en la foi",
-        "Voyez avec quelles grandes lettres je vous ai écrit de ma propre main",
-        "Uniquement afin de n’être pas persécutés pour la croix de Christ",
-        "Les circoncis eux-mêmes n’observent point la loi"
-      ]
-    },
-    {
-      "id": "Gal-06-022",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Galates 6.15",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car ce n est rien » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 6.15 : Car ce n’est rien que d’être circoncis ou incirconcis; ce qui est quelque chose, c’est d’être une nouvelle créature. Juste avant, le texte dit : Pour ce qui me concerne, loin de moi la pensée de me glorifier d’autre chose que de la croix de notre Seigneur Jésus-Christ, par qui le m…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Paix et miséricorde sur tous ceux qui suivront cette règle",
-        "Sur l’Israël de Dieu",
-        "Que personne désormais ne me fasse de la peine",
-        "C’est d’être une nouvelle créature"
-      ]
-    },
-    {
-      "id": "Gal-01-023",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Galates 1.15",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mais lorsqu il plut à », Qui m’a appelé par sa grâce ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 1.15 : Mais, lorsqu’il plut à celui qui m’avait mis à part dès le sein de ma mère, et qui m’a appelé par sa grâce, Juste avant, le texte dit : et comment j’étais plus avancé dans le judaïsme que beaucoup de ceux de mon âge et de ma nation, étant animé d’un zèle excessif pour les …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-03-024",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Galates 3.11",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et que nul ne soit » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 3.11 : Et que nul ne soit justifié devant Dieu par la loi, cela est évident, puisqu’il est dit: Le juste vivra par la foi. Juste avant, le texte dit : Car tous ceux qui s’attachent aux œuvres de la loi sont sous la malédiction; car il est écrit: Maudit est quiconque n’observe pas tout ce…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Celui qui mettra ces choses en pratique vivra par elles",
-        "Christ nous a rachetés de la malédiction de la loi",
-        "Le juste vivra par la foi",
-        "La loi ne procède pas de la foi"
-      ]
-    },
-    {
-      "id": "Gal-01-025",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Galates 1.4",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « qui s est donné lui » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 1.4 : qui s’est donné lui-même pour nos péchés, afin de nous arracher du présent siècle mauvais, selon la volonté de notre Dieu et Père, Juste avant, le texte dit : que la grâce et la paix vous soient données de la part de Dieu le Père et de notre Seigneur Jésus-Christ,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "À qui soit la gloire aux siècles des siècles",
-        "Pour passer à un autre Évangile",
-        "Non pas qu’il y ait un autre Évangile",
-        "Selon la volonté de notre Dieu et Père"
-      ]
-    },
-    {
-      "id": "Gal-01-026",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Galates 1.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Je m étonne que vous », Pour passer à un autre Évangile ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 1.6 : Je m’étonne que vous vous détourniez si promptement de celui qui vous a appelés par la grâce de Christ, pour passer à un autre Évangile. Juste avant, le texte dit : à qui soit la gloire aux siècles des siècles! Amen!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-01-027",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Galates 1.10",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et maintenant est ce la », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 1.10 : Et maintenant, est-ce la faveur des hommes que je désire, ou celle de Dieu? Est-ce que je cherche à plaire aux hommes? Si je plaisais encore aux hommes, je ne serais pas serviteur de Christ. Juste avant, le texte dit : Nous l’avons dit précédemment, et je le répète à cette heure: si quelqu’un vous annonce un autre Évangile que celui que vous avez reçu, q…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-01-028",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Galates 1.16",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « de révéler en moi son » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 1.16 : de révéler en moi son Fils, afin que je l’annonçasse parmi les païens, aussitôt, je ne consultai ni la chair ni le sang, Juste avant, le texte dit : Mais, lorsqu’il plut à celui qui m’avait mis à part dès le sein de ma mère, et qui m’a appelé par sa grâce,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Je ne montai point à Jérusalem vers ceux qui furent apôtres avant moi",
-        "Je partis pour l’Arabie",
-        "Je revins encore à Damas",
-        "Je ne consultai ni la chair ni le sang"
-      ]
-    },
-    {
-      "id": "Gal-02-029",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Galates 2.4",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Et cela à cause des » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 2.4 : Et cela, à cause des faux frères qui s’étaient furtivement introduits et glissés parmi nous, pour épier la liberté que nous avons en Jésus-Christ, avec l’intention de nous asservir. Juste avant, le texte dit : Mais Tite, qui était avec moi, et qui était Grec, ne fut pas même contraint de se faire circoncire.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ceux qui sont les plus considérés-quels qu’ils aient été jadis",
-        "Cela ne m’importe pas",
-        "Avec l’intention de nous asservir",
-        "Afin que la vérité de l’Évangile fût maintenue parmi vous"
-      ]
-    },
-    {
-      "id": "Gal-02-030",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Galates 2.16",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Néanmoins sachant que ce n », Parce que nulle chair ne sera justifiée par les œuvres de la loi ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 2.16 : Néanmoins, sachant que ce n’est pas par les œuvres de la loi que l’homme est justifié, mais par la foi en Jésus-Christ, nous aussi nous avons cru en Jésus-Christ, afin d’être justifiés par la foi en Christ et non par les œuvres de la loi, parce que nulle chair ne sera justifiée par les œuvres de la loi. Juste avant, le texte dit : Nous, nous sommes Juifs de naissance, et non pécheurs d’entre les païens.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-03-031",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "Galates 3.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Comme Abraham crut à Dieu », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 3.6 : Comme Abraham crut à Dieu, et que cela lui fut imputé à justice, Juste avant, le texte dit : Celui qui vous accorde l’Esprit, et qui opère des miracles parmi vous, le fait-il donc par les œuvres de la loi, ou par la prédication de…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-03-032",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Galates 3.10",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car tous ceux qui s » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 3.10 : Car tous ceux qui s’attachent aux œuvres de la loi sont sous la malédiction; car il est écrit: Maudit est quiconque n’observe pas tout ce qui est écrit dans le livre de la loi, et ne le met pas en pratique. Juste avant, le texte dit : de sorte que ceux qui croient sont bénis avec Abraham le croyant.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Que nul ne soit justifié devant Dieu par la loi",
-        "Le juste vivra par la foi",
-        "La loi ne procède pas de la foi",
-        "Ne le met pas en pratique"
-      ]
-    },
-    {
-      "id": "Gal-03-033",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Galates 3.12",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Or la loi ne procède » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 3.12 : Or, la loi ne procède pas de la foi; mais elle dit: Celui qui mettra ces choses en pratique vivra par elles. Juste avant, le texte dit : Et que nul ne soit justifié devant Dieu par la loi, cela est évident, puisqu’il est dit: Le juste vivra par la foi.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Maudit est quiconque est pendu au bois",
-        "Celui qui mettra ces choses en pratique vivra par elles",
-        "Christ nous a rachetés de la malédiction de la loi",
-        "Étant devenu malédiction pour nous"
-      ]
-    },
-    {
-      "id": "Gal-03-034",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "Galates 3.14",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « afin que la bénédiction d », Que nous reçussions par la foi l’Esprit qui avait été promis ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 3.14 : afin que la bénédiction d’Abraham eût pour les païens son accomplissement en Jésus-Christ, et que nous reçussions par la foi l’Esprit qui avait été promis. Juste avant, le texte dit : Christ nous a rachetés de la malédiction de la loi, étant devenu malédiction pour nous, car il est écrit: Maudit est quiconque est pendu …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-03-035",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Galates 3.16",
-      "difficulty": 2,
-      "type": "fill_fact",
-      "prompt": "Or les promesses ont été faites à ____ et à sa postérité. Il n’est pas dit: et aux postérités, comme s’il s’agissait de plusieurs, mais en tant qu’il s’agit d’une seule: et à ta postérité, c’est-à-dire, à Christ.",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 3.16 : Or les promesses ont été faites à Abraham et à sa postérité. Il n’est pas dit: et aux postérités, comme s’il s’agissait de plusieurs, mais en tant qu’il s’agit d’une seule: et à ta postérité, c’est-à-dire, à Christ. Juste avant, le texte dit : Frères (je parle à la manière des hommes), une disposition en bonne forme, bien que faite par un homme, n’est annulée par personne, et pe…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Galates",
-        "Abraham",
-        "Juifs",
-        "Juif"
-      ]
-    },
-    {
-      "id": "Gal-03-036",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 22,
-      "verse_end": 22,
-      "reference": "Galates 3.22",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « afin que ce qui avait », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 3.22 : Mais l’Écriture a tout renfermé sous le péché, afin que ce qui avait été promis fût donné par la foi en Jésus-Christ à ceux qui croient. Juste avant, le texte dit : La loi est-elle donc contre les promesses de Dieu? Loin de là! S’il eût été donné une loi qui pût procurer la vie, la justice viendrait r…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-03-037",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 24,
-      "verse_end": 24,
-      "reference": "Galates 3.24",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ainsi la loi a été » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 3.24 : Ainsi la loi a été comme un pédagogue pour nous conduire à Christ, afin que nous fussions justifiés par la foi. Juste avant, le texte dit : Avant que la foi vînt, nous étions enfermés sous la garde de la loi, en vue de la foi qui devait être révélée.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Vous êtes tous fils de Dieu par la foi en Jésus-Christ",
-        "Afin que nous fussions justifiés par la foi",
-        "La foi étant venue",
-        "Nous ne sommes plus sous ce pédagogue"
-      ]
-    },
-    {
-      "id": "Gal-03-038",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 25,
-      "verse_end": 25,
-      "reference": "Galates 3.25",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La foi étant venue nous » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Galates 3.25 : La foi étant venue, nous ne sommes plus sous ce pédagogue. Juste avant, le texte dit : Ainsi la loi a été comme un pédagogue pour nous conduire à Christ, afin que nous fussions justifiés par la foi.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Nous ne sommes plus sous ce pédagogue",
-        "Vous êtes tous fils de Dieu par la foi en Jésus-Christ",
-        "Qui avez été baptisés en Christ",
-        "Vous avez revêtu Christ"
-      ]
-    },
-    {
-      "id": "Gal-04-039",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Galates 4.8",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Autrefois ne connaissant pas Dieu », Vous serviez des dieux qui ne le sont pas de leur nature ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 4.8 : Autrefois, ne connaissant pas Dieu, vous serviez des dieux qui ne le sont pas de leur nature; Juste avant, le texte dit : Ainsi tu n’es plus esclave, mais fils; et si tu es fils, tu es aussi héritier par la grâce de Dieu.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-040",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 29,
-      "verse_end": 29,
-      "reference": "Galates 4.29",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et de même qu alors », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 4.29 : et de même qu’alors celui qui était né selon la chair persécutait celui qui était né selon l’Esprit, ainsi en est-il encore maintenant. Juste avant, le texte dit : Pour vous, frères, comme Isaac, vous êtes enfants de la promesse;",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-05-041",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Galates 5.4",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « séparés de Christ vous tous » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 5.4 : Vous êtes séparés de Christ, vous tous qui cherchez la justification dans la loi; vous êtes déchus de la grâce. Juste avant, le texte dit : Et je proteste encore une fois à tout homme qui se fait circoncire, qu’il est tenu de pratiquer la loi tout entière.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "C’est de la foi que nous attendons",
-        "L’espérance de la justice",
-        "Ni la circoncision ni l’incirconcision n’a de valeur",
-        "Vous êtes déchus de la grâce"
-      ]
-    },
-    {
-      "id": "Gal-05-042",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Galates 5.5",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Pour nous c est de » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 5.5 : Pour nous, c’est de la foi que nous attendons, par l’Esprit, l’espérance de la justice. Juste avant, le texte dit : Vous êtes séparés de Christ, vous tous qui cherchez la justification dans la loi; vous êtes déchus de la grâce.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La foi qui est agissante par la charité",
-        "Qui vous a arrêtés",
-        "L’espérance de la justice",
-        "Ni la circoncision ni l’incirconcision n’a de valeur"
-      ]
-    },
-    {
-      "id": "Gal-05-043",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Galates 5.15",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mais si vous vous mordez », Prenez garde que vous ne soyez détruits les uns par les autres ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 5.15 : Mais si vous vous mordez et vous dévorez les uns les autres, prenez garde que vous ne soyez détruits les uns par les autres. Juste avant, le texte dit : Car toute la loi est accomplie dans une seule parole, dans celle-ci: Tu aimeras ton prochain comme toi-même.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-06-044",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "Galates 6.16",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Paix et miséricorde sur tous » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 6.16 : Paix et miséricorde sur tous ceux qui suivront cette règle, et sur l’Israël de Dieu! Juste avant, le texte dit : Car ce n’est rien que d’être circoncis ou incirconcis; ce qui est quelque chose, c’est d’être une nouvelle créature.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Juif",
-        "Galates",
-        "Israël",
-        "Juifs"
-      ]
-    },
-    {
-      "id": "Gal-01-045",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Galates 1.9",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Nous l avons dit précédemment », Qu’il soit anathème ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 1.9 : Nous l’avons dit précédemment, et je le répète à cette heure: si quelqu’un vous annonce un autre Évangile que celui que vous avez reçu, qu’il soit anathème! Juste avant, le texte dit : Mais, quand nous-mêmes, quand un ange du ciel annoncerait un autre Évangile que celui que nous vous avons prêché, qu’il soit anathème!",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-02-046",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "Galates 2.5",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Nous ne leur cédâmes pas », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 2.5 : Nous ne leur cédâmes pas un instant et nous résistâmes à leurs exigences, afin que la vérité de l’Évangile fût maintenue parmi vous. Juste avant, le texte dit : Et cela, à cause des faux frères qui s’étaient furtivement introduits et glissés parmi nous, pour épier la liberté que nous avons en Jésu…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-02-047",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "Galates 2.7",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Au contraire voyant que l » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 2.7 : Au contraire, voyant que l’Évangile m’avait été confié pour les incirconcis, comme à Pierre pour les circoncis, Juste avant, le texte dit : Ceux qui sont les plus considérés-quels qu’ils aient été jadis, cela ne m’importe pas: Dieu ne fait point acception de personnes, ceux qu…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Syrie",
-        "Cilicie",
-        "Judée",
-        "Pierre"
-      ]
-    },
-    {
-      "id": "Gal-02-048",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "Galates 2.8",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « car celui qui a fait » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 2.8 : car celui qui a fait de Pierre l’apôtre des circoncis a aussi fait de moi l’apôtre des païens, Juste avant, le texte dit : Au contraire, voyant que l’Évangile m’avait été confié pour les incirconcis, comme à Pierre pour les circoncis,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Judée",
-        "Barnabas",
-        "Pierre",
-        "Cilicie"
-      ]
-    },
-    {
-      "id": "Gal-02-049",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "Galates 2.9",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et ayant reconnu la grâce », Eux vers les circoncis ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 2.9 : et ayant reconnu la grâce qui m’avait été accordée, Jacques, Céphas et Jean, qui sont regardés comme des colonnes, me donnèrent, à moi et à Barnabas, la main d’association, afin que nous allassions, nous vers les païens, et eux vers les circoncis. Juste avant, le texte dit : car celui qui a fait de Pierre l’apôtre des circoncis a aussi fait de moi l’apôtre des païens,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-02-050",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "Galates 2.11",
-      "difficulty": 3,
-      "type": "fill_fact",
-      "prompt": "Mais lorsque ____ vint à Antioche, je lui résistai en face, parce qu’il était répréhensible.",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 2.11 : Mais lorsque Céphas vint à Antioche, je lui résistai en face, parce qu’il était répréhensible. Juste avant, le texte dit : Ils nous recommandèrent seulement de nous souvenir des pauvres, ce que j’ai bien eu soin de faire.",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Grec",
-        "Pierre",
-        "Jean",
-        "Céphas"
-      ]
-    },
-    {
-      "id": "Gal-02-051",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Galates 2.13",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Avec lui les autres Juifs », En sorte que Jean même fut entraîné par leur hypocrisie ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 2.13 : Avec lui les autres Juifs usèrent aussi de dissimulation, en sorte que Barnabas même fut entraîné par leur hypocrisie. Juste avant, le texte dit : En effet, avant l’arrivée de quelques personnes envoyées par Jacques, il mangeait avec les païens; et, quand elles furent venues, il s’es…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-02-052",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Galates 2.15",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « de naissance et non pécheurs » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 2.15 : Nous, nous sommes Juifs de naissance, et non pécheurs d’entre les païens. Juste avant, le texte dit : Voyant qu’ils ne marchaient pas droit selon la vérité de l’Évangile, je dis à Céphas, en présence de tous: Si toi qui es Juif, tu vis à l…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Antioche",
-        "Juif",
-        "Galates",
-        "Juifs"
-      ]
-    },
-    {
-      "id": "Gal-02-053",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Galates 2.21",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Je ne rejette pas la » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 2.21 : Je ne rejette pas la grâce de Dieu; car si la justice s’obtient par la loi, Christ est donc mort en vain. Juste avant, le texte dit : J’ai été crucifié avec Christ; et si je vis, ce n’est plus moi qui vis, c’est Christ qui vit en moi; si je vis maintenant dans la chair, …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Voici seulement ce que je veux apprendre de vous",
-        "Christ est donc mort en vain",
-        "Qui vous a fascinés",
-        "Aux yeux de qui Jésus-Christ a été peint comme crucifié"
-      ]
-    },
-    {
-      "id": "Gal-03-054",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Galates 3.1",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « O Galates dépourvus de sens », Aux yeux de qui Jésus-Christ a été peint comme crucifié ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 3.1 : O Galates, dépourvus de sens! qui vous a fascinés, vous, aux yeux de qui Jésus-Christ a été peint comme crucifié? Juste avant, le texte dit : Je ne rejette pas la grâce de Dieu; car si la justice s’obtient par la loi, Christ est donc mort en vain.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-03-055",
-      "book_id": "Gal",
-      "chapter": 3,
+      "prompt": "Associe chaque personnage ou nom à sa mention dans le passage.",
+      "reference": "Galates 1.18-19",
       "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Galates 3.18",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car si l héritage venait », C’est par la promesse que Dieu a fait à Galates ce don de sa grâce ?",
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Paul rencontre Céphas à Jérusalem, voit Jacques, frère du Seigneur, et revient à Damas (Galates 1.17-19).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 3.18 : Car si l’héritage venait de la loi, il ne viendrait plus de la promesse; or, c’est par la promesse que Dieu a fait à Abraham ce don de sa grâce. Juste avant, le texte dit : Voici ce que j’entends: une disposition, que Dieu a confirmée antérieurement, ne peut pas être annulée, et ainsi la promesse rendue vaine…",
       "tags": [
-        "true_false"
+        "personnages",
+        "chronologie"
       ]
     },
     {
-      "id": "Gal-03-056",
-      "book_id": "Gal",
-      "chapter": 3,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Galates 3.21",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « La loi est elle donc » ?",
-      "passage_hint": null,
+      "chapter": 1,
+      "verse_end": 16,
       "answer": 0,
-      "explanation": "Galates 3.21 : La loi est-elle donc contre les promesses de Dieu? Loin de là! S’il eût été donné une loi qui pût procurer la vie, la justice viendrait réellement de la loi. Juste avant, le texte dit : Or, le médiateur n’est pas médiateur d’un seul, tandis que Dieu est un seul.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Gal-01-007",
+      "prompt": "Paul affirme que Dieu l'a mis à part dès le sein de sa ____ pour annoncer son Fils aux païens.",
+      "reference": "Galates 1.15-16",
+      "verse_start": 15,
       "choices": [
-        "La justice viendrait réellement de la loi",
-        "L’Écriture a tout renfermé sous le péché",
-        "Avant que la foi vînt",
-        "Nous étions enfermés sous la garde de la loi"
-      ]
-    },
-    {
-      "id": "Gal-04-057",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Galates 4.3",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Nous aussi de la même », Nous étions sous l’esclavage des rudiments du monde ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 4.3 : Nous aussi, de la même manière, lorsque nous étions enfants, nous étions sous l’esclavage des rudiments du monde; Juste avant, le texte dit : mais il est sous des tuteurs et des administrateurs jusqu’au temps marqué par le père.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-058",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "Galates 4.19",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mes enfants pour qui j », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 4.19 : Mes enfants, pour qui j’éprouve de nouveau les douleurs de l’enfantement, jusqu’à ce que Christ soit formé en vous, Juste avant, le texte dit : Il est beau d’avoir du zèle pour ce qui est bien et en tout temps, et non pas seulement quand je suis présent parmi vous.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-059",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 23,
-      "verse_end": 23,
-      "reference": "Galates 4.23",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais celui de l esclave » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 4.23 : Mais celui de l’esclave naquit selon la chair, et celui de la femme libre naquit en vertu de la promesse. Juste avant, le texte dit : Car il est écrit qu’Abraham eut deux fils, un de la femme esclave, et un de la femme libre.",
-      "tags": [
-        "mcq"
+        "mère",
+        "tente",
+        "maison",
+        "ville"
       ],
-      "choices": [
-        "Enfantant pour la servitude",
-        "Celui de la femme libre naquit en vertu de la promesse",
-        "Ces choses sont allégoriques",
-        "L’une du mont Sinaï"
-      ]
-    },
-    {
-      "id": "Gal-04-060",
+      "type": "fill_fact",
       "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 27,
-      "verse_end": 27,
-      "reference": "Galates 4.27",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « car il est écrit Réjouis » ?",
+      "explanation": "Paul dit que Dieu l'avait mis à part dès le sein de sa mère (Galates 1.15).",
+      "difficulty": 2,
       "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 4.27 : car il est écrit: Réjouis-toi, stérile, toi qui n’enfantes point! Éclate et pousse des cris, toi qui n’as pas éprouvé les douleurs de l’enfantement! Car les enfants de la délaissée seront plus nombreux Que les enfants de celle qui était mariée. Juste avant, le texte dit : Mais la Jérusalem d’en haut est libre, c’est notre mère;",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Que dit l’Écriture",
-        "Toi qui n’as pas éprouvé les douleurs de l’enfantement",
-        "Vous êtes enfants de la promesse",
-        "Ainsi en est-il encore maintenant"
-      ]
-    },
-    {
-      "id": "Gal-05-061",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "Galates 5.2",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Voici moi Paul je vous », Christ ne vous servira de rien ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 5.2 : Voici, moi Paul, je vous dis que, si vous vous faites circoncire, Christ ne vous servira de rien. Juste avant, le texte dit : C’est pour la liberté que Christ nous a affranchis. Demeurez donc fermes, et ne vous laissez pas mettre de nouveau sous le joug de la ser…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-06-062",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "Galates 6.4",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Que chacun examine ses propres », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 6.4 : Que chacun examine ses propres œuvres, et alors il aura sujet de se glorifier pour lui seul, et non par rapport à autrui; Juste avant, le texte dit : Si quelqu’un pense être quelque chose, quoiqu’il ne soit rien, il s’abuse lui-même.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-06-063",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Galates 6.13",
-      "difficulty": 3,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car les circoncis eux mêmes » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 6.13 : Car les circoncis eux-mêmes n’observent point la loi; mais ils veulent que vous soyez circoncis, pour se glorifier dans votre chair. Juste avant, le texte dit : Tous ceux qui veulent se rendre agréables selon la chair vous contraignent à vous faire circoncire, uniquement afin de n’être pas persécu…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Comme je le suis pour le monde",
-        "Pour se glorifier dans votre chair",
-        "Pour ce qui me concerne",
-        "Par qui le monde est crucifié pour moi"
-      ]
-    },
-    {
-      "id": "Gal-01-064",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Galates 1.1",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « apôtre non de la part » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 1.1 : Paul, apôtre, non de la part des hommes, ni par un homme, mais par Jésus-Christ et Dieu le Père, qui l’a ressuscité des morts,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Arabie",
-        "Damas",
-        "Paul",
-        "Jérusalem"
-      ]
-    },
-    {
-      "id": "Gal-01-065",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Galates 1.17",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et je ne montai point », Je revins encore à Galates ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 1.17 : et je ne montai point à Jérusalem vers ceux qui furent apôtres avant moi, mais je partis pour l’Arabie. Puis je revins encore à Damas. Juste avant, le texte dit : de révéler en moi son Fils, afin que je l’annonçasse parmi les païens, aussitôt, je ne consultai ni la chair ni le sang,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-01-066",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "Galates 1.21",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « J allai ensuite dans les » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 1.21 : J’allai ensuite dans les contrées de la Syrie et de la Cilicie. Juste avant, le texte dit : Dans ce que je vous écris, voici, devant Dieu, je ne mens point.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Galatie",
-        "Jérusalem",
-        "Syrie",
+        "vocation",
         "Paul"
       ]
     },
     {
-      "id": "Gal-01-067",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 22,
-      "verse_end": 22,
-      "reference": "Galates 1.22",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Or j étais inconnu de » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 1.22 : Or, j’étais inconnu de visage aux Églises de Judée qui sont en Christ; Juste avant, le texte dit : J’allai ensuite dans les contrées de la Syrie et de la Cilicie.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Arabie",
-        "Judée",
-        "Galatie",
-        "Jérusalem"
-      ]
-    },
-    {
-      "id": "Gal-01-068",
-      "book_id": "Gal",
-      "chapter": 1,
-      "verse_start": 23,
-      "verse_end": 23,
-      "reference": "Galates 1.23",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Celui qui autrefois nous persécutait », Elles avaient entendu dire ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 1.23 : seulement, elles avaient entendu dire: Celui qui autrefois nous persécutait annonce maintenant la foi qu’il s’efforçait alors de détruire. Juste avant, le texte dit : Or, j’étais inconnu de visage aux Églises de Judée qui sont en Christ;",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-02-069",
-      "book_id": "Gal",
       "chapter": 2,
+      "verse_end": 2,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-02-001",
+      "items": [
+        "Paul expose l'Évangile qu'il prêche aux païens",
+        "Paul monte à Jérusalem avec Barnabas et Tite",
+        "Paul monte à Jérusalem suivant une révélation"
+      ],
+      "prompt": "Remets ces étapes du voyage de Paul à Jérusalem dans l'ordre du récit.",
+      "reference": "Galates 2.1-2",
       "verse_start": 1,
-      "verse_end": 1,
-      "reference": "Galates 2.1",
-      "difficulty": 4,
-      "type": "fill_fact",
-      "prompt": "____ ans après, je montai de nouveau à Jérusalem avec Barnabas, ayant aussi pris Tite avec moi;",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 2.1 : Quatorze ans après, je montai de nouveau à Jérusalem avec Barnabas, ayant aussi pris Tite avec moi; Juste avant, le texte dit : Et elles glorifiaient Dieu à mon sujet.",
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 2.1-2 : Paul raconte d'abord qu'il monte avec Barnabas et Tite, puis que c'est selon une révélation, avant d'exposer son Évangile.",
+      "difficulty": 2,
+      "passage_hint": "Commence par le voyage, puis la raison et enfin l'exposé.",
       "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "cent",
-        "Quatorze",
-        "quinze",
-        "quatre"
+        "Paul",
+        "Jérusalem",
+        "chronologie"
       ]
     },
     {
-      "id": "Gal-02-070",
-      "book_id": "Gal",
       "chapter": 2,
-      "verse_start": 3,
+      "verse_end": 14,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-02-002",
+      "items": [
+        "Pierre mange avec les païens à Antioche",
+        "Des envoyés de Jacques arrivent à Antioche",
+        "Pierre se retire et se tient à l'écart par crainte"
+      ],
+      "prompt": "Remets ces événements de l'incident d'Antioche dans l'ordre chronologique.",
+      "reference": "Galates 2.11-14",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 2.12 : Pierre mangeait avec les païens, puis, à l'arrivée des envoyés de Jacques, il s'est retiré par crainte des circoncis.",
+      "difficulty": 2,
+      "passage_hint": "Pense à ce que faisait Pierre avant l'arrivée des envoyés.",
+      "tags": [
+        "Pierre",
+        "Antioche",
+        "chronologie"
+      ]
+    },
+    {
+      "chapter": 2,
       "verse_end": 3,
+      "answer": 0,
+      "id": "Gal-02-003",
+      "prompt": "Qui n'a pas été contraint de se faire circoncire lors du concile de Jérusalem ?",
       "reference": "Galates 2.3",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mais Tite qui était avec », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 2.3 : Mais Tite, qui était avec moi, et qui était Grec, ne fut pas même contraint de se faire circoncire. Juste avant, le texte dit : et ce fut d’après une révélation que j’y montai. Je leur exposai l’Évangile que je prêche parmi les païens, je l’exposai en particulier à…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-02-071",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Galates 2.17",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais tandis que nous cherchons » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 2.17 : Mais, tandis que nous cherchons à être justifiés par Christ, si nous étions aussi nous-mêmes trouvés pécheurs, Christ serait-il un ministre du péché? Loin de là! Juste avant, le texte dit : Néanmoins, sachant que ce n’est pas par les œuvres de la loi que l’homme est justifié, mais par la foi en Jésus-Christ, nous aussi nous a…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "C’est par la loi que je suis mort à la loi",
-        "Christ serait-il un ministre du péché",
-        "Si je rebâtis les choses que j’ai détruites",
-        "Je me constitue moi-même un transgresseur"
-      ]
-    },
-    {
-      "id": "Gal-02-072",
-      "book_id": "Gal",
-      "chapter": 2,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Galates 2.18",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car si je rebâtis les » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "Galates 2.18 : Car, si je rebâtis les choses que j’ai détruites, je me constitue moi-même un transgresseur, Juste avant, le texte dit : Mais, tandis que nous cherchons à être justifiés par Christ, si nous étions aussi nous-mêmes trouvés pécheurs, Christ serait-il un minist…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Je me constitue moi-même un transgresseur",
-        "C’est par la loi que je suis mort à la loi",
-        "Afin de vivre pour Dieu",
-        "J’ai été crucifié avec Christ"
-      ]
-    },
-    {
-      "id": "Gal-03-073",
-      "book_id": "Gal",
-      "chapter": 3,
       "verse_start": 3,
-      "verse_end": 3,
-      "reference": "Galates 3.3",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Êtes vous tellement dépourvus de », Voulez-vous maintenant finir par la chair ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 3.3 : Êtes-vous tellement dépourvus de sens? Après avoir commencé par l’Esprit, voulez-vous maintenant finir par la chair? Juste avant, le texte dit : Voici seulement ce que je veux apprendre de vous: Est-ce par les œuvres de la loi que vous avez reçu l’Esprit, ou par la prédication de l…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-074",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "Galates 4.13",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Vous savez que ce fut », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 4.13 : Vous ne m’avez fait aucun tort. Vous savez que ce fut à cause d’une infirmité de la chair que je vous ai pour la première fois annoncé l’Évangile. Juste avant, le texte dit : Soyez comme moi, car moi aussi je suis comme vous. Frères, je vous en supplie.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-075",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "Galates 4.15",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Où donc est l expression » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "Galates 4.15 : Où donc est l’expression de votre bonheur? Car je vous atteste que, si cela eût été possible, vous vous seriez arraché les yeux pour me les donner. Juste avant, le texte dit : Et mis à l’épreuve par ma chair, vous n’avez témoigné ni mépris ni dégoût; vous m’avez, au contraire, reçu comme un ange de Dieu, comme J…",
-      "tags": [
-        "mcq"
-      ],
       "choices": [
-        "Ils veulent vous détacher de nous",
-        "Vous vous seriez arraché les yeux pour me les donner",
-        "Suis-je devenu votre ennemi en vous disant la vérité",
-        "Le zèle qu’ils ont pour vous n’est pas pur"
-      ]
-    },
-    {
-      "id": "Gal-04-076",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "Galates 4.17",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Le zèle qu ils ont » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "Galates 4.17 : Le zèle qu’ils ont pour vous n’est pas pur, mais ils veulent vous détacher de nous, afin que vous soyez zélés pour eux. Juste avant, le texte dit : Suis-je devenu votre ennemi en vous disant la vérité?",
-      "tags": [
-        "mcq"
+        "Tite",
+        "Barnabas",
+        "Jean-Marc",
+        "Silas"
       ],
-      "choices": [
-        "Il est beau d’avoir du zèle pour ce qui est bien et en tout temps",
-        "Non pas seulement quand je suis présent parmi vous",
-        "Pour qui j’éprouve de nouveau les douleurs de l’enfantement",
-        "Afin que vous soyez zélés pour eux"
-      ]
-    },
-    {
-      "id": "Gal-04-077",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Galates 4.18",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il est beau d avoir », Non pas seulement quand je suis présent parmi vous ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 4.18 : Il est beau d’avoir du zèle pour ce qui est bien et en tout temps, et non pas seulement quand je suis présent parmi vous. Juste avant, le texte dit : Le zèle qu’ils ont pour vous n’est pas pur, mais ils veulent vous détacher de nous, afin que vous soyez zélés pour eux.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-078",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 24,
-      "verse_end": 24,
-      "reference": "Galates 4.24",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ces choses sont allégoriques car », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 4.24 : Ces choses sont allégoriques; car ces femmes sont deux alliances. L’une du mont Sinaï, enfantant pour la servitude, c’est Agar, Juste avant, le texte dit : Mais celui de l’esclave naquit selon la chair, et celui de la femme libre naquit en vertu de la promesse.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-04-079",
-      "book_id": "Gal",
-      "chapter": 4,
-      "verse_start": 30,
-      "verse_end": 30,
-      "reference": "Galates 4.30",
-      "difficulty": 4,
       "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais que dit l Écriture » ?",
+      "book_id": "Gal",
+      "explanation": "Galates 2.3 : Tite, qui était avec Paul et était Grec, ne fut pas même contraint de se faire circoncire.",
+      "difficulty": 1,
       "passage_hint": null,
-      "answer": 2,
-      "explanation": "Galates 4.30 : Mais que dit l’Écriture? Chasse l’esclave et son fils, car le fils de l’esclave n’héritera pas avec le fils de la femme libre. Juste avant, le texte dit : et de même qu’alors celui qui était né selon la chair persécutait celui qui était né selon l’Esprit, ainsi en est-il encore maintenant.",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "C’est pour la liberté que Christ nous a affranchis",
-        "Ne vous laissez pas mettre de nouveau sous le joug de la servitude",
-        "Le fils de l’esclave n’héritera pas avec le fils de la femme libre",
-        "Nous ne sommes pas enfants de l’esclave"
+        "Tite",
+        "circoncision"
       ]
     },
     {
-      "id": "Gal-05-080",
-      "book_id": "Gal",
-      "chapter": 5,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "Galates 5.10",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « J ai cette confiance en », En portera la peine ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "Galates 5.10 : J’ai cette confiance en vous, dans le Seigneur, que vous ne penserez pas autrement. Mais celui qui vous trouble, quel qu’il soit, en portera la peine. Juste avant, le texte dit : Un peu de levain fait lever toute la pâte.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-06-081",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "Galates 6.12",
-      "difficulty": 4,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Tous ceux qui veulent se », Qui l’a ressuscité des morts ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "Galates 6.12 : Tous ceux qui veulent se rendre agréables selon la chair vous contraignent à vous faire circoncire, uniquement afin de n’être pas persécutés pour la croix de Christ. Juste avant, le texte dit : Voyez avec quelles grandes lettres je vous ai écrit de ma propre main.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "Gal-06-082",
-      "book_id": "Gal",
-      "chapter": 6,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "Galates 6.18",
-      "difficulty": 4,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Frères que la » ?",
-      "passage_hint": null,
+      "chapter": 2,
+      "verse_end": 9,
       "answer": 0,
-      "explanation": "Galates 6.18 : Frères, que la grâce de notre Seigneur Jésus-Christ soit avec votre esprit! Amen! Juste avant, le texte dit : Que personne désormais ne me fasse de la peine, car je porte sur mon corps les marques de Jésus.",
-      "tags": [
-        "mcq"
-      ],
+      "id": "Gal-02-004",
+      "prompt": "Qui sont désignés comme des « colonnes » de l'Église à Jérusalem ?",
+      "reference": "Galates 2.9",
+      "verse_start": 9,
       "choices": [
-        "Que la grâce de notre Seigneur Jésus-Christ soit avec votre esprit",
-        "Par Jésus-Christ et Dieu le Père",
-        "Qui s’est donné lui-même pour nos péchés",
-        "Afin de nous arracher du présent siècle mauvais"
+        "Jacques, Céphas et Jean",
+        "Étienne, Philippe et Matthias",
+        "Tite, Silas et Timothée",
+        "Luc, Marc et Barnabas"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 2.9 : Jacques, Céphas et Jean, qui sont regardés comme des colonnes, donnent la main d'association à Paul et Barnabas.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "colonnes",
+        "Jacques",
+        "Pierre",
+        "Jean"
       ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 16,
+      "answer": 0,
+      "id": "Gal-02-005",
+      "prompt": "Par quoi l'homme est-il justifié selon ce verset ?",
+      "reference": "Galates 2.16",
+      "verse_start": 16,
+      "choices": [
+        "Par la foi en Jésus-Christ",
+        "Par les œuvres de la loi",
+        "Par la circoncision",
+        "Par la fidélité aux traditions"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 2.16 : ce n'est pas par les œuvres de la loi que l'homme est justifié, mais par la foi en Jésus-Christ.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "justification",
+        "foi",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-02-006",
+      "pairs": [
+        {
+          "left": "Pierre",
+          "right": "apôtre des circoncis"
+        },
+        {
+          "left": "Paul",
+          "right": "apôtre des païens"
+        },
+        {
+          "left": "Tite",
+          "right": "incirconcis non contraint"
+        }
+      ],
+      "prompt": "Associe chaque personne à la mission confiée selon le texte.",
+      "reference": "Galates 2.6-8",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Galates 2.7-8 : Pierre est apôtre des circoncis, Paul apôtre des païens ; Tite, grec, ne fut pas contraint à la circoncision (2.3).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "apôtres",
+        "mission"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 20,
+      "answer": 0,
+      "id": "Gal-02-007",
+      "prompt": "Paul écrit : « J'ai été ____ avec Christ ; et si je vis, ce n'est plus moi qui vis. »",
+      "reference": "Galates 2.20",
+      "verse_start": 20,
+      "choices": [
+        "crucifié",
+        "baptisé",
+        "guéri",
+        "envoyé"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Galates 2.20 : Paul affirme avoir été crucifié avec Christ, et que c'est Christ qui vit en lui.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "crucifixion",
+        "vie en Christ"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_end": 21,
+      "answer": true,
+      "id": "Gal-02-008",
+      "prompt": "Vrai ou faux : selon Galates 2.21, si la justice s'obtient par la loi, Christ est donc mort en vain.",
+      "reference": "Galates 2.21",
+      "verse_start": 21,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 2.21 : Paul écrit que si la justice s'obtient par la loi, Christ est donc mort en vain.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "grâce",
+        "loi",
+        "mort du Christ"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Gal-03-001",
+      "prompt": "Paul reproche aux Galates d'avoir été « fascinés » : aux yeux de qui Jésus-Christ avait-il été présenté comme crucifié ?",
+      "reference": "Galates 3.1",
+      "verse_start": 1,
+      "choices": [
+        "Aux yeux des Galates eux-mêmes",
+        "Aux yeux des apôtres de Jérusalem",
+        "Aux yeux des Romains",
+        "Aux yeux de Moïse"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul rappelle que la croix du Christ avait été clairement exposée aux Galates (Galates 3.1).",
+      "difficulty": 1,
+      "passage_hint": "Verset qui commence par « O Galates, dépourvus de sens ».",
+      "tags": [
+        "Galates",
+        "crucifixion",
+        "reproche"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Gal-03-002",
+      "prompt": "Par quoi les Galates ont-ils reçu l'Esprit, selon la question posée par Paul ?",
+      "reference": "Galates 3.2",
+      "verse_start": 2,
+      "choices": [
+        "Par la prédication de la foi",
+        "Par le sacrifice du temple",
+        "Par l'observation du sabbat",
+        "Par la circoncision seule"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul oppose les œuvres de la loi à la prédication de la foi comme moyen de recevoir l'Esprit (Galates 3.2).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "foi",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 3,
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-03-003",
+      "items": [
+        "Ils ont commencé par l'Esprit",
+        "Ils ont été fascinés par un faux enseignement",
+        "Ils veulent finir par la chair",
+        "Ils ont entendu la prédication de la foi"
+      ],
+      "prompt": "Mettez dans l'ordre le parcours spirituel dénoncé par Paul chez les Galates.",
+      "reference": "Galates 3.3",
+      "verse_start": 3,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Selon Galates 3.1-3, ils ont entendu la foi, commencé par l'Esprit, puis risquent de finir par la chair.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chronologie",
+        "Esprit",
+        "chair"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 6,
+      "answer": 2,
+      "id": "Gal-03-004",
+      "prompt": "Quel patriarche « crut à Dieu, et cela lui fut imputé à justice » ?",
+      "reference": "Galates 3.6",
+      "verse_start": 6,
+      "choices": [
+        "Isaac",
+        "Jacob",
+        "Abraham",
+        "Noé"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul cite Abraham comme modèle de justification par la foi (Galates 3.6).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Abraham",
+        "foi",
+        "justice"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 8,
+      "answer": 0,
+      "id": "Gal-03-005",
+      "prompt": "Que l'Écriture avait-elle d'avance annoncé à Abraham comme bonne nouvelle ?",
+      "reference": "Galates 3.8",
+      "verse_start": 8,
+      "choices": [
+        "Que Dieu justifierait les païens par la foi",
+        "Que le temple serait détruit",
+        "Que la loi serait donnée sur le Sinaï",
+        "Que sa postérité habiterait en Égypte"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul rapporte que l'Écriture prévoyait la justification des païens par la foi (Galates 3.8).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "promesse",
+        "nations",
+        "Abraham"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 13,
+      "answer": 0,
+      "id": "Gal-03-006",
+      "prompt": "Selon Paul, de quoi le Christ nous a-t-il rachetés en devenant malédiction pour nous ?",
+      "reference": "Galates 3.13",
+      "verse_start": 13,
+      "choices": [
+        "De la malédiction de la loi",
+        "De la mort des anciens",
+        "Du péché d'Adam seulement",
+        "De la captivité en Égypte"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Christ nous a rachetés de la malédiction de la loi (Galates 3.13).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "rédemption",
+        "malédiction",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 19,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-03-007",
+      "pairs": [
+        {
+          "left": "La loi",
+          "right": "Donnée à cause des transgressions"
+        },
+        {
+          "left": "Les anges",
+          "right": "Ont promulgué la loi"
+        },
+        {
+          "left": "Le médiateur",
+          "right": "Intermédiaire de la loi"
+        },
+        {
+          "left": "La postérité",
+          "right": "Destinataire de la promesse"
+        }
+      ],
+      "prompt": "Associez chaque élément à son rôle dans la donation de la loi selon Galates 3.19.",
+      "reference": "Galates 3.19",
+      "verse_start": 19,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Galates 3.19 précise ces quatre rôles dans la donation de la loi.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "médiateur",
+        "anges"
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_end": 28,
+      "answer": true,
+      "id": "Gal-03-008",
+      "prompt": "Vrai ou faux : selon Galates 3.28, en Jésus-Christ il n'y a plus ni Juif ni Grec, ni esclave ni libre, ni homme ni femme.",
+      "reference": "Galates 3.28",
+      "verse_start": 28,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Paul affirme l'unité en Christ au-delà des distinctions sociales, ethniques et de genre (Galates 3.28).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "unité",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 2,
+      "answer": 0,
+      "id": "Gal-04-001",
+      "prompt": "Tant que l'héritier est enfant, il est sous des tuteurs et des ____ jusqu'au temps marqué par le père.",
+      "reference": "Galates 4.1-2",
+      "verse_start": 1,
+      "choices": [
+        "administrateurs",
+        "navires",
+        "juges",
+        "bergers"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Paul compare l'héritier mineur à un esclave, placé sous tuteurs et administrateurs (Galates 4.1-2).",
+      "difficulty": 1,
+      "passage_hint": "Regardez la comparaison entre l'enfant héritier et l'esclave.",
+      "tags": [
+        "loi",
+        "héritage"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 5,
+      "answer": 0,
+      "id": "Gal-04-002",
+      "prompt": "Lorsque les temps ont été accomplis, Dieu a envoyé son Fils, né d'une femme, né sous la ____, afin de racheter ceux qui étaient sous elle.",
+      "reference": "Galates 4.4-5",
+      "verse_start": 4,
+      "choices": [
+        "loi",
+        "couronne",
+        "promesse",
+        "sagesse"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Le Fils est né sous la loi pour racheter ceux qui y étaient soumis (Galates 4.4-5).",
+      "difficulty": 2,
+      "passage_hint": "Pensez au cadre dans lequel le Fils est venu racheter les hommes.",
+      "tags": [
+        "christologie",
+        "loi"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 6,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-04-003",
+      "pairs": [
+        {
+          "left": "Esprit du Fils",
+          "right": "crie Abba, Père, dans nos cœurs"
+        },
+        {
+          "left": "Dieu",
+          "right": "envoie son Esprit"
+        },
+        {
+          "left": "Croyants",
+          "right": "sont fils et non plus esclaves"
+        }
+      ],
+      "prompt": "Associez chaque élément à sa fonction dans le texte.",
+      "reference": "Galates 4.6",
+      "verse_start": 6,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "L'Esprit de son Fils est envoyé dans nos cœurs et nous fait crier Abba, Père (Galates 4.6-7).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "adoption"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 9,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-04-004",
+      "items": [
+        "Ils ne connaissaient pas Dieu et servaient des dieux qui ne le sont pas",
+        "Ils ont connu Dieu et ont été connus de lui",
+        "Ils veulent retourner aux faibles rudiments",
+        "Ils se remettent à observer jours et mois"
+      ],
+      "prompt": "Mettez ces étapes dans l'ordre chronologique décrit par Paul pour les Galates.",
+      "reference": "Galates 4.8-9",
+      "verse_start": 8,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Paul décrit d'abord le paganisme, puis la connaissance de Dieu, puis le risque de retour aux rudiments (Galates 4.8-10).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "histoire",
+        "paganisme"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 14,
+      "answer": false,
+      "id": "Gal-04-005",
+      "prompt": "Vrai ou faux : Paul affirme que les Galates l'ont méprisé à cause de son infirmité de la chair.",
+      "reference": "Galates 4.13-14",
+      "verse_start": 13,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Au contraire, ils n'ont témoigné ni mépris ni dégoût et l'ont reçu comme un ange de Dieu (Galates 4.14).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "accueil"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 19,
+      "answer": 0,
+      "id": "Gal-04-006",
+      "prompt": "Paul compare sa peine pour les Galates à quelle douleur ?",
+      "reference": "Galates 4.19",
+      "verse_start": 19,
+      "choices": [
+        "Les douleurs de l'enfantement",
+        "La faim dans le désert",
+        "Les coups de fouet",
+        "La fatigue de la moisson"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul dit éprouver de nouveau les douleurs de l'enfantement jusqu'à ce que Christ soit formé en eux (Galates 4.19).",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "Paul",
+        "image"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 23,
+      "answer": 0,
+      "id": "Gal-04-007",
+      "prompt": "Abraham eut deux fils : celui de la femme libre naquit en vertu de la ____.",
+      "reference": "Galates 4.22-23",
+      "verse_start": 22,
+      "choices": [
+        "promesse",
+        "guerre",
+        "circoncision",
+        "loi"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Isaac, fils de la femme libre, est né en vertu de la promesse, tandis qu'Ismaël est né selon la chair (Galates 4.23).",
+      "difficulty": 2,
+      "passage_hint": "Comparez les deux fils d'Abraham selon leur origine.",
+      "tags": [
+        "Abraham",
+        "alliance"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 26,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-04-008",
+      "pairs": [
+        {
+          "left": "Agar",
+          "right": "alliance du mont Sinaï pour la servitude"
+        },
+        {
+          "left": "Sara",
+          "right": "Jérusalem d'en haut, libre"
+        },
+        {
+          "left": "Jérusalem actuelle",
+          "right": "dans la servitude avec ses enfants"
+        }
+      ],
+      "prompt": "Associez chaque figure allégorique à sa correspondance.",
+      "reference": "Galates 4.24-26",
+      "verse_start": 24,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Paul applique l'allégorie d'Agar et de Sara aux deux alliances (Galates 4.24-26).",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "allégorie",
+        "alliances"
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_end": 31,
+      "answer": 0,
+      "id": "Gal-04-009",
+      "prompt": "Selon le verset de l'Écriture cité par Paul, qui n'héritera pas avec le fils de la femme libre ?",
+      "reference": "Galates 4.30-31",
+      "verse_start": 30,
+      "choices": [
+        "Le fils de l'esclave",
+        "Le serviteur de Dieu",
+        "Le fils cadet",
+        "L'étranger de passage"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Paul cite : chasse l'esclave et son fils, car le fils de l'esclave n'héritera pas (Galates 4.30).",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Écriture",
+        "héritage"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 1,
+      "answer": true,
+      "id": "Gal-05-001",
+      "prompt": "Vrai ou faux : Paul affirme que c'est pour la liberté que Christ nous a affranchis.",
+      "reference": "Galates 5.1",
+      "verse_start": 1,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 5.1 : « C'est pour la liberté que Christ nous a affranchis. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "liberté",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 2,
+      "answer": false,
+      "id": "Gal-05-002",
+      "prompt": "Vrai ou faux : Selon Paul, se faire circoncire ne change rien pour la relation avec Christ.",
+      "reference": "Galates 5.2",
+      "verse_start": 2,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 5.2 : si l'on se fait circoncire, Christ ne sert de rien.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "circoncision",
+        "Christ"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 8,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-05-003",
+      "items": [
+        "Les Galates couraient bien",
+        "Quelqu'un les a arrêtés",
+        "Cette influence ne vient pas de celui qui les appelle"
+      ],
+      "prompt": "Remettez ces étapes de l'avertissement de Paul aux Galates dans l'ordre du texte.",
+      "reference": "Galates 5.7-8",
+      "verse_start": 7,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 5.7-8 décrit d'abord leur bon départ, puis l'obstacle, puis l'origine de cette influence.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "avertissement"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 18,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-05-004",
+      "items": [
+        "Marchez selon l'Esprit",
+        "Vous n'accomplirez pas les désirs de la chair",
+        "La chair a des désirs contraires à l'Esprit",
+        "Si vous êtes conduits par l'Esprit, vous n'êtes pas sous la loi"
+      ],
+      "prompt": "Remettez ces mots-clés de l'exhortation de Paul dans l'ordre où ils apparaissent.",
+      "reference": "Galates 5.16-18",
+      "verse_start": 16,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Galates 5.16-18 présente d'abord l'exhortation, puis le conflit chair/Esprit, puis la conclusion.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "Esprit",
+        "chair"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 14,
+      "answer": 0,
+      "id": "Gal-05-005",
+      "prompt": "Paul écrit que toute la loi est accomplie dans une seule parole : Tu aimeras ton ____ comme toi-même.",
+      "reference": "Galates 5.14",
+      "verse_start": 14,
+      "choices": [
+        "prochain",
+        "frère",
+        "père",
+        "roi"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Galates 5.14 cite Lévitique 19.18 : « Tu aimeras ton prochain comme toi-même. »",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "loi",
+        "amour"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 22,
+      "answer": 0,
+      "id": "Gal-05-006",
+      "prompt": "Quel est le premier élément listé dans le fruit de l'Esprit selon Galates 5.22 ?",
+      "reference": "Galates 5.22",
+      "verse_start": 22,
+      "choices": [
+        "L'amour",
+        "La joie",
+        "La paix",
+        "La patience"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 5.22 commence la liste du fruit de l'Esprit par « l'amour ».",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "fruit de l'Esprit"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 21,
+      "answer": 1,
+      "id": "Gal-05-007",
+      "prompt": "Selon Galates 5.21, que disent Paul de ceux qui commettent les œuvres de la chair ?",
+      "reference": "Galates 5.19-21",
+      "verse_start": 19,
+      "choices": [
+        "Ils seront jugés par les anges",
+        "Ils n'hériteront pas le royaume de Dieu",
+        "Ils seront rétablis dans la foi",
+        "Ils recevront la circoncision"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 5.21 : ceux qui commettent de telles choses n'hériteront point le royaume de Dieu.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "chair",
+        "royaume"
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_end": 24,
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "id": "Gal-05-008",
+      "pairs": [
+        {
+          "left": "Ceux qui sont à Jésus-Christ",
+          "right": "sujet"
+        },
+        {
+          "left": "ont crucifié",
+          "right": "action"
+        },
+        {
+          "left": "la chair",
+          "right": "objet"
+        }
+      ],
+      "prompt": "Associez chaque élément de Galates 5.24 à sa fonction dans la phrase.",
+      "reference": "Galates 5.24",
+      "verse_start": 24,
+      "type": "match_pairs",
+      "book_id": "Gal",
+      "explanation": "Galates 5.24 : « Ceux qui sont à Jésus-Christ ont crucifié la chair avec ses passions et ses désirs. »",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "chair",
+        "crucifixion"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 1,
+      "answer": 0,
+      "id": "Gal-06-001",
+      "prompt": "Paul demande de redresser celui qui est surpris en faute « avec un esprit de ____ ».",
+      "reference": "Galates 6.1",
+      "verse_start": 1,
+      "choices": [
+        "douceur",
+        "colère",
+        "sagesse",
+        "crainte"
+      ],
+      "type": "fill_fact",
+      "book_id": "Gal",
+      "explanation": "Galates 6.1 : la correction fraternelle se fait avec un esprit de douceur.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "correction fraternelle",
+        "vertu"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 2,
+      "answer": 1,
+      "id": "Gal-06-002",
+      "prompt": "Selon Galates 6.2, quelle loi les croyants accomplissent-ils en portant les fardeaux les uns des autres ?",
+      "reference": "Galates 6.2",
+      "verse_start": 2,
+      "choices": [
+        "la loi de Moïse",
+        "la loi de Christ",
+        "la loi du sabbat",
+        "la loi royale des Juifs"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.2 : porter les fardeaux les uns des autres accomplit la loi de Christ.",
+      "difficulty": 1,
+      "passage_hint": null,
+      "tags": [
+        "amour fraternel",
+        "loi de Christ"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 4,
+      "answer": 1,
+      "id": "Gal-06-003",
+      "prompt": "Que chacun doit-il examiner, selon Galates 6.4, pour avoir sujet de se glorifier ?",
+      "reference": "Galates 6.3-4",
+      "verse_start": 3,
+      "choices": [
+        "les œuvres des autres",
+        "ses propres œuvres",
+        "les richesses de sa famille",
+        "les paroles des anciens"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.4 : chacun doit examiner ses propres œuvres, sans se comparer à autrui.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "humilité",
+        "examen de soi"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 6,
+      "answer": 1,
+      "id": "Gal-06-004",
+      "prompt": "À qui celui qui reçoit l'enseignement de la parole doit-il faire part de ses biens ?",
+      "reference": "Galates 6.6",
+      "verse_start": 6,
+      "choices": [
+        "aux pauvres de la ville",
+        "à celui qui l'enseigne",
+        "aux anciens de la synagogue",
+        "aux veuves seulement"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.6 : celui qui est instruit doit partager ses biens avec son enseignant.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "enseignement",
+        "générosité"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 8,
+      "answer": 2,
+      "id": "Gal-06-005",
+      "prompt": "Que moissonne celui qui sème pour l'Esprit, selon Galates 6.8 ?",
+      "reference": "Galates 6.7-8",
+      "verse_start": 7,
+      "choices": [
+        "la corruption",
+        "la richesse terrestre",
+        "la vie éternelle",
+        "la gloire des hommes"
+      ],
+      "type": "mcq",
+      "book_id": "Gal",
+      "explanation": "Galates 6.8 : celui qui sème pour l'Esprit moissonne de l'Esprit la vie éternelle.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "semer et moissonner",
+        "Esprit"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 14,
+      "answer": true,
+      "id": "Gal-06-006",
+      "prompt": "Vrai ou faux : Paul affirme ne vouloir se glorifier que de la croix de notre Seigneur Jésus-Christ.",
+      "reference": "Galates 6.14",
+      "verse_start": 14,
+      "type": "true_false",
+      "book_id": "Gal",
+      "explanation": "Galates 6.14 : Paul refuse de se glorifier d'autre chose que de la croix de Christ.",
+      "difficulty": 2,
+      "passage_hint": null,
+      "tags": [
+        "croix",
+        "glorification"
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_end": 13,
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "id": "Gal-06-007",
+      "items": [
+        "Paul écrit de sa propre main en grandes lettres",
+        "Certains veulent faire circoncire les Galates",
+        "Les circoncis n'observent pas la loi",
+        "Les Galates sont exhortés à la douceur"
+      ],
+      "prompt": "Remettez dans l'ordre les actions évoquées dans ce passage, de la première à la dernière.",
+      "reference": "Galates 6.11-13",
+      "verse_start": 11,
+      "type": "order_events",
+      "book_id": "Gal",
+      "explanation": "Le passage présente d'abord l'écriture de Paul (6.11), puis les pressions de circoncision (6.12-13) ; l'ordre proposé suit la lecture du texte.",
+      "difficulty": 3,
+      "passage_hint": null,
+      "tags": [
+        "lecture du texte",
+        "circoncision"
+      ]
+    },
+    {
+      "explanation": "Paul présente ces étapes après sa révélation, en insistant sur son indépendance vis-à-vis de Jérusalem (Galates 1.15-17).",
+      "chapter": 1,
+      "reference": "Galates 1.15-17",
+      "prompt": "Associe chaque élément à ce qu'il désigne dans le passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": "Regarde comment Paul décrit son appel et ses premiers déplacements.",
+      "pairs": [
+        {
+          "left": "Paul",
+          "right": "Celui qui a été mis à part dès le sein de sa mère"
+        },
+        {
+          "left": "L'Arabie",
+          "right": "Le lieu où Paul se rend après sa conversion"
+        },
+        {
+          "left": "Damas",
+          "right": "La ville où Paul revient après l'Arabie"
+        },
+        {
+          "left": "Jérusalem",
+          "right": "La ville que Paul ne rejoint pas immédiatement pour consulter les apôtres"
+        }
+      ],
+      "verse_start": 15,
+      "id": "Gal-01-008",
+      "tags": [
+        "Paul",
+        "conversion",
+        "géographie"
+      ],
+      "book_id": "Gal",
+      "verse_end": 17,
+      "difficulty": 2
     }
   ]
 }

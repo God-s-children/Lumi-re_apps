@@ -1,993 +1,528 @@
 {
   "book_id": "2Pet",
-  "version": 2,
+  "version": 1,
   "questions": [
     {
-      "id": "2Pet-01-001",
-      "book_id": "2Pet",
+      "explanation": "Le texte commence par « Simon Pierre, serviteur et apôtre de Jésus-Christ » (2 Pierre 1.1).",
       "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "2 Pierre 1.4",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « lesquelles nous assurent de sa », En fuyant la corruption qui existe dans le monde par la convoitise ?",
+      "reference": "2 Pierre 1.1",
+      "prompt": "Qui se présente comme l'auteur de cette lettre ?",
+      "type": "mcq",
+      "answer": 1,
       "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 1.4 : lesquelles nous assurent de sa part les plus grandes et les plus précieuses promesses, afin que par elles vous deveniez participants de la nature divine, en fuyant la corruption qui existe dans le monde par la convoitise, Juste avant, le texte dit : Comme sa divine puissance nous a donné tout ce qui contribue à la vie et à la piété, au moyen de la connaissance de celui qui nous a appe…",
+      "verse_start": 1,
+      "id": "2Pet-01-001",
       "tags": [
-        "true_false"
-      ]
+        "auteur",
+        "introduction"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Jacques",
+        "Simon Pierre",
+        "Jean",
+        "Paul"
+      ],
+      "verse_end": 1,
+      "difficulty": 1
     },
     {
-      "id": "2Pet-01-002",
-      "book_id": "2Pet",
+      "explanation": "Le verset précise « au moyen de la connaissance de celui qui nous a appelés » (2 Pierre 1.3).",
       "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "2 Pierre 1.6",
-      "difficulty": 1,
-      "type": "match_pairs",
-      "prompt": "Quel fait correspond à chacun de ces débuts de passage ?",
+      "reference": "2 Pierre 1.3",
+      "prompt": "Selon ce verset, par quoi la puissance divine nous a-t-elle donné tout ce qui contribue à la vie et à la piété ?",
+      "type": "mcq",
+      "answer": 1,
       "passage_hint": null,
+      "verse_start": 3,
+      "id": "2Pet-01-002",
+      "tags": [
+        "connaissance",
+        "appel",
+        "piété"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Par nos propres œuvres",
+        "Par la connaissance de celui qui nous a appelés",
+        "Par la sagesse des philosophes",
+        "Par les sacrifices du temple"
+      ],
+      "verse_end": 3,
+      "difficulty": 2
+    },
+    {
+      "explanation": "L'auteur dit avoir vu « sa majesté de nos propres yeux » et refuse les fables (2 Pierre 1.16).",
+      "chapter": 1,
+      "reference": "2 Pierre 1.16",
+      "prompt": "Que affirme l'auteur au sujet de l'avènement de Jésus-Christ, par opposition à des récits fabriqués ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 16,
+      "id": "2Pet-01-003",
+      "tags": [
+        "témoignage",
+        "majesté",
+        "fables"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Qu'ils ont été témoins oculaires de sa majesté",
+        "Qu'ils l'ont appris d'un ange en songe",
+        "Qu'ils l'ont lu dans un ancien rouleau",
+        "Qu'ils l'ont déduit de la sagesse humaine"
+      ],
+      "verse_end": 16,
+      "difficulty": 2
+    },
+    {
+      "explanation": "La voix dit « Celui-ci est mon Fils bien-aimé » lors de l'épisode sur la sainte montagne (2 Pierre 1.17-18).",
+      "chapter": 1,
+      "reference": "2 Pierre 1.17-18",
+      "prompt": "Vrai ou faux : la voix venue du ciel déclare, sur la sainte montagne, que Jésus est le Fils bien-aimé de Dieu.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 17,
+      "id": "2Pet-01-004",
+      "tags": [
+        "transfiguration",
+        "voix",
+        "fils"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 18,
+      "difficulty": 2
+    },
+    {
+      "explanation": "La liste enchaîne foi, vertu, science, tempérance, patience, piété, amour fraternel, charité (2 Pierre 1.5-7).",
+      "chapter": 1,
+      "reference": "2 Pierre 1.5-7",
+      "prompt": "Associe chaque qualité à celle qui la suit directement dans la liste de croissance proposée.",
+      "type": "match_pairs",
       "answer": [
         0,
         1,
-        2
+        2,
+        3
       ],
-      "explanation": "2 Pierre 1.6 : à la science la tempérance, à la tempérance la patience, à la patience la piété, Juste avant, le texte dit : à cause de cela même, faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la science,",
-      "tags": [
-        "match_pairs"
-      ],
+      "passage_hint": "Regarde la suite donnée à « joindre à votre foi ».",
       "pairs": [
         {
-          "left": "à la science la",
-          "right": "À la patience la piété"
+          "left": "la foi",
+          "right": "la vertu"
         },
         {
-          "left": "à la piété l",
-          "right": "À l’amour fraternel la charité"
+          "left": "la vertu",
+          "right": "la science"
         },
         {
-          "left": "Car si ces choses",
-          "right": "Y sont avec abondance"
+          "left": "la science",
+          "right": "la tempérance"
+        },
+        {
+          "left": "la tempérance",
+          "right": "la patience"
         }
-      ]
-    },
-    {
-      "id": "2Pet-01-003",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "2 Pierre 1.7",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « à la piété l », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 1.7 : à la piété l’amour fraternel, à l’amour fraternel la charité. Juste avant, le texte dit : à la science la tempérance, à la tempérance la patience, à la patience la piété,",
+      ],
+      "verse_start": 5,
+      "id": "2Pet-01-005",
       "tags": [
-        "true_false"
-      ]
+        "vertus",
+        "croissance",
+        "liste"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 7,
+      "difficulty": 3
     },
     {
-      "id": "2Pet-01-004",
-      "book_id": "2Pet",
+      "explanation": "Le texte présente la lampe qui luit, puis le jour qui vient, et enfin la ligne sur l'origine divine des prophéties (2 Pierre 1.19-21). L'ordre attendu suit ce développement.",
       "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "2 Pierre 1.8",
-      "difficulty": 1,
+      "reference": "2 Pierre 1.19-21",
+      "items": [
+        "Des hommes parlent de la part de Dieu",
+        "La parole prophétique brille comme une lampe",
+        "Le jour paraît et l'étoile du matin se lève dans les cœurs",
+        "Aucune prophétie n'est affaire d'interprétation particulière"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites à propos de la parole prophétique.",
       "type": "order_events",
-      "prompt": "Dans quel ordre ces faits se suivent-ils dans le récit ?",
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
       "passage_hint": null,
+      "verse_start": 19,
+      "id": "2Pet-01-006",
+      "tags": [
+        "prophétie",
+        "ordre",
+        "Esprit"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 21,
+      "difficulty": 3
+    },
+    {
+      "explanation": "La voix céleste proclame « Celui-ci est mon Fils bien-aimé » (2 Pierre 1.17).",
+      "chapter": 1,
+      "reference": "2 Pierre 1.17",
+      "prompt": "Dieu fait entendre une voix qui dit : « Celui-ci est mon ____ bien-aimé ».",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 17,
+      "id": "2Pet-01-007",
+      "tags": [
+        "voix",
+        "fils",
+        "gloire"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Fils",
+        "serviteur",
+        "prophète",
+        "roi"
+      ],
+      "verse_end": 17,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le texte dit : « Il y a eu parmi le peuple de faux prophètes, et il y aura de même parmi vous de faux docteurs » (2 Pierre 2.1).",
+      "chapter": 2,
+      "reference": "2 Pierre 2.1",
+      "prompt": "Vrai ou faux : Pierre affirme qu'il y a eu de faux prophètes parmi le peuple d'Israël, et qu'il y en aura aussi parmi les croyants.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": "Commence par le début du chapitre, au verset 1.",
+      "verse_start": 1,
+      "id": "2Pet-02-001",
+      "tags": [
+        "faux docteurs",
+        "avertissement"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 1,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Pierre annonce qu'ils attireront sur eux « une ruine soudaine » (2 Pierre 2.1).",
+      "chapter": 2,
+      "reference": "2 Pierre 2.1",
+      "prompt": "Quel est le sort annoncé à ceux qui renient le maître qui les a rachetés, selon 2 Pierre 2.1 ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": null,
+      "verse_start": 1,
+      "id": "2Pet-02-002",
+      "tags": [
+        "jugement",
+        "apostasie"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Une ruine soudaine",
+        "Un long voyage au désert",
+        "Une récompense éternelle",
+        "Le retour dans leur pays d'origine"
+      ],
+      "verse_end": 1,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Dieu les a « précipités dans les abîmes de ténèbres et les réserve pour le jugement » (2 Pierre 2.4).",
+      "chapter": 2,
+      "reference": "2 Pierre 2.4",
+      "prompt": "Selon 2 Pierre 2.4, où Dieu a-t-il précipité les anges qui ont péché ?",
+      "type": "mcq",
+      "answer": 0,
+      "passage_hint": "Regarde le verset qui parle de la non-clémence envers les anges.",
+      "verse_start": 4,
+      "id": "2Pet-02-003",
+      "tags": [
+        "anges",
+        "jugement"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Dans les abîmes de ténèbres",
+        "Sur une montagne de feu",
+        "Dans le fleuve Jourdain",
+        "Au sommet de la tour de Babel"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Noé fut sauvé « lui huitième » (2 Pierre 2.5).",
+      "chapter": 2,
+      "reference": "2 Pierre 2.5",
+      "prompt": "Combien de personnes Dieu a-t-il sauvées lors du déluge, d'après 2 Pierre 2.5 ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 5,
+      "id": "2Pet-02-004",
+      "tags": [
+        "déluge",
+        "Noé"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Six",
+        "Huit",
+        "Dix",
+        "Douze"
+      ],
+      "verse_end": 5,
+      "difficulty": 1
+    },
+    {
+      "explanation": "Il s'agit de Lot, dont l'âme juste était tourmentée par les œuvres de ces hommes (2 Pierre 2.7-8).",
+      "chapter": 2,
+      "reference": "2 Pierre 2.6-8",
+      "prompt": "Quel juste, habitant Sodome, était profondément attristé par les œuvres criminelles de ses habitants selon 2 Pierre 2.7-8 ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": null,
+      "verse_start": 6,
+      "id": "2Pet-02-005",
+      "tags": [
+        "Lot",
+        "Sodome"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "Abraham",
+        "Lot",
+        "Melchisédek",
+        "Moïse"
+      ],
+      "verse_end": 8,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Balaam est le fils de Bosor ; l'ânesse, muette, fit entendre une voix d'homme (2 Pierre 2.15-16).",
+      "chapter": 2,
+      "reference": "2 Pierre 2.15-16",
+      "prompt": "Associe chaque personnage ou élément à son rôle dans le passage sur Balaam (2 Pierre 2.15-16).",
+      "type": "match_pairs",
       "answer": [
         0,
         1,
         2
       ],
-      "explanation": "2 Pierre 1.8 : Car si ces choses sont en vous, et y sont avec abondance, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre Seigneur Jésus-Christ. Juste avant, le texte dit : à la piété l’amour fraternel, à l’amour fraternel la charité.",
-      "tags": [
-        "order_events"
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Balaam",
+          "right": "prophète qui aima le salaire de l'iniquité"
+        },
+        {
+          "left": "L'ânesse",
+          "right": "animal qui parla avec une voix humaine"
+        },
+        {
+          "left": "Bosor",
+          "right": "père de Balaam"
+        }
       ],
-      "items": [
-        "Si ces choses sont en vous",
-        "Celui en qui ces choses ne sont point est aveugle",
-        "Appliquez-vous d’autant plus à affermir votre vocation et votre élection"
-      ]
-    },
-    {
-      "id": "2Pet-01-005",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 9,
-      "verse_end": 9,
-      "reference": "2 Pierre 1.9",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais celui en qui ces » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "2 Pierre 1.9 : Mais celui en qui ces choses ne sont point est aveugle, il ne voit pas de loin, et il a mis en oubli la purification de ses anciens péchés. Juste avant, le texte dit : Car si ces choses sont en vous, et y sont avec abondance, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre…",
+      "verse_start": 15,
+      "id": "2Pet-02-006",
       "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Vous ne broncherez jamais",
-        "Voilà pourquoi je prendrai soin de vous rappeler ces choses",
-        "Il a mis en oubli la purification de ses anciens péchés",
-        "Appliquez-vous d’autant plus à affermir votre vocation et votre élection"
-      ]
-    },
-    {
-      "id": "2Pet-01-006",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "2 Pierre 1.10",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « C est pourquoi frères appliquez » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "2 Pierre 1.10 : C’est pourquoi, frères, appliquez-vous d’autant plus à affermir votre vocation et votre élection; car, en faisant cela, vous ne broncherez jamais. Juste avant, le texte dit : Mais celui en qui ces choses ne sont point est aveugle, il ne voit pas de loin, et il a mis en oubli la purification de ses anciens péchés.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Aussi longtemps que je suis dans cette tente",
-        "Vous ne broncherez jamais",
-        "Voilà pourquoi je prendrai soin de vous rappeler ces choses",
-        "Je regarde comme un devoir"
-      ]
-    },
-    {
-      "id": "2Pet-02-007",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "2 Pierre 2.2",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Plusieurs les suivront dans leurs » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "2 Pierre 2.2 : Plusieurs les suivront dans leurs dissolutions, et la voie de la vérité sera calomniée à cause d’eux. Juste avant, le texte dit : Il y a eu parmi le peuple de faux prophètes, et il y aura de même parmi vous de faux docteurs, qui introduiront des sectes pernicieuses, …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La voie de la vérité sera calomniée à cause d’eux",
-        "Ils trafiqueront de vous au moyen de paroles trompeuses",
-        "Eux que menace depuis longtemps la condamnation",
-        "Dont la ruine ne sommeille point"
-      ]
-    },
-    {
-      "id": "2Pet-02-008",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "2 Pierre 2.3",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Par cupidité ils trafiqueront de » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "2 Pierre 2.3 : Par cupidité, ils trafiqueront de vous au moyen de paroles trompeuses, eux que menace depuis longtemps la condamnation, et dont la ruine ne sommeille point. Juste avant, le texte dit : Plusieurs les suivront dans leurs dissolutions, et la voie de la vérité sera calomniée à cause d’eux.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Si Dieu n’a pas épargné les anges qui ont péché",
-        "S’il n’a pas épargné l’ancien monde",
-        "S’il a sauvé Noé",
-        "Dont la ruine ne sommeille point"
-      ]
-    },
-    {
-      "id": "2Pet-02-009",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "2 Pierre 2.4",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « mais s il les a », Si Dieu n’a pas épargné les anges qui ont péché ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 2.4 : Car, si Dieu n’a pas épargné les anges qui ont péché, mais s’il les a précipités dans les abîmes de ténèbres et les réserve pour le jugement; Juste avant, le texte dit : Par cupidité, ils trafiqueront de vous au moyen de paroles trompeuses, eux que menace depuis longtemps la condamnation, et dont la ruine …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-010",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 19,
-      "verse_end": 19,
-      "reference": "2 Pierre 2.19",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « ils leur promettent la liberté », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 2.19 : ils leur promettent la liberté, quand ils sont eux-mêmes esclaves de la corruption, car chacun est esclave de ce qui a triomphé de lui. Juste avant, le texte dit : Avec des discours enflés de vanité, ils amorcent par les convoitises de la chair, par les dissolutions, ceux qui viennent à peine d’échap…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-011",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 21,
-      "verse_end": 21,
-      "reference": "2 Pierre 2.21",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car mieux valait pour eux » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "2 Pierre 2.21 : Car mieux valait pour eux n’avoir pas connu la voie de la justice, que de se détourner, après l’avoir connue, du saint commandement qui leur avait été donné. Juste avant, le texte dit : En effet, si, après s’être retirés des souillures du monde, par la connaissance du Seigneur et Sauveur Jésus-Christ, ils s’y engagent de …",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La truie lavée s’est vautrée dans le bourbier",
-        "Du saint commandement qui leur avait été donné",
-        "Il leur est arrivé ce que dit un proverbe vrai",
-        "Le chien est retourné à ce qu’il avait vomi"
-      ]
-    },
-    {
-      "id": "2Pet-02-012",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 22,
-      "verse_end": 22,
-      "reference": "2 Pierre 2.22",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Il leur est arrivé ce » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "2 Pierre 2.22 : Il leur est arrivé ce que dit un proverbe vrai: Le chien est retourné à ce qu’il avait vomi, et la truie lavée s’est vautrée dans le bourbier. Juste avant, le texte dit : Car mieux valait pour eux n’avoir pas connu la voie de la justice, que de se détourner, après l’avoir connue, du saint commandement qui l…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La truie lavée s’est vautrée dans le bourbier",
-        "La seconde lettre que je vous écris",
-        "Du commandement du Seigneur et Sauveur",
-        "Enseigné par vos apôtres"
-      ]
-    },
-    {
-      "id": "2Pet-03-013",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 3,
-      "verse_end": 3,
-      "reference": "2 Pierre 3.3",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « sachant avant tout que dans », Marchant selon leurs propres convoitises ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 3.3 : sachant avant tout que, dans les derniers jours, il viendra des moqueurs avec leurs railleries, marchant selon leurs propres convoitises, Juste avant, le texte dit : afin que vous vous souveniez des choses annoncées d’avance par les saints prophètes, et du commandement du Seigneur et Sauveur, enseigné …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-03-014",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "2 Pierre 3.10",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Le jour du Seigneur viendra », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 3.10 : Le jour du Seigneur viendra comme un voleur; en ce jour, les cieux passeront avec fracas, les éléments embrasés se dissoudront, et la terre avec les œuvres qu’elle renferme sera consumée. Juste avant, le texte dit : Le Seigneur ne tarde pas dans l’accomplissement de la promesse, comme quelques-uns le croient; mais il use de patience envers vous, ne vo…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-03-015",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "2 Pierre 3.12",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « à cause duquel les cieux » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "2 Pierre 3.12 : tandis que vous attendez et hâtez l’avènement du jour de Dieu, à cause duquel les cieux enflammés se dissoudront et les éléments embrasés se fondront! Juste avant, le texte dit : Puisque donc toutes ces choses doivent se dissoudre, quelles ne doivent pas être la sainteté de votre conduite et votre piété,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Comme notre bien-aimé frère Paul vous l’a aussi écrit",
-        "Tandis que vous attendez et hâtez l’avènement du jour de Dieu",
-        "De nouveaux cieux et une nouvelle terre",
-        "Croyez que la patience de notre Seigneur est votre salut"
-      ]
-    },
-    {
-      "id": "2Pet-03-016",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 13,
-      "verse_end": 13,
-      "reference": "2 Pierre 3.13",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Mais nous attendons selon sa » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "2 Pierre 3.13 : Mais nous attendons, selon sa promesse, de nouveaux cieux et une nouvelle terre, où la justice habitera. Juste avant, le texte dit : tandis que vous attendez et hâtez l’avènement du jour de Dieu, à cause duquel les cieux enflammés se dissoudront et les éléments embrasés…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Où la justice habitera",
-        "En attendant ces choses",
-        "Croyez que la patience de notre Seigneur est votre salut",
-        "Comme notre bien-aimé frère Paul vous l’a aussi écrit"
-      ]
-    },
-    {
-      "id": "2Pet-03-017",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "2 Pierre 3.14",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « C est pourquoi bien aimés », En attendant ces choses ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 3.14 : C’est pourquoi, bien-aimés, en attendant ces choses, appliquez-vous à être trouvés par lui sans tache et irrépréhensibles dans la paix. Juste avant, le texte dit : Mais nous attendons, selon sa promesse, de nouveaux cieux et une nouvelle terre, où la justice habitera.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-01-018",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "2 Pierre 1.4",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « lesquelles nous assurent de sa », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 1.4 : lesquelles nous assurent de sa part les plus grandes et les plus précieuses promesses, afin que par elles vous deveniez participants de la nature divine, en fuyant la corruption qui existe dans le monde par la convoitise, Juste avant, le texte dit : Comme sa divine puissance nous a donné tout ce qui contribue à la vie et à la piété, au moyen de la connaissance de celui qui nous a appe…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-01-019",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "2 Pierre 1.6",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « à la science la tempérance » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "2 Pierre 1.6 : à la science la tempérance, à la tempérance la patience, à la patience la piété, Juste avant, le texte dit : à cause de cela même, faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la science,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Si ces choses sont en vous",
-        "À la patience la piété",
-        "À la piété l’amour fraternel",
-        "À l’amour fraternel la charité"
-      ]
-    },
-    {
-      "id": "2Pet-01-020",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "2 Pierre 1.7",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « à la piété l » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "2 Pierre 1.7 : à la piété l’amour fraternel, à l’amour fraternel la charité. Juste avant, le texte dit : à la science la tempérance, à la tempérance la patience, à la patience la piété,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "À l’amour fraternel la charité",
-        "Si ces choses sont en vous",
-        "Y sont avec abondance",
-        "Celui en qui ces choses ne sont point est aveugle"
-      ]
-    },
-    {
-      "id": "2Pet-01-021",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "2 Pierre 1.8",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Car si ces choses sont », Y sont avec abondance ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 1.8 : Car si ces choses sont en vous, et y sont avec abondance, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre Seigneur Jésus-Christ. Juste avant, le texte dit : à la piété l’amour fraternel, à l’amour fraternel la charité.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-022",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "2 Pierre 2.1",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Il y a eu parmi », Attireront sur eux une ruine soudaine ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 2.1 : Il y a eu parmi le peuple de faux prophètes, et il y aura de même parmi vous de faux docteurs, qui introduiront des sectes pernicieuses, et qui, reniant le maître qui les a rachetés, attireront sur eux une ruine soudaine. Juste avant, le texte dit : car ce n’est pas par une volonté d’homme qu’une prophétie a jamais été apportée, mais c’est poussés par le Saint-Esprit que des hommes on…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-023",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 4,
-      "verse_end": 4,
-      "reference": "2 Pierre 2.4",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « mais s il les a », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 2.4 : Car, si Dieu n’a pas épargné les anges qui ont péché, mais s’il les a précipités dans les abîmes de ténèbres et les réserve pour le jugement; Juste avant, le texte dit : Par cupidité, ils trafiqueront de vous au moyen de paroles trompeuses, eux que menace depuis longtemps la condamnation, et dont la ruine …",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-024",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "2 Pierre 2.18",
-      "difficulty": 1,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Avec des discours enflés de » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "2 Pierre 2.18 : Avec des discours enflés de vanité, ils amorcent par les convoitises de la chair, par les dissolutions, ceux qui viennent à peine d’échapper aux hommes qui vivent dans l’égarement; Juste avant, le texte dit : Ces gens-là sont des fontaines sans eau, des nuées que chasse un tourbillon: l’obscurité des ténèbres leur est réservée.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Par les dissolutions",
-        "Ils veulent ignorer",
-        "Nous attendons",
-        "Audacieux et arrogants"
-      ]
-    },
-    {
-      "id": "2Pet-01-025",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "2 Pierre 1.1",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Pierre serviteur et apôtre de » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "2 Pierre 1.1 : Simon Pierre, serviteur et apôtre de Jésus-Christ, à ceux qui ont reçu en partage une foi du même prix que la nôtre, par la justice de notre Dieu et du Sauveur Jésus-Christ:",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Sodome",
-        "Gomorrhe",
-        "Simon",
-        "Noé"
-      ]
-    },
-    {
-      "id": "2Pet-01-026",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "2 Pierre 1.14",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « car je sais que je », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 1.14 : car je sais que je la quitterai subitement, ainsi que notre Seigneur Jésus-Christ me l’a fait connaître. Juste avant, le texte dit : Et je regarde comme un devoir, aussi longtemps que je suis dans cette tente, de vous tenir en éveil par des avertissements,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-01-027",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 16,
-      "verse_end": 16,
-      "reference": "2 Pierre 1.16",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ce n est pas en » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "2 Pierre 1.16 : Ce n’est pas, en effet, en suivant des fables habilement conçues, que nous vous avons fait connaître la puissance et l’avènement de notre Seigneur Jésus-Christ, mais c’est comme ayant vu sa majesté de nos propres yeux. Juste avant, le texte dit : Mais j’aurai soin qu’après mon départ vous puissiez toujours vous souvenir de ces choses.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Il a reçu de Dieu le Père honneur et gloire",
-        "Quand la gloire magnifique lui fit entendre une voix qui disait",
-        "Celui-ci est mon Fils bien-aimé",
-        "C’est comme ayant vu sa majesté de nos propres yeux"
-      ]
-    },
-    {
-      "id": "2Pet-01-028",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "2 Pierre 1.17",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Car il a reçu de » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "2 Pierre 1.17 : Car il a reçu de Dieu le Père honneur et gloire, quand la gloire magnifique lui fit entendre une voix qui disait: Celui-ci est mon Fils bien-aimé, en qui j’ai mis toute mon affection. Juste avant, le texte dit : Ce n’est pas, en effet, en suivant des fables habilement conçues, que nous vous avons fait connaître la puissance et l’avènement de notre…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Lorsque nous étions avec lui sur la sainte montagne",
-        "Nous tenons pour d’autant plus certaine la parole prophétique",
-        "En qui j’ai mis toute mon affection",
-        "Nous avons entendu cette voix venant du ciel"
-      ]
-    },
-    {
-      "id": "2Pet-01-029",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 18,
-      "verse_end": 18,
-      "reference": "2 Pierre 1.18",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Et nous avons entendu cette », Lorsque nous étions avec lui sur la sainte montagne ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 1.18 : Et nous avons entendu cette voix venant du ciel, lorsque nous étions avec lui sur la sainte montagne. Juste avant, le texte dit : Car il a reçu de Dieu le Père honneur et gloire, quand la gloire magnifique lui fit entendre une voix qui disait: Celui-ci est mon Fils b…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-030",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 5,
-      "verse_end": 5,
-      "reference": "2 Pierre 2.5",
-      "difficulty": 2,
-      "type": "fill_fact",
-      "prompt": "s’il n’a pas épargné l’ancien monde, mais s’il a sauvé ____, lui huitième, ce prédicateur de la justice, lorsqu’il fit venir le déluge sur un monde d’impies;",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "2 Pierre 2.5 : s’il n’a pas épargné l’ancien monde, mais s’il a sauvé Noé, lui huitième, ce prédicateur de la justice, lorsqu’il fit venir le déluge sur un monde d’impies; Juste avant, le texte dit : Car, si Dieu n’a pas épargné les anges qui ont péché, mais s’il les a précipités dans les abîmes de ténèbres et les réserve pour le jugem…",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Paul",
-        "Noé",
         "Balaam",
-        "Bosor"
-      ]
-    },
-    {
-      "id": "2Pet-02-031",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "2 Pierre 2.7",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Lot profondément attristé de la », S’il a délivré le juste Paul ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 2.7 : et s’il a délivré le juste Lot, profondément attristé de la conduite de ces hommes sans frein dans leur dissolution Juste avant, le texte dit : s’il a condamné à la destruction et réduit en cendres les villes de Sodome et de Gomorrhe, les donnant comme exemple aux impies à venir,",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-032",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 10,
-      "verse_end": 10,
-      "reference": "2 Pierre 2.10",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « ceux surtout qui vont après » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "2 Pierre 2.10 : ceux surtout qui vont après la chair dans un désir d’impureté et qui méprisent l’autorité. Audacieux et arrogants, ils ne craignent pas d’injurier les gloires, Juste avant, le texte dit : le Seigneur sait délivrer de l’épreuve les hommes pieux, et réserver les injustes pour être punis au jour du jugement,",
-      "tags": [
-        "mcq"
+        "personnages"
       ],
-      "choices": [
-        "Ils ne craignent pas d’injurier les gloires",
-        "Tandis que les anges",
-        "Supérieurs en force et en puissance",
-        "Ne portent pas contre elles de jugement injurieux devant le Seigneur"
-      ]
-    },
-    {
-      "id": "2Pet-02-033",
       "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 11,
-      "verse_end": 11,
-      "reference": "2 Pierre 2.11",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « tandis que les anges supérieurs » ?",
-      "passage_hint": null,
-      "answer": 3,
-      "explanation": "2 Pierre 2.11 : tandis que les anges, supérieurs en force et en puissance, ne portent pas contre elles de jugement injurieux devant le Seigneur. Juste avant, le texte dit : ceux surtout qui vont après la chair dans un désir d’impureté et qui méprisent l’autorité. Audacieux et arrogants, ils ne craignent pas d…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ils parlent d’une manière injurieuse de ce qu’ils ignorent",
-        "Ils périront par leur propre corruption",
-        "Recevant ainsi le salaire de leur iniquité",
-        "Ne portent pas contre elles de jugement injurieux devant le Seigneur"
-      ]
-    },
-    {
-      "id": "2Pet-02-034",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "2 Pierre 2.12",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Mais eux semblables à des », Ils périront par leur propre corruption ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 2.12 : Mais eux, semblables à des brutes qui s’abandonnent à leurs penchants naturels et qui sont nées pour être prises et détruites, ils parlent d’une manière injurieuse de ce qu’ils ignorent, et ils périront par leur propre corruption, Juste avant, le texte dit : tandis que les anges, supérieurs en force et en puissance, ne portent pas contre elles de jugement injurieux devant le Seigneur.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-035",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "2 Pierre 2.15",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Après avoir quitté le droit », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 2.15 : Après avoir quitté le droit chemin, ils se sont égarés en suivant la voie de Balaam, fils de Bosor, qui aima le salaire de l’iniquité, Juste avant, le texte dit : Ils ont les yeux pleins d’adultère et insatiables de péché; ils amorcent les âmes mal affermies; ils ont le cœur exercé à la cupidité; ce…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-036",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "2 Pierre 2.17",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Ces gens là sont des » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "2 Pierre 2.17 : Ces gens-là sont des fontaines sans eau, des nuées que chasse un tourbillon: l’obscurité des ténèbres leur est réservée. Juste avant, le texte dit : mais qui fut repris pour sa transgression: une ânesse muette, faisant entendre une voix d’homme, arrêta la démence du prophète.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Ils leur promettent la liberté",
-        "L’obscurité des ténèbres leur est réservée",
-        "Avec des discours enflés de vanité",
-        "Ils amorcent par les convoitises de la chair"
-      ]
-    },
-    {
-      "id": "2Pet-03-037",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "2 Pierre 3.1",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « Voici déjà bien aimés la » ?",
-      "passage_hint": null,
-      "answer": 0,
-      "explanation": "2 Pierre 3.1 : Voici déjà, bien-aimés, la seconde lettre que je vous écris. Dans l’une et dans l’autre je cherche à éveiller par des avertissements votre saine intelligence, Juste avant, le texte dit : Il leur est arrivé ce que dit un proverbe vrai: Le chien est retourné à ce qu’il avait vomi, et la truie lavée s’est vautrée dans le bour…",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "La seconde lettre que je vous écris",
-        "Du commandement du Seigneur et Sauveur",
-        "Enseigné par vos apôtres",
-        "Sachant avant tout que"
-      ]
-    },
-    {
-      "id": "2Pet-03-038",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 2,
-      "verse_end": 2,
-      "reference": "2 Pierre 3.2",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « afin que vous vous souveniez », Enseigné par vos apôtres ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 3.2 : afin que vous vous souveniez des choses annoncées d’avance par les saints prophètes, et du commandement du Seigneur et Sauveur, enseigné par vos apôtres, Juste avant, le texte dit : Voici déjà, bien-aimés, la seconde lettre que je vous écris. Dans l’une et dans l’autre je cherche à éveiller par des avertissements votr…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-03-039",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 6,
-      "verse_end": 6,
-      "reference": "2 Pierre 3.6",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « et que par ces choses », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 3.6 : et que par ces choses le monde d’alors périt, submergé par l’eau, Juste avant, le texte dit : Ils veulent ignorer, en effet, que des cieux existèrent autrefois par la parole de Dieu, de même qu’une terre tirée de l’eau et formée au…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-03-040",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 15,
-      "verse_end": 15,
-      "reference": "2 Pierre 3.15",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « Croyez que la patience de » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "2 Pierre 3.15 : Croyez que la patience de notre Seigneur est votre salut, comme notre bien-aimé frère Paul vous l’a aussi écrit, selon la sagesse qui lui a été donnée. Juste avant, le texte dit : C’est pourquoi, bien-aimés, en attendant ces choses, appliquez-vous à être trouvés par lui sans tache et irrépréhensibles dans la paix.",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Gomorrhe",
-        "Lot",
-        "Paul",
-        "Sodome"
-      ]
-    },
-    {
-      "id": "2Pet-03-041",
-      "book_id": "2Pet",
-      "chapter": 3,
-      "verse_start": 17,
-      "verse_end": 17,
-      "reference": "2 Pierre 3.17",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Vous donc bien aimés qui », Vous ne veniez à déchoir de votre fermeté ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 3.17 : Vous donc, bien-aimés, qui êtes avertis, mettez-vous sur vos gardes, de peur qu’entraînés par l’égarement des impies, vous ne veniez à déchoir de votre fermeté. Juste avant, le texte dit : C’est ce qu’il fait dans toutes les lettres, où il parle de ces choses, dans lesquelles il y a des points difficiles à comprendre, dont l…",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-01-042",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "reference": "2 Pierre 1.1",
-      "difficulty": 2,
-      "type": "fill_fact",
-      "prompt": "____ Pierre, serviteur et apôtre de Jésus-Christ, à ceux qui ont reçu en partage une foi du même prix que la nôtre, par la justice de notre Dieu et du Sauveur Jésus-Christ:",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "2 Pierre 1.1 : Simon Pierre, serviteur et apôtre de Jésus-Christ, à ceux qui ont reçu en partage une foi du même prix que la nôtre, par la justice de notre Dieu et du Sauveur Jésus-Christ:",
-      "tags": [
-        "fill_fact"
-      ],
-      "choices": [
-        "Sodome",
-        "Gomorrhe",
-        "Simon",
-        "Noé"
-      ]
-    },
-    {
-      "id": "2Pet-01-043",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 12,
-      "verse_end": 12,
-      "reference": "2 Pierre 1.12",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « bien que vous les sachiez », Par la justice de notre Dieu et du Sauveur Jésus-Christ ?",
-      "passage_hint": null,
-      "answer": false,
-      "explanation": "2 Pierre 1.12 : Voilà pourquoi je prendrai soin de vous rappeler ces choses, bien que vous les sachiez et que vous soyez affermis dans la vérité présente. Juste avant, le texte dit : C’est ainsi, en effet, que l’entrée dans le royaume éternel de notre Seigneur et Sauveur Jésus-Christ vous sera pleinement accordée.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-01-044",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 14,
-      "verse_end": 14,
-      "reference": "2 Pierre 1.14",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « car je sais que je » ?",
-      "passage_hint": null,
-      "answer": 1,
-      "explanation": "2 Pierre 1.14 : car je sais que je la quitterai subitement, ainsi que notre Seigneur Jésus-Christ me l’a fait connaître. Juste avant, le texte dit : Et je regarde comme un devoir, aussi longtemps que je suis dans cette tente, de vous tenir en éveil par des avertissements,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Il a reçu de Dieu le Père honneur et gloire",
-        "Ainsi que notre Seigneur Jésus-Christ me l’a fait connaître",
-        "En suivant des fables habilement conçues",
-        "C’est comme ayant vu sa majesté de nos propres yeux"
-      ]
-    },
-    {
-      "id": "2Pet-01-045",
-      "book_id": "2Pet",
-      "chapter": 1,
-      "verse_start": 16,
       "verse_end": 16,
-      "reference": "2 Pierre 1.16",
-      "difficulty": 2,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Le texte suit cet ordre : retrait, rechute, condition pire (2 Pierre 2.20).",
+      "chapter": 2,
+      "reference": "2 Pierre 2.20-22",
+      "items": [
+        "Ils se retirent des souillures du monde par la connaissance du Seigneur",
+        "Ils s'engagent de nouveau dans les souillures et sont vaincus",
+        "Leur dernière condition devient pire que la première"
+      ],
+      "prompt": "Remets dans l'ordre les étapes décrites dans 2 Pierre 2.20-22 pour ceux qui retombent après avoir connu le Seigneur.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "verse_start": 20,
+      "id": "2Pet-02-007",
+      "tags": [
+        "apostasie",
+        "ordre"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 22,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Le verset 10 compare la venue du jour du Seigneur à celle d'un voleur, image d'un moment inattendu (2 Pierre 3.10).",
+      "chapter": 3,
+      "reference": "2 Pierre 3.10",
+      "prompt": "Vrai ou faux : Selon 2 Pierre 3.10, le jour du Seigneur viendra comme un voleur pendant la nuit, sans que personne ne s'y attende.",
       "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « Ce n est pas en », C’est comme ayant vu sa majesté de nos propres yeux ?",
-      "passage_hint": null,
       "answer": true,
-      "explanation": "2 Pierre 1.16 : Ce n’est pas, en effet, en suivant des fables habilement conçues, que nous vous avons fait connaître la puissance et l’avènement de notre Seigneur Jésus-Christ, mais c’est comme ayant vu sa majesté de nos propres yeux. Juste avant, le texte dit : Mais j’aurai soin qu’après mon départ vous puissiez toujours vous souvenir de ces choses.",
-      "tags": [
-        "true_false"
-      ]
-    },
-    {
-      "id": "2Pet-02-046",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 7,
-      "verse_end": 7,
-      "reference": "2 Pierre 2.7",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Qui intervient dans le passage où il est question de « et s il a délivré » ?",
       "passage_hint": null,
-      "answer": 3,
-      "explanation": "2 Pierre 2.7 : et s’il a délivré le juste Lot, profondément attristé de la conduite de ces hommes sans frein dans leur dissolution Juste avant, le texte dit : s’il a condamné à la destruction et réduit en cendres les villes de Sodome et de Gomorrhe, les donnant comme exemple aux impies à venir,",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Pierre",
-        "Noé",
-        "Sodome",
-        "Lot"
-      ]
-    },
-    {
-      "id": "2Pet-02-047",
-      "book_id": "2Pet",
-      "chapter": 2,
-      "verse_start": 8,
-      "verse_end": 8,
-      "reference": "2 Pierre 2.8",
-      "difficulty": 2,
-      "type": "mcq",
-      "prompt": "Dans ce passage, qu’arrive-t-il à propos de « d eux tourmentait journellement son » ?",
-      "passage_hint": null,
-      "answer": 2,
-      "explanation": "2 Pierre 2.8 : (car ce juste, qui habitait au milieu d’eux, tourmentait journellement son âme juste à cause de ce qu’il voyait et entendait de leurs œuvres criminelles); Juste avant, le texte dit : et s’il a délivré le juste Lot, profondément attristé de la conduite de ces hommes sans frein dans leur dissolution",
-      "tags": [
-        "mcq"
-      ],
-      "choices": [
-        "Réserver les injustes pour être punis au jour du jugement",
-        "Ils ne craignent pas d’injurier les gloires",
-        "Qui habitait au milieu d’eux",
-        "Le Seigneur sait délivrer de l’épreuve les hommes pieux"
-      ]
-    },
-    {
-      "id": "2Pet-02-048",
-      "book_id": "2Pet",
-      "chapter": 2,
       "verse_start": 10,
-      "verse_end": 10,
-      "reference": "2 Pierre 2.10",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "Vrai ou faux : lorsque « ceux surtout qui vont après », Ils ne craignent pas d’injurier les gloires ?",
-      "passage_hint": null,
-      "answer": true,
-      "explanation": "2 Pierre 2.10 : ceux surtout qui vont après la chair dans un désir d’impureté et qui méprisent l’autorité. Audacieux et arrogants, ils ne craignent pas d’injurier les gloires, Juste avant, le texte dit : le Seigneur sait délivrer de l’épreuve les hommes pieux, et réserver les injustes pour être punis au jour du jugement,",
+      "id": "2Pet-03-001",
       "tags": [
-        "true_false"
-      ]
+        "jour du Seigneur",
+        "venue",
+        "image"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 10,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Pierre explique que la patience de Dieu vient de son désir que personne ne périsse et que tous se repentent (2 Pierre 3.9).",
+      "chapter": 3,
+      "reference": "2 Pierre 3.9",
+      "prompt": "Vrai ou faux : Selon 2 Pierre 3.9, le Seigneur retarde l'accomplissement de sa promesse parce qu'il veut que tous arrivent à la repentance.",
+      "type": "true_false",
+      "answer": true,
+      "passage_hint": null,
+      "verse_start": 9,
+      "id": "2Pet-03-002",
+      "tags": [
+        "patience",
+        "repentance",
+        "promesse"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 9,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Pierre décrit les moqueurs des derniers jours, guidés par leurs convoitises, qui objectent la mort des pères (2 Pierre 3.3-4).",
+      "chapter": 3,
+      "reference": "2 Pierre 3.3-4",
+      "prompt": "Associe chaque expression à sa signification dans le passage.",
+      "type": "match_pairs",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "passage_hint": null,
+      "pairs": [
+        {
+          "left": "Les moqueurs",
+          "right": "ceux qui raillent la promesse du retour"
+        },
+        {
+          "left": "Les convoitises",
+          "right": "les désirs qui guident leur conduite"
+        },
+        {
+          "left": "Les pères",
+          "right": "ceux dont la mort est invoquée comme preuve de l'immobilité"
+        }
+      ],
+      "verse_start": 3,
+      "id": "2Pet-03-003",
+      "tags": [
+        "moqueurs",
+        "derniers jours",
+        "convoitises"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Pierre cite leur frère Paul et signale que certains points de ses lettres sont difficiles et tordus par les ignorants (2 Pierre 3.15-16).",
+      "chapter": 3,
+      "reference": "2 Pierre 3.15-16",
+      "prompt": "Selon 2 Pierre 3.15-16, à qui l'auteur attribue-t-il des lettres traitant de ces sujets, et que dit-il de leur contenu ?",
+      "type": "mcq",
+      "answer": 1,
+      "passage_hint": "Versets 15 et 16 : mention d'un frère et de ses écrits.",
+      "verse_start": 15,
+      "id": "2Pet-03-004",
+      "tags": [
+        "Paul",
+        "Écriture",
+        "interprétation"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "À Jean, qui y parle d'un feu éternel sans points difficiles",
+        "À Paul, qui y aborde des points difficiles à comprendre que des ignorants tordent",
+        "À Jacques, qui y expose uniquement la loi de Moïse",
+        "À Matthieu, qui y raconte la vie de Jésus sans difficulté"
+      ],
+      "verse_end": 16,
+      "difficulty": 3
+    },
+    {
+      "explanation": "Les moqueurs mettent en doute la promesse du retour du Seigneur (2 Pierre 3.4).",
+      "chapter": 3,
+      "reference": "2 Pierre 3.3-4",
+      "prompt": "Pierre annonce que, dans les derniers jours, il viendra des moqueurs qui disent : « Où est la ____ de son avènement ? »",
+      "type": "fill_fact",
+      "answer": 0,
+      "passage_hint": "Regardez les paroles que prêtent les moqueurs au sujet de l'avènement.",
+      "verse_start": 3,
+      "id": "2Pet-03-005",
+      "tags": [
+        "moqueurs",
+        "avènement",
+        "promesse"
+      ],
+      "book_id": "2Pet",
+      "choices": [
+        "promesse",
+        "colère",
+        "trompette",
+        "couronne"
+      ],
+      "verse_end": 4,
+      "difficulty": 2
+    },
+    {
+      "explanation": "Pierre rappelle la création, puis le déluge, puis la réserve des cieux et de la terre pour le feu (2 Pierre 3.5-7).",
+      "chapter": 3,
+      "reference": "2 Pierre 3.5-7",
+      "items": [
+        "Les cieux existent par la parole de Dieu",
+        "Le monde d'alors périt, submergé par l'eau",
+        "Les cieux et la terre d'à présent sont gardés pour le feu",
+        "La terre est tirée de l'eau et formée au moyen de l'eau"
+      ],
+      "prompt": "Remettez dans l'ordre les événements évoqués par Pierre, du plus ancien au plus récent.",
+      "type": "order_events",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "passage_hint": "Suivez le fil de la création jusqu'au jugement futur.",
+      "verse_start": 5,
+      "id": "2Pet-03-006",
+      "tags": [
+        "création",
+        "déluge",
+        "jugement"
+      ],
+      "book_id": "2Pet",
+      "verse_end": 7,
+      "difficulty": 2
     }
   ]
 }
