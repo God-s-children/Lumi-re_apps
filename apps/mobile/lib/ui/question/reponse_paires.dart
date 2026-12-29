@@ -41,6 +41,7 @@ class ReponsePaires extends StatelessWidget {
                 Expanded(
                   child: DropdownButtonFormField<int>(
                     initialValue: selectedRightIndices[i],
+                    isExpanded: true,
                     decoration: InputDecoration(
                       border: const OutlineInputBorder(),
                       filled: correctRightIndices != null,
@@ -52,7 +53,13 @@ class ReponsePaires extends StatelessWidget {
                     ),
                     items: [
                       for (var j = 0; j < right.length; j++)
-                        DropdownMenuItem(value: j, child: Text(right[j])),
+                        DropdownMenuItem(
+                          value: j,
+                          child: Text(
+                            right[j],
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                        ),
                     ],
                     onChanged: correctRightIndices != null
                         ? null

@@ -133,6 +133,19 @@ Future<void> attendre(WidgetTester tester, Finder cible) async {
   await tester.pump(const Duration(milliseconds: 400));
 }
 
+/// Choisit chaque paire dans les menus, juste ou décalée d'un cran.
+Future<void> associerPaires(
+  WidgetTester tester,
+  MatchingAnswerKey cle, {
+  required bool juste,
+}) async {
+  for (final (i, attendu) in cle.correctRightIndices.indexed) {
+    final voulu = juste ? attendu : (attendu + 1) % cle.right.length;
+    await toucher(tester, find.byType(DropdownButtonFormField<int>).at(i));
+    await toucher(tester, find.text(cle.right[voulu]).last);
+  }
+}
+
 Future<void> toucher(WidgetTester tester, Finder cible) async {
   await attendre(tester, cible);
   // Ne fait défiler que s'il le faut, comme une personne : sinon le haut de

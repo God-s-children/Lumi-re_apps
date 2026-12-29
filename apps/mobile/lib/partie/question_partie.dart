@@ -39,6 +39,19 @@ Question questionDepuisPublique(
           i,
       ],
     ),
+    // Les paires sont montrées ; l'association juste reste sur le serveur.
+    'matching' => AnswerKey.matching(
+      left: [
+        for (final item in (publique['gauche'] as List? ?? const [])) '$item',
+      ],
+      right: [
+        for (final item in (publique['droite'] as List? ?? const [])) '$item',
+      ],
+      correctRightIndices: [
+        for (var i = 0; i < ((publique['droite'] as List?)?.length ?? 0); i++)
+          i,
+      ],
+    ),
     _ => const AnswerKey.trueFalse(isTrue: false),
   };
   return Question(
